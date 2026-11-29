@@ -1,0 +1,14 @@
+index,pair_kind,straight_blocked,result,frames,last_time_s
+0,qualified,False,success,52,3.4
+1,qualified,False,success,52,3.4
+2,qualified,False,out_of_bounds,53,3.466666666666667
+3,qualified,False,success,53,3.466666666666667
+4,qualified,False,success,52,3.4
+5,qualified,False,success,47,3.0666666666666664
+6,qualified,False,success,51,3.3333333333333335
+7,qualified,False,out_of_bounds,53,3.466666666666667
+8,qualified,False,success,49,3.2
+9,qualified,False,out_of_bounds,12,0.7333333333333333
+10,positive_control,False,success,24,1.5333333333333332
+11,collision_control,True,timeout,200,13.266666666666666
+12,out_of_bounds_control,False,out_of_bounds,19,1.2
