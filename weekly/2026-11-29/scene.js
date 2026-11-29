@@ -47,6 +47,7 @@ async function openScene() {
   const gpuName = gl.getParameter(gpuInfo?.UNMASKED_RENDERER_WEBGL ?? gl.RENDERER);
   const software = /swiftshader|llvmpipe|software/i.test(gpuName);
   renderer.setPixelRatio(software ? .55 : Math.min(devicePixelRatio, 1.5));
+  element('software-note').hidden = !software;
   renderer.domElement.tabIndex = 0;
   renderer.domElement.setAttribute('aria-label', `${config.name} 交互三维画布`);
   stage.prepend(renderer.domElement);
@@ -61,6 +62,7 @@ async function openScene() {
   const spark = new SparkRenderer({
     renderer,
     maxStdDev: Math.sqrt(8),
+    maxPixelRadius: software ? 75 : 512,
     minAlpha: .5 / 255,
     view: { sortRadial: false, sortDistance: config.extent * .012, sort360: false },
   });
@@ -74,6 +76,7 @@ async function openScene() {
   let currentFrame = null;
   let view = 'capture';
   let settleTimer;
+  let moveTimer;
 
   function draw() {
     currentFrame = null;
@@ -85,9 +88,20 @@ async function openScene() {
   }
 
   function wake() {
+    clearTimeout(moveTimer);
     clearTimeout(settleTimer);
     requestDraw();
     if (active === 'splat' && splat) settleTimer = setTimeout(drawAfterSort, 90);
+  }
+
+  function move() {
+    if (!software || active !== 'splat') {
+      wake();
+      return;
+    }
+    clearTimeout(moveTimer);
+    clearTimeout(settleTimer);
+    moveTimer = setTimeout(wake, 115);
   }
 
   function drawAfterSort() {
@@ -137,7 +151,7 @@ async function openScene() {
     controls.maxDistance = config.extent * 4;
     controls.update();
     controls.listenToKeyEvents(renderer.domElement);
-    controls.addEventListener('change', wake);
+    controls.addEventListener('change', move);
     resize();
   }
 
