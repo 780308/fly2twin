@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>交互三维场景 · Fly2Twin</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./style.css">
+  <script type="importmap">
+    {"imports":{"three":"./vendor/three.module.min.js","@sparkjsdev/spark":"./vendor/spark.module.min.js"}}
+  </script>
+</head>
+<body>
+  <header class="site-header shell">
+    <a class="wordmark" href="./">Fly2Twin</a>
+    <nav aria-label="周报导航"><a href="./">本周进展</a><a href="./#film">漫游正片</a><a href="./scene.html" aria-current="page">交互场景</a><a href="./replay.html">闭环回放</a></nav>
+  </header>
+  <main class="shell utility">
+    <h1 id="scene-name">交互三维场景</h1>
+    <p id="scene-details" class="section-intro"></p>
+    <div class="toolbar" aria-label="三维场景操作">
+      <label>场景 <select id="scene-select"><option value="s20">S20 outdoor1</option><option value="counter">Counter</option></select></label>
+      <button id="show-splat" type="button" aria-pressed="true">三维高斯</button>
+      <button id="show-points" type="button" aria-pressed="false">融合点云</button>
+      <button id="capture" type="button">回到采集机位</button>
+      <button id="overview" type="button">几何总览</button>
+      <button id="fullscreen" type="button">全屏</button>
+    </div>
+    <figure id="stage" class="stage">
+      <figcaption>可旋转和平移的重建场景</figcaption>
+      <p id="scene-status" class="stage-status" role="status">正在加载场景…</p>
+    </figure>
+    <p class="controls-note">拖动旋转 · 滚轮或双指缩放 · 右键或双指拖动平移 · 画布获得焦点后可用方向键平移</p>
+    <p class="stage-caption">几何总览以融合点云的范围为中心。离开采集机位后，可能看到遮挡区、背景空洞或浮动高斯。</p>
+    <div class="links"><a id="download-splat" download>下载量化 SH3 SPZ</a><a id="download-points" download>下载彩色融合点云 PLY</a><a id="download-full" href="./downloads/">完整 S20 SH3</a><a href="./assets/models.json">数量与校验值</a></div>
+    <noscript><p>交互场景需要 JavaScript 与 WebGL 2。 <a href="./#film">查看漫游正片</a></p></noscript>
+  </main>
+  <footer class="site-footer shell"><span>Fly2Twin · 2026-11-29</span><a href="./">返回周报</a></footer>
+  <script type="module" src="./scene.js"></script>
+</body>
+</html>

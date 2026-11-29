@@ -1,0 +1,100 @@
+{
+  "s20": {
+    "name": "S20 outdoor1",
+    "run": "s20/20261128_coverage",
+    "source_frame": 934,
+    "position": [
+      -0.3175101135198775,
+      -0.07643990080633402,
+      -0.8640617411939634
+    ],
+    "target": [
+      -0.5242824635230859,
+      -0.07358849711099623,
+      -0.8847081539896576
+    ],
+    "camera_up": [
+      -0.027574892851261315,
+      -0.9898441598508314,
+      0.13945667604472461
+    ],
+    "overview_up": [
+      0.056767548,
+      -0.995555659,
+      0.075142363
+    ],
+    "capture_resolution": [
+      1024,
+      1024
+    ],
+    "capture_fov": {
+      "horizontal_deg": 119.99999999999999,
+      "vertical_deg": 119.99999999999999
+    },
+    "bounds_center": [
+      -0.5053753665089606,
+      0.007177446484565739,
+      -0.6494940774142742
+    ],
+    "extent": 1.2078970846304726,
+    "point_count": 228413,
+    "gaussians": {
+      "gaussians": 714264,
+      "shDegree": 3,
+      "bytes": 10822396,
+      "sha256": "a8b971f5a870decef8be43a7880dc129b8c11fd7619a368e8c85e90e8ca210f4"
+    },
+    "cloud_bytes": 3426375,
+    "cloud_sha256": "aa6f3dba099c609a8210f2a7e071a7f7da85bea698cb3e35b84c519da904da28",
+    "source_gaussians_sha256": "63c823137e5cd89d1ed402a16c61a989492518eb8b51cc87f832a1348d744bc4"
+  },
+  "counter": {
+    "name": "Counter",
+    "run": "counter/20261128_v1",
+    "source_frame": 73,
+    "position": [
+      0.2531757447920375,
+      -2.8882312785311752,
+      2.793352587201473
+    ],
+    "target": [
+      1.4325246310699953,
+      2.4118031672079185,
+      0.8914041779308597
+    ],
+    "camera_up": [
+      0.2865513656928716,
+      -0.37945435420745577,
+      -0.8797174022903906
+    ],
+    "overview_up": [
+      0,
+      0,
+      -1
+    ],
+    "capture_resolution": [
+      1558,
+      1038
+    ],
+    "capture_fov": {
+      "horizontal_deg": 52.00664837958666,
+      "vertical_deg": 36.02052990681096
+    },
+    "bounds_center": [
+      -0.13153296113014123,
+      2.6644998764619268,
+      2.1722075819969184
+    ],
+    "extent": 14.801349217162269,
+    "point_count": 80056,
+    "gaussians": {
+      "gaussians": 420198,
+      "shDegree": 3,
+      "bytes": 7844979,
+      "sha256": "efc4caef79a5420e7858df2b72475aa4097b230f6f4ad04f36986f378038fadf"
+    },
+    "cloud_bytes": 1201019,
+    "cloud_sha256": "79ea5bfbaaed4bfffa24446e8647617df5ba7cd637e1d9defdb3a03c253e1900",
+    "source_gaussians_sha256": "3acd01d1ae0e49d83adbb7241d3f39301c056f3e6edd359eba91144471f0ae95"
+  }
+}

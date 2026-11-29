@@ -1,0 +1,8 @@
+{
+  "utc": "2026-11-28T07:13:51.572295+00:00",
+  "repo": "facebook/VGGT-Omega",
+  "checkpoint": "vggt_omega_1b_512.pt",
+  "http_status": 401,
+  "server_error_code": "GatedRepo",
+  "first_byte_read": false
+}
