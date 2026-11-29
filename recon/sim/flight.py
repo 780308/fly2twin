@@ -10,9 +10,9 @@ judging (collision, out of bounds, timeout).
 Coordinates: metres, world Z up; camera rotation columns are right/down/forward; depth is camera Z,
 -1 where no point is hit.
 """
+import importlib.util
 import math
 from pathlib import Path
-import sys
 import time
 from types import SimpleNamespace
 
@@ -36,25 +36,34 @@ OUT_OF_BOUNDS_M, OUT_OF_BOUNDS_S = 3., 1.
 
 
 
-def load_diffdrone(root, checkpoint):
+def load_diffdrone(root, checkpoint, *, expected_sha256=None):
     """Policy, dynamics and metrics from a DiffDrone-PyTorch3D checkout (model.py, navigation_utils.py, drone_dynamics.py)."""
     root = Path(root).resolve()
     missing = [n for n in ('model.py', 'navigation_utils.py', 'drone_dynamics.py') if not (root / n).is_file()]
     if missing:
         raise FileNotFoundError(f'Not a DiffDrone-PyTorch3D checkout ({", ".join(missing)} missing): {root}')
-    if str(root) not in sys.path:
-        sys.path.insert(0, str(root))
-    write_bytecode, sys.dont_write_bytecode = sys.dont_write_bytecode, True   # leave the checkout untouched
-    try:
-        import model, navigation_utils, drone_dynamics
-    finally:
-        sys.dont_write_bytecode = write_bytecode
+    checkpoint = Path(checkpoint)
+    checkpoint_digest = digest(checkpoint)
+    if expected_sha256 is not None and expected_sha256.lower() != checkpoint_digest:
+        raise ValueError(f'DiffDrone checkpoint SHA-256 mismatch: {checkpoint_digest}')
+    modules = []
+    source_digests = {}
+    for name in ('model', 'navigation_utils', 'drone_dynamics'):
+        source = root / f'{name}.py'
+        code = source.read_bytes()
+        spec = importlib.util.spec_from_file_location(f'_fly2twin_diffdrone_{name}', source)
+        module = importlib.util.module_from_spec(spec)
+        exec(compile(code, source, 'exec'), module.__dict__)
+        modules.append(module)
+        source_digests[source.name] = digest(source)
+    model, navigation_utils, drone_dynamics = modules
     net = model.Model_bigger(dim_obs=10, dim_action=6).cpu().eval()
-    state = torch.load(checkpoint, map_location='cpu', weights_only=False)
+    state = torch.load(checkpoint, map_location='cpu', weights_only=True)
     net.load_state_dict(state.get('model_state_dict', state), strict=True)
     policy = navigation_utils.DronePolicy(net, torch.tensor([0., 0., -9.80665]), .3, 24.)
     return SimpleNamespace(policy=policy, dynamics=drone_dynamics,
-                           metrics=navigation_utils.compute_navigation_metrics_np, checkpoint=Path(checkpoint))
+                           metrics=navigation_utils.compute_navigation_metrics_np, checkpoint=checkpoint,
+                           source_digests=source_digests, checkpoint_digest=checkpoint_digest)
 
 
 class State:
@@ -172,6 +181,9 @@ class DepthRenderer:
 
 def evaluate(scene, pairs, agent, steps=200, seed=20261020, limit=None, save_depth=False, log=print):
     """Fly every start/goal pair once; return (summary dict, per-step arrays)."""
+    if str(scene.get('mode')) == 'outdoor':
+        from .outdoor_flight import evaluate_outdoor
+        return evaluate_outdoor(scene, pairs, agent, steps, seed, limit, save_depth, log)
     torch.set_num_threads(1)
     count = len(pairs['starts']) if limit is None else int(limit)
     starts, goals = pairs['starts'][:count], pairs['goals'][:count]

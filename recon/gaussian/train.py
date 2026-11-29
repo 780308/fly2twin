@@ -36,7 +36,8 @@ def train(data, out, folder, image, settings):
     import cv2
     train_ids, w, h = data['train_indices'], data['width'], data['height']
     depth_lambda = float(settings.get('depth_lambda', .1))
-    if depth_lambda:
+    external_prior = data.get('external_prior')
+    if depth_lambda and external_prior is None:
         with np.load(folder / 'frames.npz', allow_pickle=False) as z:
             if not np.array_equal(z['frame_ids'], data['frame_ids']):
                 raise ValueError(f'Prior frame order mismatch: {folder}')
@@ -48,6 +49,8 @@ def train(data, out, folder, image, settings):
 
     @lru_cache(maxsize=32)
     def prior(index):
+        if external_prior is not None:
+            return external_prior(index, w, h)
         d = cv2.resize(depths[index], (w, h), interpolation=cv2.INTER_LINEAR)
         m = cv2.resize(good[index].astype(np.uint8), (w, h), interpolation=cv2.INTER_NEAREST).astype(bool)
         m &= np.isfinite(d) & (d > 0.3) & (d < 8)
@@ -76,6 +79,12 @@ def train(data, out, folder, image, settings):
                   gsplat_version=gsplat.__version__, torch_version=torch.__version__,
                   cpu_image_cache_frames=int(data.get('image_cache_frames',32)), cpu_prior_cache_frames=32)
     config['training_settings'] = dict(settings)
+    if external_prior is not None and depth_lambda:
+        config.update(depth_source=data['depth_source'], depth_min_m=None,
+                      depth_loss='1-Pearson(1/rendered_z,1/prior_z), valid pixels per training frame',
+                      prior_resize='nearest optical depth; source alpha and validity mask, same scene units')
+    if 'image_mask' in data:
+        config['rgb_domain'] = 'observed pixels; target-filled invalid border for SSIM'
     if not depth_lambda:
         config.update(depth_loss=None, prior_resize=None, cpu_prior_cache_frames=0)
     if data.get('arbitrary_scale', False):
@@ -105,8 +114,15 @@ def train(data, out, folder, image, settings):
                                      w, h, degree=min(step // plan["sh_interval"], 3), depth=bool(depth_lambda))
         strategy.step_pre_backward(splats, optimizers, state, step, info)
         rgb = prediction[..., :3]
-        rgb_loss = torch.lerp(F.l1_loss(rgb, target), 1 - fused_ssim(
-            rgb.permute(0, 3, 1, 2), target.permute(0, 3, 1, 2), padding='valid'), 0.2)
+        if 'image_mask' in data:
+            valid_rgb = torch.from_numpy(data['image_mask'](index, w, h)).cuda()[None, :, :, None]
+            rgb_for_ssim = torch.where(valid_rgb, rgb, target)
+            l1 = ((rgb - target).abs() * valid_rgb).sum() / (3 * valid_rgb.sum()).clamp_min(1)
+        else:
+            l1 = F.l1_loss(rgb, target)
+            rgb_for_ssim = rgb
+        rgb_loss = torch.lerp(l1, 1 - fused_ssim(
+            rgb_for_ssim.permute(0, 3, 1, 2), target.permute(0, 3, 1, 2), padding='valid'), 0.2)
         depth_loss = rgb_loss.new_zeros(())
         if depth_lambda and mask.sum() >= 2:
             mask = torch.from_numpy(mask).cuda()

@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>S20 · 补覆盖重训对照 | Fly2Twin</title>
+  <style>{{STYLE}}</style>
+</head>
+<body>
+  <header class="top">
+    <div class="shell top-inner">
+      <a class="brand" href="#top"><i aria-hidden="true"></i> Fly2Twin <span> / S20</span></a>
+      <nav aria-label="页面导航">
+        <a href="#review">视角对照</a><a href="#route">训练轨迹</a>
+        <a href="#metrics">评价指标</a><a href="#reel">进度视频</a>
+      </nav>
+    </div>
+  </header>
+  <main id="top" class="shell">
+    <section class="hero" aria-labelledby="title">
+      <div>
+        <p class="context">S20 · outdoor1</p>
+        <h1 id="title">补覆盖重训对照</h1>
+        <p id="overview"></p>
+      </div>
+      <div class="actions">
+        <a id="native-viewer" class="button accent" target="_blank" rel="noopener">打开重训完整模型 ↗</a>
+        <a class="button" href="#reel">观看进度视频</a>
+        <small>原生模型查看器由本地 HTTP 提供。</small>
+      </div>
+      <div id="summary" class="summary" aria-label="评价均值"></div>
+    </section>
+    <section id="review" class="section" aria-labelledby="review-title">
+      <div class="section-head">
+        <div><h2 id="review-title">固定视角对照</h2><p>点选帧号，使用左右方向键切换。</p></div>
+        <div id="modes" class="modes" role="group" aria-label="对比模式">
+          <button type="button" data-mode="rgb" aria-pressed="true">RGB 对照</button>
+          <button type="button" data-mode="error" aria-pressed="false">像素误差</button>
+        </div>
+      </div>
+      <div id="frames" class="frames" role="group" aria-label="8 个固定评价视角"></div>
+      <div class="frame-header" aria-live="polite">
+        <p id="frame-caption"></p><p id="frame-scores"></p>
+      </div>
+      <div class="comparison">
+        <figure>
+          <a id="rgb-link" target="_blank" rel="noopener"><img id="rgb" alt=""></a>
+          <figcaption>真实 RGB</figcaption>
+        </figure>
+        <figure>
+          <a id="baseline-link" target="_blank" rel="noopener"><img id="baseline" alt=""></a>
+          <figcaption id="baseline-caption">首轮渲染</figcaption>
+        </figure>
+        <figure>
+          <a id="coverage-link" target="_blank" rel="noopener"><img id="coverage" alt=""></a>
+          <figcaption id="coverage-caption">补覆盖重训渲染</figcaption>
+        </figure>
+      </div>
+      <p id="error-key" class="hint" hidden>RGB 通道平均绝对误差<span class="gradient"></span>0–85 / 255（更大值饱和），有效域外为黑色。</p>
+    </section>
+    <section id="route" class="section" aria-labelledby="route-title">
+      <div class="section-head"><div><h2 id="route-title">训练视角覆盖</h2><p id="route-counts"></p></div></div>
+      <div class="route-box">
+        <div class="route-head">
+          <div class="legend" aria-label="轨迹图例">
+            <span><i class="shared"></i>两轮共用训练</span><span><i class="added"></i>本轮新增训练</span>
+            <span id="legend-removed" hidden><i class="removed"></i>仅首轮训练</span>
+            <span><i class="test"></i>固定评价</span>
+          </div>
+          <p id="route-axes"></p>
+        </div>
+        <canvas id="trajectory" role="img" aria-label="按源帧编号连接的相机中心，评价帧可点击切换到对应图像"></canvas>
+        <canvas id="timeline" role="img" aria-label="按源帧号分布的训练相机和固定评价相机"></canvas>
+        <p class="hint">坐标来自固定 SfM 位姿，单位为场景单位。按帧号连线。点击评价点可跳到对应对照图。</p>
+      </div>
+    </section>
+    <section id="metrics" class="section" aria-labelledby="metrics-title">
+      <div class="section-head">
+        <div><h2 id="metrics-title">逐帧评价</h2><p id="evaluation-method"></p></div>
+        <a class="button" href="comparison.csv" download>下载逐帧 CSV</a>
+      </div>
+      <div class="table-scroll" tabindex="0" aria-label="逐帧指标表">
+        <table id="scores-table">
+          <caption class="visually-hidden">两轮渲染的逐帧固定视角指标</caption>
+          <thead></thead><tbody></tbody>
+        </table>
+      </div>
+      <p class="hint" id="alpha-method" hidden>α 覆盖为有效像素中渲染 α &gt; 0.5 的比例。</p>
+      <div class="provenance">
+        <div><h3>首轮</h3><p id="baseline-detail"></p><a href="baseline-evaluation.json">评价记录 ↗</a></div>
+        <div><h3>补覆盖重训</h3><p id="coverage-detail"></p><a href="coverage-evaluation.json">评价记录 ↗</a> · <a id="scene-manifest" target="_blank" rel="noopener">scene.json ↗</a></div>
+      </div>
+    </section>
+    <section id="reel" class="section" aria-labelledby="reel-title">
+      <div class="section-head">
+        <div><h2 id="reel-title">进度视频</h2><p>训练轨迹、8 个同视角对照及固定评价均值。</p></div>
+        <a class="button" href="progress.mp4" download>下载 MP4</a>
+      </div>
+      <video controls preload="metadata" playsinline poster="poster.jpg" aria-label="S20 补覆盖重训进度视频">
+        <source src="progress.mp4" type="video/mp4">
+      </video>
+    </section>
+  </main>
+  <script id="coverage-data" type="application/json">{{DATA}}</script>
+  <script>{{SCRIPT}}</script>
+</body>
+</html>

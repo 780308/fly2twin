@@ -28,10 +28,10 @@ REAL_CEILING_BELOW = .25  # real points this far below ceiling_z suppress synthe
 REAL_CEILING_CELL = .1
 
 
-def load_cloud(export):
+def load_cloud(export, *, require_meters=True):
     export = Path(export)
     meta = json.loads((export / 'scene.json').read_text())
-    if meta.get('units', 'meters') != 'meters':
+    if require_meters and meta.get('units', 'meters') != 'meters':
         raise ValueError('Scene units must be meters')
     v = read_ply(export / meta.get('cloud', 'cloud.ply'))
     points = np.column_stack([v['x'], v['y'], v['z']]).astype(np.float32)
