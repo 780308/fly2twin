@@ -12,6 +12,8 @@ Incremental drone reconstruction · Interactive digital twin · Differentiable v
 
 </div>
 
+**Research update · 2026-11-29**　[Film, interactive reconstructions and flight replay](https://780308.github.io/fly2twin/weekly/2026-11-29/) · [Weekly report in Chinese](reports/2026-11-29.md)
+
 <p align="center">
   <img src="assets/demo_incremental.gif" width="49%" alt="Point cloud growing along the capture trajectory"/>
   <img src="assets/demo_office_roam.gif" width="49%" alt="Photorealistic 3DGS roaming in the reconstructed office"/>

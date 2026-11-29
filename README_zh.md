@@ -12,6 +12,8 @@
 
 </div>
 
+**2026-11-29 研究周报**　[视频、交互三维场景与仿真回放](https://780308.github.io/fly2twin/weekly/2026-11-29/) · [实验结果与下一步](reports/2026-11-29.md)
+
 <p align="center">
   <img src="assets/demo_incremental.gif" width="49%" alt="点云沿采集轨迹逐帧生长"/>
   <img src="assets/demo_office_roam.gif" width="49%" alt="在重建的办公室中以 3DGS 自由漫游"/>

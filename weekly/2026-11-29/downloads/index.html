@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>下载 S20 重建与仿真资产 · Fly2Twin</title>
+<style>
+:root{color-scheme:light dark;font:17px/1.6 system-ui,sans-serif}body{max-width:48rem;margin:6vh auto;padding:0 1rem}h1{line-height:1.2}h2{margin-top:2em}button{padding:.65em 1em;font:inherit;cursor:pointer}a{color:LinkText}output{display:block;min-height:1.7em;margin-top:.5em}li{margin:.4em 0}code{overflow-wrap:anywhere}
+</style>
+<main><a href="../">返回本周进展</a><h1>下载 S20 重建与仿真资产</h1>
+<h2>完整三维高斯</h2><p>原始二进制 PLY，含 714,264 个高斯的位置、方向、尺度、不透明度和三阶球谐系数。文件大小 169 MiB。下载时，浏览器会依次读取分块、校验 SHA-256，并合成为一个 <code>gaussians.ply</code> 文件。</p>
+<button type="button" id="download">下载完整 PLY</button><output aria-live="polite" id="progress"></output>
+<p><a href="model.json">分块清单和校验值</a> · <a href="cameras.npz" download>导出相机位姿与内参</a> · <a href="walkthrough_cameras.npz" download>正片逐帧相机</a></p>
+<h2>室外闭环仿真</h2>
+<p>Fly2Twin 原生 CPU 仿真使用 PGSR 融合点云，按每场景单位 130 仿真米设置沙盒尺度。三个数组文件可用 <code>numpy.load(path, allow_pickle=False)</code> 读取。</p>
+<ul><li><a href="scene.npz" download>场景</a> · 228,413 个观测点、活动网格与正反坐标变换。</li>
+<li><a href="pairs.npz" download>路线</a> · 10 条合格路线、3 条控制路线及参考路径。</li>
+<li><a href="episodes.npz" download>策略回放</a> · 位置、姿态、机载深度及结束状态。按 <code>frame_count</code> 读取各回合的有效帧。</li></ul>
+</main><script type="module" src="download.js"></script></html>

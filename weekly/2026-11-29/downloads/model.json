@@ -1,0 +1,49 @@
+{
+  "filename": "gaussians.ply",
+  "gaussians": 714264,
+  "sh_degree": 3,
+  "bytes": 177139003,
+  "sha256": "63c823137e5cd89d1ed402a16c61a989492518eb8b51cc87f832a1348d744bc4",
+  "chunks": [
+    {
+      "file": "gaussians.part00",
+      "bytes": 25165824,
+      "sha256": "919b6947206fa8586ae684177b4dbdd32f9a4bcec194fda668c6a7497517cb9e"
+    },
+    {
+      "file": "gaussians.part01",
+      "bytes": 25165824,
+      "sha256": "d53f909d8b9c09f3dc241e75750c863904abef15e85a5244a0264bba6e21e245"
+    },
+    {
+      "file": "gaussians.part02",
+      "bytes": 25165824,
+      "sha256": "28eee6a2edf3ca813eab46984ad3e98c0f1842d04df03126dd739ab3a5bd5cea"
+    },
+    {
+      "file": "gaussians.part03",
+      "bytes": 25165824,
+      "sha256": "e3782c225a092b3c884cfc2472e14823d8409bbaac352bfa33a61960be1729a8"
+    },
+    {
+      "file": "gaussians.part04",
+      "bytes": 25165824,
+      "sha256": "9da3411579b88c11fe201005db04f369df9f918bccce834e712090476e18c7e9"
+    },
+    {
+      "file": "gaussians.part05",
+      "bytes": 25165824,
+      "sha256": "712473ff2bacf20c4d6ca572094d516042496744df39c7a3cf8afc50eef6f289"
+    },
+    {
+      "file": "gaussians.part06",
+      "bytes": 25165824,
+      "sha256": "146302d5df7c2d99889a07d0c38d3aaa95159275cd9b9234faca385742023e09"
+    },
+    {
+      "file": "gaussians.part07",
+      "bytes": 978235,
+      "sha256": "8e86afb5b7354bc57770d30d7631e6d95a345ce685fd219379d6bc9d16884b9f"
+    }
+  ]
+}

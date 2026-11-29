@@ -1,0 +1,15 @@
+model = "gpt-6.2-astra"
+model_reasoning_effort = "xhigh"
+review_model = "gpt-6.2-sol"
+
+developer_instructions = """
+在 Fly2Twin 项目中遵循仓库根目录 AGENTS.md。由决策层确定路线、方法切换和验收。
+把独立的实施和复核任务交给对应角色；核对启动模型和 reasoning effort。
+命名角色不可调用时，按 AGENTS.md 的模型与推理强度显式启动子代理。
+"""
+
+[agents]
+enabled = true
+max_concurrent_threads_per_session = 3
+default_subagent_model = "gpt-6.2-sol"
+default_subagent_reasoning_effort = "high"
