@@ -1,0 +1,49 @@
+{
+  "scene": "S20 outdoor1 934–1065",
+  "walkthrough": {
+    "status": "PASS",
+    "frontend": "PGSR historical depth",
+    "frames": 1965,
+    "seconds": 65.5,
+    "gaussians": 714264,
+    "independent_reencode_byte_equal": true,
+    "mp4_sha256": "e296564b6edffbeffa3249956945496238cb245dc1d04ac4ac56f947f8797873"
+  },
+  "outdoor_sim": {
+    "status": "PASS_SANDBOX_WITH_BLOCKED_PAIR_SHORTFALL",
+    "episodes": 13,
+    "valid_frames": 717,
+    "qualified_count": 10,
+    "qualified_success": 7,
+    "qualified_out_of_bounds": 3,
+    "qualified_blocked": 0,
+    "target_blocked": 5,
+    "scale": "assumed_sandbox",
+    "physical_scale": "unknown"
+  },
+  "omega": {
+    "status": "BLOCKED_OFFICIAL_CHECKPOINT",
+    "http": 401,
+    "upstream_error": "GatedRepo",
+    "true_window_predictions": 0,
+    "planned_windows": 5,
+    "resume": "bash scripts/reproduction/omega_round2_run.sh"
+  },
+  "package": {
+    "path": "s20_asset.zip",
+    "bytes": 209211651,
+    "sha256": "ff5dae69abd0efdeddfb400d4558b4f4aea259c34a911caf247d0b7ad2087a56",
+    "entries": 87
+  },
+  "portable_browser": {
+    "pass": true,
+    "gaussians": 714264,
+    "points_reopened": true,
+    "native_multiepisode_replay_byte_equal": true
+  },
+  "tests": {
+    "core_pass": 17,
+    "repository_pass": 131,
+    "repository_skipped": 1
+  }
+}

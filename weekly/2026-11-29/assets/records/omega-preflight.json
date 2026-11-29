@@ -1,0 +1,39 @@
+{
+  "actual_model_forward": false,
+  "checkpoint_read": false,
+  "source_frame_count": 80,
+  "development_records_only": 8,
+  "camera_projection_checks": 80,
+  "windows": [
+    {
+      "id": "K000",
+      "members": 24,
+      "new": 24,
+      "context": 0
+    },
+    {
+      "id": "K001",
+      "members": 24,
+      "new": 16,
+      "context": 8
+    },
+    {
+      "id": "K002",
+      "members": 24,
+      "new": 16,
+      "context": 8
+    },
+    {
+      "id": "K003",
+      "members": 24,
+      "new": 16,
+      "context": 8
+    },
+    {
+      "id": "K004",
+      "members": 16,
+      "new": 8,
+      "context": 8
+    }
+  ]
+}

@@ -1,2 +1,85 @@
-<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Fly2Twin · S20 室外重建</title><main style="max-width:52rem;margin:auto;font:18px/1.5 system-ui"><h1>S20 室外重建</h1><p>2026 年 11 月 29 日研究周报</p><video src="walkthrough.mp4" style="width:100%;max-height:70vh" controls playsinline></video><p>沿 80 个训练相机位姿渲染完整 SH3 高斯，覆盖 65.5 秒的自采路段。10 条合格仿真路线中，7 条到达、3 条越界。</p></main></html>
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Fly2Twin 重建周报，包含 S20 outdoor1 漫游正片、Counter 与 S20 三维资产和仿真闭环回放。">
+  <title>Fly2Twin 重建周报 · 2026-11-29</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header class="site-header shell">
+    <a class="wordmark" href="./">Fly2Twin</a>
+    <nav aria-label="周报导航"><a href="#film">漫游正片</a><a href="#comparison">定量对照</a><a href="./replay.html">闭环回放</a><a href="https://github.com/780308/fly2twin/blob/weekly/2026-11-29/reports/2026-11-29.md">完整周报</a></nav>
+  </header>
+  <main id="main" class="shell">
+    <section class="hero" aria-labelledby="title">
+      <div class="hero-copy">
+        <p class="kicker"><time datetime="2026-11-29">2026.11.29</time> / 重建周报</p>
+        <h1 id="title"><span>从公开基线</span><span>到室外实景</span></h1>
+        <p class="lede">Counter 完成公开基线和回访对照。S20 outdoor1 补足训练视角的深度覆盖，完成连续漫游、三维交互和室外沙盒闭环回放。</p>
+        <div class="actions"><a class="button primary" href="#film">观看 S20 正片</a><a class="button" href="./scene.html?scene=s20">打开三维场景</a></div>
+      </div>
+      <figure class="hero-image"><img src="./assets/video/s20-1964.jpg" alt="S20 高斯渲染画面中的停车列、道路和楼体" width="1024" height="1024" fetchpriority="high"><figcaption>S20 outdoor1 · 漫游末帧</figcaption></figure>
+    </section>
+
+    <div class="metric-strip" aria-label="固定开发视角与仿真结果">
+      <div><strong>22.39 <small>dB</small></strong><span>Counter · 30 个固定视角均值</span></div>
+      <div><strong>15.73 <small>dB</small></strong><span>S20 补覆盖 · 8 个固定开发视角均值</span></div>
+      <div><strong>7 / 10</strong><span>S20 沙盒 · 合格路线到达数</span></div>
+    </div>
+
+    <section class="report-section" id="film" aria-labelledby="film-title">
+      <h2 id="film-title">S20 连续漫游</h2>
+      <p class="section-intro">用 80 个冻结训练相机沿原采集时间轴插值，从完整 SH3 模型逐帧渲染。正片 65.5 秒，1024 × 1024，30 fps，共 1,965 帧。</p>
+      <div class="film-grid">
+        <video id="walkthrough" class="film" controls playsinline preload="metadata" poster="./assets/video/s20-0000.jpg" src="./assets/video/s20-walkthrough.mp4" aria-label="S20 outdoor1 连续漫游正片"></video>
+        <div class="film-notes">
+          <h3>沿途核对</h3>
+          <a class="cue" href="./assets/video/s20-walkthrough.mp4#t=8.7" data-time="8.7"><time>00:08.70</time><span>最长锚点间隔中，车辆与树冠仍发糊</span></a>
+          <a class="cue" href="./assets/video/s20-walkthrough.mp4#t=50.67" data-time="50.67"><time>00:50.67</time><span>相邻帧变化峰值，近处路面出现重影</span></a>
+          <a class="cue" href="./assets/video/s20-walkthrough.mp4#t=60.833" data-time="60.833"><time>01:00.83</time><span>低不透明度单帧峰值 0.720%，路面有裂状空缺</span></a>
+          <div class="links"><a href="./assets/video/s20-walkthrough.mp4" download>下载正片</a><a href="./assets/records/s20-walkthrough-quality.json">质量记录</a><a href="./downloads/walkthrough_cameras.npz" download>逐帧相机</a></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="report-section" aria-labelledby="scenes-title">
+      <h2 id="scenes-title">交互三维资产</h2>
+      <p class="section-intro">两个网页场景均采用量化 SH3 的 SPZ，保留源模型的全部高斯点。可切换同轮导出的彩色融合点云。完整 S20 交付包含原始浮点 SH3 PLY。 <a href="./downloads/">完整 S20 资产</a></p>
+      <div class="cards">
+        <article class="scene-card"><a class="card-image" href="./scene.html?scene=s20" aria-label="打开 S20 outdoor1 三维场景"><img src="./assets/video/s20-1964.jpg" alt="S20 outdoor1 补覆盖高斯渲染" width="1024" height="1024" loading="lazy"></a><div class="card-copy"><h3>S20 outdoor1</h3><p>自采片段 · 补覆盖、关闭回访 · 714,264 个高斯</p><div class="links"><a href="./scene.html?scene=s20">交互查看</a><a href="./assets/s20/gaussians.spz" download>下载 SPZ</a><a href="./assets/s20/cloud.ply" download>下载点云</a></div></div></article>
+        <article class="scene-card"><a class="card-image" href="./scene.html?scene=counter" aria-label="打开 Counter 三维场景"><img src="./assets/video/counter-poster.jpg" alt="Counter 台面与物件的固定相机渲染" width="512" height="341" loading="lazy"></a><div class="card-copy"><h3>Counter</h3><p>公开基线 · 关闭回访 · 420,198 个高斯</p><div class="links"><a href="./scene.html?scene=counter">交互查看</a><a href="./assets/counter/gaussians.spz" download>下载 SPZ</a><a href="./assets/counter/cloud.ply" download>下载点云</a></div></div></article>
+      </div>
+      <p class="links"><a href="./assets/models.json">场景坐标、数量及文件校验值</a><a href="./assets/video/counter-progress.mp4">播放 Counter 进度片</a></p>
+    </section>
+
+    <section class="report-section" id="comparison" aria-labelledby="comparison-title">
+      <h2 id="comparison-title">固定视角对照</h2>
+      <p class="section-intro">各侧均训练 2,000 步。Counter 使用 80 张训练图与 30 张固定评价图。S20 首轮使用 72 张训练图，其中 55 张有历史 PGSR 教师深度，补覆盖后改用 80 张且均有深度。S20 四侧使用同一组 8 个固定开发视角。</p>
+      <div class="table-wrap"><table><thead><tr><th scope="col">实验</th><th scope="col">回访关闭 PSNR / SSIM</th><th scope="col">回访开启 PSNR / SSIM</th><th scope="col">开启后 PSNR 变化</th></tr></thead><tbody>
+        <tr><th scope="row">Counter 首轮</th><td>22.3922 / 0.7590</td><td>21.7896 / 0.7537</td><td>−0.6025 dB</td></tr>
+        <tr><th scope="row">S20 首轮</th><td>10.2144 / 0.5149</td><td>10.2122 / 0.5167</td><td>−0.0022 dB</td></tr>
+        <tr><th scope="row">S20 补覆盖</th><td>15.7337 / 0.6307</td><td>15.2504 / 0.6302</td><td>−0.4833 dB</td></tr>
+      </tbody></table></div>
+      <p>S20 关闭回访时，补覆盖后 8/8 个开发视角的 PSNR 提升，均值增加 5.52 dB。第 1050 帧增加 10.14 dB，第 955 帧仍能看到边缘空洞。各侧各训练一次，提升反映训练帧、深度支持和融合点集同时变化的结果。</p>
+      <div class="links"><a href="./assets/records/s20-fixed-1050.jpg">S20 第 1050 帧</a><a href="./assets/records/s20-fixed-955.jpg">S20 第 955 帧</a><a href="./assets/records/counter-revisit-70.jpg">Counter 第 70 帧回访对照</a><a href="./assets/records/s20-coverage-comparison.csv">S20 逐帧数据</a><a href="./assets/records/counter-fixed-views.csv">Counter 逐帧数据</a></div>
+    </section>
+
+    <section class="report-section" aria-labelledby="sim-title">
+      <h2 id="sim-title">S20 室外沙盒</h2>
+      <p class="section-intro">复用 228,413 个融合观测点，按条件尺度与拟合地面构建活动区。DiffDrone 策略在 10 条合格路线中到达 7 条、越界 3 条。另有 3 条控制路线，13 条合计记录 717 个有效帧。</p>
+      <p>合格路线的直线全部畅通，绕障能力仍缺合格路线验证。尺度取 1 场景单位为 130 仿真米，真实公制尺度与重力方向待独立标定。</p>
+      <div class="actions"><a class="button primary" href="./replay.html">打开闭环回放</a><a class="button" href="./assets/records/s20-replay-summary.json">逐路线结局</a></div>
+    </section>
+
+    <section class="report-section" aria-labelledby="omega-title">
+      <h2 id="omega-title">VGGT-Omega 接入</h2>
+      <p>本期构建了 80 张训练图的预处理输入、8 个冻结开发相机与 5 个重叠窗口。官方 1B-512 权重访问返回 HTTP 401 <code>GatedRepo</code>，权重读取和原生窗口推理均未执行。本页的 S20 重建使用历史 PGSR 深度。 <a href="./assets/records/omega-access.json">权重访问记录</a> · <a href="./assets/records/omega-preflight.json">输入预检</a></p>
+    </section>
+  </main>
+  <footer class="site-footer shell"><span>Fly2Twin · 2026-11-29</span><a href="https://github.com/780308/fly2twin/blob/weekly/2026-11-29/reports/2026-11-29.md">阅读完整周报</a></footer>
+  <script src="./film.js" defer></script>
+</body>
+</html>
