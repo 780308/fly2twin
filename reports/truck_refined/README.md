@@ -1,5 +1,7 @@
 # Truck 精细化复现
 
+[图文手册 · 单文件 HTML](../../../fly2twin_work/truck/teaching/Truck-重建教程与对比.html) · [历史方法与 Truck 指标比较](historical_comparison.md) · [重建教程 Markdown](tutorial.md)
+
 **主成果 E 采用增量式 COLMAP 相机、公开原版 VGGT-1B 前馈深度、Fly2Twin 多视图融合与 gsplat。** 从 251 张照片注册相机，用 220 张训练图重建，另用 31 张冻结的开发图评价。最终重建含 1,117,101 个 SH3 高斯。按训练前登记的选型规则，直接交付 D 的 15,000 步终点作为 E。
 
 [播放 30 秒重建视频](../../../fly2twin_work/truck/runs/D-vggt-15000/video/walkthrough.mp4) · [打开交互展厅](http://127.0.0.1:8767/) · [点选静态碰撞表面](http://127.0.0.1:8767/surface.html?run=D-vggt-15000) · [下载可离线打开的场景 ZIP](../../../fly2twin_work/truck/packages/truck-vggt.zip)
