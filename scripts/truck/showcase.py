@@ -34,13 +34,13 @@ def curve(run,out):
     panels.save(out)
 
 
-def page(dest, runs):
+def page(dest, runs, package=None):
     dest.mkdir(exist_ok=True,parents=True);link_source(REPO/'viewer',dest/'viewer')
     for name,source in [('surface.html',REPO/'scripts/truck/web/surface.html'),('surface-inspector.js',REPO/'scripts/truck/web/surface-inspector.js'),('orbit.js',REPO/'weekly/2026-11-29/vendor/OrbitControls.js')]:
         link_source(source,dest/name)
     body=['<h1>Truck 三维重建</h1>','<p>从训练机位观察车身、轮胎和遮挡边界，再沿探索路径检查这些表面在侧移后是否稳定。</p>']
     scores=[];details=[]
-    for run in runs:
+    for index,run in enumerate(runs):
         i=read(run/'train/identity.json'); prepared=Path(i['prepared']); label=run.name
         assert label.replace('-','').isalnum()
         scene=read(run/'export/scene.json');data=read(run/'evaluation/ply/summary.json')
@@ -48,12 +48,25 @@ def page(dest, runs):
         curve(run,dest/label/'curve.png')
         manifest='scene-web.json' if (run/'export/scene-web.json').is_file() else 'scene.json'
         viewer=f'viewer/?manifest=/{label}/asset/{manifest}&amp;quality=high&amp;guided=1'
-        title=html.escape(prepared.name+' · '+i['source'])
+        arm_name={'A':'A 公开相机','B':'B 全局求解','D':'D 增量求解','C-stills':'C-stills 官方采样图'}.get(prepared.name,prepared.name)
+        method={'vggt-1b':'VGGT-1B','da3':'DA3'}.get(Path(i['fuse']).name,i['source'])
+        title=html.escape(arm_name+' · '+method)
+        video=[]
+        if index==0:
+            primary=[f'<a href="{viewer}">打开三维场景</a>']
+            if (run/'surface/asset.json').is_file():
+                primary.append(f'<a href="surface.html?run={label}">点击查询碰撞表面</a>')
+            if package:
+                link_source(package,dest/package.name)
+                primary.append(f'<a href="{html.escape(package.name)}" download>下载离线资产包</a>')
+            body.append('<nav>'+' '.join(primary)+'</nav>')
         if (run/'video/report.json').is_file():
             link_source(run/'video',dest/label/'video')
             vr=read(run/'video/report.json')
-            body += [f'<h2>{title} · 重建漫游</h2><video controls playsinline preload="metadata" src="{label}/video/walkthrough.mp4"></video>',
+            video = [f'<video controls playsinline preload="metadata" src="{label}/video/walkthrough.mp4"></video>',
                      f'<p>{vr["seconds"]:g} 秒，{vr["fps"]} 帧/秒。前 {vr["exploration_begins_s"]:g} 秒沿采集机位插值，随后切换到侧移探索。<a href="{label}/video/diagnostic.jpg">查看 RGB、透明度与光轴深度</a></p>']
+            if index==0:
+                body += [f'<h2>{title} · 重建漫游</h2>',*video]
         scores.append(f'<tr><td>{title}</td><td>{len(i["train_ids"])}</td><td>{data["views"]}</td><td>{data["metrics"]["psnr"]["mean"]:.2f}</td><td>{data["metrics"]["ssim"]["mean"]:.4f}</td><td>{scene["gaussian_count"]:,}</td></tr>')
         parts=[f'<section><h2>{title} · 资产与固定视角</h2><nav><a href="{viewer}">进入交互场景</a><a href="{viewer}&amp;allowSoftware=1">软件渲染入口</a><a href="{label}/asset/gaussians.ply" download>下载完整 SH3 高斯</a><a href="{label}/asset/cloud.ply" download>下载融合点云</a><a href="{label}/asset/cameras.npz" download>下载相机</a><a href="{label}/asset/scene.json">坐标与尺度</a></nav>',
                '<p>用鼠标拖动转向，WASD 移动，V 切换点云，G 切换采集路径引导。相机和三维资产使用同一套任意场景单位。</p>',
@@ -62,6 +75,8 @@ def page(dest, runs):
             row=data[name];fid=row['frame_id']
             parts.append(f'<figure><img loading="lazy" src="{label}/eval/{fid}-pair.jpg" alt="帧 {fid} 的固定视角对照"><figcaption>帧 {fid} · PSNR {row["psnr"]:.2f} dB（{desc}）</figcaption></figure>')
         parts.append(f'<a href="{label}/eval/views.csv">下载逐帧评价</a></details>')
+        if video and index:
+            parts+=['<details><summary>播放本组漫游</summary>',*video,'</details>']
         if (run/'surface/asset.json').is_file():
             link_source(run/'surface',dest/label/'surface')
             parts.append(f'<p><a href="surface.html?run={label}">查看静态碰撞表面并点击查询命中点</a> · <a href="{label}/surface/collision.obj" download>下载碰撞网格</a> · <a href="{label}/surface/raycast.jpg">查看开发机位的射线覆盖</a></p>')
@@ -72,4 +87,5 @@ def page(dest, runs):
 
 if __name__=='__main__':
     p=argparse.ArgumentParser(description=__doc__);p.add_argument('dest',type=Path);p.add_argument('runs',type=Path,nargs='+')
-    a=p.parse_args();page(a.dest.resolve(),[x.resolve() for x in a.runs])
+    p.add_argument('--package',type=Path)
+    a=p.parse_args();page(a.dest.resolve(),[x.resolve() for x in a.runs],a.package.resolve(strict=True) if a.package else None)
