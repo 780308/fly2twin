@@ -34,6 +34,10 @@ def table(path, rows):
 
 
 def inputs(prepared, fuse, width, cap, pilot=False):
+    verified = read(fuse/'report.json')
+    for key,wanted in verified['input_identity'].items():
+        if digest(prepared/key)!=wanted:
+            raise ValueError(f'Fusion camera/image manifest has changed: {key}')
     manifest = read(prepared / 'manifest.json')
     split = read(prepared / 'selection.json')
     frames = manifest['frames']
@@ -155,6 +159,7 @@ def evaluate(run, data, image, model, label, degree, reference=None, perceptual=
         if not cv2.imwrite(str(dest/f'{fid}.png'),png[...,::-1]):
             raise IOError(dest)
         heat=cv2.applyColorMap(np.minimum(np.abs(target.astype('f4')-png).mean(-1)*4,255).astype('u1'),cv2.COLORMAP_INFERNO)
+        heat[~valid]=0
         cv2.imwrite(str(dest/f'{fid}-pair.jpg'),np.hstack((target[...,::-1],png[...,::-1],heat)))
         rows.append(row)
     table(dest/'views.csv',rows)
@@ -190,6 +195,10 @@ def main():
     out.mkdir(parents=True,exist_ok=True)
     if args.operation!='train':
         identity=read(out/'identity.json')
+        for file,key in [(fuse/'initial.npz','initial_sha256'),(prep/'selection.json','selection_sha256'),
+                         (prep/'cameras.npz','cameras_sha256'),(prep/'manifest.json','manifest_sha256')]:
+            if digest(file)!=identity[key]:
+                raise ValueError(f'Training inputs have changed since optimization: {file}')
         args.width,args.seed_cap,args.pilot,args.source=(identity[k] for k in ('width','seed_cap','pilot','source'))
     data,image,points,colors,seeds=inputs(prep,fuse,args.width,args.seed_cap,args.pilot)
     data['depth_source']=args.source+' optical-z in arbitrary working units'
