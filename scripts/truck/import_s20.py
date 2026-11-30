@@ -10,7 +10,7 @@ from recon.io.common import dump,digest
 
 p=argparse.ArgumentParser(description=__doc__);p.add_argument('historical_input',type=Path);p.add_argument('frozen_native',type=Path);p.add_argument('destination',type=Path)
 a=p.parse_args();out=a.destination.resolve();out.mkdir(parents=True,exist_ok=True)
-v=json.loads(a.historical_input.read_text()); contract=json.loads((a.frozen_native/'train.json').read_text())
+v=sorted(json.loads(a.historical_input.read_text()),key=lambda r:r['id']); contract=json.loads((a.frozen_native/'train.json').read_text())
 evaluation=json.loads((a.frozen_native/'evaluation.json').read_text())
 ids=np.array([x['id'] for x in v])
 if len(np.unique(ids))!=len(v) or (np.diff(ids)<=0).any():raise ValueError('Repeated or unsorted historical views')
