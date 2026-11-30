@@ -52,7 +52,12 @@ def trajectory(prep, gt, pairs):
     lines=[line.split() for line in (gt/'Truck_COLMAP_SfM.log').read_text().splitlines() if line.strip()]
     assert len(lines)%5==0
     refs=np.array([np.array(lines[i+1:i+5],float) for i in range(0,len(lines),5)])
-    with pairs.open() as inp: assignment=[(int(r['frame_id']),int(r['reference_index'])) for r in csv.DictReader(inp)]
+    if pairs.suffix=='.json':
+        verified=json.loads(pairs.read_text())['evidence_rows']
+        records=[r for r in verified if r['visually_verified'] and r['reference_pose_valid']]
+    else:
+        with pairs.open() as inp: records=list(csv.DictReader(inp))
+    assignment=[(int(r['frame_id']),int(r['reference_index'])) for r in records if int(r['frame_id']) in poses]
     ids=np.array([a for a,b in assignment]); target_ids=np.array([b for a,b in assignment])
     assert len(np.unique(ids))==len(ids) and len(np.unique(target_ids))==len(ids)
     reference=refs[target_ids]
