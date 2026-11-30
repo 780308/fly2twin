@@ -95,6 +95,14 @@ def inputs(prepared, fuse, width, cap, pilot=False):
               K=torch.tensor(intrinsics,dtype=torch.float32,device='cuda'),K_native=K,
               frame_ids=ids,timestamp_ns=np.array([r['timestamp_ns'] for r in frames],np.int64),
               manifest=manifest,arbitrary_scale=True,external_prior=prior,image_cache_frames=96)
+    if any('mask' in r for r in frames):
+        masks={int(r['frame_id']):(prepared/r['mask']).resolve() for r in frames}
+        @lru_cache(maxsize=8)
+        def domain(index,w,h):
+            im=cv2.imread(str(masks[int(ids[index])]),cv2.IMREAD_GRAYSCALE)
+            if im is None: raise FileNotFoundError(masks[int(ids[index])])
+            return cv2.resize(im,(w,h),interpolation=cv2.INTER_NEAREST)>0
+        data['image_mask']=domain
     return data,image,points,colors,indices
 
 
@@ -125,14 +133,16 @@ def evaluate(run, data, image, model, label, degree, reference=None, perceptual=
     valid=np.ones((h,w),bool)
     for i in data['test_indices']:
         fid=int(data['frame_ids'][i])
+        if 'image_mask' in data:
+            valid=data['image_mask'](i,w,h)
         c,K=data['c2w'][i:i+1],data['K'][i:i+1]
         pred,alpha,_=render(model,c,K,w,h,degree=degree)
         rgb=pred[0].clamp(0,1).cpu().numpy()
         target=image(fid,w,h)
         psnr,ssim,n=score(rgb,target.astype('f4')/255,valid)
         png=np.rint(rgb*255).astype('u1')
-        row=dict(frame_id=fid,psnr=psnr,ssim=ssim,valid_pixels=w*h,ssim_centers=n,
-                 alpha_above_half=float((alpha>.5).float().mean()))
+        row=dict(frame_id=fid,psnr=psnr,ssim=ssim,valid_pixels=int(valid.sum()),ssim_centers=n,
+                 alpha_above_half=float((alpha[0,:,:,0].cpu().numpy()[valid]>.5).mean()))
         if perceptual is not None:
             gt=torch.from_numpy(target.copy()).to(pred.device).float().permute(2,0,1)[None]/255
             row['lpips_alex']=float(perceptual(pred.clamp(0,1).permute(0,3,1,2),gt))
