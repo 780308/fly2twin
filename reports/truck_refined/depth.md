@@ -61,17 +61,17 @@ A 的回访分支保留同一预测和相机，额外启用冻结的点到平面
 
 ```bash
 # 从 fly2twin_truck 仓库根目录运行
-export TRUCK_WORK="$PWD/../fly2twin_work"
-export TRUCK_DEPTH_ENV="$TRUCK_WORK/environment/truck/depth"
+export FLY2TWIN_WORK="$PWD/../fly2twin_work"
+export TRUCK_DEPTH_ENV="$FLY2TWIN_WORK/environment/truck/depth"
 export PYTHONPATH="$PWD:$TRUCK_DEPTH_ENV/python"
 export PYTHONDONTWRITEBYTECODE=1 OMP_NUM_THREADS=4 OPENBLAS_NUM_THREADS=2
 "$TRUCK_DEPTH_ENV/python/bin/huggingface-cli" whoami
 "$TRUCK_DEPTH_ENV/python/bin/huggingface-cli" download facebook/VGGT-Omega vggt_omega_1b_512.pt \
-  --revision 1041e80fc0e911235d3426b0a3d9a81075111a53 --local-dir "$TRUCK_WORK/models"
-flock "$TRUCK_WORK/environment/continuation/gpu.lock" \
-  "$TRUCK_WORK/environment/native/bin/python" scripts/truck/depth_omega.py \
-  --input "$TRUCK_WORK/data/prepared/A" --output "$TRUCK_WORK/truck/A/depth/omega-four" \
-  --weights "$TRUCK_WORK/models/vggt_omega_1b_512.pt" --pilot-four
+  --revision 1041e80fc0e911235d3426b0a3d9a81075111a53 --local-dir "$FLY2TWIN_WORK/models"
+flock "$FLY2TWIN_WORK/environment/continuation/gpu.lock" \
+  "$FLY2TWIN_WORK/environment/native/bin/python" scripts/truck/depth_omega.py \
+  --input "$FLY2TWIN_WORK/data/prepared/A" --output "$FLY2TWIN_WORK/truck/A/depth/omega-four" \
+  --weights "$FLY2TWIN_WORK/models/vggt_omega_1b_512.pt" --pilot-four
 ```
 
 四帧验证通过后，另建 `truck/A/depth/omega` 去掉 `--pilot-four`，首次可设置 `--stop-after 1` 测完整 40 帧窗口。根据实测显存选定整批窗口参数后，再运行正式窗口和 `depth_fuse.py`。
@@ -81,16 +81,19 @@ flock "$TRUCK_WORK/environment/continuation/gpu.lock" \
 将 A 的真实 RGB 送入未加载权重的原版模型实例，完成 4 帧和 16 帧两次 CUDA 资源探针。518×294 网格上的形状与接口预期一致，峰值分配为 3,212 和 3,527 MiB，保留为 3,820 和 4,266 MiB。该探针只用于确认显存和执行路径，未保留深度或融合产物。证据在 `environment/truck/depth/vggt-resource-probe.json`。
 
 ```bash
-python3 scripts/truck/depth_download.py "$TRUCK_WORK/models/vggt-1b-860abec" \
+source scripts/truck/env.sh
+export TRUCK_DEPTH_ENV="$FLY2TWIN_WORK/environment/truck/depth"
+export PYTHONPATH="$PWD:$TRUCK_DEPTH_ENV/python"
+python3 scripts/truck/depth_download.py "$FLY2TWIN_WORK/models/vggt-1b-860abec" \
   --workers 16 --chunk-mib 4 --endpoint modelscope
-flock "$TRUCK_WORK/environment/continuation/gpu.lock" \
-  "$TRUCK_WORK/environment/native/bin/python" scripts/truck/depth_vggt.py \
-  --input "$TRUCK_WORK/data/prepared/A" --output "$TRUCK_WORK/truck/A/depth/vggt-four" \
+flock "$FLY2TWIN_WORK/environment/continuation/gpu.lock" \
+  "$FLY2TWIN_WORK/environment/native/bin/python" scripts/truck/depth_vggt.py \
+  --input "$FLY2TWIN_WORK/data/prepared/A" --output "$FLY2TWIN_WORK/truck/A/depth/vggt-four" \
   --source "$TRUCK_DEPTH_ENV/vggt-original-a288dd0" \
-  --weights "$TRUCK_WORK/models/vggt-1b-860abec/model.safetensors" --pilot-four
+  --weights "$FLY2TWIN_WORK/models/vggt-1b-860abec/model.safetensors" --pilot-four
 ```
 
-全量调用使用 `--first 16 --new 12 --overlap 4` 和 `--output "$TRUCK_WORK/truck/$TRUCK_GROUP/depth/vggt-1b"`。B、D 用对应输入和输出目录加 `--reuse "$TRUCK_WORK/truck/A/depth/vggt-1b"` 复用 A 的原始预测。C-stills 和 F 仍需各自前向。随后以 `depth_fuse.py` 对该组 `prepared` 输入和 `depth/vggt-1b` 目录融合，正式结果写入 `fuse/vggt-1b`。
+全量调用使用 `--first 16 --new 12 --overlap 4` 和 `--output "$FLY2TWIN_WORK/truck/$TRUCK_GROUP/depth/vggt-1b"`。B、D 用对应输入和输出目录加 `--reuse "$FLY2TWIN_WORK/truck/A/depth/vggt-1b"` 复用 A 的原始预测。C-stills 和 F 仍需各自前向。随后以 `depth_fuse.py` 对该组 `prepared` 输入和 `depth/vggt-1b` 目录融合，正式结果写入 `fuse/vggt-1b`。
 
 **已执行的 DA3。** 权重来自本机公开缓存，revision `b2359bdf726fb44ef62acca04d629dcf158053e7`，SHA-256 `8ebe871a022ed58d2fc8fdfb2ebdb31d57b60fe39611c849095851a7b7c6020c`，本地 DA3 源码 `2c21ea849ceec7b469a3e62ea0c0e270afc3281a`。先导使用 PyTorch `2.7.1+cu128`，主干 BF16，深度和相机解码器 FP32，按 2 帧分块解码。1.1 checkpoint 缺少三个不参与输出的 ray 分支仿射归一化层，适配器显式跳过，随后按 1,377 个键与形状严格装载。相机输出来自独立 `cam_dec`。DA3 的近似米制输出仍依训练相机尺度求解转为本轮工作单位。
 
@@ -98,16 +101,16 @@ flock "$TRUCK_WORK/environment/continuation/gpu.lock" \
 TRUCK_DA3_ROOT="$PWD/../s20_work/vidmap_s20_pilot"
 TRUCK_DA3_SNAPSHOT="$TRUCK_DA3_ROOT/cache/huggingface/hub/models--depth-anything--DA3NESTED-GIANT-LARGE-1.1/snapshots/b2359bdf726fb44ef62acca04d629dcf158053e7"
 TRUCK_GROUP=A
-PYTHONPATH="$PWD" flock "$TRUCK_WORK/environment/continuation/gpu.lock" \
+PYTHONPATH="$PWD" flock "$FLY2TWIN_WORK/environment/continuation/gpu.lock" \
   "$TRUCK_DA3_ROOT/environment/vidmap-py310/bin/python" scripts/truck/depth_da3.py \
-  --input "$TRUCK_WORK/data/prepared/$TRUCK_GROUP" \
-  --output "$TRUCK_WORK/truck/$TRUCK_GROUP/depth/da3" --snapshot "$TRUCK_DA3_SNAPSHOT" --full
-"$TRUCK_WORK/environment/native/bin/python" scripts/truck/depth_fuse.py \
-  --input "$TRUCK_WORK/data/prepared/$TRUCK_GROUP" \
-  --depth "$TRUCK_WORK/truck/$TRUCK_GROUP/depth/da3" \
-  --output "$TRUCK_WORK/truck/$TRUCK_GROUP/fuse/da3-new"
+  --input "$FLY2TWIN_WORK/data/prepared/$TRUCK_GROUP" \
+  --output "$FLY2TWIN_WORK/truck/$TRUCK_GROUP/depth/da3" --snapshot "$TRUCK_DA3_SNAPSHOT" --full
+"$FLY2TWIN_WORK/environment/native/bin/python" scripts/truck/depth_fuse.py \
+  --input "$FLY2TWIN_WORK/data/prepared/$TRUCK_GROUP" \
+  --depth "$FLY2TWIN_WORK/truck/$TRUCK_GROUP/depth/da3" \
+  --output "$FLY2TWIN_WORK/truck/$TRUCK_GROUP/fuse/da3-new"
 ```
 
-16 帧先导将输入设为 `data/prepared/B-pilot` 并使用独立输出路径，4 帧先导省略 `--full`。D 历史命令在上述 DA3 调用中去掉 GPU 锁、将 `TRUCK_GROUP` 改为 `D` 并加 `--reuse "$TRUCK_WORK/truck/B/depth/da3"`。核心 CPU 测试 17 项通过，另用独立读回核验图片与预测指纹、缓存形状、清空的开发槽和 PLY 顶点数。
+16 帧先导将输入设为 `data/prepared/B-pilot` 并使用独立输出路径，4 帧先导省略 `--full`。D 历史命令在上述 DA3 调用中去掉 GPU 锁、将 `TRUCK_GROUP` 改为 `D` 并加 `--reuse "$FLY2TWIN_WORK/truck/B/depth/da3"`。核心 CPU 测试 17 项通过，另用独立读回核验图片与预测指纹、缓存形状、清空的开发槽和 PLY 顶点数。
 
 F 的输入为 S20 的 80 张训练图和 8 张开发图，工作尺度沿用该场景的数值 ×16。适配器按最近邻缩放 80 个训练 RGB 的有效域，排除无效域参与窗口深度比、先验像素和点云采样。实际 518×518 网格有效域占 89.15%，排除了 2,329,120 个无效域深度像素。读回检查确认所有无效域在 `depth_m.npy` 和 `good.npy` 上均已清空。正式结果通过了七个窗口的权重、像素和相机检查，最大 CUDA 保留 5,210 MiB，深度缓存及初始化点云均在 `truck/F/fuse/vggt-1b/`。

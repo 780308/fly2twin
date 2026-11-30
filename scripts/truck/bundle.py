@@ -2,8 +2,11 @@
 import argparse
 import json
 import os
+import subprocess
+import sys
 from pathlib import Path
 from tempfile import TemporaryDirectory
+from urllib.request import Request,urlopen
 from zipfile import ZIP_DEFLATED,ZipFile
 
 from recon.io.common import digest,dump
@@ -41,6 +44,43 @@ def package(run,target):
         run=run.name,zip_crc='all members verified',original_gaussians_sha256=digest(run/'export/gaussians.ply')))
 
 
+def reopen(run,target):
+    """Start the extracted site's own server and follow the published asset paths."""
+    with TemporaryDirectory(dir=target.parent) as td:
+        root=Path(td)
+        with ZipFile(target) as z:z.extractall(root)
+        proc=subprocess.Popen([sys.executable,'serve.py','--port','0'],cwd=root,stdout=subprocess.PIPE,
+                              stderr=subprocess.DEVNULL,text=True)
+        try:
+            base=proc.stdout.readline().strip().removesuffix('index.html')
+            if not base.startswith('http://127.0.0.1:'):
+                raise RuntimeError('Offline package server did not start')
+            def fetch(path):
+                with urlopen(base+path,timeout=20) as response:return response.read()
+            prefix=run.name+'/'
+            scene=json.loads(fetch(prefix+'asset/scene-web.json'))
+            for name in ['index.html','surface.html','surface-inspector.js','viewer/vendor/three/build/three.core.js',
+                         prefix+'asset/'+scene['web_assets']['high']]:
+                if not fetch(name):raise ValueError('Empty offline resource: '+name)
+            with urlopen(Request(base+prefix+'video/walkthrough.mp4',headers={'Range':'bytes=8192-8391'})) as video:
+                if video.status!=206 or len(video.read())!=200:raise ValueError('Offline video seeking failed')
+            full=digest(root/prefix/'asset/gaussians.ply')
+            expected=json.loads((run/'evaluation/ply/reload.json').read_text())['source_sha256']
+            if full!=expected:raise ValueError('Offline PLY differs from the independently rendered model')
+            mesh=digest(root/prefix/'surface/collision.obj')
+            if mesh!=json.loads(fetch(prefix+'surface/asset.json'))['sha256']:raise ValueError('Offline OBJ mismatch')
+            scan=root/prefix/'laser/summary.json'
+            if scan.is_file() and json.loads(fetch(prefix+'laser/summary.json'))['mesh_sha256']!=mesh:
+                raise ValueError('Offline laser transform does not match the collision mesh')
+            dump(target.with_name(target.stem+'-reopen.json'),dict(zip_sha256=digest(target),range_seek=True,
+                 gaussians=scene['gaussian_count'],full_sha256=full,collision_sha256=mesh,scan_transform=scan.is_file()))
+        finally:
+            proc.terminate()
+            proc.wait(timeout=10)
+
+
 if __name__=='__main__':
     p=argparse.ArgumentParser(description=__doc__);p.add_argument('run',type=Path);p.add_argument('target',type=Path)
+    p.add_argument('--reopen',action='store_true')
     a=p.parse_args();package(a.run.resolve(),a.target.resolve())
+    if a.reopen:reopen(a.run.resolve(),a.target.resolve())

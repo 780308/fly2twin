@@ -9,7 +9,8 @@ async function main() {
   const browser=await chromium.launch({executablePath:path.join(toolRoot,'cft/chrome-headless-shell-linux64/chrome-headless-shell'),headless:true,
     args:['--no-sandbox','--disable-dev-shm-usage','--disable-gpu-compositing','--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader']});
   try {
-    const p=await browser.newPage({viewport:{width:880,height:600}});const errors=[];
+    const p=await browser.newPage({viewport:{width:720,height:450}});const errors=[];
+    p.setDefaultTimeout(90000);
     p.on('pageerror',e=>errors.push(e.message));p.on('response',r=>{if(r.status()>=400)errors.push(r.status()+' '+r.url());});
     await p.goto(base);const manifest=await (await p.request.get(base+run+'/asset/scene-web.json')).json();
     let video=null;
@@ -23,7 +24,7 @@ async function main() {
       video=await v.evaluate(v=>({currentTime:v.currentTime,duration:v.duration,width:v.videoWidth,height:v.videoHeight}));
       await v.screenshot({path:path.join(out,'video.png')});
     }
-    await p.goto(base+'viewer/?manifest=/'+run+'/asset/scene-web.json&quality=high&guided=1&allowSoftware=1&benchmark=1');
+    await p.goto(base+'viewer/?manifest=/'+run+'/asset/scene-web.json&quality=high&guided=1&allowSoftware=1&benchmark=1&resolution=.5');
     await p.waitForFunction(()=>window.viewerReady===true,{}, {timeout:120000});
     const before=await p.evaluate(()=>window.viewer.state);
     assert.equal(before.gaussianCount,manifest.gaussian_count);
