@@ -53,7 +53,7 @@ def page(dest, runs):
             body += [f'<h2>{title} · 重建漫游</h2><video controls playsinline preload="metadata" src="{label}/video/walkthrough.mp4"></video>',
                      f'<p>{vr["seconds"]:g} 秒，{vr["fps"]} 帧/秒。前 {vr["exploration_begins_s"]:g} 秒沿采集机位插值，随后切换到侧移探索。<a href="{label}/video/diagnostic.jpg">查看 RGB、透明度与光轴深度</a></p>']
         scores.append(f'<tr><td>{title}</td><td>{len(i["train_ids"])}</td><td>{data["views"]}</td><td>{data["metrics"]["psnr"]["mean"]:.2f}</td><td>{data["metrics"]["ssim"]["mean"]:.4f}</td><td>{scene["gaussian_count"]:,}</td></tr>')
-        parts=[f'<section><h2>{title} · 资产与固定视角</h2><nav><a href="{viewer}">进入交互场景</a><a href="{label}/asset/gaussians.ply" download>下载完整 SH3 高斯</a><a href="{label}/asset/cloud.ply" download>下载融合点云</a><a href="{label}/asset/cameras.npz" download>下载相机</a><a href="{label}/asset/scene.json">坐标与尺度</a></nav>',
+        parts=[f'<section><h2>{title} · 资产与固定视角</h2><nav><a href="{viewer}">进入交互场景</a><a href="{viewer}&amp;allowSoftware=1">软件渲染入口</a><a href="{label}/asset/gaussians.ply" download>下载完整 SH3 高斯</a><a href="{label}/asset/cloud.ply" download>下载融合点云</a><a href="{label}/asset/cameras.npz" download>下载相机</a><a href="{label}/asset/scene.json">坐标与尺度</a></nav>',
                '<p>用鼠标拖动转向，WASD 移动，V 切换点云，G 切换采集路径引导。相机和三维资产使用同一套任意场景单位。</p>',
                f'<details><summary>查看训练曲线与开发图</summary><img loading="lazy" src="{label}/curve.png" alt="训练损失和高斯数随更新步变化"><p>每行从左到右为照片、完整 PLY 的固定相机渲染、四倍像素误差热图。</p>']
         for name,desc in [('worst','最低'),('middle','中间'),('best','最高')]:
