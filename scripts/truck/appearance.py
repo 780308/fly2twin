@@ -107,7 +107,8 @@ def inputs(prepared, fuse, width, cap, pilot=False):
             mask &= domain(index,w,h)
         return depth,mask
 
-    data=dict(group='Truck',camera_group=prepared.name,width=width,height=height,center=center.tolist(),
+    group = 'S20' if prepared.name == 'F' else 'Truck'
+    data=dict(group=group,camera_group=prepared.name,width=width,height=height,center=center.tolist(),
               meters_per_unit=radius,scene_scale=scale,train_indices=train_ix,test_indices=dev_ix,
               points=((points[indices]-center)/radius).astype(np.float32),colors=colors[indices].astype(np.float32),
               c2w=torch.tensor(normalized,dtype=torch.float32,device='cuda'),c2w_m=poses,
@@ -233,7 +234,7 @@ def main():
         perceptual=LearnedPerceptualImagePatchSimilarity(net_type='alex',normalize=True).cuda().eval()
     if args.operation=='export':
         (run/'export').mkdir(exist_ok=True)
-        export_scene(run,run/'export',data,name=f'Truck · {prep.name}',subtitle=data['depth_source'])
+        export_scene(run,run/'export',data,name=f'{data["group"]} · {prep.name}',subtitle=data['depth_source'])
         display_metadata(run/'export')
         for ck in [*sorted(out.glob('step-*.pt')),out/'final.pt']:
             saved=torch.load(ck,map_location='cpu',weights_only=False)
