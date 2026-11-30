@@ -1,0 +1,12 @@
+# Prepared Truck images and externally supplied work-frame cameras for this stage.
+protocol: drone
+manifest: ../../../fly2twin_work/data/prepared/C/manifest.json
+cameras: ../../../fly2twin_work/data/prepared/C/cameras.npz
+selection: ../../../fly2twin_work/data/prepared/C/selection.json
+output: ../../../fly2twin_work/truck/C/intake
+pose:
+  provider: external
+  units: arbitrary
+  refine: none
+keyframes:
+  enabled: false
