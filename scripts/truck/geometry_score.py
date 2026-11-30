@@ -147,6 +147,8 @@ def evaluate(args):
     if args.fixed_alignment is not None:
         fixed=json.loads(args.fixed_alignment.read_text())
         if fixed['fuse_sha256']!=sha(args.fuse/'initial.npz'): raise ValueError('Surface alignment must refer to its own fused cloud')
+        if fixed['gt_sha256']!=sha(args.gt/'Truck.ply') or fixed['crop_sha256']!=sha(args.gt/'Truck.json'):
+            raise ValueError('The frozen alignment refers to a different laser scan or crop')
         M=np.array(fixed['work_to_gt_final']);settings=[]
     for size,gate in settings:
         aligned=copy.deepcopy(cloud).transform(M)
