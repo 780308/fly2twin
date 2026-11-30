@@ -39,14 +39,14 @@ def page(dest, runs):
     body=['<h1>Truck 三维重建</h1>','<p>从训练机位观察车身、轮胎和遮挡边界，再沿探索路径检查这些表面在侧移后是否稳定。</p>']
     scores=[];details=[]
     for run in runs:
-        i=read(run/'train/identity.json'); prepared=Path(i['prepared']); label=prepared.name
+        i=read(run/'train/identity.json'); prepared=Path(i['prepared']); label=run.name
         assert label.replace('-','').isalnum()
         scene=read(run/'export/scene.json');data=read(run/'evaluation/ply/summary.json')
         link_source(run/'export',dest/label/'asset');link_source(run/'evaluation/ply',dest/label/'eval')
         curve(run,dest/label/'curve.png')
         manifest='scene-web.json' if (run/'export/scene-web.json').is_file() else 'scene.json'
         viewer=f'viewer/?manifest=/{label}/asset/{manifest}&amp;quality=high&amp;guided=1'
-        title=html.escape(label)
+        title=html.escape(prepared.name+' · '+i['source'])
         if (run/'video/report.json').is_file():
             link_source(run/'video',dest/label/'video')
             vr=read(run/'video/report.json')

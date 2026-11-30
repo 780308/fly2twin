@@ -18,6 +18,7 @@ from recon.gaussian.render import render
 from recon.geometry.transforms import normalization, resize_K
 from recon.io.common import digest, dump
 from recon.io.export import export_scene
+from scripts.truck.display_metadata import update as display_metadata
 from scripts.reproduction.fit_scene import score, load_export
 
 
@@ -205,6 +206,7 @@ def main():
     if args.operation=='export':
         (run/'export').mkdir(exist_ok=True)
         export_scene(run,run/'export',data,name=f'Truck · {prep.name}',subtitle=data['depth_source'])
+        display_metadata(run/'export')
         for ck in [*sorted(out.glob('step-*.pt')),out/'final.pt']:
             saved=torch.load(ck,map_location='cpu',weights_only=False)
             model={k:v.cuda() for k,v in saved['splats'].items()}
