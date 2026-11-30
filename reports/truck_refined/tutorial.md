@@ -1,6 +1,6 @@
 # 跟着 Truck 走一遍重建流程
 
-下面从一次完整的 A·DA3 运行学习各阶段。进入工作树后，先打开本地演示。以下路径中的 `$FLY2TWIN_WORK` 指大文件目录，`$TRUCK_WORK` 指它的 `truck` 子目录。
+本页以 A 的公开相机为共同起点。前九步用 DA3 对照学习整条流程，末节用同批照片、原版 VGGT-1B 的实测图和检查点复查结果。以下路径中的 `$FLY2TWIN_WORK` 指大文件目录，`$TRUCK_WORK` 指它的 `truck` 子目录。
 
 ```bash
 cd /home/dongxianghong/projects/fly2twin_truck
@@ -52,3 +52,19 @@ python -m scripts.truck.run_arm A da3 A-da3-15000 --lpips --video --surface
 ## 9．重开模型，并实际点击碰撞面
 
 高斯 PLY 含每通道完整 SH3，另附浏览器量化 SH3 和彩色点云。独立进程重开 A 的完整 PLY，31 个开发视角中最大的平均 8 位通道差为 0.000189。浏览器可独立加载高斯、切换点云、拖动和跳转视频。表面入口以训练深度的多视图支持像素做 TSDF 积分，体素 0.025、截断 0.10 工作单位。先保留原网格，再去除少于 12 面的小连通分量并简化至最多 120,000 面。保存无颜色的碰撞 OBJ 和带色的 PLY。点击车身得到实际射线交点，点击天空可以观察空射线。结果适用于已重建区域的射线和静态几何查询。真实重力、车辆尺寸与机器人通行能力仍需单独测量。[完整模型](../../../fly2twin_work/truck/runs/A-da3-15000/export/gaussians.ply) · [独立重开对照](../../../fly2twin_work/truck/runs/A-da3-15000/evaluation/ply/reload.json) · [碰撞 OBJ](../../../fly2twin_work/truck/runs/A-da3-15000/surface/collision.obj) · [分区射线结果](../../../fly2twin_work/truck/runs/A-da3-15000/surface/asset.json) · [浏览器点击记录](../../../fly2twin_work/truck/runs/A-da3-15000/browser/report.json)
+
+## 在同一批照片上换成原版 VGGT-1B
+
+打开第 112 个开发机位的三联图。原图左上角的屋檐、树叶和右边大楼的边缘清晰，重建图在这些位置出现大块模糊和漂浮纹理。车斗、后灯和路面轮廓保留得更好。该帧只有 12.94 dB，是 A 的 31 张开发图中最低的一张。第 168 帧为中位，第 192 帧最高。[第 112 帧](../../../fly2twin_work/truck/runs/A-vggt-15000/evaluation/ply/112-pair.jpg) · [三个固定视角](../../../fly2twin_work/truck/teaching/A-vggt/fixed-views.jpg)
+
+1. 按深度文档取得模型的固定版本。4 图和 16 图探针输出 518×294 的光轴深度，两次融合分别保留 21,932 和 56,868 点。打开 18 窗尺度图，第一窗的解为 4.241 个工作单位／预测单位。逐窗乘上各自比例再把像素反投影。[前向与融合命令](depth.md) · [窗口尺度与轨迹残差](../../../fly2twin_work/truck/teaching/A-vggt/window-scales.png) · [深度与过滤图](../../../fly2twin_work/truck/A/fuse/vggt-1b/depth-fusion.png)
+2. 从 232,304 个体素点按 seed 42 采样 40,000 个作初始化。2k、4k、15k 步分别达到平均 17.29、17.76、18.43 dB。最差帧的背景在最后仍有误差。点开并排图，先看纹理何时出现，再对照损失曲线与高斯数。[同一帧的三个检查点](../../../fly2twin_work/truck/teaching/A-vggt/training-progress.jpg) · [训练曲线](../../../fly2twin_work/truck/teaching/A-vggt/training-curve.png)
+3. 播放 30 秒漫游。6.08 秒看车头后的背景，23.33 秒附近的相邻帧颜色变化最大。24 秒切到侧移轨迹，25.42 秒车斗上方树叶出现模糊，低于 0.1 的透明度像素占当帧 0.34%。诊断图从左到右是 RGB、透明度和光轴深度。[漫游视频](../../../fly2twin_work/truck/runs/A-vggt-15000/video/walkthrough.mp4) · [诊断图](../../../fly2twin_work/truck/runs/A-vggt-15000/video/diagnostic.jpg) · [逐帧数据](../../../fly2twin_work/truck/runs/A-vggt-15000/video/per-frame.csv)
+4. 打开完整 PLY 并检查 31 个固定视角。高斯数为 742,216。保存与重载之间，最差视角的平均 8 位通道差为 0.000312。转到碰撞表面，打开线框、点击车体，再点击缺测区。射线击中三角面时返回交点。中央矩形 74,555 条射线中有 68,233 条命中，上方四分之一命中 19.20%。[重载结果](../../../fly2twin_work/truck/runs/A-vggt-15000/evaluation/ply/reload.json) · [点选碰撞面](http://127.0.0.1:8767/surface.html?run=A-vggt-15000) · [与激光扫描对照](geometry.md)
+
+```bash
+cd /home/dongxianghong/projects/fly2twin_truck
+source scripts/truck/env.sh
+python -m scripts.truck.run_arm A vggt-1b A-vggt-15000 --lpips --video --surface
+python -m scripts.truck.teaching_figures "$TRUCK_WORK/runs/A-vggt-15000" "$TRUCK_WORK/teaching/A-vggt"
+```
