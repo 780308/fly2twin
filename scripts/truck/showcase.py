@@ -18,6 +18,20 @@ def link_source(target, path):
     path.symlink_to(target.resolve(),target_is_directory=target.is_dir())
 
 
+def publish_surface(run,dest):
+    source=run/'surface'
+    if dest.is_symlink():
+        if dest.resolve()!=source.resolve():raise FileExistsError(dest)
+        dest.unlink()
+    dest.mkdir(exist_ok=True,parents=True)
+    for file in source.iterdir():
+        if file.is_file() and file.name!='asset.json':
+            link_source(file,dest/file.name)
+    index=read(source/'asset.json')
+    index['source_gaussian_scene']='../asset/scene.json'
+    (dest/'asset.json').write_text(json.dumps(index,indent=2)+'\n')
+
+
 def curve(run,out):
     import csv
     with (run/'train/curve.csv').open() as f: rows=list(csv.DictReader(f))
@@ -78,7 +92,7 @@ def page(dest, runs, package=None):
         if video and index:
             parts+=['<details><summary>播放本组漫游</summary>',*video,'</details>']
         if (run/'surface/asset.json').is_file():
-            link_source(run/'surface',dest/label/'surface')
+            publish_surface(run,dest/label/'surface')
             parts.append(f'<p><a href="surface.html?run={label}">查看静态碰撞表面并点击查询命中点</a> · <a href="{label}/surface/collision.obj" download>下载碰撞网格</a> · <a href="{label}/surface/raycast.jpg">查看开发机位的射线覆盖</a></p>')
             fusion=Path(i['fuse'])
             laser=fusion.parents[1]/'laser'/(fusion.name+'-mesh')

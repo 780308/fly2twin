@@ -68,7 +68,10 @@ def reopen(run,target):
             expected=json.loads((run/'evaluation/ply/reload.json').read_text())['source_sha256']
             if full!=expected:raise ValueError('Offline PLY differs from the independently rendered model')
             mesh=digest(root/prefix/'surface/collision.obj')
-            if mesh!=json.loads(fetch(prefix+'surface/asset.json'))['sha256']:raise ValueError('Offline OBJ mismatch')
+            surface=json.loads(fetch(prefix+'surface/asset.json'))
+            if mesh!=surface['sha256']:raise ValueError('Offline OBJ mismatch')
+            scene_path=(root/prefix/'surface'/surface['source_gaussian_scene']).resolve(strict=True)
+            if scene_path!=(root/prefix/'asset/scene.json'):raise ValueError('Offline surface points to another scene')
             scan=root/prefix/'laser/summary.json'
             if scan.is_file() and json.loads(fetch(prefix+'laser/summary.json'))['mesh_sha256']!=mesh:
                 raise ValueError('Offline laser transform does not match the collision mesh')

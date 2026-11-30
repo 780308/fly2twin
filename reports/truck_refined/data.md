@@ -47,7 +47,7 @@ B 输入使用同一 JPG 集及重新估计的针孔 COLMAP 模型。在相同�
 
 从公开副本取得的参考 LOG 含 251 条相机记录，首末索引为 0 和 250。逐图用 SIFT 配对、单应性 RANSAC 和中央区域的灰度核对确认全部 251 对样图。单应性内点为 507–1,076，中央区域灰度相关系数为 0.940–0.988，按 0–255 取值的灰度绝对差中位数为 1–4。A 帧号 `N` 对应参考 LOG 的零基记录 `N−1`。相似变换拟合可使用其中 220 个训练锚点。 [训练锚点 CSV](../../../fly2twin_work/data/prepared/A/official_reference_pairs.csv) · [逐帧视觉证据](../../../fly2twin_work/data/prepared/A/official_reference_evidence.json)
 
-官网 Drive 提供了 Truck 视频的有效 MP4 文件头、长度 2,957,849,084 B，以及校验清单中的 MD5 `ece8864881d81c4250121036b812d43b`。本服务器上部分范围请求返回 HTTP 200 的 `Google Drive - Quota exceeded` 页面。旧 GCS 源的视频、部分图像与真值文件从本服务器返回 HTTP 403 `AccessDenied`。旧 GCS 下的校验列表可以下载，其条目到 Train 为止。已有 81,894,226 字节范围片段保留用于续传。原视频的完整 MD5、PTS 和 FFmpeg 解码检验仍待原片到齐。 [官网下载说明](https://www.tanksandtemples.org/download/) · [官方旧下载器](https://raw.githubusercontent.com/IntelVCL/TanksAndTemples/master/python_toolbox/download_t2_dataset.py)
+官网 Drive 提供了 Truck 视频的有效 MP4 文件头、长度 2,957,849,084 B，以及校验清单中的 MD5 `ece8864881d81c4250121036b812d43b`。本服务器上部分范围请求返回 HTTP 200 的 `Google Drive - Quota exceeded` 页面。旧 GCS 源的视频、部分图像与真值文件从本服务器返回 HTTP 403 `AccessDenied`。旧 GCS 下的校验列表可以下载，其条目到 Train 为止。已有 81,894,226 字节范围片段保留用于续传。19:05 上海时间复查缺失区间的 64 KiB 数据，再次收到相同配额页。原视频的完整 MD5、PTS 和 FFmpeg 解码检验仍待原片到齐。[末次缺失区间请求](../../../fly2twin_work/data/video-resume-last-probe.json) [官网下载说明](https://www.tanksandtemples.org/download/) · [官方旧下载器](https://raw.githubusercontent.com/IntelVCL/TanksAndTemples/master/python_toolbox/download_t2_dataset.py)
 
 ```bash
 work=../fly2twin_work
@@ -73,7 +73,7 @@ python3 scripts/truck/input_download.py --directory ../fly2twin_work/data/downlo
 
 本轮训练和开发相机分别通过 0.2 m 残差 P90 门限后，融合点云按 5 mm 体素、2.5 mm 体素、均匀抽样依次做三阶段相似 ICP。三个阶段的匹配上限为 0.4 m、0.1 m、0.01 m，每阶段最多 20 次。最终评分使用官网裁剪后的 2.5 mm 体素点云。精确率分母是预测体素代表点数，召回率分母是激光体素代表点数，两向均以最近邻距离严格小于 5 mm 为命中。 [本轮评价实现](../../scripts/truck/geometry_score.py)
 
-在 A 的融合点云上，精确率为 11,625/136,114，召回率为 73,182/6,251,918。A 的静态网格诊断使用同一次融合评分的固定 Sim(3)，按随机种子 42 从网格均匀抽样 2,000,000 个表面点并直接评分。裁剪和体素化后，精确率为 129,745/865,229，召回率为 565,694/6,251,918，F-score 为 0.1129。该结果针对抽样后的静态表面在扫描裁剪区域内的匹配。 [A 点云分数](../../../fly2twin_work/truck/A/laser/da3/summary.json) · [A 网格诊断](../../../fly2twin_work/truck/A/laser/da3-mesh/summary.json)
+在 A·DA3 的融合点云上，精确率为 11,625/136,114，召回率为 73,182/6,251,918。A 的静态网格诊断使用同一次融合评分的固定 Sim(3)，按随机种子 42 从网格均匀抽样 2,000,000 个表面点并直接评分。裁剪和体素化后，精确率为 129,745/865,229，召回率为 565,694/6,251,918，F-score 为 0.1129。该结果针对抽样后的静态表面在扫描裁剪区域内的匹配。 [A 点云分数](../../../fly2twin_work/truck/A/laser/da3/summary.json) · [A 网格诊断](../../../fly2twin_work/truck/A/laser/da3-mesh/summary.json)
 
 下列命令重查归档 CRC 并取得逐文件公开副本。数据目录内的库存记录保留了官网链接、实际镜像、传输校验与中间阻塞。
 
