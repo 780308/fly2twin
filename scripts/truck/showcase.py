@@ -80,6 +80,14 @@ def page(dest, runs, package=None):
         if (run/'surface/asset.json').is_file():
             link_source(run/'surface',dest/label/'surface')
             parts.append(f'<p><a href="surface.html?run={label}">查看静态碰撞表面并点击查询命中点</a> · <a href="{label}/surface/collision.obj" download>下载碰撞网格</a> · <a href="{label}/surface/raycast.jpg">查看开发机位的射线覆盖</a></p>')
+            fusion=Path(i['fuse'])
+            laser=fusion.parents[1]/'laser'/(fusion.name+'-mesh')
+            if (laser/'summary.json').is_file():
+                scan=read(laser/'summary.json')
+                if scan.get('mesh_sha256')==read(run/'surface/asset.json')['sha256']:
+                    for name in ['summary.json','section.jpg','precision.jpg','recall.jpg']:
+                        link_source(laser/name,dest/label/'laser'/name)
+                    parts.append(f'<p>激光裁剪区内 5 mm 表面 F-score 为 {scan["fscore"]:.2%}。<a href="{label}/laser/summary.json">下载工作坐标到激光米制坐标的 4×4 变换</a> · <a href="{label}/laser/section.jpg">查看激光切片</a></p>')
         parts.append('</section>');details+=parts
     body+=['<h2>固定相机开发集</h2><table><thead><tr><th>组别</th><th>训练图</th><th>开发图</th><th>PSNR / dB</th><th>SSIM</th><th>高斯数</th></tr></thead><tbody>',''.join(scores),'</tbody></table>',*details]
     (dest/'index.html').write_text('<!doctype html><html lang="zh-CN"><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Truck 三维重建</title><style>'+CSS+'</style><main>'+''.join(body)+'</main></html>')

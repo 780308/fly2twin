@@ -16,19 +16,26 @@ def summarize(work):
     for d in sorted(truck.rglob('sfm.json')):
         j=read(d)
         if 'mapping_seconds' in j:add('SfM',str(d.parent.relative_to(truck)),j.get('seconds'),'CPU front-end incl. feature extraction, matching, mapping')
+    seen_calls=set()
     for p in sorted(truck.glob('*/depth/*/windows.json')):
         j=read(p);prefix=str(p.parent.relative_to(truck))
         if j.get('prediction_reused_from') or j.get('reused_from'):
             add('depth reuse',prefix,None,'existing raw windows, new cameras for fusion');continue
-        seconds=0;count=0;peaks=[]
+        seconds=0;count=0;peaks=[];shared=0
         for fp in p.parent.glob('*/report.json'):
             w=read(fp)
             if 'forward_seconds' not in w:continue
+            key=w.get('utc'),w.get('prediction_sha256')
+            if all(key) and key in seen_calls:
+                shared+=1
+                continue
+            seen_calls.add(key)
             count+=1;seconds+=w['forward_seconds']
-            for k in ['peak_reserved_mib','peak_reserved_mb']:
+            for k in ['cuda_reserved_peak_mib','peak_reserved_mib','peak_reserved_mb']:
                 if k in w:peaks.append(w[k]/1024)
             if w.get('memory',{}).get('peak_reserved_mib'):peaks.append(w['memory']['peak_reserved_mib']/1024)
         if count:add('depth forward',prefix,seconds,f'{count} model forwards excluding model loading and disk IO',max(peaks,default=None))
+        if shared:add('depth reuse',prefix,None,f'{shared} shared reports with matching forward timestamps and prediction hashes, timed once')
     for p in sorted(truck.glob('*/fuse/*/report.json')):
         j=read(p);add('fusion',str(p.parent.relative_to(truck)),j.get('seconds'),'CPU scale, support and cloud fusion')
     for d in sorted((truck/'runs').glob('*/train/train_stats.json')):
