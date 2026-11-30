@@ -77,3 +77,5 @@ python -m scripts.truck.frontend_domain "$TRUCK_WORK/C-stills_sfm" "$data/prepar
 ```
 
 在 DA3 的独立 15k 对照中，全量 PNG 与逐帧浮点评分的独立 PSNR 对比最大误差低于 0.002 dB，SSIM 另用 SciPy 的 11 点可分离高斯卷积逐通道重算。A 的浏览器高质量视图实取 12,741,475 字节、526,074 个高斯的 SPZ，SHA-256 与导出记录相同。在软件 WebGL 和固定高质量下，按 W 后相机实测移动 0.07898 个工作单位，前后截图平均绝对通道差为 24.44/255。两张截图分别可见车头及相机前移后的变化。[浏览器检查](../../../fly2twin_work/truck/A_review_da3/browser-checked/browser.json) · [初始渲染](../../../fly2twin_work/truck/A_review_da3/browser-checked/reference.png) · [前移渲染](../../../fly2twin_work/truck/A_review_da3/browser-checked/forward.png)
+
+正式 VGGT-1B 检查点、逐图独立评分、E 的同帧失败和漫游定位，见[外观与展示验收](closure.md)。

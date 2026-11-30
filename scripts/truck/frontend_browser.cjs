@@ -35,6 +35,27 @@ async function main() {
     await page.goto(base,{waitUntil:'domcontentloaded'});
     const href=await page.locator('a[href*="viewer/"]').evaluateAll((links,scene)=>links.map(x=>x.href).find(x=>x.includes(scene)),scene);
     assert(href,'No showcase link for this run');
+    const video=await page.evaluate(async run=>{
+      const v=[...document.querySelectorAll('video')].find(el=>el.src.includes('/'+run+'/'));
+      if(!v) return null;
+      function event(name) {
+        return new Promise((resolve,reject)=>{
+          const timeout=setTimeout(()=>reject(new Error('Timed out waiting for '+name)),15000);
+          v.addEventListener(name,()=>{clearTimeout(timeout);resolve()},{once:true});
+        });
+      }
+      if(v.readyState<1) await event('loadedmetadata');
+      const pending=event('seeked');
+      v.currentTime=v.duration/3;
+      await pending;
+      const canvas=document.createElement('canvas');canvas.width=32;canvas.height=18;
+      const ctx=canvas.getContext('2d');ctx.drawImage(v,0,0,32,18);
+      const rgb=ctx.getImageData(0,0,32,18).data;
+      const colors=new Set();
+      for(let i=0;i<rgb.length;i+=4) colors.add((rgb[i]<<16)|(rgb[i+1]<<8)|rgb[i+2]);
+      return {duration:v.duration,seek:v.currentTime,size:[v.videoWidth,v.videoHeight],sampled_colors:colors.size};
+    },scene);
+    if(video) assert(video.duration>0 && video.size[0]>0 && video.sampled_colors>32);
     const dest=new URL(href);
     // This browser runs software WebGL. Its renderer guard documents that explicit opt-in.
     dest.searchParams.set('allowSoftware','1');
@@ -69,7 +90,7 @@ async function main() {
     assert(initial.colors>200 && second.colors>200 && movement>.01 && second.change>1);
     assert.deepEqual(errors,[]);
     const result={scene,device:first.gpuName,softwareWebGL:true,highGaussians:first.gaussianCount,
-      source,model,assets,referenceColors:initial.colors,forwardColors:second.colors,
+      source,model,video,assets,referenceColors:initial.colors,forwardColors:second.colors,
       cameraMotionWorldUnits:movement,mean8bitColorDifference:second.change,errors,passed:true};
     fs.writeFileSync(path.join(output,'browser.json'),JSON.stringify(result,null,2)+'\n');
     console.log(JSON.stringify(result));
