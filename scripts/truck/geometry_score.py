@@ -131,7 +131,8 @@ def evaluate(args):
     np.savez_compressed(args.out/'distances.npz',reconstruction_to_laser_m=vd.astype('f4'),laser_to_reconstruction_m=gd.astype('f4'))
     report=dict(geometry='multiview-filtered fused initialization cloud',threshold_m=TAU,voxel_m=TAU/2,
             laser_points=len(g),reconstructed_points=len(v),precision=p,recall=r,fscore=2*p*r/(p+r) if p+r else 0,
-            work_to_gt_final=M.tolist(),icp_stages=stages,trajectory=audit,center_distance_median_m=float(np.median(vd)),
+            work_to_gt_final=M.tolist(),icp_stages=stages,trajectory=audit,reconstruction_to_laser_m=dict(median=float(np.median(vd)),p90=float(np.percentile(vd,90))),
+            laser_to_reconstruction_m=dict(median=float(np.median(gd)),p90=float(np.percentile(gd,90))),
             gt_sha256=sha(args.gt/'Truck.ply'),fuse_sha256=sha(args.fuse/'initial.npz'),
             crop_sha256=sha(args.gt/'Truck.json'),elapsed_s=time.perf_counter()-t,open3d_version=o3d.__version__,
             protocol='Local implementation of official crop, 5mm threshold, symmetric distances and three similarity ICP stages; initial fit uses confirmed training-camera pairs only.')
