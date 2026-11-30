@@ -36,6 +36,8 @@ def curve(run,out):
 
 def page(dest, runs):
     dest.mkdir(exist_ok=True,parents=True);link_source(REPO/'viewer',dest/'viewer')
+    for name,source in [('surface.html',REPO/'scripts/truck/web/surface.html'),('surface-inspector.js',REPO/'scripts/truck/web/surface-inspector.js'),('orbit.js',REPO/'weekly/2026-11-29/vendor/OrbitControls.js')]:
+        link_source(source,dest/name)
     body=['<h1>Truck 三维重建</h1>','<p>从训练机位观察车身、轮胎和遮挡边界，再沿探索路径检查这些表面在侧移后是否稳定。</p>']
     scores=[];details=[]
     for run in runs:
@@ -59,7 +61,11 @@ def page(dest, runs):
         for name,desc in [('worst','最低'),('middle','中间'),('best','最高')]:
             row=data[name];fid=row['frame_id']
             parts.append(f'<figure><img loading="lazy" src="{label}/eval/{fid}-pair.jpg" alt="帧 {fid} 的固定视角对照"><figcaption>帧 {fid} · PSNR {row["psnr"]:.2f} dB（{desc}）</figcaption></figure>')
-        parts.append(f'<a href="{label}/eval/views.csv">下载逐帧评价</a></details></section>');details+=parts
+        parts.append(f'<a href="{label}/eval/views.csv">下载逐帧评价</a></details>')
+        if (run/'surface/asset.json').is_file():
+            link_source(run/'surface',dest/label/'surface')
+            parts.append(f'<p><a href="surface.html?run={label}">查看静态碰撞表面并点击查询命中点</a> · <a href="{label}/surface/collision.obj" download>下载碰撞网格</a> · <a href="{label}/surface/raycast.jpg">查看开发机位的射线覆盖</a></p>')
+        parts.append('</section>');details+=parts
     body+=['<h2>固定相机开发集</h2><table><thead><tr><th>组别</th><th>训练图</th><th>开发图</th><th>PSNR / dB</th><th>SSIM</th><th>高斯数</th></tr></thead><tbody>',''.join(scores),'</tbody></table>',*details]
     (dest/'index.html').write_text('<!doctype html><html lang="zh-CN"><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Truck 三维重建</title><style>'+CSS+'</style><main>'+''.join(body)+'</main></html>')
 

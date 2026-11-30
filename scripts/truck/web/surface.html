@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Truck 表面查询</title>
+<style>
+*{box-sizing:border-box}body{font:16px/1.5 system-ui,sans-serif;background:#f2f0ea;color:#192c2d;margin:0}main{max-width:1100px;margin:auto;padding:22px}h1{font-size:clamp(28px,4vw,42px);margin:.4em 0}a{color:#00605d}button{padding:.5em .9em;border:1px solid #667773;background:white;border-radius:3px;color:#192c2d;cursor:pointer}#viewport{position:relative;margin:12px 0;background:#223032;width:100%;height:min(62vh,620px)}canvas{display:block;touch-action:none;width:100%;height:100%}output{display:block;min-height:1.8em;font-variant-numeric:tabular-nums}
+</style>
+<script type="importmap">{"imports":{"three":"/viewer/vendor/three/build/three.module.js"}}</script>
+<main><a href="/">返回 Truck 重建</a><h1>静态碰撞表面</h1>
+<p>拖动旋转，滚轮缩放。点击网格查询射线命中点，坐标使用重建工作单位。</p>
+<div id="viewport"></div><output id="result" aria-live="polite">正在读取三角网格…</output>
+<p><button id="reset" type="button">回到采集机位</button> <button id="wire" type="button" aria-pressed="false">三角面线框</button> <a id="obj" download>下载碰撞 OBJ</a> · <a id="stats">打开射线与拓扑记录</a></p></main>
+<script type="module" src="/surface-inspector.js"></script></html>
