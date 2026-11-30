@@ -33,7 +33,18 @@ async function main() {
     await p.keyboard.press('v');
     await p.waitForFunction(()=>window.viewerReady && window.viewer.state.representation==='points',{}, {timeout:120000});
     const points=await p.evaluate(()=>window.viewer.state);await p.screenshot({path:path.join(out,'points.png')});
-    const report={url:base,run,video,device:await p.evaluate(()=>window.viewerDevice),before,moved,points,errors};
+    const device=await p.evaluate(()=>window.viewerDevice);let surface=null;
+    if((await p.request.get(base+run+'/surface/asset.json')).ok()) {
+      await p.goto(base+'surface.html?run='+encodeURIComponent(run));
+      await p.waitForFunction(()=>window.truckSurface?.triangles>0,{}, {timeout:90000});
+      const canvas=p.locator('canvas');const bounds=await canvas.boundingBox();
+      await canvas.click({position:{x:Math.floor(bounds.width/2),y:Math.floor(bounds.height/2)}});
+      surface=await p.evaluate(()=>window.truckSurface);
+      assert.ok(surface.queries>0);
+      await p.locator('#wire').click();assert.equal(await p.locator('#wire').getAttribute('aria-pressed'),'true');
+      await p.screenshot({path:path.join(out,'surface.png')});
+    }
+    const report={url:base,run,video,device,before,moved,points,surface,errors};
     fs.writeFileSync(path.join(out,'report.json'),JSON.stringify(report,null,2)+'\n');
     assert.equal(errors.length,0);assert.ok(points.points);
     console.log(JSON.stringify({gaussians:before.gaussianCount,representation:points.representation,video,errors}));
