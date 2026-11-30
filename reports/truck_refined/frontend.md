@@ -61,3 +61,19 @@ python -m scripts.truck.frontend --route C --images "$TRUCK_WORK/C_extract/frame
   --timestamps "$TRUCK_WORK/C_extract/timestamps.json" --run "$TRUCK_WORK/C_sfm" \
   --prepared "$data/prepared/C"
 ```
+
+## 官方采样图补充组 C-stills
+
+251 张 1920×1080 采样 JPEG 逐成员 CRC 通过。它们按文件顺序使用；准备清单和独立帧表的 `source_frame_index`、`source_pts` 251 行全部为空。采样图的官网映射在数据来源目录单独保存。全局求解 56.56 秒得到单模型 251/251 注册、37,754 个点，保持 220 训练和 31 开发。相邻视角全部通过同样的方向/位移跳变检查。按已验证的同名采样身份，将训练相机中心拟合到 A 时，开发中心残差中位 0.00330、P90 0.00592 个 A 工作单位，朝向差中位 0.0956°、P90 0.1492°。
+
+原相机为 SIMPLE_RADIAL，焦距 1160.090 px，径向系数 −0.0303504。COLMAP 给出去畸变后 1961×1086 网格，整数像素中心内参为 fx=fy=1160.090、cx=980.0、cy=542.5。对所有 2,129,646 个新像素逐点反算原图坐标，x 范围 1.226–1918.774，y 范围 1.101–1078.899，均在原始像素中心范围 [0.5,1919.5] × [0.5,1079.5] 内。所有像素均有完整的四邻双线性支持，抽查与 pycolmap 径向投影最大差 4.55e−13 px。另扫描 251 张去畸变图的全部 1,528,590 个最外圈像素，纯黑观测为 0；三个通道都不超过 3 的暗像素有 81 个，各帧共有的暗位置为 0。因此 640×354 评价保留全部 226,560 个像素与 216,720 个 SSIM 有效中心。A/B/D 的评价格为 640×357。[逐像素支持与边缘诊断](../../../fly2twin_work/truck/C-stills_review/undistortion_domain.json) · [全源相机和新相机](../../../fly2twin_work/truck/C-stills_sfm/undistortion.json)
+
+```bash
+source scripts/truck/env.sh
+data="$FLY2TWIN_WORK/data"
+python -m scripts.truck.frontend --route C-stills --images "$data/sources/truck_tnt_samples/images" \
+  --run "$TRUCK_WORK/C-stills_sfm_repeat" --prepared "$data/prepared/C-stills_repeat"
+python -m scripts.truck.frontend_domain "$TRUCK_WORK/C-stills_sfm" "$data/prepared/C-stills" "$TRUCK_WORK/C-stills_review"
+```
+
+在 DA3 的独立 15k 对照中，全量 PNG 与逐帧浮点评分的独立 PSNR 对比最大误差低于 0.002 dB，SSIM 另用 SciPy 的 11 点可分离高斯卷积逐通道重算。A 的浏览器高质量视图实取 12,741,475 字节、526,074 个高斯的 SPZ，SHA-256 与导出记录相同。在软件 WebGL 和固定高质量下，按 W 后相机实测移动 0.07898 个工作单位，前后截图平均绝对通道差为 24.44/255。两张截图分别可见车头及相机前移后的变化。[浏览器检查](../../../fly2twin_work/truck/A_review_da3/browser-checked/browser.json) · [初始渲染](../../../fly2twin_work/truck/A_review_da3/browser-checked/reference.png) · [前移渲染](../../../fly2twin_work/truck/A_review_da3/browser-checked/forward.png)

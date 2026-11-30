@@ -132,6 +132,7 @@ def main():
     if not checks['all_registered']:
         raise RuntimeError(f'Original denominator failed. See {run}/registration.json')
     model_path = run / 'shared'
+    raw_images = images
     if distorted:
         if args.route == 'C' and not args.timestamps:
             raise ValueError('C requires original decoded PTS')
@@ -141,30 +142,36 @@ def main():
         if not (undistorted / 'sparse' / 'images.bin').exists():
             pc.undistort_images(undistorted, model_path, images, num_threads=args.threads)
         images, model_path = undistorted / 'images', undistorted / 'sparse'
+        new_model = pc.Reconstruction(model_path)
+        write(run/'undistortion.json',dict(source=str(raw_images),output_images=str(images),
+              input_model=str(run/'shared'),output_model=str(model_path),
+              method='pycolmap.undistort_images; blank_pixels=0, bilinear remap',
+              input_camera=checks['cameras'],
+              output_camera=[dict(model=c.model_name,params=c.params.tolist(),resolution=[c.width,c.height])
+                             for c in new_model.cameras.values()]))
     target = args.prepared
     if args.route == 'C-stills':
         target = args.prepared.with_name('.' + args.prepared.name + '-stage')
         if args.prepared.exists():
             raise FileExistsError(f'Use a new prepared folder: {args.prepared}')
     prepare = [sys.executable,'-m','scripts.truck.input_prepare','--model',str(model_path),
-               '--images',str(images),'--output',str(target),'--version','C' if distorted else 'B']
+               '--images',str(images),'--output',str(target),'--version',args.route if distorted else 'B']
     if args.route=='C':
         prepare += ['--timestamps',str(args.timestamps)]
     elif args.reference:
         prepare += ['--selection',str(args.reference / 'selection.json')]
     subprocess.run(prepare,check=True)
     if args.route == 'C-stills':
-        # The shared adapter's C label selects a pinhole grid. Preserve the actual
-        # acquisition identity in both copies of the frame inventory.
-        manifest_path = target / 'manifest.json'
-        manifest = read(manifest_path)
-        manifest['source_version'] = args.route
-        write(manifest_path,manifest)
+        # Record both the raw sample and its undistorted pixels before publishing.
         frame_map = target / 'frame_map.csv'
         with frame_map.open(newline='') as stream:
             rows = list(csv.DictReader(stream))
         for row in rows:
-            row['source_version'] = args.route
+            original = raw_images / row['source_name']
+            row['sampled_image_path'] = str(original)
+            with original.open('rb') as stream:
+                row['sampled_image_sha256'] = hashlib.file_digest(stream,'sha256').hexdigest()
+            row['preprocessing'] = 'Official sampled JPEG; COLMAP undistort_images on estimated shared SIMPLE_RADIAL model'
         temp = frame_map.with_suffix('.partial')
         with temp.open('w',newline='') as stream:
             writer = csv.DictWriter(stream,fieldnames=rows[0].keys())
