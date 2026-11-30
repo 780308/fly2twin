@@ -14,7 +14,7 @@ import time
 import numpy as np
 import open3d as o3d
 from scipy.spatial import cKDTree
-from PIL import Image
+from PIL import Image,ImageDraw
 
 TAU = .005
 
@@ -96,6 +96,24 @@ def colored_projections(points, dist, path):
     Image.fromarray(np.concatenate(panels,axis=1)).save(path)
 
 
+def cross_section(reconstruction,laser,path):
+    # Same horizontal slice and camera-independent XY grid in the official scan coordinates.
+    height=float(np.median(laser[:,2])); half_thickness=.05
+    sets=[x[np.abs(x[:,2]-height)<=half_thickness,:2] for x in (reconstruction,laser)]
+    lo,hi=np.percentile(laser[:,:2],[.1,99.9],axis=0)
+    scale=min(500/max(hi[0]-lo[0],.01),400/max(hi[1]-lo[1],.01))
+    canvas=np.zeros((415,515,3),dtype=np.uint8);canvas[:]=[24,34,37]
+    grids=[]
+    for xy in sets:
+        ij=np.rint((xy-lo)*scale).astype(int)+5
+        ok=(ij[:,0]>=0)&(ij[:,0]<515)&(ij[:,1]>=0)&(ij[:,1]<415)
+        grid=np.zeros((415,515),dtype=bool);grid[414-ij[ok,1],ij[ok,0]]=True;grids.append(grid)
+    pred,gt=grids;canvas[pred]=[241,119,58];canvas[gt]=[86,175,238];canvas[pred & gt]=[245,238,191]
+    img=Image.fromarray(canvas);d=ImageDraw.Draw(img)
+    d.text((8,6),f'Z {height:.2f} m +/- 0.05 m | scan: blue | reconstructed: orange',fill='white')
+    img.save(path);return dict(center_scan_z_m=height,half_thickness_m=half_thickness,reconstruction=len(sets[0]),laser=len(sets[1]))
+
+
 def evaluate(args):
     t=time.perf_counter();args.out.mkdir(exist_ok=True,parents=True)
     M,audit=trajectory(args.prepared,args.gt,args.pairs)
@@ -128,13 +146,14 @@ def evaluate(args):
     p=float((vd<TAU).mean());r=float((gd<TAU).mean())
     colored_projections(v,vd,args.out/'precision.jpg')
     stride=max(1,len(g)//500000);colored_projections(g[::stride],gd[::stride],args.out/'recall.jpg')
+    section=cross_section(v,g,args.out/'section.jpg')
     np.savez_compressed(args.out/'distances.npz',reconstruction_to_laser_m=vd.astype('f4'),laser_to_reconstruction_m=gd.astype('f4'))
     report=dict(geometry='multiview-filtered fused initialization cloud',threshold_m=TAU,voxel_m=TAU/2,
             laser_points=len(g),reconstructed_points=len(v),precision=p,recall=r,fscore=2*p*r/(p+r) if p+r else 0,
             work_to_gt_final=M.tolist(),icp_stages=stages,trajectory=audit,reconstruction_to_laser_m=dict(median=float(np.median(vd)),p90=float(np.percentile(vd,90))),
             laser_to_reconstruction_m=dict(median=float(np.median(gd)),p90=float(np.percentile(gd,90))),
             gt_sha256=sha(args.gt/'Truck.ply'),fuse_sha256=sha(args.fuse/'initial.npz'),
-            crop_sha256=sha(args.gt/'Truck.json'),elapsed_s=time.perf_counter()-t,open3d_version=o3d.__version__,
+            cross_section=section,crop_sha256=sha(args.gt/'Truck.json'),elapsed_s=time.perf_counter()-t,open3d_version=o3d.__version__,
             protocol='Local implementation of official crop, 5mm threshold, symmetric distances and three similarity ICP stages; initial fit uses confirmed training-camera pairs only.')
     (args.out/'summary.json').write_text(json.dumps(report,indent=2)+'\n')
     print(json.dumps({k:report[k] for k in ['precision','recall','fscore','elapsed_s']}),flush=True)
