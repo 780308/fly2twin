@@ -34,3 +34,5 @@ A、B 的 CLI 都实际执行了 prepare、pose。各自的 `intake/latest.json`
 **Omega 权重。** 本机对官方 512 checkpoint 指定修订的请求返回 HTTP 401，服务标记为 GatedRepo。当前环境无该权重缓存和已授权凭证。恢复时需由有资格的账户按官方流程取得模型访问权，在服务器已有 Hugging Face 认证机制中配置后重新验证 SHA-256，再从四张真实训练图开始。明文凭证无需进入本仓库。[官方模型](https://huggingface.co/facebook/VGGT-Omega)
 
 [硬件、解释器与模块位置](../../../fly2twin_work/environment/truck/inventory.txt) · [修复后的依赖检查](../../../fly2twin_work/environment/truck/secondaries.log) · [GPU 探针结果](../../../fly2twin_work/environment/truck/real-sparse-gsplat.json) · [Omega 访问记录](../../../fly2twin_work/environment/truck/depth/omega-access.json) · [单元测试输出](../../../fly2twin_work/environment/truck/pytest.log)
+
+AlexNet 感知评价主干已从 PyTorch 官方分发文件下载，SHA-256 为 `7be5be791159472b1fbf3c69796f7cb30dca7ad8466c2df70058c37116cdee02`。本机 LPIPS 对同图为 0，对局部测试块变化为 0.61696。正式评价输入为各固定机位保存的 8 位 RGB 渲染。为支持新检出目录直接起站，当前分支附有查看器所需的 three.js 0.180.0 两个发行模块和已有许可证。[主干与实测](../../../fly2twin_work/environment/truck/alex-ranges.log) · [逐图评价实现](../../scripts/truck/saved_lpips.py)
