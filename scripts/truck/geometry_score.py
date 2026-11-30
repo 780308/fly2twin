@@ -125,9 +125,16 @@ def evaluate(args):
     (args.out/'trajectory.json').write_text(json.dumps(audit,indent=2))
     if (audit['train_p90_m'] > .2 or (audit['dev_p90_m'] is not None and audit['dev_p90_m'] > .2)):
         raise ValueError('Camera pairs do not establish a sufficiently consistent scan alignment')
-    with np.load(args.fuse/'initial.npz') as z: xyz=z['points'].astype(float)
-    if not np.isfinite(xyz).all(): raise ValueError('Nonfinite fused points')
-    cloud=o3d.geometry.PointCloud(o3d.utility.Vector3dVector(xyz))
+    if args.mesh is None:
+        with np.load(args.fuse/'initial.npz') as z: xyz=z['points'].astype(float)
+        if not np.isfinite(xyz).all(): raise ValueError('Nonfinite fused points')
+        cloud=o3d.geometry.PointCloud(o3d.utility.Vector3dVector(xyz))
+    else:
+        if args.fixed_alignment is None: raise ValueError('Mesh comparison requires the verified fused-cloud alignment')
+        mesh=o3d.io.read_triangle_mesh(str(args.mesh))
+        o3d.utility.random.seed(42)
+        cloud=mesh.sample_points_uniformly(number_of_points=2000000)
+
     target=o3d.io.read_point_cloud(str(args.gt/'Truck.ply'))
     vol=o3d.visualization.read_selection_polygon_volume(str(args.gt/'Truck.json'))
     target=vol.crop_point_cloud(target)
@@ -136,7 +143,12 @@ def evaluate(args):
     def sampling(p,size):
         if size: return p.voxel_down_sample(size)
         return p.uniform_down_sample(max(1,round(len(p.points)/4e6)))
-    for size,gate in [(TAU,TAU*80),(TAU/2,TAU*20),(None,TAU*2)]:
+    settings=[(TAU,TAU*80),(TAU/2,TAU*20),(None,TAU*2)]
+    if args.fixed_alignment is not None:
+        fixed=json.loads(args.fixed_alignment.read_text())
+        if fixed['fuse_sha256']!=sha(args.fuse/'initial.npz'): raise ValueError('Surface alignment must refer to its own fused cloud')
+        M=np.array(fixed['work_to_gt_final']);settings=[]
+    for size,gate in settings:
         aligned=copy.deepcopy(cloud).transform(M)
         a=sampling(vol.crop_point_cloud(aligned),size);b=sampling(target,size)
         reg=registration.registration_icp(a,b,gate,np.eye(4),registration.TransformationEstimationPointToPoint(True),
@@ -160,6 +172,10 @@ def evaluate(args):
             gt_sha256=sha(args.gt/'Truck.ply'),fuse_sha256=sha(args.fuse/'initial.npz'),
             cross_section=section,crop_sha256=sha(args.gt/'Truck.json'),elapsed_s=time.perf_counter()-t,open3d_version=o3d.__version__,
             protocol='Local implementation of official crop, 5mm threshold, symmetric distances and three similarity ICP stages; initial fit uses confirmed training-camera pairs only.')
+    if args.mesh is not None:
+        report.update(geometry='exported static collision mesh, uniform surface samples',mesh_sha256=sha(args.mesh),mesh_samples=2000000,
+            sampling_seed=42,fixed_fused_alignment_sha256=sha(args.fixed_alignment),
+            protocol='Supplemental surface diagnostic at 5mm, same official scan crop/distance domains, fixed fused-cloud Sim(3), without additional ICP')
     (args.out/'summary.json').write_text(json.dumps(report,indent=2)+'\n')
     print(json.dumps({k:report[k] for k in ['precision','recall','fscore','elapsed_s']}),flush=True)
 
@@ -168,4 +184,6 @@ if __name__=='__main__':
     p=argparse.ArgumentParser(description=__doc__)
     for name in ('prepared','fuse','gt','pairs','out'): p.add_argument(name,type=Path)
     p.add_argument('--threads',type=int,default=6)
+    p.add_argument('--mesh',type=Path)
+    p.add_argument('--fixed-alignment',type=Path)
     evaluate(p.parse_args())
