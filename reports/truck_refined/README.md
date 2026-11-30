@@ -35,7 +35,7 @@ F 固定 80 张训练图、8 张开发图和 2,000 步，在 512×512 的共同�
 
 主片共 720 帧，24 fps，960×536。前 24 秒沿训练机位插值，后 6 秒沿横向偏移轨迹探索。跳到 21.67 秒看清晰的车头，再看 23.67 秒前轮附近的灰雾。23.96 秒车身重新清楚。第 248 帧的固定相机与视频中两个训练机位之间的插值相机有位置差异。开发相机三联图和视频都保留。[片尾时间对照](../../../fly2twin_work/truck/D_review_vggt/tail/tail.jpg) · [RGB、透明度与深度](../../../fly2twin_work/truck/runs/D-vggt-15000/video/diagnostic.jpg)
 
-完整高斯 PLY 在独立进程重画了 31 张图。最差视角的平均 8 位通道差为 0.000764。Chromium 实际载入全部 1,117,101 个高斯，W 键前移 0.079 个工作单位。离线包共 124 个文件、391,543,350 字节，已在全新目录启动包内的 HTTP 服务并检查视频区间读取、完整 PLY 与 OBJ 指纹。展厅 114 个不同链接均已返回有效内容。[离线重开记录](../../../fly2twin_work/truck/packages/truck-vggt-reopen.json) · [链接检查](../../../fly2twin_work/truck/showcase-links.json)
+完整高斯 PLY 在独立进程重画了 31 张图。最差视角的平均 8 位通道差为 0.000764。Chromium 实际载入全部 1,117,101 个高斯，W 键前移 0.079 个工作单位。离线包共 124 个文件、391,543,350 字节，已在全新目录启动包内的 HTTP 服务并检查视频区间读取、完整 PLY 与 OBJ 指纹。展厅 114 个不同链接均已返回有效内容。[高斯切换、视频定位与点击命中](../../../fly2twin_work/truck/runs/D-vggt-15000/browser/report.json) · [离线重开记录](../../../fly2twin_work/truck/packages/truck-vggt-reopen.json) · [链接检查](../../../fly2twin_work/truck/showcase-links.json)
 
 ## 从资产、命令或教学开始
 
