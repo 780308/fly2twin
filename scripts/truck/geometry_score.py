@@ -73,6 +73,7 @@ def trajectory(prep, gt, pairs):
     audit=dict(training_pairs=int(mask.sum()),inliers=int(best[1].sum()),dev_pairs=int((~mask).sum()),
                train_median_m=float(np.median(resid[mask])),train_p90_m=float(np.percentile(resid[mask],90)),
                dev_median_m=float(np.median(resid[~mask])) if (~mask).any() else None,
+               dev_p90_m=float(np.percentile(resid[~mask],90)) if (~mask).any() else None,
                pairs_sha256=sha(pairs),work_to_gt_initial=M.tolist(),
                meters_per_work_unit=float(np.cbrt(np.linalg.det(M[:3,:3]))))
     return M,audit
@@ -99,8 +100,7 @@ def evaluate(args):
     t=time.perf_counter();args.out.mkdir(exist_ok=True,parents=True)
     M,audit=trajectory(args.prepared,args.gt,args.pairs)
     (args.out/'trajectory.json').write_text(json.dumps(audit,indent=2))
-    if (audit['inliers']<audit['training_pairs']/2 or audit['train_median_m']>.2 or
-            (audit['dev_median_m'] is not None and audit['dev_median_m']>.2)):
+    if (audit['train_p90_m'] > .2 or (audit['dev_p90_m'] is not None and audit['dev_p90_m'] > .2)):
         raise ValueError('Camera pairs do not establish a sufficiently consistent scan alignment')
     with np.load(args.fuse/'initial.npz') as z: xyz=z['points'].astype(float)
     if not np.isfinite(xyz).all(): raise ValueError('Nonfinite fused points')
