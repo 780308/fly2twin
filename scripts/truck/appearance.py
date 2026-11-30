@@ -78,6 +78,10 @@ def inputs(prepared, fuse, width, cap, pilot=False):
         colors = colors.astype(np.float32)/255
     indices = np.random.default_rng(42).choice(len(points), min(cap,len(points)), replace=False)
     paths = {int(row['frame_id']):(prepared / row['path']).resolve() for row in frames}
+    masks = {int(row['frame_id']):(prepared / row['mask']).resolve() for row in frames if 'mask' in row}
+    if masks and len(masks) != len(frames):
+        raise ValueError('A masked image dataset must supply one domain mask per frame')
+
     @lru_cache(maxsize=96)
     def image(fid,w,h):
         src = cv2.imread(str(paths[int(fid)]))
@@ -85,12 +89,23 @@ def inputs(prepared, fuse, width, cap, pilot=False):
             raise FileNotFoundError(paths[int(fid)])
         return cv2.cvtColor(cv2.resize(src,(w,h),interpolation=cv2.INTER_AREA),cv2.COLOR_BGR2RGB)
 
+    @lru_cache(maxsize=8)
+    def domain(index,w,h):
+        path = masks[int(ids[index])]
+        im = cv2.imread(str(path),cv2.IMREAD_GRAYSCALE)
+        if im is None:
+            raise FileNotFoundError(path)
+        return cv2.resize(im,(w,h),interpolation=cv2.INTER_NEAREST)>0
+
     @lru_cache(maxsize=32)
     def prior(index,w,h):
         slot=slots[ids[index]]
         depth=cv2.resize(np.asarray(depths[slot]),(w,h),interpolation=cv2.INTER_NEAREST)
         mask=cv2.resize(good[slot].astype('u1'),(w,h),interpolation=cv2.INTER_NEAREST).astype(bool)
-        return depth,mask & np.isfinite(depth) & (depth>0)
+        mask &= np.isfinite(depth) & (depth>0)
+        if masks:
+            mask &= domain(index,w,h)
+        return depth,mask
 
     data=dict(group='Truck',camera_group=prepared.name,width=width,height=height,center=center.tolist(),
               meters_per_unit=radius,scene_scale=scale,train_indices=train_ix,test_indices=dev_ix,
@@ -99,13 +114,7 @@ def inputs(prepared, fuse, width, cap, pilot=False):
               K=torch.tensor(intrinsics,dtype=torch.float32,device='cuda'),K_native=K,
               frame_ids=ids,timestamp_ns=np.array([r['timestamp_ns'] for r in frames],np.int64),
               manifest=manifest,arbitrary_scale=True,external_prior=prior,image_cache_frames=96)
-    if any('mask' in r for r in frames):
-        masks={int(r['frame_id']):(prepared/r['mask']).resolve() for r in frames}
-        @lru_cache(maxsize=8)
-        def domain(index,w,h):
-            im=cv2.imread(str(masks[int(ids[index])]),cv2.IMREAD_GRAYSCALE)
-            if im is None: raise FileNotFoundError(masks[int(ids[index])])
-            return cv2.resize(im,(w,h),interpolation=cv2.INTER_NEAREST)>0
+    if masks:
         data['image_mask']=domain
     return data,image,points,colors,indices
 
