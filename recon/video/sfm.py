@@ -22,7 +22,7 @@ import cv2
 import numpy as np
 import pycolmap as pc
 
-MODELS = {'OPENCV': 4, 'SIMPLE_RADIAL': 1, 'RADIAL': 2}
+MODELS = {'OPENCV': 4, 'SIMPLE_RADIAL': 1, 'RADIAL': 2, 'PINHOLE': 0}
 
 
 def dump(path, value):
@@ -185,6 +185,14 @@ def main(argv=None):
                         help='minimum index distance for a loop pair (0 -> 2*overlap)')
     parser.add_argument('--max-features', type=int, default=8192,
                         help='SIFT features per frame; raise it for texture-poor rooms')
+    parser.add_argument('--max-image-size', type=int, default=-1,
+                        help='resize long edge only inside SIFT extraction; leaves source pixels intact')
+    parser.add_argument('--cpu-mapping', action='store_true',
+                        help='use CPU for global positioning and Ceres bundle adjustment')
+    parser.add_argument('--fix-principal-point', action='store_true',
+                        help='hold the incremental BA principal point fixed, as in global mapping')
+    parser.add_argument('--model-only', action='store_true',
+                        help='write the COLMAP model and statistics without the phone image/camera export')
     parser.add_argument('--peak-threshold', type=float, default=0.0,
                         help='SIFT peak threshold; 0 keeps the COLMAP default (0.00667)')
     parser.add_argument('--sfm-mode', choices=['global', 'incremental'], default='global',
@@ -253,7 +261,9 @@ def main(argv=None):
     report = dict(input_frames=len(names), keep_frames=len(keep_names),
                   image_dir=str(image_dir), keep_dir=str(keep_dir), camera_model=args.camera_model,
                   focal_factor=args.focal_factor, sequential_overlap=args.overlap,
-                  max_features=args.max_features, peak_threshold=args.peak_threshold or 'default',
+                  max_features=args.max_features, max_image_size=args.max_image_size,
+                  cpu_mapping=args.cpu_mapping, model_only=args.model_only,
+                  peak_threshold=args.peak_threshold or 'default',
                   loop_keyframes=args.loop_keyframes, loop_max_pairs=args.loop_max_pairs,
                   pycolmap_version=pc.__version__)
     try:
@@ -280,7 +290,8 @@ def main(argv=None):
             pc.extract_features(database, image_dir, image_names=names, camera_mode=pc.CameraMode.SINGLE,
                                 reader_options=reader,
                                 extraction_options=pc.FeatureExtractionOptions(
-                                    num_threads=args.threads, use_gpu=False, sift=sift),
+                                    num_threads=args.threads, use_gpu=False, sift=sift,
+                                    max_image_size=args.max_image_size),
                                 device=pc.Device.cpu)
         report['extract_seconds'] = time.perf_counter() - extract
         print(json.dumps(dict(event='features', seconds=round(report['extract_seconds'], 1))), flush=True)
@@ -321,13 +332,17 @@ def main(argv=None):
             options = pc.GlobalPipelineOptions(
                 num_threads=args.threads, random_seed=42, multiple_models=True,
                 min_model_size=args.min_model_size, image_path=str(image_dir))
+            if args.cpu_mapping:
+                options.mapper.global_positioning.use_gpu = False
+                options.mapper.bundle_adjustment.ceres.use_gpu = False
             models = pc.global_mapping(database, image_dir, models_dir, options=options)
             report['mapping'] = 'global (GLOMAP)'
         else:
             options = pc.IncrementalPipelineOptions(
                 num_threads=args.threads, random_seed=42, multiple_models=True,
                 min_model_size=args.min_model_size,
-                init_num_trials=200, ba_refine_focal_length=True, ba_refine_principal_point=True,
+                init_num_trials=200, ba_refine_focal_length=True,
+                ba_refine_principal_point=not args.fix_principal_point,
                 ba_refine_extra_params=True, ba_use_gpu=False)
             if args.init_min_inliers:
                 options.mapper.init_min_num_inliers = args.init_min_inliers
@@ -366,7 +381,8 @@ def main(argv=None):
         check = health(rec)
         report['health'] = {k: check[k] for k in ('median_step', 'jump_frames', 'jump_count')}
         dump(out / 'health.json', check)
-        export(out, keep_names, rec, image_dir)
+        if not args.model_only:
+            export(out, keep_names, rec, image_dir)
         report['seconds'] = time.perf_counter() - started
         dump(out / 'sfm.json', report)
         print(json.dumps(dict(event='complete', registered=stats['registered_frames'],
