@@ -143,6 +143,8 @@ def train(data, out, folder, image, settings):
         scheduler.step()
         strategy.step_post_backward(splats, optimizers, state, step, info, packed=False)
         visits[local] += 1
+        if data.get('record_step') is not None:
+            data['record_step'](step + 1, splats, plan, loss, rgb_loss, depth_loss, aniso_loss, start)
         if (step + 1) % 250 == 0:
             torch.cuda.synchronize()
             row = dict(step=step+1, loss=float(loss.detach()), rgb_loss=float(rgb_loss.detach()),
