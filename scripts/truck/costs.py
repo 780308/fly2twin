@@ -15,7 +15,9 @@ def summarize(work):
         rows.append(dict(stage=stage,run=arm,seconds=seconds,timing_scope=unit,peak_reserved_gib=peak))
     for d in sorted(truck.rglob('sfm.json')):
         j=read(d)
-        if 'mapping_seconds' in j:add('SfM',str(d.parent.relative_to(truck)),j.get('seconds'),'CPU front-end incl. feature extraction, matching, mapping')
+        if 'mapping_seconds' in j:
+            scope='mapping with existing features and matches' if j.get('reused_database') else 'CPU feature extraction, matching and mapping'
+            add('SfM',str(d.parent.relative_to(truck)),j.get('seconds'),scope)
     seen_calls=set()
     for p in sorted(truck.glob('*/depth/*/windows.json')):
         j=read(p);prefix=str(p.parent.relative_to(truck))

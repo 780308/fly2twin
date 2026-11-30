@@ -35,7 +35,13 @@ OMP_NUM_THREADS=6 OPENBLAS_NUM_THREADS=2 "$PGPY" -m scripts.truck.geometry_score
 | D 增量求解，融合点云 | 115,568 | 13.89% | 1.58% | 2.84% |
 | C-stills 独立网格，融合点云 | 105,623 | 13.04% | 1.35% | 2.44% |
 | A 静态碰撞网格，固定 A 的配准 | 731,574 | 32.35% | 16.64% | 21.98% |
+| D/E 交付的静态碰撞网格，固定 D 的配准 | 723,127 | 31.48% | 16.12% | 21.32% |
 
 A 的融合点云到激光的中位距离为 2.14 cm，反向为 1.66 cm。把 A 的碰撞网格均匀采样 200 万点并使用同一个变换后，两向中位距离为 0.99 cm、1.07 cm。5 mm 下仍有大量激光表面没有对应的重建样本。对比不同深度时，使用相同表示和采样方法：A 网格的 F-score 从 DA3 的 11.29% 提升至 VGGT-1B 的 21.98%。[VGGT 点云](../../../fly2twin_work/truck/A/laser/vggt-1b/summary.json) · [精确率图](../../../fly2twin_work/truck/A/laser/vggt-1b-mesh/precision.jpg) · [召回率图](../../../fly2twin_work/truck/A/laser/vggt-1b-mesh/recall.jpg) · [同一切片](../../../fly2twin_work/truck/A/laser/vggt-1b-mesh/section.jpg)
 
 重开 A·VGGT-1B 的 OBJ 得到 119,999 个三角面、56 个连通分量、10,517 条边界边。退化面和非流形边的数量均为 0。31 个开发机位发射 298,220 条射线，有 208,969 条命中（70.07%），中央区域命中 91.52%，图像上部四分之一命中 19.20%。两种深度的射线数随深度网格分辨率变化，各自报告分母。离线包保留原始工作坐标的碰撞 OBJ、带色网格与相机。要叠到此激光扫描的米制坐标，用网格评分 JSON 中的 `work_to_gt_final` 左乘列向量 `[x,y,z,1]`。相机位置做相同变换，方向使用其中的旋转部分。场景的显示竖直来自相机，实际重力方向尚无测量。[拓扑与实际射线](../../../fly2twin_work/truck/runs/A-vggt-15000/surface/asset.json) · [与碰撞网格匹配的配准变换](../../../fly2twin_work/truck/A/laser/vggt-1b-mesh/summary.json) · [B 配准记录](../../../fly2twin_work/truck/B/laser/vggt-1b/trajectory.json)
+
+
+### E 交付的网格
+
+D/E 碰撞 OBJ 有 66,178 个顶点、119,999 个三角面、66 个连通分量及 13,973 条边界边。复读检查中退化面和非流形边均为 0。实测 209,128/298,220 条开发机位射线命中，中央 68,220/74,555，图像上部四分之一 14,822/76,570。用固定 D 配准测得重建表面到扫描的中位误差 1.00 cm，反向为 1.09 cm。主包包含与该 OBJ 的 SHA-256 一致的米制变换。当前验证覆盖静态表面射线查询，动力学、重力与通行能力另需实测。[网格实验](../../../fly2twin_work/truck/runs/D-vggt-15000/surface/asset.json) · [网格双向误差与配准变换](../../../fly2twin_work/truck/D/laser/vggt-1b-mesh/summary.json) · [激光与表面切片](../../../fly2twin_work/truck/D/laser/vggt-1b-mesh/section.jpg)
