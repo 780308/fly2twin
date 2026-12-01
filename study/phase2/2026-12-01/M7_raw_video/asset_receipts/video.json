@@ -1,0 +1,42 @@
+{
+  "seconds": 30.0,
+  "resolution": [
+    640,
+    360
+  ],
+  "fps": 24,
+  "decoded_frames": 720,
+  "codec": "h264",
+  "exploration_begins_s": 24.0,
+  "trajectory_parameter": "source PTS",
+  "max_offset_work": 0.15892898620799342,
+  "gpu_render_and_encode_wall_s": 5.113733819685876,
+  "source_sha256": "55d9e0fe1afeea14a5bb27a1b3bcb491625487b2b9e7f17eda342285063efe7f",
+  "video_sha256": "b2788009435c004dd90617e424b179646c8cce68a6568890193b8b2e14dff1d3",
+  "worst_alpha": {
+    "capture": {
+      "frame": 265,
+      "seconds": 11.041666666666666,
+      "segment": "capture",
+      "alpha_lt_01": 0.0017881944444444445,
+      "adjacent_rgb_mae": 0.035176296598886464,
+      "median_depth_work": 2.067028760910034
+    },
+    "exploration": {
+      "frame": 622,
+      "seconds": 25.916666666666668,
+      "segment": "exploration",
+      "alpha_lt_01": 0.0025086805555555557,
+      "adjacent_rgb_mae": 0.029776448902606313,
+      "median_depth_work": 2.085352659225464
+    }
+  },
+  "largest_adjacent_difference": {
+    "frame": 522,
+    "seconds": 21.75,
+    "segment": "capture",
+    "alpha_lt_01": 0.0002690972222222222,
+    "adjacent_rgb_mae": 0.05943312252884693,
+    "median_depth_work": 1.7989153861999512
+  }
+}

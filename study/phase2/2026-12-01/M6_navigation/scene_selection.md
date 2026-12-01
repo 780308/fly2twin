@@ -9,3 +9,5 @@
 [bag 索引](../../../../../fly2twin_work/phase2_20261201/m6_inventory_01/bag_info.yaml) · [RGB 和位姿逐条时间对照](../../../../../fly2twin_work/phase2_20261201/m6_inventory_01/rgb_pose_checked.json) · [数据指纹](../../../../../fly2twin_work/phase2_20261201/m6_inventory_01/inputs.sha256)
 
 该窗口在冻结清单内属于 CAL_DEV，可用于本次输入诊断。历史记录时基实验对五窗做过整数纳秒分析，物理同步仍待联合运动和曝光依据。后续可对照其既有映射候选和标定残差。[历史时基分析](../../../../../s20_work/calibration_runs/s20_s2_record_clock_20260911T115553Z/report.md)
+
+主场景的占据、PhysX 与两窗 RGB 失配见 [M6 米制导航报告](M6_metric_navigation_scene.md)。独立真实 RGB-D 采集的视觉和碰撞闭环见 [TUM 真实办公室](tum_metric_scene.md)。

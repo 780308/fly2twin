@@ -1,0 +1,209 @@
+{
+  "reference": {
+    "all_official_voxel_laser_points": 6251918,
+    "sampled_laser_points": 893132,
+    "sample_stride": 7,
+    "voxel_m": 0.0025,
+    "ordered_target_sha256": "48301fb666e3450afcaebe7dd158a682634a723b4e0f239e9451d3493b5bba8c",
+    "ref_crop_sha256": "6d3bb42f836f17668b053f64b5c14edd1f8acd23e76f93f61e7b3d4ec910a9b8",
+    "ref_laser_sha256": "a0af198c7c948cc820079df9f135e66dc3dacb9f825bbb4013e2a092cc6a2211",
+    "anchor_summary_sha256": "379c876d07e572d9f7c9e623a065e6630497f0800da5e97a99320d09beffbb85",
+    "D_camera_anchor": {
+      "training_pairs": 220,
+      "inliers": 220,
+      "dev_pairs": 31,
+      "train_median_m": 0.0031887551668197426,
+      "train_p90_m": 0.005849285585323865,
+      "dev_median_m": 0.0028728405785240817,
+      "dev_p90_m": 0.005525454538760008,
+      "pairs_sha256": "24972a4021935da40d98a4cd81cc5dfd1ba607866045aa4777dc5d93664b57e2",
+      "work_to_gt_initial": [
+        [
+          1.6431784313199393,
+          -0.1200433227989721,
+          0.8694773523149194,
+          -2.804893930816361
+        ],
+        [
+          -0.8558213174484647,
+          -0.6288179626701433,
+          1.530553646598637,
+          1.6186216784005445
+        ],
+        [
+          0.19486184371999551,
+          -1.7494611150771517,
+          -0.6097961064054864,
+          -7.067307355043747
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "meters_per_work_unit": 1.8629107930043882
+    },
+    "work_to_scan": [
+      [
+        1.6250825901067503,
+        -0.11998479654609377,
+        0.8607979613631459,
+        -2.8000499840480524
+      ],
+      [
+        -0.8473461822713246,
+        -0.6247280937731192,
+        1.5126077358648062,
+        1.623120694518454
+      ],
+      [
+        0.19332337954674741,
+        -1.7296188492860678,
+        -0.6060590841429813,
+        -7.070254570353952
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "archived_native_d_score_reproduced": true,
+    "native_d_control": {
+      "metric_at_mm": {
+        "5": {
+          "precision": 0.07636196871106189,
+          "recall": 0.015750191461060627,
+          "fscore": 0.026114155292750244,
+          "visible_recall": null
+        },
+        "10": {
+          "precision": 0.23116260556555449,
+          "recall": 0.12353045238553764,
+          "fscore": 0.1610159578824913,
+          "visible_recall": null
+        },
+        "20": {
+          "precision": 0.4554201855184826,
+          "recall": 0.7408904842733213,
+          "fscore": 0.5640950805117464,
+          "visible_recall": null
+        }
+      },
+      "pred_to_ref_q50_q90_m": [
+        0.02256660304342238,
+        0.09280742382210176
+      ],
+      "ref_to_pred_q50_q90_m": [
+        0.01656245282406323,
+        0.024435554208002357
+      ],
+      "visible_ref_to_pred_q50_q90_m": null,
+      "cloud_points_in_crop": 115568,
+      "reference_points": 893132,
+      "cloud_sha256": "57c018c10456435cc4a4fb370ef7f5e27b6bf79f70bc7e1453512db8f8b61641"
+    }
+  },
+  "grid": [
+    518,
+    294
+  ],
+  "density_protocol": "nearest neighbor distances across the full initialization cloud in fixed laser units",
+  "arms": {
+    "G0_G1": {
+      "metric_at_mm": {
+        "5": {
+          "precision": 0.07636196871106189,
+          "recall": 0.015750191461060627,
+          "fscore": 0.026114155292750244,
+          "visible_recall": null
+        },
+        "10": {
+          "precision": 0.23116260556555449,
+          "recall": 0.12353045238553764,
+          "fscore": 0.1610159578824913,
+          "visible_recall": null
+        },
+        "20": {
+          "precision": 0.4554201855184826,
+          "recall": 0.7408904842733213,
+          "fscore": 0.5640950805117464,
+          "visible_recall": null
+        }
+      },
+      "pred_to_ref_q50_q90_m": [
+        0.02256660304342238,
+        0.09280742382210176
+      ],
+      "ref_to_pred_q50_q90_m": [
+        0.01656245282406323,
+        0.024435554208002357
+      ],
+      "visible_ref_to_pred_q50_q90_m": null,
+      "cloud_points_in_crop": 115568,
+      "reference_points": 893132,
+      "initial_sha256": "57c018c10456435cc4a4fb370ef7f5e27b6bf79f70bc7e1453512db8f8b61641",
+      "total_points": 225802,
+      "voxel_in_work_units": 0.02,
+      "before_adaptive_voxel": 225802,
+      "cloud_nn_10_50_90_m": [
+        0.018834332469553253,
+        0.026342142176416596,
+        0.033888519562696715
+      ],
+      "mean_train_pixel_coverage": 0.4223377100928122,
+      "mean_dev_pixel_coverage": 0.4302174600067951,
+      "mean_train_cell_coverage": 0.8353693181818181,
+      "mean_dev_cell_coverage": 0.8432459677419355
+    },
+    "G2": {
+      "metric_at_mm": {
+        "5": {
+          "precision": 0.07790646273539033,
+          "recall": 0.015719960767277403,
+          "fscore": 0.02616113041384732,
+          "visible_recall": null
+        },
+        "10": {
+          "precision": 0.2356290336840244,
+          "recall": 0.12323038475835599,
+          "fscore": 0.16182747331617922,
+          "visible_recall": null
+        },
+        "20": {
+          "precision": 0.46236407037397226,
+          "recall": 0.7381271749304694,
+          "fscore": 0.5685730510561854,
+          "visible_recall": null
+        }
+      },
+      "pred_to_ref_q50_q90_m": [
+        0.02210422630087617,
+        0.0892933283328545
+      ],
+      "ref_to_pred_q50_q90_m": [
+        0.01658224508744441,
+        0.02467132260044975
+      ],
+      "visible_ref_to_pred_q50_q90_m": null,
+      "cloud_points_in_crop": 113110,
+      "reference_points": 893132,
+      "initial_sha256": "2c2a13761b951589460b4b1285a07396da94403824fc83d765560ad675b5b2d2",
+      "total_points": 220397,
+      "voxel_in_work_units": 0.02,
+      "before_adaptive_voxel": 220397,
+      "cloud_nn_10_50_90_m": [
+        0.01885806562190501,
+        0.02632175050915161,
+        0.03380142961112453
+      ],
+      "mean_train_pixel_coverage": 0.4183790469504755,
+      "mean_dev_pixel_coverage": 0.4258923646678749,
+      "mean_train_cell_coverage": 0.8347301136363636,
+      "mean_dev_cell_coverage": 0.842741935483871
+    }
+  }
+}

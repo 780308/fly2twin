@@ -17,3 +17,7 @@
 **对照材料**　[M2 局部姿态](../M2_glomap/stage_snapshots/local_trajectories.png) · [M3 固定视角](../../../../../fly2twin_work/phase2_20261201/m3_w1_geometry_01/results/fixed-views.jpg) · [M5 收敛曲线](../M5_mesh/sampling_convergence.png) · [M6 三态](../../../../../fly2twin_work/phase2_20261201/m6_floor9_02/occupancy_retry/state_draft.png) · [M8 真实窗口](../M8_ros/recorded_windows.png)。
 
 **不同场景的评价**　公开 Counter 历史运行使用原训练池 210 图中的 80 图和 30 张评价图，固定相机 PLY 重开均值 21.790 dB、SSIM 0.7537。S20 outdoor1 历史 coverage_on 以 80/8 单独评价，15.250 dB、SSIM 0.6302，米制与重力权威均为 UNKNOWN。本次重算了各自完整 PLY 的 SHA 和逐视图均值，两组均指向原独立产物。S20 floor9 CAL_DEV 的新里程计与激光结果另见 M6。 [逐场景证据](previous_scenes.json)
+
+[默认重放的深度与融合投影](../../../../../fly2twin_work/phase2_20261201/m0_default_01/full_fusion/depth-fusion.png) · [M1 三个目标实际探测](remote_probe.png) · [M7 从视频选出的视角](../../../../../fly2twin_work/phase2_20261201/m7_video_01/showcase/source_views.jpg)
+
+正式六臂各完成 15,000 次更新。seed42 的第 48 帧尤其适合检查平均与单图的差别：相机、初始化相同，关闭深度项后该帧从 22.82 降至 10.69 dB。 [G0 第 48 帧](../../../../../fly2twin_work/phase2_20261201/m4_production_d_01/G0-seed42/evaluation/ply/48-pair.jpg) · [G1 同机位](../../../../../fly2twin_work/phase2_20261201/m4_production_d_01/G1-seed42/evaluation/ply/48-pair.jpg) · [正式训练曲线](../../../../../fly2twin_work/phase2_20261201/m4_production_d_01/training-curves.png) · [TUM 办公室路径](../M6_navigation/figures/tum_occupancy_paths.png)

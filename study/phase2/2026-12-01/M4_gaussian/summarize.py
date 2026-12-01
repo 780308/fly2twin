@@ -4,6 +4,7 @@ import argparse
 import csv
 from pathlib import Path
 
+import cv2
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
@@ -19,7 +20,7 @@ def read_csv(path):
 
 def write_csv(path, rows):
     with path.open("w", newline="") as output:
-        writer = csv.DictWriter(output, fieldnames=list(rows[0]))
+        writer = csv.DictWriter(output, fieldnames=list(rows[0]), lineterminator="\n")
         writer.writeheader()
         writer.writerows(rows)
 
@@ -162,6 +163,40 @@ def plot(root, rows, curves):
     plt.close(fig)
 
 
+def fixed_view_panels(root, matrix, per_view):
+    manifest = load_json(Path(matrix["prepared"]) / "manifest.json")
+    rgb_paths = {row["frame_id"]: Path(matrix["prepared"]) / row["path"] for row in manifest["frames"]}
+    panels = {}
+    for seed in matrix["seeds"]:
+        runs = {arm: f"{arm}-seed{seed}" for arm in matrix["variant_arms"]}
+        views = {arm: {int(row["frame_id"]): row for row in per_view if row["run"] == name}
+                 for arm, name in runs.items()}
+        baseline = views["G0"]
+        worst = min(baseline, key=lambda fid: float(baseline[fid]["psnr"]))
+        regressions = {arm: min(baseline, key=lambda fid: float(views[arm][fid]["psnr"])-float(baseline[fid]["psnr"]))
+                       for arm in ("G1", "G2")}
+        panels[str(seed)] = {"baseline_worst_frame": worst, "paired_largest_drop_frames": regressions}
+        rows = []
+        for fid in dict.fromkeys((worst, *regressions.values())):
+            items = [(rgb_paths[fid], f"Frame {fid} | fixed RGB")]
+            for arm, name in runs.items():
+                score = float(views[arm][fid]["psnr"])
+                items.append((root / name / "evaluation/ply" / f"{fid}.png", f"{arm} seed {seed} | {score:.2f} dB"))
+            tiles = []
+            for path, caption in items:
+                source = cv2.imread(str(path))
+                if source is None:
+                    raise FileNotFoundError(path)
+                tile = cv2.resize(source, (448, 250), interpolation=cv2.INTER_AREA)
+                tile = cv2.copyMakeBorder(tile, 0, 26, 0, 0, cv2.BORDER_CONSTANT, value=(23, 28, 31))
+                cv2.putText(tile, caption, (8, 268), cv2.FONT_HERSHEY_SIMPLEX, .5, (230, 233, 235), 1, cv2.LINE_AA)
+                tiles.append(tile)
+            rows.append(np.hstack(tiles))
+        if not cv2.imwrite(str(root / f"seed{seed}_fixed_defects.jpg"), np.vstack(rows)):
+            raise OSError(f"Could not write the seed {seed} fixed-view contact sheet")
+    return panels
+
+
 def summarize(root):
     matrix = load_json(root / "frozen.json")
     summaries, per_view, curves, worst = [], [], [], {}
@@ -198,7 +233,8 @@ def summarize(root):
     write_csv(root / "per-view.csv", per_view)
     write_csv(root / "curves.csv", curves)
     dump(root / "validation.json", dict(run_count=len(summaries), view_count=len(per_view), curve_count=len(curves),
-         paired_initialization_and_frame_order_verified=True, pareto_directions=axes, worst_5_by_psnr=worst))
+         paired_initialization_and_frame_order_verified=True, pareto_directions=axes, worst_5_by_psnr=worst,
+         fixed_view_panels=fixed_view_panels(root, matrix, per_view)))
     plot(root, summaries, curves)
 
 

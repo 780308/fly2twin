@@ -1,0 +1,1189 @@
+{
+  "units": "metric meters per VGGT local unit",
+  "trajectory_gate_m": 0.3,
+  "trajectory_only_constrained_windows": [
+    "K002",
+    "K003",
+    "K004",
+    "K005",
+    "K006",
+    "K008",
+    "K009",
+    "K010",
+    "K015",
+    "K016",
+    "K017",
+    "K019",
+    "K020",
+    "K023",
+    "K024",
+    "K025",
+    "K026",
+    "K027"
+  ],
+  "trajectory_only": {
+    "K000": {
+      "scale": null,
+      "constrained": false,
+      "trajectory_prior_used": false,
+      "trajectory_scale": 1.5660480689556442,
+      "trajectory_extent_m": 0.1843696060970704,
+      "trajectory_residual_rms_m": 0.01488747616060602,
+      "adjacent_edges": 0,
+      "rotation_residual_median_deg": 0.8437556274326588,
+      "rotation_residual_max_deg": 2.329503443559183
+    },
+    "K001": {
+      "scale": null,
+      "constrained": false,
+      "trajectory_prior_used": false,
+      "trajectory_scale": 1.363881775851279,
+      "trajectory_extent_m": 0.22496423141385333,
+      "trajectory_residual_rms_m": 0.013202946582205579,
+      "adjacent_edges": 0,
+      "rotation_residual_median_deg": 0.7413878185672599,
+      "rotation_residual_max_deg": 1.286076301918341
+    },
+    "K002": {
+      "scale": 1.242767850705391,
+      "constrained": true,
+      "trajectory_prior_used": true,
+      "trajectory_scale": 1.242767850705391,
+      "trajectory_extent_m": 0.5593305408199903,
+      "trajectory_residual_rms_m": 0.01869816064630808,
+      "adjacent_edges": 0,
+      "rotation_residual_median_deg": 0.5971941056008354,
+      "rotation_residual_max_deg": 1.524290913762799
+    },
+    "K003": {
+      "scale": 1.5679578536457592,
+      "constrained": true,
+      "trajectory_prior_used": true,
+      "trajectory_scale": 1.5679578536457595,
+      "trajectory_extent_m": 0.49504121964855163,
+      "trajectory_residual_rms_m": 0.026739566203910346,
+      "adjacent_edges": 0,
+      "rotation_residual_median_deg": 0.6931517444608485,
+      "rotation_residual_max_deg": 1.3335320101643173
+    },
+    "K004": {
+      "scale": 2.1229301135382563,
+      "constrained": true,
+      "trajectory_prior_used": true,
+      "trajectory_scale": 2.1229301135382563,
+      "trajectory_extent_m": 0.5217312253538204,
+      "trajectory_residual_rms_m": 0.02830371094415304,
+      "adjacent_edges": 0,
+      "rotation_residual_median_deg": 0.5978004153849761,
+      "rotation_residual_max_deg": 1.2863519022033052
+    },
+    "K005": {
+      "scale": 1.2636599884168807,
+      "constrained": true,
+      "trajectory_prior_used": true,
+      "trajectory_scale": 1.2636599884168807,
+      "trajectory_extent_m": 0.5622460870851153,
+      "trajectory_residual_rms_m": 0.024984114691304328,
+      "adjacent_edges": 0,
+      "rotation_residual_median_deg": 1.1262668857897074,
+      "rotation_residual_max_deg": 1.791941088274854
+    },
+    "K006": {
+      "scale": 1.7128357055185728,
+      "constrained": true,
+      "trajectory_prior_used": true,
+      "trajectory_scale": 1.7128357055185728,
+      "trajectory_extent_m": 0.3670847541328736,
+      "trajectory_residual_rms_m": 0.02426623656403388,
+      "adjacent_edges": 0,
+      "rotation_residual_median_deg": 0.8830276494039336,
+      "rotation_residual_max_deg": 1.297989482989651
+    },
+    "K007": {
+      "scale": null,
+      "constrained": false,
+      "trajectory_prior_used": false,
+      "trajectory_scale": 1.8645024825861631,
+      "trajectory_extent_m": 0.18668997294420048,
+      "trajectory_residual_rms_m": 0.03433595359917843,
+      "adjacent_edges": 0,
+      "rotation_residual_median_deg": 1.0279595292400876,
+      "rotation_residual_max_deg": 1.395868729080059
+    },
+    "K008": {
+      "scale": 1.2763527073735055,
+      "constrained": true,
+      "trajectory_prior_used": true,
+      "trajectory_scale": 1.2763527073735055,
+      "trajectory_extent_m": 0.3570124343427729,
+      "trajectory_residual_rms_m": 0.012653070850480678,
+      "adjacent_edges": 0,
+      "rotation_residual_median_deg": 0.4968611876568432,
+      "rotation_residual_max_deg": 0.791566228493632
+    },
+    "K009": {
+      "scale": 1.2535708032899127,
+      "constrained": true,
+      "trajectory_prior_used": true,
+      "trajectory_scale": 1.2535708032899127,
+      "trajectory_extent_m": 0.36453991246127365,
+      "trajectory_residual_rms_m": 0.007889932283038742,
+      "adjacent_edges": 0,
+      "rotation_residual_median_deg": 0.5191059219298453,
+      "rotation_residual_max_deg": 1.0005321959955582
+    },
+    "K010": {
+      "scale": 1.4968407007170692,
+      "constrained": true,
+      "trajectory_prior_used": true,
+      "trajectory_scale": 1.4968407007170692,
+      "trajectory_extent_m": 0.3308457220162818,
+      "trajectory_residual_rms_m": 0.02955481674455263,
+      "adjacent_edges": 0,
+      "rotation_residual_median_deg": 0.8016119776875728,
+      "rotation_residual_max_deg": 1.1659218161200742
+    },
+    "K011": {
+      "scale": null,
+      "constrained": false,
+      "trajectory_prior_used": false,
+      "trajectory_scale": 1.7402767633749443,
+      "trajectory_extent_m": 0.2948374421287555,
+      "trajectory_residual_rms_m": 0.0411817602988557,
+      "adjacent_edges": 0,
+      "rotation_residual_median_deg": 1.0728128548161173,
+      "rotation_residual_max_deg": 1.5852623477881889
+    },
+    "K012": {
+      "scale": null,
+      "constrained": false,
+      "trajectory_prior_used": false,
+      "trajectory_scale": 1.9475163426304754,
+      "trajectory_extent_m": 0.22654726466179467,
+      "trajectory_residual_rms_m": 0.01705880862812603,
+      "adjacent_edges": 0,
+      "rotation_residual_median_deg": 0.8144123640175036,
+      "rotation_residual_max_deg": 1.8791830624940082
+    },
+    "K013": {
+      "scale": null,
+      "constrained": false,
+      "trajectory_prior_used": false,
+      "trajectory_scale": 1.9476705474328821,
+      "trajectory_extent_m": 0.20808144705988713,
+      "trajectory_residual_rms_m": 0.03410801743955759,
+      "adjacent_edges": 0,
+      "rotation_residual_median_deg": 0.7658003148688899,
+      "rotation_residual_max_deg": 1.0155127105222077
+    },
+    "K014": {
+      "scale": null,
+      "constrained": false,
+      "trajectory_prior_used": false,
+      "trajectory_scale": 1.505568504462608,
+      "trajectory_extent_m": 0.23042602017697092,
+      "trajectory_residual_rms_m": 0.012257539982798143,
+      "adjacent_edges": 0,
+      "rotation_residual_median_deg": 0.5445311386047779,
+      "rotation_residual_max_deg": 1.124063051676588
+    },
+    "K015": {
+      "scale": 1.2552282502161274,
+      "constrained": true,
+      "trajectory_prior_used": true,
+      "trajectory_scale": 1.2552282502161274,
+      "trajectory_extent_m": 0.3900336367584363,
+      "trajectory_residual_rms_m": 0.012161779710050922,
+      "adjacent_edges": 0,
+      "rotation_residual_median_deg": 0.43856405938908194,
+      "rotation_residual_max_deg": 0.5497140159656316
+    },
+    "K016": {
+      "scale": 1.9488285485967087,
+      "constrained": true,
+      "trajectory_prior_used": true,
+      "trajectory_scale": 1.948828548596709,
+      "trajectory_extent_m": 0.40184020875351134,
+      "trajectory_residual_rms_m": 0.02609235816130435,
+      "adjacent_edges": 0,
+      "rotation_residual_median_deg": 1.0853758154928403,
+      "rotation_residual_max_deg": 1.7646301807272509
+    },
+    "K017": {
+      "scale": 2.0609790302509743,
+      "constrained": true,
+      "trajectory_prior_used": true,
+      "trajectory_scale": 2.0609790302509743,
+      "trajectory_extent_m": 0.36108114413495823,
+      "trajectory_residual_rms_m": 0.04709844260022237,
+      "adjacent_edges": 0,
+      "rotation_residual_median_deg": 1.419648354762439,
+      "rotation_residual_max_deg": 2.1530392874625326
+    },
+    "K018": {
+      "scale": null,
+      "constrained": false,
+      "trajectory_prior_used": false,
+      "trajectory_scale": 0.9403115758125946,
+      "trajectory_extent_m": 0.20787573248973482,
+      "trajectory_residual_rms_m": 0.022994135919146192,
+      "adjacent_edges": 0,
+      "rotation_residual_median_deg": 1.2062164993558095,
+      "rotation_residual_max_deg": 1.5531565490297465
+    },
+    "K019": {
+      "scale": 2.4028898097064455,
+      "constrained": true,
+      "trajectory_prior_used": true,
+      "trajectory_scale": 2.402889809706445,
+      "trajectory_extent_m": 0.3053000465343374,
+      "trajectory_residual_rms_m": 0.05146605283266007,
+      "adjacent_edges": 0,
+      "rotation_residual_median_deg": 1.161144709375425,
+      "rotation_residual_max_deg": 2.242021908850041
+    },
+    "K020": {
+      "scale": 2.1670294430270474,
+      "constrained": true,
+      "trajectory_prior_used": true,
+      "trajectory_scale": 2.1670294430270474,
+      "trajectory_extent_m": 0.4263410790085005,
+      "trajectory_residual_rms_m": 0.019316097700691433,
+      "adjacent_edges": 0,
+      "rotation_residual_median_deg": 0.4592516054565339,
+      "rotation_residual_max_deg": 0.8830836242701635
+    },
+    "K021": {
+      "scale": null,
+      "constrained": false,
+      "trajectory_prior_used": false,
+      "trajectory_scale": 1.5952199950375887,
+      "trajectory_extent_m": 0.2523958519374041,
+      "trajectory_residual_rms_m": 0.02645111254025667,
+      "adjacent_edges": 0,
+      "rotation_residual_median_deg": 1.1652604191722538,
+      "rotation_residual_max_deg": 2.833435539351704
+    },
+    "K022": {
+      "scale": null,
+      "constrained": false,
+      "trajectory_prior_used": false,
+      "trajectory_scale": 1.7152201617578726,
+      "trajectory_extent_m": 0.2109825702753642,
+      "trajectory_residual_rms_m": 0.02603257712554201,
+      "adjacent_edges": 0,
+      "rotation_residual_median_deg": 0.5279969870835524,
+      "rotation_residual_max_deg": 1.258724349041261
+    },
+    "K023": {
+      "scale": 1.6063546314012558,
+      "constrained": true,
+      "trajectory_prior_used": true,
+      "trajectory_scale": 1.6063546314012558,
+      "trajectory_extent_m": 0.3550613242378278,
+      "trajectory_residual_rms_m": 0.02100724952400053,
+      "adjacent_edges": 0,
+      "rotation_residual_median_deg": 0.32447270765287595,
+      "rotation_residual_max_deg": 0.7730597137561559
+    },
+    "K024": {
+      "scale": 1.3285746951665045,
+      "constrained": true,
+      "trajectory_prior_used": true,
+      "trajectory_scale": 1.3285746951665045,
+      "trajectory_extent_m": 0.47223137151627426,
+      "trajectory_residual_rms_m": 0.017345115668637598,
+      "adjacent_edges": 0,
+      "rotation_residual_median_deg": 0.9310590960868448,
+      "rotation_residual_max_deg": 1.4645361364220713
+    },
+    "K025": {
+      "scale": 1.2968728182555977,
+      "constrained": true,
+      "trajectory_prior_used": true,
+      "trajectory_scale": 1.2968728182555977,
+      "trajectory_extent_m": 0.46338902297699863,
+      "trajectory_residual_rms_m": 0.01626168188790329,
+      "adjacent_edges": 0,
+      "rotation_residual_median_deg": 0.7197458369325292,
+      "rotation_residual_max_deg": 1.2191275611464674
+    },
+    "K026": {
+      "scale": 1.5015326270054459,
+      "constrained": true,
+      "trajectory_prior_used": true,
+      "trajectory_scale": 1.5015326270054459,
+      "trajectory_extent_m": 0.3444799489991093,
+      "trajectory_residual_rms_m": 0.028438761730883173,
+      "adjacent_edges": 0,
+      "rotation_residual_median_deg": 1.2042677677545002,
+      "rotation_residual_max_deg": 2.4938003771712682
+    },
+    "K027": {
+      "scale": 1.1230892674956974,
+      "constrained": true,
+      "trajectory_prior_used": true,
+      "trajectory_scale": 1.1230892674956974,
+      "trajectory_extent_m": 0.39693709071889455,
+      "trajectory_residual_rms_m": 0.017490339751417273,
+      "adjacent_edges": 0,
+      "rotation_residual_median_deg": 0.5469374417256665,
+      "rotation_residual_max_deg": 1.189275660177024
+    },
+    "K028": {
+      "scale": null,
+      "constrained": false,
+      "trajectory_prior_used": false,
+      "trajectory_scale": 1.176776539622045,
+      "trajectory_extent_m": 0.28317118333082253,
+      "trajectory_residual_rms_m": 0.015426138972457232,
+      "adjacent_edges": 0,
+      "rotation_residual_median_deg": 0.7312733429519757,
+      "rotation_residual_max_deg": 1.3045467687720687
+    },
+    "K029": {
+      "scale": null,
+      "constrained": false,
+      "trajectory_prior_used": false,
+      "trajectory_scale": 1.3107466482894856,
+      "trajectory_extent_m": 0.2494370909648711,
+      "trajectory_residual_rms_m": 0.007867870095284576,
+      "adjacent_edges": 0,
+      "rotation_residual_median_deg": 0.43836924368125435,
+      "rotation_residual_max_deg": 0.8920925110058522
+    }
+  },
+  "shared_constrained_windows": [
+    "K000",
+    "K001",
+    "K002",
+    "K003",
+    "K004",
+    "K005",
+    "K006",
+    "K007",
+    "K008",
+    "K009",
+    "K010",
+    "K011",
+    "K012",
+    "K013",
+    "K014",
+    "K015",
+    "K016",
+    "K017",
+    "K018",
+    "K019",
+    "K020",
+    "K021",
+    "K022",
+    "K023",
+    "K024",
+    "K025",
+    "K026",
+    "K027",
+    "K028",
+    "K029"
+  ],
+  "shared_windows": {
+    "K000": {
+      "scale": 1.6540748856384773,
+      "constrained": true,
+      "trajectory_prior_used": false,
+      "trajectory_scale": 1.5660480689556442,
+      "trajectory_extent_m": 0.1843696060970704,
+      "trajectory_residual_rms_m": 0.01488747616060602,
+      "adjacent_edges": 1,
+      "trajectory_residual_after_solve_work": 0.015696525671452216,
+      "rotation_residual_median_deg": 0.8437556274326588,
+      "rotation_residual_max_deg": 2.329503443559183
+    },
+    "K001": {
+      "scale": 1.4293206305936854,
+      "constrained": true,
+      "trajectory_prior_used": false,
+      "trajectory_scale": 1.363881775851279,
+      "trajectory_extent_m": 0.22496423141385333,
+      "trajectory_residual_rms_m": 0.013202946582205579,
+      "adjacent_edges": 2,
+      "trajectory_residual_after_solve_work": 0.013930804809919194,
+      "rotation_residual_median_deg": 0.7413878185672599,
+      "rotation_residual_max_deg": 1.286076301918341
+    },
+    "K002": {
+      "scale": 1.2823277543704699,
+      "constrained": true,
+      "trajectory_prior_used": true,
+      "trajectory_scale": 1.242767850705391,
+      "trajectory_extent_m": 0.5593305408199903,
+      "trajectory_residual_rms_m": 0.01869816064630808,
+      "adjacent_edges": 2,
+      "trajectory_residual_after_solve_work": 0.021752950755355233,
+      "rotation_residual_median_deg": 0.5971941056008354,
+      "rotation_residual_max_deg": 1.524290913762799
+    },
+    "K003": {
+      "scale": 1.612334191620082,
+      "constrained": true,
+      "trajectory_prior_used": true,
+      "trajectory_scale": 1.5679578536457595,
+      "trajectory_extent_m": 0.49504121964855163,
+      "trajectory_residual_rms_m": 0.026739566203910346,
+      "adjacent_edges": 2,
+      "trajectory_residual_after_solve_work": 0.02791100318391689,
+      "rotation_residual_median_deg": 0.6931517444608485,
+      "rotation_residual_max_deg": 1.3335320101643173
+    },
+    "K004": {
+      "scale": 2.1553260085735175,
+      "constrained": true,
+      "trajectory_prior_used": true,
+      "trajectory_scale": 2.1229301135382563,
+      "trajectory_extent_m": 0.5217312253538204,
+      "trajectory_residual_rms_m": 0.02830371094415304,
+      "adjacent_edges": 2,
+      "trajectory_residual_after_solve_work": 0.02861299948961679,
+      "rotation_residual_median_deg": 0.5978004153849761,
+      "rotation_residual_max_deg": 1.2863519022033052
+    },
+    "K005": {
+      "scale": 1.3004201616403408,
+      "constrained": true,
+      "trajectory_prior_used": true,
+      "trajectory_scale": 1.2636599884168807,
+      "trajectory_extent_m": 0.5622460870851153,
+      "trajectory_residual_rms_m": 0.024984114691304328,
+      "adjacent_edges": 2,
+      "trajectory_residual_after_solve_work": 0.026635527764548344,
+      "rotation_residual_median_deg": 1.1262668857897074,
+      "rotation_residual_max_deg": 1.791941088274854
+    },
+    "K006": {
+      "scale": 2.0243921334896844,
+      "constrained": true,
+      "trajectory_prior_used": true,
+      "trajectory_scale": 1.7128357055185728,
+      "trajectory_extent_m": 0.3670847541328736,
+      "trajectory_residual_rms_m": 0.02426623656403388,
+      "adjacent_edges": 2,
+      "trajectory_residual_after_solve_work": 0.044484581121712635,
+      "rotation_residual_median_deg": 0.8830276494039336,
+      "rotation_residual_max_deg": 1.297989482989651
+    },
+    "K007": {
+      "scale": 1.6909940223751474,
+      "constrained": true,
+      "trajectory_prior_used": false,
+      "trajectory_scale": 1.8645024825861631,
+      "trajectory_extent_m": 0.18668997294420048,
+      "trajectory_residual_rms_m": 0.03433595359917843,
+      "adjacent_edges": 2,
+      "trajectory_residual_after_solve_work": 0.03522302660226059,
+      "rotation_residual_median_deg": 1.0279595292400876,
+      "rotation_residual_max_deg": 1.395868729080059
+    },
+    "K008": {
+      "scale": 1.3579316092318683,
+      "constrained": true,
+      "trajectory_prior_used": true,
+      "trajectory_scale": 1.2763527073735055,
+      "trajectory_extent_m": 0.3570124343427729,
+      "trajectory_residual_rms_m": 0.012653070850480678,
+      "adjacent_edges": 2,
+      "trajectory_residual_after_solve_work": 0.018257429453827835,
+      "rotation_residual_median_deg": 0.4968611876568432,
+      "rotation_residual_max_deg": 0.791566228493632
+    },
+    "K009": {
+      "scale": 1.4029175866172607,
+      "constrained": true,
+      "trajectory_prior_used": true,
+      "trajectory_scale": 1.2535708032899127,
+      "trajectory_extent_m": 0.36453991246127365,
+      "trajectory_residual_rms_m": 0.007889932283038742,
+      "adjacent_edges": 2,
+      "trajectory_residual_after_solve_work": 0.026372562605386077,
+      "rotation_residual_median_deg": 0.5191059219298453,
+      "rotation_residual_max_deg": 1.0005321959955582
+    },
+    "K010": {
+      "scale": 1.7285663632532073,
+      "constrained": true,
+      "trajectory_prior_used": true,
+      "trajectory_scale": 1.4968407007170692,
+      "trajectory_extent_m": 0.3308457220162818,
+      "trajectory_residual_rms_m": 0.02955481674455263,
+      "adjacent_edges": 2,
+      "trajectory_residual_after_solve_work": 0.040793850943955365,
+      "rotation_residual_median_deg": 0.8016119776875728,
+      "rotation_residual_max_deg": 1.1659218161200742
+    },
+    "K011": {
+      "scale": 1.8579949965919933,
+      "constrained": true,
+      "trajectory_prior_used": false,
+      "trajectory_scale": 1.7402767633749443,
+      "trajectory_extent_m": 0.2948374421287555,
+      "trajectory_residual_rms_m": 0.0411817602988557,
+      "adjacent_edges": 2,
+      "trajectory_residual_after_solve_work": 0.04284623590636775,
+      "rotation_residual_median_deg": 1.0728128548161173,
+      "rotation_residual_max_deg": 1.5852623477881889
+    },
+    "K012": {
+      "scale": 1.9966123571411152,
+      "constrained": true,
+      "trajectory_prior_used": false,
+      "trajectory_scale": 1.9475163426304754,
+      "trajectory_extent_m": 0.22654726466179467,
+      "trajectory_residual_rms_m": 0.01705880862812603,
+      "adjacent_edges": 2,
+      "trajectory_residual_after_solve_work": 0.017356385688644633,
+      "rotation_residual_median_deg": 0.8144123640175036,
+      "rotation_residual_max_deg": 1.8791830624940082
+    },
+    "K013": {
+      "scale": 1.795015698820373,
+      "constrained": true,
+      "trajectory_prior_used": false,
+      "trajectory_scale": 1.9476705474328821,
+      "trajectory_extent_m": 0.20808144705988713,
+      "trajectory_residual_rms_m": 0.03410801743955759,
+      "adjacent_edges": 2,
+      "trajectory_residual_after_solve_work": 0.03547226505500431,
+      "rotation_residual_median_deg": 0.7658003148688899,
+      "rotation_residual_max_deg": 1.0155127105222077
+    },
+    "K014": {
+      "scale": 1.6286986798502234,
+      "constrained": true,
+      "trajectory_prior_used": false,
+      "trajectory_scale": 1.505568504462608,
+      "trajectory_extent_m": 0.23042602017697092,
+      "trajectory_residual_rms_m": 0.012257539982798143,
+      "adjacent_edges": 2,
+      "trajectory_residual_after_solve_work": 0.016165489506990396,
+      "rotation_residual_median_deg": 0.5445311386047779,
+      "rotation_residual_max_deg": 1.124063051676588
+    },
+    "K015": {
+      "scale": 1.2652303895485453,
+      "constrained": true,
+      "trajectory_prior_used": true,
+      "trajectory_scale": 1.2552282502161274,
+      "trajectory_extent_m": 0.3900336367584363,
+      "trajectory_residual_rms_m": 0.012161779710050922,
+      "adjacent_edges": 2,
+      "trajectory_residual_after_solve_work": 0.012278782216049127,
+      "rotation_residual_median_deg": 0.43856405938908194,
+      "rotation_residual_max_deg": 0.5497140159656316
+    },
+    "K016": {
+      "scale": 2.0604017537484016,
+      "constrained": true,
+      "trajectory_prior_used": true,
+      "trajectory_scale": 1.948828548596709,
+      "trajectory_extent_m": 0.40184020875351134,
+      "trajectory_residual_rms_m": 0.02609235816130435,
+      "adjacent_edges": 2,
+      "trajectory_residual_after_solve_work": 0.028978826252720184,
+      "rotation_residual_median_deg": 1.0853758154928403,
+      "rotation_residual_max_deg": 1.7646301807272509
+    },
+    "K017": {
+      "scale": 2.2256045511006763,
+      "constrained": true,
+      "trajectory_prior_used": true,
+      "trajectory_scale": 2.0609790302509743,
+      "trajectory_extent_m": 0.36108114413495823,
+      "trajectory_residual_rms_m": 0.04709844260022237,
+      "adjacent_edges": 2,
+      "trajectory_residual_after_solve_work": 0.050347941155778626,
+      "rotation_residual_median_deg": 1.419648354762439,
+      "rotation_residual_max_deg": 2.1530392874625326
+    },
+    "K018": {
+      "scale": 1.4929971806316553,
+      "constrained": true,
+      "trajectory_prior_used": false,
+      "trajectory_scale": 0.9403115758125946,
+      "trajectory_extent_m": 0.20787573248973482,
+      "trajectory_residual_rms_m": 0.022994135919146192,
+      "adjacent_edges": 2,
+      "trajectory_residual_after_solve_work": 0.07289844290255502,
+      "rotation_residual_median_deg": 1.2062164993558095,
+      "rotation_residual_max_deg": 1.5531565490297465
+    },
+    "K019": {
+      "scale": 1.95255964840006,
+      "constrained": true,
+      "trajectory_prior_used": true,
+      "trajectory_scale": 2.402889809706445,
+      "trajectory_extent_m": 0.3053000465343374,
+      "trajectory_residual_rms_m": 0.05146605283266007,
+      "adjacent_edges": 2,
+      "trajectory_residual_after_solve_work": 0.05749864067358968,
+      "rotation_residual_median_deg": 1.161144709375425,
+      "rotation_residual_max_deg": 2.242021908850041
+    },
+    "K020": {
+      "scale": 2.156079678647999,
+      "constrained": true,
+      "trajectory_prior_used": true,
+      "trajectory_scale": 2.1670294430270474,
+      "trajectory_extent_m": 0.4263410790085005,
+      "trajectory_residual_rms_m": 0.019316097700691433,
+      "adjacent_edges": 2,
+      "trajectory_residual_after_solve_work": 0.019357109724706435,
+      "rotation_residual_median_deg": 0.4592516054565339,
+      "rotation_residual_max_deg": 0.8830836242701635
+    },
+    "K021": {
+      "scale": 1.7629626267769893,
+      "constrained": true,
+      "trajectory_prior_used": false,
+      "trajectory_scale": 1.5952199950375887,
+      "trajectory_extent_m": 0.2523958519374041,
+      "trajectory_residual_rms_m": 0.02645111254025667,
+      "adjacent_edges": 2,
+      "trajectory_residual_after_solve_work": 0.032223493265770356,
+      "rotation_residual_median_deg": 1.1652604191722538,
+      "rotation_residual_max_deg": 2.833435539351704
+    },
+    "K022": {
+      "scale": 1.6703804050241151,
+      "constrained": true,
+      "trajectory_prior_used": false,
+      "trajectory_scale": 1.7152201617578726,
+      "trajectory_extent_m": 0.2109825702753642,
+      "trajectory_residual_rms_m": 0.02603257712554201,
+      "adjacent_edges": 2,
+      "trajectory_residual_after_solve_work": 0.026191070580366464,
+      "rotation_residual_median_deg": 0.5279969870835524,
+      "rotation_residual_max_deg": 1.258724349041261
+    },
+    "K023": {
+      "scale": 1.3556056640444631,
+      "constrained": true,
+      "trajectory_prior_used": true,
+      "trajectory_scale": 1.6063546314012558,
+      "trajectory_extent_m": 0.3550613242378278,
+      "trajectory_residual_rms_m": 0.02100724952400053,
+      "adjacent_edges": 2,
+      "trajectory_residual_after_solve_work": 0.038565968961458384,
+      "rotation_residual_median_deg": 0.32447270765287595,
+      "rotation_residual_max_deg": 0.7730597137561559
+    },
+    "K024": {
+      "scale": 1.1310721230586722,
+      "constrained": true,
+      "trajectory_prior_used": true,
+      "trajectory_scale": 1.3285746951665045,
+      "trajectory_extent_m": 0.47223137151627426,
+      "trajectory_residual_rms_m": 0.017345115668637598,
+      "adjacent_edges": 2,
+      "trajectory_residual_after_solve_work": 0.04436906549097713,
+      "rotation_residual_median_deg": 0.9310590960868448,
+      "rotation_residual_max_deg": 1.4645361364220713
+    },
+    "K025": {
+      "scale": 1.1813745667657964,
+      "constrained": true,
+      "trajectory_prior_used": true,
+      "trajectory_scale": 1.2968728182555977,
+      "trajectory_extent_m": 0.46338902297699863,
+      "trajectory_residual_rms_m": 0.01626168188790329,
+      "adjacent_edges": 2,
+      "trajectory_residual_after_solve_work": 0.026851864318662065,
+      "rotation_residual_median_deg": 0.7197458369325292,
+      "rotation_residual_max_deg": 1.2191275611464674
+    },
+    "K026": {
+      "scale": 1.457338969001859,
+      "constrained": true,
+      "trajectory_prior_used": true,
+      "trajectory_scale": 1.5015326270054459,
+      "trajectory_extent_m": 0.3444799489991093,
+      "trajectory_residual_rms_m": 0.028438761730883173,
+      "adjacent_edges": 2,
+      "trajectory_residual_after_solve_work": 0.028822993750419336,
+      "rotation_residual_median_deg": 1.2042677677545002,
+      "rotation_residual_max_deg": 2.4938003771712682
+    },
+    "K027": {
+      "scale": 1.053684878989293,
+      "constrained": true,
+      "trajectory_prior_used": true,
+      "trajectory_scale": 1.1230892674956974,
+      "trajectory_extent_m": 0.39693709071889455,
+      "trajectory_residual_rms_m": 0.017490339751417273,
+      "adjacent_edges": 2,
+      "trajectory_residual_after_solve_work": 0.021746287696799923,
+      "rotation_residual_median_deg": 0.5469374417256665,
+      "rotation_residual_max_deg": 1.189275660177024
+    },
+    "K028": {
+      "scale": 1.189884567032749,
+      "constrained": true,
+      "trajectory_prior_used": false,
+      "trajectory_scale": 1.176776539622045,
+      "trajectory_extent_m": 0.28317118333082253,
+      "trajectory_residual_rms_m": 0.015426138972457232,
+      "adjacent_edges": 2,
+      "trajectory_residual_after_solve_work": 0.015492967587043625,
+      "rotation_residual_median_deg": 0.7312733429519757,
+      "rotation_residual_max_deg": 1.3045467687720687
+    },
+    "K029": {
+      "scale": 1.2493125678166723,
+      "constrained": true,
+      "trajectory_prior_used": false,
+      "trajectory_scale": 1.3107466482894856,
+      "trajectory_extent_m": 0.2494370909648711,
+      "trajectory_residual_rms_m": 0.007867870095284576,
+      "adjacent_edges": 1,
+      "trajectory_residual_after_solve_work": 0.009456733567653355,
+      "rotation_residual_median_deg": 0.43836924368125435,
+      "rotation_residual_max_deg": 0.8920925110058522
+    }
+  },
+  "shared_edges": [
+    {
+      "a": "K000",
+      "b": "K001",
+      "shared_frames": [
+        15,
+        16,
+        18,
+        19
+      ],
+      "usable_shared_frames": 4,
+      "depth_ratio": 0.8641208708286285,
+      "linked": true,
+      "used_in_solve": true,
+      "residual_log_scale": 2.2204460492503128e-16
+    },
+    {
+      "a": "K001",
+      "b": "K002",
+      "shared_frames": [
+        30,
+        31,
+        33,
+        34
+      ],
+      "usable_shared_frames": 4,
+      "depth_ratio": 0.8971589207649231,
+      "linked": true,
+      "used_in_solve": true,
+      "residual_log_scale": -2.2204460492503136e-16
+    },
+    {
+      "a": "K002",
+      "b": "K003",
+      "shared_frames": [
+        45,
+        46,
+        48,
+        49
+      ],
+      "usable_shared_frames": 4,
+      "depth_ratio": 1.255980670452118,
+      "linked": true,
+      "used_in_solve": true,
+      "residual_log_scale": 0.001089274879616003
+    },
+    {
+      "a": "K003",
+      "b": "K004",
+      "shared_frames": [
+        60,
+        61,
+        63,
+        64
+      ],
+      "usable_shared_frames": 4,
+      "depth_ratio": 1.3343040347099304,
+      "linked": true,
+      "used_in_solve": true,
+      "residual_log_scale": 0.00184922109425504
+    },
+    {
+      "a": "K004",
+      "b": "K005",
+      "shared_frames": [
+        75,
+        76,
+        78,
+        79
+      ],
+      "usable_shared_frames": 4,
+      "depth_ratio": 0.6019614636898041,
+      "linked": true,
+      "used_in_solve": true,
+      "residual_log_scale": 0.002307270843061917
+    },
+    {
+      "a": "K005",
+      "b": "K006",
+      "shared_frames": [
+        90,
+        91,
+        93,
+        94
+      ],
+      "usable_shared_frames": 4,
+      "depth_ratio": 1.5515704154968262,
+      "linked": true,
+      "used_in_solve": true,
+      "residual_log_scale": 0.003314471683590428
+    },
+    {
+      "a": "K006",
+      "b": "K007",
+      "shared_frames": [
+        105,
+        106,
+        108,
+        109
+      ],
+      "usable_shared_frames": 4,
+      "depth_ratio": 0.8304649293422699,
+      "linked": true,
+      "used_in_solve": true,
+      "residual_log_scale": 0.005816639629492512
+    },
+    {
+      "a": "K007",
+      "b": "K008",
+      "shared_frames": [
+        120,
+        121,
+        123,
+        124
+      ],
+      "usable_shared_frames": 4,
+      "depth_ratio": 0.7983800768852234,
+      "linked": true,
+      "used_in_solve": true,
+      "residual_log_scale": 0.005816639629492954
+    },
+    {
+      "a": "K008",
+      "b": "K009",
+      "shared_frames": [
+        135,
+        136,
+        138,
+        139
+      ],
+      "usable_shared_frames": 4,
+      "depth_ratio": 1.026235580444336,
+      "linked": true,
+      "used_in_solve": true,
+      "residual_log_scale": 0.006694061126677833
+    },
+    {
+      "a": "K009",
+      "b": "K010",
+      "shared_frames": [
+        150,
+        151,
+        153,
+        154
+      ],
+      "usable_shared_frames": 4,
+      "depth_ratio": 1.2218697667121887,
+      "linked": true,
+      "used_in_solve": true,
+      "residual_log_scale": 0.008356033442718496
+    },
+    {
+      "a": "K010",
+      "b": "K011",
+      "shared_frames": [
+        165,
+        166,
+        168,
+        169
+      ],
+      "usable_shared_frames": 4,
+      "depth_ratio": 1.0640676617622375,
+      "linked": true,
+      "used_in_solve": true,
+      "residual_log_scale": 0.010106593515043637
+    },
+    {
+      "a": "K011",
+      "b": "K012",
+      "shared_frames": [
+        180,
+        181,
+        183,
+        184
+      ],
+      "usable_shared_frames": 4,
+      "depth_ratio": 1.0637999773025513,
+      "linked": true,
+      "used_in_solve": true,
+      "residual_log_scale": 0.010106593515043637
+    },
+    {
+      "a": "K012",
+      "b": "K013",
+      "shared_frames": [
+        195,
+        196,
+        198,
+        199
+      ],
+      "usable_shared_frames": 4,
+      "depth_ratio": 0.8899902701377869,
+      "linked": true,
+      "used_in_solve": true,
+      "residual_log_scale": 0.010106593515043855
+    },
+    {
+      "a": "K013",
+      "b": "K014",
+      "shared_frames": [
+        210,
+        211,
+        213,
+        214
+      ],
+      "usable_shared_frames": 4,
+      "depth_ratio": 0.8982211053371429,
+      "linked": true,
+      "used_in_solve": true,
+      "residual_log_scale": 0.010106593515043637
+    },
+    {
+      "a": "K014",
+      "b": "K015",
+      "shared_frames": [
+        225,
+        226,
+        228,
+        229
+      ],
+      "usable_shared_frames": 4,
+      "depth_ratio": 0.7690235376358032,
+      "linked": true,
+      "used_in_solve": true,
+      "residual_log_scale": 0.010106593515044515
+    },
+    {
+      "a": "K015",
+      "b": "K016",
+      "shared_frames": [
+        240,
+        241,
+        243,
+        244
+      ],
+      "usable_shared_frames": 4,
+      "depth_ratio": 1.6118877530097961,
+      "linked": true,
+      "used_in_solve": true,
+      "residual_log_scale": 0.010240748623875076
+    },
+    {
+      "a": "K016",
+      "b": "K017",
+      "shared_frames": [
+        255,
+        256,
+        258,
+        259
+      ],
+      "usable_shared_frames": 4,
+      "depth_ratio": 1.0681070685386658,
+      "linked": true,
+      "used_in_solve": true,
+      "residual_log_scale": 0.011239610240334073
+    },
+    {
+      "a": "K017",
+      "b": "K018",
+      "shared_frames": [
+        270,
+        271,
+        273,
+        274
+      ],
+      "usable_shared_frames": 4,
+      "depth_ratio": 0.6625920236110687,
+      "linked": true,
+      "used_in_solve": true,
+      "residual_log_scale": 0.01235287029594325
+    },
+    {
+      "a": "K018",
+      "b": "K019",
+      "shared_frames": [
+        285,
+        286,
+        288,
+        289
+      ],
+      "usable_shared_frames": 4,
+      "depth_ratio": 1.2917561531066895,
+      "linked": true,
+      "used_in_solve": true,
+      "residual_log_scale": 0.012352870295943688
+    },
+    {
+      "a": "K019",
+      "b": "K020",
+      "shared_frames": [
+        300,
+        301,
+        303,
+        304
+      ],
+      "usable_shared_frames": 4,
+      "depth_ratio": 1.0930225849151611,
+      "linked": true,
+      "used_in_solve": true,
+      "residual_log_scale": 0.01020358482805942
+    },
+    {
+      "a": "K020",
+      "b": "K021",
+      "shared_frames": [
+        315,
+        316,
+        318,
+        319
+      ],
+      "usable_shared_frames": 4,
+      "depth_ratio": 0.8094525039196014,
+      "linked": true,
+      "used_in_solve": true,
+      "residual_log_scale": 0.010101276414345915
+    },
+    {
+      "a": "K021",
+      "b": "K022",
+      "shared_frames": [
+        330,
+        331,
+        333,
+        334
+      ],
+      "usable_shared_frames": 4,
+      "depth_ratio": 0.9379622340202332,
+      "linked": true,
+      "used_in_solve": true,
+      "residual_log_scale": 0.010101276414346794
+    },
+    {
+      "a": "K022",
+      "b": "K023",
+      "shared_frames": [
+        345,
+        346,
+        348,
+        349
+      ],
+      "usable_shared_frames": 4,
+      "depth_ratio": 0.8033985793590546,
+      "linked": true,
+      "used_in_solve": true,
+      "residual_log_scale": 0.010101276414345915
+    },
+    {
+      "a": "K023",
+      "b": "K024",
+      "shared_frames": [
+        360,
+        361,
+        363,
+        364
+      ],
+      "usable_shared_frames": 4,
+      "depth_ratio": 0.8279468715190887,
+      "linked": true,
+      "used_in_solve": true,
+      "residual_log_scale": 0.007723916872506837
+    },
+    {
+      "a": "K024",
+      "b": "K025",
+      "shared_frames": [
+        375,
+        376,
+        378,
+        379
+      ],
+      "usable_shared_frames": 4,
+      "depth_ratio": 1.0405782461166382,
+      "linked": true,
+      "used_in_solve": true,
+      "residual_log_scale": 0.0037361187085879666
+    },
+    {
+      "a": "K025",
+      "b": "K026",
+      "shared_frames": [
+        390,
+        391,
+        393,
+        394
+      ],
+      "usable_shared_frames": 4,
+      "depth_ratio": 1.2317339181900024,
+      "linked": true,
+      "used_in_solve": true,
+      "residual_log_scale": 0.00151063484601294
+    },
+    {
+      "a": "K026",
+      "b": "K027",
+      "shared_frames": [
+        405,
+        406,
+        408,
+        409
+      ],
+      "usable_shared_frames": 4,
+      "depth_ratio": 0.7222127914428711,
+      "linked": true,
+      "used_in_solve": true,
+      "residual_log_scale": 0.0011167388990630204
+    },
+    {
+      "a": "K027",
+      "b": "K028",
+      "shared_frames": [
+        420,
+        421,
+        423,
+        424
+      ],
+      "usable_shared_frames": 4,
+      "depth_ratio": 1.1292603611946106,
+      "linked": true,
+      "used_in_solve": true,
+      "residual_log_scale": 4.440892098500625e-16
+    },
+    {
+      "a": "K028",
+      "b": "K029",
+      "shared_frames": [
+        435,
+        436,
+        438,
+        439
+      ],
+      "usable_shared_frames": 4,
+      "depth_ratio": 1.0499443411827087,
+      "linked": true,
+      "used_in_solve": true,
+      "residual_log_scale": 2.2204460492503128e-16
+    }
+  ],
+  "sensor_anchors": 0,
+  "independent_sensor_loads_before_scale_fit": 0
+}

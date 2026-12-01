@@ -1,0 +1,31 @@
+{
+  "passed": true,
+  "pageErrors": [],
+  "httpErrors": [],
+  "url": "http://127.0.0.1:38255/index.html",
+  "video": {
+    "seconds": 30,
+    "width": 640,
+    "height": 360,
+    "seekedToSecond": 10
+  },
+  "device": {
+    "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "software": true,
+    "quality": "high"
+  },
+  "gaussians": 662865,
+  "points": true,
+  "fullWebModelSha256": "b1eff1e430b297c87b81111bfb0c96ca994a8709b123d843045ae0b7831047a2",
+  "browserModelBytes": 12012190,
+  "initialCameraPosition": [
+    -1.117129443954387,
+    0.15542500503312517,
+    -1.63932113418781
+  ],
+  "movedCameraPosition": [
+    -1.0639033146397223,
+    0.15542500503312517,
+    -1.580971762359776
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "completed_steps": 2000,
+  "train_seconds": 20.242572710849345,
+  "final_gaussians": 662865,
+  "train_frames": 154,
+  "test_frames": 22,
+  "min_frame_visits": 12,
+  "max_frame_visits": 13,
+  "peak_allocated_gib": 0.9884324073791504,
+  "peak_reserved_gib": 1.359375,
+  "peak_cpu_rss_gib": 1.9175567626953125
+}

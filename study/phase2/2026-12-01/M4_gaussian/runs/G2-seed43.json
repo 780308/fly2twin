@@ -1,0 +1,641 @@
+{
+  "training_identity": {
+    "run": "G2-seed43",
+    "arm": "G2",
+    "seed": 43,
+    "settings": {
+      "steps": 15000,
+      "seed": 43,
+      "scale_densification": true,
+      "depth_lambda": 0.1,
+      "aniso_lambda": 0.1,
+      "audit_updates": true
+    },
+    "initial_sampling_seed": 42,
+    "initial_cloud": "/home/dongxianghong/projects/fly2twin_work/phase2_20261201/m4_production_d_01/support3/initial.npz",
+    "initial_sha256": "2c2a13761b951589460b4b1285a07396da94403824fc83d765560ad675b5b2d2",
+    "initial_indices_sha256": "32d6a33245d4c8166ee80b28fca0431397b5a15006c1944e50bac5752d9d93af",
+    "initial_points": 40000,
+    "depth_cache": "/home/dongxianghong/projects/fly2twin_work/truck/D/fuse/vggt-1b/cache",
+    "prepared": "/home/dongxianghong/projects/fly2twin_work/data/prepared/D",
+    "train_ids": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      135,
+      137,
+      138,
+      139,
+      140,
+      141,
+      142,
+      143,
+      145,
+      146,
+      147,
+      148,
+      149,
+      150,
+      151,
+      153,
+      154,
+      155,
+      156,
+      157,
+      158,
+      159,
+      161,
+      162,
+      163,
+      164,
+      165,
+      166,
+      167,
+      169,
+      170,
+      171,
+      172,
+      173,
+      174,
+      175,
+      177,
+      178,
+      179,
+      180,
+      181,
+      182,
+      183,
+      185,
+      186,
+      187,
+      188,
+      189,
+      190,
+      191,
+      193,
+      194,
+      195,
+      196,
+      197,
+      198,
+      199,
+      201,
+      202,
+      203,
+      204,
+      205,
+      206,
+      207,
+      209,
+      210,
+      211,
+      212,
+      213,
+      214,
+      215,
+      217,
+      218,
+      219,
+      220,
+      221,
+      222,
+      223,
+      225,
+      226,
+      227,
+      228,
+      229,
+      230,
+      231,
+      233,
+      234,
+      235,
+      236,
+      237,
+      238,
+      239,
+      241,
+      242,
+      243,
+      244,
+      245,
+      246,
+      247,
+      249,
+      250,
+      251
+    ],
+    "dev_ids": [
+      8,
+      16,
+      24,
+      32,
+      40,
+      48,
+      56,
+      64,
+      72,
+      80,
+      88,
+      96,
+      104,
+      112,
+      120,
+      128,
+      136,
+      144,
+      152,
+      160,
+      168,
+      176,
+      184,
+      192,
+      200,
+      208,
+      216,
+      224,
+      232,
+      240,
+      248
+    ],
+    "registered_matrix_sha256": "77fe552cf74ea41894837e80185abbb7b189c50c7501895d2382848c0c220d2f",
+    "git": "2e81a5a4ab85deb8097dce6f0eef5eb40c01cab7",
+    "normalization": {
+      "center": [
+        0.29649365869027094,
+        0.04057635436010549,
+        0.15140748910937576
+      ],
+      "work_units_per_normalized_unit": 3.6476272167762676,
+      "scene_scale": 1.0999999999999999
+    }
+  },
+  "training_statistics": {
+    "completed_steps": 15000,
+    "train_seconds": 139.07770091621205,
+    "final_gaussians": 652029,
+    "train_frames": 220,
+    "test_frames": 31,
+    "min_frame_visits": 68,
+    "max_frame_visits": 69,
+    "peak_allocated_gib": 0.9803433418273926,
+    "peak_reserved_gib": 1.466796875,
+    "peak_cpu_rss_gib": 2.1666030883789062,
+    "gaussian_optimizer_step_calls": {
+      "means": 15000,
+      "opacities": 15000,
+      "quats": 15000,
+      "scales": 15000,
+      "sh0": 15000,
+      "shN": 15000
+    },
+    "camera_optimizer_step_calls": 0
+  },
+  "initial_parameter_digest": {
+    "parameter_sha256": {
+      "means": "79bfc606fb93a7f8f9f8231f6f3c33b8f17d47370dbea581e9b6971c9464b460",
+      "opacities": "fdcfea175957fc91722ac86eb393bae9796047943eb8bc693ade772142d598e1",
+      "quats": "5bfb93ed950988c705616dbae05c4cbcad63837b5b246d2f6d35ea5905e3ac67",
+      "scales": "689f40135d78bd3bf4d03f463a3b02a7f314118d0ac23d326a2dcf29cbbd5471",
+      "sh0": "f724fd21849bd2850930d4b38f8a42c34c4eece43fee7eb9f6215be6bfed69b7",
+      "shN": "4f8e006788058cdc3574f711d9adc4a35932d34b9fb3e2a567e6218caa000a8c"
+    },
+    "plan": {
+      "steps": 15000,
+      "sh_interval": 500,
+      "strategy": {
+        "refine_start_iter": 250,
+        "refine_stop_iter": 7500,
+        "reset_every": 1500,
+        "refine_every": 50
+      }
+    }
+  },
+  "fixed_view_score": {
+    "views": 31,
+    "resolution": [
+      640,
+      357
+    ],
+    "fixed_poses": true,
+    "degree": 3,
+    "metrics": {
+      "psnr": {
+        "mean": 17.999462081540017,
+        "median": 18.422884941101074
+      },
+      "ssim": {
+        "mean": 0.7159562110900879,
+        "median": 0.7230008840560913
+      },
+      "alpha_above_half": {
+        "mean": 0.9907197354748353,
+        "median": 0.993264180672269
+      },
+      "lpips_alex": {
+        "mean": 0.2495655544823216,
+        "median": 0.2115611881017685
+      }
+    },
+    "worst": {
+      "frame_id": 48,
+      "psnr": 10.546948909759521,
+      "ssim": 0.5279619097709656,
+      "valid_pixels": 228480,
+      "ssim_centers": 218610,
+      "alpha_above_half": 0.9962885154061625,
+      "lpips_alex": 0.5593401193618774,
+      "reload_max_channel": 5,
+      "reload_mean_channel": 0.000169234360410831
+    },
+    "middle": {
+      "frame_id": 176,
+      "psnr": 18.422884941101074,
+      "ssim": 0.7572451829910278,
+      "valid_pixels": 228480,
+      "ssim_centers": 218610,
+      "alpha_above_half": 0.9981311274509804,
+      "lpips_alex": 0.1847798377275467,
+      "reload_max_channel": 1,
+      "reload_mean_channel": 9.92063492063492e-05
+    },
+    "best": {
+      "frame_id": 192,
+      "psnr": 23.08323621749878,
+      "ssim": 0.8439345955848694,
+      "valid_pixels": 228480,
+      "ssim_centers": 218610,
+      "alpha_above_half": 0.9885329131652661,
+      "lpips_alex": 0.1511325091123581,
+      "reload_max_channel": 1,
+      "reload_mean_channel": 8.899393090569561e-05
+    }
+  },
+  "independent_reload": {
+    "max_channel": 6,
+    "worst_frame_mean": 0.0003238795518207283,
+    "source_sha256": "ea11dacb0f8099a8eab53f8f51523e63acaf3d8ef2a2d272bec67fb3db03fc59"
+  },
+  "reload_cost": {
+    "load_seconds": 0.47865404887124896,
+    "validation_and_evaluation_seconds": 2.5924154464155436,
+    "peak_allocated_mib": 410.9072265625,
+    "peak_reserved_mib": 502.0,
+    "model_bytes": 161704723
+  },
+  "walkthrough": {
+    "seconds": 30.0,
+    "resolution": [
+      640,
+      356
+    ],
+    "fps": 24,
+    "decoded_frames": 720,
+    "codec": "h264",
+    "exploration_begins_s": 24.0,
+    "trajectory_parameter": "ordered training cameras",
+    "max_offset_work": 0.3282468396625295,
+    "gpu_render_and_encode_wall_s": 5.530061034951359,
+    "source_sha256": "ea11dacb0f8099a8eab53f8f51523e63acaf3d8ef2a2d272bec67fb3db03fc59",
+    "video_sha256": "34453bfcc6af3fca43ff7c6ef6d055e9c7da202466823743aa8a4ddb97366292",
+    "worst_alpha": {
+      "capture": {
+        "frame": 186,
+        "seconds": 7.75,
+        "segment": "capture",
+        "alpha_lt_01": 0.0012816011235955056,
+        "adjacent_rgb_mae": 0.1325012103606875,
+        "median_depth_work": 1.9233481884002686
+      },
+      "exploration": {
+        "frame": 637,
+        "seconds": 26.541666666666668,
+        "segment": "exploration",
+        "alpha_lt_01": 0.001290379213483146,
+        "adjacent_rgb_mae": 0.08295931927297669,
+        "median_depth_work": 2.3162598609924316
+      }
+    },
+    "largest_adjacent_difference": {
+      "frame": 139,
+      "seconds": 5.791666666666667,
+      "segment": "capture",
+      "alpha_lt_01": 0.00016678370786516855,
+      "adjacent_rgb_mae": 0.268857293431776,
+      "median_depth_work": 1.3866937160491943
+    }
+  },
+  "resources": {
+    "train": {
+      "run": "G2-seed43",
+      "stage": "train",
+      "argv": [
+        "/home/dongxianghong/projects/fly2twin_work/environment/native/bin/python",
+        "-u",
+        "/home/dongxianghong/projects/fly2twin_phase2_20261201/study/phase2/2026-12-01/M4_gaussian/run_arm.py",
+        "train",
+        "/home/dongxianghong/projects/fly2twin_work/phase2_20261201/m4_production_d_01/G2-seed43",
+        "G2",
+        "43"
+      ],
+      "exit_code": 0,
+      "failure": null,
+      "wall_seconds": 140.88873213110492,
+      "gpu_admission": {
+        "uuid": "GPU-5a792e18-40f8-49ab-96c5-7bddf4a77dba",
+        "driver": "580.142",
+        "free_mib": 6523,
+        "temperature_c": 46,
+        "utilization_pct": 0
+      },
+      "reserve_mib": 1305,
+      "minimum_free_mib": 4481,
+      "maximum_temperature_c": 55
+    },
+    "export": {
+      "run": "G2-seed43",
+      "stage": "export",
+      "argv": [
+        "/home/dongxianghong/projects/fly2twin_work/environment/native/bin/python",
+        "-u",
+        "/home/dongxianghong/projects/fly2twin_phase2_20261201/study/phase2/2026-12-01/M4_gaussian/run_arm.py",
+        "export",
+        "/home/dongxianghong/projects/fly2twin_work/phase2_20261201/m4_production_d_01/G2-seed43",
+        "G2",
+        "43"
+      ],
+      "exit_code": 0,
+      "failure": null,
+      "wall_seconds": 1.4391889530234039,
+      "gpu_admission": null,
+      "reserve_mib": null,
+      "minimum_free_mib": null,
+      "maximum_temperature_c": null
+    },
+    "checkpoint": {
+      "run": "G2-seed43",
+      "stage": "checkpoint",
+      "argv": [
+        "/home/dongxianghong/projects/fly2twin_work/environment/native/bin/python",
+        "-u",
+        "/home/dongxianghong/projects/fly2twin_phase2_20261201/study/phase2/2026-12-01/M4_gaussian/run_arm.py",
+        "checkpoint",
+        "/home/dongxianghong/projects/fly2twin_work/phase2_20261201/m4_production_d_01/G2-seed43",
+        "G2",
+        "43"
+      ],
+      "exit_code": 0,
+      "failure": null,
+      "wall_seconds": 3.521360586863011,
+      "gpu_admission": {
+        "uuid": "GPU-5a792e18-40f8-49ab-96c5-7bddf4a77dba",
+        "driver": "580.142",
+        "free_mib": 6523,
+        "temperature_c": 37,
+        "utilization_pct": 0
+      },
+      "reserve_mib": 1305,
+      "minimum_free_mib": 5289,
+      "maximum_temperature_c": 39
+    },
+    "reopen": {
+      "run": "G2-seed43",
+      "stage": "reopen",
+      "argv": [
+        "/home/dongxianghong/projects/fly2twin_work/environment/native/bin/python",
+        "-u",
+        "/home/dongxianghong/projects/fly2twin_phase2_20261201/study/phase2/2026-12-01/M4_gaussian/run_arm.py",
+        "reopen",
+        "/home/dongxianghong/projects/fly2twin_work/phase2_20261201/m4_production_d_01/G2-seed43",
+        "G2",
+        "43"
+      ],
+      "exit_code": 0,
+      "failure": null,
+      "wall_seconds": 4.252335181925446,
+      "gpu_admission": {
+        "uuid": "GPU-5a792e18-40f8-49ab-96c5-7bddf4a77dba",
+        "driver": "580.142",
+        "free_mib": 6523,
+        "temperature_c": 39,
+        "utilization_pct": 8
+      },
+      "reserve_mib": 1305,
+      "minimum_free_mib": 5289,
+      "maximum_temperature_c": 39
+    },
+    "video": {
+      "run": "G2-seed43",
+      "stage": "video",
+      "argv": [
+        "/home/dongxianghong/projects/fly2twin_work/environment/native/bin/python",
+        "-u",
+        "-m",
+        "scripts.truck.walkthrough",
+        "/home/dongxianghong/projects/fly2twin_work/phase2_20261201/m4_production_d_01/G2-seed43",
+        "--width",
+        "640",
+        "--fps",
+        "24",
+        "--seconds",
+        "30"
+      ],
+      "exit_code": 0,
+      "failure": null,
+      "wall_seconds": 7.069295973982662,
+      "gpu_admission": {
+        "uuid": "GPU-5a792e18-40f8-49ab-96c5-7bddf4a77dba",
+        "driver": "580.142",
+        "free_mib": 6523,
+        "temperature_c": 39,
+        "utilization_pct": 6
+      },
+      "reserve_mib": 1305,
+      "minimum_free_mib": 5363,
+      "maximum_temperature_c": 40
+    }
+  },
+  "files": {
+    "train/step-2000.pt": {
+      "bytes": 50583277,
+      "sha256": "64599bb7ef2545aa58ebf95f26587203389729eddf02a01bf96fffc51c20cb77"
+    },
+    "train/step-4000.pt": {
+      "bytes": 107775277,
+      "sha256": "63f39468abe874c56a66b3eea9c21b69b43e4dcf76c26ac42a3f0025030a339b"
+    },
+    "train/final.pt": {
+      "bytes": 153883645,
+      "sha256": "4661af8f1cb1b5a233e7d16ce4edfe6ab3e6fb053f4aecca673d6aa4053e17ed"
+    },
+    "train/train_visits.npz": {
+      "bytes": 4036,
+      "sha256": "0acf8a82f9ab3b0b657b201e86d668217e19effb1ecc0e41c9b3803bcc2b0d71"
+    },
+    "train/frame_sequence.npy": {
+      "bytes": 120128,
+      "sha256": "a5a1c6eb854d09158e79ef1c41956802a0cec369ce4517e948bd46321daeb2fa"
+    },
+    "train/curve.csv": {
+      "bytes": 10077,
+      "sha256": "177df3fdcebdcd9c6714ad9bcd8ae6ba4638ee88a33918f40543073e72115029"
+    },
+    "train/topology_events.json": {
+      "bytes": 29335,
+      "sha256": "52f7bd42924e6758cf741d2f02596a90ebb2cd4f63d66f6fdda6413d011b8d58"
+    },
+    "export/gaussians.ply": {
+      "bytes": 161704723,
+      "sha256": "ea11dacb0f8099a8eab53f8f51523e63acaf3d8ef2a2d272bec67fb3db03fc59"
+    },
+    "export/cloud.ply": {
+      "bytes": 3306135,
+      "sha256": "19f45dbcf9ed248224529cd2164b04127c8eb0773f6067d06aa2ad690ae41bb3"
+    },
+    "export/cameras.npz": {
+      "bytes": 55484,
+      "sha256": "35ffc9c6e9fa815167f331d068cb33d261c4016e0f39f70794a9c2fda0e38c80"
+    },
+    "export/scene.json": {
+      "bytes": 260860,
+      "sha256": "d7a9218c8811b87c9d49d9eb4212f4cb9d55c25be2b853744ccddb5bd1ea4fb9"
+    },
+    "evaluation/ply/views.csv": {
+      "bytes": 3796,
+      "sha256": "56b12eb533f9b03c42a8bceb44f93f1f96c71b9ce0cf4eb32f2f417f975d4467"
+    },
+    "evaluation/final/views.csv": {
+      "bytes": 2998,
+      "sha256": "283c1e19cb11470aa7d6a54a47c874731147aa968831af3cc7c00841fb91e888"
+    },
+    "evaluation/geometry.csv": {
+      "bytes": 2236,
+      "sha256": "a7e0e7b47601a7c3aecef0e34037879f376ed6167ba62a567cc36fac4510a769"
+    },
+    "video/walkthrough.mp4": {
+      "bytes": 11930086,
+      "sha256": "34453bfcc6af3fca43ff7c6ef6d055e9c7da202466823743aa8a4ddb97366292"
+    },
+    "video/per-frame.csv": {
+      "bytes": 56967,
+      "sha256": "ff951e2421f67fd51f4270174c40d80969b4b3c8633ff581ab9634d6794e1975"
+    }
+  },
+  "run_dir": "/home/dongxianghong/projects/fly2twin_work/phase2_20261201/m4_production_d_01/G2-seed43",
+  "topology_event_count": 144
+}

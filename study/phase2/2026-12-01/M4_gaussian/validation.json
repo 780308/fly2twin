@@ -1,0 +1,377 @@
+{
+  "run_count": 6,
+  "view_count": 186,
+  "curve_count": 366,
+  "paired_initialization_and_frame_order_verified": true,
+  "pareto_directions": {
+    "psnr_mean": 1,
+    "ssim_mean": 1,
+    "lpips_alex_mean": -1,
+    "worst_psnr": 1,
+    "hit_5cm": 1,
+    "hit_10cm": 1,
+    "train_seconds": -1,
+    "peak_device_used_delta_mib": -1,
+    "ply_bytes": -1
+  },
+  "worst_5_by_psnr": {
+    "G0-seed42": [
+      {
+        "frame_id": "56",
+        "psnr": "12.841635942459106",
+        "ssim": "0.6133065819740295",
+        "valid_pixels": "228480",
+        "ssim_centers": "218610",
+        "alpha_above_half": "1.0",
+        "lpips_alex": "0.3502439260482788",
+        "reload_max_channel": "1",
+        "reload_mean_channel": "0.00022175536881419234"
+      },
+      {
+        "frame_id": "112",
+        "psnr": "15.418500900268555",
+        "ssim": "0.6047745943069458",
+        "valid_pixels": "228480",
+        "ssim_centers": "218610",
+        "alpha_above_half": "0.9814819677871148",
+        "lpips_alex": "0.2649075984954834",
+        "reload_max_channel": "3",
+        "reload_mean_channel": "0.00013567927170868348"
+      },
+      {
+        "frame_id": "64",
+        "psnr": "15.658906698226929",
+        "ssim": "0.6883838772773743",
+        "valid_pixels": "228480",
+        "ssim_centers": "218610",
+        "alpha_above_half": "0.9936974789915967",
+        "lpips_alex": "0.3230421543121338",
+        "reload_max_channel": "2",
+        "reload_mean_channel": "0.0002742763772175537"
+      },
+      {
+        "frame_id": "128",
+        "psnr": "15.995326042175293",
+        "ssim": "0.6668403744697571",
+        "valid_pixels": "228480",
+        "ssim_centers": "218610",
+        "alpha_above_half": "0.990953256302521",
+        "lpips_alex": "0.2986180782318115",
+        "reload_max_channel": "2",
+        "reload_mean_channel": "0.0001794467787114846"
+      },
+      {
+        "frame_id": "232",
+        "psnr": "16.496756076812744",
+        "ssim": "0.6977288126945496",
+        "valid_pixels": "228480",
+        "ssim_centers": "218610",
+        "alpha_above_half": "0.9837578781512605",
+        "lpips_alex": "0.21324346959590912",
+        "reload_max_channel": "1",
+        "reload_mean_channel": "0.00015172735760971055"
+      }
+    ],
+    "G1-seed42": [
+      {
+        "frame_id": "48",
+        "psnr": "10.69272756576538",
+        "ssim": "0.5806249976158142",
+        "valid_pixels": "228480",
+        "ssim_centers": "218610",
+        "alpha_above_half": "0.9769564075630253",
+        "lpips_alex": "0.5287829041481018",
+        "reload_max_channel": "1",
+        "reload_mean_channel": "0.0001385971055088702"
+      },
+      {
+        "frame_id": "112",
+        "psnr": "15.624154806137085",
+        "ssim": "0.6086443066596985",
+        "valid_pixels": "228480",
+        "ssim_centers": "218610",
+        "alpha_above_half": "0.9692883403361344",
+        "lpips_alex": "0.2560160756111145",
+        "reload_max_channel": "1",
+        "reload_mean_channel": "0.0001385971055088702"
+      },
+      {
+        "frame_id": "120",
+        "psnr": "15.780808925628662",
+        "ssim": "0.6773015856742859",
+        "valid_pixels": "228480",
+        "ssim_centers": "218610",
+        "alpha_above_half": "0.9553527661064426",
+        "lpips_alex": "0.22230345010757446",
+        "reload_max_channel": "11",
+        "reload_mean_channel": "0.0003603524743230626"
+      },
+      {
+        "frame_id": "232",
+        "psnr": "16.472879648208618",
+        "ssim": "0.7123110890388489",
+        "valid_pixels": "228480",
+        "ssim_centers": "218610",
+        "alpha_above_half": "0.9867296918767507",
+        "lpips_alex": "0.20175877213478088",
+        "reload_max_channel": "1",
+        "reload_mean_channel": "0.0001502684407096172"
+      },
+      {
+        "frame_id": "104",
+        "psnr": "16.781362295150757",
+        "ssim": "0.6786015629768372",
+        "valid_pixels": "228480",
+        "ssim_centers": "218610",
+        "alpha_above_half": "0.9800682773109244",
+        "lpips_alex": "0.20386020839214325",
+        "reload_max_channel": "1",
+        "reload_mean_channel": "9.628851540616246e-05"
+      }
+    ],
+    "G2-seed42": [
+      {
+        "frame_id": "88",
+        "psnr": "12.17634916305542",
+        "ssim": "0.6602178812026978",
+        "valid_pixels": "228480",
+        "ssim_centers": "218610",
+        "alpha_above_half": "0.9997855392156862",
+        "lpips_alex": "0.35269343852996826",
+        "reload_max_channel": "1",
+        "reload_mean_channel": "0.00014151493930905697"
+      },
+      {
+        "frame_id": "128",
+        "psnr": "12.186436653137207",
+        "ssim": "0.47532764077186584",
+        "valid_pixels": "228480",
+        "ssim_centers": "218610",
+        "alpha_above_half": "1.0",
+        "lpips_alex": "0.7548106908798218",
+        "reload_max_channel": "1",
+        "reload_mean_channel": "8.024042950513539e-05"
+      },
+      {
+        "frame_id": "112",
+        "psnr": "13.037567138671875",
+        "ssim": "0.5781404376029968",
+        "valid_pixels": "228480",
+        "ssim_centers": "218610",
+        "alpha_above_half": "0.9668679971988795",
+        "lpips_alex": "0.31519997119903564",
+        "reload_max_channel": "1",
+        "reload_mean_channel": "0.00011087768440709617"
+      },
+      {
+        "frame_id": "48",
+        "psnr": "13.456240892410278",
+        "ssim": "0.6182977557182312",
+        "valid_pixels": "228480",
+        "ssim_centers": "218610",
+        "alpha_above_half": "0.990406162464986",
+        "lpips_alex": "0.41491392254829407",
+        "reload_max_channel": "1",
+        "reload_mean_channel": "8.169934640522875e-05"
+      },
+      {
+        "frame_id": "64",
+        "psnr": "14.293597936630249",
+        "ssim": "0.6415455937385559",
+        "valid_pixels": "228480",
+        "ssim_centers": "218610",
+        "alpha_above_half": "0.99375",
+        "lpips_alex": "0.4307015836238861",
+        "reload_max_channel": "1",
+        "reload_mean_channel": "0.00023488562091503269"
+      }
+    ],
+    "G0-seed43": [
+      {
+        "frame_id": "232",
+        "psnr": "14.611918926239014",
+        "ssim": "0.6214370727539062",
+        "valid_pixels": "228480",
+        "ssim_centers": "218610",
+        "alpha_above_half": "0.9876838235294118",
+        "lpips_alex": "0.31581127643585205",
+        "reload_max_channel": "1",
+        "reload_mean_channel": "0.00026552287581699344"
+      },
+      {
+        "frame_id": "248",
+        "psnr": "15.26110291481018",
+        "ssim": "0.6182781457901001",
+        "valid_pixels": "228480",
+        "ssim_centers": "218610",
+        "alpha_above_half": "0.9981705182072829",
+        "lpips_alex": "0.4327996075153351",
+        "reload_max_channel": "2",
+        "reload_mean_channel": "0.0001502684407096172"
+      },
+      {
+        "frame_id": "48",
+        "psnr": "15.434057712554932",
+        "ssim": "0.6840564608573914",
+        "valid_pixels": "228480",
+        "ssim_centers": "218610",
+        "alpha_above_half": "0.9996673669467787",
+        "lpips_alex": "0.3757643699645996",
+        "reload_max_channel": "1",
+        "reload_mean_channel": "0.00010066526610644257"
+      },
+      {
+        "frame_id": "64",
+        "psnr": "15.68551778793335",
+        "ssim": "0.7025575041770935",
+        "valid_pixels": "228480",
+        "ssim_centers": "218610",
+        "alpha_above_half": "0.9944721638655463",
+        "lpips_alex": "0.3094123303890228",
+        "reload_max_channel": "1",
+        "reload_mean_channel": "0.0001590219421101774"
+      },
+      {
+        "frame_id": "112",
+        "psnr": "15.903873443603516",
+        "ssim": "0.6113428473472595",
+        "valid_pixels": "228480",
+        "ssim_centers": "218610",
+        "alpha_above_half": "0.9794424019607844",
+        "lpips_alex": "0.26401031017303467",
+        "reload_max_channel": "1",
+        "reload_mean_channel": "0.00012838468720821662"
+      }
+    ],
+    "G1-seed43": [
+      {
+        "frame_id": "88",
+        "psnr": "13.111305236816406",
+        "ssim": "0.7076491117477417",
+        "valid_pixels": "228480",
+        "ssim_centers": "218610",
+        "alpha_above_half": "0.9892682072829132",
+        "lpips_alex": "0.2455829530954361",
+        "reload_max_channel": "1",
+        "reload_mean_channel": "0.00011525443510737628"
+      },
+      {
+        "frame_id": "112",
+        "psnr": "15.158886909484863",
+        "ssim": "0.6019360423088074",
+        "valid_pixels": "228480",
+        "ssim_centers": "218610",
+        "alpha_above_half": "0.9835434173669467",
+        "lpips_alex": "0.2774541676044464",
+        "reload_max_channel": "1",
+        "reload_mean_channel": "0.00011671335200746966"
+      },
+      {
+        "frame_id": "248",
+        "psnr": "15.521456003189087",
+        "ssim": "0.6616711616516113",
+        "valid_pixels": "228480",
+        "ssim_centers": "218610",
+        "alpha_above_half": "0.9960653011204482",
+        "lpips_alex": "0.3422001600265503",
+        "reload_max_channel": "1",
+        "reload_mean_channel": "0.00013422035480859011"
+      },
+      {
+        "frame_id": "120",
+        "psnr": "16.417231559753418",
+        "ssim": "0.67222660779953",
+        "valid_pixels": "228480",
+        "ssim_centers": "218610",
+        "alpha_above_half": "0.9792410714285714",
+        "lpips_alex": "0.21920832991600037",
+        "reload_max_channel": "1",
+        "reload_mean_channel": "7.294584500466853e-05"
+      },
+      {
+        "frame_id": "104",
+        "psnr": "16.98648691177368",
+        "ssim": "0.6730148792266846",
+        "valid_pixels": "228480",
+        "ssim_centers": "218610",
+        "alpha_above_half": "0.9887298669467787",
+        "lpips_alex": "0.21198979020118713",
+        "reload_max_channel": "1",
+        "reload_mean_channel": "0.00012109010270774977"
+      }
+    ],
+    "G2-seed43": [
+      {
+        "frame_id": "48",
+        "psnr": "10.546948909759521",
+        "ssim": "0.5279619097709656",
+        "valid_pixels": "228480",
+        "ssim_centers": "218610",
+        "alpha_above_half": "0.9962885154061625",
+        "lpips_alex": "0.5593401193618774",
+        "reload_max_channel": "5",
+        "reload_mean_channel": "0.000169234360410831"
+      },
+      {
+        "frame_id": "128",
+        "psnr": "12.106825113296509",
+        "ssim": "0.5047253966331482",
+        "valid_pixels": "228480",
+        "ssim_centers": "218610",
+        "alpha_above_half": "0.9999474789915966",
+        "lpips_alex": "0.6766844987869263",
+        "reload_max_channel": "1",
+        "reload_mean_channel": "6.711017740429506e-05"
+      },
+      {
+        "frame_id": "112",
+        "psnr": "14.212402105331421",
+        "ssim": "0.6002760529518127",
+        "valid_pixels": "228480",
+        "ssim_centers": "218610",
+        "alpha_above_half": "0.9735556722689076",
+        "lpips_alex": "0.2949300706386566",
+        "reload_max_channel": "1",
+        "reload_mean_channel": "0.00012546685340802987"
+      },
+      {
+        "frame_id": "80",
+        "psnr": "14.465123414993286",
+        "ssim": "0.620062530040741",
+        "valid_pixels": "228480",
+        "ssim_centers": "218610",
+        "alpha_above_half": "0.9999912464985994",
+        "lpips_alex": "0.5106081366539001",
+        "reload_max_channel": "1",
+        "reload_mean_channel": "0.00010212418300653595"
+      },
+      {
+        "frame_id": "248",
+        "psnr": "14.810901880264282",
+        "ssim": "0.6522199511528015",
+        "valid_pixels": "228480",
+        "ssim_centers": "218610",
+        "alpha_above_half": "0.9978991596638656",
+        "lpips_alex": "0.38490352034568787",
+        "reload_max_channel": "1",
+        "reload_mean_channel": "0.00013276143790849672"
+      }
+    ]
+  },
+  "fixed_view_panels": {
+    "42": {
+      "baseline_worst_frame": 56,
+      "paired_largest_drop_frames": {
+        "G1": 48,
+        "G2": 48
+      }
+    },
+    "43": {
+      "baseline_worst_frame": 232,
+      "paired_largest_drop_frames": {
+        "G1": 88,
+        "G2": 128
+      }
+    }
+  }
+}

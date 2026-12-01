@@ -1,0 +1,352 @@
+{
+  "source_depth": "/home/dongxianghong/projects/fly2twin_work/phase2_20261201/m7_video_01/depth_bf16",
+  "method": "facebook/VGGT-1B original camera and DPT depth heads",
+  "units": "arbitrary work units",
+  "physical_scale_known": false,
+  "minimum_trajectory_extent_work": 0.3,
+  "windows": {
+    "K000": {
+      "scale": 2.2690815753708304,
+      "constrained": true,
+      "trajectory_prior_used": true,
+      "trajectory_scale": 2.8270389226030237,
+      "trajectory_extent_m": 0.42830544304345747,
+      "trajectory_residual_rms_m": 0.012346230993830124,
+      "adjacent_edges": 1,
+      "trajectory_residual_after_solve_work": 0.04127494085313487,
+      "rotation_residual_median_deg": 0.24950591108174475,
+      "rotation_residual_max_deg": 1.0880881581907675
+    },
+    "K001": {
+      "scale": 2.2439158657223315,
+      "constrained": true,
+      "trajectory_prior_used": true,
+      "trajectory_scale": 2.6842580551661044,
+      "trajectory_extent_m": 0.5753377101877555,
+      "trajectory_residual_rms_m": 0.027770893055094947,
+      "adjacent_edges": 2,
+      "trajectory_residual_after_solve_work": 0.06373966825350191,
+      "rotation_residual_median_deg": 0.5539871954745494,
+      "rotation_residual_max_deg": 1.4744947154500647
+    },
+    "K002": {
+      "scale": 2.3600226621619056,
+      "constrained": true,
+      "trajectory_prior_used": true,
+      "trajectory_scale": 2.6394987434251154,
+      "trajectory_extent_m": 0.7160147095360039,
+      "trajectory_residual_rms_m": 0.03745149555531956,
+      "adjacent_edges": 2,
+      "trajectory_residual_after_solve_work": 0.05912512401876811,
+      "rotation_residual_median_deg": 1.2195192739971579,
+      "rotation_residual_max_deg": 2.3876678718817264
+    },
+    "K003": {
+      "scale": 2.435569402554176,
+      "constrained": true,
+      "trajectory_prior_used": true,
+      "trajectory_scale": 2.636210262746179,
+      "trajectory_extent_m": 0.9425755424150747,
+      "trajectory_residual_rms_m": 0.034986400118403614,
+      "adjacent_edges": 2,
+      "trajectory_residual_after_solve_work": 0.05590210900837307,
+      "rotation_residual_median_deg": 1.3181947385676882,
+      "rotation_residual_max_deg": 2.8097528701056858
+    },
+    "K004": {
+      "scale": 2.4098687375723724,
+      "constrained": true,
+      "trajectory_prior_used": true,
+      "trajectory_scale": 2.4374264360947397,
+      "trajectory_extent_m": 1.013597656240612,
+      "trajectory_residual_rms_m": 0.03606733716394554,
+      "adjacent_edges": 2,
+      "trajectory_residual_after_solve_work": 0.03665885446539831,
+      "rotation_residual_median_deg": 1.2498900432781697,
+      "rotation_residual_max_deg": 3.143350459894531
+    },
+    "K005": {
+      "scale": 2.230284954956008,
+      "constrained": true,
+      "trajectory_prior_used": true,
+      "trajectory_scale": 2.1909966907630034,
+      "trajectory_extent_m": 0.9979026020755905,
+      "trajectory_residual_rms_m": 0.019725469659115414,
+      "adjacent_edges": 2,
+      "trajectory_residual_after_solve_work": 0.022372019949886454,
+      "rotation_residual_median_deg": 1.2535510570919397,
+      "rotation_residual_max_deg": 2.7593597439215394
+    },
+    "K006": {
+      "scale": 2.4452699534567666,
+      "constrained": true,
+      "trajectory_prior_used": true,
+      "trajectory_scale": 2.4548648610813593,
+      "trajectory_extent_m": 0.8121151224708199,
+      "trajectory_residual_rms_m": 0.01620014724546996,
+      "adjacent_edges": 2,
+      "trajectory_residual_after_solve_work": 0.01631653414552556,
+      "rotation_residual_median_deg": 1.1723672339751219,
+      "rotation_residual_max_deg": 2.7770484324828555
+    },
+    "K007": {
+      "scale": 2.560305072843079,
+      "constrained": true,
+      "trajectory_prior_used": true,
+      "trajectory_scale": 2.3910372148216723,
+      "trajectory_extent_m": 0.6013337798245058,
+      "trajectory_residual_rms_m": 0.028540987260875336,
+      "adjacent_edges": 2,
+      "trajectory_residual_after_solve_work": 0.03441249503345198,
+      "rotation_residual_median_deg": 0.5772871686165435,
+      "rotation_residual_max_deg": 1.8384898568001196
+    },
+    "K008": {
+      "scale": 2.5687180147347415,
+      "constrained": true,
+      "trajectory_prior_used": false,
+      "trajectory_scale": 2.6400156895097115,
+      "trajectory_extent_m": 0.21691030161770508,
+      "trajectory_residual_rms_m": 0.01588641781363908,
+      "adjacent_edges": 2,
+      "trajectory_residual_after_solve_work": 0.0164602667282933,
+      "rotation_residual_median_deg": 0.5057772756330712,
+      "rotation_residual_max_deg": 0.8844050660891171
+    },
+    "K009": {
+      "scale": 2.0258389247793698,
+      "constrained": true,
+      "trajectory_prior_used": true,
+      "trajectory_scale": 1.9704388265293724,
+      "trajectory_extent_m": 0.9122380182392744,
+      "trajectory_residual_rms_m": 0.010797298601615093,
+      "adjacent_edges": 2,
+      "trajectory_residual_after_solve_work": 0.018198184623134654,
+      "rotation_residual_median_deg": 1.3157900001648268,
+      "rotation_residual_max_deg": 2.1872543458468807
+    },
+    "K010": {
+      "scale": 2.0616037170723827,
+      "constrained": true,
+      "trajectory_prior_used": true,
+      "trajectory_scale": 1.9828728093530565,
+      "trajectory_extent_m": 1.0402173420412955,
+      "trajectory_residual_rms_m": 0.014957756133936505,
+      "adjacent_edges": 2,
+      "trajectory_residual_after_solve_work": 0.028650492811091045,
+      "rotation_residual_median_deg": 1.6479230330388126,
+      "rotation_residual_max_deg": 3.378242743297779
+    },
+    "K011": {
+      "scale": 2.173576942914748,
+      "constrained": true,
+      "trajectory_prior_used": true,
+      "trajectory_scale": 1.9903726896864107,
+      "trajectory_extent_m": 1.012010355198006,
+      "trajectory_residual_rms_m": 0.018071839277462705,
+      "adjacent_edges": 2,
+      "trajectory_residual_after_solve_work": 0.05396993411416862,
+      "rotation_residual_median_deg": 1.1760577213690468,
+      "rotation_residual_max_deg": 3.672569377060011
+    },
+    "K012": {
+      "scale": 2.1746790560827383,
+      "constrained": true,
+      "trajectory_prior_used": true,
+      "trajectory_scale": 1.9464560386649556,
+      "trajectory_extent_m": 0.6285201166788921,
+      "trajectory_residual_rms_m": 0.010718969520638135,
+      "adjacent_edges": 1,
+      "trajectory_residual_after_solve_work": 0.042968935046291255,
+      "rotation_residual_median_deg": 1.0406810401666304,
+      "rotation_residual_max_deg": 2.0412788548559258
+    }
+  },
+  "shared_depth_edges": [
+    {
+      "a": "K000",
+      "b": "K001",
+      "shared_frames": [
+        254,
+        284,
+        321,
+        347
+      ],
+      "usable_shared_frames": 4,
+      "depth_ratio": 0.9933508038520813,
+      "linked": true,
+      "used_in_solve": true,
+      "residual_log_scale": -0.004481262777227752
+    },
+    {
+      "a": "K001",
+      "b": "K002",
+      "shared_frames": [
+        522,
+        547,
+        563,
+        581
+      ],
+      "usable_shared_frames": 4,
+      "depth_ratio": 1.0634519457817078,
+      "linked": true,
+      "used_in_solve": true,
+      "residual_log_scale": -0.011071442026312817
+    },
+    {
+      "a": "K002",
+      "b": "K003",
+      "shared_frames": [
+        806,
+        824,
+        848,
+        863
+      ],
+      "usable_shared_frames": 4,
+      "depth_ratio": 1.0501742362976074,
+      "linked": true,
+      "used_in_solve": true,
+      "residual_log_scale": -0.01744674125376281
+    },
+    {
+      "a": "K003",
+      "b": "K004",
+      "shared_frames": [
+        1048,
+        1090,
+        1118,
+        1131
+      ],
+      "usable_shared_frames": 4,
+      "depth_ratio": 1.0147609114646912,
+      "linked": true,
+      "used_in_solve": true,
+      "residual_log_scale": -0.025261319340124676
+    },
+    {
+      "a": "K004",
+      "b": "K005",
+      "shared_frames": [
+        1314,
+        1339,
+        1361,
+        1400
+      ],
+      "usable_shared_frames": 4,
+      "depth_ratio": 0.9503892660140991,
+      "linked": true,
+      "used_in_solve": true,
+      "residual_log_scale": -0.02655929586700252
+    },
+    {
+      "a": "K005",
+      "b": "K006",
+      "shared_frames": [
+        1591,
+        1620,
+        1641,
+        1656
+      ],
+      "usable_shared_frames": 4,
+      "depth_ratio": 1.123691201210022,
+      "linked": true,
+      "used_in_solve": true,
+      "residual_log_scale": -0.024592814262395138
+    },
+    {
+      "a": "K006",
+      "b": "K007",
+      "shared_frames": [
+        1855,
+        1883,
+        1908,
+        1918
+      ],
+      "usable_shared_frames": 4,
+      "depth_ratio": 1.0734209418296814,
+      "linked": true,
+      "used_in_solve": true,
+      "residual_log_scale": -0.024879797153021993
+    },
+    {
+      "a": "K007",
+      "b": "K008",
+      "shared_frames": [
+        2124,
+        2126,
+        2178,
+        2192
+      ],
+      "usable_shared_frames": 4,
+      "depth_ratio": 1.0257378220558167,
+      "linked": true,
+      "used_in_solve": true,
+      "residual_log_scale": -0.022131653006144628
+    },
+    {
+      "a": "K008",
+      "b": "K009",
+      "shared_frames": [
+        2394,
+        2408,
+        2433,
+        2447
+      ],
+      "usable_shared_frames": 4,
+      "depth_ratio": 0.8063064515590668,
+      "linked": true,
+      "used_in_solve": true,
+      "residual_log_scale": -0.022131653006143833
+    },
+    {
+      "a": "K009",
+      "b": "K010",
+      "shared_frames": [
+        2647,
+        2684,
+        2703,
+        2723
+      ],
+      "usable_shared_frames": 4,
+      "depth_ratio": 1.0377637147903442,
+      "linked": true,
+      "used_in_solve": true,
+      "residual_log_scale": -0.01956783900439942
+    },
+    {
+      "a": "K010",
+      "b": "K011",
+      "shared_frames": [
+        2897,
+        2937,
+        2955,
+        2991
+      ],
+      "usable_shared_frames": 4,
+      "depth_ratio": 1.0701260566711426,
+      "linked": true,
+      "used_in_solve": true,
+      "residual_log_scale": -0.014886463578865567
+    },
+    {
+      "a": "K011",
+      "b": "K012",
+      "shared_frames": [
+        3132,
+        3150,
+        3185,
+        3205,
+        3224,
+        3249
+      ],
+      "usable_shared_frames": 6,
+      "depth_ratio": 1.0053878426551819,
+      "linked": true,
+      "used_in_solve": true,
+      "residual_log_scale": -0.004866458211661088
+    }
+  ],
+  "masked_training_frames": 0,
+  "native_metric_key_note": "Keys ending in _m in reused scale diagnostics are work units.",
+  "scale_mode": "shared"
+}

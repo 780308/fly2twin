@@ -1,0 +1,36 @@
+{
+  "registered_adjacent_pairs": 175,
+  "distributions": {
+    "elapsed_pts_s": {
+      "count": 175,
+      "min": 0.041666666,
+      "p50": 0.791666667,
+      "p90": 1.25,
+      "max": 1.583333334
+    },
+    "camera_translation_work": {
+      "count": 175,
+      "min": 0.00022995621026118934,
+      "p50": 0.08507965580881202,
+      "p90": 0.15272108603986226,
+      "max": 0.24113291695137629
+    },
+    "shared_sparse_tracks": {
+      "count": 175,
+      "min": 943.0,
+      "p50": 1742.0,
+      "p90": 2349.0,
+      "max": 2736.0
+    },
+    "median_shared_track_ray_angle_deg": {
+      "count": 175,
+      "min": 0.00502028509018169,
+      "p50": 1.9763163298228434,
+      "p90": 3.7959131247878912,
+      "max": 7.511636282702881
+    }
+  },
+  "parallax_definition": "median angle subtended by the two calibrated camera rays to their same sparse reconstructed points",
+  "path_units": "arbitrary work coordinates",
+  "registration_includes_holdout_RGB": true
+}

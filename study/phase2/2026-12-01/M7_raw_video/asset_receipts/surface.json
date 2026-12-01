@@ -1,0 +1,66 @@
+{
+  "units": "arbitrary SfM work units",
+  "usage": "static surface for ray queries and collision imports; unknown where unsupported",
+  "source_gaussian_scene": "../export/scene.json",
+  "source_geometry": "optical-z from training cameras after multiview support",
+  "train_views": 154,
+  "dev_views": 22,
+  "voxel_work": 0.025,
+  "truncation_work": 0.1,
+  "depth_bounds_work": [
+    0.3,
+    4.0
+  ],
+  "support_pixel_count": 6452113,
+  "min_component_faces": 12,
+  "decimation_max_faces": 120000,
+  "hole_filling": false,
+  "raw_mesh": {
+    "vertices": 65875,
+    "triangles": 119048,
+    "finite_vertices": true,
+    "degenerate": 0,
+    "boundary_edges": 13036,
+    "nonmanifold_edges": 0,
+    "components": 725,
+    "largest_component_triangles": 93877
+  },
+  "reloaded_collision": {
+    "vertices": 62852,
+    "triangles": 116346,
+    "finite_vertices": true,
+    "degenerate": 0,
+    "boundary_edges": 11094,
+    "nonmanifold_edges": 0,
+    "components": 131,
+    "largest_component_triangles": 93877
+  },
+  "model": "collision.obj",
+  "colored_surface": "surface.ply",
+  "raw_surface": "observed-raw.ply",
+  "raycast_dev": {
+    "full": {
+      "rays": 120736,
+      "hits": 80858,
+      "fraction": 0.669709117413199
+    },
+    "central_rectangle": {
+      "rays": 29106,
+      "hits": 24588,
+      "fraction": 0.8447742733457019
+    },
+    "lower_strip": {
+      "rays": 30184,
+      "hits": 30174,
+      "fraction": 0.9996686986482904
+    },
+    "upper_strip": {
+      "rays": 30184,
+      "hits": 3949,
+      "fraction": 0.13083090379008747
+    }
+  },
+  "regions": "image coordinates; central rectangle and strips, without semantic annotations",
+  "sha256": "6f73eb85a97f22235e20be90a2d4cc4522108e0a7e91167d21719eb2b748fb59",
+  "elapsed_s": 5.102343147620559
+}
