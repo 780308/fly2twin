@@ -1,0 +1,7 @@
+arm,seed,training_frames,development_frames,updates,width,height,depth_lambda,min_fusion_support,initial_points,initial_sampling_seed,anisotropy_lambda,densification
+G0,42,220,31,15000,640,357,0.1,2,40000,42,0.1,production
+G1,42,220,31,15000,640,357,0.0,2,40000,42,0.1,production
+G2,42,220,31,15000,640,357,0.1,3,40000,42,0.1,production
+G0,43,220,31,15000,640,357,0.1,2,40000,42,0.1,production
+G1,43,220,31,15000,640,357,0.0,2,40000,42,0.1,production
+G2,43,220,31,15000,640,357,0.1,3,40000,42,0.1,production

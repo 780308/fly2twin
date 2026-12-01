@@ -1,0 +1,43 @@
+<!doctype html><html lang="zh"><meta charset="utf-8"><title>Truck · 窗口融合点云</title>
+<style>*{box-sizing:border-box}body{background:#17232a;color:#f6f5ee;margin:0;font:16px system-ui}header{position:fixed;z-index:1;background:#17232aed;padding:12px}label{margin-right:10px}select{font:inherit}canvas{display:block}</style>
+<header><label>窗口 <select id="schedule"><option>W1<option>W2<option>W3</select></label><label>约束 <select id="arm"><option>trajectory<option>shared<option>revisit</select></label><span id="info" aria-live="polite"></span><div>拖动旋转，滚轮缩放，右键平移。</div></header>
+<script type="importmap">{"imports":{"three":"./vendor/three.module.min.js"}}</script>
+<script type="module">
+import * as THREE from 'three';
+import {OrbitControls} from './vendor/OrbitControls.js';
+import {PLYLoader} from './vendor/PLYLoader.js';
+const scene=new THREE.Scene(), camera=new THREE.PerspectiveCamera(50,1,.005,500);
+let renderer;
+try { renderer=new THREE.WebGLRenderer({antialias:true});renderer.setClearColor(0x17232a); } catch {}
+const canvas=renderer?.domElement ?? document.createElement('canvas');
+document.body.append(canvas);
+const controls=new OrbitControls(camera,canvas), loader=new PLYLoader();
+const material=new THREE.PointsMaterial({size:.012,vertexColors:true});
+let cloud, generation=0;
+function resize(){if(renderer){renderer.setSize(innerWidth,innerHeight);}else{canvas.width=innerWidth;canvas.height=innerHeight;}camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix();draw();}
+addEventListener('resize',resize);resize();
+function draw(){
+ if(renderer||!cloud)return;
+ const ctx=canvas.getContext('2d'),geo=cloud.geometry,pos=geo.attributes.position,col=geo.attributes.color;
+ ctx.fillStyle='#17232a';ctx.fillRect(0,0,canvas.width,canvas.height);
+ camera.updateMatrixWorld();const p=new THREE.Vector3();
+ const stride=Math.max(1,Math.ceil(pos.count/45000));
+ for(let i=0;i<pos.count;i+=stride){
+ p.fromBufferAttribute(pos,i).project(camera);
+ if(p.z< -1 || p.z>1 || Math.abs(p.x)>1 || Math.abs(p.y)>1)continue;
+ ctx.fillStyle=col?'rgb('+[col.getX(i),col.getY(i),col.getZ(i)].map(v=>Math.round(255*Math.pow(v,1/2.2))).join(',')+')':'white';
+ ctx.fillRect((p.x*.5+.5)*canvas.width,(.5-p.y*.5)*canvas.height,2,2);
+ }}
+controls.addEventListener('change',draw);
+async function load(){
+ const active=++generation;info.textContent='载入中…';
+ try {
+ const geo=await loader.loadAsync(schedule.value+'-'+arm.value+'.ply');
+ if(active!==generation){geo.dispose();return;}
+ if(cloud){scene.remove(cloud);cloud.geometry.dispose();}else{
+ geo.computeBoundingSphere(); const {center,radius}=geo.boundingSphere;
+ controls.target.copy(center);camera.position.copy(center).add(new THREE.Vector3(.75,-.45,-1).multiplyScalar(radius*1.65));camera.up.set(0,-1,0);}
+ cloud=new THREE.Points(geo,material);scene.add(cloud);controls.update();draw();info.textContent=geo.attributes.position.count.toLocaleString()+' 点'+(renderer?'':' · CPU 抽样显示');
+ }catch(e){if(active===generation)info.textContent='载入失败 '+e.message;}}
+schedule.onchange=arm.onchange=load;load();renderer?.setAnimationLoop(()=>renderer.render(scene,camera));
+</script></html>

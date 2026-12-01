@@ -1,0 +1,18 @@
+{
+  "started_utc": "2026-12-01T15:52:29.984406+00:00",
+  "setup_seconds": 15.205289185978472,
+  "setup_peak_rss_mib": 2461.80859375,
+  "wall_seconds": 338.2766322493553,
+  "exact_nn_workers": 4,
+  "arm_count": 32,
+  "d6_regression": "2M seed 42 exact in both arms for counts and distance quantiles",
+  "frozen_fingerprints": {
+    "alignment": "379c876d07e572d9f7c9e623a065e6630497f0800da5e97a99320d09beffbb85",
+    "scan": "a0af198c7c948cc820079df9f135e66dc3dacb9f825bbb4013e2a092cc6a2211",
+    "crop": "6d3bb42f836f17668b053f64b5c14edd1f8acd23e76f93f61e7b3d4ec910a9b8",
+    "historical_scores": "424fe2c808cc74472fe09bcd24039516ae4d5c3e21dd42bb1e6e7db2b6b1a2fd",
+    "official_transform_record": "865d280d993821b0aa75278316b64e99adaca47b5222da37cbe5ec3562434d1e",
+    "base_60k": "bf78216ea60840568581242e4b8078613cbaa35c4903e81f2529d44431fe02a2",
+    "base_120k": "2052b55ad0560208904cff6676ce03d3b78bc0ba91423cc9960be7f62a7d5028"
+  }
+}

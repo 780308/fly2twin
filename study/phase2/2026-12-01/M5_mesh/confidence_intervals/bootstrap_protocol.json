@@ -1,0 +1,16 @@
+{
+  "block_side_m": 0.5,
+  "block_origin_scan_m": [
+    0,
+    0,
+    0
+  ],
+  "spatial_blocks_in_bootstrap_universe": 355,
+  "spatial_block_rows": 11335,
+  "bootstrap_replicates": 2000,
+  "bootstrap_seed": 20261202,
+  "uncertainty": "Paired percentile spatial block bootstrap. Resample common occupied blocks with replacement, rebuild ratios and F-scores from block hit counts, and average the resulting metrics over the three fixed mesh seeds. The 120k-minus-60k interval uses the same block draws in both arms. Geometry and nearest-neighbor destinations stay fixed.",
+  "distance_quantile_uncertainty": "CI uses 1 mm histogram bin midpoints. Original and per-block quantiles are exact.",
+  "seed_variance": "sample variance (denominator N-1) of the observed conditional area samples, N=3",
+  "scan_voxels_per_case": 6251918
+}

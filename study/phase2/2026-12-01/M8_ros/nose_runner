@@ -1,0 +1,4 @@
+#!/bin/bash
+p=$(dirname "$0")
+export PYTHONPATH="$p/nose_overlay:$p/scipy_python:$p/extra_python:$PYTHONPATH"
+exec /home/dongxianghong/projects/s20_work/calibration_environment/li_init_ros1/bin/python -m nose "$@"

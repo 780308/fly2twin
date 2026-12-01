@@ -1,0 +1,4 @@
+schedule,frame,shared_pixels,revisit_pixels,pixel_difference
+W1,64,45858,45383,-475
+W2,224,50438,50508,70
+W3,184,50983,49549,-1434

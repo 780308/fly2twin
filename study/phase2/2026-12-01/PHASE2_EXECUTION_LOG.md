@@ -21,3 +21,9 @@
 W1 全组的独立复算确认 18/18 个预测 SHA，候选掩码和点云点数一致。固定 D→扫描变换，以 893,132 个相同参考点比较三臂，5 mm F-score 分别为 0.9864%、0.7098%、0.9801%。同一评价器复算历史原生 D 得到 2.6114%；历史运行的网格和推理精度均不同。W2 与 W3 的固定激光评价已依赖各自融合产物排队，编号 `m3_followup_geometry_01`。[W1 三臂实测](../../../../fly2twin_work/phase2_20261201/m3_w1_geometry_01/results/geometry.json) · [固定开发视角投影](../../../../fly2twin_work/phase2_20261201/m3_w1_geometry_01/results/fixed-views.jpg) · [18 窗独立复核](../../../../fly2twin_work/phase2_20261201/review_w1_01/independent_summary.json)
 
 W1 激光独立复算重新读取扫描和裁剪，验证了三臂双向最近邻、5/10/20 mm P/R/F 和距离 P50/P90。扩展的可见激光子集未独立重投影。[激光复算](../../../../fly2twin_work/phase2_20261201/review_w1_laser_01/independent_summary.json) · [W1 几何及覆盖报告](M3_depth_scale/W1_geometry.md) · [M2 故障定位与干预](M2_glomap/failure_localization.md)
+
+## 连续执行记录
+
+上海时间 12 月 1 日 23:49 后，按用户要求持续运行整份计划。W2 的旧评分进程未留下退出收据，重跑首次错误使用了解析为系统二进制的解释器路径。保留失败日志，改用原 Open3D 环境的 Python 入口后，m3_w2_geometry_03 完成。W3 从新的 m3_w3_cpu_03 独立目录恢复，12 月 2 日完成全部 7 窗和 3 个融合及激光评分，exit 0。W1、W2、W3 共同网格峰值 F5 各为 0.986%、1.042%、0.902%。决策角色据双向 P90 和全阈值冻结历史 D 原生产先验。
+
+12 月 2 日 00:07，正式六臂矩阵 m4_production_d_01 获放行并启动。M4 与 Windsor 共享本机单卡锁，本机沿用既有运行器每阶段保留启动可用显存的 20%，各阶段 admission 和逐次设备读数保存在矩阵根目录和各训练臂目录。远端首轮使用整卡容量的 20% 作为余量。M5 以 32 臂结束。真实 bag 回放的 110 个插值位姿已独立重算。

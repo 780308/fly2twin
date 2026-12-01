@@ -1,0 +1,91 @@
+{
+  "counter": {
+    "run": "/home/dongxianghong/projects/fly2twin_work/counter/20261128_revisit_on",
+    "split": {
+      "historical_train": 210,
+      "train": 80,
+      "test": 30
+    },
+    "ply_sha256": "147798f96ef7b727f0abf15cc08e0cf20cd4ae1a1d0eba3aac6f29068d5f6cd3",
+    "summary": {
+      "views": 30,
+      "resolution": [
+        512,
+        341
+      ],
+      "fixed_cameras": true,
+      "rendered_from": "export/gaussians.ply",
+      "ply_sha256": "147798f96ef7b727f0abf15cc08e0cf20cd4ae1a1d0eba3aac6f29068d5f6cd3",
+      "model_points": 415226,
+      "mean_psnr": 21.78962727387746,
+      "mean_ssim": 0.7536620656649272,
+      "worst": {
+        "id": 70,
+        "name": "DSCF5921.JPG",
+        "psnr": 16.57171130180359,
+        "ssim": 0.6019026041030884,
+        "valid_pixels": 174592,
+        "eval_pixels": 174592,
+        "ssim_centers": 166162,
+        "pair_path": "evaluation/pairs/70.jpg"
+      },
+      "best": {
+        "id": 41,
+        "name": "DSCF5897.JPG",
+        "psnr": 26.89305067062378,
+        "ssim": 0.781244695186615,
+        "valid_pixels": 174592,
+        "eval_pixels": 174592,
+        "ssim_centers": 166162,
+        "pair_path": "evaluation/pairs/41.jpg"
+      },
+      "aggregation": "per-view arithmetic mean; file RGB/255; PSNR within mask; SSIM11x11 sigma1.5 valid centers"
+    },
+    "max_discrepancy_in_recomputed_means": 0.0
+  },
+  "s20": {
+    "run": "/home/dongxianghong/projects/fly2twin_work/s20/20261128_coverage_on",
+    "split": {
+      "training_count": 80,
+      "evaluation_count": 8,
+      "metric_authority": "UNKNOWN",
+      "gravity_authority": "UNKNOWN"
+    },
+    "ply_sha256": "21164f0f5cbb94bf8f3d615970ec5e80a639407dbedb5176f20cec867d7f0b5c",
+    "summary": {
+      "views": 8,
+      "resolution": [
+        512,
+        512
+      ],
+      "fixed_cameras": true,
+      "rendered_from": "export/gaussians.ply",
+      "ply_sha256": "21164f0f5cbb94bf8f3d615970ec5e80a639407dbedb5176f20cec867d7f0b5c",
+      "model_points": 691040,
+      "mean_psnr": 15.25044709444046,
+      "mean_ssim": 0.6301668435335159,
+      "worst": {
+        "id": 955,
+        "name": "left_000955",
+        "psnr": 11.383414268493652,
+        "ssim": 0.5575903654098511,
+        "valid_pixels": 233685,
+        "eval_pixels": 262144,
+        "ssim_centers": 222846,
+        "pair_path": "evaluation/pairs/955.jpg"
+      },
+      "best": {
+        "id": 1051,
+        "name": "left_001051",
+        "psnr": 19.335708618164062,
+        "ssim": 0.6831185817718506,
+        "valid_pixels": 233685,
+        "eval_pixels": 262144,
+        "ssim_centers": 222846,
+        "pair_path": "evaluation/pairs/1051.jpg"
+      },
+      "aggregation": "per-view arithmetic mean; file RGB/255; PSNR within mask; SSIM11x11 sigma1.5 valid centers"
+    },
+    "max_discrepancy_in_recomputed_means": 0.0
+  }
+}
