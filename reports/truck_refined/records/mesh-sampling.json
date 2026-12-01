@@ -1,0 +1,78 @@
+{
+  "reference_sha256": "19593dca6d085657428f4aa3e0ed560b34aef503c9b315e727c4ba6cb650033b",
+  "laser_sha256": "a0af198c7c948cc820079df9f135e66dc3dacb9f825bbb4013e2a092cc6a2211",
+  "crop_sha256": "6d3bb42f836f17668b053f64b5c14edd1f8acd23e76f93f61e7b3d4ec910a9b8",
+  "transform": [
+    [
+      1.6250825901067503,
+      -0.11998479654609377,
+      0.8607979613631459,
+      -2.8000499840480524
+    ],
+    [
+      -0.8473461822713246,
+      -0.6247280937731192,
+      1.5126077358648062,
+      1.623120694518454
+    ],
+    [
+      0.19332337954674741,
+      -1.7296188492860678,
+      -0.6060590841429813,
+      -7.070254570353952
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "laser_points": 6251918,
+  "threshold_m": 0.005,
+  "voxel_m": 0.0025,
+  "uniform_seed": 42,
+  "open3d": "0.19.0",
+  "rows": [
+    {
+      "mesh": "collision.obj",
+      "mesh_sha256": "2052b55ad0560208904cff6676ce03d3b78bc0ba91423cc9960be7f62a7d5028",
+      "sampling": "vertices",
+      "initial_points": 66178,
+      "scored_points": 25595,
+      "precision": 0.22117601093963665,
+      "recall": 0.005711847148347115,
+      "fscore": 0.011136105545837148
+    },
+    {
+      "mesh": "collision.obj",
+      "mesh_sha256": "2052b55ad0560208904cff6676ce03d3b78bc0ba91423cc9960be7f62a7d5028",
+      "sampling": "uniform",
+      "initial_points": 2000000,
+      "scored_points": 723127,
+      "precision": 0.3147842633451662,
+      "recall": 0.1611998110019997,
+      "fscore": 0.21321370395528919
+    },
+    {
+      "mesh": "observed-raw.ply",
+      "mesh_sha256": "5b23d2728c00688bd469f04bd9103d10fcdbfbe0569b17db2700f7f7da8a080c",
+      "sampling": "vertices",
+      "initial_points": 104195,
+      "scored_points": 40060,
+      "precision": 0.28836744882675985,
+      "recall": 0.011384666273613953,
+      "fscore": 0.021904547148678427
+    },
+    {
+      "mesh": "observed-raw.ply",
+      "mesh_sha256": "5b23d2728c00688bd469f04bd9103d10fcdbfbe0569b17db2700f7f7da8a080c",
+      "sampling": "uniform",
+      "initial_points": 2000000,
+      "scored_points": 722081,
+      "precision": 0.3148372551001896,
+      "recall": 0.1611665412118329,
+      "fscore": 0.21319675112785852
+    }
+  ]
+}

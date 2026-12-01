@@ -1,0 +1,111 @@
+{
+  "prediction": "Tanks and Temples published Truck COLMAP reference reconstruction (Truck_COLMAP.ply)",
+  "ground_truth": "Tanks and Temples Truck laser scan (Truck.ply)",
+  "transform_convention": "laser_homogeneous = Truck_trans.txt @ reference_COLMAP_homogeneous",
+  "reference_to_laser": [
+    [
+      1.138071816345332,
+      -0.07300598829132703,
+      0.6497527927834609,
+      -2.323759808085589
+    ],
+    [
+      -0.6536992969315738,
+      -0.09985495936658359,
+      1.1337646323187747,
+      1.657361383604702
+    ],
+    [
+      -0.013630673037822933,
+      -1.3066809625839688,
+      -0.12294345037061302,
+      -7.163783983342567
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "reference_unit_in_m": 1.3125227713132688,
+  "icp_iterations": 0,
+  "protocol": "Transform into the laser frame, apply Truck.json, voxelize separately, then score symmetric strict nearest-neighbor hits.",
+  "toolbox_reference": "https://github.com/isl-org/TanksAndTemples/tree/2a0d1b25/python_toolbox/evaluation",
+  "threshold_m": 0.005,
+  "voxel_m": 0.0025,
+  "inputs_sha256": {
+    "Truck_COLMAP.ply": "d2d44fa7207c8042aef8bc9e7a24019315f34bef4cdcb27181795388b84a343a",
+    "Truck.ply": "a0af198c7c948cc820079df9f135e66dc3dacb9f825bbb4013e2a092cc6a2211",
+    "Truck_trans.txt": "865d280d993821b0aa75278316b64e99adaca47b5222da37cbe5ec3562434d1e",
+    "Truck.json": "6d3bb42f836f17668b053f64b5c14edd1f8acd23e76f93f61e7b3d4ec910a9b8"
+  },
+  "source_counts": {
+    "original": 6150855,
+    "cropped": 4344648,
+    "scored": 3766981
+  },
+  "laser_counts": {
+    "original": 8071886,
+    "cropped": 7143563,
+    "scored": 6251918
+  },
+  "full": {
+    "source_points": 3766981,
+    "laser_points": 6251918,
+    "source_hits": 2307560,
+    "laser_hits": 4235341,
+    "precision": 0.6125754284399099,
+    "recall": 0.6774466651673934,
+    "fscore": 0.6433799594852997,
+    "source_to_laser_median_m": 0.00387127434180681,
+    "source_to_laser_p90_m": 0.013369270112461794
+  },
+  "density_control": "Uniform random subsets without replacement of the lexicographically sorted reference voxel centroids. Laser domain and alignment stay fixed.",
+  "d_fused_summary": "truck/D/laser/vggt-1b/summary.json",
+  "d_fused_summary_sha256": "379c876d07e572d9f7c9e623a065e6630497f0800da5e97a99320d09beffbb85",
+  "matched_samples": [
+    {
+      "seed": 42,
+      "source_points": 115568,
+      "laser_points": 6251918,
+      "source_hits": 70575,
+      "laser_hits": 466039,
+      "precision": 0.6106794268309567,
+      "recall": 0.07454336413241504,
+      "fscore": 0.13286802331380096,
+      "source_to_laser_median_m": 0.0038939501667651774,
+      "source_to_laser_p90_m": 0.013355193738382587
+    },
+    {
+      "seed": 43,
+      "source_points": 115568,
+      "laser_points": 6251918,
+      "source_hits": 70711,
+      "laser_hits": 468249,
+      "precision": 0.6118562231759657,
+      "recall": 0.07489685565293723,
+      "fscore": 0.13345730405958245,
+      "source_to_laser_median_m": 0.0038855834932186566,
+      "source_to_laser_p90_m": 0.013428781197448258
+    },
+    {
+      "seed": 44,
+      "source_points": 115568,
+      "laser_points": 6251918,
+      "source_hits": 70937,
+      "laser_hits": 468990,
+      "precision": 0.613811781808113,
+      "recall": 0.07501537928040643,
+      "fscore": 0.13369195124755107,
+      "source_to_laser_median_m": 0.003863432555712769,
+      "source_to_laser_p90_m": 0.013337608541608644
+    }
+  ],
+  "software": {
+    "open3d": "0.19.0",
+    "scipy": "1.15.3",
+    "numpy": "1.26.4"
+  },
+  "script_sha256": "b4995011fb5c02b686549d51737f1f3397aa6be97bf084849fb6b7929806474f"
+}
