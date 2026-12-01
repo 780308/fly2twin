@@ -13,3 +13,15 @@
 **阶段签收**　独立复核检查了 9 个回收记录、两种高斯表示及浏览器切换。决策层通过第 1 天的单机降级方案和 E01 单窗技术验收，两个远程节点等待握手及回收实测。本机第 8771 端口已提供展示，在 IDE 转发此端口后可打开。[微型场景](http://127.0.0.1:8771/) · [浏览器验收](../../../../fly2twin_work/sprint_20261201/E01_truck_D_micro_r2/browser/report.json)
 
 研究工作树位于 `/home/dongxianghong/projects/fly2twin_sprint_20261201`。登记表路径以同级 `fly2twin_work/` 为根，`repo:` 指本日目录。基线、输入和已有资产指纹见 [复验清单](experiments/baseline/input_and_result_hashes.csv)。决策、实施和复核分别按仓库固定角色运行，决策为 gpt-6.2-astra / xhigh，实施与独立复核为 gpt-6.2-sol / high。
+
+## 计划第 2 天 · 执行于 12 月 1 日
+
+**今日完成**　完成 Truck 端到端教学的 7 项任务与 4 项技术验收。重开已完成的 16 图微型流程，补齐 0 步和 500 步同相机对照、误差裁图和像素练习。另从历史 D 的 18 个预测窗口重新融合全场，重跑首日日结承接的 CPU 相机对照。[验收表](day2_review.md) · [逐阶段教程](pipeline_walkthrough.md) · [独立复核](day2_independent_review.md)
+
+**关键发现**　完整 D 重算复现 225,802 个融合点，与历史融合 PLY 逐字节一致。微型第 8、16 帧在 500 步后分别达到 14.37、14.59 dB，画面上三分之一仍集中了全图 87.74%、78.83% 的平方误差。两种相机解算都注册 251/251 张图，只有 GLOMAP 在同样三处跳变。[训练前后图](experiments/E01_pipeline/day2_learning/figures/training-before-after.jpg) · [相机对照](experiments/E03_frontend/frontend_study.md)
+
+**失败与阻塞**　技术验收已通过。个人对六个机制的掌握程度留待作答。单窗微型实验只能验证轨迹锚定尺度，场景缺少米制真值；历史 B 的翻转成因尚未定位到具体匹配或 BA 步骤。[自测与答案](experiments/E01_pipeline/day2_learning/README.md)
+
+**需要用户决策**　本日实验无待决项。要核对学习效果，可在自测中先遮住答案，用第 10 帧说明何时需要求逆，以及工作尺度如何进入训练归一化。[像素追踪](pipeline_walkthrough.md)
+
+**明日计划**　进入第 3 天相机专题，以上述 E03 为起点，沿跳变处检查局部匹配和轨迹，研究 BA 的作用。后续深度对照固定使用历史 prepared/D 的增量相机和工作坐标。[第 3 天任务](PLAN.md)

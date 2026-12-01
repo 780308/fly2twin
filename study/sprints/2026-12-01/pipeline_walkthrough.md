@@ -4,6 +4,8 @@ E01 用 D 的首个 16 张训练图窗口生成原版 VGGT-1B 深度、55,293 �
 
 ## 打开与操作
 
+先在[原图与相机跳变对照](experiments/baseline/jump_pairs.jpg)找到 109→110 的两帧，再对照[同匹配库的两次相机求解](experiments/E03_frontend/frontend_study.md)。A 提供公开参考轨迹，B 展示全局解算出现的翻转，D/E 是下面各阶段采用的增量相机与重建。学到 Gaussian 初始化后，打开[训练前后对照、误差图和练习](experiments/E01_pipeline/day2_learning/README.md)，用第 8、16 帧核对自己的判断。
+
 点击 [E01 教学页](http://127.0.0.1:8771/)。回环服务已启动，重开命令如下。在页面中点击原图或轨迹缩略图放大。点击「打开完整 SH3 场景」后，用鼠标拖动、WASD 移动，按 V 切换点云和高斯。固定视角质量以同页下方的原图、独立 PLY 渲染和误差图为准；可拖动 MP4 时间轴检查采集路径和末段近邻偏移。[本地 HTML](../../../../fly2twin_work/sprint_20261201/E01_truck_D_micro_r2/index.html) · [运行与资源记录](experiments/E01_pipeline/README.md)
 
 ```bash
@@ -27,6 +29,8 @@ PYTHONPATH="$PWD" python3 study/sprints/2026-12-01/experiments/E01_pipeline/serv
 相机和点云都沿用右手 D 工作坐标，相机光学轴为右、下、前。工作单位来自 SfM 的任意缩放，导出中的 `meters_per_unit` 是历史字段名，数值为每训练归一化单位所含工作单位。展示竖直轴来自训练相机上方向的中位数估计。场景重开验证的是 PLY 和 checkpoint 的视觉一致性，场景几何真值、重力方向和可通行性仍需要独立证据。浏览器用本地全 SH3 PLY 和点云 PLY 验证移动与切换，并在 MP4 中跳到 3 秒取图。浏览器功能检查使用 SwiftShader，页面的视觉评价仍依据固定相机的 gsplat 结果。[高斯截图](../../../../fly2twin_work/sprint_20261201/E01_truck_D_micro_r2/browser/gaussians.png) · [点云截图](../../../../fly2twin_work/sprint_20261201/E01_truck_D_micro_r2/browser/points.png) · [视频截图](../../../../fly2twin_work/sprint_20261201/E01_truck_D_micro_r2/browser/video.png)
 
 ## 第 10 帧的一个像素如何成为初始 Gaussian
+
+读融合图时留意采样密度。微型运行在每帧的 stride-2 网格上取符合距离范围的像素，过滤前的展示点从这些像素中每隔 2 个取 1 个，再做体素平均。图上的疏密可用于定位缺口，通过率须读表中的候选数与支持数。[取样和渲染代码](../../../scripts/truck/depth_fuse.py)
 
 例子选择规则为中间训练帧中、离图心最近且经过支持过滤和实际种子抽样的 stride-2 像素。在深度 518×294 网格上该像素是 `(u,v)=(258,146)`，对应原图像素中心坐标约 `(488.055,271.571)`。实际用于点颜色的 AREA 重采样 RGB 为 `[129,125,141]`；VGGT 的输入图采用 bicubic。下面的数值从本轮数组重新计算，并逐元素核对重建出的融合点和颜色。[该像素完整 JSON](../../../../fly2twin_work/sprint_20261201/E01_truck_D_micro_r2/teaching/pixel-trace.json) · [各邻帧对应图](../../../../fly2twin_work/sprint_20261201/E01_truck_D_micro_r2/teaching/pixel-trace.jpg)
 

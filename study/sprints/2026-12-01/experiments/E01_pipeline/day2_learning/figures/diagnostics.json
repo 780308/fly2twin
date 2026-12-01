@@ -1,0 +1,618 @@
+{
+  "source_run": "/home/dongxianghong/projects/fly2twin_work/sprint_20261201/E01_truck_D_micro_r2",
+  "new_step_zero_run": "/home/dongxianghong/projects/fly2twin_work/sprint_20261201/day2_learning_init_01",
+  "new_step_zero_optimizer_updates": 0,
+  "source_e01_train_commit": "69a38c381083ea61867e6cf852be31ff2521485a",
+  "source_artifact_sha256": {
+    "prepared/manifest.json": "782ac2aad53c23dcd68f39c849580a7aece27998e864d2f2ac5ff8ca8ad1614a",
+    "prepared/selection.json": "8206699baa8bf985149f99cf808f2826aef893c116da2bef1ff30a9386aa0379",
+    "export/cameras.npz": "28c95b5a792478b1d53bc4a4c458e66ad92207759d6ba26e49056fa0d5875165",
+    "export/scene.json": "062e41335fd04c0c7268650f6b20e24db30098347269e0c7645a0ba147eaba4b",
+    "export/gaussians.ply": "52ca5b348a7c3f0d77f90f4a5d1032ca0420a388af2e8c680474e156e6584a05"
+  },
+  "camera": "Fixed D K and c2w; shared gsplat integer-index resize then +0.5 principal point",
+  "target": "Manifest JPG decoded with OpenCV IMREAD_COLOR, resized using INTER_AREA, no alignment or RGB mask",
+  "prediction": "Existing 500-step independent PLY u8 evaluation PNG; step-zero recreated using the same inputs and seed",
+  "raster_width_height": [
+    640,
+    357
+  ],
+  "error": "Difference is per-channel |u8 prediction - u8 target|; PNG PSNR uses MSE across all 3 channels",
+  "high_error_definition": "Mean of the 3 absolute channel differences at a pixel is at least 32",
+  "tile_grid_definition": "4 columns × 3 rows, all same size 160 × 119, one-based rows and columns",
+  "rois_definition": "Visually selected descriptive boxes of 112 × 64 pixels; pixel bounds are u0,v0,u1,v1 half-open",
+  "frames": {
+    "8": {
+      "target_jpg": "/home/dongxianghong/projects/fly2twin_work/data/sources/truck_3dgs_colmap/images/000008.jpg",
+      "target_sha256": "77f4dbbd97f9bddac3f9d2b94f7521889fed6a26e620045136313962f2c2f5f1",
+      "step_zero_png_sha256": "7f614312a1fd514026662fe83f90603da43c4e41a193e7c8278e44a98e7ed83d",
+      "step_500_png_sha256": "b8d3a5af036be03ac6dfe1e160a29050783c462590fe6567ba46c2b9dfcda13e",
+      "float_scores_step_zero": {
+        "frame_id": "8",
+        "psnr": "8.839471340179443",
+        "ssim": "0.31695541739463806",
+        "valid_pixels": "228480",
+        "ssim_centers": "218610",
+        "alpha_above_half": "0.5594012605042017"
+      },
+      "float_scores_step_500_ply": {
+        "frame_id": "8",
+        "psnr": "14.371559619903564",
+        "ssim": "0.5858579277992249",
+        "valid_pixels": "228480",
+        "ssim_centers": "218610",
+        "alpha_above_half": "0.8961615896358543",
+        "reload_max_channel": "1",
+        "reload_mean_channel": "4.230859010270775e-05"
+      },
+      "png_scores_step_zero": {
+        "n_pixels": 228480,
+        "n_channels": 685440,
+        "mae": 67.69955648926238,
+        "mse": 8494.564644607843,
+        "psnr_db": 8.839392351424786,
+        "count_pixel_mae_ge_32": 150874
+      },
+      "png_scores_step_500": {
+        "n_pixels": 228480,
+        "n_channels": 685440,
+        "mae": 26.557205590569563,
+        "mse": 2376.4983237044817,
+        "psnr_db": 14.371428485725634,
+        "count_pixel_mae_ge_32": 59754
+      },
+      "tile_grid": [
+        {
+          "row": 1,
+          "col": 1,
+          "bounds_uv": [
+            0,
+            0,
+            160,
+            119
+          ],
+          "n_pixels": 19040,
+          "n_channels": 57120,
+          "mae": 78.32107843137256,
+          "mse": 9164.452205882353,
+          "psnr_db": 8.509738502246211,
+          "count_pixel_mae_ge_32": 14732,
+          "squared_error_share": 0.32135699102860504
+        },
+        {
+          "row": 1,
+          "col": 2,
+          "bounds_uv": [
+            160,
+            0,
+            320,
+            119
+          ],
+          "n_pixels": 19040,
+          "n_channels": 57120,
+          "mae": 47.25992647058823,
+          "mse": 4221.6795343137255,
+          "psnr_db": 11.875950977327165,
+          "count_pixel_mae_ge_32": 10458,
+          "squared_error_share": 0.14803571471116442
+        },
+        {
+          "row": 1,
+          "col": 3,
+          "bounds_uv": [
+            320,
+            0,
+            480,
+            119
+          ],
+          "n_pixels": 19040,
+          "n_channels": 57120,
+          "mae": 62.63513655462185,
+          "mse": 8647.33699229692,
+          "psnr_db": 8.761979768265764,
+          "count_pixel_mae_ge_32": 9870,
+          "squared_error_share": 0.3032240371629867
+        },
+        {
+          "row": 1,
+          "col": 4,
+          "bounds_uv": [
+            480,
+            0,
+            640,
+            119
+          ],
+          "n_pixels": 19040,
+          "n_channels": 57120,
+          "mae": 42.74971988795518,
+          "mse": 2987.029236694678,
+          "psnr_db": 13.378408874191127,
+          "count_pixel_mae_ge_32": 10414,
+          "squared_error_share": 0.10474196450089437
+        },
+        {
+          "row": 2,
+          "col": 1,
+          "bounds_uv": [
+            0,
+            119,
+            160,
+            238
+          ],
+          "n_pixels": 19040,
+          "n_channels": 57120,
+          "mae": 23.447216386554622,
+          "mse": 1205.0563550420168,
+          "psnr_db": 17.320730034910635,
+          "count_pixel_mae_ge_32": 5028,
+          "squared_error_share": 0.042256020935723365
+        },
+        {
+          "row": 2,
+          "col": 2,
+          "bounds_uv": [
+            160,
+            119,
+            320,
+            238
+          ],
+          "n_pixels": 19040,
+          "n_channels": 57120,
+          "mae": 7.344012605042017,
+          "mse": 163.94254201680673,
+          "psnr_db": 25.98388696096856,
+          "count_pixel_mae_ge_32": 618,
+          "squared_error_share": 0.005748743167680609
+        },
+        {
+          "row": 2,
+          "col": 3,
+          "bounds_uv": [
+            320,
+            119,
+            480,
+            238
+          ],
+          "n_pixels": 19040,
+          "n_channels": 57120,
+          "mae": 11.4546918767507,
+          "mse": 437.01144957983195,
+          "psnr_db": 21.725875453524047,
+          "count_pixel_mae_ge_32": 1992,
+          "squared_error_share": 0.015324067530395561
+        },
+        {
+          "row": 2,
+          "col": 4,
+          "bounds_uv": [
+            480,
+            119,
+            640,
+            238
+          ],
+          "n_pixels": 19040,
+          "n_channels": 57120,
+          "mae": 24.31875,
+          "mse": 1339.1212359943977,
+          "psnr_db": 16.862604636618016,
+          "count_pixel_mae_ge_32": 5706,
+          "squared_error_share": 0.0469570860706162
+        },
+        {
+          "row": 3,
+          "col": 1,
+          "bounds_uv": [
+            0,
+            238,
+            160,
+            357
+          ],
+          "n_pixels": 19040,
+          "n_channels": 57120,
+          "mae": 6.282405462184874,
+          "mse": 73.16150210084034,
+          "psnr_db": 29.487977473411505,
+          "count_pixel_mae_ge_32": 90,
+          "squared_error_share": 0.002565451774539031
+        },
+        {
+          "row": 3,
+          "col": 2,
+          "bounds_uv": [
+            160,
+            238,
+            320,
+            357
+          ],
+          "n_pixels": 19040,
+          "n_channels": 57120,
+          "mae": 4.2085084033613445,
+          "mse": 55.07205882352941,
+          "psnr_db": 30.721490483418744,
+          "count_pixel_mae_ge_32": 173,
+          "squared_error_share": 0.001931134640204696
+        },
+        {
+          "row": 3,
+          "col": 3,
+          "bounds_uv": [
+            320,
+            238,
+            480,
+            357
+          ],
+          "n_pixels": 19040,
+          "n_channels": 57120,
+          "mae": 3.827433473389356,
+          "mse": 50.05362394957983,
+          "psnr_db": 31.13644834410635,
+          "count_pixel_mae_ge_32": 176,
+          "squared_error_share": 0.001755160223563589
+        },
+        {
+          "row": 3,
+          "col": 4,
+          "bounds_uv": [
+            480,
+            238,
+            640,
+            357
+          ],
+          "n_pixels": 19040,
+          "n_channels": 57120,
+          "mae": 6.837587535014006,
+          "mse": 174.06314775910363,
+          "psnr_db": 25.723735278263334,
+          "count_pixel_mae_ge_32": 497,
+          "squared_error_share": 0.006103628253626477
+        }
+      ],
+      "annotation_rois": {
+        "A": {
+          "label": "Canopy and sky",
+          "bounds_uv": [
+            94,
+            9,
+            206,
+            73
+          ],
+          "n_pixels": 7168,
+          "n_channels": 21504,
+          "mae": 53.559895833333336,
+          "mse": 4393.126116071428,
+          "psnr_db": 11.703066898749066,
+          "count_pixel_mae_ge_32": 4596,
+          "squared_error_share": 0.057994387393857344
+        },
+        "B": {
+          "label": "Rear edge and background",
+          "bounds_uv": [
+            500,
+            180,
+            612,
+            244
+          ],
+          "n_pixels": 7168,
+          "n_channels": 21504,
+          "mae": 14.835565476190476,
+          "mse": 528.4587983630952,
+          "psnr_db": 20.900692279587698,
+          "count_pixel_mae_ge_32": 896,
+          "squared_error_share": 0.006976272354632165
+        },
+        "C": {
+          "label": "Wooden truck side",
+          "bounds_uv": [
+            303,
+            129,
+            415,
+            193
+          ],
+          "n_pixels": 7168,
+          "n_channels": 21504,
+          "mae": 6.6613653273809526,
+          "mse": 144.26646205357142,
+          "psnr_db": 26.539149794484025,
+          "count_pixel_mae_ge_32": 167,
+          "squared_error_share": 0.0019044855228872756
+        }
+      }
+    },
+    "16": {
+      "target_jpg": "/home/dongxianghong/projects/fly2twin_work/data/sources/truck_3dgs_colmap/images/000016.jpg",
+      "target_sha256": "1c6f5ffca28568c76a352f503370f53d0c72620db3b466c0fa5ac09a17877178",
+      "step_zero_png_sha256": "e7424f246cccabb597faa4545ad40ed3223bb061398d08197cada7be3985043b",
+      "step_500_png_sha256": "5e9ccb2dfd86edce37f65b6fd9d64347e2ca9f862e928b5a5f1d4673c11fc955",
+      "float_scores_step_zero": {
+        "frame_id": "16",
+        "psnr": "9.253353476524353",
+        "ssim": "0.29808032512664795",
+        "valid_pixels": "228480",
+        "ssim_centers": "218610",
+        "alpha_above_half": "0.5694502801120448"
+      },
+      "float_scores_step_500_ply": {
+        "frame_id": "16",
+        "psnr": "14.586775302886963",
+        "ssim": "0.5632231831550598",
+        "valid_pixels": "228480",
+        "ssim_centers": "218610",
+        "alpha_above_half": "0.9582107843137255",
+        "reload_max_channel": "1",
+        "reload_mean_channel": "8.753501400560224e-05"
+      },
+      "png_scores_step_zero": {
+        "n_pixels": 228480,
+        "n_channels": 685440,
+        "mae": 63.521203898225956,
+        "mse": 7722.265166900093,
+        "psnr_db": 9.253356505334825,
+        "count_pixel_mae_ge_32": 138638
+      },
+      "png_scores_step_500": {
+        "n_pixels": 228480,
+        "n_channels": 685440,
+        "mae": 28.308531746031747,
+        "mse": 2261.5375233426703,
+        "psnr_db": 14.586765629290326,
+        "count_pixel_mae_ge_32": 63383
+      },
+      "tile_grid": [
+        {
+          "row": 1,
+          "col": 1,
+          "bounds_uv": [
+            0,
+            0,
+            160,
+            119
+          ],
+          "n_pixels": 19040,
+          "n_channels": 57120,
+          "mae": 60.019922969187675,
+          "mse": 5746.840861344538,
+          "psnr_db": 10.536511898342367,
+          "count_pixel_mae_ge_32": 13380,
+          "squared_error_share": 0.21176009691150322
+        },
+        {
+          "row": 1,
+          "col": 2,
+          "bounds_uv": [
+            160,
+            0,
+            320,
+            119
+          ],
+          "n_pixels": 19040,
+          "n_channels": 57120,
+          "mae": 58.46516106442577,
+          "mse": 5622.859068627451,
+          "psnr_db": 10.631231623815287,
+          "count_pixel_mae_ge_32": 12323,
+          "squared_error_share": 0.20719160492182076
+        },
+        {
+          "row": 1,
+          "col": 3,
+          "bounds_uv": [
+            320,
+            0,
+            480,
+            119
+          ],
+          "n_pixels": 19040,
+          "n_channels": 57120,
+          "mae": 48.91969537815126,
+          "mse": 5660.204359243698,
+          "psnr_db": 10.602482493811113,
+          "count_pixel_mae_ge_32": 7816,
+          "squared_error_share": 0.20856770747118464
+        },
+        {
+          "row": 1,
+          "col": 4,
+          "bounds_uv": [
+            480,
+            0,
+            640,
+            119
+          ],
+          "n_pixels": 19040,
+          "n_channels": 57120,
+          "mae": 48.45702030812325,
+          "mse": 4364.449982492997,
+          "psnr_db": 11.731508401159074,
+          "count_pixel_mae_ge_32": 9927,
+          "squared_error_share": 0.1608216363662965
+        },
+        {
+          "row": 2,
+          "col": 1,
+          "bounds_uv": [
+            0,
+            119,
+            160,
+            238
+          ],
+          "n_pixels": 19040,
+          "n_channels": 57120,
+          "mae": 31.299422268907563,
+          "mse": 2079.634541316527,
+          "psnr_db": 14.950933387102413,
+          "count_pixel_mae_ge_32": 6475,
+          "squared_error_share": 0.07663055627168777
+        },
+        {
+          "row": 2,
+          "col": 2,
+          "bounds_uv": [
+            160,
+            119,
+            320,
+            238
+          ],
+          "n_pixels": 19040,
+          "n_channels": 57120,
+          "mae": 16.514758403361345,
+          "mse": 708.4849964985995,
+          "psnr_db": 19.627497031889625,
+          "count_pixel_mae_ge_32": 3257,
+          "squared_error_share": 0.026106317390488604
+        },
+        {
+          "row": 2,
+          "col": 3,
+          "bounds_uv": [
+            320,
+            119,
+            480,
+            238
+          ],
+          "n_pixels": 19040,
+          "n_channels": 57120,
+          "mae": 12.400840336134454,
+          "mse": 638.3395308123249,
+          "psnr_db": 20.08028620805863,
+          "count_pixel_mae_ge_32": 1777,
+          "squared_error_share": 0.023521591108690582
+        },
+        {
+          "row": 2,
+          "col": 4,
+          "bounds_uv": [
+            480,
+            119,
+            640,
+            238
+          ],
+          "n_pixels": 19040,
+          "n_channels": 57120,
+          "mae": 25.098967086834733,
+          "mse": 1328.0782387955182,
+          "psnr_db": 16.898567002363023,
+          "count_pixel_mae_ge_32": 5399,
+          "squared_error_share": 0.04893714361312584
+        },
+        {
+          "row": 3,
+          "col": 1,
+          "bounds_uv": [
+            0,
+            238,
+            160,
+            357
+          ],
+          "n_pixels": 19040,
+          "n_channels": 57120,
+          "mae": 16.172111344537814,
+          "mse": 467.6466911764706,
+          "psnr_db": 21.431624950163275,
+          "count_pixel_mae_ge_32": 1406,
+          "squared_error_share": 0.017231886358639186
+        },
+        {
+          "row": 3,
+          "col": 2,
+          "bounds_uv": [
+            160,
+            238,
+            320,
+            357
+          ],
+          "n_pixels": 19040,
+          "n_channels": 57120,
+          "mae": 5.414303221288516,
+          "mse": 66.95414915966387,
+          "psnr_db": 29.873028653852806,
+          "count_pixel_mae_ge_32": 140,
+          "squared_error_share": 0.002467132370072365
+        },
+        {
+          "row": 3,
+          "col": 3,
+          "bounds_uv": [
+            320,
+            238,
+            480,
+            357
+          ],
+          "n_pixels": 19040,
+          "n_channels": 57120,
+          "mae": 5.607107843137255,
+          "mse": 113.28655462184874,
+          "psnr_db": 27.58901992046344,
+          "count_pixel_mae_ge_32": 429,
+          "squared_error_share": 0.004174392916785999
+        },
+        {
+          "row": 3,
+          "col": 4,
+          "bounds_uv": [
+            480,
+            238,
+            640,
+            357
+          ],
+          "n_pixels": 19040,
+          "n_channels": 57120,
+          "mae": 11.333070728291316,
+          "mse": 341.67130602240894,
+          "psnr_db": 22.79471853123841,
+          "count_pixel_mae_ge_32": 1054,
+          "squared_error_share": 0.012589934299704541
+        }
+      ],
+      "annotation_rois": {
+        "A": {
+          "label": "Canopy and sky",
+          "bounds_uv": [
+            24,
+            10,
+            136,
+            74
+          ],
+          "n_pixels": 7168,
+          "n_channels": 21504,
+          "mae": 49.262323288690474,
+          "mse": 3388.4774460565477,
+          "psnr_db": 12.830757615767663,
+          "count_pixel_mae_ge_32": 4947,
+          "squared_error_share": 0.047005709028042145
+        },
+        "B": {
+          "label": "Cab window and frame",
+          "bounds_uv": [
+            142,
+            110,
+            254,
+            174
+          ],
+          "n_pixels": 7168,
+          "n_channels": 21504,
+          "mae": 38.422526041666664,
+          "mse": 2386.985398065476,
+          "psnr_db": 14.352305985678944,
+          "count_pixel_mae_ge_32": 3995,
+          "squared_error_share": 0.033112789700350476
+        },
+        "C": {
+          "label": "Wooden truck side",
+          "bounds_uv": [
+            303,
+            143,
+            415,
+            207
+          ],
+          "n_pixels": 7168,
+          "n_channels": 21504,
+          "mae": 5.484049479166667,
+          "mse": 76.90936569940476,
+          "psnr_db": 29.271011312888355,
+          "count_pixel_mae_ge_32": 107,
+          "squared_error_share": 0.0010669037416214144
+        }
+      }
+    }
+  }
+}
