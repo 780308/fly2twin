@@ -33,7 +33,7 @@ def table(path, rows):
         writer.writerows(rows)
 
 
-def inputs(prepared, fuse, width, cap, pilot=False):
+def inputs(prepared, fuse, width, cap, pilot=False, *, initial_path=None, nested_sampling_seed=None):
     verified = read(fuse/'report.json')
     for key,wanted in verified['input_identity'].items():
         if digest(prepared/key)!=wanted:
@@ -72,11 +72,15 @@ def inputs(prepared, fuse, width, cap, pilot=False):
     normalized[:, :3, 3] = (poses[:, :3, 3] - center) / radius
     intrinsics = resize_K(K, width, height, native_w, native_h)
     intrinsics[:, :2, 2] += .5
-    with np.load(fuse / 'initial.npz') as z:
+    with np.load(initial_path or fuse / 'initial.npz', allow_pickle=False) as z:
         points, colors = z['points'], z['colors']
     if colors.dtype.kind in 'ui' or colors.max() > 1.01:
         colors = colors.astype(np.float32)/255
-    indices = np.random.default_rng(42).choice(len(points), min(cap,len(points)), replace=False)
+    count = min(cap, len(points))
+    if nested_sampling_seed is None:
+        indices = np.random.default_rng(42).choice(len(points), count, replace=False)
+    else:
+        indices = np.random.default_rng(nested_sampling_seed).permutation(len(points))[:count]
     paths = {int(row['frame_id']):(prepared / row['path']).resolve() for row in frames}
     masks = {int(row['frame_id']):(prepared / row['mask']).resolve() for row in frames if 'mask' in row}
     if masks and len(masks) != len(frames):

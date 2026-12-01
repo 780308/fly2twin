@@ -17,11 +17,16 @@ DEPTH_RANGE_M = (0.3, 4.0)
 VOXEL_M = 0.02
 
 
-def confidence_mask(depth, confidence):
-    """Confidence above the frame median, positive depth, not on a 3x3 depth edge."""
+def confidence_threshold(confidence, quantile):
+    return np.median(confidence) if quantile == 0.5 else np.quantile(confidence, quantile)
+
+
+def confidence_mask(depth, confidence, *, confidence_quantile=0.5):
+    """Confidence above the frame quantile, positive depth, off 3x3 depth edges."""
     from scipy.ndimage import maximum_filter, minimum_filter
     edge = (maximum_filter(depth, 3) - minimum_filter(depth, 3)) / np.maximum(depth, 1e-6) > EDGE_REL
-    return (confidence > np.median(confidence)) & (depth > 0) & ~edge
+    threshold = confidence_threshold(confidence, confidence_quantile)
+    return (confidence > threshold) & (depth > 0) & ~edge
 
 
 def ranked_partners(a, centers, rotations, tree):
@@ -83,7 +88,7 @@ def voxel_down_sample(points, colors, voxel):
     return xyz / counts[:, None], rgb / counts[:, None]
 
 
-def frame_points(i, poses, K, depth, good, neighbors):
+def frame_points(i, poses, K, depth, good, neighbors, *, min_support=2, support_log_ratio=SUPPORT_LOG_RATIO):
     """Points of frame ``i`` that pass the multiview check, stride 2.
 
     ``depth`` and ``good`` are indexed by frame (``depth[j]`` is H x W metric depth).
@@ -108,14 +113,15 @@ def frame_points(i, poses, K, depth, good, neighbors):
         observed = np.full(H*W, np.nan)
         observed[inside] = depth_j[vv[inside], uu[inside]]
         seen += inside
-        support += inside & (np.abs(np.log(np.maximum(observed, 1e-6)/np.maximum(z, 1e-6))) < SUPPORT_LOG_RATIO)
-    mask = good[i] & (support.reshape(H, W) >= np.minimum(2, np.maximum(seen.reshape(H, W), 1)))
+        support += inside & (np.abs(np.log(np.maximum(observed, 1e-6)/np.maximum(z, 1e-6))) < support_log_ratio)
+    mask = good[i] & (support.reshape(H, W) >= np.minimum(min_support, np.maximum(seen.reshape(H, W), 1)))
     mask &= (depth_i > DEPTH_RANGE_M[0]) & (depth_i < DEPTH_RANGE_M[1])
     keep = mask[::2, ::2]
     return world.reshape(H, W, 3)[::2, ::2][keep], keep
 
 
-def supported_points(i, poses, K, depth, good, neighbors, rows, cols):
+def supported_points(i, poses, K, depth, good, neighbors, rows, cols, *,
+                     min_support=2, support_log_ratio=SUPPORT_LOG_RATIO):
     """The multiview check of ``frame_points`` for the pixels (rows, cols) of frame ``i`` only.
 
     Returns (xyz float64 of the pixels that pass, keep mask over the given pixels): the
@@ -140,8 +146,8 @@ def supported_points(i, poses, K, depth, good, neighbors, rows, cols):
         observed = np.full(n, np.nan)
         observed[inside] = depth_j[vv[inside], uu[inside]]
         seen += inside
-        support += inside & (np.abs(np.log(np.maximum(observed, 1e-6)/np.maximum(z, 1e-6))) < SUPPORT_LOG_RATIO)
-    keep = np.asarray(good[i])[rows, cols] & (support >= np.minimum(2, np.maximum(seen, 1)))
+        support += inside & (np.abs(np.log(np.maximum(observed, 1e-6)/np.maximum(z, 1e-6))) < support_log_ratio)
+    keep = np.asarray(good[i])[rows, cols] & (support >= np.minimum(min_support, np.maximum(seen, 1)))
     keep &= (d > DEPTH_RANGE_M[0]) & (d < DEPTH_RANGE_M[1])
     return world[keep], keep
 
@@ -160,25 +166,30 @@ def frame_colors(image, keep):
     return image[keep][:, ::-1] / 255.0
 
 
-def adaptive_cloud(base_xyz, base_rgb, max_points):
-    """Enlarge the voxel from 2 cm until the cloud fits ``max_points`` (0 keeps the 2 cm cloud)."""
+def adaptive_cloud(base_xyz, base_rgb, max_points, *, base_voxel=VOXEL_M):
+    """Enlarge the voxel until the cloud fits ``max_points`` (0 keeps the base cloud)."""
     if max_points < 0:
         raise ValueError("max_points must be nonnegative (zero disables adaptation)")
-    xyz, rgb, voxel = base_xyz, base_rgb, VOXEL_M
+    xyz, rgb, voxel = base_xyz, base_rgb, base_voxel
     while max_points and len(xyz) > max_points:
         voxel *= max(1.1, (len(xyz) / max_points) ** (1/3))
         xyz, rgb = voxel_down_sample(base_xyz, base_rgb, voxel)
-    return xyz, rgb, dict(voxel_m=voxel, points_2cm=len(base_xyz), points=len(xyz))
+    info = dict(voxel_m=voxel, points_at_base_voxel=len(base_xyz), points=len(xyz))
+    if base_voxel == VOXEL_M:
+        info["points_2cm"] = len(base_xyz)
+    return xyz, rgb, info
 
 
-def cloud_from_frames(points, colors, max_points):
-    """2 cm voxel cloud of per-frame points, enlarged until it fits ``max_points``."""
+def cloud_from_frames(points, colors, max_points, *, base_voxel=VOXEL_M):
+    """Voxel cloud of per-frame points, enlarged until it fits ``max_points``."""
     if max_points < 0:
         raise ValueError("max_points must be nonnegative (zero disables adaptation)")
     if not points:
-        return np.empty((0, 3)), np.empty((0, 3)), dict(voxel_m=VOXEL_M, points_2cm=0, points=0)
+        empty = np.empty((0, 3))
+        return adaptive_cloud(empty, empty.copy(), max_points, base_voxel=base_voxel)
     join = lambda arrays: arrays[0] if len(arrays) == 1 else np.concatenate(arrays)
-    return adaptive_cloud(*voxel_down_sample(join(points), join(colors), VOXEL_M), max_points)
+    return adaptive_cloud(*voxel_down_sample(join(points), join(colors), base_voxel),
+                          max_points, base_voxel=base_voxel)
 
 
 def colored_cloud(ids, poses, K, depth, good, image_paths, max_points=1000000):

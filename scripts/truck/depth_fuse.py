@@ -59,7 +59,7 @@ def load_windows(inputs, folder, prefix):
     return metadata, windows, inputs.select_rows(owners), grid
 
 
-def window_scales(windows, inputs, min_extent, domains):
+def window_scales(windows, inputs, min_extent, domains, *, use_shared_edges=True, extended=False):
     priors, fits = {}, {}
     edges, overlaps = [], []
     for window in windows:
@@ -92,12 +92,25 @@ def window_scales(windows, inputs, min_extent, domains):
         overlaps.append({"a": a["id"], "b": b["id"], "shared_frames": frames.tolist(),
                          "usable_shared_frames": len(ratios), "depth_ratio": ratio, "linked": linked})
     names = [window["id"] for window in windows]
-    scales, constrained, diagnostics = scale.solve_window_scales(names, priors, edges, min_extent_m=min_extent)
+    scales, constrained, diagnostics = scale.solve_window_scales(
+        names, priors, edges if use_shared_edges else [], min_extent_m=min_extent)
+    if extended:
+        for window in windows:
+            name = window["id"]
+            prior = priors[name]
+            if prior is None or name not in scales:
+                continue
+            local = window["vc"] @ prior["rotation"].T
+            reference = inputs.poses[window["rows"], :3, 3]
+            error = scales[name] * (local - local.mean(axis=0)) - (reference - reference.mean(axis=0))
+            diagnostics[name]["trajectory_residual_after_solve_work"] = float(np.sqrt(np.square(error).sum(axis=1).mean()))
     for name, result in diagnostics.items():
         result.update(fits.get(name, {}))
         if result["trajectory_residual_rms_m"] is not None and not np.isfinite(result["trajectory_residual_rms_m"]):
             result["trajectory_residual_rms_m"] = None
     for row in overlaps:
+        if extended:
+            row["used_in_solve"] = row["linked"] and use_shared_edges
         if row["linked"] and row["a"] in scales and row["b"] in scales:
             row["residual_log_scale"] = float(np.log(scales[row["b"]] / (scales[row["a"]] * row["depth_ratio"])))
     return scales, constrained, diagnostics, overlaps
@@ -163,12 +176,18 @@ def fuse(args):
         raise ValueError("A changed trajectory anchor gate is restricted to pilots")
     anchor = scale.MIN_EXTENT_M if args.pilot_min_extent is None else args.pilot_min_extent
     domains, mask_hashes = load_domains(inputs, rows, width, height)
-    scales, constrained, diagnostics, overlaps = window_scales(windows, inputs, anchor, domains)
-    write_json(out / "scale.json", {"source_depth": str(depth_folder), "method": metadata["method"],
+    extended = args.study_diagnostics or (args.scale_mode, args.confidence_quantile, args.min_support,
+                 args.support_log_ratio, args.voxel_size) != ("shared", 0.5, 2, fusion.SUPPORT_LOG_RATIO, fusion.VOXEL_M)
+    scales, constrained, diagnostics, overlaps = window_scales(
+        windows, inputs, anchor, domains, use_shared_edges=args.scale_mode == "shared", extended=extended)
+    scale_report = {"source_depth": str(depth_folder), "method": metadata["method"],
                "units": "arbitrary work units", "physical_scale_known": False,
                "minimum_trajectory_extent_work": anchor, "windows": diagnostics, "shared_depth_edges": overlaps,
                "masked_training_frames": len(domains),
-               "native_metric_key_note": "Keys ending in _m in reused scale diagnostics are work units."})
+               "native_metric_key_note": "Keys ending in _m in reused scale diagnostics are work units."}
+    if extended:
+        scale_report["scale_mode"] = args.scale_mode
+    write_json(out / "scale.json", scale_report)
     if len(constrained) != len(windows):
         unsupported = sorted({window["id"] for window in windows} - constrained)
         raise ValueError(f"No connected scale anchor for {unsupported}; see {out/'scale.json'}")
@@ -194,7 +213,7 @@ def fuse(args):
             z, conf = window["depth"][j], window["conf"][j]
             valid = (z > 0) & np.isfinite(z)
             high_conf = valid & (conf > np.median(conf))
-            mask = fusion.confidence_mask(z, conf)
+            mask = fusion.confidence_mask(z, conf, confidence_quantile=args.confidence_quantile)
             continuity_count = int(mask.sum())
             sky = None if window["sky"] is None else window["sky"][j]
             if sky is not None:
@@ -209,6 +228,9 @@ def fuse(args):
                                   "positive_pixels": int(valid.sum()), "above_confidence_median": int(high_conf.sum()),
                                   "local_continuity": continuity_count,
                                   "sky_pixels": None if sky is None else int(sky.sum()), "prior_pixels": int(mask.sum())}
+            if extended:
+                threshold = fusion.confidence_threshold(conf, args.confidence_quantile)
+                owners[int(frame)]["above_confidence_quantile"] = int((valid & (conf > threshold)).sum())
             if domain is not None:
                 owners[int(frame)]["pixels_in_image_domain"] = int(domain.sum())
             if local in sample_views:
@@ -221,7 +243,8 @@ def fuse(args):
     frame_delta, revisit_report = None, None
     if args.revisit:
         labels = [owners[int(inputs.ids[row])]["window"] for row in rows]
-        frame_delta, revisit_report = revisit.frame_log_scale_corrections(poses, K, z, valid, labels)
+        frame_delta, revisit_report = revisit.frame_log_scale_corrections(poses, K, z, valid, labels,
+                                                                          diagnostics=extended)
         z *= np.exp(frame_delta).astype(np.float32)[:, None, None]
         depths[rows] = z
         depths.flush()
@@ -235,7 +258,9 @@ def fuse(args):
         color_grid = fusion.frame_image(inputs.paths[frame], height, width)
         distance = (z[j] > fusion.DEPTH_RANGE_M[0]) & (z[j] < fusion.DEPTH_RANGE_M[1])
         nearby = valid[j] & distance
-        points, supported = fusion.supported_points(j, poses, K, z, valid, neighbors, sample_rows, sample_cols)
+        points, supported = fusion.supported_points(
+            j, poses, K, z, valid, neighbors, sample_rows, sample_cols,
+            min_support=args.min_support, support_log_ratio=args.support_log_ratio)
         support_map = supported.reshape(color_grid.shape[:2])
         cloud_xyz.append(points)
         cloud_rgb.append(fusion.frame_colors(color_grid, support_map))
@@ -265,7 +290,8 @@ def fuse(args):
                        label(color_map(confidence_examples[j], np.ones_like(valid[j]), cv2.COLORMAP_VIRIDIS), "Model confidence"),
                        label(rejected, "Rejected / candidates / multiview")]))
 
-    points, colors, cloud_info = fusion.cloud_from_frames(cloud_xyz, cloud_rgb, args.cap)
+    points, colors, cloud_info = fusion.cloud_from_frames(cloud_xyz, cloud_rgb, args.cap,
+                                                         base_voxel=args.voxel_size)
     if len(points) < 4:
         raise ValueError("The frozen multiview gate retained fewer than four points")
     raw_points, raw_colors = np.concatenate(raw_xyz), np.concatenate(raw_rgb)
@@ -290,6 +316,8 @@ def fuse(args):
     frame_reports = list(owners.values())
     counters = ("positive_pixels", "above_confidence_median", "local_continuity", "prior_pixels",
                 "in_distance_pixels", "prior_and_distance_pixels", "stride2_candidates", "stride2_multiview_supported")
+    if extended:
+        counters += ("above_confidence_quantile",)
     report = {
         "method": metadata["method"], "depth_source": str(depth_folder), "input": str(inputs.path),
         "input_identity": inputs.identity, "input_manifest_slots": len(inputs.ids),
@@ -300,15 +328,20 @@ def fuse(args):
         "color_range": "RGB float32 [0,1]", "units": "arbitrary SfM work units", "physical_scale_known": False,
         "neighbors": {"radius_work": fusion.NEIGHBOR_RADIUS_M, "angle_degrees": fusion.NEIGHBOR_ANGLE_DEG,
                       "neighbor_count_quantiles": np.percentile([len(n) for n in neighbors], [0, 50, 100]).tolist(),
-                      "support_log_ratio": fusion.SUPPORT_LOG_RATIO},
+                      "support_log_ratio": args.support_log_ratio},
         "depth_range_work": list(fusion.DEPTH_RANGE_M), "image_pixels": len(rows) * height * width,
         "filter_counts": {key: sum(frame[key] for frame in frame_reports) for key in counters},
         "per_frame": frame_reports, "depth_quantiles_1_50_99_work": np.percentile(z[z > 0], [1, 50, 99]).tolist(),
-        "points_at_base_voxel": cloud_info["points_2cm"], "voxel_in_work_units": cloud_info["voxel_m"],
+        "points_at_base_voxel": cloud_info["points_at_base_voxel"], "voxel_in_work_units": cloud_info["voxel_m"],
         "points": len(points), "prefilter_sample_points": len(raw_points), "revisit": revisit_report,
         "window_prediction_sha256": {window["id"]: window["prediction_sha256"] for window in windows},
         "seconds": time.monotonic() - began,
     }
+    if extended:
+        report["neighbors"]["min_support"] = args.min_support
+        report["fusion_parameters"] = dict(confidence_quantile=args.confidence_quantile, edge_rel=fusion.EDGE_REL,
+            min_support=args.min_support, support_log_ratio=args.support_log_ratio, base_voxel_work=args.voxel_size,
+            scale_mode=args.scale_mode, revisit=args.revisit)
     if domains:
         report["image_domain_masks"] = {"resampling": "OpenCV INTER_NEAREST", "mask_sha256": mask_hashes,
                                         "excluded_depth_pixels": sum(int(m.size - m.sum()) for m in domains.values())}
@@ -329,7 +362,18 @@ if __name__ == "__main__":
     parser.add_argument("--prefix", action="store_true")
     parser.add_argument("--pilot-min-extent", type=float)
     parser.add_argument("--revisit", action="store_true")
+    parser.add_argument("--scale-mode", choices=("trajectory", "shared"), default="shared")
+    parser.add_argument("--confidence-quantile", type=float, default=0.5)
+    parser.add_argument("--min-support", type=int, default=2)
+    parser.add_argument("--support-log-ratio", type=float, default=fusion.SUPPORT_LOG_RATIO)
+    parser.add_argument("--voxel-size", type=float, default=fusion.VOXEL_M)
+    parser.add_argument("--study-diagnostics", action="store_true",
+                        help="Record detailed scale, filter, and revisit diagnostics for experiments")
     args = parser.parse_args()
     if args.cap < 4 or (args.pilot_min_extent is not None and not 0 < args.pilot_min_extent <= scale.MIN_EXTENT_M):
         parser.error("Point cap must be at least four; a pilot extent must be in (0, 0.3]")
+    if not 0 <= args.confidence_quantile < 1 or args.min_support < 1:
+        parser.error("Confidence quantile must be in [0, 1) and minimum support must be positive")
+    if not all(np.isfinite(value) and value > 0 for value in (args.support_log_ratio, args.voxel_size)):
+        parser.error("Support log-ratio and voxel size must be finite and positive")
     fuse(args)

@@ -18,13 +18,16 @@ from gsplat.strategy.ops import reset_opa
 @dataclass
 class BaselineStrategy(DefaultStrategy):
     reset_at_zero: bool = False
+    densification_enabled: bool = True
 
-    def step_post_backward(self, params, optimizers, state, step, info, packed=False):
+    def step_post_backward(self, params, optimizers, state, step, info, packed=False, *, report=False):
         if step >= self.refine_stop_iter:
             return
-        self._update_state(params, state, info, packed=packed)
-        refine = (step > self.refine_start_iter and step % self.refine_every == 0
+        if self.densification_enabled:
+            self._update_state(params, state, info, packed=packed)
+        refine = (self.densification_enabled and step > self.refine_start_iter and step % self.refine_every == 0
                   and step % self.reset_every >= self.pause_refine_after_reset)
+        duplicated = split = pruned = 0
         if refine:
             duplicated, split = self._grow_gs(params, optimizers, state, step)
             pruned = self._prune_gs(params, optimizers, state, step)
@@ -35,5 +38,9 @@ class BaselineStrategy(DefaultStrategy):
             torch.cuda.empty_cache()
             if self.verbose:
                 print(f'Step {step}: duplicate={duplicated}, split={split}, prune={pruned}', flush=True)
-        if (step > 0 or self.reset_at_zero) and step % self.reset_every == 0:
+        reset = (step > 0 or self.reset_at_zero) and step % self.reset_every == 0
+        if reset:
             reset_opa(params=params, optimizers=optimizers, state=state, value=2*self.prune_opa)
+        if report and (refine or reset):
+            return dict(duplicated=int(duplicated), split=int(split), pruned=int(pruned),
+                        refined=bool(refine), opacity_reset=bool(reset))

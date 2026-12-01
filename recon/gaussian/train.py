@@ -1,5 +1,6 @@
 # SPDX-License-Identifier: Apache-2.0
 """Gaussian training loop: float32 cameras, shuffled epochs, optional camera fitting."""
+from collections import Counter
 from dataclasses import asdict
 from functools import lru_cache
 import json
@@ -64,7 +65,8 @@ def train(data, out, folder, image, settings):
         from .camera import CameraResidual
         camera = CameraResidual(len(train_ids)).cuda()
         camera_optimizer = torch.optim.Adam(camera.parameters(), lr=float(settings.get('pose_lr', 1e-5)))
-    strategy = BaselineStrategy(**plan["strategy"], reset_at_zero=settings.get('reset_at_zero', False))
+    strategy = BaselineStrategy(**plan["strategy"], reset_at_zero=settings.get('reset_at_zero', False),
+                                densification_enabled=settings.get('densification_enabled', True))
     strategy.check_sanity(splats, optimizers)
     state = strategy.initialize_state(scene_scale=data['scene_scale'])
     scheduler = torch.optim.lr_scheduler.ExponentialLR(optimizers['means'], gamma=0.01 ** (1 / steps))
@@ -95,6 +97,17 @@ def train(data, out, folder, image, settings):
     if settings.get('discard_initial_permutation', False):
         order_rng.permutation(len(train_ids))
     visits, counts = np.zeros(len(train_ids), np.int64), {}
+    record_step = data.get('record_step')
+    record_initial = data.get('record_initial')
+    if record_initial is not None:
+        record_initial(splats, plan)
+    audit = bool(settings.get('audit_updates', False))
+    frame_sequence, topology, updates = [], [], Counter()
+    if audit:
+        def count_update(optimizer, _args, _kwargs):
+            updates[optimizer.param_groups[0]['name']] += 1
+        for optimizer in optimizers.values():
+            optimizer.register_step_post_hook(count_update)
     torch.cuda.synchronize()
     torch.cuda.reset_peak_memory_stats()
     start = time.perf_counter()
@@ -141,10 +154,15 @@ def train(data, out, folder, image, settings):
             optimizer.step()
             optimizer.zero_grad(set_to_none=True)
         scheduler.step()
-        strategy.step_post_backward(splats, optimizers, state, step, info, packed=False)
+        event = strategy.step_post_backward(splats, optimizers, state, step, info, packed=False, report=audit)
         visits[local] += 1
-        if data.get('record_step') is not None:
-            data['record_step'](step + 1, splats, plan, loss, rgb_loss, depth_loss, aniso_loss, start)
+        if audit:
+            frame_sequence.append(int(data['frame_ids'][index]))
+            if event is not None:
+                topology.append(dict(optimizer_iteration=step + 1, strategy_index=step,
+                                     gaussians=len(splats['means']), **event))
+        if record_step is not None:
+            record_step(step + 1, splats, plan, loss, rgb_loss, depth_loss, aniso_loss, start)
         if (step + 1) % 250 == 0:
             torch.cuda.synchronize()
             row = dict(step=step+1, loss=float(loss.detach()), rgb_loss=float(rgb_loss.detach()),
@@ -157,6 +175,13 @@ def train(data, out, folder, image, settings):
                  final_gaussians=len(splats['means']), train_frames=len(train_ids),
                  test_frames=len(data['test_indices']), min_frame_visits=int(visits.min()),
                  max_frame_visits=int(visits.max()), **memory_stats())
+    if audit:
+        if set(updates) != set(optimizers) or any(n != steps for n in updates.values()):
+            raise RuntimeError('Actual Gaussian optimizer calls differ from the registered schedule')
+        stats['gaussian_optimizer_step_calls'] = dict(updates)
+        stats['camera_optimizer_step_calls'] = steps if camera is not None else 0
+        np.save(out / 'frame_sequence.npy', np.asarray(frame_sequence, dtype=np.int64))
+        dump(out / 'topology_events.json', topology)
     dump(out / 'train_stats.json', stats)
     dump(out / 'prior_pixels.json', counts)
     pose_state = None

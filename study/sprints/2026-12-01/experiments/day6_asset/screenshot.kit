@@ -1,0 +1,29 @@
+[package]
+title = "Fly2Twin D6 viewport capture"
+version = "1.0.0"
+
+[dependencies]
+"omni.usd" = {}
+"omni.hydra.rtx" = {}
+"omni.kit.viewport.window" = {}
+"omni.kit.viewport.utility" = {}
+"omni.kit.scripting" = {}
+
+[settings]
+app.name = "Fly2TwinD6Screenshot"
+app.fastShutdown = true
+app.vulkan = true
+app.window.enabled = false
+app.renderer.resolution.width = 800
+app.renderer.resolution.height = 500
+app.renderer.skipWhileMinimized = false
+app.exts.registryEnabled = false
+renderer.multiGpu.enabled = false
+renderer.asyncInit = false
+renderer.gpuEnumeration.glInterop.enabled = false
+exts."omni.kit.renderer.core".present.enabled = false
+rtx.post.aa.op = 3
+rtx.materialDb.syncLoads = true
+
+[settings.app.exts.folders]
+'++' = ["/isaac-sim/exts", "/isaac-sim/extscache", "/isaac-sim/extsDeprecated"]

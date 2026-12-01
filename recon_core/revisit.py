@@ -86,7 +86,7 @@ def _rows(first, frames):
 
 
 def frame_log_scale_corrections(poses, K, depth, good, frame_window, gates=GATES_M,
-                                sigma_prior=SIGMA_PRIOR, sigma_temporal=SIGMA_TEMPORAL):
+                                sigma_prior=SIGMA_PRIOR, sigma_temporal=SIGMA_TEMPORAL, *, diagnostics=False):
     """Log-scale correction per frame; multiply frame f's metric depth by exp(result[f]).
 
     ``poses`` camera-to-world (N, 4, 4); ``K`` intrinsics at the depth resolution (N, 3, 3);
@@ -160,8 +160,16 @@ def frame_log_scale_corrections(poses, K, depth, good, frame_window, gates=GATES
         A = coo_matrix((np.r_[wt * AI * AI, wt * AJ * AJ, -wt * AI * AJ, -wt * AI * AJ],
                         (np.r_[I, J, I, J], np.r_[I, J, J, I])), shape=(n, n)).tocsr() + prior + smooth
         b = np.bincount(J, wt * AJ * RR, minlength=n) - np.bincount(I, wt * AI * RR, minlength=n) - prior @ sig - smooth @ sig
-        sig = sig + np.clip(spsolve(A.tocsc(), b), -MAX_STEP, MAX_STEP)
-        info["rounds"].append(dict(gate_m=float(gate), matches=matches, residual_median_m=float(np.median(np.abs(RR)))))
+        update = np.clip(spsolve(A.tocsc(), b), -MAX_STEP, MAX_STEP)
+        sig = sig + update
+        stats = dict(gate_m=float(gate), matches=matches, residual_median_m=float(np.median(np.abs(RR))))
+        if diagnostics:
+            frame_gap = np.abs(I - J)
+            residual_after = RR + AI * np.expm1(update[I]) - AJ * np.expm1(update[J])
+            stats.update(residual_after_same_matches_median_m=float(np.median(np.abs(residual_after))),
+                         frame_gap_q50_q90_max=np.percentile(frame_gap, [50, 90, 100]).tolist(),
+                         matches_at_least_30_rows_apart=int((frame_gap >= 30).sum()))
+        info["rounds"].append(stats)
     info["correction_abs_median"] = float(np.median(np.abs(sig)))
     info["correction_abs_max"] = float(np.abs(sig).max())
     return sig, info

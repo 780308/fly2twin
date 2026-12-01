@@ -14,3 +14,14 @@
 **候选实验。** 先固定相机、预测、训练有效域、点预算、采样种子和排程，仅改变初始化点的置信/距离筛选，比较同一开发图的覆盖、误差和激光几何。开发图上最差帧及未观测区域需要单列。这是基于两个版本差异提出的可检验问题，效果尚待实验。
 
 **阅读问题。** VGGT 从一组 RGB 预测局部几何，哪些头在 Truck 实际运行？全局 SfM 怎样整合分散的相对约束？高斯的协方差和视角相关颜色为什么允许相似的图像由不同几何解释？附上对应作者资料。[VGGT 原论文](https://arxiv.org/abs/2503.11651) · [VGGT-Omega 作者权重说明](https://huggingface.co/facebook/VGGT-Omega) · [DA3 官方实现](https://github.com/ByteDance-Seed/Depth-Anything-3) · [GLOMAP 作者论文](https://www.microsoft.com/en-us/research/publication/global-structure-from-motion-revisited/) · [3D Gaussian Splatting 作者页](https://repo-sam.inria.fr/fungraph/3d-gaussian-splatting/)
+
+## 第 7 天初步文献核对
+
+| 本地可复现的现象 | 原论文或作者协议说了什么 | 本地还缺哪一步 |
+| --- | --- | --- |
+| Truck 上两个前端占用同一匹配库。全局解算的已拟合特征中位重投影误差更小，但三处光轴翻转 | Pan 等把全局流程拆为视图图标定、相对姿态分解、旋转平均、全局定位与 BA。原论文是多场景方法评价，Truck 的三处边需要本地逐边定位。[GLOMAP 论文](https://arxiv.org/abs/2407.20219) | 检查同一对帧的两视图约束、最终共同轨迹和相机方向。记录翻转最早出现的阶段。用第二个种子或另一条闭环轨迹检验是否复现。[同库前端](../experiments/E03_frontend/frontend_study.md) |
+| 完全相同的 Truck 碰撞网格，取顶点和按面面积采样得到不同 5 mm F-score | Tanks and Temples 的 P 与 R 分别统计预测样本到扫描、扫描样本到预测的阈内比例。更换样本分布会改变这个统计量。2DGS 将显式表面表示与外观评价分别检验，这为实验设计提供对照。[官方评价公式](https://tanksandtemples.org/tutorial/) · [2DGS 论文](https://arxiv.org/abs/2403.17888) | 固定刚体/相似变换、裁剪、阈值与采样种子，在同一表面上增加采样预算并复核 P、R 各自如何收敛。精简面数后还要比较同一组射线。[相同网格的历史数表](../../../../reports/truck_refined/records/mesh-sampling.json) |
+
+自由空间单列验收。Voxblox 以 TSDF 表面观测更新 ESDF 距离，引入观测空间及机器人规划所需的额外信息。本次 Truck 的资产查询只能说明射线与指定碰撞几何是否相交，导航所需的未观测区、地面、尺度和机体间隙要逐项建立证据。[Voxblox 论文](https://arxiv.org/abs/1611.03631)
+
+这两项均有可检验的反例和下一步实验。已有文献已明确指出相关表示和评价因素，本周结论限于对应的工程现象。

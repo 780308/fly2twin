@@ -1,0 +1,23 @@
+{
+  "train_width": 640,
+  "eval_width": 640,
+  "steps": 500,
+  "seed": 42,
+  "initial_cap": 32000,
+  "depth_lambda": 0.1,
+  "aniso_lambda": 0.1,
+  "densification_enabled": true,
+  "arms": {
+    "baseline": {},
+    "no-depth": {"depth_lambda": 0.0},
+    "no-aniso": {"aniso_lambda": 0.0},
+    "init-16000": {"initial_cap": 16000},
+    "width-480": {"train_width": 480},
+    "no-densification": {"densification_enabled": false},
+    "voxel-003": {},
+    "support-3": {},
+    "agreement-0015": {},
+    "confidence-q25": {},
+    "revisit": {}
+  }
+}
