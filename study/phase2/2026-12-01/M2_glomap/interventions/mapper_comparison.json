@@ -1,0 +1,144 @@
+{
+  "UNIFORM": {
+    "original_edges_total": 250,
+    "valid_edges": 250,
+    "missing_edges": 0,
+    "flagged_edges": 3,
+    "step_median_native_units": 0.38965492709461963,
+    "optical_axis_turn_deg": {
+      "min": 0.3748795827110586,
+      "p50": 5.020594081072918,
+      "p90": 11.319100104978698,
+      "max": 169.07718661210055
+    },
+    "relative_so3_deg": {
+      "min": 0.4214738668371229,
+      "p50": 5.382742313448068,
+      "p90": 11.470540390188912,
+      "max": 177.83830972565596
+    },
+    "step_over_median": {
+      "min": 0.07770025675893753,
+      "p50": 1.0,
+      "p90": 1.239119153468093,
+      "max": 30.021785881190063
+    },
+    "registered": 251,
+    "points": 39337,
+    "observations": 236938,
+    "train_observations_scored": 207464,
+    "reprojection_error_median_px": 0.35885019884228564,
+    "reprojection_error_p90_px": 1.0032096803896848,
+    "D_aligned_development_center_error_median": 2.1338568084953353,
+    "D_aligned_development_center_error_p90": 4.857708609490608,
+    "D_aligned_development_rotation_error_median_deg": 14.165988254437021,
+    "D_aligned_development_rotation_error_p90_deg": 166.0528085463966,
+    "flagged_pairs": [
+      [
+        69,
+        70
+      ],
+      [
+        109,
+        110
+      ],
+      [
+        226,
+        227
+      ]
+    ]
+  },
+  "INLIER_MATCH_COUNT": {
+    "original_edges_total": 250,
+    "valid_edges": 250,
+    "missing_edges": 0,
+    "flagged_edges": 5,
+    "step_median_native_units": 0.42157711231545797,
+    "optical_axis_turn_deg": {
+      "min": 0.37480262858248065,
+      "p50": 5.020723610193711,
+      "p90": 11.472097751547903,
+      "max": 168.5174781355745
+    },
+    "relative_so3_deg": {
+      "min": 0.4215075146164089,
+      "p50": 5.382270779533158,
+      "p90": 11.606942467521604,
+      "max": 179.7802705484381
+    },
+    "step_over_median": {
+      "min": 0.07741420391170963,
+      "p50": 1.0,
+      "p90": 1.2517847251465177,
+      "max": 32.47711887952417
+    },
+    "registered": 251,
+    "points": 37933,
+    "observations": 234848,
+    "train_observations_scored": 206051,
+    "reprojection_error_median_px": 0.360403408177659,
+    "reprojection_error_p90_px": 1.0027589888680404,
+    "D_aligned_development_center_error_median": 2.8908404285195965,
+    "D_aligned_development_center_error_p90": 4.468702646690599,
+    "D_aligned_development_rotation_error_median_deg": 158.13811718703596,
+    "D_aligned_development_rotation_error_p90_deg": 172.97691044783681,
+    "flagged_pairs": [
+      [
+        68,
+        69
+      ],
+      [
+        112,
+        113
+      ],
+      [
+        163,
+        164
+      ],
+      [
+        181,
+        182
+      ],
+      [
+        224,
+        225
+      ]
+    ]
+  },
+  "E03_incremental": {
+    "original_edges_total": 250,
+    "valid_edges": 250,
+    "missing_edges": 0,
+    "flagged_edges": 0,
+    "step_median_native_units": 0.34714693040446787,
+    "optical_axis_turn_deg": {
+      "min": 0.37475948040919266,
+      "p50": 4.974823040095847,
+      "p90": 10.813269668690019,
+      "max": 16.41268632070431
+    },
+    "relative_so3_deg": {
+      "min": 0.42167093584463694,
+      "p50": 5.373501148371911,
+      "p90": 11.19497738000858,
+      "max": 16.515047253721313
+    },
+    "step_over_median": {
+      "min": 0.07838051116812866,
+      "p50": 1.0,
+      "p90": 1.2361458361746887,
+      "max": 1.4570725533766018
+    },
+    "registered": 251,
+    "points": 36473,
+    "observations": 228853,
+    "train_observations_scored": 200461,
+    "reprojection_error_median_px": 0.37086194493993907,
+    "reprojection_error_p90_px": 1.0738113554879631,
+    "D_aligned_development_center_error_median": 1.4043333874306805e-15,
+    "D_aligned_development_center_error_p90": 1.9173458420030423e-15,
+    "D_aligned_development_rotation_error_median_deg": 0.0,
+    "D_aligned_development_rotation_error_p90_deg": 2.699869328381916e-06,
+    "flagged_pairs": []
+  }
+}

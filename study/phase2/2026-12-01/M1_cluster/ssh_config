@@ -1,0 +1,20 @@
+Host bastion
+    HostName 100.66.1.8
+    User seriessync
+Host gpu4090 gpu4090-direct
+    HostName 10.25.64.22
+    User dongxianghong
+Host gpu5090 gpu5090-direct
+    HostName 10.25.64.20
+    User dongxianghong
+Host gpu4090 gpu5090
+    ProxyJump bastion
+Host *
+    BatchMode yes
+    ConnectTimeout 6
+    ConnectionAttempts 1
+    StrictHostKeyChecking yes
+    UpdateHostKeys no
+    ForwardAgent no
+    ServerAliveInterval 10
+    ServerAliveCountMax 2
