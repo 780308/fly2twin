@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Truck D · 16 帧微型重建</title>
+<style>
+  :root{color-scheme:dark;--bg:#121918;--panel:#202a28;--text:#edf4ed;--muted:#acbdb8;--link:#a9dfc3}
+  *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 system-ui,sans-serif}
+  main{max-width:1160px;margin:auto;padding:4rem 1.5rem}header{max-width:760px}h1{font-size:clamp(2.2rem,6vw,4.6rem);line-height:1.05;margin:0}
+  h2{margin-top:2.4rem;font-size:1.45rem}p,figcaption{color:var(--muted)}a{color:var(--link)}.action{display:inline-block;padding:.7rem 1rem;border:1px solid var(--link);text-decoration:none;border-radius:6px}
+  .frames{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,28rem),1fr));gap:1rem}figure{margin:.7rem 0;background:var(--panel);padding:.6rem;border-radius:8px}
+  img,video{display:block;width:100%;border-radius:4px}figcaption{padding:.55rem .25rem 0}.stage-links{display:flex;flex-wrap:wrap;gap:.5rem 1.1rem}
+</style>
+<main>
+<header>
+  <h1>Truck D · 16 帧微型重建</h1>
+  <p>原版 VGGT-1B 深度、D 的 COLMAP 相机、500 步 Gaussian 优化。开发视角为第 8、16 帧。</p>
+  <a class="action" href="viewer/?manifest=/export/scene.json&amp;guided=1&amp;allowSoftware=1">打开完整 SH3 场景</a>
+  <p>在查看器中用鼠标拖动转向，WASD 移动，按 V 切换点云和高斯。</p>
+</header>
+<section>
+  <h2>从原图到融合点云</h2>
+  <div class="frames">
+    <figure><a href="teaching/01-input.jpg"><img src="teaching/01-input.jpg" alt="训练和开发图接触表"></a><figcaption>青色为训练图，橙色为开发图。</figcaption></figure>
+    <figure><a href="teaching/02-cameras.jpg"><img src="teaching/02-cameras.jpg" alt="相机轨迹与源 SfM 稀疏点云"></a><figcaption>相机中心与光轴，灰点为 D 的稀疏 SfM 参考。</figcaption></figure>
+  </div>
+  <figure><a href="geometry/depth-fusion.png"><img src="geometry/depth-fusion.png" alt="同视角 RGB、深度、置信度、过滤掩码和点云投影"></a><figcaption>从左至右为 RGB、工作单位相机 z、置信度、过滤状态、过滤前与融合后投影。</figcaption></figure>
+  <div class="stage-links"><a href="geometry/scale.json">窗口尺度</a><a href="teaching/pixel-trace.jpg">同一像素的多视角投影</a><a href="teaching/pixel-trace.json">投影、支持与初始化数值</a><a href="teaching/05-training.jpg">优化曲线</a></div>
+</section>
+<section>
+  <h2>固定视角独立重开</h2>
+  <div class="frames">
+    <figure><img src="evaluation/ply/8-pair.jpg" alt="第 8 帧原图、PLY 渲染及误差"><figcaption>第 8 帧 · 原图 / PLY 渲染 / 误差。</figcaption></figure>
+    <figure><img src="evaluation/ply/16-pair.jpg" alt="第 16 帧原图、PLY 渲染及误差"><figcaption>第 16 帧 · 原图 / PLY 渲染 / 误差。</figcaption></figure>
+  </div>
+  <div class="stage-links"><a href="evaluation/ply/views.csv">逐视角指标</a><a href="evaluation/ply/reload.json">checkpoint 与 PLY 一致性</a><a href="teaching/checks.json">文件指纹</a></div>
+</section>
+<section>
+  <h2>完整 SH3 路径视频</h2>
+  <video controls preload="metadata" src="video/walkthrough.mp4"></video>
+  <p><a href="video/diagnostic.jpg">沿路径的 RGB、α 和深度</a></p>
+</section>
+</main>
+</html>

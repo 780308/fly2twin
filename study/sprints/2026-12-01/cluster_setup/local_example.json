@@ -1,0 +1,22 @@
+{
+  "controller_root": "/path/to/local/cluster/controller",
+  "nodes": {
+    "gpu6000": {
+      "root": "/path/to/local/cluster",
+      "checkout": "/path/to/local/fly2twin-checkout",
+      "project_gpu_lock": "/path/to/local/existing/gpu.lock"
+    },
+    "gpu4090": {
+      "root": "/path/to/remote/cluster",
+      "checkout": "/path/to/remote/fly2twin-checkout",
+      "ssh_host": "gpu4090",
+      "ssh_config": "/path/to/verified/ssh_config"
+    },
+    "gpu5090": {
+      "root": "/path/to/remote/cluster",
+      "checkout": "/path/to/remote/fly2twin-checkout",
+      "ssh_host": "gpu5090",
+      "ssh_config": "/path/to/verified/ssh_config"
+    }
+  }
+}
