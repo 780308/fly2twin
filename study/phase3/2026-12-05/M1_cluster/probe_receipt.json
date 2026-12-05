@@ -1,0 +1,46 @@
+{
+  "run_id": "p0_network_01",
+  "command": [
+    "python3",
+    "study/phase2/2026-12-01/M1_cluster/probe.py",
+    "../fly2twin_work/phase3_20261205/p0_network_01/probe.json"
+  ],
+  "host": "ubun",
+  "start": "2026-12-05T13:15:24+08:00",
+  "probe_end": "2026-12-05T13:15:35+08:00",
+  "deadline": "2026-12-05T13:35:24+08:00",
+  "probe_script_exit_code": 0,
+  "targets": {
+    "bastion": {
+      "login_exit": 255,
+      "tcp22": "timed out",
+      "tcp_seconds": 5.008971214294434
+    },
+    "gpu4090": {
+      "login_exit": 255,
+      "tcp22": "timed out",
+      "tcp_seconds": 5.010421732440591
+    },
+    "gpu5090": {
+      "login_exit": 255,
+      "tcp22": "timed out",
+      "tcp_seconds": 5.00587395997718
+    }
+  },
+  "input_sha256": {
+    "study/phase2/2026-12-01/M1_cluster/ssh_config": "11878920aa937604909a0ec4c36110073a744f3c8641b0ed2e0c7a449a03b790",
+    "study/phase2/2026-12-01/M1_cluster/probe.py": "65323654f797dfb1466936fd000ea396aa23af89a9325bba670867a250660d96",
+    "study/phase2/2026-12-01/M1_cluster/windows_probe.ps1": "cf78e6723c9309a42ec3859d84a9c3daad478afeb5eed64a1f9fdb70c93e2fdd"
+  },
+  "raw_outputs": {
+    "exit_code": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "git_sha": "3373f320a390cdecf66f1be58fbea75248ff91b556f00861f302cd01a87b3d73",
+    "host": "ae85060c64ec1c73e332f7c54a84b3cfe0545769ecba3301d5a91d7e9a1230fb",
+    "probe.json": "80cf7842955075e2528c95b90339786423d561a1284977238e14e66eb681033a",
+    "probe_ended": "b9ab463d997aec87698158a632100e45546cfcd2228b96f23e6b8a468107959b",
+    "started": "10a6906df242602b9d95013443befa6d702ef7b31e759918e2adfa72f18814e7",
+    "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "code": "e33edc6921458e6222caee089e877d0b75a8b4c5"
+}

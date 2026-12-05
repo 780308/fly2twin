@@ -1,0 +1,12 @@
+{
+  "plan_source": "/home/dongxianghong/projects/fly2twin/plan3.md",
+  "plan_sha256": "5a1e2fa88593138f9d5e84ed12458eef002132859c954083cfd14ec19cf963d5",
+  "base": "e33edc6921458e6222caee089e877d0b75a8b4c5",
+  "branch": "research/phase3-s20-calibration-view-selection-2026-12-05",
+  "worktree": "/home/dongxianghong/projects/fly2twin_phase3_20261205",
+  "clock": "Asia/Shanghai",
+  "main_worktree_status_at_start": "## weekly/2026-11-29...origin/weekly/2026-11-29\n?? .vscode/\n?? plan.md\n?? plan2.md\n?? plan3.md\n?? truck_reproduction_instruction.md",
+  "initial_phase2_status": "## research/phase2-deep-validation-2026-12-01...origin/research/phase2-deep-validation-2026-12-01",
+  "gpu_initial": "name, memory.total [MiB], memory.free [MiB]\nNVIDIA RTX PRO 6000 Blackwell Workstation Edition, 97887 MiB, 6523 MiB",
+  "gpu_lock_observation": []
+}

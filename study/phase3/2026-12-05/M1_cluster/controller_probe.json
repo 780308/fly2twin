@@ -1,0 +1,165 @@
+{
+  "timestamp": "2026-12-05T13:15:35.211863+08:00",
+  "hostname": "ubun",
+  "code": {
+    "argv": [
+      "git",
+      "rev-parse",
+      "HEAD"
+    ],
+    "rc": 0,
+    "stdout": "e33edc6921458e6222caee089e877d0b75a8b4c5",
+    "stderr": ""
+  },
+  "agent_socket": false,
+  "file_modes": {
+    ".ssh": "0o700",
+    ".ssh/config": "0o600",
+    ".ssh/known_hosts": "0o600"
+  },
+  "targets": [
+    {
+      "alias": "bastion",
+      "address": "100.66.1.8",
+      "port": 22,
+      "tcp": "timed out",
+      "tcp_seconds": 5.008971214294434,
+      "route": {
+        "argv": [
+          "ip",
+          "route",
+          "get",
+          "100.66.1.8"
+        ],
+        "rc": 0,
+        "stdout": "100.66.1.8 via 192.168.8.1 dev wlp4s0 src 192.168.8.213 uid 1005 \n    cache",
+        "stderr": ""
+      },
+      "resolved": {
+        "argv": [
+          "ssh",
+          "-F",
+          "/home/dongxianghong/projects/fly2twin_phase3_20261205/study/phase2/2026-12-01/M1_cluster/ssh_config",
+          "-G",
+          "bastion"
+        ],
+        "rc": 0,
+        "stdout": [
+          "user seriessync",
+          "hostname 100.66.1.8",
+          "port 22",
+          "batchmode yes"
+        ],
+        "stderr": "Pseudo-terminal will not be allocated because stdin is not a terminal."
+      },
+      "login": {
+        "argv": [
+          "ssh",
+          "-F",
+          "/home/dongxianghong/projects/fly2twin_phase3_20261205/study/phase2/2026-12-01/M1_cluster/ssh_config",
+          "bastion",
+          "hostname"
+        ],
+        "rc": 255,
+        "stdout": "",
+        "stderr": "ssh: connect to host 100.66.1.8 port 22: Connection timed out"
+      }
+    },
+    {
+      "alias": "gpu4090",
+      "address": "10.25.64.22",
+      "port": 22,
+      "tcp": "timed out",
+      "tcp_seconds": 5.010421732440591,
+      "route": {
+        "argv": [
+          "ip",
+          "route",
+          "get",
+          "10.25.64.22"
+        ],
+        "rc": 0,
+        "stdout": "10.25.64.22 via 192.168.8.1 dev wlp4s0 src 192.168.8.213 uid 1005 \n    cache",
+        "stderr": ""
+      },
+      "resolved": {
+        "argv": [
+          "ssh",
+          "-F",
+          "/home/dongxianghong/projects/fly2twin_phase3_20261205/study/phase2/2026-12-01/M1_cluster/ssh_config",
+          "-G",
+          "gpu4090"
+        ],
+        "rc": 0,
+        "stdout": [
+          "user dongxianghong",
+          "hostname 10.25.64.22",
+          "port 22",
+          "batchmode yes",
+          "proxyjump bastion"
+        ],
+        "stderr": "Pseudo-terminal will not be allocated because stdin is not a terminal."
+      },
+      "login": {
+        "argv": [
+          "ssh",
+          "-F",
+          "/home/dongxianghong/projects/fly2twin_phase3_20261205/study/phase2/2026-12-01/M1_cluster/ssh_config",
+          "gpu4090",
+          "hostname"
+        ],
+        "rc": 255,
+        "stdout": "",
+        "stderr": "Connection timed out during banner exchange\nConnection to UNKNOWN port 65535 timed out"
+      }
+    },
+    {
+      "alias": "gpu5090",
+      "address": "10.25.64.20",
+      "port": 22,
+      "tcp": "timed out",
+      "tcp_seconds": 5.00587395997718,
+      "route": {
+        "argv": [
+          "ip",
+          "route",
+          "get",
+          "10.25.64.20"
+        ],
+        "rc": 0,
+        "stdout": "10.25.64.20 via 192.168.8.1 dev wlp4s0 src 192.168.8.213 uid 1005 \n    cache",
+        "stderr": ""
+      },
+      "resolved": {
+        "argv": [
+          "ssh",
+          "-F",
+          "/home/dongxianghong/projects/fly2twin_phase3_20261205/study/phase2/2026-12-01/M1_cluster/ssh_config",
+          "-G",
+          "gpu5090"
+        ],
+        "rc": 0,
+        "stdout": [
+          "user dongxianghong",
+          "hostname 10.25.64.20",
+          "port 22",
+          "batchmode yes",
+          "proxyjump bastion"
+        ],
+        "stderr": "Pseudo-terminal will not be allocated because stdin is not a terminal."
+      },
+      "login": {
+        "argv": [
+          "ssh",
+          "-F",
+          "/home/dongxianghong/projects/fly2twin_phase3_20261205/study/phase2/2026-12-01/M1_cluster/ssh_config",
+          "gpu5090",
+          "hostname"
+        ],
+        "rc": 255,
+        "stdout": "",
+        "stderr": "Connection timed out during banner exchange\nConnection to UNKNOWN port 65535 timed out"
+      }
+    }
+  ]
+}
