@@ -1,0 +1,140 @@
+{
+  "prior_artifact_readback": 32,
+  "new_artifact_readback": 12,
+  "case_closure": "Reopened NPZ block counts, integer hit counts and histograms, validated nsample totals, reconstructed P/R/F",
+  "scan_count_per_arm": 6251918,
+  "historic_arm_count_for_union": 32,
+  "historic_blocks_retained": 355,
+  "common_blocks": 355,
+  "added_block_ids_scan_grid": [],
+  "bootstrap_replicates": 2000,
+  "bootstrap_rng": "numpy default_rng multinomial",
+  "bootstrap_seed": 20261202,
+  "block_origin_scan_m": [
+    0,
+    0,
+    0
+  ],
+  "block_size_m": 0.5,
+  "reproduced_published_4M_domain": true,
+  "reproduced_published_4M_metrics_and_intervals": 13,
+  "distance_precision": "Full-domain and per-block P50/P90 read back as exact nearest-neighbor order statistics; bootstrap distance quartiles use 1 mm-bin midpoints",
+  "accumulation": "Float64 exact integer-domain accumulation with int64 checks on all threshold/denominator outputs and diagnostic histogram draws",
+  "max_bootstrap_directional_count_common": 7213454,
+  "max_bootstrap_directional_count_old": 7213454,
+  "ready_for_review": [
+    {
+      "path": "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01/results/arms/base_120k_area_16000000_20261201.npz",
+      "sha256": "3a315a57e76047b8e22e6d94cd9dc310d02a4ef2efc5b994ce73a2f72e63368a",
+      "bytes": 119362
+    },
+    {
+      "path": "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01/results/arms/base_120k_area_16000000_31415.npz",
+      "sha256": "0c9633b3f0e0b5fc251358d8e02d3f36ce233feee6ab521d8bf36f18d2266dd4",
+      "bytes": 119296
+    },
+    {
+      "path": "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01/results/arms/base_120k_area_16000000_42.npz",
+      "sha256": "2252d72c47bcacb8e745daa2f006f2f3f5ec68963b2729cd87fa88c4fcd9388e",
+      "bytes": 119307
+    },
+    {
+      "path": "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01/results/arms/base_120k_area_8000000_20261201.npz",
+      "sha256": "34479f697082e3e24932e2cf199c403fe07ca2ed06a6de2124d4d01cbd861137",
+      "bytes": 114697
+    },
+    {
+      "path": "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01/results/arms/base_120k_area_8000000_31415.npz",
+      "sha256": "4236d59192e94d839b48478e5ad9ba47f756bc40595ff0b12fb858fa7f0a337b",
+      "bytes": 114650
+    },
+    {
+      "path": "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01/results/arms/base_120k_area_8000000_42.npz",
+      "sha256": "7b02f45554fce3bc543dd9091307648822337f4e959a56b6a2edd15d74b69e18",
+      "bytes": 114885
+    },
+    {
+      "path": "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01/results/arms/base_60k_area_16000000_20261201.npz",
+      "sha256": "8b9f43da58db0cfd0a544d8e12deaecc0bfac41a1eec03c136c99daa1aaad3f0",
+      "bytes": 119058
+    },
+    {
+      "path": "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01/results/arms/base_60k_area_16000000_31415.npz",
+      "sha256": "393a8e3c0247408ee2744db5ed41ac00ba5fb3df003f9f9785ed8a959fb46683",
+      "bytes": 119028
+    },
+    {
+      "path": "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01/results/arms/base_60k_area_16000000_42.npz",
+      "sha256": "39430a5337245e681dd4388bddee1fd82fcb86948730953681ca86ceb00271d0",
+      "bytes": 119208
+    },
+    {
+      "path": "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01/results/arms/base_60k_area_8000000_20261201.npz",
+      "sha256": "241a46589c996ca02e51c6928668dae0dc2cb4772335f0912a81f22994f74648",
+      "bytes": 114524
+    },
+    {
+      "path": "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01/results/arms/base_60k_area_8000000_31415.npz",
+      "sha256": "a8a694f688b047e2f208da6f64174a8488b8595067d088023b79f9d382d402db",
+      "bytes": 114372
+    },
+    {
+      "path": "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01/results/arms/base_60k_area_8000000_42.npz",
+      "sha256": "ae446616e76393d47ed19c6dc0f65cada2440bf728fb9199e86309985b62b93f",
+      "bytes": 114560
+    }
+  ],
+  "ranking": {
+    "5": {
+      "classification": "inconclusive_at_16M",
+      "interval_signs_8M_16M": [
+        0,
+        0
+      ],
+      "all_six_seed_signs": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    },
+    "10": {
+      "classification": "inconclusive_at_16M",
+      "interval_signs_8M_16M": [
+        0,
+        0
+      ],
+      "all_six_seed_signs": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "20": {
+      "classification": "inconclusive_at_16M",
+      "interval_signs_8M_16M": [
+        0,
+        0
+      ],
+      "all_six_seed_signs": [
+        -1,
+        1,
+        1,
+        -1,
+        1,
+        1
+      ]
+    }
+  },
+  "F5_engineering_tolerance_fraction": 0.001,
+  "F5_change_from_8M_to_16M_fraction": {
+    "base_60k": 0.011092565479447628,
+    "base_120k": 0.011115251342195265
+  },
+  "F5_above_tolerance_in_at_least_one_mesh": true
+}

@@ -1,0 +1,198 @@
+{
+  "frozen_inputs": {
+    "all_source_pts_count": 3400,
+    "development_bins": [
+      7,
+      15,
+      23,
+      31,
+      39,
+      47,
+      55,
+      63,
+      71,
+      79,
+      87,
+      95,
+      103,
+      111,
+      119,
+      127,
+      135,
+      143,
+      151,
+      159,
+      167,
+      175
+    ],
+    "development": {
+      "7": [
+        138,
+        70656,
+        "1c9bd62546a522d9dcf0e5833e375bdb5248ce257221fb1c288fe6d6df56a1c0"
+      ],
+      "15": [
+        290,
+        148480,
+        "f7d971aaa3ade5e84201b40be55af37e7472e644aac5caf463a27574bb048f53"
+      ],
+      "23": [
+        446,
+        228352,
+        "d29e73e92349fe5e5d1d70fb320b7f08734e2faca6c890f888d9fc2ab096fc94"
+      ],
+      "31": [
+        606,
+        310272,
+        "ef92fce9abad8bdf9dabb623745cbc287e3b74fa8e103fba944257c0d4093a38"
+      ],
+      "39": [
+        772,
+        395264,
+        "a41671af4783e5b8a2727166af2a40b9d4c6e26f8c9b84621a282454e4ddd81e"
+      ],
+      "47": [
+        908,
+        464896,
+        "c87f2940d86898c86dc3889dd6c0a930808a2c39f7dd7d610e97069fc97e706f"
+      ],
+      "55": [
+        1068,
+        546816,
+        "99d77e88ab1a2bd92bd750c28d8b3bfe774ce402efcb5e94d3037af7ae3921dd"
+      ],
+      "63": [
+        1223,
+        626176,
+        "ddb0d5a2b51f8f365732886a17c05879a4cfbf38b08c26423ce9306ce82d4a71"
+      ],
+      "71": [
+        1389,
+        711168,
+        "f9d88b8d7012cde52dcc0f74297db85f50352ca6a7ca93979d188955db254c8b"
+      ],
+      "79": [
+        1541,
+        788992,
+        "c5029e65d60f57b8d011080dd19135a33bd86bcaff60552aa1d943a91e479543"
+      ],
+      "87": [
+        1699,
+        869888,
+        "3a2333514e29e34bbeff196c715c0a34cbd732d32fb2b0541630f718a0e41c22"
+      ],
+      "95": [
+        1836,
+        940032,
+        "3fc6e190a3a3ffc71e245305a0f2117dd19f4d921a986a11989f8b6e03042b6d"
+      ],
+      "103": [
+        2000,
+        1024000,
+        "950b213f3d96103fe4eb6db9e1266b4ef6b9420eb35138e5bbfc84c670950cc0"
+      ],
+      "111": [
+        2155,
+        1103360,
+        "2d52b6c2056dfa90c0b76356dda77b3a22b0e81607a45829027df4eade6ee72b"
+      ],
+      "119": [
+        2317,
+        1186304,
+        "49a651f31c9f1a720c95c30af68f2081ea278d4b8b093460599479c629ed618a"
+      ],
+      "127": [
+        2459,
+        1259008,
+        "a971ecead588adb17bbf353b01342c0b95cd068ec6ee065214c4cbc5802ec559"
+      ],
+      "135": [
+        2623,
+        1342976,
+        "9a42d509158aede8c426fb407ac1f83b22f06807cc25024e979d6b0b1f2605a8"
+      ],
+      "143": [
+        2780,
+        1423360,
+        "9631b334b5ee8d2e454967d0d2cc990b3aeeb57cf6c8830db78eb0ec0e7caf73"
+      ],
+      "151": [
+        2928,
+        1499136,
+        "3d7d7e34dd720e94f055c50a716994b8037381cc95eabd95e03bc0d07656148e"
+      ],
+      "159": [
+        3075,
+        1574400,
+        "0b46c8f3b37520970afc343a054139b9ca7a7a34b296c52043dcff4e3a88ec8d"
+      ],
+      "167": [
+        3244,
+        1660928,
+        "bc199333a04845fae868e23c7ff0a497ae71e159617e1c0b47badca919bec346"
+      ],
+      "175": [
+        3380,
+        1730560,
+        "f8a6e39df57d537bb39b8f3181d4b223a07df77bb2b43c4e0b884140e2e4b577"
+      ]
+    },
+    "train_bins": 154,
+    "train_candidates": 462,
+    "changed_train_views": 108
+  },
+  "sparse_models": {
+    "A": {
+      "registered": 176,
+      "dev_registered": 22,
+      "edges": 175,
+      "low_or_unsupported_edges": 25,
+      "edge_angle_deg_p10_p50": [
+        0.28865798309405377,
+        1.9763163298226931
+      ],
+      "shared_tracks_p10_p50": [
+        1249.6,
+        1742.0
+      ],
+      "sparse_points": 53541,
+      "sparse_observations": 413038,
+      "sparse_track_length_p10_p50_p90": [
+        3.0,
+        5.0,
+        15.0
+      ],
+      "weighted_reproj_mean_px": 0.5318382477235826,
+      "max_relative_step": 2.8342018389594994
+    },
+    "B": {
+      "registered": 176,
+      "dev_registered": 22,
+      "edges": 175,
+      "low_or_unsupported_edges": 19,
+      "edge_angle_deg_p10_p50": [
+        0.43477423523890757,
+        2.103371420088766
+      ],
+      "shared_tracks_p10_p50": [
+        1272.0,
+        1735.0
+      ],
+      "sparse_points": 53720,
+      "sparse_observations": 415518,
+      "sparse_track_length_p10_p50_p90": [
+        3.0,
+        5.0,
+        15.0
+      ],
+      "weighted_reproj_mean_px": 0.534580703827504,
+      "max_relative_step": 2.378349296449666
+    }
+  },
+  "adjacent_tracks_change_pct": [
+    1.7925736235595569,
+    -0.40183696900114585
+  ],
+  "track_gate": false,
+  "stated_decision": "FAIL_KEEP_A"
+}

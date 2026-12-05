@@ -1,0 +1,3 @@
+run_id,node,direct_tcp_22,ssh_hostname_exit,remote_exit17,rsync_16MiB_roundtrip,survives_disconnect,CUDA_forward_backward,project_task_sha256,remote_tasks_received,receipt
+p0_network_01,gpu4090,timed out,255,unreached,unreached,unreached,unreached,unreached,0,../controller_probe.json
+p0_network_01,gpu5090,timed out,255,unreached,unreached,unreached,unreached,unreached,0,../controller_probe.json

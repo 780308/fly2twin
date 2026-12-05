@@ -1,0 +1,1057 @@
+{
+  "run": "p1_s20_02",
+  "high": {
+    "hashes": {
+      "raw.bag": "923789845c6b76b5055a72673f4f47b1d54497353753317f849642a487aaa566",
+      "calibration.yaml": "4d38350f522cc8a708530f311308c0e3e4d1976aa618b305d4d0828260c3cb19",
+      "info.bag": "fb3a255115c2fce3c1a9994d7a14460e2fa27e04cef7e99841380f2cb2de7ce6",
+      "consumer_topics.bag": "d4557c872b802611fe4c15788db61773d32c55b8717c3179ef9c46feee0c4654",
+      "resolved_params.yaml": "f9e295e9d7fbb1764df6f80304b3b20382001b4432fa57004f73cd9002e0b2a2"
+    },
+    "timing": {
+      "raw_rgb": 1799,
+      "exact_unique_matches": 1799,
+      "mcu_only_events": {
+        "1735727274265330000": 32634
+      },
+      "rgb_sequence_minus_mcu_id": {
+        "-9641": 280,
+        "-9642": 1519
+      },
+      "rgb_minus_event_record_ms_min_p50_p90_max": [
+        3.374876,
+        19.344252,
+        26.119793800000004,
+        45.772046
+      ],
+      "raw_lidar_packets": 900,
+      "raw_lidar_points": 17985792,
+      "raw_lidar_sample_packets_return_recompute": {
+        "100": {
+          "valid_first_returns": 16895,
+          "sampled": 3379,
+          "interpolable": 3379
+        },
+        "450": {
+          "valid_first_returns": 16912,
+          "sampled": 3383,
+          "interpolable": 3383
+        },
+        "800": {
+          "valid_first_returns": 13755,
+          "sampled": 2751,
+          "interpolable": 2751
+        }
+      },
+      "lidar_timebase_minus_header_ns_min_max": [
+        -239.0,
+        245.0
+      ],
+      "lio_poses": 897,
+      "lio_scan_end_minus_raw_tail_us_min_p50_max": [
+        -1781.322,
+        -4.983,
+        0.125
+      ],
+      "raw_rgb_interpolable_at_zero_offset": 1791,
+      "sidecar_by_topic_over_camera_bag_time": {
+        "/camera_agent/shot_trigger": 45,
+        "/livox/base_info": 90,
+        "/ssync/sync_time": 90
+      },
+      "pps_linux_minus_mcu_integer_ns_min_upper_median_max": [
+        49595057600123209,
+        49595057600961814,
+        49595057601782443
+      ],
+      "pps_rtk_time_nonzero_count": 0
+    },
+    "coordinate_chain": {
+      "direction_hypotheses_separation_deg": 145.47924610542785,
+      "T_imu_from_lidar": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -0.011
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -0.02329
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.04412
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "T_imu_from_camera_phaseII": [
+        [
+          -0.01173817883572087,
+          0.4263643922218117,
+          0.9044753286867178,
+          0.03338731841436124
+        ],
+        [
+          -0.999925181123549,
+          -0.00811868300311619,
+          -0.009149816464446736,
+          -0.024728339054960923
+        ],
+        [
+          0.0034419925419418296,
+          -0.9045150590408213,
+          0.426427790670028,
+          -0.03368265442966004
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "split": {
+      "train_rgb_count": 480,
+      "heldout_rgb_count": 120,
+      "pair_counts": {
+        "train": 144,
+        "spatial_holdout": 98,
+        "time_holdout": 65
+      },
+      "train_edges_unique_rgb_count": 190,
+      "train_edges_holdout_intersections": 0,
+      "phaseII_clock_train_edges_touching_spatial_holdout": 98,
+      "phaseII_clock_train_edges": 242
+    },
+    "profiles": {
+      "clock_fixed_direction/yaml_T_cam_from_lidar": {
+        "best_ms": 5.0,
+        "best_rotation_p50_deg": 0.46381756248604966,
+        "near_optimal_width_ms": 25.0,
+        "at_search_boundary": false
+      },
+      "clock_fixed_direction/yaml_T_lidar_from_cam": {
+        "best_ms": -180.0,
+        "best_rotation_p50_deg": 8.734191853861041,
+        "near_optimal_width_ms": 10.000000000000009,
+        "at_search_boundary": false
+      },
+      "clock_profile_rotation_refit/rotation_perturb_positive": {
+        "best_ms": 5.0,
+        "best_rotation_p50_deg": 0.46305143333352805,
+        "near_optimal_width_ms": 30.0,
+        "at_search_boundary": false
+      }
+    },
+    "binding": {
+      "linear_slerp": {
+        "fixed_pnp": {
+          "valid_views": 94,
+          "error_depth_m_p50_p90": [
+            0.20813925649047693,
+            0.613218072048405
+          ],
+          "rgb_counts": {
+            "matched_rgb_pixels": 20884,
+            "rgb_pixel_outside_image": 0,
+            "invalid_rgb_landmark_camera_depth": 0,
+            "no_finite_local_sample_7px": 1952,
+            "depth_discontinuity_or_possible_occlusion": 5742,
+            "depth_pairs": 13190
+          }
+        },
+        "sensor_camera": {
+          "valid_views": 94,
+          "error_depth_m_p50_p90": [
+            0.21831189128019157,
+            0.6489750286523059
+          ],
+          "rgb_counts": {
+            "matched_rgb_pixels": 20884,
+            "rgb_pixel_outside_image": 0,
+            "invalid_rgb_landmark_camera_depth": 0,
+            "no_finite_local_sample_7px": 1813,
+            "depth_discontinuity_or_possible_occlusion": 5904,
+            "depth_pairs": 13167
+          }
+        },
+        "camera_position_error_m": [
+          0.04189376899940548,
+          0.1280632720102886
+        ],
+        "camera_rotation_error_deg": [
+          1.482126978362342,
+          2.6612813460582716
+        ],
+        "shifted_view_count": 91,
+        "shifted_depth_error_m_p50_p90": [
+          0.6699010667632375,
+          1.3328283929796223
+        ],
+        "view_status": {
+          "no_pose_interpolation": 1,
+          "pnp_failed": 17,
+          "ok": 102
+        },
+        "pnp_status": {
+          "outside_registered_training_span": 1,
+          "pnp_failed": 17,
+          "ok": 102
+        },
+        "returns_before_decimation": {
+          "local_lidar_before_pose_and_decimation": 56045421,
+          "local_lidar_excluded_by_lio_time": 92829,
+          "local_lidar_excluded_by_interpolator": 0
+        }
+      },
+      "imu_anchored": {
+        "fixed_pnp": {
+          "valid_views": 94,
+          "error_depth_m_p50_p90": [
+            0.21608294983595838,
+            0.6320667170772816
+          ],
+          "rgb_counts": {
+            "matched_rgb_pixels": 20884,
+            "rgb_pixel_outside_image": 0,
+            "invalid_rgb_landmark_camera_depth": 0,
+            "no_finite_local_sample_7px": 1979,
+            "depth_discontinuity_or_possible_occlusion": 5642,
+            "depth_pairs": 13263
+          }
+        },
+        "sensor_camera": {
+          "valid_views": 94,
+          "error_depth_m_p50_p90": [
+            0.21747634823733686,
+            0.6447309623706974
+          ],
+          "rgb_counts": {
+            "matched_rgb_pixels": 20884,
+            "rgb_pixel_outside_image": 0,
+            "invalid_rgb_landmark_camera_depth": 0,
+            "no_finite_local_sample_7px": 1779,
+            "depth_discontinuity_or_possible_occlusion": 5719,
+            "depth_pairs": 13386
+          }
+        },
+        "camera_position_error_m": [
+          0.04233961591839577,
+          0.1273118506961031
+        ],
+        "camera_rotation_error_deg": [
+          1.4212012911998815,
+          2.6931533529845013
+        ],
+        "shifted_view_count": 91,
+        "shifted_depth_error_m_p50_p90": [
+          0.6976515977133104,
+          1.3394988096688212
+        ],
+        "view_status": {
+          "no_pose_interpolation": 1,
+          "pnp_failed": 17,
+          "ok": 102
+        },
+        "pnp_status": {
+          "outside_registered_training_span": 1,
+          "pnp_failed": 17,
+          "ok": 102
+        },
+        "returns_before_decimation": {
+          "local_lidar_before_pose_and_decimation": 56045421,
+          "local_lidar_excluded_by_lio_time": 92829,
+          "local_lidar_excluded_by_interpolator": 0
+        }
+      },
+      "lio_spline": {
+        "fixed_pnp": {
+          "valid_views": 94,
+          "error_depth_m_p50_p90": [
+            0.21804533169869955,
+            0.6635156418391744
+          ],
+          "rgb_counts": {
+            "matched_rgb_pixels": 20884,
+            "rgb_pixel_outside_image": 0,
+            "invalid_rgb_landmark_camera_depth": 0,
+            "no_finite_local_sample_7px": 1940,
+            "depth_discontinuity_or_possible_occlusion": 5801,
+            "depth_pairs": 13143
+          }
+        },
+        "sensor_camera": {
+          "valid_views": 95,
+          "error_depth_m_p50_p90": [
+            0.23195579959340917,
+            0.6291851454858286
+          ],
+          "rgb_counts": {
+            "matched_rgb_pixels": 20884,
+            "rgb_pixel_outside_image": 0,
+            "invalid_rgb_landmark_camera_depth": 0,
+            "no_finite_local_sample_7px": 1807,
+            "depth_discontinuity_or_possible_occlusion": 5791,
+            "depth_pairs": 13286
+          }
+        },
+        "camera_position_error_m": [
+          0.041905178061388104,
+          0.12768442826153853
+        ],
+        "camera_rotation_error_deg": [
+          1.4402027165169997,
+          2.650683251659198
+        ],
+        "shifted_view_count": 91,
+        "shifted_depth_error_m_p50_p90": [
+          0.7013266932034785,
+          1.3584973404824296
+        ],
+        "view_status": {
+          "no_pose_interpolation": 1,
+          "pnp_failed": 17,
+          "ok": 102
+        },
+        "pnp_status": {
+          "outside_registered_training_span": 1,
+          "pnp_failed": 17,
+          "ok": 102
+        },
+        "returns_before_decimation": {
+          "local_lidar_before_pose_and_decimation": 56045421,
+          "local_lidar_excluded_by_lio_time": 92829,
+          "local_lidar_excluded_by_interpolator": 0
+        }
+      },
+      "mcu_event_fixed": {
+        "fixed_pnp": {
+          "valid_views": 94,
+          "error_depth_m_p50_p90": [
+            0.21608294983595838,
+            0.6320667170772816
+          ],
+          "rgb_counts": {
+            "matched_rgb_pixels": 20884,
+            "rgb_pixel_outside_image": 0,
+            "invalid_rgb_landmark_camera_depth": 0,
+            "no_finite_local_sample_7px": 1979,
+            "depth_discontinuity_or_possible_occlusion": 5642,
+            "depth_pairs": 13263
+          }
+        },
+        "sensor_camera": {
+          "valid_views": 94,
+          "error_depth_m_p50_p90": [
+            0.21907589419561446,
+            0.6219499651150752
+          ],
+          "rgb_counts": {
+            "matched_rgb_pixels": 20884,
+            "rgb_pixel_outside_image": 0,
+            "invalid_rgb_landmark_camera_depth": 0,
+            "no_finite_local_sample_7px": 1777,
+            "depth_discontinuity_or_possible_occlusion": 5733,
+            "depth_pairs": 13374
+          }
+        },
+        "camera_position_error_m": [
+          0.04401844082664402,
+          0.12268126808615455
+        ],
+        "camera_rotation_error_deg": [
+          1.4492209101012161,
+          2.6859014007981754
+        ],
+        "shifted_view_count": 91,
+        "shifted_depth_error_m_p50_p90": [
+          0.6976515977133104,
+          1.3394988096688212
+        ],
+        "view_status": {
+          "no_pose_interpolation": 1,
+          "pnp_failed": 17,
+          "ok": 102
+        },
+        "pnp_status": {
+          "outside_registered_training_span": 1,
+          "pnp_failed": 17,
+          "ok": 102
+        },
+        "returns_before_decimation": {
+          "local_lidar_before_pose_and_decimation": 56045421,
+          "local_lidar_excluded_by_lio_time": 92829,
+          "local_lidar_excluded_by_interpolator": 0
+        }
+      },
+      "C_fit_high": {
+        "fixed_pnp": {
+          "valid_views": 94,
+          "error_depth_m_p50_p90": [
+            0.21608294983595838,
+            0.6320667170772816
+          ],
+          "rgb_counts": {
+            "matched_rgb_pixels": 20884,
+            "rgb_pixel_outside_image": 0,
+            "invalid_rgb_landmark_camera_depth": 0,
+            "no_finite_local_sample_7px": 1979,
+            "depth_discontinuity_or_possible_occlusion": 5642,
+            "depth_pairs": 13263
+          }
+        },
+        "sensor_camera": {
+          "valid_views": 94,
+          "error_depth_m_p50_p90": [
+            0.3085936001585676,
+            0.5811726533494316
+          ],
+          "rgb_counts": {
+            "matched_rgb_pixels": 20884,
+            "rgb_pixel_outside_image": 0,
+            "invalid_rgb_landmark_camera_depth": 0,
+            "no_finite_local_sample_7px": 1803,
+            "depth_discontinuity_or_possible_occlusion": 5529,
+            "depth_pairs": 13552
+          }
+        },
+        "camera_position_error_m": [
+          0.04243922230416261,
+          0.12488432677133368
+        ],
+        "camera_rotation_error_deg": [
+          2.0406937554793645,
+          3.394093392753616
+        ],
+        "shifted_view_count": 91,
+        "shifted_depth_error_m_p50_p90": [
+          0.6976515977133104,
+          1.3394988096688212
+        ],
+        "view_status": {
+          "no_pose_interpolation": 1,
+          "pnp_failed": 17,
+          "ok": 102
+        },
+        "pnp_status": {
+          "outside_registered_training_span": 1,
+          "pnp_failed": 17,
+          "ok": 102
+        },
+        "returns_before_decimation": {
+          "local_lidar_before_pose_and_decimation": 56045421,
+          "local_lidar_excluded_by_lio_time": 92829,
+          "local_lidar_excluded_by_interpolator": 0
+        }
+      },
+      "C_fit_low": {
+        "fixed_pnp": {
+          "valid_views": 94,
+          "error_depth_m_p50_p90": [
+            0.21608294983595838,
+            0.6320667170772816
+          ],
+          "rgb_counts": {
+            "matched_rgb_pixels": 20884,
+            "rgb_pixel_outside_image": 0,
+            "invalid_rgb_landmark_camera_depth": 0,
+            "no_finite_local_sample_7px": 1979,
+            "depth_discontinuity_or_possible_occlusion": 5642,
+            "depth_pairs": 13263
+          }
+        },
+        "sensor_camera": {
+          "valid_views": 94,
+          "error_depth_m_p50_p90": [
+            0.17125185156940104,
+            0.5927271712626752
+          ],
+          "rgb_counts": {
+            "matched_rgb_pixels": 20884,
+            "rgb_pixel_outside_image": 0,
+            "invalid_rgb_landmark_camera_depth": 0,
+            "no_finite_local_sample_7px": 1834,
+            "depth_discontinuity_or_possible_occlusion": 5690,
+            "depth_pairs": 13360
+          }
+        },
+        "camera_position_error_m": [
+          0.04245015860831486,
+          0.12928457594535311
+        ],
+        "camera_rotation_error_deg": [
+          2.2301098971346685,
+          3.168561110087499
+        ],
+        "shifted_view_count": 91,
+        "shifted_depth_error_m_p50_p90": [
+          0.6976515977133104,
+          1.3394988096688212
+        ],
+        "view_status": {
+          "no_pose_interpolation": 1,
+          "pnp_failed": 17,
+          "ok": 102
+        },
+        "pnp_status": {
+          "outside_registered_training_span": 1,
+          "pnp_failed": 17,
+          "ok": 102
+        },
+        "returns_before_decimation": {
+          "local_lidar_before_pose_and_decimation": 56045421,
+          "local_lidar_excluded_by_lio_time": 92829,
+          "local_lidar_excluded_by_interpolator": 0
+        }
+      }
+    }
+  },
+  "low": {
+    "hashes": {
+      "raw.bag": "d56bbb4c215bbdb745b5b6dc02867de44970626e02199e72412d6bf6389be4a3",
+      "calibration.yaml": "4d38350f522cc8a708530f311308c0e3e4d1976aa618b305d4d0828260c3cb19",
+      "info.bag": "fb3a255115c2fce3c1a9994d7a14460e2fa27e04cef7e99841380f2cb2de7ce6",
+      "consumer_topics.bag": "71be7d20f284f3d60fb241acd18f3f6eee2cd14660c1e678d2399d84d229339d",
+      "resolved_params.yaml": "3bc3e9517d8a7b457325684f0f65e2742e812918f5fe5957815da8840ff9bb5b"
+    },
+    "timing": {
+      "raw_rgb": 1798,
+      "exact_unique_matches": 1798,
+      "mcu_only_events": {
+        "1735726544369670000": 18035,
+        "1735726546369670000": 18075
+      },
+      "rgb_sequence_minus_mcu_id": {
+        "-9551": 1281,
+        "-9552": 39,
+        "-9553": 478
+      },
+      "rgb_minus_event_record_ms_min_p50_p90_max": [
+        5.194876,
+        19.593002,
+        25.5348277,
+        40.301462
+      ],
+      "raw_lidar_packets": 900,
+      "raw_lidar_points": 17996448,
+      "raw_lidar_sample_packets_return_recompute": {
+        "100": {
+          "valid_first_returns": 16639,
+          "sampled": 3328,
+          "interpolable": 3328
+        },
+        "450": {
+          "valid_first_returns": 15412,
+          "sampled": 3083,
+          "interpolable": 3083
+        },
+        "800": {
+          "valid_first_returns": 17542,
+          "sampled": 3509,
+          "interpolable": 3509
+        }
+      },
+      "lidar_timebase_minus_header_ns_min_max": [
+        -236.0,
+        241.0
+      ],
+      "lio_poses": 897,
+      "lio_scan_end_minus_raw_tail_us_min_p50_max": [
+        -1741.904,
+        -4.998,
+        0.096
+      ],
+      "raw_rgb_interpolable_at_zero_offset": 1790,
+      "sidecar_by_topic_over_camera_bag_time": {
+        "/camera_agent/shot_trigger": 45,
+        "/livox/base_info": 90,
+        "/ssync/sync_time": 90
+      },
+      "pps_linux_minus_mcu_integer_ns_min_upper_median_max": [
+        49595057585999085,
+        49595057586815707,
+        49595057587580570
+      ],
+      "pps_rtk_time_nonzero_count": 0
+    },
+    "coordinate_chain": {
+      "direction_hypotheses_separation_deg": 145.47924610542785,
+      "T_imu_from_lidar": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -0.011
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -0.02329
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.04412
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "T_imu_from_camera_phaseII": [
+        [
+          -0.01173817883572087,
+          0.4263643922218117,
+          0.9044753286867178,
+          0.03338731841436124
+        ],
+        [
+          -0.999925181123549,
+          -0.00811868300311619,
+          -0.009149816464446736,
+          -0.024728339054960923
+        ],
+        [
+          0.0034419925419418296,
+          -0.9045150590408213,
+          0.426427790670028,
+          -0.03368265442966004
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "split": {
+      "train_rgb_count": 480,
+      "heldout_rgb_count": 120,
+      "pair_counts": {
+        "spatial_holdout": 55,
+        "train": 94,
+        "time_holdout": 102,
+        "excluded_clock_support": 1
+      },
+      "train_edges_unique_rgb_count": 128,
+      "train_edges_holdout_intersections": 0,
+      "phaseII_clock_train_edges_touching_spatial_holdout": 55,
+      "phaseII_clock_train_edges": 149
+    },
+    "profiles": {
+      "clock_fixed_direction/yaml_T_cam_from_lidar": {
+        "best_ms": 10.0,
+        "best_rotation_p50_deg": 0.46843049085776967,
+        "near_optimal_width_ms": 35.0,
+        "at_search_boundary": false
+      },
+      "clock_fixed_direction/yaml_T_lidar_from_cam": {
+        "best_ms": 300.0,
+        "best_rotation_p50_deg": 8.520260740908771,
+        "near_optimal_width_ms": 150.0,
+        "at_search_boundary": true
+      },
+      "clock_profile_rotation_refit/rotation_perturb_positive": {
+        "best_ms": 10.0,
+        "best_rotation_p50_deg": 0.49435704488615095,
+        "near_optimal_width_ms": 45.0,
+        "at_search_boundary": false
+      }
+    },
+    "binding": {
+      "linear_slerp": {
+        "fixed_pnp": {
+          "valid_views": 85,
+          "error_depth_m_p50_p90": [
+            0.1619192267156735,
+            0.37017073308658177
+          ],
+          "rgb_counts": {
+            "matched_rgb_pixels": 21098,
+            "rgb_pixel_outside_image": 0,
+            "invalid_rgb_landmark_camera_depth": 0,
+            "no_finite_local_sample_7px": 885,
+            "depth_discontinuity_or_possible_occlusion": 8347,
+            "depth_pairs": 11866
+          }
+        },
+        "sensor_camera": {
+          "valid_views": 85,
+          "error_depth_m_p50_p90": [
+            0.11031110864605109,
+            0.3925921354257343
+          ],
+          "rgb_counts": {
+            "matched_rgb_pixels": 21098,
+            "rgb_pixel_outside_image": 0,
+            "invalid_rgb_landmark_camera_depth": 0,
+            "no_finite_local_sample_7px": 882,
+            "depth_discontinuity_or_possible_occlusion": 8632,
+            "depth_pairs": 11584
+          }
+        },
+        "camera_position_error_m": [
+          0.026321926530426698,
+          0.06528088495151983
+        ],
+        "camera_rotation_error_deg": [
+          1.5521188584732104,
+          5.142339401841615
+        ],
+        "shifted_view_count": 84,
+        "shifted_depth_error_m_p50_p90": [
+          0.44724643300020783,
+          2.375595584980751
+        ],
+        "view_status": {
+          "no_pose_interpolation": 1,
+          "pnp_failed": 29,
+          "ok": 90
+        },
+        "pnp_status": {
+          "outside_registered_training_span": 1,
+          "pnp_failed": 29,
+          "ok": 90
+        },
+        "returns_before_decimation": {
+          "local_lidar_before_pose_and_decimation": 52652777,
+          "local_lidar_excluded_by_lio_time": 0,
+          "local_lidar_excluded_by_interpolator": 0
+        }
+      },
+      "imu_anchored": {
+        "fixed_pnp": {
+          "valid_views": 86,
+          "error_depth_m_p50_p90": [
+            0.16234180101770157,
+            0.3582804743682798
+          ],
+          "rgb_counts": {
+            "matched_rgb_pixels": 21098,
+            "rgb_pixel_outside_image": 0,
+            "invalid_rgb_landmark_camera_depth": 0,
+            "no_finite_local_sample_7px": 885,
+            "depth_discontinuity_or_possible_occlusion": 8263,
+            "depth_pairs": 11950
+          }
+        },
+        "sensor_camera": {
+          "valid_views": 86,
+          "error_depth_m_p50_p90": [
+            0.11438925147643386,
+            0.38679360462746004
+          ],
+          "rgb_counts": {
+            "matched_rgb_pixels": 21098,
+            "rgb_pixel_outside_image": 0,
+            "invalid_rgb_landmark_camera_depth": 0,
+            "no_finite_local_sample_7px": 927,
+            "depth_discontinuity_or_possible_occlusion": 8646,
+            "depth_pairs": 11525
+          }
+        },
+        "camera_position_error_m": [
+          0.02586837049286408,
+          0.06573965719532807
+        ],
+        "camera_rotation_error_deg": [
+          1.6100584787462362,
+          5.155231006005554
+        ],
+        "shifted_view_count": 84,
+        "shifted_depth_error_m_p50_p90": [
+          0.4447466222749406,
+          2.3334633905581903
+        ],
+        "view_status": {
+          "no_pose_interpolation": 1,
+          "pnp_failed": 29,
+          "ok": 90
+        },
+        "pnp_status": {
+          "outside_registered_training_span": 1,
+          "pnp_failed": 29,
+          "ok": 90
+        },
+        "returns_before_decimation": {
+          "local_lidar_before_pose_and_decimation": 52652777,
+          "local_lidar_excluded_by_lio_time": 0,
+          "local_lidar_excluded_by_interpolator": 0
+        }
+      },
+      "lio_spline": {
+        "fixed_pnp": {
+          "valid_views": 87,
+          "error_depth_m_p50_p90": [
+            0.1589763681048959,
+            0.38868774736659595
+          ],
+          "rgb_counts": {
+            "matched_rgb_pixels": 21098,
+            "rgb_pixel_outside_image": 0,
+            "invalid_rgb_landmark_camera_depth": 0,
+            "no_finite_local_sample_7px": 877,
+            "depth_discontinuity_or_possible_occlusion": 8353,
+            "depth_pairs": 11868
+          }
+        },
+        "sensor_camera": {
+          "valid_views": 85,
+          "error_depth_m_p50_p90": [
+            0.11225167910199474,
+            0.42058678975649294
+          ],
+          "rgb_counts": {
+            "matched_rgb_pixels": 21098,
+            "rgb_pixel_outside_image": 0,
+            "invalid_rgb_landmark_camera_depth": 0,
+            "no_finite_local_sample_7px": 949,
+            "depth_discontinuity_or_possible_occlusion": 8699,
+            "depth_pairs": 11450
+          }
+        },
+        "camera_position_error_m": [
+          0.026298463428960306,
+          0.06542265011409883
+        ],
+        "camera_rotation_error_deg": [
+          1.6109441177166794,
+          5.178620936319964
+        ],
+        "shifted_view_count": 85,
+        "shifted_depth_error_m_p50_p90": [
+          0.4688679663352744,
+          2.3487189742401187
+        ],
+        "view_status": {
+          "no_pose_interpolation": 1,
+          "pnp_failed": 29,
+          "ok": 90
+        },
+        "pnp_status": {
+          "outside_registered_training_span": 1,
+          "pnp_failed": 29,
+          "ok": 90
+        },
+        "returns_before_decimation": {
+          "local_lidar_before_pose_and_decimation": 52652777,
+          "local_lidar_excluded_by_lio_time": 0,
+          "local_lidar_excluded_by_interpolator": 0
+        }
+      },
+      "mcu_event_fixed": {
+        "fixed_pnp": {
+          "valid_views": 86,
+          "error_depth_m_p50_p90": [
+            0.16234180101770157,
+            0.3582804743682798
+          ],
+          "rgb_counts": {
+            "matched_rgb_pixels": 21098,
+            "rgb_pixel_outside_image": 0,
+            "invalid_rgb_landmark_camera_depth": 0,
+            "no_finite_local_sample_7px": 885,
+            "depth_discontinuity_or_possible_occlusion": 8263,
+            "depth_pairs": 11950
+          }
+        },
+        "sensor_camera": {
+          "valid_views": 85,
+          "error_depth_m_p50_p90": [
+            0.1113256104147684,
+            0.3613862985124501
+          ],
+          "rgb_counts": {
+            "matched_rgb_pixels": 21098,
+            "rgb_pixel_outside_image": 0,
+            "invalid_rgb_landmark_camera_depth": 0,
+            "no_finite_local_sample_7px": 908,
+            "depth_discontinuity_or_possible_occlusion": 8649,
+            "depth_pairs": 11541
+          }
+        },
+        "camera_position_error_m": [
+          0.02543110834356679,
+          0.0657544152546817
+        ],
+        "camera_rotation_error_deg": [
+          1.794295222235149,
+          5.133309973779749
+        ],
+        "shifted_view_count": 84,
+        "shifted_depth_error_m_p50_p90": [
+          0.4447466222749406,
+          2.3334633905581903
+        ],
+        "view_status": {
+          "no_pose_interpolation": 1,
+          "pnp_failed": 29,
+          "ok": 90
+        },
+        "pnp_status": {
+          "outside_registered_training_span": 1,
+          "pnp_failed": 29,
+          "ok": 90
+        },
+        "returns_before_decimation": {
+          "local_lidar_before_pose_and_decimation": 52652777,
+          "local_lidar_excluded_by_lio_time": 0,
+          "local_lidar_excluded_by_interpolator": 0
+        }
+      },
+      "C_fit_high": {
+        "fixed_pnp": {
+          "valid_views": 86,
+          "error_depth_m_p50_p90": [
+            0.16234180101770157,
+            0.3582804743682798
+          ],
+          "rgb_counts": {
+            "matched_rgb_pixels": 21098,
+            "rgb_pixel_outside_image": 0,
+            "invalid_rgb_landmark_camera_depth": 0,
+            "no_finite_local_sample_7px": 885,
+            "depth_discontinuity_or_possible_occlusion": 8263,
+            "depth_pairs": 11950
+          }
+        },
+        "sensor_camera": {
+          "valid_views": 84,
+          "error_depth_m_p50_p90": [
+            0.20581360306000018,
+            0.5537853926067817
+          ],
+          "rgb_counts": {
+            "matched_rgb_pixels": 21098,
+            "rgb_pixel_outside_image": 0,
+            "invalid_rgb_landmark_camera_depth": 0,
+            "no_finite_local_sample_7px": 979,
+            "depth_discontinuity_or_possible_occlusion": 7895,
+            "depth_pairs": 12224
+          }
+        },
+        "camera_position_error_m": [
+          0.025873115119818234,
+          0.06573500852846025
+        ],
+        "camera_rotation_error_deg": [
+          2.720572863224933,
+          5.015516928938365
+        ],
+        "shifted_view_count": 84,
+        "shifted_depth_error_m_p50_p90": [
+          0.4447466222749406,
+          2.3334633905581903
+        ],
+        "view_status": {
+          "no_pose_interpolation": 1,
+          "pnp_failed": 29,
+          "ok": 90
+        },
+        "pnp_status": {
+          "outside_registered_training_span": 1,
+          "pnp_failed": 29,
+          "ok": 90
+        },
+        "returns_before_decimation": {
+          "local_lidar_before_pose_and_decimation": 52652777,
+          "local_lidar_excluded_by_lio_time": 0,
+          "local_lidar_excluded_by_interpolator": 0
+        }
+      },
+      "C_fit_low": {
+        "fixed_pnp": {
+          "valid_views": 86,
+          "error_depth_m_p50_p90": [
+            0.16234180101770157,
+            0.3582804743682798
+          ],
+          "rgb_counts": {
+            "matched_rgb_pixels": 21098,
+            "rgb_pixel_outside_image": 0,
+            "invalid_rgb_landmark_camera_depth": 0,
+            "no_finite_local_sample_7px": 885,
+            "depth_discontinuity_or_possible_occlusion": 8263,
+            "depth_pairs": 11950
+          }
+        },
+        "sensor_camera": {
+          "valid_views": 83,
+          "error_depth_m_p50_p90": [
+            0.10613853956727043,
+            0.43141249901345236
+          ],
+          "rgb_counts": {
+            "matched_rgb_pixels": 21098,
+            "rgb_pixel_outside_image": 0,
+            "invalid_rgb_landmark_camera_depth": 0,
+            "no_finite_local_sample_7px": 914,
+            "depth_discontinuity_or_possible_occlusion": 8609,
+            "depth_pairs": 11575
+          }
+        },
+        "camera_position_error_m": [
+          0.026514923170442815,
+          0.06502353159954052
+        ],
+        "camera_rotation_error_deg": [
+          2.4755439187073076,
+          3.7692003013915487
+        ],
+        "shifted_view_count": 84,
+        "shifted_depth_error_m_p50_p90": [
+          0.4447466222749406,
+          2.3334633905581903
+        ],
+        "view_status": {
+          "no_pose_interpolation": 1,
+          "pnp_failed": 29,
+          "ok": 90
+        },
+        "pnp_status": {
+          "outside_registered_training_span": 1,
+          "pnp_failed": 29,
+          "ok": 90
+        },
+        "returns_before_decimation": {
+          "local_lidar_before_pose_and_decimation": 52652777,
+          "local_lidar_excluded_by_lio_time": 0,
+          "local_lidar_excluded_by_interpolator": 0
+        }
+      }
+    }
+  },
+  "cross_motion": {
+    "groups": 36,
+    "rows": 3348,
+    "C_cross_window_diagnostic": {
+      "high": {
+        "median_deg_delta_from_B": -0.010988923801052541,
+        "p90_deg_delta_from_B": 0.06541515749604443,
+        "not_worse_than_B_over_median_0_05_or_p90_0_10deg": true
+      },
+      "low": {
+        "median_deg_delta_from_B": 0.017601370353708012,
+        "p90_deg_delta_from_B": -0.006463732865387151,
+        "not_worse_than_B_over_median_0_05_or_p90_0_10deg": true
+      }
+    },
+    "C_chain_to_E_passed": false
+  }
+}

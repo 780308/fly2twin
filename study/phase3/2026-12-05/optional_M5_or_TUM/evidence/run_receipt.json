@@ -1,0 +1,798 @@
+{
+  "run_directory": "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01",
+  "run_git_identity": {
+    "path": "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01/run_identity.txt",
+    "sha256": "deb868e5cb14f42648b689278cd543f54995a89091e53b87a407c205b8e845e3"
+  },
+  "frozen_input_preflight": {
+    "path": "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01/preflight.json",
+    "sha256": "2e7bcb000b213d89565b9ac7e20f4631c74dccdaa15683c263db164f50b5e665"
+  },
+  "stage_receipts": [
+    {
+      "stage": "base_120k_area_16000000_20261201",
+      "source_shas": [
+        {
+          "file": "/home/dongxianghong/projects/fly2twin_phase3_20261205/study/phase3/2026-12-05/optional_M5_or_TUM/extension.py",
+          "sha256": "56a155db8151660d1453f74f1b786454d45c238892e442fd8561ff4e702cc595"
+        },
+        {
+          "file": "/home/dongxianghong/projects/fly2twin_phase3_20261205/study/phase2/2026-12-01/M5_mesh/measure.py",
+          "sha256": "f66950bf7e2a72b38159c1ee17816f54aa40d3473e1e47dd6448177b669f44c6"
+        }
+      ],
+      "started_utc": "2026-12-05T05:48:11Z",
+      "command": "taskset -c 24-27 /home/dongxianghong/projects/s20_work/method_baselines/environments/pgsr_r0/bin/python -B -u /home/dongxianghong/projects/fly2twin_phase3_20261205/study/phase3/2026-12-05/optional_M5_or_TUM/extension.py arm /home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01 base_120k 16000000 20261201 ",
+      "finished_utc": "2026-12-05T05:49:30Z",
+      "exit_code": 0,
+      "elapsed_gnu_time": "1:18.88",
+      "max_rss_gnu_time_kib": 2841340,
+      "time_file_exit_code": 0,
+      "logs": {
+        "meta": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01/logs/base_120k_area_16000000_20261201.meta",
+          "sha256": "5d02ecff055557107c3fd4439ca3cc1094c41bdaeeeceb02a8b7c575354edae2"
+        },
+        "stdout": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01/logs/base_120k_area_16000000_20261201.stdout",
+          "sha256": "49d7c416746d82ca7bb335a88f555d88842297f4603a381fa759db9151730bfe"
+        },
+        "stderr": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01/logs/base_120k_area_16000000_20261201.stderr",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "time": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01/logs/base_120k_area_16000000_20261201.time",
+          "sha256": "e7d603c7e5513a012dc34a52599568cb72a4ff90fa730f77ac2389a84eccf29d"
+        }
+      },
+      "arm_output": {
+        "json": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01/results/arms/base_120k_area_16000000_20261201.json",
+          "sha256": "206d8d47a2de7daded832e92b22ca85deb64568a494efd816b60de12d97f7bd0"
+        },
+        "npz": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01/results/arms/base_120k_area_16000000_20261201.npz",
+          "sha256": "3a315a57e76047b8e22e6d94cd9dc310d02a4ef2efc5b994ce73a2f72e63368a"
+        }
+      },
+      "measure_wall_seconds": 73.78625785792246,
+      "measure_peak_rss_mib": 2774.74609375
+    },
+    {
+      "stage": "base_120k_area_16000000_31415",
+      "source_shas": [
+        {
+          "file": "/home/dongxianghong/projects/fly2twin_phase3_20261205/study/phase3/2026-12-05/optional_M5_or_TUM/extension.py",
+          "sha256": "56a155db8151660d1453f74f1b786454d45c238892e442fd8561ff4e702cc595"
+        },
+        {
+          "file": "/home/dongxianghong/projects/fly2twin_phase3_20261205/study/phase2/2026-12-01/M5_mesh/measure.py",
+          "sha256": "f66950bf7e2a72b38159c1ee17816f54aa40d3473e1e47dd6448177b669f44c6"
+        }
+      ],
+      "started_utc": "2026-12-05T05:45:34Z",
+      "command": "taskset -c 24-27 /home/dongxianghong/projects/s20_work/method_baselines/environments/pgsr_r0/bin/python -B -u /home/dongxianghong/projects/fly2twin_phase3_20261205/study/phase3/2026-12-05/optional_M5_or_TUM/extension.py arm /home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01 base_120k 16000000 31415 ",
+      "finished_utc": "2026-12-05T05:46:53Z",
+      "exit_code": 0,
+      "elapsed_gnu_time": "1:19.26",
+      "max_rss_gnu_time_kib": 2841616,
+      "time_file_exit_code": 0,
+      "logs": {
+        "meta": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01/logs/base_120k_area_16000000_31415.meta",
+          "sha256": "ac2c0a054f79d21b90afbf80af2f6dcee5175fefd9b9f5e8fbcecf57c1d48c25"
+        },
+        "stdout": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01/logs/base_120k_area_16000000_31415.stdout",
+          "sha256": "f0a2520d7f6ac31cd1d34eb8c244fa9b38b58316020776fbb2f70b5e660fa119"
+        },
+        "stderr": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01/logs/base_120k_area_16000000_31415.stderr",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "time": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01/logs/base_120k_area_16000000_31415.time",
+          "sha256": "129be9cd86070269df4730be108c5ed00618e8709f1b609765210735efbd5407"
+        }
+      },
+      "arm_output": {
+        "json": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01/results/arms/base_120k_area_16000000_31415.json",
+          "sha256": "4454d713a3a3d1f6d23f4fc2c18b7877a92df52c6255ba6f53385be211bbc788"
+        },
+        "npz": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01/results/arms/base_120k_area_16000000_31415.npz",
+          "sha256": "0c9633b3f0e0b5fc251358d8e02d3f36ce233feee6ab521d8bf36f18d2266dd4"
+        }
+      },
+      "measure_wall_seconds": 74.1664323718287,
+      "measure_peak_rss_mib": 2775.015625
+    },
+    {
+      "stage": "base_120k_area_16000000_42",
+      "source_shas": [
+        {
+          "file": "/home/dongxianghong/projects/fly2twin_phase3_20261205/study/phase3/2026-12-05/optional_M5_or_TUM/extension.py",
+          "sha256": "56a155db8151660d1453f74f1b786454d45c238892e442fd8561ff4e702cc595"
+        },
+        {
+          "file": "/home/dongxianghong/projects/fly2twin_phase3_20261205/study/phase2/2026-12-01/M5_mesh/measure.py",
+          "sha256": "f66950bf7e2a72b38159c1ee17816f54aa40d3473e1e47dd6448177b669f44c6"
+        }
+      ],
+      "started_utc": "2026-12-05T05:42:56Z",
+      "command": "taskset -c 24-27 /home/dongxianghong/projects/s20_work/method_baselines/environments/pgsr_r0/bin/python -B -u /home/dongxianghong/projects/fly2twin_phase3_20261205/study/phase3/2026-12-05/optional_M5_or_TUM/extension.py arm /home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01 base_120k 16000000 42 ",
+      "finished_utc": "2026-12-05T05:44:16Z",
+      "exit_code": 0,
+      "elapsed_gnu_time": "1:19.65",
+      "max_rss_gnu_time_kib": 2842036,
+      "time_file_exit_code": 0,
+      "logs": {
+        "meta": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01/logs/base_120k_area_16000000_42.meta",
+          "sha256": "c3d8c0429040696811f818fc9010e03963ffdf15c6919e87ba74c3bcad721ee0"
+        },
+        "stdout": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01/logs/base_120k_area_16000000_42.stdout",
+          "sha256": "29a217c8c5100533090a7a6e591c3377773211ba8b7e5186ba0d4858f15b5839"
+        },
+        "stderr": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01/logs/base_120k_area_16000000_42.stderr",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "time": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01/logs/base_120k_area_16000000_42.time",
+          "sha256": "653710fb9443c615bfe8a1a46c9fe0a1c0f023888730e362c417848a4ffc37f9"
+        }
+      },
+      "arm_output": {
+        "json": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01/results/arms/base_120k_area_16000000_42.json",
+          "sha256": "da4d02533f597c26d45362c7ac34605008ac22b9ace6f6b9d074f0a960b51020"
+        },
+        "npz": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01/results/arms/base_120k_area_16000000_42.npz",
+          "sha256": "2252d72c47bcacb8e745daa2f006f2f3f5ec68963b2729cd87fa88c4fcd9388e"
+        }
+      },
+      "measure_wall_seconds": 74.54854335077107,
+      "measure_peak_rss_mib": 2775.42578125
+    },
+    {
+      "stage": "base_120k_area_8000000_20261201",
+      "source_shas": [
+        {
+          "file": "/home/dongxianghong/projects/fly2twin_phase3_20261205/study/phase3/2026-12-05/optional_M5_or_TUM/extension.py",
+          "sha256": "56a155db8151660d1453f74f1b786454d45c238892e442fd8561ff4e702cc595"
+        },
+        {
+          "file": "/home/dongxianghong/projects/fly2twin_phase3_20261205/study/phase2/2026-12-01/M5_mesh/measure.py",
+          "sha256": "f66950bf7e2a72b38159c1ee17816f54aa40d3473e1e47dd6448177b669f44c6"
+        }
+      ],
+      "started_utc": "2026-12-05T05:40:51Z",
+      "command": "taskset -c 24-27 /home/dongxianghong/projects/s20_work/method_baselines/environments/pgsr_r0/bin/python -B -u /home/dongxianghong/projects/fly2twin_phase3_20261205/study/phase3/2026-12-05/optional_M5_or_TUM/extension.py arm /home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01 base_120k 8000000 20261201 ",
+      "finished_utc": "2026-12-05T05:41:38Z",
+      "exit_code": 0,
+      "elapsed_gnu_time": "0:46.67",
+      "max_rss_gnu_time_kib": 1805472,
+      "time_file_exit_code": 0,
+      "logs": {
+        "meta": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01/logs/base_120k_area_8000000_20261201.meta",
+          "sha256": "a97fdaf1fb213818767df5f8ccbfb186a4621dccf90b65907eb0856ce94b6cfe"
+        },
+        "stdout": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01/logs/base_120k_area_8000000_20261201.stdout",
+          "sha256": "4811eb5b79cb59d5fbf6a1a83df927299e7be21f02703dbe601c5f477c883d82"
+        },
+        "stderr": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01/logs/base_120k_area_8000000_20261201.stderr",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "time": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01/logs/base_120k_area_8000000_20261201.time",
+          "sha256": "7a0ae8c563d06b0a760881059328afc2e1dc5e150d793b549ac48b36153f8453"
+        }
+      },
+      "arm_output": {
+        "json": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01/results/arms/base_120k_area_8000000_20261201.json",
+          "sha256": "e7083c9ee9f9ff07e903da685657a878fdd53d401adeb7450fd6b9978484d5df"
+        },
+        "npz": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01/results/arms/base_120k_area_8000000_20261201.npz",
+          "sha256": "34479f697082e3e24932e2cf199c403fe07ca2ed06a6de2124d4d01cbd861137"
+        }
+      },
+      "measure_wall_seconds": 41.60798458987847,
+      "measure_peak_rss_mib": 1763.15625
+    },
+    {
+      "stage": "base_120k_area_8000000_31415",
+      "source_shas": [
+        {
+          "file": "/home/dongxianghong/projects/fly2twin_phase3_20261205/study/phase3/2026-12-05/optional_M5_or_TUM/extension.py",
+          "sha256": "56a155db8151660d1453f74f1b786454d45c238892e442fd8561ff4e702cc595"
+        },
+        {
+          "file": "/home/dongxianghong/projects/fly2twin_phase3_20261205/study/phase2/2026-12-01/M5_mesh/measure.py",
+          "sha256": "f66950bf7e2a72b38159c1ee17816f54aa40d3473e1e47dd6448177b669f44c6"
+        }
+      ],
+      "started_utc": "2026-12-05T05:39:18Z",
+      "command": "taskset -c 24-27 /home/dongxianghong/projects/s20_work/method_baselines/environments/pgsr_r0/bin/python -B -u /home/dongxianghong/projects/fly2twin_phase3_20261205/study/phase3/2026-12-05/optional_M5_or_TUM/extension.py arm /home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01 base_120k 8000000 31415 ",
+      "finished_utc": "2026-12-05T05:40:04Z",
+      "exit_code": 0,
+      "elapsed_gnu_time": "0:46.70",
+      "max_rss_gnu_time_kib": 1805460,
+      "time_file_exit_code": 0,
+      "logs": {
+        "meta": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01/logs/base_120k_area_8000000_31415.meta",
+          "sha256": "bf0fb891a2581dadbb77df6a6b73d9ff8c0b162979fe6d88a734aec3f4ad6742"
+        },
+        "stdout": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01/logs/base_120k_area_8000000_31415.stdout",
+          "sha256": "53c04bd4f2bf9a19eb777bc59d098444bb3485e391a1fffd4ade3fea5582339d"
+        },
+        "stderr": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01/logs/base_120k_area_8000000_31415.stderr",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "time": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01/logs/base_120k_area_8000000_31415.time",
+          "sha256": "9e1d9f74f376659bf9bec7df25169776d2b3887f64d092a7a991835e65c66448"
+        }
+      },
+      "arm_output": {
+        "json": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01/results/arms/base_120k_area_8000000_31415.json",
+          "sha256": "82fa9376a11a1fabf0c2d61c92dfacd31134fab9a1ebbd1ba418903636f3fb7a"
+        },
+        "npz": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01/results/arms/base_120k_area_8000000_31415.npz",
+          "sha256": "4236d59192e94d839b48478e5ad9ba47f756bc40595ff0b12fb858fa7f0a337b"
+        }
+      },
+      "measure_wall_seconds": 41.642654394265264,
+      "measure_peak_rss_mib": 1763.14453125
+    },
+    {
+      "stage": "base_120k_area_8000000_42",
+      "source_shas": [
+        {
+          "file": "/home/dongxianghong/projects/fly2twin_phase3_20261205/study/phase3/2026-12-05/optional_M5_or_TUM/extension.py",
+          "sha256": "56a155db8151660d1453f74f1b786454d45c238892e442fd8561ff4e702cc595"
+        },
+        {
+          "file": "/home/dongxianghong/projects/fly2twin_phase3_20261205/study/phase2/2026-12-01/M5_mesh/measure.py",
+          "sha256": "f66950bf7e2a72b38159c1ee17816f54aa40d3473e1e47dd6448177b669f44c6"
+        }
+      ],
+      "started_utc": "2026-12-05T05:37:44Z",
+      "command": "taskset -c 24-27 /home/dongxianghong/projects/s20_work/method_baselines/environments/pgsr_r0/bin/python -B -u /home/dongxianghong/projects/fly2twin_phase3_20261205/study/phase3/2026-12-05/optional_M5_or_TUM/extension.py arm /home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01 base_120k 8000000 42 ",
+      "finished_utc": "2026-12-05T05:38:31Z",
+      "exit_code": 0,
+      "elapsed_gnu_time": "0:46.93",
+      "max_rss_gnu_time_kib": 1806380,
+      "time_file_exit_code": 0,
+      "logs": {
+        "meta": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01/logs/base_120k_area_8000000_42.meta",
+          "sha256": "ed0e41f2bfa28c4a493ae935d3e58d02e6c7e51e0cb2901a5743ef15e9fa14f8"
+        },
+        "stdout": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01/logs/base_120k_area_8000000_42.stdout",
+          "sha256": "a897f472bc25e95e0b46074ebf8184bda259d7f0a5c3781357aed3f42e603d00"
+        },
+        "stderr": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01/logs/base_120k_area_8000000_42.stderr",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "time": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01/logs/base_120k_area_8000000_42.time",
+          "sha256": "c9424049a6cd0e98ca3cb32396a8ad266c5490be7e0f86dc3561f65e6ec01baf"
+        }
+      },
+      "arm_output": {
+        "json": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01/results/arms/base_120k_area_8000000_42.json",
+          "sha256": "604212086c0ed38a835d56d66bb01350c40cd5c0f485859869099eea1b78cde7"
+        },
+        "npz": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01/results/arms/base_120k_area_8000000_42.npz",
+          "sha256": "7b02f45554fce3bc543dd9091307648822337f4e959a56b6a2edd15d74b69e18"
+        }
+      },
+      "measure_wall_seconds": 41.878784275148064,
+      "measure_peak_rss_mib": 1764.04296875
+    },
+    {
+      "stage": "base_60k_area_16000000_20261201",
+      "source_shas": [
+        {
+          "file": "/home/dongxianghong/projects/fly2twin_phase3_20261205/study/phase3/2026-12-05/optional_M5_or_TUM/extension.py",
+          "sha256": "56a155db8151660d1453f74f1b786454d45c238892e442fd8561ff4e702cc595"
+        },
+        {
+          "file": "/home/dongxianghong/projects/fly2twin_phase3_20261205/study/phase2/2026-12-01/M5_mesh/measure.py",
+          "sha256": "f66950bf7e2a72b38159c1ee17816f54aa40d3473e1e47dd6448177b669f44c6"
+        }
+      ],
+      "started_utc": "2026-12-05T05:46:53Z",
+      "command": "taskset -c 24-27 /home/dongxianghong/projects/s20_work/method_baselines/environments/pgsr_r0/bin/python -B -u /home/dongxianghong/projects/fly2twin_phase3_20261205/study/phase3/2026-12-05/optional_M5_or_TUM/extension.py arm /home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01 base_60k 16000000 20261201 ",
+      "finished_utc": "2026-12-05T05:48:11Z",
+      "exit_code": 0,
+      "elapsed_gnu_time": "1:18.44",
+      "max_rss_gnu_time_kib": 2837980,
+      "time_file_exit_code": 0,
+      "logs": {
+        "meta": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01/logs/base_60k_area_16000000_20261201.meta",
+          "sha256": "76059296eea08390fa99b7dcdb1d6179b5719fae81a1f381c619a8842a81e3ae"
+        },
+        "stdout": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01/logs/base_60k_area_16000000_20261201.stdout",
+          "sha256": "8b1021f8f8203245652d7cd4c0d3d7be4b7f82c25fcacfaeda5eb8ac51f7e8ac"
+        },
+        "stderr": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01/logs/base_60k_area_16000000_20261201.stderr",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "time": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01/logs/base_60k_area_16000000_20261201.time",
+          "sha256": "d22e8c8d7d1cb9728ebcb9c67c82b3d2cfbd4018b0e81b338e8f76c761d1341f"
+        }
+      },
+      "arm_output": {
+        "json": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01/results/arms/base_60k_area_16000000_20261201.json",
+          "sha256": "882b1cb461821ce45844fa5cb5ea15aa46604ff48db4999d864ac52a26e295e1"
+        },
+        "npz": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01/results/arms/base_60k_area_16000000_20261201.npz",
+          "sha256": "8b9f43da58db0cfd0a544d8e12deaecc0bfac41a1eec03c136c99daa1aaad3f0"
+        }
+      },
+      "measure_wall_seconds": 73.38160490477458,
+      "measure_peak_rss_mib": 2771.46484375
+    },
+    {
+      "stage": "base_60k_area_16000000_31415",
+      "source_shas": [
+        {
+          "file": "/home/dongxianghong/projects/fly2twin_phase3_20261205/study/phase3/2026-12-05/optional_M5_or_TUM/extension.py",
+          "sha256": "56a155db8151660d1453f74f1b786454d45c238892e442fd8561ff4e702cc595"
+        },
+        {
+          "file": "/home/dongxianghong/projects/fly2twin_phase3_20261205/study/phase2/2026-12-01/M5_mesh/measure.py",
+          "sha256": "f66950bf7e2a72b38159c1ee17816f54aa40d3473e1e47dd6448177b669f44c6"
+        }
+      ],
+      "started_utc": "2026-12-05T05:44:16Z",
+      "command": "taskset -c 24-27 /home/dongxianghong/projects/s20_work/method_baselines/environments/pgsr_r0/bin/python -B -u /home/dongxianghong/projects/fly2twin_phase3_20261205/study/phase3/2026-12-05/optional_M5_or_TUM/extension.py arm /home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01 base_60k 16000000 31415 ",
+      "finished_utc": "2026-12-05T05:45:34Z",
+      "exit_code": 0,
+      "elapsed_gnu_time": "1:17.87",
+      "max_rss_gnu_time_kib": 2837860,
+      "time_file_exit_code": 0,
+      "logs": {
+        "meta": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01/logs/base_60k_area_16000000_31415.meta",
+          "sha256": "67fb87e8d8cf5644c50d9c8d2b9ea3ba8d4220327e3eaa04cbd422f2e3150e49"
+        },
+        "stdout": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01/logs/base_60k_area_16000000_31415.stdout",
+          "sha256": "89990e93a92911ce4dce4c3af65c549b04d273a4ff4062dff2781e8475f2f348"
+        },
+        "stderr": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01/logs/base_60k_area_16000000_31415.stderr",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "time": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01/logs/base_60k_area_16000000_31415.time",
+          "sha256": "5cab85a7ddf055fef0b460281ddf78ff425ee233fc89ca7e0852517ea4aefe42"
+        }
+      },
+      "arm_output": {
+        "json": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01/results/arms/base_60k_area_16000000_31415.json",
+          "sha256": "1359dc1c52903f358903206399b6e2f44577a52c74b5647618ec9dfe2f9cf814"
+        },
+        "npz": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01/results/arms/base_60k_area_16000000_31415.npz",
+          "sha256": "393a8e3c0247408ee2744db5ed41ac00ba5fb3df003f9f9785ed8a959fb46683"
+        }
+      },
+      "measure_wall_seconds": 72.86279537994415,
+      "measure_peak_rss_mib": 2771.34765625
+    },
+    {
+      "stage": "base_60k_area_16000000_42",
+      "source_shas": [
+        {
+          "file": "/home/dongxianghong/projects/fly2twin_phase3_20261205/study/phase3/2026-12-05/optional_M5_or_TUM/extension.py",
+          "sha256": "56a155db8151660d1453f74f1b786454d45c238892e442fd8561ff4e702cc595"
+        },
+        {
+          "file": "/home/dongxianghong/projects/fly2twin_phase3_20261205/study/phase2/2026-12-01/M5_mesh/measure.py",
+          "sha256": "f66950bf7e2a72b38159c1ee17816f54aa40d3473e1e47dd6448177b669f44c6"
+        }
+      ],
+      "started_utc": "2026-12-05T05:41:38Z",
+      "command": "taskset -c 24-27 /home/dongxianghong/projects/s20_work/method_baselines/environments/pgsr_r0/bin/python -B -u /home/dongxianghong/projects/fly2twin_phase3_20261205/study/phase3/2026-12-05/optional_M5_or_TUM/extension.py arm /home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01 base_60k 16000000 42 ",
+      "finished_utc": "2026-12-05T05:42:56Z",
+      "exit_code": 0,
+      "elapsed_gnu_time": "1:18.63",
+      "max_rss_gnu_time_kib": 2838464,
+      "time_file_exit_code": 0,
+      "logs": {
+        "meta": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01/logs/base_60k_area_16000000_42.meta",
+          "sha256": "380e60b386a9f34d5410d141dd33baabd9c9aa303183ada73b321ceda6465d16"
+        },
+        "stdout": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01/logs/base_60k_area_16000000_42.stdout",
+          "sha256": "22e739d7dc988d26085e5b27d913bda57d9c8e0466db2efb644d5496fe614b8c"
+        },
+        "stderr": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01/logs/base_60k_area_16000000_42.stderr",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "time": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01/logs/base_60k_area_16000000_42.time",
+          "sha256": "d7267384d71af1dae151bb1da9f210335961926c0d9ccc44f88601a24afb9f20"
+        }
+      },
+      "arm_output": {
+        "json": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01/results/arms/base_60k_area_16000000_42.json",
+          "sha256": "8c98d9f20b2ba2afed7032053f55b68f4c4908eda65ac5586d3a96ea6ddbd910"
+        },
+        "npz": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01/results/arms/base_60k_area_16000000_42.npz",
+          "sha256": "39430a5337245e681dd4388bddee1fd82fcb86948730953681ca86ceb00271d0"
+        }
+      },
+      "measure_wall_seconds": 73.61051133600995,
+      "measure_peak_rss_mib": 2771.9375
+    },
+    {
+      "stage": "base_60k_area_8000000_20261201",
+      "source_shas": [
+        {
+          "file": "/home/dongxianghong/projects/fly2twin_phase3_20261205/study/phase3/2026-12-05/optional_M5_or_TUM/extension.py",
+          "sha256": "56a155db8151660d1453f74f1b786454d45c238892e442fd8561ff4e702cc595"
+        },
+        {
+          "file": "/home/dongxianghong/projects/fly2twin_phase3_20261205/study/phase2/2026-12-01/M5_mesh/measure.py",
+          "sha256": "f66950bf7e2a72b38159c1ee17816f54aa40d3473e1e47dd6448177b669f44c6"
+        }
+      ],
+      "started_utc": "2026-12-05T05:40:04Z",
+      "command": "taskset -c 24-27 /home/dongxianghong/projects/s20_work/method_baselines/environments/pgsr_r0/bin/python -B -u /home/dongxianghong/projects/fly2twin_phase3_20261205/study/phase3/2026-12-05/optional_M5_or_TUM/extension.py arm /home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01 base_60k 8000000 20261201 ",
+      "finished_utc": "2026-12-05T05:40:51Z",
+      "exit_code": 0,
+      "elapsed_gnu_time": "0:46.45",
+      "max_rss_gnu_time_kib": 1802776,
+      "time_file_exit_code": 0,
+      "logs": {
+        "meta": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01/logs/base_60k_area_8000000_20261201.meta",
+          "sha256": "aa51a74a1876458c263ab4e67b8e233749d5119813aecb4b1617f4b76f55c91e"
+        },
+        "stdout": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01/logs/base_60k_area_8000000_20261201.stdout",
+          "sha256": "57f8fa2a19bafda641c614d159dd3ae634fe3ceee81fa9b07361d864212873ad"
+        },
+        "stderr": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01/logs/base_60k_area_8000000_20261201.stderr",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "time": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01/logs/base_60k_area_8000000_20261201.time",
+          "sha256": "7356616944460a90685ac199f31065181f220bc9a18b87d5be8e9dbd486dc236"
+        }
+      },
+      "arm_output": {
+        "json": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01/results/arms/base_60k_area_8000000_20261201.json",
+          "sha256": "685d29ec9ce4568b52cf8836526d94ff99c874772d5d8a2fd8e3134ed5aa14fd"
+        },
+        "npz": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01/results/arms/base_60k_area_8000000_20261201.npz",
+          "sha256": "241a46589c996ca02e51c6928668dae0dc2cb4772335f0912a81f22994f74648"
+        }
+      },
+      "measure_wall_seconds": 41.4446492199786,
+      "measure_peak_rss_mib": 1760.5234375
+    },
+    {
+      "stage": "base_60k_area_8000000_31415",
+      "source_shas": [
+        {
+          "file": "/home/dongxianghong/projects/fly2twin_phase3_20261205/study/phase3/2026-12-05/optional_M5_or_TUM/extension.py",
+          "sha256": "56a155db8151660d1453f74f1b786454d45c238892e442fd8561ff4e702cc595"
+        },
+        {
+          "file": "/home/dongxianghong/projects/fly2twin_phase3_20261205/study/phase2/2026-12-01/M5_mesh/measure.py",
+          "sha256": "f66950bf7e2a72b38159c1ee17816f54aa40d3473e1e47dd6448177b669f44c6"
+        }
+      ],
+      "started_utc": "2026-12-05T05:38:31Z",
+      "command": "taskset -c 24-27 /home/dongxianghong/projects/s20_work/method_baselines/environments/pgsr_r0/bin/python -B -u /home/dongxianghong/projects/fly2twin_phase3_20261205/study/phase3/2026-12-05/optional_M5_or_TUM/extension.py arm /home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01 base_60k 8000000 31415 ",
+      "finished_utc": "2026-12-05T05:39:18Z",
+      "exit_code": 0,
+      "elapsed_gnu_time": "0:46.48",
+      "max_rss_gnu_time_kib": 1802284,
+      "time_file_exit_code": 0,
+      "logs": {
+        "meta": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01/logs/base_60k_area_8000000_31415.meta",
+          "sha256": "482e008df5e06045edaa0dbb2c40e32a5c98fc8b440711f1b48adaed27979267"
+        },
+        "stdout": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01/logs/base_60k_area_8000000_31415.stdout",
+          "sha256": "693cbc58e76c904f7f58e2fedabdbda88136d659699e9add8ce451ea08056b0d"
+        },
+        "stderr": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01/logs/base_60k_area_8000000_31415.stderr",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "time": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01/logs/base_60k_area_8000000_31415.time",
+          "sha256": "8990f542bdb19646586ff67e01d89485ca42ab2448c4b619daac0a24e4480c83"
+        }
+      },
+      "arm_output": {
+        "json": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01/results/arms/base_60k_area_8000000_31415.json",
+          "sha256": "f8cf99d404eb55dfd0498da5343ae448a9012192a049a2c3fe3d737b447d222b"
+        },
+        "npz": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01/results/arms/base_60k_area_8000000_31415.npz",
+          "sha256": "a8a694f688b047e2f208da6f64174a8488b8595067d088023b79f9d382d402db"
+        }
+      },
+      "measure_wall_seconds": 41.422404842916876,
+      "measure_peak_rss_mib": 1760.04296875
+    },
+    {
+      "stage": "base_60k_area_8000000_42",
+      "source_shas": [
+        {
+          "file": "/home/dongxianghong/projects/fly2twin_phase3_20261205/study/phase3/2026-12-05/optional_M5_or_TUM/extension.py",
+          "sha256": "56a155db8151660d1453f74f1b786454d45c238892e442fd8561ff4e702cc595"
+        },
+        {
+          "file": "/home/dongxianghong/projects/fly2twin_phase3_20261205/study/phase2/2026-12-01/M5_mesh/measure.py",
+          "sha256": "f66950bf7e2a72b38159c1ee17816f54aa40d3473e1e47dd6448177b669f44c6"
+        }
+      ],
+      "started_utc": "2026-12-05T05:36:58Z",
+      "command": "taskset -c 24-27 /home/dongxianghong/projects/s20_work/method_baselines/environments/pgsr_r0/bin/python -B -u /home/dongxianghong/projects/fly2twin_phase3_20261205/study/phase3/2026-12-05/optional_M5_or_TUM/extension.py arm /home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01 base_60k 8000000 42 ",
+      "finished_utc": "2026-12-05T05:37:44Z",
+      "exit_code": 0,
+      "elapsed_gnu_time": "0:46.47",
+      "max_rss_gnu_time_kib": 1803128,
+      "time_file_exit_code": 0,
+      "logs": {
+        "meta": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01/logs/base_60k_area_8000000_42.meta",
+          "sha256": "de7bbcbdf9fabfef74e47dbc14937cfef4495f309ac79b08a4eae155bbbe6876"
+        },
+        "stdout": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01/logs/base_60k_area_8000000_42.stdout",
+          "sha256": "08b8353c09b70135bc3e98c9fcd5d14e788d4deca05a18e7ec21189e8b9ff71f"
+        },
+        "stderr": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01/logs/base_60k_area_8000000_42.stderr",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "time": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01/logs/base_60k_area_8000000_42.time",
+          "sha256": "94fef79a7c76e49ec9ec90a841e368e65054bbfeb13a29ea06dc4e2069fcb63c"
+        }
+      },
+      "arm_output": {
+        "json": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01/results/arms/base_60k_area_8000000_42.json",
+          "sha256": "40692bffd5f5f1998cfe3428a74e257b30eb75c004b2b0117db512f63bd3b705"
+        },
+        "npz": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01/results/arms/base_60k_area_8000000_42.npz",
+          "sha256": "ae446616e76393d47ed19c6dc0f65cada2440bf728fb9199e86309985b62b93f"
+        }
+      },
+      "measure_wall_seconds": 41.465378012973815,
+      "measure_peak_rss_mib": 1760.8671875
+    },
+    {
+      "stage": "plot",
+      "source_shas": [
+        {
+          "file": "/home/dongxianghong/projects/fly2twin_phase3_20261205/study/phase3/2026-12-05/optional_M5_or_TUM/plot_extension.py",
+          "sha256": "936f9b53442940267c45c1251a558f5757df534b0dbb53e5203e536823b8ce74"
+        },
+        {
+          "file": "/home/dongxianghong/projects/fly2twin_phase3_20261205/study/phase3/2026-12-05/optional_M5_or_TUM/run_analysis.sh",
+          "sha256": "57dae0a4972338f4b0c54b45b8b2722f52da8b526dbad850598ac7828cb2603e"
+        },
+        {
+          "file": "/home/dongxianghong/projects/fly2twin_phase3_20261205/study/phase3/2026-12-05/optional_M5_or_TUM/extension.py",
+          "sha256": "56a155db8151660d1453f74f1b786454d45c238892e442fd8561ff4e702cc595"
+        },
+        {
+          "file": "/home/dongxianghong/projects/fly2twin_phase3_20261205/study/phase2/2026-12-01/M5_mesh/measure.py",
+          "sha256": "f66950bf7e2a72b38159c1ee17816f54aa40d3473e1e47dd6448177b669f44c6"
+        },
+        {
+          "file": "/home/dongxianghong/projects/fly2twin_phase3_20261205/study/phase2/2026-12-01/M5_mesh/summarize.py",
+          "sha256": "225c2555e7c23e36312bb0960241d78eae01858fc1b700c26a44fbf8a8b11a69"
+        }
+      ],
+      "started_utc": "2026-12-05T05:49:38Z",
+      "source_commit": "1dfeea2bd23112c7c9894980533b4efb46022d87",
+      "command": "taskset -c 24-27 /home/dongxianghong/projects/s20_work/vidmap_s20_pilot/environment/vidmap-py310/bin/python -B -u /home/dongxianghong/projects/fly2twin_phase3_20261205/study/phase3/2026-12-05/optional_M5_or_TUM/plot_extension.py /home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01 ",
+      "finished_utc": "2026-12-05T05:49:39Z",
+      "exit_code": 0,
+      "elapsed_gnu_time": "0:01.10",
+      "max_rss_gnu_time_kib": 77800,
+      "time_file_exit_code": 0,
+      "logs": {
+        "meta": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01/logs/plot.meta",
+          "sha256": "919131225114e0c51ee86a4dc5586f1b8471ce7963de49dc514e3ab7358c1283"
+        },
+        "stdout": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01/logs/plot.stdout",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "stderr": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01/logs/plot.stderr",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "time": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01/logs/plot.time",
+          "sha256": "8cf6daf761970a854472399ba1e114cbd9a29145eb21ed6d8b91da00fe51dc37"
+        }
+      }
+    },
+    {
+      "stage": "preflight",
+      "source_shas": [
+        {
+          "file": "/home/dongxianghong/projects/fly2twin_phase3_20261205/study/phase3/2026-12-05/optional_M5_or_TUM/extension.py",
+          "sha256": "56a155db8151660d1453f74f1b786454d45c238892e442fd8561ff4e702cc595"
+        },
+        {
+          "file": "/home/dongxianghong/projects/fly2twin_phase3_20261205/study/phase2/2026-12-01/M5_mesh/measure.py",
+          "sha256": "f66950bf7e2a72b38159c1ee17816f54aa40d3473e1e47dd6448177b669f44c6"
+        }
+      ],
+      "started_utc": "2026-12-05T05:36:43Z",
+      "command": "taskset -c 24-27 /home/dongxianghong/projects/s20_work/method_baselines/environments/pgsr_r0/bin/python -B -u /home/dongxianghong/projects/fly2twin_phase3_20261205/study/phase3/2026-12-05/optional_M5_or_TUM/extension.py preflight /home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01 ",
+      "finished_utc": "2026-12-05T05:36:45Z",
+      "exit_code": 0,
+      "elapsed_gnu_time": "0:01.40",
+      "max_rss_gnu_time_kib": 330400,
+      "time_file_exit_code": 0,
+      "logs": {
+        "meta": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01/logs/preflight.meta",
+          "sha256": "7159d48ec005d39ab3da52fd6cccd90b85e266f330493c9c4db2f5ff1113bab5"
+        },
+        "stdout": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01/logs/preflight.stdout",
+          "sha256": "0013427ebff508824b7dc1965208b9a9022eaa02c472947d1e353e85d5deb18a"
+        },
+        "stderr": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01/logs/preflight.stderr",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "time": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01/logs/preflight.time",
+          "sha256": "e72c379d153827d981c4236b7201442355928b1511478991e0ce1614008f1994"
+        }
+      }
+    },
+    {
+      "stage": "prepare",
+      "source_shas": [
+        {
+          "file": "/home/dongxianghong/projects/fly2twin_phase3_20261205/study/phase3/2026-12-05/optional_M5_or_TUM/extension.py",
+          "sha256": "56a155db8151660d1453f74f1b786454d45c238892e442fd8561ff4e702cc595"
+        },
+        {
+          "file": "/home/dongxianghong/projects/fly2twin_phase3_20261205/study/phase2/2026-12-01/M5_mesh/measure.py",
+          "sha256": "f66950bf7e2a72b38159c1ee17816f54aa40d3473e1e47dd6448177b669f44c6"
+        }
+      ],
+      "started_utc": "2026-12-05T05:36:45Z",
+      "command": "taskset -c 24-27 /home/dongxianghong/projects/s20_work/method_baselines/environments/pgsr_r0/bin/python -B -u /home/dongxianghong/projects/fly2twin_phase3_20261205/study/phase3/2026-12-05/optional_M5_or_TUM/extension.py prepare /home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01 ",
+      "finished_utc": "2026-12-05T05:36:58Z",
+      "exit_code": 0,
+      "elapsed_gnu_time": "0:12.87",
+      "max_rss_gnu_time_kib": 2520380,
+      "time_file_exit_code": 0,
+      "logs": {
+        "meta": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01/logs/prepare.meta",
+          "sha256": "eda3722c9043a659cc064e0f72549d92bfd46997dbdd0da5502c43d6b2cfc20a"
+        },
+        "stdout": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01/logs/prepare.stdout",
+          "sha256": "024facdeb079ff59b04f11708cd423da168ab44ed6ed95e914278ce4f536d8ce"
+        },
+        "stderr": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01/logs/prepare.stderr",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "time": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01/logs/prepare.time",
+          "sha256": "ae333fe7005aebf60e3b25c34e603abc46f2fe5944655311e2dd4862da3185eb"
+        }
+      }
+    },
+    {
+      "stage": "summarize",
+      "source_shas": [
+        {
+          "file": "/home/dongxianghong/projects/fly2twin_phase3_20261205/study/phase3/2026-12-05/optional_M5_or_TUM/summarize_extension.py",
+          "sha256": "95c9524a917932ae7dd4bf16c86924d0a53f4cfcd2a9415cac65b7b3d42922e3"
+        },
+        {
+          "file": "/home/dongxianghong/projects/fly2twin_phase3_20261205/study/phase3/2026-12-05/optional_M5_or_TUM/run_analysis.sh",
+          "sha256": "57dae0a4972338f4b0c54b45b8b2722f52da8b526dbad850598ac7828cb2603e"
+        },
+        {
+          "file": "/home/dongxianghong/projects/fly2twin_phase3_20261205/study/phase3/2026-12-05/optional_M5_or_TUM/extension.py",
+          "sha256": "56a155db8151660d1453f74f1b786454d45c238892e442fd8561ff4e702cc595"
+        },
+        {
+          "file": "/home/dongxianghong/projects/fly2twin_phase3_20261205/study/phase2/2026-12-01/M5_mesh/measure.py",
+          "sha256": "f66950bf7e2a72b38159c1ee17816f54aa40d3473e1e47dd6448177b669f44c6"
+        },
+        {
+          "file": "/home/dongxianghong/projects/fly2twin_phase3_20261205/study/phase2/2026-12-01/M5_mesh/summarize.py",
+          "sha256": "225c2555e7c23e36312bb0960241d78eae01858fc1b700c26a44fbf8a8b11a69"
+        }
+      ],
+      "started_utc": "2026-12-05T05:49:34Z",
+      "source_commit": "1dfeea2bd23112c7c9894980533b4efb46022d87",
+      "command": "taskset -c 24-27 /home/dongxianghong/projects/s20_work/method_baselines/environments/pgsr_r0/bin/python -B -u /home/dongxianghong/projects/fly2twin_phase3_20261205/study/phase3/2026-12-05/optional_M5_or_TUM/summarize_extension.py /home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01 ",
+      "finished_utc": "2026-12-05T05:49:38Z",
+      "exit_code": 0,
+      "elapsed_gnu_time": "0:03.53",
+      "max_rss_gnu_time_kib": 432068,
+      "time_file_exit_code": 0,
+      "logs": {
+        "meta": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01/logs/summarize.meta",
+          "sha256": "9a81b315dfea02328be4530914b15d31337a04dd9645b553b04d08c5f082a08e"
+        },
+        "stdout": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01/logs/summarize.stdout",
+          "sha256": "d397b4aef8631951ecc5699e6dd827e1447a896760ce58aea4bc1294ded4d74d"
+        },
+        "stderr": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01/logs/summarize.stderr",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "time": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01/logs/summarize.time",
+          "sha256": "e2912dd9f6e008afedc43d8675abf31bd812f04fafe543ac4a4a5fa853b2e4e4"
+        }
+      }
+    }
+  ],
+  "independent_review_status": "pending",
+  "start_utc": "2026-12-05T05:36:43+00:00",
+  "finish_utc": "2026-12-05T05:49:39+00:00",
+  "run_artifact_manifest": {
+    "path": "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01/run_artifacts.sha256",
+    "sha256": "6e475f308165ec3eb593092aa9a3e0d62a380a2a9f6fdd3ee434401518866c77"
+  }
+}

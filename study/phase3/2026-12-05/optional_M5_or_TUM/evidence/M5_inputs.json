@@ -1,0 +1,188 @@
+{
+  "inputs": {
+    "alignment": {
+      "path": "/home/dongxianghong/projects/fly2twin_work/truck/D/laser/vggt-1b/summary.json",
+      "sha256": "379c876d07e572d9f7c9e623a065e6630497f0800da5e97a99320d09beffbb85"
+    },
+    "scan": {
+      "path": "/home/dongxianghong/projects/fly2twin_work/data/sources/truck_tnt_gt/Truck.ply",
+      "sha256": "a0af198c7c948cc820079df9f135e66dc3dacb9f825bbb4013e2a092cc6a2211"
+    },
+    "crop": {
+      "path": "/home/dongxianghong/projects/fly2twin_work/data/sources/truck_tnt_gt/Truck.json",
+      "sha256": "6d3bb42f836f17668b053f64b5c14edd1f8acd23e76f93f61e7b3d4ec910a9b8"
+    },
+    "historical_scores": {
+      "path": "/home/dongxianghong/projects/fly2twin_work/sprint_20261201/d6_surface_01/evaluation/summary.json",
+      "sha256": "424fe2c808cc74472fe09bcd24039516ae4d5c3e21dd42bb1e6e7db2b6b1a2fd"
+    },
+    "official_transform_record": {
+      "path": "/home/dongxianghong/projects/fly2twin_work/data/sources/truck_tnt_gt/Truck_trans.txt",
+      "sha256": "865d280d993821b0aa75278316b64e99adaca47b5222da37cbe5ec3562434d1e"
+    },
+    "base_60k": {
+      "path": "/home/dongxianghong/projects/fly2twin_work/sprint_20261201/d6_surface_01/assets/base_60k/collision.obj",
+      "sha256": "bf78216ea60840568581242e4b8078613cbaa35c4903e81f2529d44431fe02a2"
+    },
+    "base_120k": {
+      "path": "/home/dongxianghong/projects/fly2twin_work/sprint_20261201/d6_surface_01/assets/base_120k/collision.obj",
+      "sha256": "2052b55ad0560208904cff6676ce03d3b78bc0ba91423cc9960be7f62a7d5028"
+    }
+  },
+  "mesh_identity": {
+    "base_60k": {
+      "vertices": 34661,
+      "triangles": 60000,
+      "finite_vertices": true,
+      "degenerate": 0,
+      "boundary_edges": 10544,
+      "nonmanifold_edges": 0,
+      "components": 94,
+      "largest_component_triangles": 57171,
+      "file": "/home/dongxianghong/projects/fly2twin_work/sprint_20261201/d6_surface_01/assets/base_60k/collision.obj",
+      "sha256": "bf78216ea60840568581242e4b8078613cbaa35c4903e81f2529d44431fe02a2",
+      "work_bounds_min": [
+        -2.862499952316284,
+        -0.737500011920929,
+        -3.3125
+      ],
+      "work_bounds_max": [
+        5.2815399169921875,
+        2.1461400985717773,
+        3.405600070953369
+      ]
+    },
+    "base_120k": {
+      "vertices": 66178,
+      "triangles": 119999,
+      "finite_vertices": true,
+      "degenerate": 0,
+      "boundary_edges": 13973,
+      "nonmanifold_edges": 0,
+      "components": 66,
+      "largest_component_triangles": 116074,
+      "file": "/home/dongxianghong/projects/fly2twin_work/sprint_20261201/d6_surface_01/assets/base_120k/collision.obj",
+      "sha256": "2052b55ad0560208904cff6676ce03d3b78bc0ba91423cc9960be7f62a7d5028",
+      "work_bounds_min": [
+        -2.862499952316284,
+        -0.737500011920929,
+        -3.3125
+      ],
+      "work_bounds_max": [
+        5.2815399169921875,
+        2.1461400985717773,
+        3.405600070953369
+      ]
+    }
+  },
+  "work_to_scan": [
+    [
+      1.6250825901067503,
+      -0.11998479654609377,
+      0.8607979613631459,
+      -2.8000499840480524
+    ],
+    [
+      -0.8473461822713246,
+      -0.6247280937731192,
+      1.5126077358648062,
+      1.623120694518454
+    ],
+    [
+      0.19332337954674741,
+      -1.7296188492860678,
+      -0.6060590841429813,
+      -7.070254570353952
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "work_to_scan_scale": 1.842895251053961,
+  "official_crop_axis": "Z",
+  "voxel_m": 0.0025,
+  "scan_voxels": 6251918,
+  "scan_bounds_m": [
+    [
+      -4.4399250745773315,
+      -2.224899927775065,
+      -8.909500122070312
+    ],
+    [
+      1.2840500473976135,
+      5.274424910545349,
+      -6.683300018310547
+    ]
+  ],
+  "exact_nn": {
+    "algorithm": "scipy.spatial.cKDTree",
+    "eps": 0,
+    "p": 2,
+    "k": 1,
+    "upper_bound": "infinity"
+  },
+  "uniform_sampler": "Open3D sample_points_uniformly",
+  "seeds": [
+    42,
+    31415,
+    20261201
+  ],
+  "budgets": [
+    8000000,
+    16000000
+  ],
+  "thresholds_strict_mm": [
+    5,
+    10,
+    20
+  ],
+  "block_m": 0.5,
+  "block_origin_scan_m": [
+    0,
+    0,
+    0
+  ],
+  "histogram_width_mm": 1,
+  "histogram_overflow_mm": 500,
+  "numpy": "1.26.4",
+  "open3d": "0.19.0",
+  "scipy": "1.15.3",
+  "cpu_affinity": [
+    24,
+    25,
+    26,
+    27
+  ],
+  "driver_sha256": "f66950bf7e2a72b38159c1ee17816f54aa40d3473e1e47dd6448177b669f44c6",
+  "started_utc": "2026-12-05T05:36:46.429989+00:00",
+  "finished_utc": "2026-12-05T05:36:58.007262+00:00",
+  "setup_wall_seconds": 11.577297316864133,
+  "setup_peak_rss_mib": 2461.30859375,
+  "frozen_reference": [
+    {
+      "path": "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01/results/scan_xyz.npy",
+      "sha256": "b94df3aecb56e862d3bc711c414465f2872fbcd4a45798dbdb8f96eb38eec4c6",
+      "bytes": 150046160
+    },
+    {
+      "path": "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01/results/scan_blocks.npz",
+      "sha256": "f6ceaea5e7fe0fe6e89948402eaaf2cccc472b34952b97263f1b6b54312f59af",
+      "bytes": 8727476
+    }
+  ],
+  "reloaded_scan_block_count": 341,
+  "input_verification": {
+    "path": "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p4_m5_high_budget_01/preflight.json",
+    "sha256": "2e7bcb000b213d89565b9ac7e20f4631c74dccdaa15683c263db164f50b5e665",
+    "bytes": 23127
+  },
+  "extension_source": {
+    "path": "/home/dongxianghong/projects/fly2twin_phase3_20261205/study/phase3/2026-12-05/optional_M5_or_TUM/extension.py",
+    "sha256": "56a155db8151660d1453f74f1b786454d45c238892e442fd8561ff4e702cc595",
+    "bytes": 8774
+  },
+  "role": "Phase III new area samples"
+}
