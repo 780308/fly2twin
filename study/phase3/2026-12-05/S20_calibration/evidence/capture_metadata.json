@@ -1,0 +1,175 @@
+{
+  "source": "/data/dongxianghong/datasets/s20/s20_core_v0.1/captures/s20_indoor_floor9_20260729/metadata/info.bag",
+  "source_sha256": "fb3a255115c2fce3c1a9994d7a14460e2fa27e04cef7e99841380f2cb2de7ce6",
+  "metadata_topics": [
+    {
+      "topic": "/sharevins/shot",
+      "msgtype": "mcu_agent/msg/vins_shot",
+      "count": 41003,
+      "md5": "314af0818acc1b412ab1ecc7dd81602f",
+      "definition": "uint32  id\nuint32  photo_num\nuint32  microsecond\nuint16  year\nuint8   month\nuint8   day\nuint8   hour\nuint8   minute\nuint8   second\n\nuint8   unknown = 0\n"
+    },
+    {
+      "topic": "/camera_agent/shot_trigger",
+      "msgtype": "camera_agent/msg/CamShotMsg",
+      "count": 1019,
+      "md5": "bb34e794964bc0254e288d2f73bfab68",
+      "definition": "#############################################################\n# header\n# \nHeader header\n# \n# view type\n# \nint8                    CAM_ID_UNKNOW           = -1\nint8                    CAM_ID_ALL              = 0 # view all\nint8                    CAM_ID_IMX283_L         = 1 # view left\nint8                    CAM_ID_IMX283_R         = 2 # view right\nint8                    CAM_ID_IMX283_BACK_L    = 3 # view left\nint8                    CAM_ID_IMX283_BACK_R    = 4 # view right\nint8                    CAM_ID_OV9282           = 5 # OV9282\n# \nint8                    img_view\n# \n# shutter type\n# \nint8                    SHUTTER_UNKNOW      = -1\nint8                    SHUTTER_ROLLING     = 0\nint8                    SHUTTER_GLOBAL      = 1\n# \nint8                    shutter_mode\n# \n# The set photo-taking interval\n# \nfloat32                interval_set\n# \n#############################################################\n\n================================================================================\nMSG: std_msgs/Header\n# Standard metadata for higher-level stamped data types.\n# This is generally used to communicate timestamped data \n# in a particular coordinate frame.\n# \n# sequence ID: consecutively increasing ID \nuint32 seq\n#Two-integer timestamp that is expressed as:\n# * stamp.sec: seconds (stamp_secs) since epoch (in Python the variable is called 'secs')\n# * stamp.nsec: nanoseconds since stamp_secs (in Python the variable is called 'nsecs')\n# time-handling sugar is provided by the client library\ntime stamp\n#Frame this data is associated with\nstring frame_id\n"
+    },
+    {
+      "topic": "/livox/base_info",
+      "msgtype": "app_osd/msg/LidarBaseInfoMsg",
+      "count": 2050,
+      "md5": "b73442939937e95a55e97ccb723be372",
+      "definition": "Header header\nint16 cur_work_state\nint16 core_temp\nint64 last_sync_time\nint64 local_time_now\nint64 time_offset\nint16 time_sync_type\nuint16 lidar_diag_status\nuint32[8] hms_code\n\n================================================================================\nMSG: std_msgs/Header\n# Standard metadata for higher-level stamped data types.\n# This is generally used to communicate timestamped data \n# in a particular coordinate frame.\n# \n# sequence ID: consecutively increasing ID \nuint32 seq\n#Two-integer timestamp that is expressed as:\n# * stamp.sec: seconds (stamp_secs) since epoch (in Python the variable is called 'secs')\n# * stamp.nsec: nanoseconds since stamp_secs (in Python the variable is called 'nsecs')\n# time-handling sugar is provided by the client library\ntime stamp\n#Frame this data is associated with\nstring frame_id\n"
+    },
+    {
+      "topic": "/ssync/sync_time",
+      "msgtype": "share_sync/msg/ShareSyncMsg",
+      "count": 2050,
+      "md5": "5ee5f4daa2278718b7a8df79299684a8",
+      "definition": "# ###########################################################\n# ShareSyncMsg.msg\n#\nHeader header\n#\n# Reserve\nuint16      cmd\n#\n# Reserve\nuint16      type\n#\n# Synchronization time, maintained by the MCU, is also the current target synchronization time of the sensor data\ntime        sync_time\n#\n# Synchronize the time and the corresponding string format\nstring      sync_time_str\n#\n# RTK time, maintained by rtk_agent, is the real RTK time\ntime        rtk_time\n#\n# RTK time, corresponding string format\nstring      rtk_time_str\n#\n# PPS time,PPS trigger time, belongs to the Linux system time\ntime        pps_time\n#\n# PPS time, corresponding string format\nstring      pps_time_str\n#\n#############################################################\n\n================================================================================\nMSG: std_msgs/Header\n# Standard metadata for higher-level stamped data types.\n# This is generally used to communicate timestamped data \n# in a particular coordinate frame.\n# \n# sequence ID: consecutively increasing ID \nuint32 seq\n#Two-integer timestamp that is expressed as:\n# * stamp.sec: seconds (stamp_secs) since epoch (in Python the variable is called 'secs')\n# * stamp.nsec: nanoseconds since stamp_secs (in Python the variable is called 'nsecs')\n# time-handling sugar is provided by the client library\ntime stamp\n#Frame this data is associated with\nstring frame_id\n"
+    }
+  ],
+  "windows": {
+    "high": {
+      "cam0_frames": 1799,
+      "exact_unique_mcu_event_matches": 1799,
+      "cam0_unmatched_ns": [],
+      "mcu_events_in_first_to_last_cam0_device_time": 1800,
+      "mcu_events_in_cam0_span_without_frame": 1,
+      "mcu_event_ids_at_rgb_gaps": [
+        [
+          32633,
+          32635
+        ]
+      ],
+      "cam0_ros_sequence_minus_mcu_id": {
+        "-9641": 280,
+        "-9642": 1519
+      },
+      "cam0_bag_minus_mcu_event_bag_ms": [
+        3.374876,
+        19.344252,
+        26.1197938,
+        28.3543779,
+        45.772046
+      ],
+      "cam0_header_minus_mcu_event_ns": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mcu_ids_step": {
+        "1": 1797,
+        "2": 1
+      },
+      "mcu_photo_num_step": {
+        "1": 1797,
+        "2": 1
+      },
+      "pps_messages": 90,
+      "pps_mcu_delta_1000_ms_steps": 89,
+      "pps_rtk_zero_count": 90,
+      "pps_linux_minus_mcu_median_integer_ns": 49595057600961814,
+      "pps_linux_minus_mcu_spread_ms": 1.659234,
+      "livox_sync_codes": {
+        "2": 90
+      },
+      "livox_offset_raw_min_p50_p90_p95_max": [
+        -6660.0,
+        -6645.0,
+        -6620.0,
+        -6610.0,
+        -6610.0
+      ],
+      "camera_agent_trigger_messages": 45,
+      "camera_agent_trigger_view_codes": {
+        "0": 45
+      },
+      "camera_agent_trigger_shutter_codes": {
+        "1": 45
+      },
+      "camera_agent_trigger_interval_set_values": [
+        2.0
+      ],
+      "camera_agent_trigger_header_inside_cam0_device_ns_count": 0,
+      "camera_optical_exposure_start_mid_end_or_trigger_to_exposure_verified": false
+    },
+    "low": {
+      "cam0_frames": 1798,
+      "exact_unique_mcu_event_matches": 1798,
+      "cam0_unmatched_ns": [],
+      "mcu_events_in_first_to_last_cam0_device_time": 1800,
+      "mcu_events_in_cam0_span_without_frame": 2,
+      "mcu_event_ids_at_rgb_gaps": [
+        [
+          18034,
+          18036
+        ],
+        [
+          18074,
+          18076
+        ]
+      ],
+      "cam0_ros_sequence_minus_mcu_id": {
+        "-9551": 1281,
+        "-9552": 39,
+        "-9553": 478
+      },
+      "cam0_bag_minus_mcu_event_bag_ms": [
+        5.194876,
+        19.593002,
+        25.5348277,
+        27.359213549999996,
+        40.301462
+      ],
+      "cam0_header_minus_mcu_event_ns": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mcu_ids_step": {
+        "1": 1795,
+        "2": 2
+      },
+      "mcu_photo_num_step": {
+        "1": 1795,
+        "2": 2
+      },
+      "pps_messages": 90,
+      "pps_mcu_delta_1000_ms_steps": 89,
+      "pps_rtk_zero_count": 90,
+      "pps_linux_minus_mcu_median_integer_ns": 49595057586815707,
+      "pps_linux_minus_mcu_spread_ms": 1.581485,
+      "livox_sync_codes": {
+        "2": 90
+      },
+      "livox_offset_raw_min_p50_p90_p95_max": [
+        -7260.0,
+        -7230.0,
+        -7230.0,
+        -7230.0,
+        -7220.0
+      ],
+      "camera_agent_trigger_messages": 45,
+      "camera_agent_trigger_view_codes": {
+        "0": 45
+      },
+      "camera_agent_trigger_shutter_codes": {
+        "1": 45
+      },
+      "camera_agent_trigger_interval_set_values": [
+        2.0
+      ],
+      "camera_agent_trigger_header_inside_cam0_device_ns_count": 0,
+      "camera_optical_exposure_start_mid_end_or_trigger_to_exposure_verified": false
+    }
+  },
+  "mcu_event_control_offset_s": 0,
+  "interpretation": "The exact unique MCU timestamp label is independently present in device metadata. Firmware/driver linkage to physical trigger edge and camera exposure integration interval are unavailable. PPS and bag time do not replace the timestamp on the RGB measurement."
+}

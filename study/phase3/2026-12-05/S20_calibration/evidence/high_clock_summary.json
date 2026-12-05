@@ -1,0 +1,344 @@
+{
+  "window": "cal_dev_high_excitation",
+  "partition": "CAL_DEV",
+  "candidate": "s20_indoor_floor9_20260729_candidate_0112",
+  "bag_sha256": "923789845c6b76b5055a72673f4f47b1d54497353753317f849642a487aaa566",
+  "bag_bytes": 689593281,
+  "records": {
+    "rgb": {
+      "count": 1799,
+      "header_first_last_ns": [
+        1735727260267000000,
+        1735727350218670000
+      ],
+      "bag_first_last_ns": [
+        1785322317901199697,
+        1785322407859791278
+      ],
+      "header_nonincreasing": 0,
+      "bag_nonincreasing": 0,
+      "header_step_ms_min_p50_p90_p95_max": [
+        45.97,
+        50.0,
+        50.0,
+        52.608999999999774,
+        100.0
+      ],
+      "bag_step_ms_min_p50_p90_p95_max": [
+        24.335794,
+        49.9525885,
+        57.1162727,
+        59.414765849999995,
+        85.055717
+      ],
+      "bag_minus_header_ns_min_p50_p90_p95_max": [
+        4.959505762765502e+16,
+        4.959505764369625e+16,
+        4.959505765061142e+16,
+        4.959505765294731e+16,
+        4.959505766883114e+16
+      ],
+      "bag_minus_header_drift_last_minus_first_ms": 6.921581
+    },
+    "lidar": {
+      "count": 900,
+      "header_first_last_ns": [
+        1735727260200057507,
+        1735727350100262642
+      ],
+      "bag_first_last_ns": [
+        1785322317905558948,
+        1785322407809964314
+      ],
+      "header_nonincreasing": 0,
+      "bag_nonincreasing": 0,
+      "header_step_ms_min_p50_p90_p95_max": [
+        99.539995,
+        99.945783,
+        100.320101,
+        100.379944,
+        100.460053
+      ],
+      "bag_step_ms_min_p50_p90_p95_max": [
+        93.823718,
+        100.020135,
+        101.84674340000001,
+        102.6827776,
+        105.683094
+      ],
+      "bag_minus_header_ns_min_p50_p90_p95_max": [
+        4.959505770208731e+16,
+        4.959505770841458e+16,
+        4.959505771062922e+16,
+        4.959505771125414e+16,
+        4.959505771367291e+16
+      ],
+      "bag_minus_header_drift_last_minus_first_ms": 4.200231
+    },
+    "imu": {
+      "count": 18000,
+      "header_first_last_ns": [
+        1735727260299315929,
+        1735727350293906450
+      ],
+      "bag_first_last_ns": [
+        1785322317900275405,
+        1785322407896503656
+      ],
+      "header_nonincreasing": 0,
+      "bag_nonincreasing": 0,
+      "header_step_ms_min_p50_p90_p95_max": [
+        3.942967,
+        4.987002,
+        5.791902,
+        5.865836699999999,
+        6.033182
+      ],
+      "bag_step_ms_min_p50_p90_p95_max": [
+        0.004375,
+        4.943167,
+        6.028309600000001,
+        6.609168,
+        42.223296
+      ],
+      "bag_minus_header_ns_min_p50_p90_p95_max": [
+        4.9595057600501224e+16,
+        4.959505760182405e+16,
+        4.959505760285304e+16,
+        4.959505760388641e+16,
+        4.959505764328191e+16
+      ],
+      "bag_minus_header_drift_last_minus_first_ms": 1.63773
+    },
+    "lio": {
+      "count": 897,
+      "header_first_last_ns": [
+        1735727260599967003,
+        1735727350200087547
+      ],
+      "bag_first_last_ns": [
+        1789273186326156930,
+        1789273275931046942
+      ],
+      "header_nonincreasing": 0,
+      "bag_nonincreasing": 0,
+      "header_step_ms_min_p50_p90_p95_max": [
+        98.617792,
+        99.945068,
+        100.3606315,
+        100.4390715,
+        101.729869
+      ],
+      "bag_step_ms_min_p50_p90_p95_max": [
+        85.382885,
+        99.9978505,
+        102.202242,
+        103.19613175,
+        114.229696
+      ],
+      "bag_minus_header_ns_min_p50_p90_p95_max": [
+        5.354592572074123e+16,
+        5.35459257310618e+16,
+        5.354592573357653e+16,
+        5.354592573437021e+16,
+        5.354592574388904e+16
+      ],
+      "bag_minus_header_drift_last_minus_first_ms": 4.769468
+    }
+  },
+  "frame_ids": {
+    "rgb": [
+      "cam0"
+    ],
+    "imu": [
+      "livox_frame"
+    ]
+  },
+  "raw_bag_topics": [
+    {
+      "topic": "/livox/imu",
+      "msgtype": "sensor_msgs/msg/Imu",
+      "msgcount": 18000,
+      "digest": "6a62c6daae103f4ff57a132d6f95cec2"
+    },
+    {
+      "topic": "/usb_cam/image_raw/compressed",
+      "msgtype": "sensor_msgs/msg/CompressedImage",
+      "msgcount": 1799,
+      "digest": "8f7a12909da2c9d3332d540a0977563f"
+    },
+    {
+      "topic": "/rtk_agent/navsatfix",
+      "msgtype": "sensor_msgs/msg/NavSatFix",
+      "msgcount": 900,
+      "digest": "2d3a8cd499b9b4a0249fb98fd05cfa48"
+    },
+    {
+      "topic": "/rtk_agent/navsatfix_sync",
+      "msgtype": "sensor_msgs/msg/NavSatFix",
+      "msgcount": 900,
+      "digest": "2d3a8cd499b9b4a0249fb98fd05cfa48"
+    },
+    {
+      "topic": "/rtk_agent/pvtsln",
+      "msgtype": "rtk_agent/msg/PVTSLNMsg",
+      "msgcount": 900,
+      "digest": "5817a778a9bfc44d55e0a325641dee8f"
+    },
+    {
+      "topic": "/rtk_agent/pvtsln_sync",
+      "msgtype": "rtk_agent/msg/PVTSLNMsg",
+      "msgcount": 900,
+      "digest": "5817a778a9bfc44d55e0a325641dee8f"
+    },
+    {
+      "topic": "/livox/lidar",
+      "msgtype": "livox_ros_driver2/msg/CustomMsg",
+      "msgcount": 900,
+      "digest": "e4d6829bdfe657cb6c21a746c86b21a6"
+    },
+    {
+      "topic": "/camera_agent/img_left/compressed",
+      "msgtype": "sensor_msgs/msg/CompressedImage",
+      "msgcount": 45,
+      "digest": "8f7a12909da2c9d3332d540a0977563f"
+    },
+    {
+      "topic": "/camera_agent/img_right/compressed",
+      "msgtype": "sensor_msgs/msg/CompressedImage",
+      "msgcount": 45,
+      "digest": "8f7a12909da2c9d3332d540a0977563f"
+    }
+  ],
+  "raw_lidar": {
+    "timebase_minus_header_ns_min_p50_p90_p95_max": [
+      -239.0,
+      0.5,
+      145.0,
+      176.04999999999995,
+      245.0
+    ],
+    "last_minus_first_ms_min_p50_p90_p95_max": [
+      99.529965,
+      99.93063,
+      100.309965,
+      100.369965,
+      100.449965
+    ],
+    "last_point_to_associated_odom_ms_min_p50_p90_p95_max": [
+      -1.781322,
+      -0.004983,
+      -0.0047832,
+      -0.0046678000000000015,
+      0.000125
+    ],
+    "matched_lio_beg_minus_raw_header_abs_ns_max": 0,
+    "packets_without_lio_output": [
+      0,
+      1,
+      2
+    ],
+    "raw": 17985792,
+    "valid_returns": 14254934,
+    "sampled": 2850973,
+    "interpolable": 2841690,
+    "out_of_lio_time": 9283,
+    "in_range_gap_excluded": 0
+  },
+  "raw_imu_acc_norm_min_p50_p90_p95_max": [
+    0.7577510374214682,
+    0.9979997355340587,
+    1.0531432000221732,
+    1.0786573516448505,
+    1.254553493745007
+  ],
+  "raw_imu_gyro_norm_rad_per_s_min_p50_p90_p95_max": [
+    0.007488061919942381,
+    0.2893819439204991,
+    0.8611799375229513,
+    1.167886619556017,
+    3.3053062019083668
+  ],
+  "raw_imu_zero_orientation_count": 18000,
+  "vendor_trajectory": {
+    "count": 899,
+    "vendor_ns_first_last": [
+      1785322317931239605,
+      1785322407829728365
+    ],
+    "nearest_bag_rgb_abs_ms_min_p50_p90_p95_max": [
+      0.053439,
+      14.91155,
+      22.9341666,
+      24.493783599999993,
+      32.31558
+    ],
+    "vendor_first_minus_rgb_header_first_ns": 49595057664239605,
+    "matches_a_physical_exposure_timestamp": "UNKNOWN"
+  },
+  "rgb_lio_queries": {
+    "header": {
+      "offset_ns": 0,
+      "supported": 1791,
+      "excluded": 8,
+      "before_lio": 7,
+      "after_lio": 1,
+      "bracket_ms_min_p50_p90_p95_max": [
+        98.617792,
+        99.945068,
+        100.360632,
+        100.43931,
+        101.729869
+      ],
+      "nearest_imu_absolute_ms_min_p50_p90_p95_max": [
+        0.00202,
+        1.455573,
+        1.792247,
+        1.9964414999999998,
+        32.315929
+      ],
+      "nearest_lidar_last_absolute_ms_min_p50_p90_p95_max": [
+        11.884995,
+        18.610985,
+        37.902541,
+        37.999931,
+        38.115005
+      ]
+    },
+    "phaseII": {
+      "offset_ns": 10000000,
+      "supported": 1791,
+      "excluded": 8,
+      "before_lio": 7,
+      "after_lio": 1,
+      "bracket_ms_min_p50_p90_p95_max": [
+        98.617792,
+        99.945068,
+        100.360632,
+        100.43931,
+        101.729869
+      ],
+      "nearest_imu_absolute_ms_min_p50_p90_p95_max": [
+        0.002628,
+        1.479596,
+        1.8467790000000002,
+        2.0755859999999986,
+        22.315929
+      ],
+      "nearest_lidar_last_absolute_ms_min_p50_p90_p95_max": [
+        17.385755,
+        24.933195,
+        27.973437,
+        28.065705,
+        28.610985
+      ]
+    }
+  },
+  "intrinsics_check_pass": true,
+  "raw_lio_params": {
+    "imu_topic": "/livox/imu",
+    "lid_topic": "/livox/lidar",
+    "time_offset_lidar_to_imu": 0,
+    "time_sync_en": false
+  }
+}

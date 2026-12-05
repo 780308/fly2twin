@@ -1,0 +1,77 @@
+{
+  "analysis_run": "p1_s20_02",
+  "A_raw_clock_and_transform_inventory": "completed",
+  "A_physical_exposure_validated": false,
+  "B_selected_for_C": "imu_anchored",
+  "C_chain_pass": false,
+  "D_depth_threshold_m": 0.1,
+  "D": {
+    "high": {
+      "linear_slerp": {
+        "used_heldout_views": 94,
+        "fixed_pnp_depth_median_m": 0.20813925649047693,
+        "depth_gate_pass": false
+      },
+      "imu_anchored": {
+        "used_heldout_views": 94,
+        "fixed_pnp_depth_median_m": 0.21608294983595838,
+        "depth_gate_pass": false
+      },
+      "lio_spline": {
+        "used_heldout_views": 94,
+        "fixed_pnp_depth_median_m": 0.21804533169869955,
+        "depth_gate_pass": false
+      },
+      "mcu_event_fixed": {
+        "used_heldout_views": 94,
+        "fixed_pnp_depth_median_m": 0.21608294983595838,
+        "depth_gate_pass": false
+      },
+      "C_fit_high": {
+        "used_heldout_views": 94,
+        "fixed_pnp_depth_median_m": 0.21608294983595838,
+        "depth_gate_pass": false
+      },
+      "C_fit_low": {
+        "used_heldout_views": 94,
+        "fixed_pnp_depth_median_m": 0.21608294983595838,
+        "depth_gate_pass": false
+      }
+    },
+    "low": {
+      "linear_slerp": {
+        "used_heldout_views": 85,
+        "fixed_pnp_depth_median_m": 0.1619192267156735,
+        "depth_gate_pass": false
+      },
+      "imu_anchored": {
+        "used_heldout_views": 86,
+        "fixed_pnp_depth_median_m": 0.16234180101770157,
+        "depth_gate_pass": false
+      },
+      "lio_spline": {
+        "used_heldout_views": 87,
+        "fixed_pnp_depth_median_m": 0.1589763681048959,
+        "depth_gate_pass": false
+      },
+      "mcu_event_fixed": {
+        "used_heldout_views": 86,
+        "fixed_pnp_depth_median_m": 0.16234180101770157,
+        "depth_gate_pass": false
+      },
+      "C_fit_high": {
+        "used_heldout_views": 86,
+        "fixed_pnp_depth_median_m": 0.16234180101770157,
+        "depth_gate_pass": false
+      },
+      "C_fit_low": {
+        "used_heldout_views": 86,
+        "fixed_pnp_depth_median_m": 0.16234180101770157,
+        "depth_gate_pass": false
+      }
+    }
+  },
+  "E": "not_run_gate_failed",
+  "recapture_protocol": "../recapture_protocol.md",
+  "independent_review_status": "pending with separate reconstruction_reviewer"
+}

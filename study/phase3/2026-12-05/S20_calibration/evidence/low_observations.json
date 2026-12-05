@@ -1,0 +1,19 @@
+{
+  "phaseII_frozen_rgb_count": 600,
+  "phaseII_spatial_holdout_count": 120,
+  "phaseII_temporal_cut_sample": 420,
+  "two_view_attempted_pairs": 588,
+  "high_quality_image_only": 252,
+  "partition_counts": {
+    "spatial_holdout": 55,
+    "train": 94,
+    "time_holdout": 102,
+    "excluded_clock_support": 1
+  },
+  "train_endpoints": 128,
+  "train_endpoint_intersect_with_spatial_holdout": [],
+  "train_endpoint_intersect_with_temporal_holdout": [],
+  "phaseII_historical_clock_train_edges": 149,
+  "phaseII_historical_clock_train_edges_touching_spatial_holdout": 55,
+  "phaseII_historical_clock_train_unique_spatial_holdout_frames": 30
+}
