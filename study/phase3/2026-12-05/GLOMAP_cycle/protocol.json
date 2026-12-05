@@ -1,0 +1,36 @@
+{
+  "decision_protocol": "../decision_protocol.md",
+  "input_database_sha256": "737f8f84d4c1268710819af8e2c08f45e1e232736c947f779725ee067d5c0d41",
+  "native_core_sha256": "2a05aa39a0dc69a8fed7385bc0dd6b987950660601747799fcbc8a415e5c9329",
+  "native_source_commit": "be5e29168d4aff238409d60424812df66aac919f",
+  "images": 251,
+  "train": 220,
+  "development": 31,
+  "min_native_inliers": 15,
+  "diagnosis": {
+    "cycle_lengths": [3, 4],
+    "target_edges": [[69, 70], [109, 110], [226, 227]],
+    "neighbor_edges": [[68, 69], [70, 71], [108, 109], [110, 111], [225, 226], [227, 228]],
+    "independent_paths": "Greedy mutually edge-disjoint alternate paths excluding the direct edge, triangles first, then quadrangles, lexicographic image ID as the only tie-break. This is a deterministic lower bound on edge-disjoint path count.",
+    "competition_order": "For each focal edge, rank alternative edges by appearances in >=20 degree focal cycles, then their own independent path median, then native pair ID. Report all."
+  },
+  "cycle_weight": {
+    "min_independent_paths": 2,
+    "scale_deg": 5.0,
+    "floor": 0.05,
+    "weight": "max(floor, 1/sqrt(1+(median independent path residual / scale_deg)^2)); 1 if minimum support missing",
+    "data_use": "The specified frozen SfM graph includes 251 images by design. No D model, D geometry, development RGB renders, candidate pose, match count, or target-edge list selects weights. The native MST initialization still uses its true inlier counts for all arms."
+  },
+  "robust_prune": {
+    "min_median_independent_residual_deg": 30.0,
+    "min_independent_paths": 3,
+    "alternative_rotation_consensus_deg": 8.0,
+    "min_alternative_rotation_consensus_paths": 3,
+    "min_alternative_rotation_consensus_fraction": 0.75,
+    "max_removed_edges": 10,
+    "min_remaining_endpoint_neighbors": 3,
+    "min_endpoint_inlier_keypoint_retention": 0.75,
+    "ranking": "Descending number of coherent independent alternate paths, descending independent median residual, then ascending frozen pair ID. Process once and require the frozen coherent witnesses to remain present.",
+    "data_use": "Only frozen relative poses, inlier incidence and graph connectivity select the removals. Decisions are saved before invoking either full mapper."
+  }
+}
