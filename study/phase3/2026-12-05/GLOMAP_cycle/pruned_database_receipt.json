@@ -1,0 +1,94 @@
+{
+  "input": {
+    "frozen_sha256": "737f8f84d4c1268710819af8e2c08f45e1e232736c947f779725ee067d5c0d41",
+    "pruned_sha256": "d70ea8fb95bd4bd51fe90434d4c6fd08b686da2e210a68c836cf01642098e90b",
+    "pair_table_changes": {
+      "two_view_geometries": {
+        "before": [
+          1873,
+          437854
+        ],
+        "after": [
+          1866,
+          437704
+        ],
+        "rows_deleted": 7,
+        "deleted_pairs_and_counts": [
+          [
+            75161927685,
+            16
+          ],
+          [
+            128849018892,
+            16
+          ],
+          [
+            146028888082,
+            21
+          ],
+          [
+            219043332107,
+            18
+          ],
+          [
+            236223201288,
+            32
+          ],
+          [
+            253403070473,
+            29
+          ],
+          [
+            307090161674,
+            18
+          ]
+        ]
+      },
+      "matches": {
+        "before": [
+          1873,
+          457380
+        ],
+        "after": [
+          1866,
+          457157
+        ],
+        "rows_deleted": 7,
+        "deleted_pairs_and_counts": [
+          [
+            75161927685,
+            20
+          ],
+          [
+            128849018892,
+            23
+          ],
+          [
+            146028888082,
+            35
+          ],
+          [
+            219043332107,
+            29
+          ],
+          [
+            236223201288,
+            44
+          ],
+          [
+            253403070473,
+            38
+          ],
+          [
+            307090161674,
+            34
+          ]
+        ]
+      }
+    },
+    "nonpair_tables_unchanged": true,
+    "integrity_check": "ok"
+  },
+  "fixed_choice_hash": "0deabca6128f016dbf18fb88ce6b6b6f33f6e922b737c8da7192d493af383535",
+  "graph_connected_images": 251
+}

@@ -1,0 +1,92 @@
+{
+  "UNIFORM": {
+    "checks": {
+      "one_model_with_251_registered": true,
+      "all_250_adjacent_valid_and_no_jump": false,
+      "nine_focal_no_jump": false,
+      "each_target_has_90pct_D_verified_same_point": false,
+      "all_edge_same_point_p10_at_least_90pct_D": true,
+      "all_edge_same_point_p50_at_least_90pct_D": true,
+      "point_count_at_least_90pct_D": true,
+      "observation_count_at_least_90pct_D": true,
+      "train_reprojection_p50_at_most_110pct_D": true,
+      "train_reprojection_p90_at_most_110pct_D": true,
+      "development_center_p90_at_most_D_median_step": false,
+      "development_so3_p90_at_most_5deg": false,
+      "fixed_depth_support_at_least_129424_of_132110": false
+    },
+    "all_checks_pass": false
+  },
+  "INLIER_MATCH_COUNT": {
+    "checks": {
+      "one_model_with_251_registered": true,
+      "all_250_adjacent_valid_and_no_jump": false,
+      "nine_focal_no_jump": false,
+      "each_target_has_90pct_D_verified_same_point": false,
+      "all_edge_same_point_p10_at_least_90pct_D": true,
+      "all_edge_same_point_p50_at_least_90pct_D": true,
+      "point_count_at_least_90pct_D": true,
+      "observation_count_at_least_90pct_D": true,
+      "train_reprojection_p50_at_most_110pct_D": true,
+      "train_reprojection_p90_at_most_110pct_D": true,
+      "development_center_p90_at_most_D_median_step": false,
+      "development_so3_p90_at_most_5deg": false,
+      "fixed_depth_support_at_least_129424_of_132110": false
+    },
+    "all_checks_pass": false
+  },
+  "E03_incremental": {
+    "checks": {
+      "one_model_with_251_registered": true,
+      "all_250_adjacent_valid_and_no_jump": true,
+      "nine_focal_no_jump": true,
+      "each_target_has_90pct_D_verified_same_point": true,
+      "all_edge_same_point_p10_at_least_90pct_D": true,
+      "all_edge_same_point_p50_at_least_90pct_D": true,
+      "point_count_at_least_90pct_D": true,
+      "observation_count_at_least_90pct_D": true,
+      "train_reprojection_p50_at_most_110pct_D": true,
+      "train_reprojection_p90_at_most_110pct_D": true,
+      "development_center_p90_at_most_D_median_step": true,
+      "development_so3_p90_at_most_5deg": true,
+      "fixed_depth_support_at_least_129424_of_132110": true
+    },
+    "all_checks_pass": true
+  },
+  "CYCLE_CONTINUOUS_PUBLIC_REPLAY": {
+    "checks": {
+      "one_model_with_251_registered": true,
+      "all_250_adjacent_valid_and_no_jump": false,
+      "nine_focal_no_jump": false,
+      "each_target_has_90pct_D_verified_same_point": false,
+      "all_edge_same_point_p10_at_least_90pct_D": true,
+      "all_edge_same_point_p50_at_least_90pct_D": true,
+      "point_count_at_least_90pct_D": true,
+      "observation_count_at_least_90pct_D": true,
+      "train_reprojection_p50_at_most_110pct_D": true,
+      "train_reprojection_p90_at_most_110pct_D": true,
+      "development_center_p90_at_most_D_median_step": false,
+      "development_so3_p90_at_most_5deg": false,
+      "fixed_depth_support_at_least_129424_of_132110": false
+    },
+    "all_checks_pass": false
+  },
+  "CYCLE_PRUNE_NATIVE": {
+    "checks": {
+      "one_model_with_251_registered": true,
+      "all_250_adjacent_valid_and_no_jump": false,
+      "nine_focal_no_jump": false,
+      "each_target_has_90pct_D_verified_same_point": false,
+      "all_edge_same_point_p10_at_least_90pct_D": true,
+      "all_edge_same_point_p50_at_least_90pct_D": true,
+      "point_count_at_least_90pct_D": true,
+      "observation_count_at_least_90pct_D": true,
+      "train_reprojection_p50_at_most_110pct_D": true,
+      "train_reprojection_p90_at_most_110pct_D": true,
+      "development_center_p90_at_most_D_median_step": false,
+      "development_so3_p90_at_most_5deg": false,
+      "fixed_depth_support_at_least_129424_of_132110": false
+    },
+    "all_checks_pass": false
+  }
+}

@@ -1,0 +1,210 @@
+{
+  "databases": [
+    {
+      "path": "/home/dongxianghong/projects/fly2twin_work/sprint_20261201/E03_same_database_cpu/frozen.db",
+      "sha256": "737f8f84d4c1268710819af8e2c08f45e1e232736c947f779725ee067d5c0d41",
+      "semantic_sha256": "4959229d6a5b0b779136a18729de9cb63bac1d59801636b97662e65fdf5d49df",
+      "tables": {
+        "cameras": {
+          "rows": 1,
+          "sha256": "ce7343c56975bdd20615732bbbe24ed4e7342fe2db21a3169e1f5c9a4b10b3ae"
+        },
+        "descriptors": {
+          "rows": 251,
+          "sha256": "188c1bb6fa045c06126f4e1f17068b19cad59098f3abd5c4cfb8bb57e7a6b028"
+        },
+        "frame_data": {
+          "rows": 251,
+          "sha256": "0a7c4c0e785e0de55003b1096301b1423e3048a9d94c002181018695ea27732b"
+        },
+        "frames": {
+          "rows": 251,
+          "sha256": "2b156156e4f3047ab1b669fbd32718b7b91d8a5d4a5321f34ce2dfbb837d4570"
+        },
+        "images": {
+          "rows": 251,
+          "sha256": "0759865252c0293f5c8e1878c41c2205b7b0c83524b09a69528008b6b15ced49"
+        },
+        "keypoints": {
+          "rows": 251,
+          "sha256": "7e4668824bc72604e3b62fe3b5047aab0deca88e0a419613b138b5390803daf2"
+        },
+        "matches": {
+          "rows": 1873,
+          "sha256": "49e2014a1fb6d5c5f009e9bff108f21b7778bd84dde4e6e4e9b2b5c48d2d3116"
+        },
+        "pose_priors": {
+          "rows": 0,
+          "sha256": "e282eca4d5e9f47921151adf340dbd4abfe2471229faf724d326f4c124529c02"
+        },
+        "rig_sensors": {
+          "rows": 0,
+          "sha256": "fbd056e47d70d2e4a601b5d57f6f2a481e7a795f284e6727fa4f1c2dbbfacbf0"
+        },
+        "rigs": {
+          "rows": 1,
+          "sha256": "e2e773a5fc71acf3eba2a08629f592e7e18fa9013c58901ab41e731b1b50691c"
+        },
+        "two_view_geometries": {
+          "rows": 1873,
+          "sha256": "323b14dd0d9d922b8a9792bc325d637ab9abd45b4f6ffff0f198e02857f2b6df"
+        }
+      }
+    },
+    {
+      "path": "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p3_cycle_03/diagnosis/copy.db",
+      "sha256": "f99fde5eb3036db85357f718653941e362ad04e3a09fbe06cefb37395ced90fb",
+      "semantic_sha256": "4959229d6a5b0b779136a18729de9cb63bac1d59801636b97662e65fdf5d49df",
+      "tables": {
+        "cameras": {
+          "rows": 1,
+          "sha256": "ce7343c56975bdd20615732bbbe24ed4e7342fe2db21a3169e1f5c9a4b10b3ae"
+        },
+        "descriptors": {
+          "rows": 251,
+          "sha256": "188c1bb6fa045c06126f4e1f17068b19cad59098f3abd5c4cfb8bb57e7a6b028"
+        },
+        "frame_data": {
+          "rows": 251,
+          "sha256": "0a7c4c0e785e0de55003b1096301b1423e3048a9d94c002181018695ea27732b"
+        },
+        "frames": {
+          "rows": 251,
+          "sha256": "2b156156e4f3047ab1b669fbd32718b7b91d8a5d4a5321f34ce2dfbb837d4570"
+        },
+        "images": {
+          "rows": 251,
+          "sha256": "0759865252c0293f5c8e1878c41c2205b7b0c83524b09a69528008b6b15ced49"
+        },
+        "keypoints": {
+          "rows": 251,
+          "sha256": "7e4668824bc72604e3b62fe3b5047aab0deca88e0a419613b138b5390803daf2"
+        },
+        "matches": {
+          "rows": 1873,
+          "sha256": "49e2014a1fb6d5c5f009e9bff108f21b7778bd84dde4e6e4e9b2b5c48d2d3116"
+        },
+        "pose_priors": {
+          "rows": 0,
+          "sha256": "e282eca4d5e9f47921151adf340dbd4abfe2471229faf724d326f4c124529c02"
+        },
+        "rig_sensors": {
+          "rows": 0,
+          "sha256": "fbd056e47d70d2e4a601b5d57f6f2a481e7a795f284e6727fa4f1c2dbbfacbf0"
+        },
+        "rigs": {
+          "rows": 1,
+          "sha256": "e2e773a5fc71acf3eba2a08629f592e7e18fa9013c58901ab41e731b1b50691c"
+        },
+        "two_view_geometries": {
+          "rows": 1873,
+          "sha256": "323b14dd0d9d922b8a9792bc325d637ab9abd45b4f6ffff0f198e02857f2b6df"
+        }
+      }
+    },
+    {
+      "path": "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p3_cycle_03/weighted/input.db",
+      "sha256": "386225e0c147a2e355a049ac4ebb007059e6fa0f05ae56babb6e883669255bff",
+      "semantic_sha256": "4959229d6a5b0b779136a18729de9cb63bac1d59801636b97662e65fdf5d49df",
+      "tables": {
+        "cameras": {
+          "rows": 1,
+          "sha256": "ce7343c56975bdd20615732bbbe24ed4e7342fe2db21a3169e1f5c9a4b10b3ae"
+        },
+        "descriptors": {
+          "rows": 251,
+          "sha256": "188c1bb6fa045c06126f4e1f17068b19cad59098f3abd5c4cfb8bb57e7a6b028"
+        },
+        "frame_data": {
+          "rows": 251,
+          "sha256": "0a7c4c0e785e0de55003b1096301b1423e3048a9d94c002181018695ea27732b"
+        },
+        "frames": {
+          "rows": 251,
+          "sha256": "2b156156e4f3047ab1b669fbd32718b7b91d8a5d4a5321f34ce2dfbb837d4570"
+        },
+        "images": {
+          "rows": 251,
+          "sha256": "0759865252c0293f5c8e1878c41c2205b7b0c83524b09a69528008b6b15ced49"
+        },
+        "keypoints": {
+          "rows": 251,
+          "sha256": "7e4668824bc72604e3b62fe3b5047aab0deca88e0a419613b138b5390803daf2"
+        },
+        "matches": {
+          "rows": 1873,
+          "sha256": "49e2014a1fb6d5c5f009e9bff108f21b7778bd84dde4e6e4e9b2b5c48d2d3116"
+        },
+        "pose_priors": {
+          "rows": 0,
+          "sha256": "e282eca4d5e9f47921151adf340dbd4abfe2471229faf724d326f4c124529c02"
+        },
+        "rig_sensors": {
+          "rows": 0,
+          "sha256": "fbd056e47d70d2e4a601b5d57f6f2a481e7a795f284e6727fa4f1c2dbbfacbf0"
+        },
+        "rigs": {
+          "rows": 1,
+          "sha256": "e2e773a5fc71acf3eba2a08629f592e7e18fa9013c58901ab41e731b1b50691c"
+        },
+        "two_view_geometries": {
+          "rows": 1873,
+          "sha256": "323b14dd0d9d922b8a9792bc325d637ab9abd45b4f6ffff0f198e02857f2b6df"
+        }
+      }
+    },
+    {
+      "path": "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p3_pruned_retry_01/pruned/input.db",
+      "sha256": "5b0fea38acec55244c77645421b93d50b742506d51c2674423ae83ef366706d7",
+      "semantic_sha256": "43c64a7125532e55e3f4ff3566b4ba5cda5a501cbd7e78ad5fa60579c72fb67e",
+      "tables": {
+        "cameras": {
+          "rows": 1,
+          "sha256": "ce7343c56975bdd20615732bbbe24ed4e7342fe2db21a3169e1f5c9a4b10b3ae"
+        },
+        "descriptors": {
+          "rows": 251,
+          "sha256": "188c1bb6fa045c06126f4e1f17068b19cad59098f3abd5c4cfb8bb57e7a6b028"
+        },
+        "frame_data": {
+          "rows": 251,
+          "sha256": "0a7c4c0e785e0de55003b1096301b1423e3048a9d94c002181018695ea27732b"
+        },
+        "frames": {
+          "rows": 251,
+          "sha256": "2b156156e4f3047ab1b669fbd32718b7b91d8a5d4a5321f34ce2dfbb837d4570"
+        },
+        "images": {
+          "rows": 251,
+          "sha256": "0759865252c0293f5c8e1878c41c2205b7b0c83524b09a69528008b6b15ced49"
+        },
+        "keypoints": {
+          "rows": 251,
+          "sha256": "7e4668824bc72604e3b62fe3b5047aab0deca88e0a419613b138b5390803daf2"
+        },
+        "matches": {
+          "rows": 1866,
+          "sha256": "c15b516803d1d295ed5bf9ddb8d150b6bc0fd29134f0689a8d00d2c14ed0008e"
+        },
+        "pose_priors": {
+          "rows": 0,
+          "sha256": "e282eca4d5e9f47921151adf340dbd4abfe2471229faf724d326f4c124529c02"
+        },
+        "rig_sensors": {
+          "rows": 0,
+          "sha256": "fbd056e47d70d2e4a601b5d57f6f2a481e7a795f284e6727fa4f1c2dbbfacbf0"
+        },
+        "rigs": {
+          "rows": 1,
+          "sha256": "e2e773a5fc71acf3eba2a08629f592e7e18fa9013c58901ab41e731b1b50691c"
+        },
+        "two_view_geometries": {
+          "rows": 1866,
+          "sha256": "c223c9b0cc74dd8c408afab3c91e09d39b50c9d7de3570cad970f9bacb50b31b"
+        }
+      }
+    }
+  ],
+  "diagnostic_and_continuous_cache_sqlite_content_equals_frozen": true,
+  "pruned_only_pair_tables_changed": true
+}

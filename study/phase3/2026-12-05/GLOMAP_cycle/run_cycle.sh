@@ -26,12 +26,29 @@ run_stage() {
 }
 
 p3_exit=0
-run_stage diagnose || p3_exit=$?
-if [[ "$p3_exit" == 0 ]]; then
-    run_stage neutral || p3_exit=$?
-    run_stage weighted || p3_exit=$?
+p3_primary=${2:-}
+if [[ -n "$p3_primary" ]]; then
+    [[ "$p3_primary" =~ ^p3_[0-9A-Za-z_-]+$ && "$p3_primary" != "$p3_run_id" ]]
+    p3_source="$p3_root/$p3_primary"
+    test -f "$p3_source/diagnosis/interventions_locked.json"
+    test -f "$p3_source/weighted/export/images.bin"
+    ln -s "$p3_source/diagnosis" "$p3_out/diagnosis"
+    ln -s "$p3_source/weighted" "$p3_out/weighted"
+    {
+        git -C "$p3_repo" rev-parse HEAD
+        sha256sum "$p3_dir/experiment.py" "$p3_dir/run_cycle.sh" "$p3_source/artifacts.sha256" \
+            "$p3_source/diagnosis/interventions_locked.json" "$p3_source/weighted/models.json"
+    } > "$p3_out/reused_receipts.txt"
     run_stage pruned || p3_exit=$?
     run_stage evaluate || p3_exit=$?
+else
+    run_stage diagnose || p3_exit=$?
+    if [[ "$p3_exit" == 0 ]]; then
+        run_stage neutral || p3_exit=$?
+        run_stage weighted || p3_exit=$?
+        run_stage pruned || p3_exit=$?
+        run_stage evaluate || p3_exit=$?
+    fi
 fi
 printf '%s\n' "$p3_exit" > "$p3_out/exit_code.txt"
 (

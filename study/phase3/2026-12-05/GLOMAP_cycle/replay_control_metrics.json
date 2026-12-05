@@ -1,0 +1,154 @@
+{
+  "metrics": {
+    "source": "Phase III new model",
+    "model_path": "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p3_replay_control_01/export",
+    "model_file_sha256": {
+      "cameras.bin": "7e1f719e6265dcd2ca935a13e8612cacf0670d1113bc209d9b7f8775dc4e5575",
+      "frames.bin": "16e503de74c755d8be31e1d846b10ac4ef38c3355bae4ae6e349d5327971a7bf",
+      "images.bin": "15f17371eea301fd46f6b82faec8f5759e0adf34d84b1e4a82d014486cdd579e",
+      "points3D.bin": "5593860c927834ceaa5287f8e0dd222e2309111f17e649aa022d440f27417cc5",
+      "rigs.bin": "73e4d5f0da0a84a5711b46ae716a149f1532832f95bb09b4b01e73cf2c5afbe9"
+    },
+    "registered": 251,
+    "train_registered": 220,
+    "development_registered": 31,
+    "original_edges_total": 250,
+    "valid_edges": 250,
+    "missing_edges": 0,
+    "flagged_edges": 3,
+    "step_median_native_units": 0.375550217153104,
+    "optical_axis_turn_deg": {
+      "min": 0.3748758782460199,
+      "p50": 5.020313977691282,
+      "p90": 11.321889788687375,
+      "max": 169.05229748388078
+    },
+    "relative_so3_deg": {
+      "min": 0.42156193743123394,
+      "p50": 5.382960449779304,
+      "p90": 11.472790324228972,
+      "max": 177.79672789170507
+    },
+    "step_over_median": {
+      "min": 0.0006079063837736948,
+      "p50": 1.0,
+      "p90": 1.2673528503224472,
+      "max": 30.866274659835216
+    },
+    "sim3_train": {
+      "scale": 0.49278836188318165,
+      "rotation": [
+        [
+          -0.46515470488118854,
+          -0.20223140372960904,
+          0.8618199115084589
+        ],
+        [
+          0.34697562148265726,
+          0.8540014692366733,
+          0.38767177952273885
+        ],
+        [
+          -0.8143948788048824,
+          0.4793578515964407,
+          -0.3270734343984954
+        ]
+      ],
+      "shift": [
+        0.02672464805144599,
+        0.06819231904785228,
+        -0.10570210746086331
+      ],
+      "fit_centers": 220
+    },
+    "D_aligned_development_center_error": {
+      "min": 0.8499053141626239,
+      "p10": 1.7738613525920615,
+      "p50": 2.279602039618087,
+      "p90": 5.362112329879354,
+      "max": 6.6173727219017895
+    },
+    "D_aligned_development_rotation_error_deg": {
+      "min": 12.288109478224996,
+      "p10": 12.314245153492905,
+      "p50": 12.326974213134676,
+      "p90": 167.9616767342109,
+      "max": 167.96941383517967
+    },
+    "points": 38803,
+    "observations": 233781,
+    "track_length": {
+      "min": 2.0,
+      "p10": 3.0,
+      "p50": 4.0,
+      "p90": 10.0,
+      "max": 136.0
+    },
+    "train_reprojection_px": {
+      "min": 0.0003716230788248106,
+      "p10": 0.11329962118427962,
+      "p50": 0.35606599177123044,
+      "p90": 0.9931332771773271,
+      "max": 4.180838302727579
+    },
+    "train_observations_scored": 204726,
+    "train_observations_unscored": 0,
+    "verified_same_3D_per_adjacent": {
+      "min": 0.0,
+      "p10": 426.7,
+      "p50": 632.0,
+      "p90": 844.1,
+      "max": 1109.0
+    },
+    "adjacent_missing_verified_pair": 0,
+    "adjacent_verified_pair_with_zero_same_point": 2,
+    "flagged_pairs": [
+      [
+        69,
+        70
+      ],
+      [
+        109,
+        110
+      ],
+      [
+        226,
+        227
+      ]
+    ],
+    "fixed_D_depth_support": {
+      "candidate_pixels": 132110,
+      "supported_pixels": 71244,
+      "fraction": 0.5392778744985239,
+      "frames": 29,
+      "native_to_D": {
+        "scale": 0.3449171884147411,
+        "fit_centers": 220
+      }
+    }
+  },
+  "checks": {
+    "one_model_with_251_registered": true,
+    "all_250_adjacent_valid_and_no_jump": false,
+    "nine_focal_no_jump": false,
+    "each_target_has_90pct_D_verified_same_point": false,
+    "all_edge_same_point_p10_at_least_90pct_D": true,
+    "all_edge_same_point_p50_at_least_90pct_D": true,
+    "point_count_at_least_90pct_D": true,
+    "observation_count_at_least_90pct_D": true,
+    "train_reprojection_p50_at_most_110pct_D": true,
+    "train_reprojection_p90_at_most_110pct_D": true,
+    "development_center_p90_at_most_D_median_step": false,
+    "development_so3_p90_at_most_5deg": false,
+    "fixed_depth_support_at_least_129424_of_132110": false
+  },
+  "all_checks_pass": false,
+  "model_file_sha256": {
+    "cameras.bin": "7e1f719e6265dcd2ca935a13e8612cacf0670d1113bc209d9b7f8775dc4e5575",
+    "frames.bin": "16e503de74c755d8be31e1d846b10ac4ef38c3355bae4ae6e349d5327971a7bf",
+    "images.bin": "15f17371eea301fd46f6b82faec8f5759e0adf34d84b1e4a82d014486cdd579e",
+    "points3D.bin": "5593860c927834ceaa5287f8e0dd222e2309111f17e649aa022d440f27417cc5",
+    "rigs.bin": "73e4d5f0da0a84a5711b46ae716a149f1532832f95bb09b4b01e73cf2c5afbe9"
+  },
+  "sealed_database_sha256": "f99fde5eb3036db85357f718653941e362ad04e3a09fbe06cefb37395ced90fb"
+}

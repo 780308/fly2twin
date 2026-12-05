@@ -2,6 +2,7 @@
 """Run the frozen P3 cycle diagnosis, candidates, and E03/D checks."""
 
 import argparse
+from contextlib import closing
 import csv
 import importlib
 import json
@@ -115,9 +116,9 @@ def diagnose_frozen(args):
     write(out / "interventions_locked.json", {"weights": results["weights"], "pruned_pair_ids": sorted(results["removed"]),
                                              "selection_utc": utc(), "graph_connected_images": results["filtered_graph_connected_images"],
                                              "diagnosis_policy_sha256": sha(out / "protocol.json"),
-                                             "native_graph_edges": graph.num_edges(), "database_copy_sha256": sha(snapshot)})
+                                             "native_graph_edges": graph.num_edges, "database_copy_sha256": sha(snapshot)})
     write(out / "diagnosis_summary.json", {
-        "native_graph_edges": graph.num_edges(), "verified_poses": len(original),
+        "native_graph_edges": graph.num_edges, "verified_poses": len(original),
         "round_trip_graph_db": sha(FROZEN) == cfg["input_database_sha256"],
         "cycle_closure_deg": {str(length): distribution([r["closure_deg"] for r in results["cycles"] if r["length"] == length])
                               for length in (3, 4)},
@@ -129,13 +130,15 @@ def diagnose_frozen(args):
         "prune_considered": len(results["decisions"]), "pruned_edges": len(results["removed"]),
         "focal_edges": [r for r in results["edges"] if r["role"] != "background"]
     })
-    print(f"diagnosis: {graph.num_edges()} native edges, {len(results['cycles'])} unique loops, "
+    print(f"diagnosis: {graph.num_edges} native edges, {len(results['cycles'])} unique loops, "
           f"{len(results['removed'])} frozen removals", flush=True)
 
 
 def make_pruned_db(path, excluded):
     shutil.copyfile(FROZEN, path)
-    with sqlite3.connect(path) as db:
+    with closing(sqlite3.connect(path.as_uri() + "?mode=rw", uri=True)) as db, db:
+        if db.execute("PRAGMA journal_mode=DELETE").fetchone() != ("delete",):
+            raise ValueError("could not switch the private pruned database to rollback journaling")
         db.execute("ATTACH DATABASE ? AS frozen", (FROZEN.as_uri() + "?mode=ro&immutable=1",))
         changes = {}
         marks = ",".join("?" for _ in excluded)
@@ -195,13 +198,16 @@ def run_continuous(args):
     out.mkdir()
     options = mapping_options(IMAGES, False)
     (out / "mapping_options.txt").write_text(options.summary() + "\n")
-    cache = get_cache(staged / "copy.db", cfg)
+    writable_copy = out / "input.db"
+    shutil.copyfile(staged / "copy.db", writable_copy)
+    cache = get_cache(writable_copy, cfg)
     weights = {int(identifier): weight for identifier, weight in choices["weights"].items()}
     if not all(0 < weight <= 1 for weight in weights.values()) or all(weight == 1 for weight in weights.values()):
         raise ValueError("expected nontrivial frozen strictly positive continuous weights")
     (out / "interventions_locked.sha256").write_text(sha(staged / "interventions_locked.json") + "\n")
     export = run_weighted(cache, options, weights, IMAGES, out, write)
-    write(out / "models.json", {"export": model_sha(export), "db_after": sha(staged / "copy.db"),
+    write(out / "models.json", {"export": model_sha(export), "readonly_seed_after": sha(staged / "copy.db"),
+                               "mapper_copy_after": sha(writable_copy),
                                "original_db_after": sha(FROZEN)})
 
 
@@ -210,7 +216,9 @@ def verify_replay(args):
     cfg, frames, library = frozen_setup(args)
     staged = args.out / "diagnosis"
     choices = read(staged / "interventions_locked.json")
-    cache = get_cache(staged / "copy.db", cfg)
+    writable_copy = args.out / "neutral_input.db"
+    shutil.copyfile(staged / "copy.db", writable_copy)
+    cache = get_cache(writable_copy, cfg)
     options = mapping_options(IMAGES, False)
     weights = dict.fromkeys(map(int, choices["weights"]), 1.0)
     candidate, component, graph, pairs, stats = replay_rotations(cache, options.mapper, weights)

@@ -1,0 +1,77 @@
+{
+  "data": "D VGGT-1B training depth, fixed D neighborhood and sampling mask",
+  "depth_window_D_units": [
+    0.3,
+    4
+  ],
+  "grid_stride": 4,
+  "input_sha256": {
+    "/home/dongxianghong/projects/fly2twin_work/data/prepared/D/cameras.npz": "9f1f9f9d86ce7bb74acca5ca9741196f600a90e89b23d4297ef5bc7b7aefb340",
+    "/home/dongxianghong/projects/fly2twin_work/data/prepared/D/selection.json": "ebd373c341785696a4b50383c2eca4f7e50a07c989bd1f540bd0b7fe8a17801f",
+    "/home/dongxianghong/projects/fly2twin_work/data/prepared/D/manifest.json": "bcd97624bc1f226657b399c953bd9057ffc4f897c5895c78937a12feb80c2381",
+    "/home/dongxianghong/projects/fly2twin_work/truck/D/fuse/vggt-1b/cache/depth_m.npy": "2ec7ff7b6c6ed8cb9cc7324a825f1318447f5af40bd6f1a579bba57a4fd79ce4",
+    "/home/dongxianghong/projects/fly2twin_work/truck/D/fuse/vggt-1b/cache/good.npy": "231fc366b17bfd025a76c48dc9e7d3ac7eb2bbc1690c058ea2e8704298ed55d8",
+    "/home/dongxianghong/projects/fly2twin_work/truck/D/fuse/vggt-1b/cache/frames.npz": "9a9fe2188cdeb9bccf8e6832d6df366609153cc90cc0bc42e97de32af2f21c7d"
+  },
+  "routes": {
+    "historical_D_depth_camera": {
+      "candidate_pixels": 132110,
+      "supported_pixels": 130745,
+      "fraction": 0.9896677011581259,
+      "frames": 29,
+      "native_to_D": {
+        "scale": 1
+      }
+    },
+    "UNIFORM": {
+      "candidate_pixels": 132110,
+      "supported_pixels": 82307,
+      "fraction": 0.6230186965407615,
+      "frames": 29,
+      "native_to_D": {
+        "scale": 0.3847785046645705,
+        "fit_centers": 220
+      }
+    },
+    "INLIER_MATCH_COUNT": {
+      "candidate_pixels": 132110,
+      "supported_pixels": 80563,
+      "fraction": 0.6098175762622058,
+      "frames": 29,
+      "native_to_D": {
+        "scale": 0.3092295604638962,
+        "fit_centers": 220
+      }
+    },
+    "E03_incremental": {
+      "candidate_pixels": 132110,
+      "supported_pixels": 130745,
+      "fraction": 0.9896677011581259,
+      "frames": 29,
+      "native_to_D": {
+        "scale": 0.6999296555962615,
+        "fit_centers": 220
+      }
+    },
+    "CYCLE_CONTINUOUS_PUBLIC_REPLAY": {
+      "candidate_pixels": 132110,
+      "supported_pixels": 74256,
+      "fraction": 0.5620770569979563,
+      "frames": 29,
+      "native_to_D": {
+        "scale": 0.2364539557382538,
+        "fit_centers": 220
+      }
+    },
+    "CYCLE_PRUNE_NATIVE": {
+      "candidate_pixels": 132110,
+      "supported_pixels": 78202,
+      "fraction": 0.5919461055181289,
+      "frames": 29,
+      "native_to_D": {
+        "scale": 0.30847305038446116,
+        "fit_centers": 220
+      }
+    }
+  }
+}

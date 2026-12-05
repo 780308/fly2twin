@@ -1,0 +1,653 @@
+{
+  "UNIFORM": {
+    "source": "Phase II / E03 historical model",
+    "model_path": "/home/dongxianghong/projects/fly2twin_work/phase2_20261201/m2_trace_01/baseline_retry_02/models/export",
+    "model_file_sha256": {
+      "cameras.bin": "9f71d91d8949672ebf01d73b347f7a5425a77a38e60ec53d2e73e554c5ee5113",
+      "frames.bin": "21c41121c6b58c42f7d4b3738fd0454d3a59d6e313b578e7073c8102e51e1c9b",
+      "images.bin": "a746ae2d7357fb623af624c760c1cfc9d6734c786e81a89a0bb1f9582de93d97",
+      "points3D.bin": "4d7968a6ef8dbb0ec46e53a042c82cb18187e04582aa419e8055724e6bc91210",
+      "rigs.bin": "73e4d5f0da0a84a5711b46ae716a149f1532832f95bb09b4b01e73cf2c5afbe9"
+    },
+    "registered": 251,
+    "train_registered": 220,
+    "development_registered": 31,
+    "original_edges_total": 250,
+    "valid_edges": 250,
+    "missing_edges": 0,
+    "flagged_edges": 3,
+    "step_median_native_units": 0.38965492709461963,
+    "optical_axis_turn_deg": {
+      "min": 0.3748795827110586,
+      "p50": 5.020594081072918,
+      "p90": 11.319100104978698,
+      "max": 169.07718661210055
+    },
+    "relative_so3_deg": {
+      "min": 0.4214738668371229,
+      "p50": 5.382742313448068,
+      "p90": 11.470540390188912,
+      "max": 177.83830972565596
+    },
+    "step_over_median": {
+      "min": 0.07770025675893753,
+      "p50": 1.0,
+      "p90": 1.239119153468093,
+      "max": 30.021785881190063
+    },
+    "sim3_train": {
+      "scale": 0.5497388224489252,
+      "rotation": [
+        [
+          -0.16427499411842103,
+          -0.20295590371482375,
+          0.9653096018659987
+        ],
+        [
+          0.3942933120785493,
+          0.8835130832981861,
+          0.25285848945815587
+        ],
+        [
+          -0.904182785921918,
+          0.4221534469695015,
+          -0.06511495108074457
+        ]
+      ],
+      "shift": [
+        0.006837305194557525,
+        0.04958807151364136,
+        -0.07954310856478637
+      ],
+      "fit_centers": 220
+    },
+    "D_aligned_development_center_error": {
+      "min": 0.6529921556306109,
+      "p10": 1.3746653532391218,
+      "p50": 2.1338568084953353,
+      "p90": 4.857708609490608,
+      "max": 6.83583365522574
+    },
+    "D_aligned_development_rotation_error_deg": {
+      "min": 14.120025487670482,
+      "p10": 14.153351044076967,
+      "p50": 14.165988254437021,
+      "p90": 166.0528085463966,
+      "max": 166.06065898014978
+    },
+    "points": 39337,
+    "observations": 236938,
+    "track_length": {
+      "min": 2.0,
+      "p10": 3.0,
+      "p50": 4.0,
+      "p90": 10.0,
+      "max": 158.0
+    },
+    "train_reprojection_px": {
+      "min": 0.00036511516529470544,
+      "p10": 0.11424851591551992,
+      "p50": 0.35885019884228564,
+      "p90": 1.0032096803896848,
+      "max": 5.013879534473367
+    },
+    "train_observations_scored": 207464,
+    "train_observations_unscored": 0,
+    "verified_same_3D_per_adjacent": {
+      "min": 0.0,
+      "p10": 443.3,
+      "p50": 634.5,
+      "p90": 845.3,
+      "max": 1108.0
+    },
+    "adjacent_missing_verified_pair": 0,
+    "adjacent_verified_pair_with_zero_same_point": 2,
+    "flagged_pairs": [
+      [
+        69,
+        70
+      ],
+      [
+        109,
+        110
+      ],
+      [
+        226,
+        227
+      ]
+    ],
+    "fixed_D_depth_support": {
+      "candidate_pixels": 132110,
+      "supported_pixels": 82307,
+      "fraction": 0.6230186965407615,
+      "frames": 29,
+      "native_to_D": {
+        "scale": 0.3847785046645705,
+        "fit_centers": 220
+      }
+    }
+  },
+  "INLIER_MATCH_COUNT": {
+    "source": "Phase II / E03 historical model",
+    "model_path": "/home/dongxianghong/projects/fly2twin_work/phase2_20261201/m2_trace_01/match_count_01/models/export",
+    "model_file_sha256": {
+      "cameras.bin": "dbf20ce80fb583cb78b9f78717adacc27419d996f6ce61e78322d498f5e8e281",
+      "frames.bin": "a9dbfab31151a05d9df9c4adfedf9fc0f9eb8c94d0b0825ef0ce100a60d40b83",
+      "images.bin": "73eac634f73ce0e4311d57ca2102641a86bc1138a12088b3a49afc25b8605ea4",
+      "points3D.bin": "99c2944e6307caea0b8e32505dcb2184ba0dc34712b013478bfdffc98badc760",
+      "rigs.bin": "73e4d5f0da0a84a5711b46ae716a149f1532832f95bb09b4b01e73cf2c5afbe9"
+    },
+    "registered": 251,
+    "train_registered": 220,
+    "development_registered": 31,
+    "original_edges_total": 250,
+    "valid_edges": 250,
+    "missing_edges": 0,
+    "flagged_edges": 5,
+    "step_median_native_units": 0.42157711231545797,
+    "optical_axis_turn_deg": {
+      "min": 0.37480262858248065,
+      "p50": 5.020723610193711,
+      "p90": 11.472097751547903,
+      "max": 168.5174781355745
+    },
+    "relative_so3_deg": {
+      "min": 0.4215075146164089,
+      "p50": 5.382270779533158,
+      "p90": 11.606942467521604,
+      "max": 179.7802705484381
+    },
+    "step_over_median": {
+      "min": 0.07741420391170963,
+      "p50": 1.0,
+      "p90": 1.2517847251465177,
+      "max": 32.47711887952417
+    },
+    "sim3_train": {
+      "scale": 0.44180091240807207,
+      "rotation": [
+        [
+          0.8713285802294781,
+          0.42632136684423777,
+          0.24297447900415986
+        ],
+        [
+          0.4211050870537838,
+          -0.9038427207777564,
+          0.07575514341935607
+        ],
+        [
+          0.251906750470699,
+          0.03631016757222616,
+          -0.967070090943862
+        ]
+      ],
+      "shift": [
+        0.18223342644565435,
+        0.058510959511534705,
+        0.0750876422778042
+      ],
+      "fit_centers": 220
+    },
+    "D_aligned_development_center_error": {
+      "min": 1.52810007553985,
+      "p10": 2.0046065264214206,
+      "p50": 2.8908404285195965,
+      "p90": 4.468702646690599,
+      "max": 6.5135997973275295
+    },
+    "D_aligned_development_rotation_error_deg": {
+      "min": 158.11640550587703,
+      "p10": 158.12565001017217,
+      "p50": 158.13811718703596,
+      "p90": 172.97691044783681,
+      "max": 172.98835535709128
+    },
+    "points": 37933,
+    "observations": 234848,
+    "track_length": {
+      "min": 2.0,
+      "p10": 3.0,
+      "p50": 4.0,
+      "p90": 11.0,
+      "max": 177.0
+    },
+    "train_reprojection_px": {
+      "min": 0.0005848722831668511,
+      "p10": 0.11505629991322586,
+      "p50": 0.360403408177659,
+      "p90": 1.0027589888680404,
+      "max": 4.232568084642247
+    },
+    "train_observations_scored": 206051,
+    "train_observations_unscored": 0,
+    "verified_same_3D_per_adjacent": {
+      "min": 0.0,
+      "p10": 428.40000000000003,
+      "p50": 631.0,
+      "p90": 854.2,
+      "max": 1111.0
+    },
+    "adjacent_missing_verified_pair": 0,
+    "adjacent_verified_pair_with_zero_same_point": 4,
+    "flagged_pairs": [
+      [
+        68,
+        69
+      ],
+      [
+        112,
+        113
+      ],
+      [
+        163,
+        164
+      ],
+      [
+        181,
+        182
+      ],
+      [
+        224,
+        225
+      ]
+    ],
+    "fixed_D_depth_support": {
+      "candidate_pixels": 132110,
+      "supported_pixels": 80563,
+      "fraction": 0.6098175762622058,
+      "frames": 29,
+      "native_to_D": {
+        "scale": 0.3092295604638962,
+        "fit_centers": 220
+      }
+    }
+  },
+  "E03_incremental": {
+    "source": "Phase II / E03 historical model",
+    "model_path": "/home/dongxianghong/projects/fly2twin_work/sprint_20261201/E03_same_database_cpu/incremental/models/0",
+    "model_file_sha256": {
+      "cameras.bin": "c80df7f676d22084fc3ac2067f6adf9533331ad32ac54e8c579887429034ade4",
+      "frames.bin": "d02c58f7f55c2f439aaaaca322378fe441f4091675353ad29c277849fa11ef92",
+      "images.bin": "6c6dfe3f5a7e2fc2443ba468a40b628722f27996e6ea8aea3258d7e2c07369c5",
+      "points3D.bin": "fd2561ed78688a2436bcbfa98ebbf9e6c65910f572b949faa445ebd19c4e0a0a",
+      "rigs.bin": "73e4d5f0da0a84a5711b46ae716a149f1532832f95bb09b4b01e73cf2c5afbe9"
+    },
+    "registered": 251,
+    "train_registered": 220,
+    "development_registered": 31,
+    "original_edges_total": 250,
+    "valid_edges": 250,
+    "missing_edges": 0,
+    "flagged_edges": 0,
+    "step_median_native_units": 0.34714693040446787,
+    "optical_axis_turn_deg": {
+      "min": 0.37475948040919266,
+      "p50": 4.974823040095847,
+      "p90": 10.813269668690019,
+      "max": 16.41268632070431
+    },
+    "relative_so3_deg": {
+      "min": 0.42167093584463694,
+      "p50": 5.373501148371911,
+      "p90": 11.19497738000858,
+      "max": 16.515047253721313
+    },
+    "step_over_median": {
+      "min": 0.07838051116812866,
+      "p50": 1.0,
+      "p90": 1.2361458361746887,
+      "max": 1.4570725533766018
+    },
+    "sim3_train": {
+      "scale": 1.0,
+      "rotation": [
+        [
+          1.0000000000000002,
+          6.938893903907228e-17,
+          1.457167719820518e-16
+        ],
+        [
+          2.7755575615628914e-17,
+          1.0,
+          -4.996003610813204e-16
+        ],
+        [
+          -2.0122792321330962e-16,
+          0.0,
+          1.0
+        ]
+      ],
+      "shift": [
+        -2.7755575615628914e-17,
+        -6.938893903907228e-18,
+        2.5153490401663703e-17
+      ],
+      "fit_centers": 220
+    },
+    "D_aligned_development_center_error": {
+      "min": 6.335327934766281e-16,
+      "p10": 8.532300504426548e-16,
+      "p50": 1.4043333874306805e-15,
+      "p90": 1.9173458420030423e-15,
+      "max": 2.5510982866352577e-15
+    },
+    "D_aligned_development_rotation_error_deg": {
+      "min": 0.0,
+      "p10": 0.0,
+      "p50": 0.0,
+      "p90": 2.699869328381916e-06,
+      "max": 2.9575586669421963e-06
+    },
+    "points": 36473,
+    "observations": 228853,
+    "track_length": {
+      "min": 2.0,
+      "p10": 3.0,
+      "p50": 4.0,
+      "p90": 11.0,
+      "max": 100.0
+    },
+    "train_reprojection_px": {
+      "min": 0.00034437610523563474,
+      "p10": 0.11630040919806996,
+      "p50": 0.37086194493993907,
+      "p90": 1.0738113554879631,
+      "max": 3.9811839003618594
+    },
+    "train_observations_scored": 200461,
+    "train_observations_unscored": 0,
+    "verified_same_3D_per_adjacent": {
+      "min": 38.0,
+      "p10": 440.8,
+      "p50": 611.5,
+      "p90": 806.5999999999999,
+      "max": 1048.0
+    },
+    "adjacent_missing_verified_pair": 0,
+    "adjacent_verified_pair_with_zero_same_point": 0,
+    "flagged_pairs": [],
+    "fixed_D_depth_support": {
+      "candidate_pixels": 132110,
+      "supported_pixels": 130745,
+      "fraction": 0.9896677011581259,
+      "frames": 29,
+      "native_to_D": {
+        "scale": 0.6999296555962615,
+        "fit_centers": 220
+      }
+    }
+  },
+  "CYCLE_CONTINUOUS_PUBLIC_REPLAY": {
+    "source": "Phase III new model",
+    "model_path": "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p3_pruned_retry_01/weighted/export",
+    "model_file_sha256": {
+      "cameras.bin": "e32a8998064887aa1a39a45b9aa0268e34941a136daa4e6d391939de630a94c5",
+      "frames.bin": "d038d370a9e6a6edf7730d803f83a9033b1d360867109334f04920bdac02949d",
+      "images.bin": "1d3399f1dad04139c76b50c6d9ea8b0c045594f67420851fff1c9b12744062dd",
+      "points3D.bin": "3c67637ec302aae6698677c9d19de7c074c516f7b08e8a3f06183f55f2e42571",
+      "rigs.bin": "73e4d5f0da0a84a5711b46ae716a149f1532832f95bb09b4b01e73cf2c5afbe9"
+    },
+    "registered": 251,
+    "train_registered": 220,
+    "development_registered": 31,
+    "original_edges_total": 250,
+    "valid_edges": 250,
+    "missing_edges": 0,
+    "flagged_edges": 5,
+    "step_median_native_units": 0.45032230189518496,
+    "optical_axis_turn_deg": {
+      "min": 0.37494158663075705,
+      "p50": 4.970449060776033,
+      "p90": 11.593363312556322,
+      "max": 169.05512393258394
+    },
+    "relative_so3_deg": {
+      "min": 0.4215972916954865,
+      "p50": 5.374348216733074,
+      "p90": 11.712123516528507,
+      "max": 172.77631770701268
+    },
+    "step_over_median": {
+      "min": 0.077803189347627,
+      "p50": 0.9999999999999999,
+      "p90": 1.2514506227162325,
+      "max": 30.524892457281297
+    },
+    "sim3_train": {
+      "scale": 0.3378253140836295,
+      "rotation": [
+        [
+          0.7643963316427773,
+          0.6210335204150363,
+          0.17325015062611648
+        ],
+        [
+          0.6345672916503813,
+          -0.7722183234597215,
+          -0.03167354227990021
+        ],
+        [
+          0.11411660938954318,
+          0.13415001838972326,
+          -0.9843684127538179
+        ]
+      ],
+      "shift": [
+        0.15093127165768616,
+        0.06554582742162811,
+        0.04707905889593976
+      ],
+      "fit_centers": 220
+    },
+    "D_aligned_development_center_error": {
+      "min": 1.9395232889958052,
+      "p10": 2.19547608186959,
+      "p50": 3.0139833142211527,
+      "p90": 4.3249893043085255,
+      "max": 6.457304313369581
+    },
+    "D_aligned_development_rotation_error_deg": {
+      "min": 143.5018576459336,
+      "p10": 143.51549683642656,
+      "p50": 143.52953834792615,
+      "p90": 166.82206701156613,
+      "max": 166.83481049598382
+    },
+    "points": 38198,
+    "observations": 233938,
+    "track_length": {
+      "min": 2.0,
+      "p10": 3.0,
+      "p50": 4.0,
+      "p90": 10.0,
+      "max": 177.0
+    },
+    "train_reprojection_px": {
+      "min": 0.0004515423389072419,
+      "p10": 0.11389136549352682,
+      "p50": 0.35784432680980904,
+      "p90": 0.9965276117881244,
+      "max": 5.001565791026231
+    },
+    "train_observations_scored": 204990,
+    "train_observations_unscored": 0,
+    "verified_same_3D_per_adjacent": {
+      "min": 0.0,
+      "p10": 420.20000000000005,
+      "p50": 633.0,
+      "p90": 845.0,
+      "max": 1108.0
+    },
+    "adjacent_missing_verified_pair": 0,
+    "adjacent_verified_pair_with_zero_same_point": 4,
+    "flagged_pairs": [
+      [
+        64,
+        65
+      ],
+      [
+        109,
+        110
+      ],
+      [
+        161,
+        162
+      ],
+      [
+        187,
+        188
+      ],
+      [
+        225,
+        226
+      ]
+    ],
+    "fixed_D_depth_support": {
+      "candidate_pixels": 132110,
+      "supported_pixels": 74256,
+      "fraction": 0.5620770569979563,
+      "frames": 29,
+      "native_to_D": {
+        "scale": 0.2364539557382538,
+        "fit_centers": 220
+      }
+    }
+  },
+  "CYCLE_PRUNE_NATIVE": {
+    "source": "Phase III new model",
+    "model_path": "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p3_pruned_retry_01/pruned/export",
+    "model_file_sha256": {
+      "cameras.bin": "23da33bea288c9039c7487d68f49ac99943092217aab7ab589ebe68aef869976",
+      "frames.bin": "ee88cdae9ad3b1c515af5c84ba7111a43e6f82687f1871b0b1d41d5aad13f008",
+      "images.bin": "8177bdc4995ba4848b07d65d6d7f7c51948e074e72ad545785da99cc55b06b0d",
+      "points3D.bin": "49cd0a6f2590bbef85e8b57ad376f22c4c7ad48027c39e78311d391cd9bad254",
+      "rigs.bin": "73e4d5f0da0a84a5711b46ae716a149f1532832f95bb09b4b01e73cf2c5afbe9"
+    },
+    "registered": 251,
+    "train_registered": 220,
+    "development_registered": 31,
+    "original_edges_total": 250,
+    "valid_edges": 250,
+    "missing_edges": 0,
+    "flagged_edges": 5,
+    "step_median_native_units": 0.4281200096677108,
+    "optical_axis_turn_deg": {
+      "min": 0.3754404118070984,
+      "p50": 5.068314095762002,
+      "p90": 11.471502539637179,
+      "max": 168.53367276401798
+    },
+    "relative_so3_deg": {
+      "min": 0.42312802694488255,
+      "p50": 5.393181808246295,
+      "p90": 11.606383609358431,
+      "max": 179.61232590391393
+    },
+    "step_over_median": {
+      "min": 0.07745708286433811,
+      "p50": 1.0,
+      "p90": 1.2447484121646202,
+      "max": 32.487651115276165
+    },
+    "sim3_train": {
+      "scale": 0.4407200751076576,
+      "rotation": [
+        [
+          0.7833883517171936,
+          0.6199770917712285,
+          -0.04394423821968259
+        ],
+        [
+          0.5849982670006553,
+          -0.7593780474101463,
+          -0.2848192562271444
+        ],
+        [
+          -0.20995170397033813,
+          0.19741678446992167,
+          -0.9575734411571302
+        ]
+      ],
+      "shift": [
+        0.19567796739990834,
+        0.10499867128438001,
+        0.07868448535111196
+      ],
+      "fit_centers": 220
+    },
+    "D_aligned_development_center_error": {
+      "min": 1.6516454988578357,
+      "p10": 1.9875639554890847,
+      "p50": 2.9164396829591546,
+      "p90": 4.462456810510411,
+      "max": 6.509775493803174
+    },
+    "D_aligned_development_rotation_error_deg": {
+      "min": 142.80584757029385,
+      "p10": 142.82085922797955,
+      "p50": 142.84187500997513,
+      "p90": 170.7220878068484,
+      "max": 170.7349633429789
+    },
+    "points": 37218,
+    "observations": 231979,
+    "track_length": {
+      "min": 2.0,
+      "p10": 3.0,
+      "p50": 4.0,
+      "p90": 11.0,
+      "max": 172.0
+    },
+    "train_reprojection_px": {
+      "min": 0.0007025039639516284,
+      "p10": 0.11464357059599821,
+      "p50": 0.3586761399498283,
+      "p90": 0.9908551115035255,
+      "max": 5.431775520916512
+    },
+    "train_observations_scored": 203475,
+    "train_observations_unscored": 0,
+    "verified_same_3D_per_adjacent": {
+      "min": 0.0,
+      "p10": 414.8,
+      "p50": 630.5,
+      "p90": 846.6999999999999,
+      "max": 1109.0
+    },
+    "adjacent_missing_verified_pair": 0,
+    "adjacent_verified_pair_with_zero_same_point": 5,
+    "flagged_pairs": [
+      [
+        70,
+        71
+      ],
+      [
+        112,
+        113
+      ],
+      [
+        165,
+        166
+      ],
+      [
+        181,
+        182
+      ],
+      [
+        226,
+        227
+      ]
+    ],
+    "fixed_D_depth_support": {
+      "candidate_pixels": 132110,
+      "supported_pixels": 78202,
+      "fraction": 0.5919461055181289,
+      "frames": 29,
+      "native_to_D": {
+        "scale": 0.30847305038446116,
+        "fit_centers": 220
+      }
+    }
+  }
+}
