@@ -19,6 +19,7 @@ from recon.io.common import digest, dump, load_json
 HERE = Path(__file__).resolve().parent
 REPO = HERE.parents[3]
 M7 = Path("study/phase2/2026-12-01/M7_raw_video")
+PLOT_PYTHON = REPO.parent / "s20_work/method_baselines/environments/pgsr_r0/bin/python"
 
 
 def utc():
@@ -72,6 +73,7 @@ def main():
                     REPO / "recon/video/extract_frames.py", REPO / "recon/video/sfm.py", REPO / "scripts/truck/frontend_video.py"]},
                "ffmpeg": subprocess.check_output(["ffmpeg", "-version"], text=True).splitlines()[0],
                "pycolmap": pycolmap.__version__, "opencv": cv2.__version__, "numpy": np.__version__,
+               "plot_executable": str(PLOT_PYTHON),
                "cpu_affinity": list(sorted(os.sched_getaffinity(0))), "nvidia_used": False,
                "phase2_artifacts_read_only": True}
     dump(root / "run_identity.json", initial)
@@ -93,6 +95,8 @@ def main():
         dump(root / "sfm_config_a_b.json", verify_sfm_compatibility(a, b))
         stages.append(log_run(root, "compare-cameras", [sys.executable, "-B", "-u", HERE / "compare_cameras.py",
              "--baseline", a, "--candidate", b, "--output", root / "comparison"], cpu_env))
+        stages.append(log_run(root, "plot-cameras", [PLOT_PYTHON, "-B", "-u", HERE / "compare_cameras.py",
+             "--plot-only", "--output", root / "comparison"], cpu_env))
         exit_code = 0
     finally:
         provenance = [root / name for name in ("run_identity.json", "frozen_input_receipt.json", "ffprobe_packets.json",

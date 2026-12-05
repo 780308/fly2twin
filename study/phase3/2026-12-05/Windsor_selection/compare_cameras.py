@@ -6,7 +6,6 @@ import math
 from pathlib import Path
 
 import numpy as np
-import pycolmap as pc
 
 from recon.io.common import dump, load_json
 from select_windsor import LOW_PARALLAX_DEG, read_csv, rot_deg, write_csv
@@ -29,6 +28,8 @@ def normalized(rays):
 
 
 def get_camera_metrics(arm, root):
+    import pycolmap as pc
+
     plan = load_json(arm / "selected_source_frames.json")["rows"]
     if len(plan) != 176 or [row["pts_bin"] for row in plan] != list(range(176)):
         raise ValueError(f"{arm} does not have one intended view in each of 176 bins")
@@ -176,7 +177,7 @@ def create_plot(a, b, arrows_path):
     styles = [("A · sharpness", a, "#5b677c"), ("B · parallax and track selection", b, "#007d65")]
     for label, rows, color in styles:
         for ax, field in zip(axes, ("effective_median_shared_ray_angle_deg", "shared_sparse_tracks", "camera_step_over_own_median")):
-            ax.plot([row["from_bin"] for row in rows], [float("nan") if row[field] is None else row[field] for row in rows],
+            ax.plot([int(row["from_bin"]) for row in rows], [float(row[field]) if row[field] else float("nan") for row in rows],
                     color=color, alpha=.85, linewidth=.85, label=label)
     axes[0].axhline(LOW_PARALLAX_DEG, linestyle="--", color="#8e3c21", linewidth=1, label="Threshold 0.5°")
     axes[0].legend(loc="upper right", frameon=False)
@@ -203,7 +204,6 @@ def compare(a, b, root):
     dump(root / "camera_gate.json", {"decision": status, "checks": checks,
          "A": a_metrics, "B": b_metrics,
          "development_split_verification": "same 22 ordered (source frame, source PTS, original JPEG SHA-256) tuples"})
-    create_plot(a_edges, b_edges, root / "adjacent_ab.png")
     print(status)
     for name, passed in checks.items():
         print(f"{name}: {'PASS' if passed else 'FAIL'}")
@@ -211,10 +211,17 @@ def compare(a, b, root):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--baseline", type=Path, required=True)
+    parser.add_argument("--baseline", type=Path)
     parser.add_argument("--candidate", type=Path)
     parser.add_argument("--output", type=Path, required=True)
+    parser.add_argument("--plot-only", action="store_true", help="Plot the saved per-edge tables using the plotting environment")
     args = parser.parse_args()
+    if args.plot_only:
+        edges = [read_csv(args.output / label / "adjacent_edges.csv") for label in ("A", "B")]
+        create_plot(*edges, args.output / "adjacent_ab.png")
+        return
+    if not args.baseline:
+        parser.error("--baseline is required when reading a camera model")
     if args.candidate:
         args.output.mkdir(parents=True)
         compare(args.baseline, args.candidate, args.output)

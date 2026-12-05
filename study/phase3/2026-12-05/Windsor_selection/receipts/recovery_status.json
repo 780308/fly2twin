@@ -1,0 +1,72 @@
+{
+  "start_utc": "2026-12-05T05:31:15.590541+00:00",
+  "end_utc": "2026-12-05T05:31:24.370949+00:00",
+  "exit_code": 0,
+  "first_frontend_exit": 1,
+  "unchanged_gate_and_tables": [
+    "camera_gate.json",
+    "A/adjacent_edges.csv",
+    "A/camera_metrics.json",
+    "A/registration.csv",
+    "A/sparse_tracks.csv",
+    "B/adjacent_edges.csv",
+    "B/camera_metrics.json",
+    "B/registration.csv",
+    "B/sparse_tracks.csv"
+  ],
+  "plot_sha256": "1e8d46ccc92e78a6975185de80fa0c7c497169d90d85beebd058a8fb1bc4bb94",
+  "source_sha256": {
+    "compare_cameras.py": "2ea324274b978f65b58a1e1bac01bec3aaa4025737b19e5180545ef0d218ee0e",
+    "run_frontend.py": "b824fdfe4346ec6ab7810b41b9db9c96665c92f77fdf01879050a6198cc10e25"
+  },
+  "resources": [
+    {
+      "id": "compare-cameras-recheck",
+      "command": [
+        "/usr/bin/time",
+        "-v",
+        "-o",
+        "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p2_windsor_01/logs/compare-cameras-recheck.time",
+        "/home/dongxianghong/projects/fly2twin_work/environment/native/bin/python",
+        "-B",
+        "-u",
+        "/home/dongxianghong/projects/fly2twin_phase3_20261205/study/phase3/2026-12-05/Windsor_selection/compare_cameras.py",
+        "--baseline",
+        "/home/dongxianghong/projects/fly2twin_work/phase2_20261201/m7_video_01",
+        "--candidate",
+        "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p2_windsor_01/B",
+        "--output",
+        "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p2_windsor_01/comparison_recheck"
+      ],
+      "start_utc": "2026-12-05T05:31:15.590560+00:00",
+      "end_utc": "2026-12-05T05:31:23.378450+00:00",
+      "wall_s": 7.787902882322669,
+      "exit_code": 0,
+      "stdout_sha256": "f8c42ca99c7f733d952de118b6acca98043239e6715586ac7b150f08988499f5",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "plot-cameras-recheck",
+      "command": [
+        "/usr/bin/time",
+        "-v",
+        "-o",
+        "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p2_windsor_01/logs/plot-cameras-recheck.time",
+        "/home/dongxianghong/projects/s20_work/method_baselines/environments/pgsr_r0/bin/python",
+        "-B",
+        "-u",
+        "/home/dongxianghong/projects/fly2twin_phase3_20261205/study/phase3/2026-12-05/Windsor_selection/compare_cameras.py",
+        "--plot-only",
+        "--output",
+        "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p2_windsor_01/comparison_recheck"
+      ],
+      "start_utc": "2026-12-05T05:31:23.378811+00:00",
+      "end_utc": "2026-12-05T05:31:24.359136+00:00",
+      "wall_s": 0.9803355252370238,
+      "exit_code": 0,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "recovery_artifacts_sha256": "32b989e42e0d78394d5557e43ef07f26827ff6c32d133fa5acc5da11c63165e9"
+}

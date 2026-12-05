@@ -1,0 +1,34 @@
+{
+  "task_id": "p2_windsor_01",
+  "start_utc": "2026-12-05T05:27:08.670039+00:00",
+  "baseline": "/home/dongxianghong/projects/fly2twin_work/phase2_20261201/m7_video_01",
+  "executable": "/home/dongxianghong/projects/fly2twin_work/environment/native/bin/python",
+  "git_commit": "51a2c0d5e154e75c09d259ba387dce3eeedb5a5d",
+  "source_sha256": {
+    "study/phase3/2026-12-05/Windsor_selection/compare_cameras.py": "c215677b79d670c06e4b2e7ae7a31132e598b18d7fbb9c8a98832648260ebf87",
+    "study/phase3/2026-12-05/Windsor_selection/run_frontend.py": "7d2231167579d437e55d1f67031d6c1e9d12001c6cd9b2f5670c9e2c85b0340c",
+    "study/phase3/2026-12-05/Windsor_selection/select_windsor.py": "7f49abb463606740e21eea83fe5f11f8592b256cbcde7604ffa9e97dcd3c1e53",
+    "study/phase3/2026-12-05/Windsor_selection/method.md": "343663f694d37f69e12f2ff25f1d23098ad4651526248605d5be5e5c71e77cd0",
+    "study/phase3/2026-12-05/decision_protocol.md": "50d5b79f5933944fca8a90825cc8157e73aa31b94110b7e343d9a3da1a7e8000",
+    "study/phase2/2026-12-01/M7_raw_video/extract.py": "ed632dd507a7f6fab595a0b8efaa5eac7303b26375470441217ef434b6946082",
+    "recon/video/extract_frames.py": "144eb26fc4392959d6a69d33f3722a8b166d6cdf6651da40980a77c085b7337e",
+    "recon/video/sfm.py": "7498d680a3222aac82ab7821e7f36b16c0b73eeac6d5b22264ad5b9305430715",
+    "scripts/truck/frontend_video.py": "e483e0002f13575e19393988e2369070bd96a57f91ea7731ed4aa448e1b59fa5"
+  },
+  "ffmpeg": "ffmpeg version 9.0.1 Copyright (c) 2000-2026 the FFmpeg developers",
+  "pycolmap": "4.2.0",
+  "opencv": "4.11.0",
+  "numpy": "1.26.4",
+  "cpu_affinity": [
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27
+  ],
+  "nvidia_used": false,
+  "phase2_artifacts_read_only": true
+}

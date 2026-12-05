@@ -1,0 +1,14 @@
+{
+  "run_id": "p0_network_01",
+  "start": "2026-12-05T13:15:24+08:00",
+  "last_network_attempt_finished": "2026-12-05T13:15:35+08:00",
+  "fallback_decided": "2026-12-05T13:32:39+08:00",
+  "elapsed_to_decision_seconds": 1035,
+  "deadline": "2026-12-05T13:35:24+08:00",
+  "windows_response_received": false,
+  "remote_tasks_received": 0,
+  "remote_tasks_requested": 2,
+  "compute_nodes_used": 1,
+  "selected_controller": "ubun / RTX PRO 6000",
+  "reason": "No authorized working Windows-side route or remote login receipt by decision time; TCP timed out before authentication."
+}

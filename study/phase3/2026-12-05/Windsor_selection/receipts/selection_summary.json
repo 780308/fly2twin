@@ -1,0 +1,40 @@
+{
+  "candidate_frames": 462,
+  "candidate_pairs": 2745,
+  "fixed_development_frames": 22,
+  "changed_train_frames": 108,
+  "training_frames": 154,
+  "fallbacks": 0,
+  "selected_by_sharpness_rank": {
+    "1": 46,
+    "2": 52,
+    "3": 56
+  },
+  "median_sharpness_ratio_B": 0.9984519100785916,
+  "median_frame_offset_among_changed": 2.0,
+  "min_sharpness_ratio_B": 0.9745255682336166,
+  "A_training_proxy": {
+    "risky_transitions": 31,
+    "low_parallax_or_failure": 22,
+    "valid_fit_edges": 153,
+    "edge_count": 153,
+    "pair_flags": {
+      "low_parallax": 22,
+      "rotation_only_plausible": 25
+    }
+  },
+  "B_training_proxy": {
+    "risky_transitions": 18,
+    "low_parallax_or_failure": 12,
+    "valid_fit_edges": 153,
+    "edge_count": 153,
+    "pair_flags": {
+      "low_parallax": 12,
+      "rotation_only_plausible": 16
+    }
+  },
+  "all_pair_flags": {
+    "low_parallax": 285,
+    "rotation_only_plausible": 329
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "compare-cameras",
+  "command": [
+    "/usr/bin/time",
+    "-v",
+    "-o",
+    "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p2_windsor_01/logs/compare-cameras.time",
+    "/home/dongxianghong/projects/fly2twin_work/environment/native/bin/python",
+    "-B",
+    "-u",
+    "/home/dongxianghong/projects/fly2twin_phase3_20261205/study/phase3/2026-12-05/Windsor_selection/compare_cameras.py",
+    "--baseline",
+    "/home/dongxianghong/projects/fly2twin_work/phase2_20261201/m7_video_01",
+    "--candidate",
+    "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p2_windsor_01/B",
+    "--output",
+    "/home/dongxianghong/projects/fly2twin_work/phase3_20261205/p2_windsor_01/comparison"
+  ],
+  "start_utc": "2026-12-05T05:30:19.515468+00:00",
+  "end_utc": "2026-12-05T05:30:27.252939+00:00",
+  "wall_s": 7.737482639960945,
+  "exit_code": 1,
+  "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stderr_sha256": "1f2d03be9d532a93bdedd76f4b83b96e61ecf6c2cb305043becb5da577bbb78c"
+}
