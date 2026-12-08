@@ -1,0 +1,26 @@
+{
+  "baseline": "../fly2twin_work/phase6_20261208/p1_exec_l2_02",
+  "isolated_replay": "../fly2twin_work/phase6_20261208/p1_exec_l2_reopen_02",
+  "model_files_sha256": {
+    "dynamic_scene.usdc": "924361507dbb54a76e511fffd9c4482390d54f624a3b99019639889566e939ed",
+    "model.json": "272d506117870acef1474aaa17054cf54b89bbd27d5ecc90a7e052cb3892105d",
+    "burger_dynamics.usda": "929e0180f277ca0950b03cad22796fbb888065157166cf93825e5430b1f732bc",
+    "replay.json": "338df9ebefc9d1684bf6a829343f1f024af13c15b82a52a8bfd68cb8540f68b9",
+    "costmap.npz": "f50e53a21787ce5499da434ab537d19dd151b4d1deb901d8fa98a34151e14457"
+  },
+  "cases_match_n": 1,
+  "cases": {
+    "unexpected_obstacle": {
+      "samples_n": 2517,
+      "collision_samples_n": 0,
+      "trajectory_sha256": "e1232aa44b5deb71707da5979812c785355b5e7c492e9d0679248428ec73bc2a",
+      "contact_sha256": "24c9042f94b52a51c65f60fe6f0b25874355b68be2b24934174919a7262d550e"
+    }
+  },
+  "status": "PASS",
+  "live_sensor_code_sha256": "3dc0240fe3b76f70804e80c1ae96c5a698cb710fc449a185e920e3206cac1a61",
+  "live_outputs_sha256": {
+    "scan_rays.csv": "f6017470c345102bd08d3539af6745d2cf6ddc9d6c16afaa63cd179dee315ba0",
+    "live_events.json": "023c8a61e063b384ef8772b823bf69ae6688fb18b401f963541b3cdd1c4357a3"
+  }
+}

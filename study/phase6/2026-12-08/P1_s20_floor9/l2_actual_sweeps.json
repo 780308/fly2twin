@@ -1,0 +1,10 @@
+{
+  "unexpected_obstacle": {
+    "state_rows": 2517,
+    "swept_intervals": 2516,
+    "envelope_radius_m": 0.134,
+    "conservative_including_fixtures_m": 0.163679092546729,
+    "physics_contact_segments_n": 0,
+    "meets_margin": true
+  }
+}

@@ -35,8 +35,20 @@ def verify(first, repeat):
         cases[case["id"]] = {"samples_n": case["samples_n"], "collision_samples_n": case["collision_samples_n"], **files}
     if not cases:
         raise ValueError("Replay did not cover any cases")
-    return {"baseline": str(first), "isolated_replay": str(repeat), "model_files_sha256": reopened["model_files_sha256"],
-            "cases_match_n": len(cases), "cases": cases, "status": "PASS"}
+    report = {"baseline": str(first), "isolated_replay": str(repeat), "model_files_sha256": reopened["model_files_sha256"],
+              "cases_match_n": len(cases), "cases": cases, "status": "PASS"}
+    sensor_code = original.get("live_sensor_code_sha256")
+    if sensor_code:
+        if sensor_code != reopened.get("live_sensor_code_sha256"):
+            raise ValueError("Live sensor code SHA-256 differs")
+        report["live_sensor_code_sha256"] = sensor_code
+        report["live_outputs_sha256"] = {}
+        for name in ("scan_rays.csv", "live_events.json"):
+            digest = hashlib.sha256((first / name).read_bytes()).hexdigest()
+            if digest != hashlib.sha256((repeat / name).read_bytes()).hexdigest():
+                raise ValueError(f"Sensor replay changed {name}")
+            report["live_outputs_sha256"][name] = digest
+    return report
 
 
 if __name__ == "__main__":

@@ -1,0 +1,524 @@
+{
+  "engine": "Isaac Sim 5.0.0 CPU PhysX TGS",
+  "mode": "scene",
+  "name": "s20",
+  "dt_s": 0.008333333333333333,
+  "gravity_m_s2": [
+    0.0,
+    0.0,
+    -9.809000015258789
+  ],
+  "model_config": "ROBOTIS TurtleBot3 Burger URDF-derived differential drive",
+  "model_files_sha256": {
+    "dynamic_scene.usdc": "924361507dbb54a76e511fffd9c4482390d54f624a3b99019639889566e939ed",
+    "model.json": "272d506117870acef1474aaa17054cf54b89bbd27d5ecc90a7e052cb3892105d",
+    "burger_dynamics.usda": "929e0180f277ca0950b03cad22796fbb888065157166cf93825e5430b1f732bc",
+    "replay.json": "05c5e2ff69c275ce132141c3d148bdc358b0ffc3a33bb2020577420735a99d21",
+    "costmap.npz": "f50e53a21787ce5499da434ab537d19dd151b4d1deb901d8fa98a34151e14457"
+  },
+  "controlled_stage": "/execution/dynamic_scene.usdc",
+  "links": [
+    {
+      "path": "/World/DynamicRobot/Base",
+      "mass_kg": 0.9397350549697876,
+      "com_m": [
+        -0.00388194527477026,
+        0.0,
+        0.020865455269813538
+      ],
+      "principal_inertia_kg_m2": [
+        0.0030007455497980118,
+        0.006183710414916277,
+        0.0062858243472874165
+      ],
+      "kinematic": false
+    },
+    {
+      "path": "/World/DynamicRobot/LeftWheel",
+      "mass_kg": 0.02849894016981125,
+      "com_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "principal_inertia_kg_m2": [
+        1.1175576219102368e-05,
+        1.1192412785021588e-05,
+        2.071256130875554e-05
+      ],
+      "kinematic": false
+    },
+    {
+      "path": "/World/DynamicRobot/RightWheel",
+      "mass_kg": 0.02849894016981125,
+      "com_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "principal_inertia_kg_m2": [
+        1.1175576219102368e-05,
+        1.1192412785021588e-05,
+        2.071256130875554e-05
+      ],
+      "kinematic": false
+    },
+    {
+      "path": "/World/DynamicRobot/Support0",
+      "mass_kg": 0.004999999888241291,
+      "com_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "principal_inertia_kg_m2": [
+        7.199999885187935e-08,
+        7.199999885187935e-08,
+        7.199999885187935e-08
+      ],
+      "kinematic": false
+    }
+  ],
+  "joints": [
+    {
+      "path": "/World/DynamicRobot/Joints/LeftWheel",
+      "type": "PhysicsRevoluteJoint",
+      "drive": "force",
+      "maximum_drive_force": 0.07000000029802322,
+      "damping_Nm_per_deg_s": 0.0020943949930369854
+    },
+    {
+      "path": "/World/DynamicRobot/Joints/RightWheel",
+      "type": "PhysicsRevoluteJoint",
+      "drive": "force",
+      "maximum_drive_force": 0.07000000029802322,
+      "damping_Nm_per_deg_s": 0.0020943949930369854
+    },
+    {
+      "path": "/World/DynamicRobot/Joints/Support0",
+      "type": "PhysicsSphericalJoint"
+    }
+  ],
+  "static_geometry": {
+    "/World/Collision/Floor": {
+      "vertices_n": 21196,
+      "indices_n": 128544,
+      "vertices_sha256_float32_le": "f335815dd8cb8ce158b44c4527639bf84af2772ce5c612aa4baa8dbe18729304",
+      "indices_sha256_int32_le": "03386fd2c5d10ed654e64e7b607bf1fbeff6314a48f2f7f23f6b83a5208c1b9e"
+    },
+    "/World/Collision/MeasuredObstacles": {
+      "vertices_n": 117356,
+      "indices_n": 720108,
+      "vertices_sha256_float32_le": "43cbc3576125b383bcfe3d7141149fa48560e737cb3391f14e6f9c8153d3dde1",
+      "indices_sha256_int32_le": "c9e5d9d7efe4176bc4083faf866a5914b572ae6ab0313fd01e23e13afd05ac96"
+    }
+  },
+  "model_envelope_radius_m": 0.12370933675353693,
+  "model_height_m": 0.19124999999999998,
+  "total_mass_kg": 1.0017329351976514,
+  "pass_count": 5,
+  "runs_n": 5,
+  "executions": [
+    {
+      "duration_s": 29.583333333333332,
+      "samples_n": 3551,
+      "physx_steps_n": 3550,
+      "path_length_m": 3.44571654208941,
+      "tracking_rmse_m": 0.009383070880774454,
+      "tracking_samples_n": 3352,
+      "clearance_samples_n": 3551,
+      "min_map_swept_clearance_m": 0.14524585384343963,
+      "max_speed_m_s": 0.20116264553339636,
+      "max_yaw_rate_rad_s": 1.2129924297332764,
+      "max_abs_roll_rad": 0.009914129609995027,
+      "max_abs_pitch_rad": 0.0084673585967074,
+      "peak_ground_normal_force_N": 29.456700663038188,
+      "ground_force_mean_after_settle_N": 9.81135765539385,
+      "peak_collision_force_N": 0.0,
+      "collision_samples_n": 0,
+      "collision_events_n": 0,
+      "ground_contact_samples_n": 3549,
+      "supported_after_settling_samples_n": 3472,
+      "after_settling_samples_n": 3472,
+      "peak_abs_projected_joint_Nm": 0.0389007031917572,
+      "peak_abs_drive_law_Nm": 0.07,
+      "abs_drive_energy_proxy_J": 3.3032390742313815,
+      "slip_abs_ratio_p95": 0.7122479595820046,
+      "slip_wheel_samples_n": 6572,
+      "final_odom_error_m": 0.34355747227723815,
+      "odom_rmse_m": 0.1966606688025432,
+      "odom_final_yaw_error_rad": 0.4688048911412605,
+      "id": "closed_loop",
+      "kind": "route",
+      "waypoints": [
+        {
+          "xy_m": [
+            6.01,
+            -7.51
+          ],
+          "error_m": 0.01469971027510427,
+          "t_s": 6.875
+        },
+        {
+          "xy_m": [
+            6.01,
+            -6.89
+          ],
+          "error_m": 0.014687914236581927,
+          "t_s": 12.608333333333333
+        },
+        {
+          "xy_m": [
+            4.890000000000001,
+            -6.89
+          ],
+          "error_m": 0.01488650011756232,
+          "t_s": 20.916666666666668
+        },
+        {
+          "xy_m": [
+            4.890000000000001,
+            -7.51
+          ],
+          "error_m": 0.014805657949982431,
+          "t_s": 26.616666666666667
+        }
+      ],
+      "planned_waypoints_n": 4,
+      "end_error_m": 0.012780785640186134,
+      "end_heading_error_rad": 0.0066637479678962296,
+      "start_xyz_m": [
+        4.889999866485596,
+        -7.510000228881836,
+        -0.04757215827703476
+      ],
+      "end_xyz_m": [
+        4.892951965332031,
+        -7.497564792633057,
+        -0.049877241253852844
+      ],
+      "end_yaw_rad": 0.0066637479678962296,
+      "first_contact_tick": null,
+      "contact_pairs": [],
+      "guard_stops_n": 0,
+      "guard_label": "virtual_unknown_guard",
+      "termination": null,
+      "after_brake_max_consecutive_still_s": 1.0,
+      "trajectory_file": "trajectory_closed_loop.csv",
+      "trajectory_sha256": "089b62b9eadf3e5c4f47fe09614a78fc49ad16a8662f2eaf6737ea0f8b56faf4",
+      "contact_file": "contacts_closed_loop.csv",
+      "contact_sha256": "12211f03fa6f7e513b50c1243dec48a29cda1c2a7c9d460b3f4b2eea17f7db5d",
+      "status": "PASS",
+      "intentional_contact": false
+    },
+    {
+      "duration_s": 7.875,
+      "samples_n": 946,
+      "physx_steps_n": 945,
+      "path_length_m": 1.1072120734294506,
+      "tracking_rmse_m": 3.22100013420424e-05,
+      "tracking_samples_n": 747,
+      "clearance_samples_n": 946,
+      "min_map_swept_clearance_m": 0.15514837806678827,
+      "max_speed_m_s": 0.20116264553339636,
+      "max_yaw_rate_rad_s": 0.06151238828897476,
+      "max_abs_roll_rad": 0.0031896387006756467,
+      "max_abs_pitch_rad": 0.00795857499464337,
+      "peak_ground_normal_force_N": 29.456700663038188,
+      "ground_force_mean_after_settle_N": 9.798374299984852,
+      "peak_collision_force_N": 0.0,
+      "collision_samples_n": 0,
+      "collision_events_n": 0,
+      "ground_contact_samples_n": 944,
+      "supported_after_settling_samples_n": 867,
+      "after_settling_samples_n": 867,
+      "peak_abs_projected_joint_Nm": 0.031088631600141525,
+      "peak_abs_drive_law_Nm": 0.07,
+      "abs_drive_energy_proxy_J": 0.45333900065480665,
+      "slip_abs_ratio_p95": 0.033071812806440656,
+      "slip_wheel_samples_n": 1484,
+      "final_odom_error_m": 0.004307762618584526,
+      "odom_rmse_m": 0.002829608352253129,
+      "odom_final_yaw_error_rad": 0.011917068995869884,
+      "id": "straight",
+      "kind": "route",
+      "waypoints": [
+        {
+          "xy_m": [
+            6.01,
+            -7.51
+          ],
+          "error_m": 0.01469971027510427,
+          "t_s": 6.875
+        }
+      ],
+      "planned_waypoints_n": 1,
+      "end_error_m": 0.013039364452406357,
+      "end_heading_error_rad": null,
+      "start_xyz_m": [
+        4.889999866485596,
+        -7.510000228881836,
+        -0.04757215827703476
+      ],
+      "end_xyz_m": [
+        5.996960639953613,
+        -7.510010719299316,
+        -0.05863044410943985
+      ],
+      "end_yaw_rad": -5.960477641067599e-05,
+      "first_contact_tick": null,
+      "contact_pairs": [],
+      "guard_stops_n": 0,
+      "guard_label": "virtual_unknown_guard",
+      "termination": null,
+      "after_brake_max_consecutive_still_s": 1.0,
+      "trajectory_file": "trajectory_straight.csv",
+      "trajectory_sha256": "97438145a29e4962d24733e3b53103d740b92ef3e5361b8eb816c7e8f1e6a503",
+      "contact_file": "contacts_straight.csv",
+      "contact_sha256": "2b59dbdfc9cafdd8c9902723ee072d8beae798c79b98fe0df8eb29f756fdcd26",
+      "status": "PASS",
+      "intentional_contact": false
+    },
+    {
+      "duration_s": 13.608333333333333,
+      "samples_n": 1634,
+      "physx_steps_n": 1633,
+      "path_length_m": 1.7170300567422632,
+      "tracking_rmse_m": 0.007063439016662873,
+      "tracking_samples_n": 1435,
+      "clearance_samples_n": 1634,
+      "min_map_swept_clearance_m": 0.15514837806678827,
+      "max_speed_m_s": 0.20116264553339636,
+      "max_yaw_rate_rad_s": 1.182431697845459,
+      "max_abs_roll_rad": 0.009914129609995027,
+      "max_abs_pitch_rad": 0.00795857499464337,
+      "peak_ground_normal_force_N": 29.456700663038188,
+      "ground_force_mean_after_settle_N": 9.808967009487759,
+      "peak_collision_force_N": 0.0,
+      "collision_samples_n": 0,
+      "collision_events_n": 0,
+      "ground_contact_samples_n": 1632,
+      "supported_after_settling_samples_n": 1555,
+      "after_settling_samples_n": 1555,
+      "peak_abs_projected_joint_Nm": 0.0389007031917572,
+      "peak_abs_drive_law_Nm": 0.07,
+      "abs_drive_energy_proxy_J": 1.1932791313555258,
+      "slip_abs_ratio_p95": 0.525510785835587,
+      "slip_wheel_samples_n": 2828,
+      "final_odom_error_m": 0.061331278080977845,
+      "odom_rmse_m": 0.02713641600946757,
+      "odom_final_yaw_error_rad": 0.10059973876276973,
+      "id": "turn",
+      "kind": "route",
+      "waypoints": [
+        {
+          "xy_m": [
+            6.01,
+            -7.51
+          ],
+          "error_m": 0.01469971027510427,
+          "t_s": 6.875
+        },
+        {
+          "xy_m": [
+            6.01,
+            -6.89
+          ],
+          "error_m": 0.014687914236581927,
+          "t_s": 12.608333333333333
+        }
+      ],
+      "planned_waypoints_n": 2,
+      "end_error_m": 0.014789569421470522,
+      "end_heading_error_rad": null,
+      "start_xyz_m": [
+        4.889999866485596,
+        -7.510000228881836,
+        -0.04757215827703476
+      ],
+      "end_xyz_m": [
+        6.00961971282959,
+        -6.904784679412842,
+        -0.05701575428247452
+      ],
+      "end_yaw_rad": 1.5469698533811322,
+      "first_contact_tick": null,
+      "contact_pairs": [],
+      "guard_stops_n": 0,
+      "guard_label": "virtual_unknown_guard",
+      "termination": null,
+      "after_brake_max_consecutive_still_s": 1.0,
+      "trajectory_file": "trajectory_turn.csv",
+      "trajectory_sha256": "8c63f10da03930bbbd960282d8e150b3d53869f066ad5dcaee1bf2e739c719b3",
+      "contact_file": "contacts_turn.csv",
+      "contact_sha256": "f4ff758b4aa92b8208ab92283f756b5c48da21dd7eacde37972c1e810daef35d",
+      "status": "PASS",
+      "intentional_contact": false
+    },
+    {
+      "duration_s": 19.625,
+      "samples_n": 2356,
+      "physx_steps_n": 2355,
+      "path_length_m": 3.1582990854214334,
+      "tracking_rmse_m": 0.0032145098749083883,
+      "tracking_samples_n": 2157,
+      "clearance_samples_n": 2356,
+      "min_map_swept_clearance_m": 0.1340524918529269,
+      "max_speed_m_s": 0.20074478731288373,
+      "max_yaw_rate_rad_s": 0.4997374415397644,
+      "max_abs_roll_rad": 0.008014771041249239,
+      "max_abs_pitch_rad": 0.004814725477104649,
+      "peak_ground_normal_force_N": 29.34181136720195,
+      "ground_force_mean_after_settle_N": 9.794785134335624,
+      "peak_collision_force_N": 0.0,
+      "collision_samples_n": 0,
+      "collision_events_n": 0,
+      "ground_contact_samples_n": 2354,
+      "supported_after_settling_samples_n": 2277,
+      "after_settling_samples_n": 2277,
+      "peak_abs_projected_joint_Nm": 0.02500322088599205,
+      "peak_abs_drive_law_Nm": 0.07,
+      "abs_drive_energy_proxy_J": 1.0379293280238728,
+      "slip_abs_ratio_p95": 0.051674744089658144,
+      "slip_wheel_samples_n": 4232,
+      "final_odom_error_m": 0.14163124516826167,
+      "odom_rmse_m": 0.07123765800137767,
+      "odom_final_yaw_error_rad": 0.07182898451782893,
+      "id": "narrow",
+      "kind": "route",
+      "waypoints": [
+        {
+          "xy_m": [
+            4.6899999999999995,
+            -7.93
+          ],
+          "error_m": 0.014744192433724112,
+          "t_s": 6.4
+        },
+        {
+          "xy_m": [
+            6.450000000000001,
+            -6.6899999999999995
+          ],
+          "error_m": 0.014833628394901117,
+          "t_s": 18.625
+        }
+      ],
+      "planned_waypoints_n": 2,
+      "end_error_m": 0.014029849291177909,
+      "end_heading_error_rad": null,
+      "start_xyz_m": [
+        3.9700000286102295,
+        -8.649999618530273,
+        -0.04353689029812813
+      ],
+      "end_xyz_m": [
+        6.438535213470459,
+        -6.698086738586426,
+        -0.05981720983982086
+      ],
+      "end_yaw_rad": 0.6143524707289887,
+      "first_contact_tick": null,
+      "contact_pairs": [],
+      "guard_stops_n": 0,
+      "guard_label": "virtual_unknown_guard",
+      "termination": null,
+      "after_brake_max_consecutive_still_s": 1.0,
+      "trajectory_file": "trajectory_narrow.csv",
+      "trajectory_sha256": "d22703520b5fa1598101c188c49206e6ba44eab533049d04696e958c74fe4535",
+      "contact_file": "contacts_narrow.csv",
+      "contact_sha256": "486130f49ec6cd875464ba559655031baf4dd637d3934ddeb9c7acd4f4961a15",
+      "status": "PASS",
+      "intentional_contact": false
+    },
+    {
+      "duration_s": 17.25,
+      "samples_n": 2071,
+      "physx_steps_n": 2070,
+      "path_length_m": 2.2784608990487785,
+      "tracking_rmse_m": 0.005805490641383147,
+      "tracking_samples_n": 1872,
+      "clearance_samples_n": 2071,
+      "min_map_swept_clearance_m": 0.12999633012842005,
+      "max_speed_m_s": 0.2001600458688845,
+      "max_yaw_rate_rad_s": 1.163223147392273,
+      "max_abs_roll_rad": 0.008637115833765082,
+      "max_abs_pitch_rad": 0.004850321021506149,
+      "peak_ground_normal_force_N": 29.17805533015349,
+      "ground_force_mean_after_settle_N": 9.802468511062541,
+      "peak_collision_force_N": 0.0,
+      "collision_samples_n": 0,
+      "collision_events_n": 0,
+      "ground_contact_samples_n": 2069,
+      "supported_after_settling_samples_n": 1992,
+      "after_settling_samples_n": 1992,
+      "peak_abs_projected_joint_Nm": 0.02691812813282013,
+      "peak_abs_drive_law_Nm": 0.07,
+      "abs_drive_energy_proxy_J": 1.3008649715629628,
+      "slip_abs_ratio_p95": 0.5458647696903669,
+      "slip_wheel_samples_n": 3648,
+      "final_odom_error_m": 0.03542369711312467,
+      "odom_rmse_m": 0.01823795480291903,
+      "odom_final_yaw_error_rad": 0.06910386317501027,
+      "id": "detour",
+      "kind": "route",
+      "waypoints": [
+        {
+          "xy_m": [
+            4.91,
+            -7.77
+          ],
+          "error_m": 0.01486894598300286,
+          "t_s": 7.3999999999999995
+        },
+        {
+          "xy_m": [
+            4.15,
+            -8.39
+          ],
+          "error_m": 0.014734994504353675,
+          "t_s": 13.833333333333334
+        },
+        {
+          "xy_m": [
+            4.15,
+            -8.49
+          ],
+          "error_m": 0.014654089092856036,
+          "t_s": 16.25
+        }
+      ],
+      "planned_waypoints_n": 3,
+      "end_error_m": 0.013481474925732564,
+      "end_heading_error_rad": null,
+      "start_xyz_m": [
+        5.650000095367432,
+        -6.809999942779541,
+        -0.05159050598740578
+      ],
+      "end_xyz_m": [
+        4.151585578918457,
+        -8.476612091064453,
+        -0.046796515583992004
+      ],
+      "end_yaw_rad": -1.6818552253352492,
+      "first_contact_tick": null,
+      "contact_pairs": [],
+      "guard_stops_n": 0,
+      "guard_label": "virtual_unknown_guard",
+      "termination": null,
+      "after_brake_max_consecutive_still_s": 1.0,
+      "trajectory_file": "trajectory_detour.csv",
+      "trajectory_sha256": "24180b46681f9808de5d7da33a260407c15eabe909bc39b5a8f34680696e4b9a",
+      "contact_file": "contacts_detour.csv",
+      "contact_sha256": "76f1cc9a282cd21a54c10a8b71da3bffbff6f12168a55c60c97c6a74359f4aa2",
+      "status": "PASS",
+      "intentional_contact": false
+    }
+  ],
+  "drive_torque_readback": "PhysX projected joint force in angular DOF separately from clipped drive-law torque proxy.",
+  "force_method": "Absolute impulse projected onto the contact normal divided by the physics time step, summed by link and category.",
+  "collision_event_method": "Contiguous positive non-support contact samples count as one event.",
+  "trajectory_rate_hz": 120.0,
+  "qualified_map_distance_method": "Exact point-to-square field with sweep sampling bound less full robot planning envelope."
+}

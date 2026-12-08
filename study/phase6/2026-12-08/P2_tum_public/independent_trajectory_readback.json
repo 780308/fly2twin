@@ -1,0 +1,192 @@
+{
+  "closed_loop": {
+    "status_source": "PASS",
+    "n": 1771,
+    "track_rmse_m": 0.01059217926507294,
+    "tracking_samples_n": 1572,
+    "path_length_m": 0.4945973911680923,
+    "end_error_m": 0.017418782357609942,
+    "end_heading_rad": 0.011506156394660658,
+    "waypoint_tolerance_m": 0.040000000000000036,
+    "waypoint_errors_m": [
+      0.014629368602016931,
+      0.01448001232517283,
+      0.014684322319983211,
+      0.015136659118484377
+    ],
+    "waypoint_errors_within_frozen_tolerance": true,
+    "contact_rows_n": 19071,
+    "contact_frames_n": 1769,
+    "support_after_settle_n": 1692,
+    "after_settle_n": 1692,
+    "support_links": [
+      "/World/DynamicRobot/LeftWheel",
+      "/World/DynamicRobot/RightWheel",
+      "/World/DynamicRobot/Support0"
+    ],
+    "nonfloor_contacts_n": 0,
+    "collision_events_n": 0,
+    "peak_ground_force_N": 29.316639189277858,
+    "median_last_second_ground_force_N": 9.7453045546603,
+    "model_z_delta_m": -0.002321094274520874,
+    "clearance": {
+      "min_exact_grid_m": 0.145810393294041,
+      "min_reported_grid_m": 0.14580132848766275,
+      "min_including_fixtures_m": 0.145810393294041,
+      "samples_n": 1771,
+      "pass_margin": true
+    },
+    "brake": null,
+    "trajectory_sha256": "ca2aa76f12d4178695769d70550ab6a14b4effa1f2178850205dc830b9a04783",
+    "contacts_sha256": "a35aba52fbbbb80677c8a8c7d5be558b2ef43f1d6f74812f2d8f3ad77eca8fa3"
+  },
+  "straight": {
+    "status_source": "PASS",
+    "n": 361,
+    "track_rmse_m": 2.9486352493150024e-05,
+    "tracking_samples_n": 162,
+    "path_length_m": 0.12582722143801398,
+    "end_error_m": 0.014212852481130182,
+    "end_heading_rad": null,
+    "waypoint_tolerance_m": 0.046666666666666856,
+    "waypoint_errors_m": [
+      0.014629368602016931
+    ],
+    "waypoint_errors_within_frozen_tolerance": true,
+    "contact_rows_n": 4674,
+    "contact_frames_n": 359,
+    "support_after_settle_n": 282,
+    "after_settle_n": 282,
+    "support_links": [
+      "/World/DynamicRobot/LeftWheel",
+      "/World/DynamicRobot/RightWheel",
+      "/World/DynamicRobot/Support0"
+    ],
+    "nonfloor_contacts_n": 0,
+    "collision_events_n": 0,
+    "peak_ground_force_N": 29.316639189277858,
+    "median_last_second_ground_force_N": 9.77281506590488,
+    "model_z_delta_m": -0.002321021631360054,
+    "clearance": {
+      "min_exact_grid_m": 0.15597321128845215,
+      "min_reported_grid_m": 0.15568871440380938,
+      "min_including_fixtures_m": 0.15597321128845215,
+      "samples_n": 361,
+      "pass_margin": true
+    },
+    "brake": null,
+    "trajectory_sha256": "40a119a60b8b52053639dce514e405a1e12ae82268b498da68b9b32408212822",
+    "contacts_sha256": "312cce4db9e0b76b004deb6d4693fe72b7fcd10233a3dc31a6a622315c504717"
+  },
+  "narrow": {
+    "status_source": "PASS",
+    "n": 585,
+    "track_rmse_m": 0.0003362914879555977,
+    "tracking_samples_n": 386,
+    "path_length_m": 0.48753985417399626,
+    "end_error_m": 0.018239939352581613,
+    "end_heading_rad": null,
+    "waypoint_tolerance_m": 0.1,
+    "waypoint_errors_m": [
+      0.0151439335190222
+    ],
+    "waypoint_errors_within_frozen_tolerance": true,
+    "contact_rows_n": 5868,
+    "contact_frames_n": 583,
+    "support_after_settle_n": 506,
+    "after_settle_n": 506,
+    "support_links": [
+      "/World/DynamicRobot/LeftWheel",
+      "/World/DynamicRobot/RightWheel",
+      "/World/DynamicRobot/Support0"
+    ],
+    "nonfloor_contacts_n": 0,
+    "collision_events_n": 0,
+    "peak_ground_force_N": 29.31522633635313,
+    "median_last_second_ground_force_N": 9.772514493141,
+    "model_z_delta_m": -0.002320941537618637,
+    "clearance": {
+      "min_exact_grid_m": 0.13523403069012285,
+      "min_reported_grid_m": 0.1344208546958779,
+      "min_including_fixtures_m": 0.13523403069012285,
+      "samples_n": 585,
+      "pass_margin": true
+    },
+    "brake": null,
+    "trajectory_sha256": "4e7fbff9c179ccf13df7ff1669a890d14a287b3fe81e97f423c81eeeeb95bceb",
+    "contacts_sha256": "4e6b30cc6c8e9550f7c1a1de65f2f8921627a03ef29761de1d88518911cb5237"
+  },
+  "detour": {
+    "status_source": "PASS",
+    "n": 777,
+    "track_rmse_m": 0.008927525907244752,
+    "tracking_samples_n": 578,
+    "path_length_m": 0.45434846095014103,
+    "end_error_m": 0.017720802498936913,
+    "end_heading_rad": null,
+    "waypoint_tolerance_m": 0.052068331172711056,
+    "waypoint_errors_m": [
+      0.014986149016725573,
+      0.015066509110082924
+    ],
+    "waypoint_errors_within_frozen_tolerance": true,
+    "contact_rows_n": 7441,
+    "contact_frames_n": 775,
+    "support_after_settle_n": 698,
+    "after_settle_n": 698,
+    "support_links": [
+      "/World/DynamicRobot/LeftWheel",
+      "/World/DynamicRobot/RightWheel",
+      "/World/DynamicRobot/Support0"
+    ],
+    "nonfloor_contacts_n": 0,
+    "collision_events_n": 0,
+    "peak_ground_force_N": 29.316224342771143,
+    "median_last_second_ground_force_N": 9.780461440329326,
+    "model_z_delta_m": -0.0023209266364574432,
+    "clearance": {
+      "min_exact_grid_m": 0.14698677927295284,
+      "min_reported_grid_m": 0.14696990249482866,
+      "min_including_fixtures_m": 0.13435398709811042,
+      "samples_n": 777,
+      "pass_margin": true
+    },
+    "brake": null,
+    "trajectory_sha256": "31bafeb8961a28c1d75768973210cb1d6c778e1e610e318eced7f1b00bd1e4c9",
+    "contacts_sha256": "f4985982f2fd759508d96b54041e4fe6ac79b0e13d561e3e6a7ac540767a8aca"
+  },
+  "controlled_contact": {
+    "status_source": "PASS",
+    "n": 384,
+    "track_rmse_m": null,
+    "tracking_samples_n": 0,
+    "path_length_m": 0.10748886652879198,
+    "end_error_m": null,
+    "end_heading_rad": null,
+    "waypoint_tolerance_m": 0.1,
+    "waypoint_errors_m": [],
+    "waypoint_errors_within_frozen_tolerance": true,
+    "contact_rows_n": 4025,
+    "contact_frames_n": 382,
+    "support_after_settle_n": 305,
+    "after_settle_n": 305,
+    "support_links": [
+      "/World/DynamicRobot/LeftWheel",
+      "/World/DynamicRobot/RightWheel",
+      "/World/DynamicRobot/Support0"
+    ],
+    "nonfloor_contacts_n": 2,
+    "collision_events_n": 1,
+    "peak_ground_force_N": 29.31522633635313,
+    "median_last_second_ground_force_N": 9.775309771698094,
+    "model_z_delta_m": -0.002320989966392517,
+    "clearance": null,
+    "brake": {
+      "pre_brake_speed_m_s": 0.005210412043202015,
+      "net_distance_m": 0.0033694626988290976,
+      "longest_low_speed_s": 1.0
+    },
+    "trajectory_sha256": "a388832a54fb944d9d9e8205bd3d54c4c330d53c8173f347fbce76990f0cbb46",
+    "contacts_sha256": "c536c2ea4299decc257dd022d785e10717d1d179c374298ccfecbadab0fd428d"
+  }
+}

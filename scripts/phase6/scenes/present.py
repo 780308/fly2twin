@@ -93,6 +93,14 @@ def paint_case(run, arr, case, grid, origin, scene, clip):
     for j in range(frames):
         t=duration*j/(frames-1);i=min(np.searchsorted(arr[:,0],t),len(arr)-1)
         im=base.copy();draw=ImageDraw.Draw(im)
+        for event in case.get('sensor_events',[]):
+            if event['t_s']<=arr[i,0]:
+                if event.get('waypoints_xy_m'):
+                    draw.line([pt(p) for p in event['waypoints_xy_m']],fill='#843ddb',width=4)
+                px,py=pt(event['xy_m']); draw.ellipse((px-4,py-4,px+4,py+4),fill='#833abc')
+                label='射线发现障碍' if event['event']=='first_detection' else '实车模型停稳 · 在线改道'
+                draw.rectangle((24,91,265,126),fill='#26373b')
+                draw.text((32,96),label,font=FONTS[18],fill='#debaff')
         if i:draw.line(trace[:i+1],fill='#037c77',width=4)
         x,y=trace[i];r=.12371*scale;th=arr[i,4]
         draw.ellipse((x-r,y-r,x+r,y+r),outline='#105b60',width=2)
@@ -148,8 +156,9 @@ def make(exe,plan,out):
         sensor=next(iter(exe.glob('**/live_events.json')),None)
         events=json.loads(sensor.read_text()) if sensor and case.get('live_sensor') else None
         payload['runs'].append(dict(id=rid,name=NAMES.get(case['id'],case['id']),ref=case['waypoints_xy_m'],
-                 boxes=case.get('fixture_boxes',[]),trace=data,samples=len(arr),passed=run.get('passed'),
+                 boxes=case.get('fixture_boxes',[]),trace=data,samples=len(arr),passed=run['status']=='PASS',
                  rms=run.get('tracking_rmse_m'),source=os.path.relpath(exe/run['trajectory_file'],out),events=events))
+        if events: case=dict(case,sensor_events=events['events'])
         if '_r0' not in rid or rid.endswith('_r01'):
             for frame in paint_case(run,arr,case,grid,origin,scene,clip):
                 if case['id'] in ['rectangle','closed_loop','unexpected_obstacle'] or not (out/'preview.webp').exists():

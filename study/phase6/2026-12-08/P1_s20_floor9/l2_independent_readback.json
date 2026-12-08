@@ -1,0 +1,22 @@
+{
+  "scans_n": 210,
+  "rays_n": 12810,
+  "detected_mount_transform_max_error_m": 4.0492085040768655e-07,
+  "detect_tick": 168,
+  "detect_simulation_s": 1.4,
+  "detect_hits_n": 5,
+  "detected_colliders": [
+    "/World/PhaseVIFixtures/unmapped_test_block"
+  ],
+  "replan_tick": 236,
+  "stop_distance_m": 0.0055236833077436116,
+  "new_cells_n": 12,
+  "measured_hit_cells_n": 2,
+  "minimum_clearance_m": 0.12071067811865475,
+  "replan_exact_m": 0.13953741055055535,
+  "actual_min_including_fixture_before_m": 0.448961967468262,
+  "actual_min_including_fixture_after_m": 0.13466472672730773,
+  "end_error_m": 0.014010489767130013,
+  "non_ground_collision_n": 0,
+  "only_location_source": "simulator ground truth"
+}

@@ -1,0 +1,65 @@
+{
+  "closed_loop": {
+    "state_rows": 1771,
+    "swept_intervals": 1770,
+    "envelope_radius_m": 0.134,
+    "conservative_including_fixtures_m": 0.14580132848766275,
+    "physics_contact_segments_n": 0,
+    "meets_margin": true
+  },
+  "straight": {
+    "state_rows": 361,
+    "swept_intervals": 360,
+    "envelope_radius_m": 0.134,
+    "conservative_including_fixtures_m": 0.15568871440380938,
+    "physics_contact_segments_n": 0,
+    "meets_margin": true
+  },
+  "narrow": {
+    "state_rows": 585,
+    "swept_intervals": 584,
+    "envelope_radius_m": 0.134,
+    "conservative_including_fixtures_m": 0.1344208546958779,
+    "physics_contact_segments_n": 0,
+    "meets_margin": true,
+    "cross_section": {
+      "cross_sections_tested": 50,
+      "center_xy_m": [
+        1.21,
+        -0.46999999999999975
+      ],
+      "normal_xy": [
+        0.9701425001453319,
+        -0.2425356250363332
+      ],
+      "first_blocked_distances_m": [
+        0.32,
+        0.299
+      ],
+      "boundary_codes": [
+        -1,
+        1
+      ],
+      "width_lower_m": 0.617,
+      "width_upper_m": 0.619
+    },
+    "wide_test_radius_m": 0.25,
+    "wide_same_path_min_m": 0.018420854695877897,
+    "wide_same_path_pass": false
+  },
+  "detour": {
+    "state_rows": 777,
+    "swept_intervals": 776,
+    "envelope_radius_m": 0.134,
+    "conservative_including_fixtures_m": 0.1335380495571914,
+    "physics_contact_segments_n": 0,
+    "meets_margin": true
+  },
+  "controlled_contact": {
+    "state_rows": 384,
+    "swept_intervals": 383,
+    "envelope_radius_m": 0.134,
+    "conservative_including_fixtures_m": -0.09119949588549657,
+    "physics_contact_segments_n": 1
+  }
+}
