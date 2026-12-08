@@ -1,0 +1,216 @@
+{
+  "base_git_sha": "f6e0a459dc2c73344239a21c9e6f29b21f0f1f40",
+  "historical_manifests": {
+    "20261128_v1": {
+      "path": "/home/dongxianghong/projects/fly2twin_work/s20/20261128_v1/input/views.json",
+      "sha256": "d6e889e39f7ed433049b6933f7f371a9be35461b36722854efae9c80cece25e2",
+      "bytes": 118681
+    },
+    "20261128_coverage": {
+      "path": "/home/dongxianghong/projects/fly2twin_work/s20/20261128_coverage/input/views.json",
+      "sha256": "e07918ddd99e88569f35cb47072422b003e63d9c026086bbc258223e22ed7492",
+      "bytes": 132143
+    }
+  },
+  "historical_normalization": {
+    "path": "/home/dongxianghong/projects/fly2twin_work/s20/20261128_v1/train/config.json",
+    "sha256": "cc4e5c22a4d693fb6f4e033b86ddab3a9f9d7e848e3d183f66d2866a928a8339",
+    "bytes": 1780
+  },
+  "historical_fusion_alignment": {
+    "path": "/home/dongxianghong/projects/fly2twin_work/s20/20261128_v1/input/depth_alignment.json",
+    "sha256": "a80bdbfbb0928c74daf5f6ea4160955f520f79e6b8d7bcb8f40a87e7e5901e59",
+    "bytes": 55166
+  },
+  "teacher_model": {
+    "path": "/home/dongxianghong/projects/s20_work/s20_gs_outdoor1/outdoor1_pgsr_cap12m_20261002T124145Z/model/attempts/attempt_0003/official_artifacts/point_cloud/iteration_134820/point_cloud.ply",
+    "sha256": "d929508456d7555c837229492d5f6ff0657276a1d2f62ccb7d1cb0435b2a34d5",
+    "bytes": 1392185988
+  },
+  "teacher_training_bundle": {
+    "path": "/home/dongxianghong/projects/s20_work/s20_gs_outdoor1/outdoor1_pgsr_readiness_20261002T075645Z/input_prepare_v2/results/bundle.json",
+    "sha256": "f1a4cb9a723b2d236a8dad4780217a8f34de2c0e395df91d5e3ff041baa4d11c",
+    "bytes": 158098159
+  },
+  "teacher_source_snapshot": {
+    "path": "/home/dongxianghong/projects/s20_work/s20_gs_outdoor1/outdoor1_pgsr_local_consumer_20261015_v1/surface/source_identity.json",
+    "sha256": "962596b1a1f6167eab63274c87c6d104b092745acea270b840f386b1376ca833",
+    "bytes": 13336
+  },
+  "teacher_entrypoint": {
+    "path": "/home/dongxianghong/projects/s20_work/s20_gs_outdoor1/outdoor1_pgsr_local_consumer_20261015_v1/surface/source_snapshot/tools/appearance/render_gs_result.py",
+    "sha256": "30c4318409e8bfed62ffe12ef1e2bdb31b47b1c166371cb4423063fad3762e93",
+    "bytes": 15080
+  },
+  "teacher_production_receipts": [
+    {
+      "path": "/home/dongxianghong/projects/s20_work/s20_gs_outdoor1/outdoor1_pgsr_local_consumer_20261015_v1/surface/depth/result.json",
+      "sha256": "8254fb541b3889161d61594e0197305baaf3d10a5bf3ea3ed5fdebc7d10a1240",
+      "bytes": 2108715
+    },
+    {
+      "path": "/home/dongxianghong/projects/fly2twin_work/s20/20261128_coverage/teacher/render/result.json",
+      "sha256": "1aa4fba65127ab356aff0a34481e9ddf675f601e9903546688fedd385df29a03",
+      "bytes": 986102
+    }
+  ],
+  "teacher_control_992": [
+    {
+      "path": "/home/dongxianghong/projects/s20_work/s20_gs_outdoor1/outdoor1_pgsr_local_consumer_20261015_v1/surface/depth/left_000992.npz",
+      "sha256": "ae9829fcbcf9180dc8c8226a4d758d6f108adf0fa44777783b0f0ac2c335e95c",
+      "bytes": 17192012
+    },
+    {
+      "path": "/home/dongxianghong/projects/fly2twin_work/s20/20261128_coverage/teacher/render/left_000992.npz",
+      "sha256": "ae9829fcbcf9180dc8c8226a4d758d6f108adf0fa44777783b0f0ac2c335e95c",
+      "bytes": 17192012
+    }
+  ],
+  "teacher_config_differences": [
+    "local_surface_protocol",
+    "output_root",
+    "progress_root"
+  ],
+  "frozen_split": {
+    "same_fixed_development_view_records": 8,
+    "training_views_in_frozen_admission": 80,
+    "historical_quarantine_records_checked": 344,
+    "protected_source_rgb_sha256_overlap": 0,
+    "admission": {
+      "path": "/home/dongxianghong/projects/s20_work/s20_gs_outdoor1/outdoor1_pgsr_readiness_20261002T075645Z/input_prepare_v2/results/admission.json",
+      "sha256": "2b3231372170e6122742dbc8f59ecfacc0e3ada18cedf64434ab2723d8f07da3",
+      "bytes": 5682
+    },
+    "admission_images": {
+      "path": "/home/dongxianghong/projects/s20_work/s20_gs_outdoor1/outdoor1_pgsr_readiness_20261002T075645Z/input_prepare_v2/results/admission_images.json",
+      "sha256": "986293b9696cd389c5b47e35279a336cb8ec8683ce4605b20e00db862fdd11f9",
+      "bytes": 925961
+    }
+  },
+  "arms": {
+    "S55": {
+      "views": {
+        "path": "/home/dongxianghong/projects/fly2twin_work/phase4_20261208/s_ablation_01/S55/input/views.json",
+        "sha256": "bcffcbf8b895d39b83716e36187d5167562c7a1df3614d7c46fa19ec8fed854a",
+        "bytes": 129818
+      },
+      "selection": {
+        "path": "/home/dongxianghong/projects/fly2twin_work/phase4_20261208/s_ablation_01/S55/input/selection.json",
+        "sha256": "3346d8cce05cc1b2d01bd93ca2de842177020328da68fe97c3e124a82874cd16",
+        "bytes": 126485
+      }
+    },
+    "S80": {
+      "views": {
+        "path": "/home/dongxianghong/projects/fly2twin_work/phase4_20261208/s_ablation_01/S80/input/views.json",
+        "sha256": "e07918ddd99e88569f35cb47072422b003e63d9c026086bbc258223e22ed7492",
+        "bytes": 132143
+      },
+      "selection": {
+        "path": "/home/dongxianghong/projects/fly2twin_work/phase4_20261208/s_ablation_01/S80/input/selection.json",
+        "sha256": "b2b5078f20880bc7b304fc6c4f7ff67f7169b36d7ebfa29a5e8638764926fe46",
+        "bytes": 138184
+      }
+    }
+  },
+  "development_ids": [
+    955,
+    956,
+    957,
+    958,
+    1049,
+    1050,
+    1051,
+    1052
+  ],
+  "identical_historical_depth_ids": [
+    962,
+    963,
+    964,
+    966,
+    967,
+    968,
+    969,
+    970,
+    971,
+    972,
+    973,
+    974,
+    975,
+    976,
+    977,
+    978,
+    979,
+    980,
+    981,
+    982,
+    983,
+    984,
+    985,
+    986,
+    987,
+    988,
+    989,
+    990,
+    991,
+    992,
+    993,
+    994,
+    995,
+    996,
+    997,
+    998,
+    999,
+    1000,
+    1001,
+    1002,
+    1003,
+    1004,
+    1005,
+    1006,
+    1007,
+    1008,
+    1009,
+    1010,
+    1011,
+    1012,
+    1013,
+    1014,
+    1015,
+    1016,
+    1017
+  ],
+  "added_depth_ids": [
+    934,
+    935,
+    936,
+    937,
+    938,
+    939,
+    940,
+    941,
+    1024,
+    1032,
+    1037,
+    1038,
+    1039,
+    1040,
+    1041,
+    1042,
+    1043,
+    1044,
+    1045,
+    1046,
+    1061,
+    1062,
+    1063,
+    1064,
+    1065
+  ],
+  "frame_manifest": {
+    "path": "/home/dongxianghong/projects/fly2twin_phase4_20261208/study/phase4/2026-12-08/S_s20/frame_manifest.csv",
+    "sha256": "b5c97c2a0ac71380f8287db9d3e67f96254d0df8400ee227efeb46f24e218c11",
+    "bytes": 25163
+  },
+  "locked_test_rgb_decoded": false
+}

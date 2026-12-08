@@ -68,6 +68,30 @@ def write_csv(path, rows):
         writer.writerows(rows)
 
 
+def undistortion_edge_rows(jpeg, undistorted, source_coordinates):
+    # Pull the source-gradient covector back through the calibrated radial warp.
+    # Nearest sampling of the vector avoids applying RGB bilinear interpolation
+    # before this estimate of how strong an edge was on the original JPEG.
+    x_source, y_source = source_coordinates
+    dx_dy, dx_dx = np.gradient(x_source)
+    dy_dy, dy_dx = np.gradient(y_source)
+    gray = cv2.cvtColor(jpeg.astype("f4"), cv2.COLOR_BGR2GRAY)
+    sx = cv2.remap(cv2.Sobel(gray, cv2.CV_32F, 1, 0), x_source, y_source, cv2.INTER_NEAREST)
+    sy = cv2.remap(cv2.Sobel(gray, cv2.CV_32F, 0, 1), x_source, y_source, cv2.INTER_NEAREST)
+    source_edges = np.hypot(sx*dx_dx+sy*dy_dx, sx*dx_dy+sy*dy_dy)
+    gray = cv2.cvtColor(undistorted.astype("f4"), cv2.COLOR_BGR2GRAY)
+    result_edges = np.hypot(cv2.Sobel(gray, cv2.CV_32F, 1, 0), cv2.Sobel(gray, cv2.CV_32F, 0, 1))
+    rows = []
+    for name, (x0, y0, x1, y1) in BOXES.items():
+        source = source_edges[y0:y1, x0:x1]
+        target = result_edges[y0:y1, x0:x1]
+        is_edge = source >= np.quantile(source, .9)
+        rows.append(dict(region=name, pixels=int(source.size),
+                         estimated_undistorted_gradient_retention=float(target[is_edge].mean()/source[is_edge].mean()),
+                         gradient_correlation=float(np.corrcoef(source.ravel(), target.ravel())[0, 1])))
+    return rows
+
+
 def main(source, out, figures):
     out.mkdir(parents=True, exist_ok=True)
     figures.mkdir(parents=True, exist_ok=True)
@@ -103,7 +127,8 @@ def main(source, out, figures):
 
     raw_high = cv2.remap(raw, *maps((native[0]*3, native[1]*3), 3), cv2.INTER_LANCZOS4)
     raw_common = resize(raw_high, native)
-    jpeg_common = cv2.remap(jpeg, *maps(native, 1), cv2.INTER_LINEAR)
+    jpeg_coordinates = maps(native, 1)
+    jpeg_common = cv2.remap(jpeg, *jpeg_coordinates, cv2.INTER_LINEAR)
     target = resize(und, (512, 288))
     target1024 = resize(und, (1024, 576))
     common = {
@@ -113,6 +138,7 @@ def main(source, out, figures):
         "render_2k_512": resize(render, native, cv2.INTER_LINEAR),
     }
     write_csv(figures / "w0-local-metrics.csv", metric_rows(common, BOXES, und))
+    write_csv(figures / "w0-undistortion-edge-metrics.csv", undistortion_edge_rows(jpeg, und, jpeg_coordinates))
     for filename, arr in {"2623-selected.jpg": jpeg, "2623-undistorted.jpg": und,
                           "2623-target-512.png": target, "2623-render-512.png": render,
                           "2623-raw-undistorted-4k.png": raw_high}.items():

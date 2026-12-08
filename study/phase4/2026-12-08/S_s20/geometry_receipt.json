@@ -1,0 +1,92 @@
+{
+  "S55": {
+    "depth_views": 55,
+    "rgb_views": 80,
+    "native_valid_pixels": 51408225,
+    "maximum_roundtrip_uv_px": 3.6206179036740148e-12,
+    "maximum_roundtrip_z_scene_unit": 6.106226635438361e-16,
+    "eligible_stride4_pixels": 2550909,
+    "multiview_supported_pixels": 2465724,
+    "pooled_support_fraction": 0.9666060216181761,
+    "base_voxel_points": 165283,
+    "fused_points": 165283,
+    "final_voxel_scene_unit": 0.00125,
+    "normalization": {
+      "path": "/home/dongxianghong/projects/fly2twin_work/s20/20261128_v1/train/config.json",
+      "sha256": "cc4e5c22a4d693fb6f4e033b86ddab3a9f9d7e848e3d183f66d2866a928a8339",
+      "bytes": 1780
+    },
+    "cloud": {
+      "path": "/home/dongxianghong/projects/fly2twin_work/phase4_20261208/s_ablation_01/S55/geometry/off/cloud.ply",
+      "sha256": "c7642350c2f32580c1a77262875647eea795abf76fa59800358e905b71277d7b",
+      "bytes": 2479513
+    },
+    "initial": {
+      "path": "/home/dongxianghong/projects/fly2twin_work/phase4_20261208/s_ablation_01/S55/geometry/off/initial.npz",
+      "sha256": "2b2e7f49502cb7f40f4c97da897c01fcbea3b020c77cfa50d760034647437eb9",
+      "bytes": 3967302
+    },
+    "alignment": {
+      "path": "/home/dongxianghong/projects/fly2twin_work/phase4_20261208/s_ablation_01/S55/input/depth_alignment.json",
+      "sha256": "3fc710cf65bd6aa3da5d8c6cc80b508d281bf5d72d108f4c4e5305d783553340",
+      "bytes": 55213
+    },
+    "fusion": {
+      "path": "/home/dongxianghong/projects/fly2twin_work/phase4_20261208/s_ablation_01/S55/geometry/off/report.json",
+      "sha256": "91f739c6497926bab3cc8018fbcf5ee01b80ca711ae253d52478fd7b29e5022a",
+      "bytes": 17996
+    },
+    "historical_geometry_exact": true,
+    "historical_geometry": {
+      "path": "/home/dongxianghong/projects/fly2twin_work/s20/20261128_v1/geometry/off/initial.npz",
+      "sha256": "2b2e7f49502cb7f40f4c97da897c01fcbea3b020c77cfa50d760034647437eb9",
+      "bytes": 3967302
+    },
+    "historical_geometry_npz_byte_exact": true
+  },
+  "S80": {
+    "depth_views": 80,
+    "rgb_views": 80,
+    "native_valid_pixels": 74773675,
+    "maximum_roundtrip_uv_px": 1.0688981341029975e-11,
+    "maximum_roundtrip_z_scene_unit": 6.106226635438361e-16,
+    "eligible_stride4_pixels": 3508940,
+    "multiview_supported_pixels": 3378441,
+    "pooled_support_fraction": 0.9628095664217684,
+    "base_voxel_points": 329200,
+    "fused_points": 228413,
+    "final_voxel_scene_unit": 0.0013750000000000001,
+    "normalization": {
+      "path": "/home/dongxianghong/projects/fly2twin_work/s20/20261128_v1/train/config.json",
+      "sha256": "cc4e5c22a4d693fb6f4e033b86ddab3a9f9d7e848e3d183f66d2866a928a8339",
+      "bytes": 1780
+    },
+    "cloud": {
+      "path": "/home/dongxianghong/projects/fly2twin_work/phase4_20261208/s_ablation_01/S80/geometry/off/cloud.ply",
+      "sha256": "58d4b239c61cd08e3825a08e178afd11493d5e786985ea24664a6576fada3029",
+      "bytes": 3426463
+    },
+    "initial": {
+      "path": "/home/dongxianghong/projects/fly2twin_work/phase4_20261208/s_ablation_01/S80/geometry/off/initial.npz",
+      "sha256": "63b23d8f7d3845b2cf291fdc2db7eac53c85082158c87c9232bdc6d87e8a3499",
+      "bytes": 5482422
+    },
+    "alignment": {
+      "path": "/home/dongxianghong/projects/fly2twin_work/phase4_20261208/s_ablation_01/S80/input/depth_alignment.json",
+      "sha256": "89cf98c6808531ca3aa036fb38391edde264dc8b7506d655095870017a38a3a0",
+      "bytes": 79505
+    },
+    "fusion": {
+      "path": "/home/dongxianghong/projects/fly2twin_work/phase4_20261208/s_ablation_01/S80/geometry/off/report.json",
+      "sha256": "d189a5d16f08ba8fef5235f9c032874e6695cd14987a77f987ecb139958f9713",
+      "bytes": 25818
+    },
+    "historical_geometry_exact": true,
+    "historical_geometry": {
+      "path": "/home/dongxianghong/projects/fly2twin_work/s20/20261128_coverage/geometry/off/initial.npz",
+      "sha256": "63b23d8f7d3845b2cf291fdc2db7eac53c85082158c87c9232bdc6d87e8a3499",
+      "bytes": 5482422
+    },
+    "historical_geometry_npz_byte_exact": true
+  }
+}

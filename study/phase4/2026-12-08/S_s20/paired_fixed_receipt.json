@@ -1,0 +1,640 @@
+{
+  "groups": {
+    "all": {
+      "psnr": {
+        "S55": {
+          "mean": 10.87402731180191,
+          "p10": 8.8880255818367,
+          "median": 10.550974607467651,
+          "p90": 13.065115451812744
+        },
+        "S80": {
+          "mean": 15.747394114732742,
+          "p10": 12.387494802474976,
+          "median": 16.443228125572205,
+          "p90": 18.67213237285614
+        },
+        "delta": {
+          "mean": 4.873366802930832,
+          "p10": 0.37714362144470215,
+          "median": 4.744043946266174,
+          "p90": 9.735902190208435
+        }
+      },
+      "ssim": {
+        "S55": {
+          "mean": 0.5475384667515755,
+          "p10": 0.5214490532875061,
+          "median": 0.5487484931945801,
+          "p90": 0.5782394945621491
+        },
+        "S80": {
+          "mean": 0.6333284601569176,
+          "p10": 0.5604713380336761,
+          "median": 0.6442006230354309,
+          "p90": 0.6953896701335907
+        },
+        "delta": {
+          "mean": 0.0857899934053421,
+          "p10": 0.005706828832626343,
+          "median": 0.07656615972518921,
+          "p90": 0.17006957530975342
+        }
+      },
+      "lpips_alex": {
+        "S55": {
+          "mean": 0.5881916172802448,
+          "p10": 0.49153776466846466,
+          "median": 0.5905565917491913,
+          "p90": 0.6789291977882386
+        },
+        "S80": {
+          "mean": 0.48151108622550964,
+          "p10": 0.439923831820488,
+          "median": 0.47927412390708923,
+          "p90": 0.5264385104179382
+        },
+        "delta": {
+          "mean": -0.10668053105473518,
+          "p10": -0.23420521914958953,
+          "median": -0.10426467657089233,
+          "p90": 0.018680712580680846
+        }
+      },
+      "low_alpha_pct": {
+        "S55": {
+          "mean": 6.6106617883047685,
+          "p10": 2.923636519245994,
+          "median": 5.623809829471297,
+          "p90": 12.28042022380555
+        },
+        "S80": {
+          "mean": 4.148693754412991,
+          "p10": 1.448146008515737,
+          "median": 1.705073068446841,
+          "p90": 9.039262254744633
+        },
+        "delta": {
+          "mean": -2.461968033891777,
+          "p10": -4.512441962470849,
+          "median": -2.6413762115668526,
+          "p90": -0.30194492586173705
+        }
+      },
+      "strong_alpha_pct": {
+        "S55": {
+          "mean": 85.74646425744058,
+          "p10": 83.15497357553971,
+          "median": 84.34259794167362,
+          "p90": 89.1051629330081
+        },
+        "S80": {
+          "mean": 91.48223035282538,
+          "p10": 85.67695829856432,
+          "median": 93.48952649934742,
+          "p90": 94.64663970729829
+        },
+        "delta": {
+          "mean": 5.73576609538482,
+          "p10": 1.7485076063932254,
+          "median": 4.991548451975959,
+          "p90": 10.275499069259912
+        }
+      },
+      "point_hit_pct": {
+        "S55": {
+          "mean": 29.522541027451485,
+          "p10": 7.091768834114299,
+          "median": 28.739542546590496,
+          "p90": 52.56537646832275
+        },
+        "S80": {
+          "mean": 54.45626591351606,
+          "p10": 52.058155208935105,
+          "median": 54.331899779617856,
+          "p90": 57.012987568735696
+        },
+        "delta": {
+          "mean": 24.933724886064574,
+          "p10": 0.7727924342597903,
+          "median": 24.641718552752632,
+          "p90": 49.514132272075656
+        }
+      }
+    },
+    "early": {
+      "psnr": {
+        "S55": {
+          "mean": 12.569105625152588,
+          "p10": 11.611423969268799,
+          "median": 12.33943223953247,
+          "p90": 13.71052598953247
+        },
+        "S80": {
+          "mean": 13.230043649673462,
+          "p10": 11.944577932357788,
+          "median": 12.87488341331482,
+          "p90": 14.79963755607605
+        },
+        "delta": {
+          "mean": 0.660938024520874,
+          "p10": 0.281299352645874,
+          "median": 0.5354511737823486,
+          "p90": 1.1409661769866946
+        }
+      },
+      "ssim": {
+        "S55": {
+          "mean": 0.5659182667732239,
+          "p10": 0.5506509721279145,
+          "median": 0.562395453453064,
+          "p90": 0.5840038120746612
+        },
+        "S80": {
+          "mean": 0.5757152289152145,
+          "p10": 0.5578336894512177,
+          "median": 0.5711919069290161,
+          "p90": 0.5972154259681701
+        },
+        "delta": {
+          "mean": 0.009796962141990662,
+          "p10": 0.005291956663131714,
+          "median": 0.008956223726272583,
+          "p90": 0.014974558353424074
+        }
+      },
+      "lpips_alex": {
+        "S55": {
+          "mean": 0.4995374158024788,
+          "p10": 0.49083997309207916,
+          "median": 0.4989456385374069,
+          "p90": 0.5087082803249359
+        },
+        "S80": {
+          "mean": 0.5149586349725723,
+          "p10": 0.5003757059574128,
+          "median": 0.5180404782295227,
+          "p90": 0.5270760893821717
+        },
+        "delta": {
+          "mean": 0.015421219170093536,
+          "p10": 0.009401631355285645,
+          "median": 0.01783601939678192,
+          "p90": 0.01950896680355072
+        }
+      },
+      "low_alpha_pct": {
+        "S55": {
+          "mean": 9.711363587735626,
+          "p10": 6.7698397415324045,
+          "median": 10.105269914628666,
+          "p90": 12.337762372424418
+        },
+        "S80": {
+          "mean": 6.659177953227636,
+          "p10": 2.696279179237007,
+          "median": 6.997025910948499,
+          "p90": 10.351798361041574
+        },
+        "delta": {
+          "mean": -3.0521856345079916,
+          "p10": -4.761152833943129,
+          "median": -3.1799216894537525,
+          "p90": -1.241029591116246
+        }
+      },
+      "strong_alpha_pct": {
+        "S55": {
+          "mean": 86.73877227892248,
+          "p10": 83.92845069217108,
+          "median": 86.05473179707727,
+          "p90": 90.09632625115005
+        },
+        "S80": {
+          "mean": 88.80908059995294,
+          "p10": 85.4157519738109,
+          "median": 88.01591886513897,
+          "p90": 92.83693861394613
+        },
+        "delta": {
+          "mean": 2.0703083210304527,
+          "p10": 1.4558058925476658,
+          "median": 2.000556304426901,
+          "p90": 2.7406123627960812
+        }
+      },
+      "point_hit_pct": {
+        "S55": {
+          "mean": 51.7495774225988,
+          "p10": 50.368573079145,
+          "median": 52.189057919849375,
+          "p90": 52.778997368252135
+        },
+        "S80": {
+          "mean": 52.69369022401951,
+          "p10": 50.97413184414917,
+          "median": 53.19233155743843,
+          "p90": 54.014335537154714
+        },
+        "delta": {
+          "mean": 0.9441128014207116,
+          "p10": 0.6055587650041702,
+          "median": 1.0032736375890572,
+          "p90": 1.2353381689025766
+        }
+      }
+    },
+    "late": {
+      "psnr": {
+        "S55": {
+          "mean": 9.178948998451233,
+          "p10": 8.82573515176773,
+          "median": 9.118901789188385,
+          "p90": 9.580200612545013
+        },
+        "S80": {
+          "mean": 18.264744579792023,
+          "p10": 17.476995944976807,
+          "median": 18.03688883781433,
+          "p90": 19.234777808189392
+        },
+        "delta": {
+          "mean": 9.08579558134079,
+          "p10": 8.205366611480713,
+          "median": 8.932413160800934,
+          "p90": 10.088930487632751
+        }
+      },
+      "ssim": {
+        "S55": {
+          "mean": 0.5291586667299271,
+          "p10": 0.52071133852005,
+          "median": 0.5247673690319061,
+          "p90": 0.5411190330982208
+        },
+        "S80": {
+          "mean": 0.6909416913986206,
+          "p10": 0.6853590071201324,
+          "median": 0.692155659198761,
+          "p90": 0.6955532014369965
+        },
+        "delta": {
+          "mean": 0.16178302466869354,
+          "p10": 0.1458989918231964,
+          "median": 0.16738829016685486,
+          "p90": 0.17318284511566162
+        }
+      },
+      "lpips_alex": {
+        "S55": {
+          "mean": 0.6768458187580109,
+          "p10": 0.6724587440490722,
+          "median": 0.6761117279529572,
+          "p90": 0.6818201661109924
+        },
+        "S80": {
+          "mean": 0.44806353747844696,
+          "p10": 0.43873544633388517,
+          "median": 0.44603052735328674,
+          "p90": 0.4590180367231369
+        },
+        "delta": {
+          "mean": -0.2287822812795639,
+          "p10": -0.23615556657314302,
+          "median": -0.23154938220977783,
+          "p90": -0.21919531524181365
+        }
+      },
+      "low_alpha_pct": {
+        "S55": {
+          "mean": 3.509959988873911,
+          "p10": 1.4887134390311747,
+          "median": 4.316922352739799,
+          "p90": 4.8856366476239375
+        },
+        "S80": {
+          "mean": 1.6382095555983482,
+          "p10": 1.546355136187603,
+          "median": 1.6633502364293815,
+          "p90": 1.7099514303442669
+        },
+        "delta": {
+          "mean": -1.8717504332755628,
+          "p10": -3.2104756402849985,
+          "median": -2.6413762115668526,
+          "p90": 0.08267539636690469
+        }
+      },
+      "strong_alpha_pct": {
+        "S55": {
+          "mean": 84.75415623595866,
+          "p10": 82.8415602199542,
+          "median": 84.04583092624686,
+          "p90": 87.23341249973255
+        },
+        "S80": {
+          "mean": 94.15538010569784,
+          "p10": 93.43047264479962,
+          "median": 94.0109549179451,
+          "p90": 94.99582771679826
+        },
+        "delta": {
+          "mean": 9.401223869739187,
+          "p10": 7.762415217065714,
+          "median": 9.817489355328767,
+          "p90": 10.707020133940997
+        }
+      },
+      "point_hit_pct": {
+        "S55": {
+          "mean": 7.29550463230417,
+          "p10": 6.719986306352569,
+          "median": 7.471382416500845,
+          "p90": 7.730320730898432
+        },
+        "S80": {
+          "mean": 56.218841603012606,
+          "p10": 54.80403106746261,
+          "median": 56.05836917217622,
+          "p90": 57.7620300832317
+        },
+        "delta": {
+          "mean": 48.923336970708434,
+          "p10": 48.02357874917089,
+          "median": 48.586986755675376,
+          "p90": 50.09217536427242
+        }
+      }
+    }
+  },
+  "arms": {
+    "S55": {
+      "train": {
+        "completed_steps": 2000,
+        "train_seconds": 131.31750681297854,
+        "final_gaussians": 437917,
+        "train_frames": 80,
+        "test_frames": 8,
+        "min_frame_visits": 25,
+        "max_frame_visits": 25,
+        "peak_allocated_gib": 0.6749153137207031,
+        "peak_reserved_gib": 1.08203125,
+        "peak_cpu_rss_gib": 1.9894561767578125,
+        "gaussian_optimizer_step_calls": {
+          "means": 2000,
+          "opacities": 2000,
+          "quats": 2000,
+          "scales": 2000,
+          "sh0": 2000,
+          "shN": 2000
+        },
+        "camera_optimizer_step_calls": 0
+      },
+      "train_seconds_steps_251_to_2000": 13.514452952891588,
+      "region_and_rgb_readback": {
+        "ply": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase4_20261208/s_ablation_01/S55/export/gaussians.ply",
+          "sha256": "7f1bbe2c504113e1f95498e59dce68fdde653ea78c49daae241b4c5155a38cf2",
+          "bytes": 108604947
+        },
+        "gaussians": 437917,
+        "ply_load_seconds": 0.3056684690527618,
+        "sh_degree": 3,
+        "source_coordinate_unit": "scene_unit",
+        "evaluation_seconds": 113.52800651500002,
+        "cameras": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase4_20261208/s_ablation_01/S55/export/cameras.npz",
+          "sha256": "f8c9ba0a7d531c0f97bdb17c12faba4cbcb61e39944fb0ec9ea40e4efcdc9582",
+          "bytes": 20276
+        },
+        "metrics": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase4_20261208/s_ablation_01/S55/paired_readback/per_view.csv",
+          "sha256": "4d7e0b95b8c23cf94552a4d7a0abe9a875c6cff9858bf4c05750df10d5032932",
+          "bytes": 1083
+        },
+        "regions": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase4_20261208/s_ablation_01/S55/paired_readback/regions.csv",
+          "sha256": "3c420eea9c20b2c3354dd976c51eb0d91a341a6455b6a3deb6e2ae0cd8845d60",
+          "bytes": 6989
+        },
+        "lpips_version": "1.7.4",
+        "lpips_weights": [
+          {
+            "path": "/home/dongxianghong/projects/fly2twin_work/models/torch/hub/checkpoints/alexnet-owt-7be5be79.pth",
+            "sha256": "7be5be791159472b1fbf3c69796f7cb30dca7ad8466c2df70058c37116cdee02",
+            "bytes": 244408911
+          },
+          {
+            "path": "/home/dongxianghong/projects/fly2twin_work/environment/truck/metrics/torchmetrics/functional/image/lpips_models/alex.pth",
+            "sha256": "df73285e35b22355a2df87cdb6b70b343713b667eddbda73e1977e0c860835c0",
+            "bytes": 6009
+          }
+        ],
+        "protocol": "8 frozen PnP cameras; no alignment. float RGB [0,1]; PSNR in observed mask; valid-window SSIM; AlexNet LPIPS with invalid prediction set to target so the invalid border matches.",
+        "peak_allocated_gib": 0.2857627868652344,
+        "peak_reserved_gib": 0.341796875
+      },
+      "training_prior_valid_pixels": 12852596,
+      "worst_frame": 1050,
+      "process": {
+        "train": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase4_20261208/s_ablation_01/S55/process/train.status",
+          "sha256": "842271da9add7d0e4934363bb613dc9b85c6a5b632d663e0ed48dcf46d3cf5b9",
+          "bytes": 283
+        },
+        "evaluate": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase4_20261208/s_ablation_01/S55/process/evaluate.status",
+          "sha256": "e13986a76763dc6a87a6fa2cac2e8d2168b75f096ffae6ebe22e659af791e840",
+          "bytes": 295
+        }
+      },
+      "device": {
+        "train": "NVIDIA RTX PRO 6000 Blackwell Workstation Edition, GPU-5a792e18-40f8-49ab-96c5-7bddf4a77dba, 580.142, 97887 MiB, 22 MiB, 97227 MiB, 38",
+        "evaluate": "NVIDIA RTX PRO 6000 Blackwell Workstation Edition, GPU-5a792e18-40f8-49ab-96c5-7bddf4a77dba, 580.142, 97887 MiB, 22 MiB, 97227 MiB, 26"
+      },
+      "artifacts": {
+        "train/config.json": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase4_20261208/s_ablation_01/S55/train/config.json",
+          "sha256": "94f5b3861d2f5bc957c7aa84c440ef270096f43045af8c63b66d40b7126355bd",
+          "bytes": 1842
+        },
+        "train/run_identity.json": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase4_20261208/s_ablation_01/S55/train/run_identity.json",
+          "sha256": "20319a876a88d6f5ef97b7b6ac5ddd2e5f755c111a6f829de0ee4248b3114860",
+          "bytes": 3547
+        },
+        "train/frame_sequence.npy": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase4_20261208/s_ablation_01/S55/train/frame_sequence.npy",
+          "sha256": "791c7ff9afc3abb6ab85563654f150bcd492149fe0e3bbcae6307e02214b0c95",
+          "bytes": 16128
+        },
+        "train/topology_events.json": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase4_20261208/s_ablation_01/S55/train/topology_events.json",
+          "sha256": "20c390eb8b3fb5a008903399aca78062b83663696ffbb201acfc7c9535ce4d35",
+          "bytes": 32984
+        },
+        "train/prior_pixels.json": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase4_20261208/s_ablation_01/S55/train/prior_pixels.json",
+          "sha256": "d0eb277e92d4b72d6b39d0408863220f505ae82cda8b886064f4df7575c03d62",
+          "bytes": 1273
+        },
+        "train/final.pt": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase4_20261208/s_ablation_01/S55/train/final.pt",
+          "sha256": "60c0de689982f45fc6cc5b75693de59829cca1ea1639e38f978fdfd56c6d7a38",
+          "bytes": 103353277
+        },
+        "export/scene.json": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase4_20261208/s_ablation_01/S55/export/scene.json",
+          "sha256": "d45e3210b6f01553d81aa1089f7aa1174cd5580d7f865d1465e7c1b7885b18dd",
+          "bytes": 94413
+        },
+        "export/cameras.npz": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase4_20261208/s_ablation_01/S55/export/cameras.npz",
+          "sha256": "f8c9ba0a7d531c0f97bdb17c12faba4cbcb61e39944fb0ec9ea40e4efcdc9582",
+          "bytes": 20276
+        },
+        "export/cloud.ply": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase4_20261208/s_ablation_01/S55/export/cloud.ply",
+          "sha256": "aafb15167305afce1d2488280d39670ed006a964a03793251995edf2209511e3",
+          "bytes": 2479425
+        }
+      }
+    },
+    "S80": {
+      "train": {
+        "completed_steps": 2000,
+        "train_seconds": 132.22249259287491,
+        "final_gaussians": 717813,
+        "train_frames": 80,
+        "test_frames": 8,
+        "min_frame_visits": 25,
+        "max_frame_visits": 25,
+        "peak_allocated_gib": 1.0807528495788574,
+        "peak_reserved_gib": 1.529296875,
+        "peak_cpu_rss_gib": 1.9824104309082031,
+        "gaussian_optimizer_step_calls": {
+          "means": 2000,
+          "opacities": 2000,
+          "quats": 2000,
+          "scales": 2000,
+          "sh0": 2000,
+          "shN": 2000
+        },
+        "camera_optimizer_step_calls": 0
+      },
+      "train_seconds_steps_251_to_2000": 15.390416440088302,
+      "region_and_rgb_readback": {
+        "ply": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase4_20261208/s_ablation_01/S80/export/gaussians.ply",
+          "sha256": "7b752b1fc47446895767860b26d09905b6856a26f151032ccdf1984d6bf8f8ff",
+          "bytes": 178019155
+        },
+        "gaussians": 717813,
+        "ply_load_seconds": 0.5077449739910662,
+        "sh_degree": 3,
+        "source_coordinate_unit": "scene_unit",
+        "evaluation_seconds": 2.1096860161051154,
+        "cameras": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase4_20261208/s_ablation_01/S80/export/cameras.npz",
+          "sha256": "f8c9ba0a7d531c0f97bdb17c12faba4cbcb61e39944fb0ec9ea40e4efcdc9582",
+          "bytes": 20276
+        },
+        "metrics": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase4_20261208/s_ablation_01/S80/paired_readback/per_view.csv",
+          "sha256": "162a63573c58a4e7d222e88043d32546d0b636c93f725ad7eafaa23d63e8b51c",
+          "bytes": 1077
+        },
+        "regions": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase4_20261208/s_ablation_01/S80/paired_readback/regions.csv",
+          "sha256": "0a9484859b14c12682cf9c9d32b8c20527299323871550e0b6155987faee29f7",
+          "bytes": 7122
+        },
+        "lpips_version": "1.7.4",
+        "lpips_weights": [
+          {
+            "path": "/home/dongxianghong/projects/fly2twin_work/models/torch/hub/checkpoints/alexnet-owt-7be5be79.pth",
+            "sha256": "7be5be791159472b1fbf3c69796f7cb30dca7ad8466c2df70058c37116cdee02",
+            "bytes": 244408911
+          },
+          {
+            "path": "/home/dongxianghong/projects/fly2twin_work/environment/truck/metrics/torchmetrics/functional/image/lpips_models/alex.pth",
+            "sha256": "df73285e35b22355a2df87cdb6b70b343713b667eddbda73e1977e0c860835c0",
+            "bytes": 6009
+          }
+        ],
+        "protocol": "8 frozen PnP cameras; no alignment. float RGB [0,1]; PSNR in observed mask; valid-window SSIM; AlexNet LPIPS with invalid prediction set to target so the invalid border matches.",
+        "peak_allocated_gib": 0.43035221099853516,
+        "peak_reserved_gib": 0.548828125
+      },
+      "training_prior_valid_pixels": 18694030,
+      "worst_frame": 955,
+      "process": {
+        "train": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase4_20261208/s_ablation_01/S80/process/train.status",
+          "sha256": "66609472764bd00faa1de91a721245560847c4e0df445145f9a5edbaf3dabb0c",
+          "bytes": 376
+        },
+        "evaluate": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase4_20261208/s_ablation_01/S80/process/evaluate.status",
+          "sha256": "6f89b20bbe1032908ffbb76bf0c5e5b34ed5cf15ea7968929b9bfcadedbc7f43",
+          "bytes": 295
+        }
+      },
+      "device": {
+        "train": "NVIDIA RTX PRO 6000 Blackwell Workstation Edition, GPU-5a792e18-40f8-49ab-96c5-7bddf4a77dba, 580.142, 97887 MiB, 22 MiB, 97227 MiB, 43",
+        "evaluate": "NVIDIA RTX PRO 6000 Blackwell Workstation Edition, GPU-5a792e18-40f8-49ab-96c5-7bddf4a77dba, 580.142, 97887 MiB, 22 MiB, 97227 MiB, 27"
+      },
+      "artifacts": {
+        "train/config.json": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase4_20261208/s_ablation_01/S80/train/config.json",
+          "sha256": "94f5b3861d2f5bc957c7aa84c440ef270096f43045af8c63b66d40b7126355bd",
+          "bytes": 1842
+        },
+        "train/run_identity.json": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase4_20261208/s_ablation_01/S80/train/run_identity.json",
+          "sha256": "5b2b660f3a00a13bc23856eb5548751cc73ade11ce0b0e0185f0d73ee5cc95de",
+          "bytes": 3547
+        },
+        "train/frame_sequence.npy": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase4_20261208/s_ablation_01/S80/train/frame_sequence.npy",
+          "sha256": "791c7ff9afc3abb6ab85563654f150bcd492149fe0e3bbcae6307e02214b0c95",
+          "bytes": 16128
+        },
+        "train/topology_events.json": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase4_20261208/s_ablation_01/S80/train/topology_events.json",
+          "sha256": "563b8ff302b13f33f9290cb228b4558135b2f0bd43111fda795422faef5fe9fd",
+          "bytes": 33079
+        },
+        "train/prior_pixels.json": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase4_20261208/s_ablation_01/S80/train/prior_pixels.json",
+          "sha256": "bc4d722b4a922e1858a8cc6ef3dcaead4ed7389447ea91f84c974018179cd7ec",
+          "bytes": 1398
+        },
+        "train/final.pt": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase4_20261208/s_ablation_01/S80/train/final.pt",
+          "sha256": "f02cc7d6e070cfca0a5a88a4f241c76f6fded12efa0fb664c40f77140456e046",
+          "bytes": 169408701
+        },
+        "export/scene.json": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase4_20261208/s_ablation_01/S80/export/scene.json",
+          "sha256": "830749c699deae9223941374b644e44cebd79f45fd928d99910c337a53133b78",
+          "bytes": 94413
+        },
+        "export/cameras.npz": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase4_20261208/s_ablation_01/S80/export/cameras.npz",
+          "sha256": "f8c9ba0a7d531c0f97bdb17c12faba4cbcb61e39944fb0ec9ea40e4efcdc9582",
+          "bytes": 20276
+        },
+        "export/cloud.ply": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase4_20261208/s_ablation_01/S80/export/cloud.ply",
+          "sha256": "aa6f3dba099c609a8210f2a7e071a7f7da85bea698cb3e35b84c519da904da28",
+          "bytes": 3426375
+        }
+      }
+    }
+  },
+  "actual_frame_visits_identical": true,
+  "training_configs_identical": true,
+  "training_source_hashes_identical": true,
+  "frozen_camera_arrays_identical": true
+}
