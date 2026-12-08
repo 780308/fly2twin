@@ -1,0 +1,16 @@
+case_id,kind,evidence_scope,expected,observed,control_observation
+alternative_1,local_replan,injected occupancy over surveyed map,"Reject nominal route, execute detour",Detour executed without collision,Original route violates map safety margin
+alternative_2,local_replan,injected occupancy over surveyed map,"Reject nominal route, execute detour",Detour executed without collision,Original swept body touches inserted box
+alternative_3,local_replan,injected occupancy over surveyed map,"Reject nominal route, execute detour",Detour executed without collision,Original swept body touches inserted box
+alternative_4,local_replan,injected occupancy over surveyed map,"Reject nominal route, execute detour",Detour executed without collision,Original route violates map safety margin
+narrow_passage,narrow_passage,surveyed,Original proxy passes; wider envelope route rejected,Normal proxy executed without collision,0.42 m disk radius comparison has valid endpoints with no connecting plan
+dead_end,sealed_dead_end,injected occupancy over surveyed map,Reject disconnected goal,REJECTED_DISCONNECTED,Fixture sweep hit: True; reachable start-side cells: 83
+P14,target_rejection,surveyed,Reject target state,REJECTED_UNKNOWN,"Target cell: [78, 48]; class: -1"
+P15,target_rejection,surveyed,Reject target state,REJECTED_UNKNOWN,"Target cell: [83, 126]; class: -1"
+P16,target_rejection,surveyed,Reject target state,REJECTED_UNKNOWN,"Target cell: [137, 152]; class: -1"
+P17,target_rejection,surveyed,Reject target state,REJECTED_UNKNOWN,"Target cell: [153, 28]; class: -1"
+P18,target_rejection,surveyed,Reject target state,REJECTED_OCCUPIED,"Target cell: [84, 41]; class: 1"
+P19,target_rejection,surveyed,Reject target state,REJECTED_OCCUPIED,"Target cell: [84, 125]; class: 1"
+P20,target_rejection,surveyed,Reject target state,REJECTED_OCCUPIED,"Target cell: [137, 148]; class: 1"
+P21,target_rejection,surveyed,Reject target state,REJECTED_OCCUPIED,"Target cell: [171, 28]; class: 1"
+closed_loop,return_to_origin,surveyed,Return to initial position and yaw,PASS,5/5 waypoints; position 0.445 mm; yaw 0.000735 rad

@@ -1,0 +1,50 @@
+{
+  "production_deployment": "appgdep_6b178c9077448191b1290becfca6ab60",
+  "ranged_get": [
+    [
+      "gaussians.ply",
+      206,
+      "bytes 0-31/166047451"
+    ],
+    [
+      "high.spz",
+      206,
+      "bytes 0-31/14680319"
+    ],
+    [
+      "medium.spz",
+      206,
+      "bytes 0-31/6578716"
+    ],
+    [
+      "cloud.ply",
+      206,
+      "bytes 0-31/3528015"
+    ],
+    [
+      "cameras.npz",
+      206,
+      "bytes 0-31/39284"
+    ],
+    [
+      "walkthrough.mp4",
+      206,
+      "bytes 0-31/7190045"
+    ],
+    [
+      "frames.npz",
+      206,
+      "bytes 0-31/76118"
+    ],
+    [
+      "surface.ply",
+      206,
+      "bytes 0-31/4718275"
+    ],
+    [
+      "collision.obj",
+      206,
+      "bytes 0-31/8265188"
+    ]
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "scene_id": "s20_indoor_floor9_cal_dev_high_excitation",
+  "model": {
+    "id": "provisional_floor9_patrol_proxy",
+    "status": "provisional",
+    "body_dimensions_m": [0.32, 0.28, 0.42],
+    "ground_clearance_m": 0.10,
+    "safety_margin_m": 0.05,
+    "foot_probe_xy_m": [[0.11, 0.09], [0.11, -0.09], [-0.11, 0.09], [-0.11, -0.09]],
+    "feet_are_virtual_support_probes": true,
+    "joint_limits": null,
+    "lidar_depth_camera_imu_on_proxy": null
+  },
+  "controller": {
+    "dt_s": 0.03333333333333333,
+    "max_speed_m_s": 0.25,
+    "max_yaw_rate_rad_s": 1.0,
+    "position_gain_per_s": 8.0,
+    "yaw_gain_per_s": 8.0,
+    "position_epsilon_m": 0.0005,
+    "yaw_epsilon_rad": 0.001,
+    "waypoint_pass_m": 0.10,
+    "loop_yaw_pass_rad": 0.01,
+    "floor_probe_tolerance_m": 0.005
+  },
+  "waypoints_ij": [[87,53],[126,53],[129,60],[104,59],[87,56]],
+  "alt_candidates": [
+    {"reference_id":"P01","patch_centers_ij":[[110,55],[106,56],[98,55],[120,55]]},
+    {"reference_id":"P05","patch_centers_ij":[[96,49],[95,49],[94,49],[90,49],[87,49]]},
+    {"reference_id":"P03","patch_centers_ij":[[146,136],[146,139],[146,132],[146,140],[144,141]]},
+    {"reference_id":"P07","patch_centers_ij":[[115,63],[124,64],[130,63],[101,59],[105,60]]}
+  ],
+  "narrow": {"start_ij":[150,110],"goal_ij":[146,134],"comparison_robot_disk_radius_m":0.42},
+  "dead_end": {"reference_id":"P10","patch_ij_bounds_inclusive":[[152,19],[174,19]]},
+  "test_barrier_height_m": 0.8,
+  "segment_sample_spacing_m": 0.01
+}

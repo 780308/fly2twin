@@ -1,0 +1,56 @@
+[
+  {
+    "file": "gaussians.ply",
+    "bytes": 166047451,
+    "sha256": "24afea51395eec798cf17643523930126edfe7d6cb7d89954147f8abc90f62be",
+    "anonymous": true
+  },
+  {
+    "file": "high.spz",
+    "bytes": 14680319,
+    "sha256": "48257007056f10b3cc552a990a18a678fbeeffd752a10560c0da08f1695868a0",
+    "anonymous": true
+  },
+  {
+    "file": "medium.spz",
+    "bytes": 6578716,
+    "sha256": "e2e15aa30cf778e972e6d5ffb93a1ef62465e8752061438416cf60bf31a9c954",
+    "anonymous": true
+  },
+  {
+    "file": "cloud.ply",
+    "bytes": 3528015,
+    "sha256": "5795fece58cb080505b6ec22a2267ff59f51db1acdb57779f1bee603545c8d5e",
+    "anonymous": true
+  },
+  {
+    "file": "cameras.npz",
+    "bytes": 39284,
+    "sha256": "b6c79ab8e37024da73579b6f9f01ae6dfbc36050569a24e8d230df9a76cda6e4",
+    "anonymous": true
+  },
+  {
+    "file": "walkthrough.mp4",
+    "bytes": 7190045,
+    "sha256": "9ceb673bc7f8665869ea74669d03c1b78e81679210b47e040f6c25f02ae22fff",
+    "anonymous": true
+  },
+  {
+    "file": "frames.npz",
+    "bytes": 76118,
+    "sha256": "c4d142279a83e293acd37e013ecf401d01729d1b38f51a41778303eea2117f19",
+    "anonymous": true
+  },
+  {
+    "file": "surface.ply",
+    "bytes": 4718275,
+    "sha256": "11c62c44068974e2b564aef07f8884898c2834debb7f4768a00521cb9bef500f",
+    "anonymous": true
+  },
+  {
+    "file": "collision.obj",
+    "bytes": 8265188,
+    "sha256": "6f73eb85a97f22235e20be90a2d4cc4522108e0a7e91167d21719eb2b748fb59",
+    "anonymous": true
+  }
+]

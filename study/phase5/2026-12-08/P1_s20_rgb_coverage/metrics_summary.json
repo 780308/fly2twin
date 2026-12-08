@@ -1,0 +1,301 @@
+{
+  "arms": {
+    "A0_s42": {
+      "views": {
+        "all": {
+          "views": 8,
+          "psnr": 15.747394114732742,
+          "ssim": 0.6333284601569176,
+          "lpips_alex": 0.48151108622550964,
+          "rgb_mae": 0.0826852316968143,
+          "low_alpha_pct": 4.148693754412991,
+          "point_hit_pct": 54.45626591351606
+        },
+        "early": {
+          "views": 4,
+          "psnr": 13.230043649673462,
+          "ssim": 0.5757152289152145,
+          "lpips_alex": 0.5149586349725723,
+          "rgb_mae": 0.10655218735337257,
+          "low_alpha_pct": 6.659177953227636,
+          "point_hit_pct": 52.69369022401952
+        },
+        "late": {
+          "views": 4,
+          "psnr": 18.264744579792023,
+          "ssim": 0.6909416913986206,
+          "lpips_alex": 0.44806353747844696,
+          "rgb_mae": 0.05881827604025602,
+          "low_alpha_pct": 1.6382095555983482,
+          "point_hit_pct": 56.218841603012606
+        }
+      },
+      "roi": {
+        "parking": {
+          "views": 4,
+          "pixels": 105674,
+          "psnr": 17.69748717546463,
+          "ssim": 0.6464293748140335,
+          "lpips_alex": 0.38126668334007263,
+          "rgb_mae": 0.06551102362573147,
+          "low_alpha_pct": 0.010645948861593202,
+          "point_hit_pct": 64.89320930408616
+        },
+        "ground": {
+          "views": 4,
+          "pixels": 104855,
+          "psnr": 18.159625828266144,
+          "ssim": 0.5123225599527359,
+          "lpips_alex": 0.6786520779132843,
+          "rgb_mae": 0.07560843415558338,
+          "low_alpha_pct": 2.3813838157455534,
+          "point_hit_pct": 39.96471317533737
+        }
+      },
+      "train": {
+        "completed_steps": 2000,
+        "train_seconds": 132.22249259287491,
+        "final_gaussians": 717813,
+        "train_frames": 80,
+        "test_frames": 8,
+        "min_frame_visits": 25,
+        "max_frame_visits": 25,
+        "peak_allocated_gib": 1.0807528495788574,
+        "peak_reserved_gib": 1.529296875,
+        "peak_cpu_rss_gib": 1.9824104309082031,
+        "gaussian_optimizer_step_calls": {
+          "means": 2000,
+          "opacities": 2000,
+          "quats": 2000,
+          "scales": 2000,
+          "sh0": 2000,
+          "shN": 2000
+        },
+        "camera_optimizer_step_calls": 0
+      },
+      "depth_records": 80,
+      "original_rgb_updates": 2000,
+      "depth_supervised_updates": 2000,
+      "train_depth_valid_pixels": 18694030,
+      "train_depth_observed_pixels": 18694800,
+      "total_train_observed_pixels": 18694800,
+      "native_depth_valid_pixels": 74773675,
+      "fused_points": 228413,
+      "fusion_candidates": 3508940,
+      "fusion_supported": 3378441,
+      "fixed_metric_parity": 0.0,
+      "validation_receipt": {
+        "path": "/home/dongxianghong/projects/fly2twin_work/phase5_20261208/p1_rgb_01/A0_s42/fixed/receipt.json",
+        "sha256": "651daa2a4847276a393ab3e5532136d0ce4373fbe1154c3d787c28b2456c8161",
+        "bytes": 2430
+      },
+      "new_rgb_updates": 0
+    },
+    "A1_s42": {
+      "views": {
+        "all": {
+          "views": 8,
+          "psnr": 10.87402731180191,
+          "ssim": 0.5475384667515755,
+          "lpips_alex": 0.5881916172802448,
+          "rgb_mae": 0.1563116842880845,
+          "low_alpha_pct": 6.6106617883047685,
+          "point_hit_pct": 29.522541027451485
+        },
+        "early": {
+          "views": 4,
+          "psnr": 12.569105625152588,
+          "ssim": 0.5659182667732239,
+          "lpips_alex": 0.4995374158024788,
+          "rgb_mae": 0.11401346512138844,
+          "low_alpha_pct": 9.711363587735626,
+          "point_hit_pct": 51.7495774225988
+        },
+        "late": {
+          "views": 4,
+          "psnr": 9.178948998451233,
+          "ssim": 0.5291586667299271,
+          "lpips_alex": 0.6768458187580109,
+          "rgb_mae": 0.19860990345478058,
+          "low_alpha_pct": 3.509959988873911,
+          "point_hit_pct": 7.29550463230417
+        }
+      },
+      "roi": {
+        "parking": {
+          "views": 4,
+          "pixels": 105674,
+          "psnr": 17.52549648284912,
+          "ssim": 0.6431031823158264,
+          "lpips_alex": 0.38147493451833725,
+          "rgb_mae": 0.06659162603318691,
+          "low_alpha_pct": 0.00544126275148097,
+          "point_hit_pct": 70.77261199538202
+        },
+        "ground": {
+          "views": 4,
+          "pixels": 104855,
+          "psnr": 19.51893240213394,
+          "ssim": 0.48854098469018936,
+          "lpips_alex": 0.7623552083969116,
+          "rgb_mae": 0.06365095358341932,
+          "low_alpha_pct": 0.0,
+          "point_hit_pct": 0.17047351103905395
+        }
+      },
+      "train": {
+        "completed_steps": 2000,
+        "train_seconds": 131.31750681297854,
+        "final_gaussians": 437917,
+        "train_frames": 80,
+        "test_frames": 8,
+        "min_frame_visits": 25,
+        "max_frame_visits": 25,
+        "peak_allocated_gib": 0.6749153137207031,
+        "peak_reserved_gib": 1.08203125,
+        "peak_cpu_rss_gib": 1.9894561767578125,
+        "gaussian_optimizer_step_calls": {
+          "means": 2000,
+          "opacities": 2000,
+          "quats": 2000,
+          "scales": 2000,
+          "sh0": 2000,
+          "shN": 2000
+        },
+        "camera_optimizer_step_calls": 0
+      },
+      "depth_records": 55,
+      "original_rgb_updates": 2000,
+      "depth_supervised_updates": 1375,
+      "train_depth_valid_pixels": 12852596,
+      "train_depth_observed_pixels": 12852675,
+      "total_train_observed_pixels": 18694800,
+      "native_depth_valid_pixels": 51408225,
+      "fused_points": 165283,
+      "fusion_candidates": 2550909,
+      "fusion_supported": 2465724,
+      "fixed_metric_parity": 0.0,
+      "validation_receipt": {
+        "path": "/home/dongxianghong/projects/fly2twin_work/phase5_20261208/p1_rgb_01/A1_s42/fixed/receipt.json",
+        "sha256": "f531996a8d17f429eef772f73b3093fb08f8687b4bdda2a6d4597e63cb07e5f0",
+        "bytes": 2429
+      },
+      "new_rgb_updates": 0
+    },
+    "A2_s42": {
+      "views": {
+        "all": {
+          "views": 8,
+          "psnr": 15.02542182803154,
+          "ssim": 0.6222400516271591,
+          "lpips_alex": 0.5084282420575619,
+          "rgb_mae": 0.09017452970147133,
+          "low_alpha_pct": 4.231658001155402,
+          "point_hit_pct": 54.45626591351606
+        },
+        "early": {
+          "views": 4,
+          "psnr": 13.62754762172699,
+          "ssim": 0.5832808315753937,
+          "lpips_alex": 0.5187014192342758,
+          "rgb_mae": 0.1028040423989296,
+          "low_alpha_pct": 5.628837965637504,
+          "point_hit_pct": 52.69369022401952
+        },
+        "late": {
+          "views": 4,
+          "psnr": 16.42329603433609,
+          "ssim": 0.6611992716789246,
+          "lpips_alex": 0.49815506488084793,
+          "rgb_mae": 0.07754501700401306,
+          "low_alpha_pct": 2.8344780366732993,
+          "point_hit_pct": 56.218841603012606
+        }
+      },
+      "roi": {
+        "parking": {
+          "views": 4,
+          "pixels": 105674,
+          "psnr": 17.74545580148697,
+          "ssim": 0.6472419649362564,
+          "lpips_alex": 0.39709291607141495,
+          "rgb_mae": 0.06586477719247341,
+          "low_alpha_pct": 0.02578685390919242,
+          "point_hit_pct": 64.89320930408616
+        },
+        "ground": {
+          "views": 4,
+          "pixels": 104855,
+          "psnr": 16.533227562904358,
+          "ssim": 0.4787178486585617,
+          "lpips_alex": 0.7379040867090225,
+          "rgb_mae": 0.09530402719974518,
+          "low_alpha_pct": 4.931572171093415,
+          "point_hit_pct": 39.96471317533737
+        }
+      },
+      "train": {
+        "completed_steps": 2000,
+        "train_seconds": 22.160972638987005,
+        "final_gaussians": 698817,
+        "train_frames": 84,
+        "test_frames": 8,
+        "min_frame_visits": 23,
+        "max_frame_visits": 24,
+        "peak_allocated_gib": 1.05159330368042,
+        "peak_reserved_gib": 1.630859375,
+        "peak_cpu_rss_gib": 1.9674110412597656,
+        "gaussian_optimizer_step_calls": {
+          "means": 2000,
+          "opacities": 2000,
+          "quats": 2000,
+          "scales": 2000,
+          "sh0": 2000,
+          "shN": 2000
+        },
+        "camera_optimizer_step_calls": 0
+      },
+      "depth_records": 80,
+      "original_rgb_updates": 1905,
+      "depth_supervised_updates": 1905,
+      "train_depth_valid_pixels": 18694030,
+      "train_depth_observed_pixels": 18694800,
+      "total_train_observed_pixels": 19629540,
+      "native_depth_valid_pixels": 74773675,
+      "fused_points": 228413,
+      "fusion_candidates": 3508940,
+      "fusion_supported": 3378441,
+      "fixed_metric_parity": null,
+      "validation_receipt": {
+        "path": "/home/dongxianghong/projects/fly2twin_work/phase5_20261208/p1_rgb_01/A2_s42/fixed/receipt.json",
+        "sha256": "6a6370d28181daf0027e710abedb5bc6d2d576b12cee7ff67f5345abba03d942",
+        "bytes": 2426
+      },
+      "new_rgb_updates": 95
+    }
+  },
+  "geometry_and_rgb_tracks": {
+    "old_unique_tracks": 25734,
+    "new_unique_tracks": 26152,
+    "extra_only_unique_tracks": 418,
+    "old_tracks_supported_by_at_least_two_train_views": 21918,
+    "new_tracks_supported_by_at_least_two_train_views": 22537,
+    "parking_candidate_roi_tracks_with_local_A0_anchor_support": 1413,
+    "direct_new_frame_count": 4
+  },
+  "quantitative_gates": {
+    "42": {
+      "roi_mae_relative_pct": {
+        "parking": 0.5399909010168417,
+        "ground": 26.049465597492944
+      },
+      "psnr_delta_db": -0.7219722867012024,
+      "lpips_delta": 0.02691715583205223,
+      "passing_target_regions": [],
+      "quantitative_gate_pass": false
+    }
+  },
+  "a3_gate_status": "stopped_registered_gate",
+  "projection_denominator": "fixed 512×512 observed domain, one-pixel cross from fused input points",
+  "frame_groups": "all=8, early=955–958, late=1049–1052, equal weight within group"
+}

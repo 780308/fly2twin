@@ -1,0 +1,332 @@
+{
+  "status": "PASS",
+  "isaac_sim_version": "5.0.0-rc.45+release.23960.184afb15.gl",
+  "kit_build": "107.3.1+production.206797.8131b85d.gl",
+  "stage": "scene.usdc",
+  "stage_sha256": "6c43bddd0697c1276adfd262ddf7b0d3cd351a7e872942f82cbd60f237f33df0",
+  "stage_up_axis": "Z",
+  "stage_meters_per_unit": 1.0,
+  "stage_gravity_m_s2": [
+    0,
+    0,
+    -9.809000015258789
+  ],
+  "engine": "CPU PhysX kinematic targets + rigid body state readback",
+  "asset_readback": {
+    "floor": {
+      "vertices_n": 21196,
+      "triangles_n": 42848,
+      "max_vertex_delta_m": 0.0
+    },
+    "obstacle": {
+      "vertices_n": 117356,
+      "triangles_n": 240036,
+      "max_vertex_delta_m": 0.0
+    },
+    "LiDAR_visual_points_n": 139710
+  },
+  "successful_executions_n": 6,
+  "execution_count": 6,
+  "forced_fixture_hits_n": 2,
+  "dead_end_physx": {
+    "id": "dead_end",
+    "forced_probe_hits": [
+      "/World/ScenarioBarrier"
+    ],
+    "fixture_hit": true,
+    "start_xyz_m": [
+      13.05,
+      -12.65,
+      -0.13888978704846278
+    ],
+    "goal_xyz_m": [
+      12.25,
+      -9.35,
+      -0.12322337771819207
+    ]
+  },
+  "executions": [
+    {
+      "id": "closed_loop",
+      "status": "PASS",
+      "observations_n": 1404,
+      "collision_ticks_n": 0,
+      "overlap_queries_n": 1404,
+      "translation_sweeps_n": 1173,
+      "foot_probes_n": 5616,
+      "foot_support_hits_n": 5616,
+      "waypoint_metrics": [
+        {
+          "leg": "loop_leg_1",
+          "reached_at_tick": 478,
+          "error_m": 0.0004448075597862637
+        },
+        {
+          "leg": "loop_leg_2",
+          "reached_at_tick": 627,
+          "error_m": 0.0003699360576909985
+        },
+        {
+          "leg": "loop_leg_3",
+          "reached_at_tick": 1010,
+          "error_m": 0.00047703466705381386
+        },
+        {
+          "leg": "loop_leg_4",
+          "reached_at_tick": 1243,
+          "error_m": 0.0004749417893505201
+        },
+        {
+          "leg": "loop_leg_5",
+          "reached_at_tick": 1343,
+          "error_m": 0.0004452725364534258
+        }
+      ],
+      "initial_pose_xyz_quat_xyzw": [
+        4.75,
+        -7.650000095367432,
+        -0.05918207764625549,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "start_pose_abs_position_error_m": 9.55490149272684e-08,
+      "start_pose_abs_yaw_error_rad": 0.0,
+      "end_xyz_m": [
+        4.750000476837158,
+        -7.64955472946167,
+        -0.05918082594871521
+      ],
+      "end_yaw_rad": -0.0007349373414213318,
+      "closed_loop_xyz_error_m": 0.00044536791996658664,
+      "closed_loop_yaw_error_rad": 0.0007349373414213318,
+      "max_actual_speed_xyz_m_s": 0.2500039830181806,
+      "max_actual_yaw_rate_rad_s": 1.0000064119242078,
+      "duration_s": 46.766666666666666,
+      "actual_path_length_m": 9.188449089030623,
+      "nominal_forced_sweep_colliders": [],
+      "trajectory_file": "trajectory_closed_loop.csv",
+      "trajectory_sha256": "99083dd56a155b46b72e94601ef799f155c7fa3ee6ae514484100f881ecebefb"
+    },
+    {
+      "id": "alternative_1",
+      "status": "PASS",
+      "observations_n": 615,
+      "collision_ticks_n": 0,
+      "overlap_queries_n": 615,
+      "translation_sweeps_n": 600,
+      "foot_probes_n": 2460,
+      "foot_support_hits_n": 2460,
+      "waypoint_metrics": [
+        {
+          "leg": "alternative_1",
+          "reached_at_tick": 614,
+          "error_m": 0.00042270967411552773
+        }
+      ],
+      "initial_pose_xyz_quat_xyzw": [
+        4.650000095367432,
+        -7.449999809265137,
+        -0.05782580375671387,
+        0.0,
+        0.0,
+        0.13870121538639069,
+        0.9903342723846436
+      ],
+      "start_pose_abs_position_error_m": 2.1349040395314902e-07,
+      "start_pose_abs_yaw_error_rad": 6.821093190279015e-09,
+      "end_xyz_m": [
+        9.349586486816406,
+        -6.350087642669678,
+        -0.09182083606719971
+      ],
+      "end_yaw_rad": 0.20992423989494977,
+      "closed_loop_xyz_error_m": null,
+      "closed_loop_yaw_error_rad": null,
+      "max_actual_speed_xyz_m_s": 0.25001142424073763,
+      "max_actual_yaw_rate_rad_s": 0.5542117517896716,
+      "duration_s": 20.466666666666665,
+      "actual_path_length_m": 4.829143439056974,
+      "nominal_forced_sweep_colliders": [],
+      "trajectory_file": "trajectory_alternative_1.csv",
+      "trajectory_sha256": "c261e2c8f49fec0ba1936f9c69d68c5fefb4a2681f253fdfbf6b88c6c8423771"
+    },
+    {
+      "id": "alternative_2",
+      "status": "PASS",
+      "observations_n": 382,
+      "collision_ticks_n": 0,
+      "overlap_queries_n": 382,
+      "translation_sweeps_n": 339,
+      "foot_probes_n": 1528,
+      "foot_support_hits_n": 1528,
+      "waypoint_metrics": [
+        {
+          "leg": "alternative_2",
+          "reached_at_tick": 381,
+          "error_m": 0.00040913835983378346
+        }
+      ],
+      "initial_pose_xyz_quat_xyzw": [
+        6.550000190734863,
+        -8.050000190734863,
+        -0.07452932000160217,
+        0.0,
+        0.0,
+        0.9819564819335938,
+        0.18910755217075348
+      ],
+      "start_pose_abs_position_error_m": 2.697409922324812e-07,
+      "start_pose_abs_yaw_error_rad": 4.8889653214700957e-08,
+      "end_xyz_m": [
+        4.250336647033691,
+        -8.54976749420166,
+        -0.057785481214523315
+      ],
+      "end_yaw_rad": -2.5368833344015416,
+      "closed_loop_xyz_error_m": null,
+      "closed_loop_yaw_error_rad": null,
+      "max_actual_speed_xyz_m_s": 0.25001019570862565,
+      "max_actual_yaw_rate_rad_s": 1.000001001673354,
+      "duration_s": 12.7,
+      "actual_path_length_m": 2.657604891005346,
+      "nominal_forced_sweep_colliders": [
+        "/World/ScenarioBarrier"
+      ],
+      "trajectory_file": "trajectory_alternative_2.csv",
+      "trajectory_sha256": "3bcfc74e2e33736da35bab5466d4ba639f95398dc24e1039d98983235931e41b"
+    },
+    {
+      "id": "alternative_3",
+      "status": "PASS",
+      "observations_n": 302,
+      "collision_ticks_n": 0,
+      "overlap_queries_n": 302,
+      "translation_sweeps_n": 261,
+      "foot_probes_n": 1208,
+      "foot_support_hits_n": 1208,
+      "waypoint_metrics": [
+        {
+          "leg": "alternative_3",
+          "reached_at_tick": 301,
+          "error_m": 0.000497304034745617
+        }
+      ],
+      "initial_pose_xyz_quat_xyzw": [
+        10.550000190734863,
+        -0.3499999940395355,
+        -0.08430156111717224,
+        0.0,
+        0.0,
+        0.5257311463356018,
+        0.8506507873535156
+      ],
+      "start_pose_abs_position_error_m": 1.9115131493498947e-07,
+      "start_pose_abs_yaw_error_rad": 8.051753241922198e-08,
+      "end_xyz_m": [
+        10.650221824645996,
+        1.4495549201965332,
+        -0.07999476790428162
+      ],
+      "end_yaw_rad": 2.0335478343768467,
+      "closed_loop_xyz_error_m": null,
+      "closed_loop_yaw_error_rad": null,
+      "max_actual_speed_xyz_m_s": 0.25001024373864067,
+      "max_actual_yaw_rate_rad_s": 1.0000052829857387,
+      "duration_s": 10.033333333333333,
+      "actual_path_length_m": 2.0117942329352045,
+      "nominal_forced_sweep_colliders": [
+        "/World/ScenarioBarrier"
+      ],
+      "trajectory_file": "trajectory_alternative_3.csv",
+      "trajectory_sha256": "39e4801779a52b6d6ddfe12368a698c2c3ff7a24652288e1ea7c28c325c3645c"
+    },
+    {
+      "id": "alternative_4",
+      "status": "PASS",
+      "observations_n": 717,
+      "collision_ticks_n": 0,
+      "overlap_queries_n": 717,
+      "translation_sweeps_n": 700,
+      "foot_probes_n": 2868,
+      "foot_support_hits_n": 2868,
+      "waypoint_metrics": [
+        {
+          "leg": "alternative_4",
+          "reached_at_tick": 716,
+          "error_m": 0.0004891858328556109
+        }
+      ],
+      "initial_pose_xyz_quat_xyzw": [
+        9.850000381469727,
+        -6.349999904632568,
+        -0.09577219188213348,
+        0.0,
+        0.0,
+        0.9819564819335938,
+        -0.18910755217075348
+      ],
+      "start_pose_abs_position_error_m": 3.9321238086182353e-07,
+      "start_pose_abs_yaw_error_rad": 4.888965188243333e-08,
+      "end_xyz_m": [
+        4.450470924377441,
+        -8.049867630004883,
+        -0.05794963240623474
+      ],
+      "end_yaw_rad": -2.8659441023291854,
+      "closed_loop_xyz_error_m": null,
+      "closed_loop_yaw_error_rad": null,
+      "max_actual_speed_xyz_m_s": 0.25001280364803224,
+      "max_actual_yaw_rate_rad_s": 0.8447698094011313,
+      "duration_s": 23.866666666666667,
+      "actual_path_length_m": 5.667344615212723,
+      "nominal_forced_sweep_colliders": [],
+      "trajectory_file": "trajectory_alternative_4.csv",
+      "trajectory_sha256": "a6363ad31e4869a47878d031988d6388ed8288ad5ea3e8755a6f52adc39037ef"
+    },
+    {
+      "id": "narrow_passage",
+      "status": "PASS",
+      "observations_n": 361,
+      "collision_ticks_n": 0,
+      "overlap_queries_n": 361,
+      "translation_sweeps_n": 328,
+      "foot_probes_n": 1444,
+      "foot_support_hits_n": 1444,
+      "waypoint_metrics": [
+        {
+          "leg": "narrow_passage",
+          "reached_at_tick": 360,
+          "error_m": 0.0004260260218630125
+        }
+      ],
+      "initial_pose_xyz_quat_xyzw": [
+        11.050000190734863,
+        -1.9500000476837158,
+        -0.09278279542922974,
+        0.0,
+        0.0,
+        0.8598988652229309,
+        0.5104644298553467
+      ],
+      "start_pose_abs_position_error_m": 1.966236665392439e-07,
+      "start_pose_abs_yaw_error_rad": 9.782497478738605e-09,
+      "end_xyz_m": [
+        10.649935722351074,
+        0.4495788514614105,
+        -0.08282548189163208
+      ],
+      "end_yaw_rad": 1.4189770618222273,
+      "closed_loop_xyz_error_m": null,
+      "closed_loop_yaw_error_rad": null,
+      "max_actual_speed_xyz_m_s": 0.250012198830904,
+      "max_actual_yaw_rate_rad_s": 1.0000025342595584,
+      "duration_s": 12.0,
+      "actual_path_length_m": 2.567789992293778,
+      "nominal_forced_sweep_colliders": [],
+      "trajectory_file": "trajectory_narrow_passage.csv",
+      "trajectory_sha256": "a75b1da0c50c4e9b7062d77b800173e22a6cfa1219e708582e9234c59172121a"
+    }
+  ]
+}

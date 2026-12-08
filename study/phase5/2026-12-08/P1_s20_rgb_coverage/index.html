@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>S20 outdoor1 · RGB 观察覆盖</title>
+<style>
+  :root { color-scheme: dark; background: #101820; color: #edf3f5; font: 100%/1.55 system-ui, sans-serif; }
+  body { max-width: 76rem; margin: auto; padding: clamp(1rem, 3vw, 3rem); }
+  h1 { font-weight: 650; letter-spacing: -.03em; font-size: clamp(1.8rem, 4vw, 3rem); margin: 0; }
+  h2 { font-size: 1.3rem; }
+  a { color: #9fdce7; }
+  nav { display: flex; gap: 1.25rem; flex-wrap: wrap; }
+  section { margin-top: 2.4rem; }
+  label, select, button { font: inherit; }
+  select, button { background: #202e39; color: inherit; border: 1px solid #4f6874; padding: .45rem .7rem; border-radius: .4rem; }
+  .controls, .row { display: flex; flex-wrap: wrap; gap: 1rem; align-items: center; }
+  .frames { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .7rem; }
+  figure { margin: 0; }
+  figure img { width: 100%; border-radius: .3rem; aspect-ratio: 1; object-fit: contain; display: block; background: #080f14; }
+  figcaption { margin-top: .35rem; }
+  video { width: 100%; background: #080f14; }
+  table { width: 100%; border-collapse: collapse; text-align: left; font-variant-numeric: tabular-nums; }
+  th, td { padding: .35rem; border-bottom: 1px solid #354552; }
+  .note { color: #b5c6cb; }
+  @media (max-width: 40rem) { body { padding: .65rem; } }
+</style>
+<main>
+  <h1>S20 outdoor1 的 RGB 覆盖</h1>
+  <p>A2 加入四张停车区 RGB，沿用 A0 的 80 份 PGSR 先验和初始点云。八个开发视角共享冻结相机和观测掩码。</p>
+  <nav aria-label="本地证据">
+    <a href="#views">固定相机</a><a href="#route">同步漫游</a><a href="#geometry">交互三维场景</a>
+  </nav>
+
+  <section id="views">
+    <h2>固定相机对照</h2>
+    <div class="controls">
+      <label>原始帧 <select id="frame"></select></label>
+      <label>证据层
+        <select id="layer">
+          <option value="render">Gaussian</option>
+          <option value="cloud">融合点云投影</option>
+          <option value="depth">融合点云投影深度</option>
+          <option value="alpha">Gaussian 不透明度</option>
+          <option value="error">RGB 绝对误差</option>
+        </select>
+      </label>
+      <label>右侧模型 <select id="arm"><option value="A2_s42">A2</option><option value="A1_s42">A1</option></select></label>
+    </div>
+    <p id="layer-note" class="note"></p>
+    <div class="frames">
+      <figure><img id="reference"><figcaption>固定实拍 RGB</figcaption></figure>
+      <figure><img id="baseline"><figcaption>A0 · 80 RGB / 80 深度</figcaption></figure>
+      <figure><img id="treatment"><figcaption id="treatment-label"></figcaption></figure>
+    </div>
+    <p id="group" class="note"></p>
+    <table>
+      <thead><tr><th scope="col">模型</th><th scope="col">PSNR (dB)</th><th scope="col">SSIM</th><th scope="col">LPIPS</th><th scope="col">ROI MAE</th></tr></thead>
+      <tbody id="scores"></tbody>
+    </table>
+  </section>
+
+  <section id="route">
+    <h2>同步漫游</h2>
+    <div class="row">
+      <button data-time="8.7">停车区 8.70 秒</button>
+      <button data-time="60.833333">近地面 60.83 秒</button>
+    </div>
+    <p class="note">左 A0，右 A2。这里使用历史插值相机，可观察连续性和缺陷。</p>
+    <video id="video" src="paired_walkthrough.mp4" controls playsinline preload="metadata"></video>
+  </section>
+
+  <section id="geometry">
+    <h2>交互三维场景</h2>
+    <p><a href="viewer/?manifest=/A2/export/scene.json&amp;capture=1">打开 A2 完整 SH3 Gaussian 和点云</a></p>
+    <p class="note">在本地 HTTP 服务打开三维入口。按 V 切换 Gaussian / 点云，按 P 沿采集路线巡航。</p>
+  </section>
+</main>
+<script src="review_data.js"></script>
+<script>
+  const byId = id => document.getElementById(id);
+  const labels = {A0_s42: 'A0 · 80 RGB / 80 深度', A1_s42: 'A1 · 80 RGB / 55 深度', A2_s42: 'A2 · 84 RGB / 80 深度'};
+  const notes = {
+    render: '完整 SH3 PLY 在相同相机下重开。',
+    cloud: '固定 512² 相机的初始融合点投影。覆盖以观测掩码中的像素为分母。',
+    depth: '初始融合点云 z-buffer，0.015 到 0.25 场景单位共用色阶，蓝近、黄远，黑色为缺失。',
+    alpha: '灰度由透明到不透明。相机和观测域沿用冻结评价。',
+    error: '相同掩码内的绝对 RGB 误差，亮处误差更高。'
+  };
+  const frame = byId('frame');
+  for (const entry of reviewData.A0_s42) {
+    const option = new Option(entry.frame, entry.frame);
+    frame.add(option);
+  }
+
+  function update() {
+    const currentFrame = Number(frame.value);
+    const layer = byId('layer').value;
+    const chosen = byId('arm').value;
+    const reference = byId('reference');
+    const baseline = byId('baseline');
+    const treatment = byId('treatment');
+    reference.src = 'fixed/A0_s42/' + currentFrame + '_target.png';
+    baseline.src = 'fixed/A0_s42/' + currentFrame + '_' + layer + '.png';
+    treatment.src = 'fixed/' + chosen + '/' + currentFrame + '_' + layer + '.png';
+    reference.alt = '固定开发相机原图 ' + currentFrame;
+    baseline.alt = 'A0 ' + byId('layer').selectedOptions[0].text;
+    treatment.alt = labels[chosen] + ' ' + byId('layer').selectedOptions[0].text;
+    byId('treatment-label').textContent = labels[chosen];
+    byId('layer-note').textContent = notes[layer];
+    const scores = byId('scores');
+    scores.replaceChildren();
+    for (const arm of ['A0_s42', chosen]) {
+      const entry = reviewData[arm].find(row => row.frame === currentFrame);
+      const tr = scores.insertRow();
+      for (const item of [labels[arm], entry.psnr.toFixed(3), entry.ssim.toFixed(5), entry.lpips_alex.toFixed(5), entry.roi.rgb_mae.toFixed(5)]) {
+        tr.insertCell().textContent = item;
+      }
+      byId('group').textContent = (entry.roi.roi === 'parking' ? '停车区' : '近地面') +
+        '固定 ROI · ' + entry.roi.valid_pixels.toLocaleString('zh-CN') + ' 个有效像素';
+    }
+  }
+
+  for (const control of ['frame', 'layer', 'arm']) byId(control).addEventListener('change', update);
+  for (const button of document.querySelectorAll('[data-time]')) {
+    button.addEventListener('click', () => { byId('video').currentTime = Number(button.dataset.time); });
+  }
+  update();
+</script>
+</html>

@@ -1,0 +1,228 @@
+{
+  "convention": "T_destination_from_source, column vectors, right-handed, meters; quaternion xyzw",
+  "T_world_from_map": [
+    [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "T_map_from_level": [
+    [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0,
+      1.5313849354160025
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "T_level_from_fastlio_camera_init": [
+    [
+      0.7559014944708449,
+      -0.006220697844123261,
+      0.6546558130613944,
+      0.0
+    ],
+    [
+      -0.006220697844123261,
+      0.9998414694035755,
+      0.016683494215278462,
+      0.0
+    ],
+    [
+      -0.6546558130613944,
+      -0.016683494215278462,
+      0.7557429638744204,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "T_map_from_fastlio_camera_init": [
+    [
+      0.7559014944708449,
+      -0.006220697844123261,
+      0.6546558130613944,
+      0.0
+    ],
+    [
+      -0.006220697844123261,
+      0.9998414694035755,
+      0.016683494215278462,
+      0.0
+    ],
+    [
+      -0.6546558130613944,
+      -0.016683494215278462,
+      0.7557429638744204,
+      1.5313849354160025
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "T_imu_from_lidar": [
+    [
+      1,
+      0,
+      0,
+      -0.011
+    ],
+    [
+      0,
+      1,
+      0,
+      -0.02329
+    ],
+    [
+      0,
+      0,
+      1,
+      0.04412
+    ],
+    [
+      0,
+      0,
+      0,
+      1
+    ]
+  ],
+  "T_fastlio_camera_init_from_imu": "time-indexed survey pose from survey_poses.csv, LiDAR point time",
+  "T_map_from_base_link": "translation [x,y,floor(x,y)], Rz(yaw), virtual proxy, time-indexed patrol traces",
+  "T_base_link_from_body_box_center": [
+    [
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      0.31
+    ],
+    [
+      0,
+      0,
+      0,
+      1
+    ]
+  ],
+  "T_base_link_from_survey_sensor": null,
+  "T_map_from_RGB_Gaussian": null,
+  "survey_pose_n": 897,
+  "posed_LiDAR_rays_n": 2841690,
+  "gravity_lio_m_s2": [
+    6.4215230000000005,
+    0.1636485,
+    -7.4130875
+  ],
+  "gravity_map_m_s2": [
+    -8.326672684688674e-17,
+    2.7755575615628914e-17,
+    -9.80900630817095
+  ],
+  "gravity_samples_n": 200,
+  "gravity_angle_scatter_p50_p95_max_deg": [
+    0.04868420775527599,
+    0.10947654643150928,
+    0.12176832280748495
+  ],
+  "stage_gravity_m_s2": [
+    0,
+    0,
+    -9.809
+  ],
+  "gravity_source": "FAST_LIO IMU-derived state (solver-dependent, norm constrained)",
+  "scale_source": "Livox MID-360 meters and same-segment metric FAST-LIO odometry",
+  "map_grid_origin_xyz_m": [
+    -4.0,
+    -13.0,
+    -0.4
+  ],
+  "resolution_m": 0.1,
+  "ground_plane": {
+    "slope_xy": [
+      -0.007896682933131057,
+      0.0028330493890199593
+    ],
+    "intercept_m": -1.5313849354160025,
+    "normal_deviation_from_imu_up_deg": 0.4806718699393331,
+    "fit_tile_count": 878,
+    "inlier_tile_count": 850,
+    "train": {
+      "candidate_returns": 62087,
+      "residual_m_p50_p95_max": [
+        0.010776530830034714,
+        0.07190399841642496,
+        0.19807107502104948
+      ],
+      "support_8cm": 59587
+    },
+    "test": {
+      "candidate_returns": 22914,
+      "residual_m_p50_p95_max": [
+        0.00861746107078043,
+        0.08154427603506371,
+        0.168033274578415
+      ],
+      "support_8cm": 21738
+    },
+    "plane_in_world_z_equals_ax_by_plus_c": [
+      -0.007896682933131057,
+      0.0028330493890199593,
+      0.0
+    ],
+    "repeated_floor_cells": 8991
+  }
+}

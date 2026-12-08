@@ -1,0 +1,23 @@
+{
+  "run": "p0_patrol_01",
+  "stage_sha256": "6c43bddd0697c1276adfd262ddf7b0d3cd351a7e872942f82cbd60f237f33df0",
+  "meters_per_unit": 1.0,
+  "mesh_stats": {
+    "floor": {
+      "vertices_n": 21196,
+      "triangles_n": 42848,
+      "max_vertex_delta_m": 0.0
+    },
+    "obstacle": {
+      "vertices_n": 117356,
+      "triangles_n": 240036,
+      "max_vertex_delta_m": 0.0
+    },
+    "LiDAR_visual_points_n": 139710
+  },
+  "gravity_m_s2": [
+    0,
+    0,
+    -9.809000015258789
+  ]
+}

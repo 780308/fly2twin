@@ -1,0 +1,42 @@
+{
+  "occupancy.npz": {
+    "path": "/home/dongxianghong/projects/fly2twin_work/phase2_20261201/m6_floor9_02/occupancy_retry/occupancy.npz",
+    "sha256": "a3bdf5b5a4f531b16255c71992677c6788d4910559a6c8d59eb5548076b091d7"
+  },
+  "collision.npz": {
+    "path": "/home/dongxianghong/projects/fly2twin_work/phase2_20261201/m6_floor9_02/occupancy_retry/collision.npz",
+    "sha256": "a58a565741804f673fa1715cad77b9af9abb8e8765d25d6a2205b321e05542c4"
+  },
+  "floor_collision.ply": {
+    "path": "/home/dongxianghong/projects/fly2twin_work/phase2_20261201/m6_floor9_02/occupancy_retry/floor_collision.ply",
+    "sha256": "a1ebd7f98d5e439f63a24e19c65e293ea98658064dc55ef7437c86b6e0a3ca6a"
+  },
+  "obstacle_collision.ply": {
+    "path": "/home/dongxianghong/projects/fly2twin_work/phase2_20261201/m6_floor9_02/occupancy_retry/obstacle_collision.ply",
+    "sha256": "afcda619d4a8dc1b23496cbe1599ee814a4d9994130798f8572ff8c8df3e8888"
+  },
+  "original_scene.usda": {
+    "path": "/home/dongxianghong/projects/fly2twin_work/phase2_20261201/m6_floor9_02/isaac_05/floor9_metric_navigation.usda",
+    "sha256": "9d9e928639b3de6b2d0ac60feb0836da3348815253b8d0b344a49d12a6585ccd"
+  },
+  "recording/rays.npz": {
+    "path": "/home/dongxianghong/projects/fly2twin_work/phase2_20261201/m6_floor9_02/recording/rays.npz",
+    "sha256": "f7086c98f4c19d02b180c2caa63abb132c1409bf1853a61390fcbbc79aa03d45"
+  },
+  "recording/recording.json": {
+    "path": "/home/dongxianghong/projects/fly2twin_work/phase2_20261201/m6_floor9_02/recording/recording.json",
+    "sha256": "fcb6a304cbe140791df3bcc4331ed5b2160ea2d96af24eced2ee503848f0ccd8"
+  },
+  "path_tests/routes.json": {
+    "path": "/home/dongxianghong/projects/fly2twin_work/phase2_20261201/m6_floor9_02/path_tests/routes.json",
+    "sha256": "4568bb223e7849fec956071540672e5cceac93870bd23af5cd891298da68db43"
+  },
+  "inputs.sha256": {
+    "path": "/home/dongxianghong/projects/fly2twin_work/phase2_20261201/m6_floor9_02/inputs.sha256",
+    "sha256": "5a043f1bc75dd22bd104177a457e123cad53f5791694570c00d66f2110da4fd8"
+  },
+  "source_commit.txt": {
+    "path": "/home/dongxianghong/projects/fly2twin_work/phase2_20261201/m6_floor9_02/source_commit.txt",
+    "sha256": "9130f3a0c3fe475ef35b8425f1fe2096179d6248b543fa31bd8488a8bb723587"
+  }
+}

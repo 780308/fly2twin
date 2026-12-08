@@ -1,0 +1,268 @@
+{
+  "focus": {
+    "parking": {
+      "frame": "261",
+      "pts_s": "8.7",
+      "record_ns": "1785393541594065500",
+      "left_anchor_id": "941",
+      "right_anchor_id": "962",
+      "anchor_gap_s": "10.470620552",
+      "A0_alpha_below_0_1_fraction": "3.2096031325726575e-06",
+      "A0_mean_alpha_in_domain": "0.9838663907247085",
+      "A0_mean_rgb_change_8bit": "0.11048737213826469",
+      "A2_alpha_below_0_1_fraction": "0.0",
+      "A2_mean_alpha_in_domain": "0.9852609527969123",
+      "A2_mean_rgb_change_8bit": "0.10284276643447603",
+      "roi_pixels": 422501,
+      "paired_rgb_mae_8bit": 6.008599585168635,
+      "models": {
+        "A0": {
+          "mean_alpha": 0.9813944053317242,
+          "low_alpha_pct": 0.000710057490988187
+        },
+        "A2": {
+          "mean_alpha": 0.9819173046626041,
+          "low_alpha_pct": 0.0
+        }
+      }
+    },
+    "ground": {
+      "frame": "1825",
+      "pts_s": "60.833333333333336",
+      "record_ns": "1785393593752743257",
+      "left_anchor_id": "1046",
+      "right_anchor_id": "1061",
+      "anchor_gap_s": "7.554136301",
+      "A0_alpha_below_0_1_fraction": "1.0698677108575526e-06",
+      "A0_mean_alpha_in_domain": "0.9595541378759498",
+      "A0_mean_rgb_change_8bit": "0.6778825583186432",
+      "A2_alpha_below_0_1_fraction": "0.0009575316012175094",
+      "A2_mean_alpha_in_domain": "0.9382931141740796",
+      "A2_mean_rgb_change_8bit": "2.468928100771877",
+      "roi_pixels": 419483,
+      "paired_rgb_mae_8bit": 14.570786738278628,
+      "models": {
+        "A0": {
+          "mean_alpha": 0.9569715064290389,
+          "low_alpha_pct": 0.0
+        },
+        "A2": {
+          "mean_alpha": 0.9059660039975446,
+          "low_alpha_pct": 0.21335787147512536
+        }
+      }
+    }
+  },
+  "blind_labels": {
+    "model X": "A2",
+    "model Y": "A0"
+  },
+  "arms": {
+    "A0": {
+      "render_receipt": {
+        "path": "/home/dongxianghong/projects/fly2twin_work/phase4_20261208/s_ablation_01/S80/walkthrough/render_receipt.json",
+        "sha256": "2d6fecc28e0fd9b24da345a6e2dc90918ca2e3dbd38f02a008d83f9fd8aed4c6",
+        "bytes": 13846
+      },
+      "decode_receipt": {
+        "path": "/home/dongxianghong/projects/fly2twin_work/phase4_20261208/s_ablation_01/S80/walkthrough/decode_receipt.json",
+        "sha256": "3430c1565cd333d031bf6268ea8c8073c16821f1cd29559ed9d5b2440c167c43",
+        "bytes": 3079
+      },
+      "means": {
+        "mean_alpha_in_domain": 0.972253478064957,
+        "mean_rgb_change_8bit": 1.2266651588688704,
+        "alpha_below_0_1_fraction": 0.00019353002622407003
+      },
+      "mean_low_alpha_fraction": 0.0001934315376611061,
+      "worst_alpha_frame": {
+        "mean_alpha_in_domain": 0.9212413779938071,
+        "alpha_below_0_1_fraction": 0.010716864859660103,
+        "alpha_at_least_0_5_fraction": 0.9433280374881646,
+        "central_alpha_below_0_1_fraction": 0.00025177001953125,
+        "mean_rgb_change_8bit": 1.3264132536925157,
+        "duplicate_raw_rgb_of_previous": false,
+        "frame": 1738,
+        "pts_s": 57.93333333333333,
+        "record_ns": 1785393590851333433,
+        "capture_elapsed_s": 57.961497405,
+        "left_anchor_id": 1046,
+        "right_anchor_id": 1061,
+        "interpolation_fraction": 0.26266287447544956,
+        "anchor_gap_s": 7.554136301,
+        "nearest_train_id": 1046,
+        "nearest_train_distance_scene_unit": 0.013806495936191208,
+        "nearest_train_rotation_deg": 0.8867476116004424,
+        "within_capture_corridor": true,
+        "translation_speed_scene_unit_per_s": 0.006958248907319286,
+        "rotation_speed_deg_per_s": 0.4469063416556309
+      },
+      "duplicate_raw_rgb_frame_count": 0
+    },
+    "A2": {
+      "render_receipt": {
+        "path": "/home/dongxianghong/projects/fly2twin_work/phase5_20261208/p1_rgb_01/A2_s42/walkthrough/render_receipt.json",
+        "sha256": "4f4564b1f53a75cddfa22d7397d45cb6d8be520555679cd3ba1c87fc5a5270b0",
+        "bytes": 13769
+      },
+      "decode_receipt": {
+        "path": "/home/dongxianghong/projects/fly2twin_work/phase5_20261208/p1_rgb_01/A2_s42/walkthrough/decode_receipt.json",
+        "sha256": "5e33dc18d9a97bcbac7f2ca8bf66da26f387451e63b5b5b8fd91da73a5519534",
+        "bytes": 3077
+      },
+      "means": {
+        "mean_alpha_in_domain": 0.9703269646226794,
+        "mean_rgb_change_8bit": 1.255512254636176,
+        "alpha_below_0_1_fraction": 0.0006103540816526305
+      },
+      "mean_low_alpha_fraction": 0.0006100500024317031,
+      "worst_alpha_frame": {
+        "mean_alpha_in_domain": 0.9330076823843869,
+        "alpha_below_0_1_fraction": 0.016132535212021033,
+        "alpha_at_least_0_5_fraction": 0.9607925580002032,
+        "central_alpha_below_0_1_fraction": 0.0,
+        "mean_rgb_change_8bit": 0.6849623759890923,
+        "duplicate_raw_rgb_of_previous": false,
+        "frame": 1699,
+        "pts_s": 56.63333333333333,
+        "record_ns": 1785393589550701443,
+        "capture_elapsed_s": 56.660865415,
+        "left_anchor_id": 1046,
+        "right_anchor_id": 1061,
+        "interpolation_fraction": 0.09048806346127379,
+        "anchor_gap_s": 7.554136301,
+        "nearest_train_id": 1046,
+        "nearest_train_distance_scene_unit": 0.004756374812949279,
+        "nearest_train_rotation_deg": 0.3054869262029795,
+        "within_capture_corridor": true,
+        "translation_speed_scene_unit_per_s": 0.006958248907320185,
+        "rotation_speed_deg_per_s": 0.44690634018910635
+      },
+      "duplicate_raw_rgb_frame_count": 0
+    }
+  },
+  "trajectory": {
+    "path": "/home/dongxianghong/projects/fly2twin_work/phase5_20261208/p1_rgb_01/A2_s42/walkthrough/timeline.npz",
+    "sha256": "5a3f0af23791fe8b6978c91ec124c800c6203fe7561575ba6637017db4acae2a",
+    "bytes": 345325
+  },
+  "video": {
+    "path": "/home/dongxianghong/projects/fly2twin_work/phase5_20261208/p1_rgb_01/paired_walkthrough.mp4",
+    "sha256": "e3cffd86bbec483fc045a581160c3249a7b92b3ceb46af99299b71f5aa8f186c",
+    "bytes": 23783210
+  },
+  "encode_command": [
+    "/home/dongxianghong/projects/s20_work/vidmap_s20_pilot/environment/vidmap-py310/bin/ffmpeg",
+    "-hide_banner",
+    "-loglevel",
+    "error",
+    "-nostdin",
+    "-n",
+    "-i",
+    "/home/dongxianghong/projects/fly2twin_work/phase4_20261208/s_ablation_01/S80/walkthrough/walkthrough.mp4",
+    "-i",
+    "/home/dongxianghong/projects/fly2twin_work/phase5_20261208/p1_rgb_01/A2_s42/walkthrough/walkthrough.mp4",
+    "-filter_complex_threads",
+    "2",
+    "-filter_complex",
+    "[0:v]drawtext=text=A0 - 80 RGB + 80 Depth:fontsize=30:fontcolor=white:box=1:boxcolor=black@0.8:boxborderw=8:x=20:y=20[out0];[1:v]drawtext=text=A2 - 84 RGB + 80 Depth:fontsize=30:fontcolor=white:box=1:boxcolor=black@0.8:boxborderw=8:x=20:y=20[out1];[out0][out1]hstack=inputs=2[v]",
+    "-map",
+    "[v]",
+    "-an",
+    "-c:v",
+    "libx264",
+    "-threads",
+    "3",
+    "-preset",
+    "veryfast",
+    "-crf",
+    "18",
+    "-pix_fmt",
+    "yuv420p",
+    "-movflags",
+    "+faststart",
+    "/home/dongxianghong/projects/fly2twin_work/phase5_20261208/p1_rgb_01/paired_walkthrough.mp4"
+  ],
+  "probe": {
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+        "profile": "High",
+        "codec_type": "video",
+        "codec_tag_string": "avc1",
+        "codec_tag": "0x31637661",
+        "mime_codec_string": "avc1.640028",
+        "width": 2048,
+        "height": 1024,
+        "coded_width": 2048,
+        "coded_height": 1024,
+        "has_b_frames": 2,
+        "pix_fmt": "yuv420p",
+        "level": 40,
+        "chroma_location": "left",
+        "field_order": "progressive",
+        "is_avc": "true",
+        "nal_length_size": "4",
+        "id": "0x1",
+        "r_frame_rate": "30/1",
+        "avg_frame_rate": "30/1",
+        "time_base": "1/15360",
+        "start_pts": 0,
+        "start_time": "0.000000",
+        "duration_ts": 1006080,
+        "duration": "65.500000",
+        "bit_rate": "2901799",
+        "bits_per_raw_sample": "8",
+        "nb_frames": "1965",
+        "extradata_size": 45,
+        "disposition": {
+          "default": 1,
+          "dub": 0,
+          "original": 0,
+          "comment": 0,
+          "lyrics": 0,
+          "karaoke": 0,
+          "forced": 0,
+          "hearing_impaired": 0,
+          "visual_impaired": 0,
+          "clean_effects": 0,
+          "attached_pic": 0,
+          "timed_thumbnails": 0,
+          "non_diegetic": 0,
+          "captions": 0,
+          "descriptions": 0,
+          "metadata": 0,
+          "dependent": 0,
+          "still_image": 0,
+          "multilayer": 0
+        },
+        "tags": {
+          "language": "und",
+          "handler_name": "VideoHandler",
+          "encoder": "Lavc63.1.101 libx264"
+        }
+      }
+    ]
+  },
+  "full_decode": {
+    "frame": "1965",
+    "fps": "799.15",
+    "stream_0_0_q": "-0.0",
+    "bitrate": "N/A",
+    "total_size": "N/A",
+    "out_time_us": "65500000",
+    "out_time_ms": "65500000",
+    "out_time": "00:01:05.500000",
+    "dup_frames": "0",
+    "drop_frames": "0",
+    "speed": "26.6x",
+    "progress": "end"
+  },
+  "paired_walkthrough_metrics": {
+    "path": "/home/dongxianghong/projects/fly2twin_work/phase5_20261208/p1_rgb_01/paired_walkthrough_metrics.csv",
+    "sha256": "f250d11c4f5a827874bbd9f4101c15eb2e11c82952e07011502dd936416610ff",
+    "bytes": 333312
+  }
+}

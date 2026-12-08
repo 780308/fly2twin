@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>S20 九楼巡检回放</title>
+<style>
+:root{color-scheme:dark;--bg:#09131c;--panel:#0f1f2b;--line:#304655;--muted:#a1bbc7;--text:#e2f9f3;--route:#6df5d2;--amber:#ffc66a;--red:#ff7068;font-family:"Noto Sans CJK SC","Microsoft YaHei",system-ui,sans-serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text)}
+main{margin:auto;max-width:1312px;padding:36px 36px 50px}
+header{border-bottom:1px solid var(--line);padding-bottom:22px}
+h1{font-size:clamp(2rem,4vw,3.95rem);letter-spacing:-.045em;margin:3px 0;line-height:1.13;font-weight:750}
+h2{font-size:1.02rem;margin:0}p{margin:5px 0;line-height:1.55}
+.brand{color:var(--route);font-size:.8rem;letter-spacing:.14em}
+.meta,.hint{color:var(--muted);font-size:.87rem}.hint{min-height:1.2em}
+a{color:var(--route);text-underline-offset:.3em}
+.summary{display:flex;gap:30px;flex-wrap:wrap;padding:19px 0;border-bottom:1px solid var(--line);font-size:.78rem;color:var(--muted)}
+.summary span{display:block;margin-top:2px;color:var(--text);font-size:1.38rem;font-variant-numeric:tabular-nums}
+.controls{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:20px 0 10px}
+.controls label{display:flex;align-items:center;gap:8px;font-size:.89rem}
+button,select{min-height:39px;border:1px solid var(--line);border-radius:7px;padding:0 12px;background:var(--panel);color:var(--text);font:inherit}
+button:disabled{opacity:.5}
+input[type=range]{accent-color:var(--route);flex:1;min-width:100px}
+input[type=checkbox]{accent-color:var(--route)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:13px;margin-top:17px}
+.panel{border:1px solid var(--line);background:var(--panel);border-radius:12px;overflow:hidden;margin:0}
+.panel h2{padding:11px 14px;border-bottom:1px solid var(--line)}
+canvas{display:block;width:100%;aspect-ratio:4/3}
+.legend{margin-top:10px;display:flex;gap:15px;flex-wrap:wrap;color:var(--muted);font-size:.78rem}
+.dot{display:inline-block;width:9px;height:9px;border-radius:2px;margin-right:6px}
+.readout{margin-top:14px;border:1px solid var(--line);border-radius:9px;padding:12px 15px;min-height:51px;font-size:.89rem;font-variant-numeric:tabular-nums}
+details{padding:13px 0;border-bottom:1px solid var(--line);margin-top:5px}
+summary{cursor:pointer;font-size:.94rem;color:var(--muted)}
+.aux-grid{display:grid;gap:14px;grid-template-columns:repeat(3,1fr);margin-top:12px}
+.aux-grid img{width:100%;border-radius:6px;display:block}
+.aux-grid figure{margin:0}.aux-grid figcaption{font-size:.74rem;color:var(--muted);margin-top:5px}
+@media(max-width:780px){main{padding:24px 17px}.grid{grid-template-columns:1fr}.aux-grid{grid-template-columns:1fr}.controls{gap:8px}.summary{gap:12px 24px}}
+</style>
+</head>
+<body>
+<main>
+<header><p class="brand">FLY2TWIN / PHASE V</p><h1>S20 九楼巡检回放</h1><p class="meta">Livox MID-360 · FAST-LIO 米制地图 · Isaac Sim CPU PhysX · provisional 运动学代理</p></header>
+<div class="summary" aria-label="验收结果"><div>闭环回差<span id="closure">—</span></div><div>局部重规划<span id="replans">—</span></div><div>目标拒绝<span id="refusal">—</span></div><div>碰撞执行数<span id="collisions">—</span></div></div>
+<div class="controls">
+<label for="case-select">测试用例 <select id="case-select"></select></label>
+<button type="button" id="play">播放</button>
+<input id="seek" type="range" min="0" value="0" aria-label="轨迹帧">
+<label><input id="inflation" type="checkbox" checked>可行中心区域</label>
+</div>
+<p class="hint" id="description"></p>
+<div class="grid">
+<figure class="panel"><h2>俯视导航地图</h2><canvas id="map" width="480" height="360" aria-label="三态地图、规划与实际轨迹"></canvas></figure>
+<figure class="panel"><h2>LiDAR 几何与实际状态</h2><canvas id="scan" width="480" height="360" aria-label="LiDAR 三维斜视图和代理轨迹"></canvas></figure>
+</div>
+<div class="legend" aria-label="地图图例">
+<span><i class="dot" style="background:#377870"></i>自由</span><span><i class="dot" style="background:#e0734d"></i>占据</span>
+<span><i class="dot" style="background:#1d2d3a;border:1px solid #526979"></i>未知</span><span><i class="dot" style="background:#73b1aa"></i>可行中心</span>
+<span><i class="dot" style="background:#ffc66a"></i>规划路径</span><span><i class="dot" style="background:#6df5d2"></i>执行轨迹</span>
+<span><i class="dot" style="background:#ff7068"></i>封路用挡块 / 原路线</span>
+</div>
+<div class="readout" id="readout" aria-live="polite"></div>
+<details><summary>坐标与地图数据</summary>
+<p class="meta">世界与地图重合，单位米。Z 轴根据末 200 个 FAST-LIO IMU 重力状态估计对齐。黄色线路为地图规划，绿色线路来自 CPU PhysX 状态读回。</p>
+<p><a href="package/coordinates.json">坐标变换</a> · <a href="package/scene.usdc">USD 场景</a> · <a href="package/waypoints.csv">Waypoint</a> · <a href="execution/collision_report.json">碰撞与净距报告</a> · <a href="patrol.mp4">巡检视频</a></p>
+</details>
+<details id="rgb-detail"><summary>原始 RGB 参考图</summary><p class="meta">高激励窗的历史 cam0 画面独立展示。RGB–LiDAR 绑定未通过，地图采用 LiDAR 证据。</p><div id="rgb" class="aux-grid"></div></details>
+</main>
+<script>
+"use strict";
+const data=/*__PATROL_DATA__*/;
+const selection=document.getElementById("case-select");
+const seek=document.getElementById("seek");
+const play=document.getElementById("play");
+const inflation=document.getElementById("inflation");
+const map=document.getElementById("map").getContext("2d");
+const scan=document.getElementById("scan").getContext("2d");
+const report=data.summary.case_stats;
+document.getElementById("closure").textContent=(data.cases[0].metrics.closed_loop_xyz_error_m*1000).toFixed(2)+" mm";
+document.getElementById("replans").textContent=report.local_replans_successful+" / "+report.local_replans_executed;
+document.getElementById("refusal").textContent=(report.goal_rejections.unknown.rejected_n+report.goal_rejections.occupied.rejected_n)+" / "+(report.goal_rejections.unknown.tested_n+report.goal_rejections.occupied.tested_n);
+document.getElementById("collisions").textContent=data.summary.executions.filter(x=>x.body_hit_ticks_n).length+" / "+report.executed;
+const cache={};
+for(const c of data.cases){
+  selection.add(new Option(c.label,c.id));
+  cache[c.id]={};
+  for(const key of ["map","inflated_map","geometry"]) {
+    const image=new Image();
+    image.onload=()=>{if(selection.value===c.id)draw()};
+    image.src=c[key];
+    cache[c.id][key]=image;
+  }
+}
+for(const still of data.rgb){
+  const figure=document.createElement("figure");
+  const image=new Image();
+  image.src=still.src;image.alt="独立 cam0 原始帧 "+still.filename;
+  const caption=document.createElement("figcaption");
+  caption.textContent="cam0 "+still.filename+" · source index "+still.raw_rgb_index;
+  figure.append(image,caption);document.getElementById("rgb").append(figure);
+}
+let playing=false, last=0;
+const current=()=>data.cases.find(c=>c.id===selection.value);
+const pixels=(p,v)=>[(p[0]-v[0])*v[2],(v[1]-p[1])*v[2]];
+const proj=(p,m)=>m.map(v=>p[0]*v[0]+p[1]*v[1]+p[2]*v[2]+v[3]);
+function line(ctx,points,color,width,dashes=[]){
+  if(points.length<2)return;
+  ctx.beginPath();ctx.setLineDash(dashes);ctx.strokeStyle=color;ctx.lineWidth=width;ctx.lineJoin="round";
+  points.forEach((p,i)=>i?ctx.lineTo(...p):ctx.moveTo(...p));ctx.stroke();ctx.setLineDash([]);
+}
+function ring(ctx,p,color,radius){
+  ctx.beginPath();ctx.arc(p[0],p[1],radius,0,Math.PI*2);ctx.fillStyle=color;ctx.fill();
+  ctx.strokeStyle="#09131c";ctx.lineWidth=2;ctx.stroke();
+}
+function draw(){
+  const c=current(); if(!c)return;
+  const n=Math.min(+seek.value,c.trace.length-1);
+  const img=cache[c.id][inflation.checked?"inflated_map":"map"], geom=cache[c.id].geometry;
+  map.fillStyle="#1d2d3a";map.fillRect(0,0,480,360);
+  scan.fillStyle="#0f1f2b";scan.fillRect(0,0,480,360);
+  if(img.complete&&img.naturalWidth)map.drawImage(img,0,0);
+  if(geom.complete&&geom.naturalWidth)scan.drawImage(geom,0,0);
+  if(c.barrier){
+    const [lo,hi]=c.barrier, a=pixels(lo,c.view),b=pixels(hi,c.view);
+    map.fillStyle="#ff7068";map.fillRect(a[0],b[1],b[0]-a[0],a[1]-b[1]);
+    const slab=[[lo[0],lo[1],0],[hi[0],hi[1],0],[hi[0],hi[1],.8],[lo[0],lo[1],.8]].map(p=>proj(p,c.matrix));
+    scan.beginPath();slab.forEach((p,i)=>i?scan.lineTo(...p):scan.moveTo(...p));scan.fillStyle="#ff7068";scan.fill();
+  }
+  line(map,c.nominal.map(p=>pixels(p,c.view)),"#ff7068",2,[5,5]);
+  line(map,c.reference.map(p=>pixels(p,c.view)),"#ffc66a",2);
+  line(scan,c.reference.map(p=>proj([p[0],p[1],p[2]+.05],c.matrix)),"#ffc66a",2);
+  c.waypoints.forEach((p,i)=>{
+    const pt=pixels(p,c.view);
+    ring(map,pt,i===1&&!c.trace.length?"#ff7068":"#ffc66a",5.8);
+    map.font="13px sans-serif";map.fillStyle="#e2f9f3";
+    map.fillText(c.id==="closed_loop"?"W"+i:i?"目标":"起点",pt[0]+8,pt[1]-8);
+  });
+  line(map,[[18,332],[18+c.view[2],332]],"#e2f9f3",2);
+  map.font="12px sans-serif";map.fillStyle="#e2f9f3";map.fillText("1 m",18,348);map.fillText("↑ +Y",18,25);
+  if(n>=0){
+    const trace=c.trace.slice(0,n+1);
+    line(map,trace.map(p=>pixels(p.slice(1,3),c.view)),"#6df5d2",3);
+    line(scan,trace.map(p=>proj([p[1],p[2],p[3]+.05],c.matrix)),"#6df5d2",3);
+    const [t,x,y,z,yaw,v,min]=trace[n], pt=pixels([x,y],c.view);
+    ring(map,pt,"#6df5d2",6.5);
+    line(map,[pt,[pt[0]+14*Math.cos(yaw),pt[1]-14*Math.sin(yaw)]],"#e2f9f3",2);
+    ring(scan,proj([x,y,z+.21],c.matrix),"#6df5d2",7);
+    document.getElementById("readout").textContent=
+      "模拟 "+t.toFixed(2)+" / "+c.trace.at(-1)[0].toFixed(2)+" s　·　[x, y, z] = ["+[x,y,z].map(v=>v.toFixed(2)).join(", ")+
+      "] m　·　速度指令 "+v.toFixed(2)+" m/s　·　此刻包络净距 "+min.toFixed(3)+" m";
+  }else{
+    document.getElementById("readout").textContent="规划拒绝目标，机器人保持起点。";
+  }
+}
+function reset(){
+  const c=current();
+  playing=false;play.textContent="播放";play.disabled=!c.trace.length;
+  seek.max=Math.max(0,c.trace.length-1);seek.value=0;seek.disabled=!c.trace.length;
+  document.getElementById("description").textContent=c.note;
+  draw();
+}
+selection.addEventListener("change",reset);
+inflation.addEventListener("change",draw);
+seek.addEventListener("input",draw);
+function advance(time){
+  if(!playing)return;
+  if(time-last>=28){
+    const next=Math.min(+seek.max,+seek.value+2);
+    seek.value=next;draw();last=time;
+    if(next===+seek.max){playing=false;play.textContent="播放";return;}
+  }
+  requestAnimationFrame(advance);
+}
+play.addEventListener("click",()=>{
+  playing=!playing;play.textContent=playing?"暂停":"播放";
+  if(playing){if(seek.value===seek.max)seek.value=0;last=0;requestAnimationFrame(advance);}
+});
+reset();
+</script>
+</body>
+</html>

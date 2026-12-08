@@ -1,0 +1,168 @@
+{
+  "schema": "p1-execution-receipt/v1",
+  "run": "phase5_20261208/p1_rgb_01",
+  "design_frozen_utc": "Tue Dec  8 04:28:31 UTC 2026",
+  "source_commit": "4466a0255ed2ba3484ced01814605ab62a5d8757",
+  "plan": {
+    "path": "study/phase5/2026-12-08/P1_s20_rgb_coverage/experiment_design.md",
+    "bytes": 4237,
+    "sha256": "b67d1b92701b3de0dc92a5641eaab7a78d186f9eec359ba7f7c011b539ddcc11"
+  },
+  "preflight": {
+    "path": "../fly2twin_work/phase5_20261208/p1_rgb_01/preflight.log",
+    "bytes": 2370,
+    "sha256": "ea4e5c11886c71ca01ad4dfe46386c6a00757dcb414ce631a6c7a5d7de21f6a9"
+  },
+  "input": {
+    "path": "../fly2twin_work/phase5_20261208/p1_rgb_01/input_receipt.json",
+    "bytes": 17976,
+    "sha256": "9d6bfc6f342bd08e2899203ca4761ea36e452236828d9e08656bb52e9060fe5e"
+  },
+  "stages": {
+    "A0_s42/evaluate": {
+      "started_utc": "2026-12-08T04:32:57Z",
+      "command": "python -u /home/dongxianghong/projects/fly2twin_phase5_20261208/study/phase5/2026-12-08/P1_s20_rgb_coverage/evaluate.py evaluate A0_s42 --run /home/dongxianghong/projects/fly2twin_phase5_20261208/../fly2twin_work/phase5_20261208/p1_rgb_01 ",
+      "finished_utc": "2026-12-08T04:33:11Z",
+      "exit_code": "0",
+      "receipt": {
+        "path": "../fly2twin_work/phase5_20261208/p1_rgb_01/A0_s42/process/evaluate.status",
+        "bytes": 327,
+        "sha256": "d1b701c60aafbc6cafe6b76d229615f4fcd02f8b691c8b368effe775449bbb43"
+      },
+      "log": {
+        "path": "../fly2twin_work/phase5_20261208/p1_rgb_01/A0_s42/process/evaluate.log",
+        "bytes": 5732,
+        "sha256": "0a0ff17eef7ca135731726299cae070398fd348dac16f76dba9dff2f480aabe0"
+      }
+    },
+    "A1_s42/evaluate": {
+      "started_utc": "2026-12-08T04:33:11Z",
+      "command": "python -u /home/dongxianghong/projects/fly2twin_phase5_20261208/study/phase5/2026-12-08/P1_s20_rgb_coverage/evaluate.py evaluate A1_s42 --run /home/dongxianghong/projects/fly2twin_phase5_20261208/../fly2twin_work/phase5_20261208/p1_rgb_01 ",
+      "finished_utc": "2026-12-08T04:33:15Z",
+      "exit_code": "0",
+      "receipt": {
+        "path": "../fly2twin_work/phase5_20261208/p1_rgb_01/A1_s42/process/evaluate.status",
+        "bytes": 327,
+        "sha256": "e9672bc58982d7e210011470967758d6c1076a9515281d62b711a64014dd4d9e"
+      },
+      "log": {
+        "path": "../fly2twin_work/phase5_20261208/p1_rgb_01/A1_s42/process/evaluate.log",
+        "bytes": 5608,
+        "sha256": "b6a4f5c79362a76d97f418aafe4b79b383a1121704ca8430c38d87ce17bf6389"
+      }
+    },
+    "A2_s42/decode": {
+      "started_utc": "2026-12-08T04:33:39Z",
+      "command": "python -u /home/dongxianghong/projects/fly2twin_phase5_20261208/study/phase5/2026-12-08/P1_s20_rgb_coverage/evaluate.py decode A2_s42 --run /home/dongxianghong/projects/fly2twin_phase5_20261208/../fly2twin_work/phase5_20261208/p1_rgb_01 ",
+      "finished_utc": "2026-12-08T04:33:43Z",
+      "exit_code": "0",
+      "receipt": {
+        "path": "../fly2twin_work/phase5_20261208/p1_rgb_01/A2_s42/process/decode.status",
+        "bytes": 325,
+        "sha256": "8e014fce0fd27d8de141b52eb2ec0c97bbe3e595af068fc66593a4c8d717e10b"
+      },
+      "log": {
+        "path": "../fly2twin_work/phase5_20261208/p1_rgb_01/A2_s42/process/decode.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "A2_s42/evaluate": {
+      "started_utc": "2026-12-08T04:33:15Z",
+      "command": "python -u /home/dongxianghong/projects/fly2twin_phase5_20261208/study/phase5/2026-12-08/P1_s20_rgb_coverage/evaluate.py evaluate A2_s42 --run /home/dongxianghong/projects/fly2twin_phase5_20261208/../fly2twin_work/phase5_20261208/p1_rgb_01 ",
+      "finished_utc": "2026-12-08T04:33:20Z",
+      "exit_code": "0",
+      "receipt": {
+        "path": "../fly2twin_work/phase5_20261208/p1_rgb_01/A2_s42/process/evaluate.status",
+        "bytes": 327,
+        "sha256": "8d734aeb4a25d0266fcc46f2d61b7e19bcfa0a2510620f52672f1a17f3a745b5"
+      },
+      "log": {
+        "path": "../fly2twin_work/phase5_20261208/p1_rgb_01/A2_s42/process/evaluate.log",
+        "bytes": 5738,
+        "sha256": "0362fd97443f7c85465a84a733ec7dc658057ff5068ef1de905c2c89b5da5069"
+      }
+    },
+    "A2_s42/train": {
+      "started_utc": "2026-12-08T04:31:34Z",
+      "command": "python -u /home/dongxianghong/projects/fly2twin_phase5_20261208/study/phase5/2026-12-08/P1_s20_rgb_coverage/train.py A2_s42 --run /home/dongxianghong/projects/fly2twin_phase5_20261208/../fly2twin_work/phase5_20261208/p1_rgb_01 ",
+      "finished_utc": "2026-12-08T04:32:13Z",
+      "exit_code": "0",
+      "receipt": {
+        "path": "../fly2twin_work/phase5_20261208/p1_rgb_01/A2_s42/process/train.status",
+        "bytes": 315,
+        "sha256": "6efe4b4a15605af1b6d31106c6708082215cef0d0603740cdd8dcaa4fbbf1802"
+      },
+      "log": {
+        "path": "../fly2twin_work/phase5_20261208/p1_rgb_01/A2_s42/process/train.log",
+        "bytes": 2224,
+        "sha256": "f08054a946420fb0618e897edf6b7cef260a938fa02b925bb4bae4249a83269b"
+      }
+    },
+    "A2_s42/walkthrough": {
+      "started_utc": "2026-12-08T04:33:21Z",
+      "command": "python -u /home/dongxianghong/projects/fly2twin_phase5_20261208/study/phase5/2026-12-08/P1_s20_rgb_coverage/evaluate.py walkthrough A2_s42 --run /home/dongxianghong/projects/fly2twin_phase5_20261208/../fly2twin_work/phase5_20261208/p1_rgb_01 ",
+      "finished_utc": "2026-12-08T04:33:39Z",
+      "exit_code": "0",
+      "receipt": {
+        "path": "../fly2twin_work/phase5_20261208/p1_rgb_01/A2_s42/process/walkthrough.status",
+        "bytes": 330,
+        "sha256": "10beef809761b7023149f1ad8b18e1af9c9d1a830cfae729de6e2f10faf838e0"
+      },
+      "log": {
+        "path": "../fly2twin_work/phase5_20261208/p1_rgb_01/A2_s42/process/walkthrough.log",
+        "bytes": 358,
+        "sha256": "062cfcc465674ea2481326776838fa69b043b29d6c197e533536e60ba0883462"
+      }
+    }
+  },
+  "candidate_and_fixed_aggregate_replay": {
+    "path": "../fly2twin_work/phase5_20261208/p1_rgb_input_replay/parity.log",
+    "bytes": 93,
+    "sha256": "f1e0e53d7d729de5d7c3f02c1453de26fea49c7838c0a3668aa768bd71ac1a19"
+  },
+  "cpu_tests": {
+    "path": "../fly2twin_work/phase5_20261208/p1_rgb_01/core_tests.log",
+    "bytes": 2832,
+    "sha256": "102d6346c12b425eb413861affb55ff77fe4cf2a101c4b07386fcc8217e8cd3e"
+  },
+  "gates": {
+    "P1-A": "complete",
+    "P1-B": "complete_measurement_gate_failed",
+    "P1-C": "stopped_preregistered_gate"
+  },
+  "next_seed_launched": false,
+  "matched_depth_launched": false,
+  "browser": {
+    "path": "../fly2twin_work/phase5_20261208/p1_rgb_01/browser_validation.json",
+    "bytes": 5741,
+    "sha256": "dfa437a433a979ed1ef9b01edbe88763c3346b496d56404f2f4f64339b39705a"
+  },
+  "browser_failure_history": {
+    "1": "system Node rejected Playwright-era JavaScript; used existing project Node v22.20.0",
+    "2": "MP4 seek remained pending on the initial HTTP server; package now uses existing Range-aware S20 handler",
+    "3": "point-view screenshot timed out at full drawing resolution after the browser had entered point mode",
+    "4": "browser succeeded on both layers; final screenshot additionally waits for the load overlay to fade",
+    "5": "final functional verification with unobstructed screenshots"
+  },
+  "model": {
+    "path": "../fly2twin_work/phase5_20261208/p1_rgb_01/A2_s42/export/gaussians.ply",
+    "bytes": 173308147,
+    "sha256": "0c49008241bbfbf96882c85cabbbb22db8fbbce1c0c2067c26377a21b78658fe"
+  },
+  "cloud": {
+    "path": "../fly2twin_work/phase5_20261208/p1_rgb_01/A2_s42/export/cloud.ply",
+    "bytes": 3426375,
+    "sha256": "aa6f3dba099c609a8210f2a7e071a7f7da85bea698cb3e35b84c519da904da28"
+  },
+  "review": {
+    "path": "../fly2twin_work/phase5_20261208/p1_rgb_01/review/index.html",
+    "bytes": 6436,
+    "sha256": "4790e4bdc0ee254e7668d7371739b5321b9fbd81a85ae2e6413d37e5483315e5"
+  },
+  "video": {
+    "path": "../fly2twin_work/phase5_20261208/p1_rgb_01/paired_walkthrough.mp4",
+    "bytes": 23783210,
+    "sha256": "e3cffd86bbec483fc045a581160c3249a7b92b3ceb46af99299b71f5aa8f186c"
+  }
+}

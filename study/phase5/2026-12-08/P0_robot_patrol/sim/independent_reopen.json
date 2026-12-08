@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "matched_trajectory_sha256_count": 6,
+  "trajectory_count": 6,
+  "source_stage_sha256": "6c43bddd0697c1276adfd262ddf7b0d3cd351a7e872942f82cbd60f237f33df0",
+  "original_historical_usda_present": false,
+  "input_files": [
+    "collision.npz",
+    "coordinates.json",
+    "navigation.json",
+    "routes.json",
+    "scene.usdc",
+    "traversability.npz"
+  ],
+  "evidence": "/home/dongxianghong/projects/fly2twin_work/phase5_20261208/p0_reopen_01/execution/physx_execution.json",
+  "matching_trajectory_sha256": {
+    "closed_loop": "99083dd56a155b46b72e94601ef799f155c7fa3ee6ae514484100f881ecebefb",
+    "alternative_1": "c261e2c8f49fec0ba1936f9c69d68c5fefb4a2681f253fdfbf6b88c6c8423771",
+    "alternative_2": "3bcfc74e2e33736da35bab5466d4ba639f95398dc24e1039d98983235931e41b",
+    "alternative_3": "39e4801779a52b6d6ddfe12368a698c2c3ff7a24652288e1ea7c28c325c3645c",
+    "alternative_4": "a6363ad31e4869a47878d031988d6388ed8288ad5ea3e8755a6f52adc39037ef",
+    "narrow_passage": "a75b1da0c50c4e9b7062d77b800173e22a6cfa1219e708582e9234c59172121a"
+  }
+}

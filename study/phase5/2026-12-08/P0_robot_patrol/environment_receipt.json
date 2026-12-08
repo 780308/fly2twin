@@ -1,0 +1,44 @@
+{
+  "host_gpu_seen": "NVIDIA RTX PRO 6000 Blackwell Workstation Edition, 97887 MiB",
+  "gpu_used": false,
+  "isaac_versions_local_images": [
+    "5.0.0 (executed)",
+    "5.1.0 (inventory)",
+    "6.0.0 (inventory)"
+  ],
+  "isaac_build": "5.0.0-rc.45+release.23960.184afb15.gl",
+  "kit_build": "107.3.1+production.206797.8131b85d.gl",
+  "isaac_img_id": "sha256:09619306e2f2ac8ab7f8ee9ebd2e4182e7cbf122148f706e9e8aa5caa3980da9",
+  "engine": "CPU PhysX kinematic targets + rigid body state readback",
+  "runtime": "Docker runc, network none, no NVIDIA devices, MBP CPU dynamics",
+  "host_programs": {
+    "ros2": "not found on host PATH",
+    "gazebo_ignition_webots": "host CLI and dpkg package checks found none",
+    "open3d": "not importable in Python 3.11 native and system Python; checked Isaac image lacks Open3D under surveyed folders",
+    "ros_noetic": "local conda environment li_init_ros1 with roscore, ros-base 1.5.0 and roscpp 1.17.4",
+    "ros2_bridge": "Isaac Docker image bundles ROS 2 bridge extension; no configured Nav2 stack or active robot bring-up verified",
+    "nav2_or_move_base": "not located on relevant PATH and li_init_ros1 bin; reused historical A-star"
+  },
+  "robot_search": {
+    "found_template": "VR-Robo vrrobo_isaaclab/assets/unitree.py references external Isaac Nucleus Go2 USD",
+    "selected": "Locally authored metric USD provisional proxy. User robot model and its calibrated collision/limits are unknown.",
+    "sensor_assets": "Real historical Livox/IMU/cam0 inputs verified; Isaac image includes sensor camera and RTX LiDAR extensions. No virtual sensors configured in the proxy."
+  },
+  "python": "3.11.16",
+  "numpy": "1.26.4",
+  "scipy": "1.15.3",
+  "pillow": "11.2.1",
+  "ffmpeg": "8.1.2",
+  "earlier_failures": [
+    {
+      "log": "/home/dongxianghong/projects/fly2twin_work/phase5_20261208/p0_design/execution_01/kit.log",
+      "cause": "generic tensor interface enabled without PhysX provider",
+      "fix": "omni.physx.tensors provider"
+    },
+    {
+      "log": "/home/dongxianghong/projects/fly2twin_work/phase5_20261208/p0_design/execution_02/kit.log",
+      "cause": "engine exposes sweep_box_all rather than sweep_box",
+      "fix": "CPU sweep_box_all with proxy self-hit filtering"
+    }
+  ]
+}

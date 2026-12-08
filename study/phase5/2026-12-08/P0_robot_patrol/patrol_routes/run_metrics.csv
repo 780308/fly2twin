@@ -1,0 +1,7 @@
+route_id,role,ticks,elapsed_s,distance_xy_m,minimum_swept_clearance_to_occupied_or_unknown_m,minimum_swept_clearance_to_projected_occupied_m,body_overlap_or_sweep_hit_ticks,translation_sweeps,virtual_floor_probes_hit,virtual_floor_probes,max_target_error_m
+closed_loop,closed_loop,1404,46.766667,9.188204,0.259332,0.338722,0,1173,5616,5616,0.000477035
+alternative_1,local_replan,615,20.466667,4.829024,0.051111,0.051111,0,600,2460,2460,0.00042271
+alternative_2,local_replan,382,12.7,2.657548,0.052546,0.052546,0,339,1528,1528,0.000409138
+alternative_3,local_replan,302,10.033333,2.011777,0.073668,0.073668,0,261,1208,1208,0.000497304
+alternative_4,local_replan,717,23.866667,5.667218,0.052522,0.052522,0,700,2868,2868,0.000489186
+narrow_passage,narrow_passage,361,12.0,2.567764,0.066604,0.1341,0,328,1444,1444,0.000426026

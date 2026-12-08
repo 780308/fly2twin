@@ -1,0 +1,1082 @@
+{
+  "status": "PASS_LIDAR_KINEMATIC",
+  "base_commit": "4466a0255ed2ba3484ced01814605ab62a5d8757",
+  "run": "p0_patrol_01",
+  "run_path": "/home/dongxianghong/projects/fly2twin_work/phase5_20261208/p0_patrol_01",
+  "docker_image_id": "sha256:09619306e2f2ac8ab7f8ee9ebd2e4182e7cbf122148f706e9e8aa5caa3980da9",
+  "map": {
+    "2d_cells": 37800,
+    "2d_counts": {
+      "-1": 28906,
+      "0": 5159,
+      "1": 3735
+    },
+    "3d_voxels": 1512000,
+    "3d_counts": [
+      1194995,
+      244958,
+      72047
+    ],
+    "3d_count_order": [
+      "unknown",
+      "free",
+      "occupied"
+    ],
+    "footprint_pass_n": 1837,
+    "phase2_body_state_cells_changed": 31,
+    "body_radius_m": 0.212602916254693,
+    "safety_margin_m": 0.05,
+    "terrain_valid_cells": {
+      "floor_height_repeat_supported_m": 8991,
+      "floor_return_median_m": 6863,
+      "roughness_p90_p10_m": 6863,
+      "local_slope_deg": 5954,
+      "adjacent_height_difference_proxy_m": 4356,
+      "free_disk_diameter_lower_bound_m": 5159,
+      "max_obstacle_return_voxel_top_m": 13865,
+      "surveyed_clear_height_lower_bound_m": 5159
+    },
+    "physical_step_height": null,
+    "unknown_encoding": "NaN in terrain maps; -1 in occupancy"
+  },
+  "coordinates": {
+    "convention": "T_destination_from_source, column vectors, right-handed, meters; quaternion xyzw",
+    "T_world_from_map": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "T_map_from_level": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        1.5313849354160025
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "T_level_from_fastlio_camera_init": [
+      [
+        0.7559014944708449,
+        -0.006220697844123261,
+        0.6546558130613944,
+        0.0
+      ],
+      [
+        -0.006220697844123261,
+        0.9998414694035755,
+        0.016683494215278462,
+        0.0
+      ],
+      [
+        -0.6546558130613944,
+        -0.016683494215278462,
+        0.7557429638744204,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "T_map_from_fastlio_camera_init": [
+      [
+        0.7559014944708449,
+        -0.006220697844123261,
+        0.6546558130613944,
+        0.0
+      ],
+      [
+        -0.006220697844123261,
+        0.9998414694035755,
+        0.016683494215278462,
+        0.0
+      ],
+      [
+        -0.6546558130613944,
+        -0.016683494215278462,
+        0.7557429638744204,
+        1.5313849354160025
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "T_imu_from_lidar": [
+      [
+        1,
+        0,
+        0,
+        -0.011
+      ],
+      [
+        0,
+        1,
+        0,
+        -0.02329
+      ],
+      [
+        0,
+        0,
+        1,
+        0.04412
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "T_fastlio_camera_init_from_imu": "time-indexed survey pose from survey_poses.csv, LiDAR point time",
+    "T_map_from_base_link": "translation [x,y,floor(x,y)], Rz(yaw), virtual proxy, time-indexed patrol traces",
+    "T_base_link_from_body_box_center": [
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0.31
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "T_base_link_from_survey_sensor": null,
+    "T_map_from_RGB_Gaussian": null,
+    "survey_pose_n": 897,
+    "posed_LiDAR_rays_n": 2841690,
+    "gravity_lio_m_s2": [
+      6.4215230000000005,
+      0.1636485,
+      -7.4130875
+    ],
+    "gravity_map_m_s2": [
+      -8.326672684688674e-17,
+      2.7755575615628914e-17,
+      -9.80900630817095
+    ],
+    "gravity_samples_n": 200,
+    "gravity_angle_scatter_p50_p95_max_deg": [
+      0.04868420775527599,
+      0.10947654643150928,
+      0.12176832280748495
+    ],
+    "stage_gravity_m_s2": [
+      0,
+      0,
+      -9.809
+    ],
+    "gravity_source": "FAST_LIO IMU-derived state (solver-dependent, norm constrained)",
+    "scale_source": "Livox MID-360 meters and same-segment metric FAST-LIO odometry",
+    "map_grid_origin_xyz_m": [
+      -4.0,
+      -13.0,
+      -0.4
+    ],
+    "resolution_m": 0.1,
+    "ground_plane": {
+      "slope_xy": [
+        -0.007896682933131057,
+        0.0028330493890199593
+      ],
+      "intercept_m": -1.5313849354160025,
+      "normal_deviation_from_imu_up_deg": 0.4806718699393331,
+      "fit_tile_count": 878,
+      "inlier_tile_count": 850,
+      "train": {
+        "candidate_returns": 62087,
+        "residual_m_p50_p95_max": [
+          0.010776530830034714,
+          0.07190399841642496,
+          0.19807107502104948
+        ],
+        "support_8cm": 59587
+      },
+      "test": {
+        "candidate_returns": 22914,
+        "residual_m_p50_p95_max": [
+          0.00861746107078043,
+          0.08154427603506371,
+          0.168033274578415
+        ],
+        "support_8cm": 21738
+      },
+      "plane_in_world_z_equals_ax_by_plus_c": [
+        -0.007896682933131057,
+        0.0028330493890199593,
+        0.0
+      ],
+      "repeated_floor_cells": 8991
+    }
+  },
+  "scope": {
+    "robot": "provisional kinematic proxy",
+    "real_robot_model_verified": false,
+    "articulated_gait_tested": false,
+    "sensor_closed_loop_tested": false,
+    "full_rgb_gaussian_in_survey": false,
+    "rgb_visual_reference": "three separate historical cam0 photos; training/registration gate unresolved",
+    "local_replans": "four independent cases with injected occupancy before start, controller executes new geometry using PhysX feedback"
+  },
+  "test_counts": {
+    "successful": 6,
+    "executed": 6,
+    "local_replans_successful": 4,
+    "local_replans_executed": 4,
+    "nominal_paths_physically_hit_by_fixture": 2,
+    "nominal_paths_force_checked": 4,
+    "closed_loop_count": 1,
+    "closed_loop_passed": 1,
+    "dead_end_fixture": {
+      "id": "dead_end",
+      "forced_probe_hits": [
+        "/World/ScenarioBarrier"
+      ],
+      "fixture_hit": true,
+      "start_xyz_m": [
+        13.05,
+        -12.65,
+        -0.13888978704846278
+      ],
+      "goal_xyz_m": [
+        12.25,
+        -9.35,
+        -0.12322337771819207
+      ]
+    },
+    "goal_rejections": {
+      "unknown": {
+        "rejected_n": 4,
+        "tested_n": 4
+      },
+      "occupied": {
+        "rejected_n": 4,
+        "tested_n": 4
+      }
+    }
+  },
+  "query_counts": {
+    "observations_n": 3781,
+    "translation_sweeps_n": 3401,
+    "overlap_queries_n": 3781,
+    "foot_probes_n": 15124,
+    "foot_support_hits_n": 15124,
+    "collision_ticks_n": 0
+  },
+  "successful_routes": [
+    {
+      "id": "closed_loop",
+      "role": "closed_loop",
+      "pass": true,
+      "ticks_n": 1404,
+      "continuous_intervals_n": 1403,
+      "body_hit_ticks_n": 0,
+      "unsafe_intervals_n": 0,
+      "unknown_center_ticks_n": 0,
+      "occupied_center_ticks_n": 0,
+      "floor_supported_probe_n": 5616,
+      "floor_probe_count": 5616,
+      "least_certified_footprint_clearance_to_occupied_or_unknown_m": 0.2593323639634727,
+      "least_certified_footprint_clearance_to_projected_occupied_only_m": 0.33872185149373557,
+      "safety_margin_m": 0.05,
+      "least_margin_surplus_m": 0.2093323639634727,
+      "all_waypoint_errors_m": [
+        0.0004448075597862637,
+        0.0003699360576909985,
+        0.00047703466705381386,
+        0.0004749417893505201,
+        0.0004452725364534258
+      ],
+      "closed_loop_xyz_error_m": 0.00044536791996658664,
+      "closed_loop_yaw_error_rad": 0.0007349373414213318,
+      "duration_s": 46.766666666666666,
+      "distance_xy_m": 9.18820416809449,
+      "max_actual_horizontal_speed_m_s": 0.2500013781789887,
+      "terrain_frames": {
+        "floor_return_median_m": {
+          "valid_frames_n": 1368,
+          "sample_frames_n": 1404,
+          "min": -0.10734899183073464,
+          "max": -0.05801943788893915
+        },
+        "roughness_p90_p10_m": {
+          "valid_frames_n": 1368,
+          "sample_frames_n": 1404,
+          "min": 0.0030517369268867646,
+          "max": 0.04656224883029664
+        },
+        "local_slope_deg": {
+          "valid_frames_n": 1368,
+          "sample_frames_n": 1404,
+          "min": 0.1624212621054141,
+          "max": 2.1041338889674273
+        },
+        "adjacent_height_difference_proxy_m": {
+          "valid_frames_n": 1089,
+          "sample_frames_n": 1404,
+          "min": 0.0015413762533430242,
+          "max": 0.011761489008799086
+        },
+        "free_disk_diameter_lower_bound_m": {
+          "valid_frames_n": 1404,
+          "sample_frames_n": 1404,
+          "min": 0.9356116051895913,
+          "max": 2.012644566616492
+        },
+        "surveyed_clear_height_lower_bound_m": {
+          "valid_frames_n": 1404,
+          "sample_frames_n": 1404,
+          "min": 2.4577956703255617,
+          "max": 2.559435253435581
+        },
+        "max_obstacle_return_voxel_top_m": {
+          "valid_frames_n": 1404,
+          "sample_frames_n": 1404,
+          "min": 2.5785501043672117,
+          "max": 2.6906784337058105
+        }
+      },
+      "trace_file": "trajectory_closed_loop.csv",
+      "clearance_file": "clearance_closed_loop.csv"
+    },
+    {
+      "id": "alternative_1",
+      "role": "local_replan",
+      "pass": true,
+      "ticks_n": 615,
+      "continuous_intervals_n": 614,
+      "body_hit_ticks_n": 0,
+      "unsafe_intervals_n": 0,
+      "unknown_center_ticks_n": 0,
+      "occupied_center_ticks_n": 0,
+      "floor_supported_probe_n": 2460,
+      "floor_probe_count": 2460,
+      "least_certified_footprint_clearance_to_occupied_or_unknown_m": 0.05111128107901905,
+      "least_certified_footprint_clearance_to_projected_occupied_only_m": 0.05111128107901905,
+      "safety_margin_m": 0.05,
+      "least_margin_surplus_m": 0.001111281079019047,
+      "all_waypoint_errors_m": [
+        0.00042270967411552773
+      ],
+      "closed_loop_xyz_error_m": null,
+      "closed_loop_yaw_error_rad": null,
+      "duration_s": 20.466666666666665,
+      "distance_xy_m": 4.829023729749425,
+      "max_actual_horizontal_speed_m_s": 0.2500056165469055,
+      "terrain_frames": {
+        "floor_return_median_m": {
+          "valid_frames_n": 608,
+          "sample_frames_n": 615,
+          "min": -0.11287931196631042,
+          "max": -0.05801943788893915
+        },
+        "roughness_p90_p10_m": {
+          "valid_frames_n": 608,
+          "sample_frames_n": 615,
+          "min": 0.0030517369268867646,
+          "max": 0.04788077334119696
+        },
+        "local_slope_deg": {
+          "valid_frames_n": 608,
+          "sample_frames_n": 615,
+          "min": 0.16538626918083332,
+          "max": 3.0835291286364783
+        },
+        "adjacent_height_difference_proxy_m": {
+          "valid_frames_n": 584,
+          "sample_frames_n": 615,
+          "min": 0.0018408069832418217,
+          "max": 0.0187262107611042
+        },
+        "free_disk_diameter_lower_bound_m": {
+          "valid_frames_n": 615,
+          "sample_frames_n": 615,
+          "min": 0.6585786437626906,
+          "max": 1.5078208940097548
+        },
+        "surveyed_clear_height_lower_bound_m": {
+          "valid_frames_n": 615,
+          "sample_frames_n": 615,
+          "min": 2.4572893069711506,
+          "max": 2.491287362428945
+        },
+        "max_obstacle_return_voxel_top_m": {
+          "valid_frames_n": 615,
+          "sample_frames_n": 615,
+          "min": 2.578489857843819,
+          "max": 2.6910643040134357
+        }
+      },
+      "trace_file": "trajectory_alternative_1.csv",
+      "clearance_file": "clearance_alternative_1.csv"
+    },
+    {
+      "id": "alternative_2",
+      "role": "local_replan",
+      "pass": true,
+      "ticks_n": 382,
+      "continuous_intervals_n": 381,
+      "body_hit_ticks_n": 0,
+      "unsafe_intervals_n": 0,
+      "unknown_center_ticks_n": 0,
+      "occupied_center_ticks_n": 0,
+      "floor_supported_probe_n": 1528,
+      "floor_probe_count": 1528,
+      "least_certified_footprint_clearance_to_occupied_or_unknown_m": 0.05254588788637968,
+      "least_certified_footprint_clearance_to_projected_occupied_only_m": 0.05254588788637968,
+      "safety_margin_m": 0.05,
+      "least_margin_surplus_m": 0.0025458878863796747,
+      "all_waypoint_errors_m": [
+        0.00040913835983378346
+      ],
+      "closed_loop_xyz_error_m": null,
+      "closed_loop_yaw_error_rad": null,
+      "duration_s": 12.7,
+      "distance_xy_m": 2.657548216663921,
+      "max_actual_horizontal_speed_m_s": 0.2500072126691531,
+      "terrain_frames": {
+        "floor_return_median_m": {
+          "valid_frames_n": 339,
+          "sample_frames_n": 382,
+          "min": -0.0902237783650145,
+          "max": -0.05692365243220483
+        },
+        "roughness_p90_p10_m": {
+          "valid_frames_n": 339,
+          "sample_frames_n": 382,
+          "min": 0.0071320295684248365,
+          "max": 0.032534622067955495
+        },
+        "local_slope_deg": {
+          "valid_frames_n": 338,
+          "sample_frames_n": 382,
+          "min": 0.1624212621054141,
+          "max": 3.4596060493242407
+        },
+        "adjacent_height_difference_proxy_m": {
+          "valid_frames_n": 279,
+          "sample_frames_n": 382,
+          "min": 0.0015619558532983524,
+          "max": 0.011995459801544421
+        },
+        "free_disk_diameter_lower_bound_m": {
+          "valid_frames_n": 382,
+          "sample_frames_n": 382,
+          "min": 0.4910341757963665,
+          "max": 1.8981864491998046
+        },
+        "surveyed_clear_height_lower_bound_m": {
+          "valid_frames_n": 382,
+          "sample_frames_n": 382,
+          "min": 2.4572469881258203,
+          "max": 2.473992834177512
+        },
+        "max_obstacle_return_voxel_top_m": {
+          "valid_frames_n": 382,
+          "sample_frames_n": 382,
+          "min": 2.6583199613580355,
+          "max": 2.675065807409727
+        }
+      },
+      "trace_file": "trajectory_alternative_2.csv",
+      "clearance_file": "clearance_alternative_2.csv"
+    },
+    {
+      "id": "alternative_3",
+      "role": "local_replan",
+      "pass": true,
+      "ticks_n": 302,
+      "continuous_intervals_n": 301,
+      "body_hit_ticks_n": 0,
+      "unsafe_intervals_n": 0,
+      "unknown_center_ticks_n": 0,
+      "occupied_center_ticks_n": 0,
+      "floor_supported_probe_n": 1208,
+      "floor_probe_count": 1208,
+      "least_certified_footprint_clearance_to_occupied_or_unknown_m": 0.0736683023317484,
+      "least_certified_footprint_clearance_to_projected_occupied_only_m": 0.0736683023317484,
+      "safety_margin_m": 0.05,
+      "least_margin_surplus_m": 0.023668302331748395,
+      "all_waypoint_errors_m": [
+        0.000497304034745617
+      ],
+      "closed_loop_xyz_error_m": null,
+      "closed_loop_yaw_error_rad": null,
+      "duration_s": 10.033333333333333,
+      "distance_xy_m": 2.0117772412020516,
+      "max_actual_horizontal_speed_m_s": 0.25000642778402565,
+      "terrain_frames": {
+        "floor_return_median_m": {
+          "valid_frames_n": 212,
+          "sample_frames_n": 302,
+          "min": -0.09822084200263141,
+          "max": -0.057886309810638026
+        },
+        "roughness_p90_p10_m": {
+          "valid_frames_n": 212,
+          "sample_frames_n": 302,
+          "min": 0.020063511929919862,
+          "max": 0.0687783172327956
+        },
+        "local_slope_deg": {
+          "valid_frames_n": 191,
+          "sample_frames_n": 302,
+          "min": 0.43630201262275065,
+          "max": 8.206328962155935
+        },
+        "adjacent_height_difference_proxy_m": {
+          "valid_frames_n": 101,
+          "sample_frames_n": 302,
+          "min": 0.002094879958373777,
+          "max": 0.02341228925028087
+        },
+        "free_disk_diameter_lower_bound_m": {
+          "valid_frames_n": 302,
+          "sample_frames_n": 302,
+          "min": 0.6831997688862226,
+          "max": 1.6585786437626906
+        },
+        "surveyed_clear_height_lower_bound_m": {
+          "valid_frames_n": 302,
+          "sample_frames_n": 302,
+          "min": 2.3794552650076595,
+          "max": 2.4847175658000116
+        },
+        "max_obstacle_return_voxel_top_m": {
+          "valid_frames_n": 302,
+          "sample_frames_n": 302,
+          "min": 2.5808115431787764,
+          "max": 2.686236655863245
+        }
+      },
+      "trace_file": "trajectory_alternative_3.csv",
+      "clearance_file": "clearance_alternative_3.csv"
+    },
+    {
+      "id": "alternative_4",
+      "role": "local_replan",
+      "pass": true,
+      "ticks_n": 717,
+      "continuous_intervals_n": 716,
+      "body_hit_ticks_n": 0,
+      "unsafe_intervals_n": 0,
+      "unknown_center_ticks_n": 0,
+      "occupied_center_ticks_n": 0,
+      "floor_supported_probe_n": 2868,
+      "floor_probe_count": 2868,
+      "least_certified_footprint_clearance_to_occupied_or_unknown_m": 0.05252180487538663,
+      "least_certified_footprint_clearance_to_projected_occupied_only_m": 0.05252180487538663,
+      "safety_margin_m": 0.05,
+      "least_margin_surplus_m": 0.002521804875386627,
+      "all_waypoint_errors_m": [
+        0.0004891858328556109
+      ],
+      "closed_loop_xyz_error_m": null,
+      "closed_loop_yaw_error_rad": null,
+      "duration_s": 23.866666666666667,
+      "distance_xy_m": 5.667218228744831,
+      "max_actual_horizontal_speed_m_s": 0.25000696547550266,
+      "terrain_frames": {
+        "floor_return_median_m": {
+          "valid_frames_n": 704,
+          "sample_frames_n": 717,
+          "min": -0.11350626462187058,
+          "max": -0.05553209210943662
+        },
+        "roughness_p90_p10_m": {
+          "valid_frames_n": 704,
+          "sample_frames_n": 717,
+          "min": 0.005630599930833986,
+          "max": 0.0378062670666552
+        },
+        "local_slope_deg": {
+          "valid_frames_n": 704,
+          "sample_frames_n": 717,
+          "min": 0.12118012429367368,
+          "max": 2.9162922422848734
+        },
+        "adjacent_height_difference_proxy_m": {
+          "valid_frames_n": 642,
+          "sample_frames_n": 717,
+          "min": 0.001383432934106782,
+          "max": 0.013758476131096445
+        },
+        "free_disk_diameter_lower_bound_m": {
+          "valid_frames_n": 717,
+          "sample_frames_n": 717,
+          "min": 0.8585786437626906,
+          "max": 2.09464662126248
+        },
+        "surveyed_clear_height_lower_bound_m": {
+          "valid_frames_n": 717,
+          "sample_frames_n": 717,
+          "min": 2.4574098000179365,
+          "max": 2.560285168252287
+        },
+        "max_obstacle_return_voxel_top_m": {
+          "valid_frames_n": 717,
+          "sample_frames_n": 717,
+          "min": 2.58041274589274,
+          "max": 2.6963086771277256
+        }
+      },
+      "trace_file": "trajectory_alternative_4.csv",
+      "clearance_file": "clearance_alternative_4.csv"
+    },
+    {
+      "id": "narrow_passage",
+      "role": "narrow_passage",
+      "pass": true,
+      "ticks_n": 361,
+      "continuous_intervals_n": 360,
+      "body_hit_ticks_n": 0,
+      "unsafe_intervals_n": 0,
+      "unknown_center_ticks_n": 0,
+      "occupied_center_ticks_n": 0,
+      "floor_supported_probe_n": 1444,
+      "floor_probe_count": 1444,
+      "least_certified_footprint_clearance_to_occupied_or_unknown_m": 0.06660403346883101,
+      "least_certified_footprint_clearance_to_projected_occupied_only_m": 0.13410044092412335,
+      "safety_margin_m": 0.05,
+      "least_margin_surplus_m": 0.016604033468831006,
+      "all_waypoint_errors_m": [
+        0.0004260260218630125
+      ],
+      "closed_loop_xyz_error_m": null,
+      "closed_loop_yaw_error_rad": null,
+      "duration_s": 12.0,
+      "distance_xy_m": 2.5677636986941104,
+      "max_actual_horizontal_speed_m_s": 0.25000728613785206,
+      "terrain_frames": {
+        "floor_return_median_m": {
+          "valid_frames_n": 284,
+          "sample_frames_n": 361,
+          "min": -0.10765593532382198,
+          "max": -0.06879665568517417
+        },
+        "roughness_p90_p10_m": {
+          "valid_frames_n": 284,
+          "sample_frames_n": 361,
+          "min": 0.013815869421791482,
+          "max": 0.04120356085104688
+        },
+        "local_slope_deg": {
+          "valid_frames_n": 276,
+          "sample_frames_n": 361,
+          "min": 0.1882501097585803,
+          "max": 3.9824998955775803
+        },
+        "adjacent_height_difference_proxy_m": {
+          "valid_frames_n": 184,
+          "sample_frames_n": 361,
+          "min": 0.004010673938016712,
+          "max": 0.02215772157025199
+        },
+        "free_disk_diameter_lower_bound_m": {
+          "valid_frames_n": 361,
+          "sample_frames_n": 361,
+          "min": 0.4910341757963665,
+          "max": 1.4710301934224004
+        },
+        "surveyed_clear_height_lower_bound_m": {
+          "valid_frames_n": 361,
+          "sample_frames_n": 361,
+          "min": 1.1908900279324623,
+          "max": 2.4922463061035796
+        },
+        "max_obstacle_return_voxel_top_m": {
+          "valid_frames_n": 361,
+          "sample_frames_n": 361,
+          "min": 2.6833612876288946,
+          "max": 2.6933192793357947
+        }
+      },
+      "trace_file": "trajectory_narrow_passage.csv",
+      "clearance_file": "clearance_narrow_passage.csv"
+    }
+  ],
+  "planned_waypoints_ij": [
+    [
+      87,
+      53
+    ],
+    [
+      126,
+      53
+    ],
+    [
+      129,
+      60
+    ],
+    [
+      104,
+      59
+    ],
+    [
+      87,
+      56
+    ]
+  ],
+  "replan_overlays": [
+    {
+      "id": "alternative_1",
+      "historical_path": "P01",
+      "patch_bounds_ij_inclusive": [
+        [
+          98,
+          55
+        ],
+        [
+          98,
+          55
+        ]
+      ],
+      "original_fails_swept_map_margin_segments": [
+        0
+      ],
+      "original_collision_query_hit": false
+    },
+    {
+      "id": "alternative_2",
+      "historical_path": "P05",
+      "patch_bounds_ij_inclusive": [
+        [
+          96,
+          49
+        ],
+        [
+          96,
+          49
+        ]
+      ],
+      "original_fails_swept_map_margin_segments": [
+        0
+      ],
+      "original_collision_query_hit": true
+    },
+    {
+      "id": "alternative_3",
+      "historical_path": "P03",
+      "patch_bounds_ij_inclusive": [
+        [
+          146,
+          136
+        ],
+        [
+          146,
+          136
+        ]
+      ],
+      "original_fails_swept_map_margin_segments": [
+        0
+      ],
+      "original_collision_query_hit": true
+    },
+    {
+      "id": "alternative_4",
+      "historical_path": "P07",
+      "patch_bounds_ij_inclusive": [
+        [
+          124,
+          64
+        ],
+        [
+          124,
+          64
+        ]
+      ],
+      "original_fails_swept_map_margin_segments": [
+        0
+      ],
+      "original_collision_query_hit": false
+    }
+  ],
+  "failure_tests": [
+    {
+      "id": "dead_end",
+      "kind": "sealed_dead_end",
+      "start_ij": [
+        170,
+        3
+      ],
+      "goal_ij": [
+        162,
+        36
+      ],
+      "patch_ij_bounds_inclusive": [
+        [
+          152,
+          19
+        ],
+        [
+          174,
+          19
+        ]
+      ],
+      "baseline_reachable": true,
+      "reachable_center_cells_after_seal": 83,
+      "planner_result": "REJECTED_DISCONNECTED"
+    },
+    {
+      "id": "P14",
+      "kind": "target_rejection",
+      "start_ij": [
+        80,
+        45
+      ],
+      "goal_ij": [
+        78,
+        48
+      ],
+      "goal_cell_state": -1,
+      "planner_result": "REJECTED_UNKNOWN"
+    },
+    {
+      "id": "P15",
+      "kind": "target_rejection",
+      "start_ij": [
+        86,
+        128
+      ],
+      "goal_ij": [
+        83,
+        126
+      ],
+      "goal_cell_state": -1,
+      "planner_result": "REJECTED_UNKNOWN"
+    },
+    {
+      "id": "P16",
+      "kind": "target_rejection",
+      "start_ij": [
+        140,
+        150
+      ],
+      "goal_ij": [
+        137,
+        152
+      ],
+      "goal_cell_state": -1,
+      "planner_result": "REJECTED_UNKNOWN"
+    },
+    {
+      "id": "P17",
+      "kind": "target_rejection",
+      "start_ij": [
+        156,
+        30
+      ],
+      "goal_ij": [
+        153,
+        28
+      ],
+      "goal_cell_state": -1,
+      "planner_result": "REJECTED_UNKNOWN"
+    },
+    {
+      "id": "P18",
+      "kind": "target_rejection",
+      "start_ij": [
+        82,
+        44
+      ],
+      "goal_ij": [
+        84,
+        41
+      ],
+      "goal_cell_state": 1,
+      "planner_result": "REJECTED_OCCUPIED"
+    },
+    {
+      "id": "P19",
+      "kind": "target_rejection",
+      "start_ij": [
+        86,
+        128
+      ],
+      "goal_ij": [
+        84,
+        125
+      ],
+      "goal_cell_state": 1,
+      "planner_result": "REJECTED_OCCUPIED"
+    },
+    {
+      "id": "P20",
+      "kind": "target_rejection",
+      "start_ij": [
+        140,
+        150
+      ],
+      "goal_ij": [
+        137,
+        148
+      ],
+      "goal_cell_state": 1,
+      "planner_result": "REJECTED_OCCUPIED"
+    },
+    {
+      "id": "P21",
+      "kind": "target_rejection",
+      "start_ij": [
+        168,
+        26
+      ],
+      "goal_ij": [
+        171,
+        28
+      ],
+      "goal_cell_state": 1,
+      "planner_result": "REJECTED_OCCUPIED"
+    }
+  ],
+  "narrow_passage_comparison": {
+    "compared_robot_disk_radius_m": 0.42,
+    "start_ij": [
+      150,
+      110
+    ],
+    "goal_ij": [
+      146,
+      134
+    ],
+    "wide_endpoints_valid": true,
+    "wide_plan_exists": false,
+    "normal_plan_exists": true
+  },
+  "assets_readback": {
+    "floor": {
+      "vertices_n": 21196,
+      "triangles_n": 42848,
+      "max_vertex_delta_m": 0.0
+    },
+    "obstacle": {
+      "vertices_n": 117356,
+      "triangles_n": 240036,
+      "max_vertex_delta_m": 0.0
+    },
+    "LiDAR_visual_points_n": 139710
+  },
+  "independent_stage_reopen": {
+    "status": "PASS",
+    "matched_trajectory_sha256_count": 6,
+    "trajectory_count": 6,
+    "source_stage_sha256": "6c43bddd0697c1276adfd262ddf7b0d3cd351a7e872942f82cbd60f237f33df0",
+    "original_historical_usda_present": false,
+    "input_files": [
+      "collision.npz",
+      "coordinates.json",
+      "navigation.json",
+      "routes.json",
+      "scene.usdc",
+      "traversability.npz"
+    ],
+    "evidence": "/home/dongxianghong/projects/fly2twin_work/phase5_20261208/p0_reopen_01/execution/physx_execution.json",
+    "matching_trajectory_sha256": {
+      "closed_loop": "99083dd56a155b46b72e94601ef799f155c7fa3ee6ae514484100f881ecebefb",
+      "alternative_1": "c261e2c8f49fec0ba1936f9c69d68c5fefb4a2681f253fdfbf6b88c6c8423771",
+      "alternative_2": "3bcfc74e2e33736da35bab5466d4ba639f95398dc24e1039d98983235931e41b",
+      "alternative_3": "39e4801779a52b6d6ddfe12368a698c2c3ff7a24652288e1ea7c28c325c3645c",
+      "alternative_4": "a6363ad31e4869a47878d031988d6388ed8288ad5ea3e8755a6f52adc39037ef",
+      "narrow_passage": "a75b1da0c50c4e9b7062d77b800173e22a6cfa1219e708582e9234c59172121a"
+    }
+  },
+  "browser": {
+    "status": "PASS",
+    "browser_version": "131.0.6778.33",
+    "file": "index.html",
+    "file_protocol": true,
+    "offline_context": true,
+    "case_options_n": 15,
+    "rgb_stills_n": 3,
+    "external_requests": [],
+    "errors": [],
+    "play_advances": true,
+    "scrub_changes_map": true,
+    "footprint_toggle_changes_map": true,
+    "replans_and_rejections_accessible": true,
+    "mp4_playback": {
+      "width": 1280,
+      "height": 720,
+      "duration_s": 33.65
+    }
+  },
+  "video": {
+    "decode_complete": true,
+    "width": 1280,
+    "height": 720,
+    "frames": 673,
+    "fps": 20,
+    "duration_s": 33.65,
+    "sha256": "fb364ebbe867c5a575c5083e9bc0955bb7596acfab4c9ff61bb1400a0a04b88d"
+  },
+  "artifacts": {
+    "index.html": "7f68669f003431c6cd7ff5b8994cb6abb4c6396ff53e3ede02e7f90c44fb1f07",
+    "patrol.mp4": "fb364ebbe867c5a575c5083e9bc0955bb7596acfab4c9ff61bb1400a0a04b88d",
+    "package/scene.usdc": "6c43bddd0697c1276adfd262ddf7b0d3cd351a7e872942f82cbd60f237f33df0",
+    "package/occupancy.npz": "a3bdf5b5a4f531b16255c71992677c6788d4910559a6c8d59eb5548076b091d7",
+    "package/traversability.npz": "f6b2662907948d712da6ecb74cb534a670eae2251ac1fafe49adf658601ee0c3",
+    "package/coordinates.json": "a61a5f5a2738fd58c9f89ebff0a865cd3a94f9e77a0cf2c58dee0b05522b9217",
+    "package/routes.json": "1307d4e23a834011fa392ae1291dfa2c8513311e4ac6dafe7a8822d5449e578a",
+    "execution/physx_execution.json": "2078a13ed2fa5ab99726922d4d5a791072b27d7524358011ee44f91896ae2744",
+    "execution/collision_report.json": "7e7366f4967cfb3f6c7fc85f60f7a35af02683060e352ff70409463cfd882c6f"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "2d_cells": 37800,
+  "2d_counts": {
+    "-1": 28906,
+    "0": 5159,
+    "1": 3735
+  },
+  "3d_voxels": 1512000,
+  "3d_counts": [
+    1194995,
+    244958,
+    72047
+  ],
+  "3d_count_order": [
+    "unknown",
+    "free",
+    "occupied"
+  ],
+  "footprint_pass_n": 1837,
+  "phase2_body_state_cells_changed": 31,
+  "body_radius_m": 0.212602916254693,
+  "safety_margin_m": 0.05,
+  "terrain_valid_cells": {
+    "floor_height_repeat_supported_m": 8991,
+    "floor_return_median_m": 6863,
+    "roughness_p90_p10_m": 6863,
+    "local_slope_deg": 5954,
+    "adjacent_height_difference_proxy_m": 4356,
+    "free_disk_diameter_lower_bound_m": 5159,
+    "max_obstacle_return_voxel_top_m": 13865,
+    "surveyed_clear_height_lower_bound_m": 5159
+  },
+  "physical_step_height": null,
+  "unknown_encoding": "NaN in terrain maps; -1 in occupancy"
+}
