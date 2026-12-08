@@ -1,0 +1,98 @@
+{
+  "source_commit": "4466a0255ed2ba3484ced01814605ab62a5d8757",
+  "chunk_bytes": 8388608,
+  "assets": {
+    "gaussians.ply": {
+      "bytes": 166047451,
+      "sha256": "24afea51395eec798cf17643523930126edfe7d6cb7d89954147f8abc90f62be",
+      "parts": [
+        "3c0528cf43825f9781410ac9fbb0c82554643c4f56e2ffbb7faafa7b3bfad4ea",
+        "feb6a6692fbb761e3a59cae7ea31b6bd3ea1effcebaf8f3dc66612500a88635d",
+        "bc5aa61f566203c5fd36092a1d1d9f190117af2412716f272c23d35a79228b56",
+        "0bbfea635140b1892cfd56f009ffd747b8a003efa6208a0ccd6477a500c40b09",
+        "db803740a71c865418843b74b9cbb38bdac29d7e41ec8c526f5e6cbf5744faa0",
+        "40879f0893881b3d269e645de2a698028709386990eb30aa6a31785c0e492ecb",
+        "b81893d9583b3b5f492ddc4a4911345fb084a5e4ecd1b29b952fe5134368c74c",
+        "6e13cf32f7a9011e0a1687a998a2e2c39aeb53e7923ff63d493895a188f51b96",
+        "e42ab0b11af96e3743613923c040f97a4497bd2781965ced8d767d6333dbd071",
+        "711598b6a062cdc771a9452c6d5894cb4196bacfdc41327907807363e4d397a4",
+        "eac76a33ffa3464e0cc3150167fa4abbb869cb20ad5e502e56a4b18ba6bad3b7",
+        "2d88d30df4d738595adb9530a811b7f8f797c7e1649e8e3b1ae78acfc50ff828",
+        "f93fc9ae887075989a6e79a018be43a062532d5a7d7d2c68eae08bf82c58798a",
+        "3f2c16153646d8ac08d25e368bacca970524163d31beb0a7c70283cda3079f52",
+        "9c53927a565db3992ea8dfc1400b8ab30c9530eb8e29baf263308e971e2e351a",
+        "0681ad867df5d1ab0a37b747af0bc6ad727260680c1eee12ffbe771172a060a4",
+        "ebbb6d985737897a4d90ffa39e01d73cc2446f5c89242b6d225c67318ceff1ce",
+        "3814406d74408f1d4e0b2511dd72783e2ba90de075d08317079fc8daa5ff3c18",
+        "0b4872d2220d23436845c30e0753a9298704f8ec59e6ff6fc07f828ef8f98760",
+        "ce16759513d772e4c5c4c98643c3096aba9e9019e46078c38e1807094d58881f"
+      ],
+      "url": "https://fly2twin-windsor-assets.buzzy-stoat-0775.chatgpt.site/assets/gaussians.ply"
+    },
+    "high.spz": {
+      "bytes": 14680319,
+      "sha256": "48257007056f10b3cc552a990a18a678fbeeffd752a10560c0da08f1695868a0",
+      "parts": [
+        "c2fea7b16f108f2a06341adc03567487ad57487ae0dbe4b84937cead7ebd20ec",
+        "ac36e2b86de5432264a0d67e13764f0a9b8a7cf7f7947b832ce270414522f8df"
+      ],
+      "url": "https://fly2twin-windsor-assets.buzzy-stoat-0775.chatgpt.site/assets/high.spz"
+    },
+    "medium.spz": {
+      "bytes": 6578716,
+      "sha256": "e2e15aa30cf778e972e6d5ffb93a1ef62465e8752061438416cf60bf31a9c954",
+      "parts": [
+        "e2e15aa30cf778e972e6d5ffb93a1ef62465e8752061438416cf60bf31a9c954"
+      ],
+      "url": "https://fly2twin-windsor-assets.buzzy-stoat-0775.chatgpt.site/assets/medium.spz"
+    },
+    "cloud.ply": {
+      "bytes": 3528015,
+      "sha256": "5795fece58cb080505b6ec22a2267ff59f51db1acdb57779f1bee603545c8d5e",
+      "parts": [
+        "5795fece58cb080505b6ec22a2267ff59f51db1acdb57779f1bee603545c8d5e"
+      ],
+      "url": "https://fly2twin-windsor-assets.buzzy-stoat-0775.chatgpt.site/assets/cloud.ply"
+    },
+    "cameras.npz": {
+      "bytes": 39284,
+      "sha256": "b6c79ab8e37024da73579b6f9f01ae6dfbc36050569a24e8d230df9a76cda6e4",
+      "parts": [
+        "b6c79ab8e37024da73579b6f9f01ae6dfbc36050569a24e8d230df9a76cda6e4"
+      ],
+      "url": "https://fly2twin-windsor-assets.buzzy-stoat-0775.chatgpt.site/assets/cameras.npz"
+    },
+    "walkthrough.mp4": {
+      "bytes": 7190045,
+      "sha256": "9ceb673bc7f8665869ea74669d03c1b78e81679210b47e040f6c25f02ae22fff",
+      "parts": [
+        "9ceb673bc7f8665869ea74669d03c1b78e81679210b47e040f6c25f02ae22fff"
+      ],
+      "url": "https://fly2twin-windsor-assets.buzzy-stoat-0775.chatgpt.site/assets/walkthrough.mp4"
+    },
+    "frames.npz": {
+      "bytes": 76118,
+      "sha256": "c4d142279a83e293acd37e013ecf401d01729d1b38f51a41778303eea2117f19",
+      "parts": [
+        "c4d142279a83e293acd37e013ecf401d01729d1b38f51a41778303eea2117f19"
+      ],
+      "url": "https://fly2twin-windsor-assets.buzzy-stoat-0775.chatgpt.site/assets/frames.npz"
+    },
+    "surface.ply": {
+      "bytes": 4718275,
+      "sha256": "11c62c44068974e2b564aef07f8884898c2834debb7f4768a00521cb9bef500f",
+      "parts": [
+        "11c62c44068974e2b564aef07f8884898c2834debb7f4768a00521cb9bef500f"
+      ],
+      "url": "https://fly2twin-windsor-assets.buzzy-stoat-0775.chatgpt.site/assets/surface.ply"
+    },
+    "collision.obj": {
+      "bytes": 8265188,
+      "sha256": "6f73eb85a97f22235e20be90a2d4cc4522108e0a7e91167d21719eb2b748fb59",
+      "parts": [
+        "6f73eb85a97f22235e20be90a2d4cc4522108e0a7e91167d21719eb2b748fb59"
+      ],
+      "url": "https://fly2twin-windsor-assets.buzzy-stoat-0775.chatgpt.site/assets/collision.obj"
+    }
+  }
+}
