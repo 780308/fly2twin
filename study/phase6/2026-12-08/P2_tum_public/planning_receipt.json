@@ -1,0 +1,320 @@
+{
+  "scene": "tum",
+  "resolution_m": 0.1,
+  "waypoint_grid_m": 0.02,
+  "envelope_radius_m": 0.134,
+  "margin_m": 0.12071067811865475,
+  "plan_extra_m": 0.012,
+  "near_floor_contact_band_m": [
+    -0.05,
+    0.025
+  ],
+  "near_floor_clear_band_m": [
+    0.025,
+    0.2
+  ],
+  "z_resolution_m": 0.025,
+  "codes": [
+    -1,
+    0,
+    1
+  ],
+  "previous_counts": [
+    5137,
+    583,
+    680
+  ],
+  "revised_counts": [
+    4943,
+    380,
+    1077
+  ],
+  "component_centres": [
+    126
+  ],
+  "largest_component_center_extent_m": [
+    0.22,
+    0.48
+  ],
+  "old_route_audit": {
+    "P01": {
+      "minimum_envelope_clearance_lower_m": -0.1365,
+      "eligible": false
+    },
+    "P02": {
+      "minimum_envelope_clearance_lower_m": -0.1365,
+      "eligible": false
+    },
+    "P03": {
+      "minimum_envelope_clearance_lower_m": -0.1365,
+      "eligible": false
+    },
+    "P04": {
+      "minimum_envelope_clearance_lower_m": -0.1365,
+      "eligible": false
+    },
+    "P05": {
+      "minimum_envelope_clearance_lower_m": -0.1365,
+      "eligible": false
+    },
+    "P06": {
+      "minimum_envelope_clearance_lower_m": -0.1365,
+      "eligible": false
+    },
+    "P07": {
+      "minimum_envelope_clearance_lower_m": -0.1365,
+      "eligible": false
+    },
+    "P08": {
+      "minimum_envelope_clearance_lower_m": -0.08649999999999991,
+      "eligible": false
+    },
+    "P09": {
+      "minimum_envelope_clearance_lower_m": -0.1365,
+      "eligible": false
+    },
+    "P10": {
+      "minimum_envelope_clearance_lower_m": -0.1365,
+      "eligible": false
+    },
+    "P11": {
+      "minimum_envelope_clearance_lower_m": -0.1365,
+      "eligible": false
+    },
+    "P12": {
+      "minimum_envelope_clearance_lower_m": -0.1365,
+      "eligible": false
+    },
+    "P13": {
+      "minimum_envelope_clearance_lower_m": 0.013500000000000179,
+      "eligible": false
+    },
+    "P14": {
+      "minimum_envelope_clearance_lower_m": 0.01361904761904778,
+      "eligible": false
+    },
+    "P15": {
+      "minimum_envelope_clearance_lower_m": -0.06567027426229784,
+      "eligible": false
+    },
+    "P16": {
+      "minimum_envelope_clearance_lower_m": -0.1365,
+      "eligible": false
+    },
+    "P17": {
+      "minimum_envelope_clearance_lower_m": -0.1365,
+      "eligible": false
+    },
+    "P18": {
+      "minimum_envelope_clearance_lower_m": -0.1365,
+      "eligible": false
+    },
+    "P19": {
+      "minimum_envelope_clearance_lower_m": -0.1365,
+      "eligible": false
+    },
+    "P20": {
+      "minimum_envelope_clearance_lower_m": -0.1365,
+      "eligible": false
+    },
+    "P21": {
+      "minimum_envelope_clearance_lower_m": -0.1365,
+      "eligible": false
+    },
+    "P22": {
+      "minimum_envelope_clearance_lower_m": -0.08649999999999991,
+      "eligible": false
+    },
+    "P23": {
+      "minimum_envelope_clearance_lower_m": -0.1365,
+      "eligible": false
+    },
+    "P24": {
+      "minimum_envelope_clearance_lower_m": -0.1365,
+      "eligible": false
+    },
+    "P25": {
+      "minimum_envelope_clearance_lower_m": -0.1365,
+      "eligible": false
+    },
+    "P26": {
+      "minimum_envelope_clearance_lower_m": -0.1365,
+      "eligible": false
+    },
+    "P27": {
+      "minimum_envelope_clearance_lower_m": -0.1365,
+      "eligible": false
+    },
+    "P28": {
+      "minimum_envelope_clearance_lower_m": -0.1365,
+      "eligible": false
+    },
+    "P29": {
+      "minimum_envelope_clearance_lower_m": 0.01361904761904778,
+      "eligible": false
+    }
+  },
+  "rejected": [
+    {
+      "case": "occupied",
+      "goal_ij": [
+        53,
+        27
+      ],
+      "goal_xy_m": [
+        1.3500000000000005,
+        -1.25
+      ],
+      "state": 1,
+      "admitted": false
+    },
+    {
+      "case": "occupied",
+      "goal_ij": [
+        52,
+        26
+      ],
+      "goal_xy_m": [
+        1.25,
+        -1.3499999999999996
+      ],
+      "state": 1,
+      "admitted": false
+    },
+    {
+      "case": "occupied",
+      "goal_ij": [
+        54,
+        27
+      ],
+      "goal_xy_m": [
+        1.4500000000000002,
+        -1.25
+      ],
+      "state": 1,
+      "admitted": false
+    },
+    {
+      "case": "occupied",
+      "goal_ij": [
+        53,
+        26
+      ],
+      "goal_xy_m": [
+        1.3500000000000005,
+        -1.3499999999999996
+      ],
+      "state": 1,
+      "admitted": false
+    },
+    {
+      "case": "unknown",
+      "goal_ij": [
+        47,
+        30
+      ],
+      "goal_xy_m": [
+        0.75,
+        -0.9499999999999997
+      ],
+      "state": -1,
+      "admitted": false
+    },
+    {
+      "case": "unknown",
+      "goal_ij": [
+        47,
+        31
+      ],
+      "goal_xy_m": [
+        0.75,
+        -0.8499999999999996
+      ],
+      "state": -1,
+      "admitted": false
+    },
+    {
+      "case": "unknown",
+      "goal_ij": [
+        47,
+        29
+      ],
+      "goal_xy_m": [
+        0.75,
+        -1.0499999999999998
+      ],
+      "state": -1,
+      "admitted": false
+    },
+    {
+      "case": "unknown",
+      "goal_ij": [
+        52,
+        27
+      ],
+      "goal_xy_m": [
+        1.25,
+        -1.25
+      ],
+      "state": -1,
+      "admitted": false
+    },
+    {
+      "case": "sealed_dead_end",
+      "start_xy_m": [
+        1.0899999999999999,
+        -0.9499999999999997
+      ],
+      "goal_xy_m": [
+        1.21,
+        -0.46999999999999975
+      ],
+      "fixture": {
+        "name": "test_seal",
+        "size": [
+          1.22,
+          0.04,
+          0.14
+        ],
+        "center": [
+          1.2000000000000002,
+          -0.71,
+          0.07
+        ]
+      },
+      "originally_connected": true,
+      "remaining_start_cells": 0,
+      "remaining_goal_cells": 0,
+      "admitted": false
+    }
+  ],
+  "mesh": {
+    "floor": {
+      "vertices": 4098,
+      "triangles": 8184,
+      "degenerate": 0,
+      "duplicate_faces": 0,
+      "open_edges": 0,
+      "nonmanifold_edges": 8,
+      "support_top_triangles": 3372,
+      "upward_top": 3372
+    },
+    "obstacle": {
+      "vertices": 22521,
+      "triangles": 45756,
+      "degenerate": 0,
+      "duplicate_faces": 0,
+      "open_edges": 0,
+      "nonmanifold_edges": 261
+    }
+  },
+  "raw_sources": {
+    "phase2_20261201/m6_public_rgbd_01/isaac_scan_geometry/tum_scan_metric_navigation.usda": "53b6b3be2ef561a75d0bb9622a8791689a8749f6ae24fbce9443b449d473fab6",
+    "phase2_20261201/m6_public_rgbd_01/occupancy_retry/occupancy.npz": "a85f1f5f3f7f58d45c41ab39d2c70032a032c5fc1e9641a643d74b0614c4248e",
+    "phase2_20261201/m6_public_rgbd_01/occupancy_retry/collision.npz": "40f9731d7054b3619e3a2de59e69f46e3c2509c1c4ee03f4d16ab6ef702036bb",
+    "phase2_20261201/m6_public_rgbd_01/recording/rays.npz": "2d48afc7a159e17a2b605e43478efdcd333eb3046be4720f214e115768b07880",
+    "phase2_20261201/m6_public_rgbd_01/occupancy_retry/floor_collision.ply": "7f8728239e2d6f35d51b6e77afbf0a2a313f3a0a03fbcd920bc103a32f4b5e08",
+    "phase2_20261201/m6_public_rgbd_01/occupancy_retry/obstacle_collision.ply": "46de4503fcfc5a9e9fb32355f562083900f0dada528919889550e6a8928404a6",
+    "phase2_20261201/m6_public_rgbd_01/path_tests/routes.json": "7e5afefb7625420c540c25082c4ef6aa6b55cd1da7c26fd28658ea02335c280c"
+  }
+}

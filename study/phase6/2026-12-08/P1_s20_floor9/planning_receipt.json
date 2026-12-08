@@ -1,0 +1,238 @@
+{
+  "scene": "s20",
+  "resolution_m": 0.1,
+  "waypoint_grid_m": 0.02,
+  "envelope_radius_m": 0.134,
+  "margin_m": 0.12071067811865475,
+  "plan_extra_m": 0.012,
+  "near_floor_contact_band_m": [
+    -0.05,
+    0.025
+  ],
+  "near_floor_clear_band_m": [
+    0.025,
+    0.2
+  ],
+  "z_resolution_m": 0.025,
+  "codes": [
+    -1,
+    0,
+    1
+  ],
+  "previous_counts": [
+    28906,
+    5159,
+    3735
+  ],
+  "revised_counts": [
+    29829,
+    3877,
+    4094
+  ],
+  "component_centres": [
+    4322,
+    3068,
+    3043,
+    1540,
+    1174,
+    233,
+    2,
+    1,
+    1,
+    1,
+    1
+  ],
+  "largest_component_center_extent_m": [
+    2.48,
+    1.96
+  ],
+  "old_route_audit": {
+    "closed_loop": {
+      "minimum_envelope_clearance_lower_m": -0.1365,
+      "eligible": false
+    },
+    "alternative_1": {
+      "minimum_envelope_clearance_lower_m": -0.13649883374717528,
+      "eligible": false
+    },
+    "alternative_2": {
+      "minimum_envelope_clearance_lower_m": -0.13649313185515488,
+      "eligible": false
+    },
+    "alternative_3": {
+      "minimum_envelope_clearance_lower_m": -0.1364983999748601,
+      "eligible": false
+    },
+    "alternative_4": {
+      "minimum_envelope_clearance_lower_m": -0.13649824902458135,
+      "eligible": false
+    },
+    "narrow_passage": {
+      "minimum_envelope_clearance_lower_m": -0.13649600878209994,
+      "eligible": false
+    }
+  },
+  "rejected": [
+    {
+      "case": "occupied",
+      "goal_ij": [
+        88,
+        64
+      ],
+      "goal_xy_m": [
+        4.85,
+        -6.55
+      ],
+      "state": 1,
+      "admitted": false
+    },
+    {
+      "case": "occupied",
+      "goal_ij": [
+        89,
+        64
+      ],
+      "goal_xy_m": [
+        4.950000000000001,
+        -6.55
+      ],
+      "state": 1,
+      "admitted": false
+    },
+    {
+      "case": "occupied",
+      "goal_ij": [
+        87,
+        64
+      ],
+      "goal_xy_m": [
+        4.75,
+        -6.55
+      ],
+      "state": 1,
+      "admitted": false
+    },
+    {
+      "case": "occupied",
+      "goal_ij": [
+        86,
+        64
+      ],
+      "goal_xy_m": [
+        4.65,
+        -6.55
+      ],
+      "state": 1,
+      "admitted": false
+    },
+    {
+      "case": "unknown",
+      "goal_ij": [
+        91,
+        48
+      ],
+      "goal_xy_m": [
+        5.15,
+        -8.149999999999999
+      ],
+      "state": -1,
+      "admitted": false
+    },
+    {
+      "case": "unknown",
+      "goal_ij": [
+        82,
+        58
+      ],
+      "goal_xy_m": [
+        4.25,
+        -7.1499999999999995
+      ],
+      "state": -1,
+      "admitted": false
+    },
+    {
+      "case": "unknown",
+      "goal_ij": [
+        81,
+        54
+      ],
+      "goal_xy_m": [
+        4.15,
+        -7.55
+      ],
+      "state": -1,
+      "admitted": false
+    },
+    {
+      "case": "unknown",
+      "goal_ij": [
+        88,
+        47
+      ],
+      "goal_xy_m": [
+        4.85,
+        -8.25
+      ],
+      "state": -1,
+      "admitted": false
+    },
+    {
+      "case": "sealed_dead_end",
+      "start_xy_m": [
+        3.9699999999999998,
+        -8.649999999999999
+      ],
+      "goal_xy_m": [
+        6.450000000000001,
+        -6.6899999999999995
+      ],
+      "fixture": {
+        "name": "test_seal",
+        "size": [
+          0.04,
+          2.96,
+          0.14
+        ],
+        "center": [
+          5.210000000000001,
+          -7.67,
+          0.0071287931046040975
+        ]
+      },
+      "originally_connected": true,
+      "remaining_start_cells": 1522,
+      "remaining_goal_cells": 1449,
+      "admitted": false
+    }
+  ],
+  "mesh": {
+    "floor": {
+      "vertices": 21196,
+      "triangles": 42848,
+      "degenerate": 0,
+      "duplicate_faces": 0,
+      "open_edges": 0,
+      "nonmanifold_edges": 214,
+      "support_top_triangles": 17982,
+      "upward_top": 17982
+    },
+    "obstacle": {
+      "vertices": 117356,
+      "triangles": 240036,
+      "degenerate": 0,
+      "duplicate_faces": 0,
+      "open_edges": 0,
+      "nonmanifold_edges": 3495
+    }
+  },
+  "raw_sources": {
+    "phase5_20261208/p0_patrol_01/package/scene.usdc": "6c43bddd0697c1276adfd262ddf7b0d3cd351a7e872942f82cbd60f237f33df0",
+    "phase5_20261208/p0_patrol_01/package/occupancy.npz": "a3bdf5b5a4f531b16255c71992677c6788d4910559a6c8d59eb5548076b091d7",
+    "phase5_20261208/p0_patrol_01/package/collision.npz": "a58a565741804f673fa1715cad77b9af9abb8e8765d25d6a2205b321e05542c4",
+    "phase2_20261201/m6_floor9_02/recording/rays.npz": "f7086c98f4c19d02b180c2caa63abb132c1409bf1853a61390fcbbc79aa03d45",
+    "phase5_20261208/p0_patrol_01/package/floor_collision.ply": "a1ebd7f98d5e439f63a24e19c65e293ea98658064dc55ef7437c86b6e0a3ca6a",
+    "phase5_20261208/p0_patrol_01/package/obstacle_collision.ply": "afcda619d4a8dc1b23496cbe1599ee814a4d9994130798f8572ff8c8df3e8888",
+    "phase2_20261201/m6_floor9_02/path_tests/routes.json": "4568bb223e7849fec956071540672e5cceac93870bd23af5cd891298da68db43"
+  }
+}

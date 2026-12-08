@@ -1,0 +1,157 @@
+{
+  "name": "s20",
+  "scene": "s20",
+  "source_layers": [
+    "source.usdc"
+  ],
+  "costmap": "costmap.npz",
+  "floor_plane_z": [
+    -0.007896682933131057,
+    0.0028330493890199593,
+    0.0
+  ],
+  "gravity_m_s2": [
+    0,
+    0,
+    -9.809
+  ],
+  "cases": [
+    {
+      "id": "closed_loop",
+      "waypoints_xy_m": [
+        [
+          4.890000000000001,
+          -7.51
+        ],
+        [
+          6.01,
+          -7.51
+        ],
+        [
+          6.01,
+          -6.89
+        ],
+        [
+          4.890000000000001,
+          -6.89
+        ],
+        [
+          4.890000000000001,
+          -7.51
+        ]
+      ],
+      "planned_length_m": 3.4799999999999986,
+      "planned_envelope_clearance_lower_m": 0.13220057685088837,
+      "fixture_boxes": [],
+      "terminal_yaw_rad": 0.0,
+      "start_yaw_rad": 0.0
+    },
+    {
+      "id": "straight",
+      "waypoints_xy_m": [
+        [
+          4.890000000000001,
+          -7.51
+        ],
+        [
+          6.01,
+          -7.51
+        ]
+      ],
+      "planned_length_m": 1.1199999999999992,
+      "planned_envelope_clearance_lower_m": 0.15349999999999986,
+      "fixture_boxes": []
+    },
+    {
+      "id": "turn",
+      "waypoints_xy_m": [
+        [
+          4.890000000000001,
+          -7.51
+        ],
+        [
+          6.01,
+          -7.51
+        ],
+        [
+          6.01,
+          -6.89
+        ]
+      ],
+      "planned_length_m": 1.7399999999999993,
+      "planned_envelope_clearance_lower_m": 0.15349999999999986,
+      "fixture_boxes": []
+    },
+    {
+      "id": "narrow",
+      "waypoints_xy_m": [
+        [
+          3.9699999999999998,
+          -8.649999999999999
+        ],
+        [
+          4.6899999999999995,
+          -7.93
+        ],
+        [
+          6.450000000000001,
+          -6.6899999999999995
+        ]
+      ],
+      "planned_length_m": 3.171185227436291,
+      "planned_envelope_clearance_lower_m": 0.1322100568328129,
+      "fixture_boxes": [],
+      "description": "edge route in the admissible measured component"
+    },
+    {
+      "id": "detour",
+      "waypoints_xy_m": [
+        [
+          5.65,
+          -6.81
+        ],
+        [
+          4.91,
+          -7.77
+        ],
+        [
+          4.15,
+          -8.39
+        ],
+        [
+          4.15,
+          -8.49
+        ]
+      ],
+      "planned_length_m": 2.292921592779279,
+      "planned_envelope_clearance_lower_m": 0.12717246841476637,
+      "fixture_boxes": [
+        {
+          "name": "introduced_static_obstacle",
+          "center": [
+            4.732379842221797,
+            -7.500339144840891,
+            0.011381065635099726
+          ],
+          "size": [
+            0.05,
+            0.05,
+            0.14
+          ]
+        }
+      ],
+      "unobstructed_direct_xy_m": [
+        [
+          5.65,
+          -6.81
+        ],
+        [
+          4.15,
+          -8.49
+        ]
+      ],
+      "blocked_direct_clearance_m": 0.052915604646506825,
+      "injection": "known before planning"
+    }
+  ]
+}

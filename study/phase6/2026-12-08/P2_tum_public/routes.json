@@ -1,0 +1,159 @@
+{
+  "name": "tum",
+  "scene": "tum",
+  "source_layers": [
+    "source.usda"
+  ],
+  "costmap": "costmap.npz",
+  "floor_plane_z": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "gravity_m_s2": [
+    0.04698970574860437,
+    0.23962944438128764,
+    -9.755736547704194
+  ],
+  "cases": [
+    {
+      "id": "closed_loop",
+      "waypoints_xy_m": [
+        [
+          1.0899999999999999,
+          -0.9100000000000001
+        ],
+        [
+          1.2300000000000004,
+          -0.9100000000000001
+        ],
+        [
+          1.2300000000000004,
+          -0.79
+        ],
+        [
+          1.0899999999999999,
+          -0.79
+        ],
+        [
+          1.0899999999999999,
+          -0.9100000000000001
+        ]
+      ],
+      "planned_length_m": 0.5200000000000014,
+      "planned_envelope_clearance_lower_m": 0.13228678374743946,
+      "fixture_boxes": [],
+      "terminal_yaw_rad": 0.0,
+      "start_yaw_rad": 0.0
+    },
+    {
+      "id": "straight",
+      "waypoints_xy_m": [
+        [
+          1.0899999999999999,
+          -0.9100000000000001
+        ],
+        [
+          1.2300000000000004,
+          -0.9100000000000001
+        ]
+      ],
+      "planned_length_m": 0.14000000000000057,
+      "planned_envelope_clearance_lower_m": 0.15358620689655156,
+      "fixture_boxes": []
+    },
+    {
+      "id": "narrow",
+      "waypoints_xy_m": [
+        [
+          1.21,
+          -0.46999999999999975
+        ],
+        [
+          1.0899999999999999,
+          -0.9499999999999997
+        ]
+      ],
+      "planned_length_m": 0.49477267507411926,
+      "planned_envelope_clearance_lower_m": 0.1327193134833764,
+      "fixture_boxes": [],
+      "description": "edge route in the admissible measured component"
+    },
+    {
+      "id": "detour",
+      "waypoints_xy_m": [
+        [
+          1.21,
+          -0.5299999999999998
+        ],
+        [
+          1.1900000000000004,
+          -0.8300000000000001
+        ],
+        [
+          1.0899999999999999,
+          -0.9499999999999997
+        ]
+      ],
+      "planned_length_m": 0.4568709210855916,
+      "planned_envelope_clearance_lower_m": 0.13185018267540377,
+      "fixture_boxes": [
+        {
+          "name": "introduced_static_obstacle",
+          "center": [
+            0.90508958326908,
+            -0.6700255952197368,
+            0.07
+          ],
+          "size": [
+            0.05,
+            0.05,
+            0.14
+          ]
+        }
+      ],
+      "unobstructed_direct_xy_m": [
+        [
+          1.21,
+          -0.5299999999999998
+        ],
+        [
+          1.0899999999999999,
+          -0.9499999999999997
+        ]
+      ],
+      "blocked_direct_clearance_m": 0.08733429815969249,
+      "injection": "known before planning"
+    },
+    {
+      "id": "controlled_contact",
+      "kind": "contact",
+      "waypoints_xy_m": [
+        [
+          1.21,
+          -0.46999999999999975
+        ]
+      ],
+      "start_yaw_rad": -1.815774989921761,
+      "command_speed_m_s": 0.075,
+      "drive_duration_s": 5.0,
+      "expected_collider": "Wall",
+      "intentional_contact": true,
+      "fixture_boxes": [
+        {
+          "name": "Wall",
+          "center": [
+            1.16634358749346,
+            -0.6446256500261595,
+            0.07
+          ],
+          "size": [
+            0.07,
+            0.07,
+            0.14
+          ]
+        }
+      ]
+    }
+  ]
+}
