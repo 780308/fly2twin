@@ -1,0 +1,56 @@
+{
+  "gate_status": {
+    "P0": "PASS_LIDAR_CPU_PHYSX_KINEMATIC",
+    "P1_A": "PASS",
+    "P1_B": "PASS_EXECUTION_RGB_ONLY_BENEFIT_GATE_FAILED",
+    "P1_C": "STOP_AT_FROZEN_GATE",
+    "P2": "PASS_PUBLIC_12_08",
+    "P3_MATERIALS": "PASS",
+    "P3_PERSONAL": "PENDING"
+  },
+  "inputs": {
+    "P0": "Phase II S20 floor 9 cal_dev_high_excitation Livox+FAST-LIO",
+    "P1": "S20 outdoor1 original left compressed ROS1 messages plus Phase IV S55/S80",
+    "P2": "Phase IV Windsor 512x288/15000/42 and separately signed Phase II geometry"
+  },
+  "limits": {
+    "P0": "Provisional proxy, kinematic control and collision evidence; RGB map transform unknown",
+    "P1": "single seed with a zero-candidate ground region; arbitrary scene scale; new frames change update mix",
+    "P2": "known development cameras participated in SfM; geometry and evaluation are in scene units; 1024-trained result is optional and the public page reports its metrics",
+    "P3": "30 unanswered questions, three unsubmitted exercises, ten pending module grades"
+  },
+  "correction_rechecked": "Seven mandatory modules by themselves satisfy >=7/10. The curriculum now marks 07\u201309 as elective.",
+  "video_decode": {
+    "p0": {
+      "decoded_frames": 673,
+      "expected": 673
+    },
+    "p1": {
+      "decoded_frames": 1965,
+      "expected": 1965
+    },
+    "p2": {
+      "decoded_frames": 720,
+      "expected": 720
+    }
+  },
+  "evidence_sha256": {
+    "phasev-independent-bag.json": "67ed778be4f19cafefcf4b26874ca1195d2651da2a0a1f911f5d09c612ccac95",
+    "phasev-independent-p0.json": "b7b67c0d67f05b3128bfb87a327c7da6c3efa9fa529f014708e114b7d1498eec",
+    "phasev-independent-p1.json": "5f82d4f2c42b342e5d0e71f40db3a98a73812e0049589695f240a95ec1c9a3f0",
+    "phasev-independent-public-all-sha.json": "1eb4b0adb09a05221f31e6e6730f9ed016b90bad1f6e53886d0983c6c8094ce0",
+    "phasev-independent-sfm.txt": "34545da3656cfafee7102b611bb5b625e98bea3c0375eacaf31ce5dc15800128",
+    "phasev-independent-usd.json": "5a226d30e4573609cf89ac5d5ce2cd1ec05df27407e295e3b9e62aa0cee9fe51",
+    "phasev-independent-windsor-browser.json": "e3217702d0393be5326eb26af1459572c3edece4616b4768cfd2ec9ca92d4960",
+    "phasev-probe-A.json": "c966b069ab4d48c5124341c211e984d9a8f161e9c14560e7613ff30657c3d93e",
+    "phasev-probe-B.json": "550792de8f5c92cac5fbb65652e27f6ffae7408f41844bab32706c7ef6eebec9",
+    "phasev-probe-C.json": "f01459eb8e566a28a42d494d26fb99f90193e351b56c1878a0585a374d60b46d",
+    "phasev-probe-frames.json": "3a155ab1ec8e05f3ba18015108125c33f5539a1d68ea07991ffa4c9d6d7aecc9",
+    "phasev-sfm-audit.py": "c2a93c1afae63709fdccd535997cee80bd25cf45031b8379618c7364ca3cae00",
+    "phasev-windsor.cjs": "ea0ef4b27ba391384c174c378091a43f15421eaea8a5286e1630575757d9558a",
+    "phasev_bag.py": "157fe6f58b81827b66a9fa0111db0c6a1965c09cd518458eb985ffa561fd3e37",
+    "phasev_p0.py": "96c7893be12aed8a68c6550e070049fa6cfa346018befc10ea542dff4dfeb54b",
+    "phasev_p1.py": "21e67a414453b71ef307d17dbf56ab54421901242a11fa77d7a896aa9e9e42f9",
+    "phasev_usd.py": "d5bfa644e3735577626d9623ff43c76e68efb9c5c5181f534498da76846d0505"
+  }
+}
