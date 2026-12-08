@@ -84,7 +84,7 @@ D 先筛掉置信度未超过每帧中位数和局部深度不连续的像素，
 
 ### 有现成产物时复查 D
 
-下列命令在 Truck 工作树根目录运行。环境脚本会设置 `FLY2TWIN_WORK`（同级大文件目录）和 `TRUCK_WORK`（其中的 `truck`）。`--through pose` 验证外部相机与图像清单，经内容指纹落到 intake 目录。随后从已完成的 D 融合输入进入外观和导出，验证相机、划分、初始化与排程，补齐缺失阶段。最后两个命令生成教学对照和启动交互展示。[项目环境](environment.md) · [D 输入配置](../../configs/truck/D-intake.yaml)
+下列命令在 Truck 工作树根目录运行。环境脚本会设置 `FLY2TWIN_WORK`（同级大文件目录）和 `TRUCK_WORK`（其中的 `truck`）。`--through pose` 验证外部相机与图像清单，经内容指纹落到 intake 目录。随后从已完成的 D 融合输入进入外观和导出，验证相机、划分、初始化与排程，补齐缺失阶段。最后两个命令生成教学对照和启动交互展示。[项目环境](experiment_plan.md#环境与接口探针) · [D 输入配置](../../configs/truck/D-intake.yaml)
 
 ```bash
 cd /home/dongxianghong/projects/fly2twin_truck

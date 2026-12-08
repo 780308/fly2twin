@@ -12,7 +12,9 @@ Incremental drone reconstruction · Interactive digital twin · Differentiable v
 
 </div>
 
-**Research update · 2026-11-29**　[Film, interactive reconstructions and flight replay](https://780308.github.io/fly2twin/weekly/2026-11-29/) · [Weekly report in Chinese](reports/2026-11-29.md)
+**Research and teaching**　[Phase VI robot dynamics and cross-scene results](study/phase6/2026-12-08/final_report.md) · [Research reports, tutorials and reproduction guide](study/README.md)
+
+**Research update · 2026-11-29**　[Film, interactive reconstructions and flight replay](https://780308.github.io/fly2twin/weekly/2026-11-29/) · [Weekly report in Chinese](reports/weekly/2026-11-29/README.md)
 
 <p align="center">
   <img src="assets/demo_incremental.gif" width="49%" alt="Point cloud growing along the capture trajectory"/>
@@ -172,8 +174,10 @@ fly2twin/
 ├── viewer/                    # Browser viewer and demo tools
 ├── configs/                   # Example configurations (phone video, drone with poses, image only, S380)
 ├── third_party/vggt-omega/    # VGGT-Omega model code and inference entry
-├── scripts/ · tests/          # Link check and test suite
-└── licenses/ · requirements-lock/ · THIRD_PARTY_NOTICES.md
+├── study/                     # Research runs, final reports and teaching material by phase
+├── reports/                   # Weekly evidence and the illustrated Truck reproduction guide
+├── scripts/ · tests/          # Experiment runners, reproduction tools and tests
+└── licenses/ · THIRD_PARTY_NOTICES.md
 ```
 
 ## Roadmap

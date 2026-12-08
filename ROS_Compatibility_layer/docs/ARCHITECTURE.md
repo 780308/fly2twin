@@ -15,7 +15,7 @@ G4 的认可基准、数学定义、当前实现差异与逐层验收见 [G4 算
 | G4 地图后端 | g4/map_backend.py | 缓存每窗尺度约束，按逐帧位姿生成完整地图修订 |
 | G4 后台进程 | g4/backend_process.py | 会话拥有的进程生命周期 |
 | G4 地图快照 | g4/map_snapshot.py | 将同一修订应用于历史正式记录 |
-| 公共运行时 | src/drone3d_runtime/src/reconstruction_runtime | Omega 结果校验器 |
+| [公共运行时](../src/drone3d_runtime/src/reconstruction_runtime/README.md) | src/drone3d_runtime/src/reconstruction_runtime | Omega 结果校验器 |
 | GPU 仲裁 | src/drone3d_runtime/src/drone3d_resources/ | 模型工作进程共用的进程锁。模块不加载 ROS、Torch 或模型 |
 
 G4 的 Python 导入名保持 `g4_backend`。运行时导入名保持 `reconstruction_runtime`。

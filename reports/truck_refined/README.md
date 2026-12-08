@@ -49,7 +49,7 @@ python -m scripts.truck.run_arm D vggt-1b D-vggt-15000 --lpips --video --surface
 
 这个命令验证相机、划分、初始化与排程的身份后，复用已完成的产物。另起实验使用新运行名。要重启交互展厅，在同一环境中运行 `python -m scripts.reproduction.round2_serve --root "$TRUCK_WORK/showcase" --port 8767`。离线包内有完整 SH3 PLY、分档网页高斯、融合点云、相机、工作坐标说明、用于静态碰撞的 OBJ、激光配准、视频及本地查看器。[完整高斯](../../../fly2twin_work/truck/runs/D-vggt-15000/export/gaussians.ply) · [场景说明](../../../fly2twin_work/truck/runs/D-vggt-15000/export/scene.json) · [碰撞 OBJ](../../../fly2twin_work/truck/runs/D-vggt-15000/surface/collision.obj) · [重开评分](../../../fly2twin_work/truck/runs/D-vggt-15000/evaluation/ply/reload.json)
 
-[循序教学与现场操作](tutorial.md) · [独立验收与选型](closure.md) · [实测后冻结的计划](experiment_plan.md) · [环境和依赖](environment.md) · [数据与校验](data.md) · [前端对照](frontend.md) · [深度和尺度](depth.md) · [激光和碰撞](geometry.md) · [迁回自采 S20](s20.md) · [逐阶段成本](../../../fly2twin_work/truck/comparison/costs.csv) · [磁盘占用](../../../fly2twin_work/truck/comparison/storage.json)
+[循序教学与现场操作](tutorial.md) · [独立验收与选型](closure.md) · [实测后冻结的计划](experiment_plan.md) · [环境和依赖](experiment_plan.md#环境与接口探针) · [数据与校验](data.md) · [前端对照](frontend.md) · [深度和尺度](depth.md) · [激光和碰撞](geometry.md) · [迁回自采 S20](s20.md) · [逐阶段成本](../../../fly2twin_work/truck/comparison/costs.csv) · [磁盘占用](../../../fly2twin_work/truck/comparison/storage.json)
 
 ## 成本
 

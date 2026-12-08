@@ -53,7 +53,7 @@ img,tr{break-inside:avoid}pre{white-space:pre-wrap}article+article{break-before:
 <p>在服务器桌面打开 8767 端口的展厅，或者用 VS Code Remote SSH 把服务器的 8767 转发到本机。离线查看可解压 ZIP，在解压目录执行 <code>python3 serve.py --port 8767</code>，再用本机浏览器访问展厅。离线包已在新目录重开并核对视频区间读取、高斯 PLY、碰撞 OBJ 和激光配准。<a href="http://127.0.0.1:8767/">本地交互展厅</a> · <a href="../../../fly2twin_work/truck/packages/truck-vggt.zip">离线 ZIP</a> · <a href="../../../fly2twin_work/truck/packages/truck-vggt-reopen.json">离线重开记录</a></p>
 <h2 id="workflow-9">操作附录</h2>
 <h3>有现成产物时复查 D</h3>
-<p>下列命令在 Truck 工作树根目录运行。环境脚本会设置 <code>FLY2TWIN_WORK</code>（同级大文件目录）和 <code>TRUCK_WORK</code>（其中的 <code>truck</code>）。<code>--through pose</code> 验证外部相机与图像清单，经内容指纹落到 intake 目录。随后从已完成的 D 融合输入进入外观和导出，验证相机、划分、初始化与排程，补齐缺失阶段。最后两个命令生成教学对照和启动交互展示。<a href="environment.md">项目环境</a> · <a href="../../configs/truck/D-intake.yaml">D 输入配置</a></p>
+<p>下列命令在 Truck 工作树根目录运行。环境脚本会设置 <code>FLY2TWIN_WORK</code>（同级大文件目录）和 <code>TRUCK_WORK</code>（其中的 <code>truck</code>）。<code>--through pose</code> 验证外部相机与图像清单，经内容指纹落到 intake 目录。随后从已完成的 D 融合输入进入外观和导出，验证相机、划分、初始化与排程，补齐缺失阶段。最后两个命令生成教学对照和启动交互展示。<a href="experiment_plan.md#%E7%8E%AF%E5%A2%83%E4%B8%8E%E6%8E%A5%E5%8F%A3%E6%8E%A2%E9%92%88">项目环境</a> · <a href="../../configs/truck/D-intake.yaml">D 输入配置</a></p>
 <pre><code class="language-bash">cd /home/dongxianghong/projects/fly2twin_truck
 source scripts/truck/env.sh
 python -m recon.cli run --config configs/truck/D-intake.yaml --through pose

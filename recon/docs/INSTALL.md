@@ -8,7 +8,7 @@ The package pins public gsplat 1.5.3. Its own strategy callback preserves the re
 
 Install PyTorch/torchvision for the intended CUDA version, a matching CUDA compiler toolkit, a C++17 compiler, ninja, and fused-ssim. A CUDA-capable PyTorch wheel alone does not provide `nvcc` and headers required for gsplat JIT compilation.
 
-The tested machine used Python 3.10.20, PyTorch 2.7.1+cu128, CUDA toolkit 12.8 and architecture 12.0. These are tested settings, not universal hardware defaults. See [observed dependencies](../../requirements-lock/tested-environment.txt); this is not a complete offline binary lockfile.
+The tested machine used Python 3.10.20, PyTorch 2.7.1+cu128, CUDA toolkit 12.8 and architecture 12.0. The dependency list records the versions observed on that machine. [Tested environment](tested-environment.txt)
 
 For a conda toolkit whose headers live under `targets/x86_64-linux`, the environment must point `CUDA_HOME` to the **environment root**, not the target directory. Calling the target-directory nvcc symlink can break its relative lookup of the `cicc` compiler. Example, after activating the intended environment:
 

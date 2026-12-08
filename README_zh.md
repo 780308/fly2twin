@@ -12,7 +12,9 @@
 
 </div>
 
-**2026-11-29 研究周报**　[视频、交互三维场景与仿真回放](https://780308.github.io/fly2twin/weekly/2026-11-29/) · [实验结果与下一步](reports/2026-11-29.md)
+**研究与教学**　[Phase VI 机器人动力学与跨场景验证](study/phase6/2026-12-08/final_report.md) · [各阶段报告、教程与复现入口](study/README.md)
+
+**2026-11-29 研究周报**　[视频、交互三维场景与仿真回放](https://780308.github.io/fly2twin/weekly/2026-11-29/) · [实验结果与下一步](reports/weekly/2026-11-29/README.md)
 
 <p align="center">
   <img src="assets/demo_incremental.gif" width="49%" alt="点云沿采集轨迹逐帧生长"/>
@@ -172,8 +174,10 @@ fly2twin/
 ├── viewer/                    # 浏览器查看器与演示工具
 ├── configs/                   # 配置示例（手机视频、带位姿无人机、纯图像、S380）
 ├── third_party/vggt-omega/    # VGGT-Omega 模型代码与推理入口
-├── scripts/ · tests/          # 链接检查与测试
-└── licenses/ · requirements-lock/ · THIRD_PARTY_NOTICES.md
+├── study/                     # 按阶段保存的实验登记、报告与教学材料
+├── reports/                   # 按周整理的证据和 Truck 图文复现手册
+├── scripts/ · tests/          # 实验运行、复现工具与测试
+└── licenses/ · THIRD_PARTY_NOTICES.md
 ```
 
 ## 路线图

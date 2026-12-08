@@ -22,7 +22,7 @@ ROS1 Noetic / catkin 工作空间，无人机机载端的连续重建：相机�
 - [3DGS 离线重建(位姿精化、初始点云、评测)](docs/GS_OFFLINE_RECONSTRUCTION.md)
 - [机体→相机外参(2026-10-23 重标与验证)](docs/CAMERA_EXTRINSIC.md)
 - 核心包文档:[机载融合与交付包](src/drone3d_reconstruction_core/docs/ONBOARD_V1.md)、[G4 接入](src/drone3d_reconstruction_core/docs/G4_INTEGRATION.md)、[NX 台架启动](src/drone3d_reconstruction_core/docs/NX_BRINGUP.md)
-- 其他模块:[drone3d_runtime](src/drone3d_runtime/README.md)
+- [公共运行时](src/drone3d_runtime/src/reconstruction_runtime/README.md)
 
 ## 构建与测试
 
