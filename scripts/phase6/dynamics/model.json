@@ -1,0 +1,133 @@
+{
+  "name": "ROBOTIS TurtleBot3 Burger URDF-derived differential drive",
+  "source_sha256": "bc453d08d6a3f2da1530201a15807edafffa5158c291dc40f5edb19ae35ca603",
+  "provenance": "URDF, with source base and sensor inertia merged. Passive rear spherical support is provisional.",
+  "chassis": {
+    "mass_kg": 0.93973504,
+    "com_m": [
+      -0.0038819452768303715,
+      0.0,
+      0.020865455862963248
+    ],
+    "inertia_kg_m2": [
+      0.0030007455342671795,
+      0.006183710592112253,
+      0.0062858243837588465
+    ],
+    "inertia_axes_xyzw": [
+      0.049166059762771885,
+      0.63835227612908,
+      -0.041468644722575033,
+      0.7670524243056006
+    ],
+    "center_m": [
+      -0.032,
+      0.0,
+      0.07
+    ],
+    "size_m": [
+      0.14,
+      0.14,
+      0.143
+    ],
+    "sensor_collision": {
+      "center_m": [
+        -0.017,
+        0.0,
+        0.16549999999999998
+      ],
+      "radius_m": 0.055,
+      "length_m": 0.0315
+    }
+  },
+  "wheel": {
+    "mass_kg": 0.02849894,
+    "com_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "inertia_kg_m2": [
+      1.117557619594723e-05,
+      1.1192413106646861e-05,
+      2.0712561697405894e-05
+    ],
+    "inertia_axes_xyzw": [
+      -0.7071059301877858,
+      0.0006697631233031806,
+      0.0011100418807200986,
+      0.7071064436968792
+    ],
+    "x_m": 0.0,
+    "z_m": 0.023,
+    "track_m": 0.16,
+    "radius_m": 0.033,
+    "width_m": 0.018
+  },
+  "supports": [
+    {
+      "position_m": [
+        -0.081,
+        0.0,
+        -0.004
+      ],
+      "radius_m": 0.006000000000000002,
+      "mass_kg": 0.005,
+      "joint": "spherical"
+    }
+  ],
+  "base_height_m": 0.010000000000000002,
+  "envelope_radius_m": 0.12370933675353693,
+  "extent_above_ground_m": 0.19124999999999998,
+  "material": {
+    "ground": {
+      "static": 0.85,
+      "dynamic": 0.7,
+      "combine": "average"
+    },
+    "tire": {
+      "static": 1.1,
+      "dynamic": 0.9,
+      "combine": "average"
+    },
+    "support": {
+      "static": 0.07,
+      "dynamic": 0.05,
+      "combine": "min"
+    },
+    "body": {
+      "static": 0.45,
+      "dynamic": 0.33,
+      "combine": "average"
+    }
+  },
+  "drive": {
+    "damping_N_m_per_rad_s": 0.12,
+    "force_limit_N_m": 0.07
+  },
+  "physics": {
+    "dt_s": 0.008333333333333333,
+    "solver_position_iterations": 24,
+    "solver_velocity_iterations": 8,
+    "gravity_m_s2": 9.81,
+    "contact_offset_m": 0.003,
+    "rest_offset_m": 0,
+    "bounce_threshold_m_s": 0.2,
+    "max_depenetration_velocity_m_s": 1.5,
+    "max_joint_velocity_rad_s": 30
+  },
+  "controller": {
+    "max_speed_m_s": 0.2,
+    "acceleration_m_s2": 0.4,
+    "max_yaw_rate_rad_s": 1.15,
+    "angular_acceleration_rad_s2": 2.2,
+    "heading_gain_s_1": 4.5,
+    "distance_gain_s_1": 2.1,
+    "position_tolerance_m": 0.025,
+    "heading_tolerance_rad": 0.035,
+    "stopped_speed_m_s": 0.02,
+    "stopped_yaw_rate_rad_s": 0.08,
+    "guard_latency_s": 0.05,
+    "guard_minimum_braking_m_s2": 0.4
+  }
+}

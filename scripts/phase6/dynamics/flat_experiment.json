@@ -1,0 +1,17 @@
+{
+  "name": "flat",
+  "source_layers": [],
+  "floor_plane_z": [0, 0, 0],
+  "cases": [
+    {"id":"drop_and_settle", "kind":"settle", "waypoints_xy_m":[[0,0]], "drop_height_m":0.12, "duration_s":3},
+    {"id":"straight_2m", "kind":"route", "waypoints_xy_m":[[0,0],[2,0]], "repeat":5},
+    {"id":"left_90deg", "kind":"route", "waypoints_xy_m":[[0,0]], "start_yaw_rad":0,"terminal_yaw_rad":1.5707963267948966,"repeat":5},
+    {"id":"right_90deg", "kind":"route", "waypoints_xy_m":[[0,0]], "start_yaw_rad":0,"terminal_yaw_rad":-1.5707963267948966,"repeat":5},
+    {"id":"rectangle", "kind":"route", "waypoints_xy_m":[[0,0],[1.2,0],[1.2,0.8],[0,0.8],[0,0]], "start_yaw_rad":0,"terminal_yaw_rad":0,"repeat":5},
+    {"id":"brake_0p10", "kind":"brake", "waypoints_xy_m":[[0,0]], "command_speed_m_s":0.10, "drive_duration_s":2.5},
+    {"id":"brake_0p20", "kind":"brake", "waypoints_xy_m":[[0,0]], "command_speed_m_s":0.20, "drive_duration_s":2.5},
+    {"id":"wall_contact", "kind":"contact", "waypoints_xy_m":[[0,0]], "command_speed_m_s":0.10, "drive_duration_s":8,
+      "expected_collider":"Wall",
+      "fixture_boxes":[{"name":"Wall", "center":[0.50, 0, 0.14],"size":[0.06, 0.60, 0.30]}]}
+  ]
+}
