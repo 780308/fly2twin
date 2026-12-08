@@ -1,0 +1,122 @@
+{
+  "reviewer": "independent Phase IV reviewer, assigned gpt-6.2-sol/high",
+  "timestamp": "2026-12-08T09:24:01+08:00",
+  "review_markdown_sha256": "8d5d115e8fdae25f5c312f7072da1d2a7cee2054907e10a70edd41a28e2617f0",
+  "status": {
+    "Gate 0": "accepted",
+    "W0": "accepted",
+    "W1": "accepted",
+    "W2": "accepted",
+    "W3": "accepted",
+    "S": "accepted",
+    "R1": "accepted",
+    "R2": "accepted",
+    "R3 seed42": "accepted negative screen",
+    "R3 seed43": "not triggered",
+    "R4": "not triggered",
+    "Teaching": "pending user teach-back"
+  },
+  "S": {
+    "teacher_steps": 134820,
+    "train_views": 80,
+    "dev_views": 8,
+    "S55_Gaussians": 437917,
+    "S80_Gaussians": 717813,
+    "psnr_png_means_db": [
+      10.8740312,
+      15.74709597
+    ],
+    "route_frames": 1965
+  },
+  "W": {
+    "train_views": 154,
+    "fixed_rgb_holdout_views": 22,
+    "W1_seed43_run": "w1_windsor_512_s43_steps_clean",
+    "W1_seed43_Gaussians": 644772,
+    "W3_train_width": 512,
+    "W3_steps": 15000,
+    "W3_seed": 42,
+    "W3_Gaussians": 669540,
+    "W3_final_reopen_png_eq_max_channel": 0,
+    "W3_supervisor_wait_returncode": 0,
+    "W3_GPU_entry_process_count": 0,
+    "W3_GPU_receipt": {
+      "path": "/home/dongxianghong/projects/fly2twin_work/phase4_20261208/w3_final_512_42_01/reopened/receipt.json",
+      "sha256": "6b6eb4d69564a9cd21492e860b32f4bf0f53a5002c30bd6ec928f0f684ca3656"
+    },
+    "W3_supervisor_receipt": {
+      "path": "/home/dongxianghong/projects/fly2twin_work/phase4_20261208/w3_final_512_42_01/supervisor_exit.json",
+      "sha256": "cb63996b0571690b83b0d9724cc4f17d6651e39396d57b5866f2e78b0863f63f"
+    }
+  },
+  "R": {
+    "laser_pixels": 3444086,
+    "dev_views": 31,
+    "G3_seed42_weak_pixels": 2797909,
+    "G3_seed42_weight_domain_pixels": 24422127,
+    "G3_seed42_hit5_count": 2024978,
+    "G3_seed42_outcome": "retain G0"
+  },
+  "raw_evidence": {
+    "fixed-s.log": {
+      "path": "/home/dongxianghong/projects/fly2twin_work/phase4_20261208/review_phase4_01/fixed-s.log",
+      "sha256": "489a5433120aaab74a5e2aa78f9d71f2c291ac17fb381d6511bef3bcaf4be8c7"
+    },
+    "fixed-w.log": {
+      "path": "/home/dongxianghong/projects/fly2twin_work/phase4_20261208/review_phase4_01/fixed-w.log",
+      "sha256": "4df10866c3470c6dfe91c021746441b8046c5c10c0ac89c87f33d5d79d782083"
+    },
+    "w-priors.log": {
+      "path": "/home/dongxianghong/projects/fly2twin_work/phase4_20261208/review_phase4_01/w-priors.log",
+      "sha256": "1d933f0a024d3b6361eefbe115d0093f919e090f64590c23a03526a5b9350810"
+    },
+    "w1-clean.log": {
+      "path": "/home/dongxianghong/projects/fly2twin_work/phase4_20261208/review_phase4_01/w1-clean.log",
+      "sha256": "9861b084ce8864bf5033cd8e7543a37b2127098448e5bb2e58de557cf713de9d"
+    },
+    "w1-clean-video.log": {
+      "path": "/home/dongxianghong/projects/fly2twin_work/phase4_20261208/review_phase4_01/w1-clean-video.log",
+      "sha256": "c952ae8d3a41a95f2cd3589549bd19cd4ce3f4edb5721d60418d9bb8be2b84d1"
+    },
+    "w3-final.log": {
+      "path": "/home/dongxianghong/projects/fly2twin_work/phase4_20261208/review_phase4_01/w3-final.log",
+      "sha256": "c6367b21331591fcae941979c9732b7755b61048a21b949da324dedc54845b56"
+    },
+    "w3-served-spz.sha256": {
+      "path": "/home/dongxianghong/projects/fly2twin_work/phase4_20261208/review_phase4_01/w3-served-spz.sha256",
+      "sha256": "47ea61a06af15684d3ebc81464b85f413b2de395184d3d22e3037466f551c77a"
+    },
+    "browser.log": {
+      "path": "/home/dongxianghong/projects/fly2twin_work/phase4_20261208/review_phase4_01/browser.log",
+      "sha256": "c8bd951535b318a93d46ab06e99215e283d381d50f7c44145fc58c3d254c0e77"
+    },
+    "decode.log": {
+      "path": "/home/dongxianghong/projects/fly2twin_work/phase4_20261208/review_phase4_01/decode.log",
+      "sha256": "debe4fb88e07b608c545a6bac524611f2d83449d2d305dcdcdfc37e0432be0e0"
+    },
+    "geometry.log": {
+      "path": "/home/dongxianghong/projects/fly2twin_work/phase4_20261208/review_phase4_01/geometry.log",
+      "sha256": "e7c05ab55fb8d2d5eca937c5ef22e58d5165cba67a7fd31d05a55bc7e3a566bd"
+    },
+    "s-video-samples.log": {
+      "path": "/home/dongxianghong/projects/fly2twin_work/phase4_20261208/review_phase4_01/s-video-samples.log",
+      "sha256": "d41538699a513e4d1bd0414e999eb5278a7a9f79b45d3a9af8e16fa498a5ddef"
+    },
+    "boundaries.log": {
+      "path": "/home/dongxianghong/projects/fly2twin_work/phase4_20261208/review_phase4_01/boundaries.log",
+      "sha256": "8dfd9510cb83680a2130fa42ea729ba1b28d84b765ff9bf6ef2b27df4d7d8925"
+    },
+    "truck.log": {
+      "path": "/home/dongxianghong/projects/fly2twin_work/phase4_20261208/review_phase4_01/truck.log",
+      "sha256": "8a6c03760413a241458a7c1f4b7cf3a50b8358c58e3905031da36619198dd317"
+    },
+    "truck-reproject.log": {
+      "path": "/home/dongxianghong/projects/fly2twin_work/phase4_20261208/review_phase4_01/truck-reproject.log",
+      "sha256": "661d1911545fa9abbb678ade07e5dfd2e7bc7b7e055e2ad03db3040102d00522"
+    },
+    "r3-targeted.log": {
+      "path": "/home/dongxianghong/projects/fly2twin_work/phase4_20261208/review_phase4_01/r3-targeted.log",
+      "sha256": "eb65d45f07ef9ddcba8c811f8666b867809a1e66fd3fdcde535bdbaab61b57b9"
+    }
+  }
+}
