@@ -1,0 +1,284 @@
+{
+  "flat": {
+    "model_sha256": "929e0180f277ca0950b03cad22796fbb888065157166cf93825e5430b1f732bc",
+    "model": {
+      "links": {
+        "Base": {
+          "mass_kg": 0.9397350549697876,
+          "inertia_kg_m2": [
+            0.0030007455497980118,
+            0.006183710414916277,
+            0.0062858243472874165
+          ],
+          "com_m": [
+            -0.00388194527477026,
+            0.0,
+            0.020865455269813538
+          ]
+        },
+        "LeftWheel": {
+          "mass_kg": 0.02849894016981125,
+          "inertia_kg_m2": [
+            1.1175576219102368e-05,
+            1.1192412785021588e-05,
+            2.071256130875554e-05
+          ],
+          "com_m": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "RightWheel": {
+          "mass_kg": 0.02849894016981125,
+          "inertia_kg_m2": [
+            1.1175576219102368e-05,
+            1.1192412785021588e-05,
+            2.071256130875554e-05
+          ],
+          "com_m": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "Support0": {
+          "mass_kg": 0.004999999888241291,
+          "inertia_kg_m2": [
+            7.199999885187935e-08,
+            7.199999885187935e-08,
+            7.199999885187935e-08
+          ],
+          "com_m": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "joints": {
+        "LeftWheel": {
+          "type": "PhysicsRevoluteJoint",
+          "force_cap_Nm": 0.07000000029802322
+        },
+        "RightWheel": {
+          "type": "PhysicsRevoluteJoint",
+          "force_cap_Nm": 0.07000000029802322
+        },
+        "Support0": {
+          "type": "PhysicsSphericalJoint"
+        }
+      }
+    },
+    "m_per_unit": 1,
+    "axis_up": "Z",
+    "gravity_m_s2": [
+      0.0,
+      0.0,
+      -9.8100004196167
+    ],
+    "rate_hz": 120,
+    "solver": "TGS",
+    "ground": {
+      "path": "/World/PhaseVIMaterials/ground",
+      "mu_static": 0.8500000238418579,
+      "mu_kinetic": 0.699999988079071
+    },
+    "historical_mesh": {},
+    "historical_vertex_world_max_delta_m": null
+  },
+  "s20": {
+    "model_sha256": "929e0180f277ca0950b03cad22796fbb888065157166cf93825e5430b1f732bc",
+    "model": {
+      "links": {
+        "Base": {
+          "mass_kg": 0.9397350549697876,
+          "inertia_kg_m2": [
+            0.0030007455497980118,
+            0.006183710414916277,
+            0.0062858243472874165
+          ],
+          "com_m": [
+            -0.00388194527477026,
+            0.0,
+            0.020865455269813538
+          ]
+        },
+        "LeftWheel": {
+          "mass_kg": 0.02849894016981125,
+          "inertia_kg_m2": [
+            1.1175576219102368e-05,
+            1.1192412785021588e-05,
+            2.071256130875554e-05
+          ],
+          "com_m": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "RightWheel": {
+          "mass_kg": 0.02849894016981125,
+          "inertia_kg_m2": [
+            1.1175576219102368e-05,
+            1.1192412785021588e-05,
+            2.071256130875554e-05
+          ],
+          "com_m": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "Support0": {
+          "mass_kg": 0.004999999888241291,
+          "inertia_kg_m2": [
+            7.199999885187935e-08,
+            7.199999885187935e-08,
+            7.199999885187935e-08
+          ],
+          "com_m": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "joints": {
+        "LeftWheel": {
+          "type": "PhysicsRevoluteJoint",
+          "force_cap_Nm": 0.07000000029802322
+        },
+        "RightWheel": {
+          "type": "PhysicsRevoluteJoint",
+          "force_cap_Nm": 0.07000000029802322
+        },
+        "Support0": {
+          "type": "PhysicsSphericalJoint"
+        }
+      }
+    },
+    "m_per_unit": 1,
+    "axis_up": "Z",
+    "gravity_m_s2": [
+      0.0,
+      0.0,
+      -9.809000015258789
+    ],
+    "rate_hz": 120,
+    "solver": "TGS",
+    "ground": {
+      "path": "/World/PhaseVIMaterials/ground",
+      "mu_static": 0.8500000238418579,
+      "mu_kinetic": 0.699999988079071
+    },
+    "historical_mesh": {
+      "/World/Collision/Floor": {
+        "vertices_n": 21196,
+        "faces_n": 42848
+      },
+      "/World/Collision/MeasuredObstacles": {
+        "vertices_n": 117356,
+        "faces_n": 240036
+      }
+    },
+    "historical_vertex_world_max_delta_m": 0.0
+  },
+  "tum": {
+    "model_sha256": "929e0180f277ca0950b03cad22796fbb888065157166cf93825e5430b1f732bc",
+    "model": {
+      "links": {
+        "Base": {
+          "mass_kg": 0.9397350549697876,
+          "inertia_kg_m2": [
+            0.0030007455497980118,
+            0.006183710414916277,
+            0.0062858243472874165
+          ],
+          "com_m": [
+            -0.00388194527477026,
+            0.0,
+            0.020865455269813538
+          ]
+        },
+        "LeftWheel": {
+          "mass_kg": 0.02849894016981125,
+          "inertia_kg_m2": [
+            1.1175576219102368e-05,
+            1.1192412785021588e-05,
+            2.071256130875554e-05
+          ],
+          "com_m": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "RightWheel": {
+          "mass_kg": 0.02849894016981125,
+          "inertia_kg_m2": [
+            1.1175576219102368e-05,
+            1.1192412785021588e-05,
+            2.071256130875554e-05
+          ],
+          "com_m": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "Support0": {
+          "mass_kg": 0.004999999888241291,
+          "inertia_kg_m2": [
+            7.199999885187935e-08,
+            7.199999885187935e-08,
+            7.199999885187935e-08
+          ],
+          "com_m": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "joints": {
+        "LeftWheel": {
+          "type": "PhysicsRevoluteJoint",
+          "force_cap_Nm": 0.07000000029802322
+        },
+        "RightWheel": {
+          "type": "PhysicsRevoluteJoint",
+          "force_cap_Nm": 0.07000000029802322
+        },
+        "Support0": {
+          "type": "PhysicsSphericalJoint"
+        }
+      }
+    },
+    "m_per_unit": 1,
+    "axis_up": "Z",
+    "gravity_m_s2": [
+      0.04698970168828964,
+      0.23962943255901337,
+      -9.755736351013184
+    ],
+    "rate_hz": 120,
+    "solver": "TGS",
+    "ground": {
+      "path": "/World/PhaseVIMaterials/ground",
+      "mu_static": 0.8500000238418579,
+      "mu_kinetic": 0.699999988079071
+    },
+    "historical_mesh": {
+      "/World/Collision/Floor": {
+        "vertices_n": 4098,
+        "faces_n": 8184
+      },
+      "/World/Collision/MeasuredObstacles": {
+        "vertices_n": 22521,
+        "faces_n": 45756
+      }
+    },
+    "historical_vertex_world_max_delta_m": 0.0
+  }
+}

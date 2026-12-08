@@ -1,0 +1,84 @@
+{
+  "browser": "131.0.6778.33",
+  "runs": {
+    "p0_view_02": {
+      "run_options_n": 24,
+      "offline_requests_n": 0,
+      "page_errors_n": 0,
+      "case_selected": "矩形闭环 · rectangle_r01",
+      "play_advances": true,
+      "scrub_updates_map": true,
+      "rotate_updates_geometry": true,
+      "wheel_zoom_updates_geometry": true,
+      "four_artifact_links_open": true,
+      "media_plays_and_seeks": true,
+      "media": {
+        "width": 1000,
+        "height": 580,
+        "duration_s": 34.75
+      },
+      "stamp_after_scrub": "25.8 / 32.3 s",
+      "live_overlays": null
+    },
+    "p1_view_02": {
+      "run_options_n": 5,
+      "offline_requests_n": 0,
+      "page_errors_n": 0,
+      "case_selected": "闭环 · closed_loop",
+      "play_advances": true,
+      "scrub_updates_map": true,
+      "rotate_updates_geometry": true,
+      "wheel_zoom_updates_geometry": true,
+      "four_artifact_links_open": true,
+      "media_plays_and_seeks": true,
+      "media": {
+        "width": 1000,
+        "height": 580,
+        "duration_s": 44.166667
+      },
+      "stamp_after_scrub": "23.7 / 29.6 s",
+      "live_overlays": null
+    },
+    "p2_view_02": {
+      "run_options_n": 5,
+      "offline_requests_n": 0,
+      "page_errors_n": 0,
+      "case_selected": "闭环 · closed_loop",
+      "play_advances": true,
+      "scrub_updates_map": true,
+      "rotate_updates_geometry": true,
+      "wheel_zoom_updates_geometry": true,
+      "four_artifact_links_open": true,
+      "media_plays_and_seeks": true,
+      "media": {
+        "width": 1000,
+        "height": 580,
+        "duration_s": 16.333333
+      },
+      "stamp_after_scrub": "11.8 / 14.8 s",
+      "live_overlays": null
+    },
+    "p1_l2_view_02": {
+      "run_options_n": 1,
+      "offline_requests_n": 0,
+      "page_errors_n": 0,
+      "case_selected": "在线感知与重规划 · unexpected_obstacle",
+      "play_advances": true,
+      "scrub_updates_map": true,
+      "rotate_updates_geometry": true,
+      "wheel_zoom_updates_geometry": true,
+      "four_artifact_links_open": true,
+      "media_plays_and_seeks": true,
+      "media": {
+        "width": 1000,
+        "height": 580,
+        "duration_s": 10.5
+      },
+      "stamp_after_scrub": "16.8 / 21.0 s",
+      "live_overlays": {
+        "purple_route_pixels": 414,
+        "highlighted_occupancy_pixels": 19082
+      }
+    }
+  }
+}

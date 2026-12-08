@@ -1,0 +1,29 @@
+run_id,gate,experiment,status,denominator_or_reason,git_evidence
+baseline_01,0,历史、环境、源码及原始包复查,PASS,9份九楼登记输入+1个TUM原档；CPU单测20；回归151通过1缺本地数据,baseline_audit.md
+gate1_burger,1,模型与许可证,SELECTED,TurtleBot3 Burger派生轮式，URDF冻结,P0_robot_model/model_selection.md
+p0_debug_01,2,Kit上下文初次诊断,DIAGNOSTIC_FAILED,刚体张量上下文未就绪,P0_robot_model/dynamics_baseline.md
+p0_debug_02,2,跌落烟测,PASS,1/1,P0_robot_model/dynamics_baseline.md
+p0_matrix_01,2,早期平地矩阵,SUPERSEDED,发现重置初值残留，停用,P0_robot_model/dynamics_baseline.md
+p0_reset_02,2,独立状态重置试验,PASS,直行5/5,P0_robot_model/dynamics_baseline.md
+p0_matrix_02,2,冻结平地矩阵,PASS,24/24,P0_robot_model/dynamics_metrics.csv
+p0_braking_01,2,双速制动重复,PASS,10/10,P0_robot_model/braking_repeats_metrics.csv
+p0_reopen_01,2,实施独立进程重开,PASS,矩形轨迹和接触哈希一致,P0_robot_model/independent_match.json
+floor_audit_01,3,原射线接触层审计,PASS,2841690+3374777条原始射线,P1_s20_floor9/planning_receipt.json
+p1_plan_01 / p2_plan_01,3/4,配置接口预检,SUPERSEDED,随后补name、TUM接触正控和旧路逐条筛查,decision_protocol.md
+p1_plan_02,3,九楼代价图与重规划,PASS,5个运动用例，4+4目标拒绝，1个死胡同,P1_s20_floor9/routes.json
+p1_exec_01,3,九楼已知地图关节驱动,PASS,5/5路线，碰撞0/10558状态,P1_s20_floor9/physx_execution.json
+p1_guard_exec_01,3,强制命令前往禁区,PASS_STOP_EXPECTED,2/2物理刹停，目标完成0/2属预期,P1_s20_floor9/runtime_guard.json
+p1_grade_exec_01,3,同路顺逆坡,PASS,2/2，未预期接触0/1904,P1_s20_floor9/grade_pair.csv
+p2_plan_02,4,TUM近地代价图与重规划,PASS,29条旧线重审；4安全路线，4+4目标拒绝,P2_tum_public/planning_receipt.json
+p2_exec_01,4,TUM局部已知地图与受控触墙,PASS,4/4安全路线；独立阳性1/1,P2_tum_public/physx_execution.json
+p1_exec_l2_01,5,初版感知及改道,SUPERSEDED,成功抵达；转向期间缺扫，改为连续采样,P1_s20_floor9/scene_audit.md
+p1_exec_l2_02,5,车载测距、刹停、更新及在线重规划,PASS,1/1任务；210扫描12810束,P1_s20_floor9/l2_independent_readback.json
+p1_exec_l2_reopen_02,7,L2独立进程重开,PASS,4类日志指纹一致,P1_s20_floor9/l2_reopen.json
+teaching_cpu_01,6,2个真实追踪、3个实践、outdoor1传感器台账,PASS_TECHNICAL,视觉、射线→实测控制链；三包15话题行,P4_teaching/FLY2TWIN_PIPELINE_MASTER_TUTORIAL.md
+outdoor1_readiness,6,视觉至米制绑定资格复核,NOT_ADMITTED,88帧同窗，4/4新增身份确认；未过外参及尺度门,P3_outdoor1_readiness/outdoor1_metric_readiness.md
+learner,6,使用者本人实践,PENDING_USER,0/3,P4_teaching/learning_dashboard.md
+p0_all_replay_01 / p1_all_replay_01 / p2_all_replay_01,7,完整CPU矩阵逐项重开,PASS,24/24+5/5+5/5，轨迹与接触逐字节一致,cross_scene_comparison.md
+p0_view_01 / p1_view_01 / p2_view_01 / p1_l2_view_01,7,展示初稿,SUPERSEDED,独立浏览器暴露全局名称冲突，修正后交付_02,independent_review.md
+p0_view_02 / p1_view_02 / p2_view_02 / p1_l2_view_02,7,正式离线交互及视频,PASS,24/5/5/1用例；417/530/196/126帧,review/browser_readback.json
+review_independent_01,7,独立复核与只读重跑,PASS,3种场景分别重跑；传感/几何/教程/界面实核,independent_review.md
+end_to_end_01,7,交付入口从原射线重建并重开,PASS,原始输入、近地图、双场景、L2、全矩阵重开,end_to_end_receipt.json

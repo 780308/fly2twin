@@ -39,3 +39,5 @@ scripts/phase6/dynamics/run.sh scene "$path_phase6/p0_new_braking" \
 ## 调试记录
 
 第一次使用 USD 直接打开模型时，Tensor 后端要求在 Kit USD context 中提供活动场景。调整为通过该 context 打开后，跌落实测通过。下一次试行中复用同一个 Stage 导致上次物理状态残留。实现改为每个用例重新打开导出场景、在新的 Session 设定初值、结束后显式重置并关闭。正式矩阵所有结果均来自此次修正后的运行。Kit 在 CPU 镜像检测到 CUDA 库但缺少可用 CUDA 设备时写入驱动提示。Tensor 视图和场景读回均证实 CPU 模拟。 [启动失败日志](../../../../../fly2twin_work/phase6_20261208/p0_debug_01/kit.log) · [状态残留诊断](../../../../../fly2twin_work/phase6_20261208/p0_matrix_01/kit.log)
+
+正式平地的离线页面可在 24 次执行中选择；视频覆盖各类用例的代表重复。完整 24 项已用同一批控制参数在新进程重开。[平地交互](../../../../../fly2twin_work/phase6_20261208/p0_view_02/index.html) · [平地视频](../../../../../fly2twin_work/phase6_20261208/p0_view_02/patrol_demo.mp4) · [完整重开哈希](full_replay.json)

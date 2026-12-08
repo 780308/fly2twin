@@ -1,0 +1,98 @@
+{
+  "cal_build_01": {
+    "IMU": {
+      "messages": 23999,
+      "jpeg_shape": "",
+      "adjacent_duplicate_headers": 0,
+      "backward_headers": 0
+    },
+    "LiDAR": {
+      "messages": 1200,
+      "jpeg_shape": "",
+      "adjacent_duplicate_headers": 0,
+      "backward_headers": 0
+    },
+    "middle": {
+      "messages": 2273,
+      "jpeg_shape": "640x480x3",
+      "adjacent_duplicate_headers": 5,
+      "backward_headers": 0
+    },
+    "right_RGB": {
+      "messages": 240,
+      "jpeg_shape": "3504x4672x3",
+      "adjacent_duplicate_headers": 0,
+      "backward_headers": 0
+    },
+    "left_RGB": {
+      "messages": 240,
+      "jpeg_shape": "3504x4672x3",
+      "adjacent_duplicate_headers": 0,
+      "backward_headers": 0
+    }
+  },
+  "cal_build_02": {
+    "IMU": {
+      "messages": 24000,
+      "jpeg_shape": "",
+      "adjacent_duplicate_headers": 0,
+      "backward_headers": 0
+    },
+    "LiDAR": {
+      "messages": 1200,
+      "jpeg_shape": "",
+      "adjacent_duplicate_headers": 0,
+      "backward_headers": 0
+    },
+    "middle": {
+      "messages": 2244,
+      "jpeg_shape": "640x480x3",
+      "adjacent_duplicate_headers": 7,
+      "backward_headers": 0
+    },
+    "right_RGB": {
+      "messages": 240,
+      "jpeg_shape": "3504x4672x3",
+      "adjacent_duplicate_headers": 0,
+      "backward_headers": 0
+    },
+    "left_RGB": {
+      "messages": 240,
+      "jpeg_shape": "3504x4672x3",
+      "adjacent_duplicate_headers": 0,
+      "backward_headers": 0
+    }
+  },
+  "cal_build_03": {
+    "IMU": {
+      "messages": 24000,
+      "jpeg_shape": "",
+      "adjacent_duplicate_headers": 0,
+      "backward_headers": 0
+    },
+    "LiDAR": {
+      "messages": 1200,
+      "jpeg_shape": "",
+      "adjacent_duplicate_headers": 0,
+      "backward_headers": 0
+    },
+    "middle": {
+      "messages": 2255,
+      "jpeg_shape": "640x480x3",
+      "adjacent_duplicate_headers": 5,
+      "backward_headers": 0
+    },
+    "right_RGB": {
+      "messages": 240,
+      "jpeg_shape": "3504x4672x3",
+      "adjacent_duplicate_headers": 0,
+      "backward_headers": 0
+    },
+    "left_RGB": {
+      "messages": 240,
+      "jpeg_shape": "3504x4672x3",
+      "adjacent_duplicate_headers": 0,
+      "backward_headers": 0
+    }
+  }
+}

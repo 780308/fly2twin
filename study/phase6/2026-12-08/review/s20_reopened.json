@@ -1,0 +1,220 @@
+{
+  "engine": "Isaac Sim 5.0.0 CPU PhysX TGS",
+  "mode": "replay",
+  "name": "s20",
+  "dt_s": 0.008333333333333333,
+  "gravity_m_s2": [
+    0.0,
+    0.0,
+    -9.809000015258789
+  ],
+  "model_config": "ROBOTIS TurtleBot3 Burger URDF-derived differential drive",
+  "model_files_sha256": {
+    "dynamic_scene.usdc": "924361507dbb54a76e511fffd9c4482390d54f624a3b99019639889566e939ed",
+    "model.json": "272d506117870acef1474aaa17054cf54b89bbd27d5ecc90a7e052cb3892105d",
+    "burger_dynamics.usda": "929e0180f277ca0950b03cad22796fbb888065157166cf93825e5430b1f732bc",
+    "replay.json": "05c5e2ff69c275ce132141c3d148bdc358b0ffc3a33bb2020577420735a99d21",
+    "costmap.npz": "f50e53a21787ce5499da434ab537d19dd151b4d1deb901d8fa98a34151e14457"
+  },
+  "controlled_stage": "/replay/dynamic_scene.usdc",
+  "links": [
+    {
+      "path": "/World/DynamicRobot/Base",
+      "mass_kg": 0.9397350549697876,
+      "com_m": [
+        -0.00388194527477026,
+        0.0,
+        0.020865455269813538
+      ],
+      "principal_inertia_kg_m2": [
+        0.0030007455497980118,
+        0.006183710414916277,
+        0.0062858243472874165
+      ],
+      "kinematic": false
+    },
+    {
+      "path": "/World/DynamicRobot/LeftWheel",
+      "mass_kg": 0.02849894016981125,
+      "com_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "principal_inertia_kg_m2": [
+        1.1175576219102368e-05,
+        1.1192412785021588e-05,
+        2.071256130875554e-05
+      ],
+      "kinematic": false
+    },
+    {
+      "path": "/World/DynamicRobot/RightWheel",
+      "mass_kg": 0.02849894016981125,
+      "com_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "principal_inertia_kg_m2": [
+        1.1175576219102368e-05,
+        1.1192412785021588e-05,
+        2.071256130875554e-05
+      ],
+      "kinematic": false
+    },
+    {
+      "path": "/World/DynamicRobot/Support0",
+      "mass_kg": 0.004999999888241291,
+      "com_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "principal_inertia_kg_m2": [
+        7.199999885187935e-08,
+        7.199999885187935e-08,
+        7.199999885187935e-08
+      ],
+      "kinematic": false
+    }
+  ],
+  "joints": [
+    {
+      "path": "/World/DynamicRobot/Joints/LeftWheel",
+      "type": "PhysicsRevoluteJoint",
+      "drive": "force",
+      "maximum_drive_force": 0.07000000029802322,
+      "damping_Nm_per_deg_s": 0.0020943949930369854
+    },
+    {
+      "path": "/World/DynamicRobot/Joints/RightWheel",
+      "type": "PhysicsRevoluteJoint",
+      "drive": "force",
+      "maximum_drive_force": 0.07000000029802322,
+      "damping_Nm_per_deg_s": 0.0020943949930369854
+    },
+    {
+      "path": "/World/DynamicRobot/Joints/Support0",
+      "type": "PhysicsSphericalJoint"
+    }
+  ],
+  "static_geometry": {
+    "/World/Collision/Floor": {
+      "vertices_n": 21196,
+      "indices_n": 128544,
+      "vertices_sha256_float32_le": "f335815dd8cb8ce158b44c4527639bf84af2772ce5c612aa4baa8dbe18729304",
+      "indices_sha256_int32_le": "03386fd2c5d10ed654e64e7b607bf1fbeff6314a48f2f7f23f6b83a5208c1b9e"
+    },
+    "/World/Collision/MeasuredObstacles": {
+      "vertices_n": 117356,
+      "indices_n": 720108,
+      "vertices_sha256_float32_le": "43cbc3576125b383bcfe3d7141149fa48560e737cb3391f14e6f9c8153d3dde1",
+      "indices_sha256_int32_le": "c9e5d9d7efe4176bc4083faf866a5914b572ae6ab0313fd01e23e13afd05ac96"
+    }
+  },
+  "model_envelope_radius_m": 0.12370933675353693,
+  "model_height_m": 0.19124999999999998,
+  "total_mass_kg": 1.0017329351976514,
+  "pass_count": 1,
+  "runs_n": 1,
+  "executions": [
+    {
+      "duration_s": 29.583333333333332,
+      "samples_n": 3551,
+      "physx_steps_n": 3550,
+      "path_length_m": 3.44571654208941,
+      "tracking_rmse_m": 0.009383070880774454,
+      "tracking_samples_n": 3352,
+      "clearance_samples_n": 3551,
+      "min_map_swept_clearance_m": 0.14524585384343963,
+      "max_speed_m_s": 0.20116264553339636,
+      "max_yaw_rate_rad_s": 1.2129924297332764,
+      "max_abs_roll_rad": 0.009914129609995027,
+      "max_abs_pitch_rad": 0.0084673585967074,
+      "peak_ground_normal_force_N": 29.456700663038188,
+      "ground_force_mean_after_settle_N": 9.81135765539385,
+      "peak_collision_force_N": 0.0,
+      "collision_samples_n": 0,
+      "collision_events_n": 0,
+      "ground_contact_samples_n": 3549,
+      "supported_after_settling_samples_n": 3472,
+      "after_settling_samples_n": 3472,
+      "peak_abs_projected_joint_Nm": 0.0389007031917572,
+      "peak_abs_drive_law_Nm": 0.07,
+      "abs_drive_energy_proxy_J": 3.3032390742313815,
+      "slip_abs_ratio_p95": 0.7122479595820046,
+      "slip_wheel_samples_n": 6572,
+      "final_odom_error_m": 0.34355747227723815,
+      "odom_rmse_m": 0.1966606688025432,
+      "odom_final_yaw_error_rad": 0.4688048911412605,
+      "id": "closed_loop",
+      "kind": "route",
+      "waypoints": [
+        {
+          "xy_m": [
+            6.01,
+            -7.51
+          ],
+          "error_m": 0.01469971027510427,
+          "t_s": 6.875
+        },
+        {
+          "xy_m": [
+            6.01,
+            -6.89
+          ],
+          "error_m": 0.014687914236581927,
+          "t_s": 12.608333333333333
+        },
+        {
+          "xy_m": [
+            4.890000000000001,
+            -6.89
+          ],
+          "error_m": 0.01488650011756232,
+          "t_s": 20.916666666666668
+        },
+        {
+          "xy_m": [
+            4.890000000000001,
+            -7.51
+          ],
+          "error_m": 0.014805657949982431,
+          "t_s": 26.616666666666667
+        }
+      ],
+      "planned_waypoints_n": 4,
+      "end_error_m": 0.012780785640186134,
+      "end_heading_error_rad": 0.0066637479678962296,
+      "start_xyz_m": [
+        4.889999866485596,
+        -7.510000228881836,
+        -0.04757215827703476
+      ],
+      "end_xyz_m": [
+        4.892951965332031,
+        -7.497564792633057,
+        -0.049877241253852844
+      ],
+      "end_yaw_rad": 0.0066637479678962296,
+      "first_contact_tick": null,
+      "contact_pairs": [],
+      "guard_stops_n": 0,
+      "guard_label": "virtual_unknown_guard",
+      "termination": null,
+      "after_brake_max_consecutive_still_s": 1.0,
+      "trajectory_file": "trajectory_closed_loop.csv",
+      "trajectory_sha256": "089b62b9eadf3e5c4f47fe09614a78fc49ad16a8662f2eaf6737ea0f8b56faf4",
+      "contact_file": "contacts_closed_loop.csv",
+      "contact_sha256": "12211f03fa6f7e513b50c1243dec48a29cda1c2a7c9d460b3f4b2eea17f7db5d",
+      "status": "PASS",
+      "intentional_contact": false
+    }
+  ],
+  "drive_torque_readback": "PhysX projected joint force in angular DOF separately from clipped drive-law torque proxy.",
+  "force_method": "Absolute impulse projected onto the contact normal divided by the physics time step, summed by link and category.",
+  "collision_event_method": "Contiguous positive non-support contact samples count as one event.",
+  "trajectory_rate_hz": 120.0,
+  "qualified_map_distance_method": "Exact point-to-square field with sweep sampling bound less full robot planning envelope."
+}

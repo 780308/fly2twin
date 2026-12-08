@@ -1,0 +1,151 @@
+{
+  "pixel": {
+    "decoded_pts": 9216,
+    "raw_rgb": [
+      194,
+      110,
+      104
+    ],
+    "normalized_seed_xyz": [
+      0.020813213661313057,
+      0.25349098443984985,
+      0.058985643088817596
+    ],
+    "supports": 7,
+    "neighbors": 8,
+    "same_voxel_pixels": 25,
+    "point_cloud_row": 121912,
+    "init_seed_row": 5647,
+    "depth_work_unit": 1.1960879564285278,
+    "vg_gt_confidence": 5.996352195739746
+  },
+  "ray": {
+    "point_ns": 1735727270994901846,
+    "pose_ns": [
+      1735727270900138855,
+      1735727271000459671
+    ],
+    "origin_and_endpoint_m": [
+      [
+        0.6751229166984558,
+        -7.050769329071045,
+        1.4750518798828125
+      ],
+      [
+        5.885331630706787,
+        -7.6998162269592285,
+        -0.06176794692873955
+      ]
+    ],
+    "historical_single_ray_votes": 64,
+    "historical_first_occupied_voxel": [
+      96,
+      53,
+      3
+    ],
+    "probes": [
+      {
+        "ijk": [
+          90,
+          53,
+          5
+        ],
+        "historical_voxel_state": 0,
+        "historical_free_votes": 26,
+        "phase6_state_2d": 0,
+        "phase6_near_floor_free": [
+          0,
+          0,
+          5,
+          11,
+          15,
+          13,
+          14,
+          13,
+          11,
+          14
+        ],
+        "phase6_near_floor_hits": [
+          0,
+          8,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "ijk": [
+          98,
+          53,
+          3
+        ],
+        "historical_voxel_state": 1,
+        "historical_free_votes": 0,
+        "phase6_state_2d": 0,
+        "phase6_near_floor_free": [
+          0,
+          0,
+          0,
+          16,
+          18,
+          19,
+          19,
+          18,
+          16,
+          20
+        ],
+        "phase6_near_floor_hits": [
+          1,
+          5,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "ijk": [
+          90,
+          53,
+          39
+        ],
+        "historical_voxel_state": -1,
+        "historical_free_votes": 0,
+        "phase6_state_2d": 0,
+        "phase6_near_floor_free": [
+          0,
+          0,
+          5,
+          11,
+          15,
+          13,
+          14,
+          13,
+          11,
+          14
+        ],
+        "phase6_near_floor_hits": [
+          0,
+          8,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  }
+}

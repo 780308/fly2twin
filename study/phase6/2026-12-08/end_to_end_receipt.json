@@ -1,0 +1,94 @@
+{
+  "status": "PASS",
+  "run": "end_to_end_01",
+  "entrypoint": "scripts/phase6/reproduce.sh",
+  "input": "original historical measured rays and USD, no near-floor cache",
+  "plans_byte_identical": {
+    "s20": {
+      "costmap.npz": true,
+      "experiment.json": true,
+      "planning_receipt.json": true
+    },
+    "tum": {
+      "costmap.npz": true,
+      "experiment.json": true,
+      "planning_receipt.json": true
+    }
+  },
+  "cases": [
+    {
+      "name": "flat",
+      "reference": "p0_matrix_02",
+      "cases": 24,
+      "raw_route_pass": 24,
+      "all_trajectory_and_contact_sha_match": true,
+      "expected_guard_stops": 0,
+      "model_sha": "929e0180f277ca0950b03cad22796fbb888065157166cf93825e5430b1f732bc",
+      "isolated_rerun_cases": 24,
+      "isolated_rerun_status": "PASS"
+    },
+    {
+      "name": "braking",
+      "reference": "p0_braking_01",
+      "cases": 10,
+      "raw_route_pass": 10,
+      "all_trajectory_and_contact_sha_match": true,
+      "expected_guard_stops": 0,
+      "model_sha": "929e0180f277ca0950b03cad22796fbb888065157166cf93825e5430b1f732bc"
+    },
+    {
+      "name": "s20",
+      "reference": "p1_exec_01",
+      "cases": 5,
+      "raw_route_pass": 5,
+      "all_trajectory_and_contact_sha_match": true,
+      "expected_guard_stops": 0,
+      "model_sha": "929e0180f277ca0950b03cad22796fbb888065157166cf93825e5430b1f732bc",
+      "isolated_rerun_cases": 5,
+      "isolated_rerun_status": "PASS"
+    },
+    {
+      "name": "tum",
+      "reference": "p2_exec_01",
+      "cases": 5,
+      "raw_route_pass": 5,
+      "all_trajectory_and_contact_sha_match": true,
+      "expected_guard_stops": 0,
+      "model_sha": "929e0180f277ca0950b03cad22796fbb888065157166cf93825e5430b1f732bc",
+      "isolated_rerun_cases": 5,
+      "isolated_rerun_status": "PASS"
+    },
+    {
+      "name": "grade",
+      "reference": "p1_grade_exec_01",
+      "cases": 2,
+      "raw_route_pass": 2,
+      "all_trajectory_and_contact_sha_match": true,
+      "expected_guard_stops": 0,
+      "model_sha": "929e0180f277ca0950b03cad22796fbb888065157166cf93825e5430b1f732bc"
+    },
+    {
+      "name": "guard",
+      "reference": "p1_guard_exec_01",
+      "cases": 2,
+      "raw_route_pass": 0,
+      "all_trajectory_and_contact_sha_match": true,
+      "expected_guard_stops": 2,
+      "model_sha": "929e0180f277ca0950b03cad22796fbb888065157166cf93825e5430b1f732bc"
+    },
+    {
+      "name": "l2",
+      "reference": "p1_exec_l2_02",
+      "cases": 1,
+      "raw_route_pass": 1,
+      "all_trajectory_and_contact_sha_match": true,
+      "expected_guard_stops": 0,
+      "model_sha": "929e0180f277ca0950b03cad22796fbb888065157166cf93825e5430b1f732bc",
+      "isolated_rerun_cases": 1,
+      "isolated_rerun_status": "PASS",
+      "scan_identity": true,
+      "decision_identity": true
+    }
+  ],
+  "code_commit_at_entry": "c8271b29121277b28430a7796191d53f6df1d638"
+}

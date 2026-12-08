@@ -1,0 +1,210 @@
+{
+  "p1": {
+    "history_files_sha_match_n": 7,
+    "history_3d_counts": {
+      "-1": 1194995,
+      "0": 244958,
+      "1": 72047
+    },
+    "historical_2d_counts": {
+      "-1": 28906,
+      "0": 5159,
+      "1": 3735
+    },
+    "phase6_2d_counts": {
+      "-1": 29829,
+      "0": 3877,
+      "1": 4094
+    },
+    "mesh": {
+      "floor": {
+        "faces": 42848,
+        "nonmanifold_edges": 214,
+        "open_edges": 0,
+        "degenerate_faces": 0,
+        "upward_top": 17982,
+        "support_top_triangles": 17982
+      },
+      "obstacle": {
+        "faces": 240036,
+        "nonmanifold_edges": 3495,
+        "open_edges": 0,
+        "degenerate_faces": 0
+      }
+    },
+    "margin_m": 0.12071067811865475,
+    "radius_m": 0.134,
+    "gravity_world_m_s2": [
+      0.0,
+      0.0,
+      -9.809
+    ],
+    "gravity_tilt_from_minus_Z_deg": 0.0,
+    "occupied_goals_rejected_n": 4,
+    "unknown_goals_rejected_n": 4,
+    "cases": {
+      "closed_loop": {
+        "segment_lengths_m": [
+          1.1199999999999992,
+          0.6200000000000001,
+          1.1199999999999992,
+          0.6200000000000001
+        ],
+        "exact_clearance_m": [
+          0.15600000000000003,
+          0.1560000000000018,
+          0.13470057685088838,
+          0.13470057685088838
+        ],
+        "declared_lower_m": 0.13220057685088837,
+        "min_clearance_m": 0.13470057685088838
+      },
+      "straight": {
+        "segment_lengths_m": [
+          1.1199999999999992
+        ],
+        "exact_clearance_m": [
+          0.15600000000000003
+        ],
+        "declared_lower_m": 0.15349999999999986,
+        "min_clearance_m": 0.15600000000000003
+      },
+      "turn": {
+        "segment_lengths_m": [
+          1.1199999999999992,
+          0.6200000000000001
+        ],
+        "exact_clearance_m": [
+          0.15600000000000003,
+          0.1560000000000018
+        ],
+        "declared_lower_m": 0.15349999999999986,
+        "min_clearance_m": 0.15600000000000003
+      },
+      "narrow": {
+        "segment_lengths_m": [
+          1.0182337649086275,
+          2.1529514625276636
+        ],
+        "exact_clearance_m": [
+          0.13470057685088804,
+          0.13913000567495232
+        ],
+        "declared_lower_m": 0.1322100568328129,
+        "min_clearance_m": 0.13470057685088804
+      },
+      "detour": {
+        "segment_lengths_m": [
+          1.212105605960141,
+          0.9808159868191387,
+          0.09999999999999964
+        ],
+        "exact_clearance_m": [
+          0.13624409645011293,
+          0.12965801891000878,
+          0.18000636936215242
+        ],
+        "declared_lower_m": 0.12717246841476637,
+        "min_clearance_m": 0.12965801891000878,
+        "direct_no_fixture_m": 0.15771490695727647,
+        "direct_with_fixture_m": 0.055411842345284956
+      }
+    }
+  },
+  "p2": {
+    "history_files_sha_match_n": 7,
+    "history_3d_counts": {
+      "-1": 182310,
+      "0": 30756,
+      "1": 17334
+    },
+    "historical_2d_counts": {
+      "-1": 5137,
+      "0": 583,
+      "1": 680
+    },
+    "phase6_2d_counts": {
+      "-1": 4943,
+      "0": 380,
+      "1": 1077
+    },
+    "mesh": {
+      "floor": {
+        "faces": 8184,
+        "nonmanifold_edges": 8,
+        "open_edges": 0,
+        "degenerate_faces": 0,
+        "upward_top": 3372,
+        "support_top_triangles": 3372
+      },
+      "obstacle": {
+        "faces": 45756,
+        "nonmanifold_edges": 261,
+        "open_edges": 0,
+        "degenerate_faces": 0
+      }
+    },
+    "margin_m": 0.12071067811865475,
+    "radius_m": 0.134,
+    "gravity_world_m_s2": [
+      0.04698970574860437,
+      0.23962944438128764,
+      -9.755736547704194
+    ],
+    "gravity_tilt_from_minus_Z_deg": 1.4338555478160424,
+    "occupied_goals_rejected_n": 4,
+    "unknown_goals_rejected_n": 4,
+    "cases": {
+      "closed_loop": {
+        "segment_lengths_m": [
+          0.14000000000000057,
+          0.1200000000000001,
+          0.14000000000000057,
+          0.1200000000000001
+        ],
+        "exact_clearance_m": [
+          0.1559999999999998,
+          0.15060498941515438,
+          0.13470057685088765,
+          0.13470057685088765
+        ],
+        "declared_lower_m": 0.13228678374743946,
+        "min_clearance_m": 0.13470057685088765
+      },
+      "straight": {
+        "segment_lengths_m": [
+          0.14000000000000057
+        ],
+        "exact_clearance_m": [
+          0.1559999999999998
+        ],
+        "declared_lower_m": 0.15358620689655156,
+        "min_clearance_m": 0.1559999999999998
+      },
+      "narrow": {
+        "segment_lengths_m": [
+          0.49477267507411926
+        ],
+        "exact_clearance_m": [
+          0.13521454379032888
+        ],
+        "declared_lower_m": 0.1327193134833764,
+        "min_clearance_m": 0.13521454379032888
+      },
+      "detour": {
+        "segment_lengths_m": [
+          0.3006659275674584,
+          0.15620499351813316
+        ],
+        "exact_clearance_m": [
+          0.13431312003845675,
+          0.13913000567495348
+        ],
+        "declared_lower_m": 0.13185018267540377,
+        "min_clearance_m": 0.13431312003845675,
+        "direct_no_fixture_m": 0.13913000567495348,
+        "direct_with_fixture_m": 0.0898045512301997
+      }
+    }
+  }
+}

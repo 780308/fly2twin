@@ -1,0 +1,78 @@
+{
+  "downhill": {
+    "status_source": "PASS",
+    "n": 946,
+    "track_rmse_m": 3.22100013420424e-05,
+    "tracking_samples_n": 747,
+    "path_length_m": 1.1072120734294506,
+    "end_error_m": 0.013039364452406357,
+    "end_heading_rad": null,
+    "waypoint_tolerance_m": 0.1,
+    "waypoint_errors_m": [
+      0.01469971027510427
+    ],
+    "waypoint_errors_within_frozen_tolerance": true,
+    "contact_rows_n": 11093,
+    "contact_frames_n": 944,
+    "support_after_settle_n": 867,
+    "after_settle_n": 867,
+    "support_links": [
+      "/World/DynamicRobot/LeftWheel",
+      "/World/DynamicRobot/RightWheel",
+      "/World/DynamicRobot/Support0"
+    ],
+    "nonfloor_contacts_n": 0,
+    "collision_events_n": 0,
+    "peak_ground_force_N": 29.456700663038188,
+    "median_last_second_ground_force_N": 9.748980227841354,
+    "model_z_delta_m": -0.01105828583240509,
+    "clearance": {
+      "min_exact_grid_m": 0.15598594284057582,
+      "min_reported_grid_m": 0.15514837806678827,
+      "min_including_fixtures_m": 0.15598594284057582,
+      "samples_n": 946,
+      "pass_margin": true
+    },
+    "brake": null,
+    "trajectory_sha256": "97438145a29e4962d24733e3b53103d740b92ef3e5361b8eb816c7e8f1e6a503",
+    "contacts_sha256": "2b59dbdfc9cafdd8c9902723ee072d8beae798c79b98fe0df8eb29f756fdcd26"
+  },
+  "uphill": {
+    "status_source": "PASS",
+    "n": 958,
+    "track_rmse_m": 0.00017356295484133053,
+    "tracking_samples_n": 759,
+    "path_length_m": 1.1077080004473778,
+    "end_error_m": 0.015674468311976063,
+    "end_heading_rad": null,
+    "waypoint_tolerance_m": 0.1,
+    "waypoint_errors_m": [
+      0.014688368629703219
+    ],
+    "waypoint_errors_within_frozen_tolerance": true,
+    "contact_rows_n": 10631,
+    "contact_frames_n": 956,
+    "support_after_settle_n": 879,
+    "after_settle_n": 879,
+    "support_links": [
+      "/World/DynamicRobot/LeftWheel",
+      "/World/DynamicRobot/RightWheel",
+      "/World/DynamicRobot/Support0"
+    ],
+    "nonfloor_contacts_n": 0,
+    "collision_events_n": 0,
+    "peak_ground_force_N": 29.383078329531862,
+    "median_last_second_ground_force_N": 9.824349137872558,
+    "model_z_delta_m": 0.006403610110282898,
+    "clearance": {
+      "min_exact_grid_m": 0.15615522003173793,
+      "min_reported_grid_m": 0.15532981487653408,
+      "min_including_fixtures_m": 0.15615522003173793,
+      "samples_n": 958,
+      "pass_margin": true
+    },
+    "brake": null,
+    "trajectory_sha256": "0d7f276bd2b1c938ea28caa4448573a62feaa9daa9a7848fecd476bee171aca6",
+    "contacts_sha256": "a3a85a2a8e661899f87f3e7465cc33814ce5a846936094e6b0ea79053bac423a"
+  }
+}
