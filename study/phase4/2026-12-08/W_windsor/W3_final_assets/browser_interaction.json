@@ -1,0 +1,306 @@
+{
+  "url": "http://127.0.0.1:18784/",
+  "run": "windsor",
+  "video": {
+    "currentTime": 16,
+    "duration": 30,
+    "width": 640,
+    "height": 360
+  },
+  "device": {
+    "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "software": true,
+    "quality": "high"
+  },
+  "before": {
+    "droneModel": {
+      "loaded": true,
+      "url": "built-in quadrotor",
+      "scale": 1,
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "meshCount": 11
+    },
+    "droneVisible": false,
+    "ready": true,
+    "quality": "high",
+    "assetUrl": "http://127.0.0.1:18784/windsor/asset/high.spz",
+    "resolutionScale": 0.5,
+    "drawingScale": 0.5,
+    "renderLoopRunning": true,
+    "idleSettled": false,
+    "duplicateAnimationFrames": 0,
+    "resizeCount": 1,
+    "resizeWallMs": 0.8000001907348633,
+    "minResizeIntervalMs": null,
+    "renderFrame": 9,
+    "drawingBuffer": [
+      360,
+      202
+    ],
+    "gpuName": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "yaw": -2.4020795312755574,
+    "pitch": -0.4096954003445269,
+    "collisionHits": 0,
+    "collisionBounds": {
+      "min": [
+        -4.616723855643724,
+        -3.9395711857940987,
+        -4.827128905700482
+      ],
+      "max": [
+        4.054836563759313,
+        2.7546951705382408,
+        4.110089704878648
+      ]
+    },
+    "gaussianCount": 669540,
+    "flight": false,
+    "cruise": false,
+    "guard": false,
+    "position": [
+      -1.117129443954387,
+      0.15542500503312517,
+      -1.63932113418781
+    ],
+    "camera": [
+      -1.117129443954387,
+      0.15542500503312517,
+      -1.63932113418781
+    ],
+    "scene": "scene",
+    "representation": "splat",
+    "points": true,
+    "intro": false,
+    "cameraQuaternion": [
+      -0.032234673982533435,
+      -0.9153079866565896,
+      -0.20544655020364935,
+      0.3449114819273485
+    ],
+    "dronePosition": [
+      0,
+      0,
+      0
+    ],
+    "contactPosition": [
+      0,
+      0,
+      0
+    ],
+    "groundY": -0.9,
+    "droneForward": [
+      0,
+      0,
+      -1
+    ],
+    "guardReferenceDistance": 0,
+    "angleErrorDeg": 0,
+    "corridorDistance": 0
+  },
+  "moved": {
+    "droneModel": {
+      "loaded": true,
+      "url": "built-in quadrotor",
+      "scale": 1,
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "meshCount": 11
+    },
+    "droneVisible": false,
+    "ready": true,
+    "quality": "high",
+    "assetUrl": "http://127.0.0.1:18784/windsor/asset/high.spz",
+    "resolutionScale": 0.5,
+    "drawingScale": 0.5,
+    "renderLoopRunning": true,
+    "idleSettled": false,
+    "duplicateAnimationFrames": 0,
+    "resizeCount": 1,
+    "resizeWallMs": 0.8000001907348633,
+    "minResizeIntervalMs": null,
+    "renderFrame": 12,
+    "drawingBuffer": [
+      360,
+      202
+    ],
+    "gpuName": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "yaw": -2.4020795312755574,
+    "pitch": -0.4096954003445269,
+    "collisionHits": 0,
+    "collisionBounds": {
+      "min": [
+        -4.616723855643724,
+        -3.9395711857940987,
+        -4.827128905700482
+      ],
+      "max": [
+        4.054836563759313,
+        2.7546951705382408,
+        4.110089704878648
+      ]
+    },
+    "gaussianCount": 669540,
+    "flight": false,
+    "cruise": false,
+    "guard": false,
+    "position": [
+      -1.0639033146397223,
+      0.15542500503312517,
+      -1.580971762359776
+    ],
+    "camera": [
+      -1.0639033146397223,
+      0.15542500503312517,
+      -1.580971762359776
+    ],
+    "scene": "scene",
+    "representation": "splat",
+    "points": true,
+    "intro": false,
+    "cameraQuaternion": [
+      -0.03223467398253341,
+      -0.9153079866565896,
+      -0.20544655020364935,
+      0.34491148192734833
+    ],
+    "dronePosition": [
+      -1.0639033146397223,
+      0.15542500503312517,
+      -1.580971762359776
+    ],
+    "contactPosition": [
+      -1.0639033146397223,
+      -0.8879999999999999,
+      -1.580971762359776
+    ],
+    "groundY": -0.9,
+    "droneForward": [
+      0.6739282878595332,
+      0,
+      0.7387967669276296
+    ],
+    "guardReferenceDistance": 0.07897892145723168,
+    "angleErrorDeg": 0,
+    "corridorDistance": 0.07897892145723168
+  },
+  "points": {
+    "droneModel": {
+      "loaded": true,
+      "url": "built-in quadrotor",
+      "scale": 1,
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "meshCount": 11
+    },
+    "droneVisible": false,
+    "ready": true,
+    "quality": "high",
+    "assetUrl": "http://127.0.0.1:18784/windsor/asset/cloud.ply",
+    "resolutionScale": 0.5,
+    "drawingScale": 0.5,
+    "renderLoopRunning": true,
+    "idleSettled": false,
+    "duplicateAnimationFrames": 0,
+    "resizeCount": 1,
+    "resizeWallMs": 0.8000001907348633,
+    "minResizeIntervalMs": null,
+    "renderFrame": 15,
+    "drawingBuffer": [
+      360,
+      202
+    ],
+    "gpuName": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "yaw": -2.4020795312755574,
+    "pitch": -0.4096954003445269,
+    "collisionHits": 0,
+    "collisionBounds": {
+      "min": [
+        -4.616723855643724,
+        -3.9395711857940987,
+        -4.827128905700482
+      ],
+      "max": [
+        4.054836563759313,
+        2.7546951705382408,
+        4.110089704878648
+      ]
+    },
+    "flight": false,
+    "cruise": false,
+    "guard": true,
+    "position": [
+      -1.0639033146397223,
+      0.15542500503312517,
+      -1.580971762359776
+    ],
+    "camera": [
+      -1.0639033146397223,
+      0.15542500503312517,
+      -1.580971762359776
+    ],
+    "scene": "scene",
+    "representation": "points",
+    "points": true,
+    "intro": false,
+    "cameraQuaternion": [
+      -0.03223467398253341,
+      -0.9153079866565896,
+      -0.20544655020364935,
+      0.34491148192734833
+    ],
+    "dronePosition": [
+      -1.0639033146397223,
+      0.15542500503312517,
+      -1.580971762359776
+    ],
+    "contactPosition": [
+      -1.0639033146397223,
+      -0.8879999999999999,
+      -1.580971762359776
+    ],
+    "groundY": -0.9,
+    "droneForward": [
+      0.6739282878595332,
+      0,
+      0.7387967669276296
+    ],
+    "guardReferenceDistance": 0.07897892145723168,
+    "angleErrorDeg": 0,
+    "corridorDistance": 0.07897892145723168
+  },
+  "surface": {
+    "triangles": 116346,
+    "queries": 1,
+    "lastHit": [
+      0.9874195034832076,
+      0.27007544099688224,
+      1.0999036205365407
+    ]
+  },
+  "errors": []
+}

@@ -33,6 +33,18 @@ ARMS = {
     "1024 15k seed43": (PHASE / "w2_windsor_1024_s43", None, PHASE / "w2_windsor_1024_s43", 15_000, 43, 1024),
     "M7 strict 512 2k": (PHASE / "w_m7_strict_replay", PHASE / "w_m7_strict_replay/asset",
                           PHASE / "w_m7_strict_replay/asset", 2_000, 42, 512),
+    "512 2k seed43 steps": (PHASE / "w1_windsor_512_s43_steps/checkpoints/step-02000", None,
+                            PHASE / "w1_windsor_512_s43_steps", 2_000, 43, 512),
+    "512 8k seed43 steps": (PHASE / "w1_windsor_512_s43_steps/checkpoints/step-08000", None,
+                            PHASE / "w1_windsor_512_s43_steps", 8_000, 43, 512),
+    "512 15k seed43 steps": (PHASE / "w1_windsor_512_s43_steps", None,
+                             PHASE / "w1_windsor_512_s43_steps", 15_000, 43, 512),
+    "512 2k seed43 clean": (PHASE / "w1_windsor_512_s43_steps_clean/checkpoints/step-02000", None,
+                            PHASE / "w1_windsor_512_s43_steps_clean", 2_000, 43, 512),
+    "512 8k seed43 clean": (PHASE / "w1_windsor_512_s43_steps_clean/checkpoints/step-08000", None,
+                            PHASE / "w1_windsor_512_s43_steps_clean", 8_000, 43, 512),
+    "512 15k seed43 clean": (PHASE / "w1_windsor_512_s43_steps_clean", None,
+                             PHASE / "w1_windsor_512_s43_steps_clean", 15_000, 43, 512),
 }
 PAIRS = [
     ("M7 historical 512 2k", "512 2k seed42", "2k replay minus historical"),
@@ -41,8 +53,18 @@ PAIRS = [
     ("512 2k seed42", "512 8k seed42", "8k minus 2k"),
     ("512 8k seed42", "512 15k seed42", "15k minus 8k"),
     ("512 2k seed42", "512 15k seed42", "15k minus 2k"),
+    ("M7 historical 512 2k", "512 15k seed42", "512 15k minus historical"),
+    ("M7 historical 512 2k", "1024 15k seed42", "1024 15k minus historical"),
     ("512 15k seed42", "1024 15k seed42", "1024 minus 512 seed42"),
     ("512 15k seed43", "1024 15k seed43", "1024 minus 512 seed43"),
+    ("512 2k seed43 steps", "512 8k seed43 steps", "seed43 steps 8k minus 2k"),
+    ("512 8k seed43 steps", "512 15k seed43 steps", "seed43 steps 15k minus 8k"),
+    ("512 2k seed43 steps", "512 15k seed43 steps", "seed43 steps 15k minus 2k"),
+    ("512 15k seed43", "512 15k seed43 steps", "seed43 extra minus official 15k"),
+    ("512 2k seed43 clean", "512 8k seed43 clean", "seed43 clean 8k minus 2k"),
+    ("512 8k seed43 clean", "512 15k seed43 clean", "seed43 clean 15k minus 8k"),
+    ("512 2k seed43 clean", "512 15k seed43 clean", "seed43 clean 15k minus 2k"),
+    ("512 15k seed43", "512 15k seed43 clean", "seed43 clean minus official 15k"),
 ]
 
 
@@ -72,14 +94,16 @@ def record_resources(out):
             admission = record["gpu_admission"] or {}
             if "wall_seconds" not in record:
                 continue
-            ended = receipt.stat().st_mtime
-            began = ended-record["wall_seconds"]
+            ended = record.get("ended_unix", receipt.stat().st_mtime)
+            began = record.get("started_unix", ended-record["wall_seconds"])
             def date(timestamp):
                 return datetime.fromtimestamp(timestamp, timezone.utc).isoformat(timespec="milliseconds")
             logfile = receipt.with_name(receipt.name.replace("-resource.json", ".log"))
             stages.append(dict(run=str(receipt.parent.relative_to(PHASE)), stage=record["stage"],
                 estimated_started_utc=date(began), receipt_written_utc=date(ended),
                 wall_seconds=record["wall_seconds"], exit_code=record["exit_code"], failure=record["failure"],
+                supervisor_exit_code=record.get("supervisor_exit_code"),
+                last_gpu_sample_seconds=record.get("resource_sampled_until_seconds"),
                 gpu_uuid=admission.get("uuid"), driver=admission.get("driver"),
                 temperature_start_c=admission.get("temperature_c"), temperature_max_c=record["maximum_temperature_c"],
                 free_start_mib=admission.get("free_mib"), free_min_mib=record["minimum_free_mib"],
@@ -173,13 +197,13 @@ def video_params(label):
             mean_alpha_below_01=alpha.mean(), max_alpha_below_01=alpha.max(),
             median_adjacent_rgb_mae=np.median(delta), p90_adjacent_rgb_mae=np.percentile(delta, 90),
             max_adjacent_rgb_mae=delta.max(), path_arrays_equal_M7=True,
+            turning_frame480_rgb_mae=(float(video_rows[480]["adjacent_rgb_mae"]) if segment == "capture" else None),
             video_sha256=reported["video_sha256"], source_ply_sha256=reported["source_sha256"],
             video=str(video / "walkthrough.mp4")))
     return summaries
 
 
-def plot_curves(figures, summaries):
-    curve_labels = list(ARMS)[1:4]
+def plot_curves(dest, summaries, curve_labels):
     if not all(any(row["model"] == lab for row in summaries) for lab in curve_labels):
         return
     figure, axes = plt.subplots(1, 3, figsize=(10.4, 3.2), constrained_layout=True)
@@ -194,7 +218,7 @@ def plot_curves(figures, summaries):
         axis.set_title(pretty)
         axis.grid(alpha=.20)
     axes[0].legend(fontsize=8)
-    figure.savefig(figures / "w1-fixed-view-curves.png", dpi=150)
+    figure.savefig(dest, dpi=150)
     plt.close(figure)
 
 
@@ -268,13 +292,43 @@ def audit_pair(run_low, run_high):
                 depth_valid_pixels_low=sum(counts_lo.values()), depth_valid_pixels_high=sum(counts_hi.values()))
 
 
+def replay_seed43_controls(formal, replay):
+    original = json_read(formal / "train/identity.json")
+    repeated = json_read(replay / "train/identity.json")
+    for key in ("source_sha256", "prepared_rgb_sha256", "schedule", "init_indices_sha256", "settings", "resolution",
+                "train_ids", "dev_ids", "depth_method", "normalization", "raster_K_reference"):
+        if original[key] != repeated[key]:
+            raise ValueError(f"The seed43 snapshot continuation changed {key}")
+    for file in ("initial-model.json", "prior_pixels.json"):
+        if json_read(formal / "train" / file) != json_read(replay / "train" / file):
+            raise ValueError(f"The seed43 snapshot continuation changed {file}")
+    original_order = np.load(formal / "train/frame_sequence.npy", allow_pickle=False)
+    repeat_order = np.load(replay / "train/frame_sequence.npy", allow_pickle=False)
+    np.testing.assert_array_equal(original_order, repeat_order)
+    topology = [json_read(run / "train/topology_events.json") for run in (formal, replay)]
+    updates = [[(row["optimizer_iteration"], row["refined"], row["opacity_reset"]) for row in data]
+               for data in topology]
+    if updates[0] != updates[1]:
+        raise ValueError("Seed43 topology event schedule changed when adding checkpoints")
+    orig_stats = json_read(formal / "train/train_stats.json")
+    run_stats = json_read(replay / "train/train_stats.json")
+    return dict(seed=43, same_seed_initial_parameters=True, same_frame_order=True, total_updates=len(original_order),
+                same_prior_pixels=True, same_topology_event_schedule=True, actual_topology_event_data_equal=topology[0] == topology[1],
+                formal_final_count=orig_stats["final_gaussians"], replay_final_count=run_stats["final_gaussians"],
+                formal_git=original["git"], replay_git=repeated["git"],
+                formal_code_sha256=original["code_sha256"], replay_code_sha256=repeated["code_sha256"],
+                repeat_retained_steps=repeated["retained_update_steps"],
+                official_512_run=str(formal), incremental_512_run=str(replay))
+
+
 def final_panels(figures, chosen):
     historical = "M7 historical 512 2k"
     low = "512 15k seed42"
     high = "1024 15k seed42"
     review = [("M7 original 2k", historical), (low, low), (high, high)]
     rows_overview, rows_local, coordinates = {}, {}, []
-    candidate_tail = [row["frame_id"] for row in quality(chosen, 1024)[0]["worst_5_psnr"]]
+    training_width = ARMS[chosen][5]
+    candidate_tail = [row["frame_id"] for row in quality(chosen, training_width)[0]["worst_5_psnr"]]
     for fid in dict.fromkeys(HIST_TAIL + candidate_tail):
         gt = cv2.imread(str(M7 / f"camera/undistorted/images/{fid:05d}.jpg"))
         gt = cv2.resize(gt, (1024, 576), interpolation=cv2.INTER_AREA)
@@ -315,6 +369,66 @@ def final_panels(figures, chosen):
     table(figures / "w3-tail-local-boxes.csv", coordinates)
 
 
+def replay_panel(figures, completed):
+    models = ["M7 historical 512 2k", "M7 strict 512 2k", "512 2k seed42", "512 15k seed42"]
+    if not all(label in completed for label in models):
+        return
+    source = cv2.imread(str(M7 / "camera/undistorted/images/02623.jpg"))
+    gt = cv2.resize(source, (512, 288), interpolation=cv2.INTER_AREA)
+    patches = [panel_label(gt, "2623 | held-out RGB target")]
+    for name in models:
+        image = cv2.imread(str(ARMS[name][0] / "evaluation/ply-512/2623.png"))
+        psnr = quality(name, 512)[1][2623]["psnr"]
+        patches.append(panel_label(image, f"{name} | {psnr:.2f} dB"))
+    cv2.imwrite(str(figures / "w1-2623-2k-variability.jpg"), np.hstack(patches))
+
+
+def seed43_tail_panel(figures, completed):
+    models = ["M7 historical 512 2k", "512 15k seed43", "1024 15k seed43"]
+    if not all(label in completed for label in models):
+        return
+    fid = quality(models[1], 512)[0]["worst_5_psnr"][0]["frame_id"]
+    src = cv2.imread(str(M7 / f"camera/undistorted/images/{fid:05d}.jpg"))
+    gt = cv2.resize(src, (512, 288), interpolation=cv2.INTER_AREA)
+    panels = [panel_label(gt, f"Frame {fid} | 512 held-out target")]
+    for lab in models:
+        rendered = cv2.imread(str(ARMS[lab][0] / f"evaluation/ply-512/{fid}.png"))
+        psnr = quality(lab, 512)[1][fid]["psnr"]
+        panels.append(panel_label(rendered, f"{lab} | {psnr:.2f} dB"))
+    cv2.imwrite(str(figures / "w2-seed43-worst-heldout.jpg"), np.hstack(panels))
+
+
+def save_video_panel(path, movies, order, chosen_frames):
+    if not all(model in movies for model, _ in order):
+        return
+    panels = []
+    for model, title in order:
+        capture = cv2.VideoCapture(movies[model])
+        group = []
+        try:
+            for frame, tag in chosen_frames:
+                capture.set(cv2.CAP_PROP_POS_FRAMES, frame)
+                available, image = capture.read()
+                if not available or round(capture.get(cv2.CAP_PROP_POS_FRAMES)) != frame+1:
+                    raise ValueError(f"Unable to seek exact rendered frame {frame} in {movies[model]}")
+                group.append(panel_label(cv2.resize(image, (360, 203), interpolation=cv2.INTER_AREA),
+                                         f"{title} | {frame/24:.3f}s | {tag}"))
+        finally:
+            capture.release()
+        panels.append(np.hstack(group))
+    cv2.imwrite(str(path), np.vstack(panels))
+
+
+def video_panel(figures, video_rows):
+    movies = {row["model"]: row["video"] for row in video_rows if row["segment"] == "capture"}
+    save_video_panel(figures / "w3-route-comparison.jpg", movies,
+        [("M7 historical 512 2k", "M7 512 2k"), ("512 15k seed42", "512 15k"), ("1024 15k seed42", "1024 15k")],
+        [(96, "acquisition"), (477, "turn begins"), (480, "turn sample"), (648, "peak side shift")])
+    save_video_panel(figures / "w2-seed43-route-tail.jpg", movies,
+        [("M7 historical 512 2k", "M7 512 2k"), ("512 15k seed43", "512 15k seed43"), ("1024 15k seed43", "1024 15k seed43")],
+        [(166, "before high peak"), (167, "1024 peak"), (170, "before low peak"), (171, "512 peak")])
+
+
 def main(figures, w1, w2):
     summaries, views, pairs, per_view, video = [], [], [], [], []
     completed = [label for label, (root, *_) in ARMS.items()
@@ -340,13 +454,28 @@ def main(figures, w1, w2):
               for seed in (42, 43) if f"512 15k seed{seed}" in completed and f"1024 15k seed{seed}" in completed]
     if audits:
         (w2 / "paired_input_audit.json").write_text(json.dumps(audits, indent=2)+"\n")
-    plot_curves(figures, summaries)
+    extra = {}
+    for label, registration in [("512 15k seed43 steps", "sensitivity_overlap"),
+                                ("512 15k seed43 clean", "formal_exclusive")]:
+        if label in completed:
+            extra[registration] = replay_seed43_controls(ARMS["512 15k seed43"][2], ARMS[label][2])
+    if extra:
+        (w1 / "seed43_replay_controls.json").write_text(json.dumps(extra, indent=2)+"\n")
+    plot_curves(figures / "w1-fixed-view-curves.png", summaries,
+                ["512 2k seed42", "512 8k seed42", "512 15k seed42"])
+    plot_curves(figures / "w1-seed43-sensitivity-curves.png", summaries,
+                ["512 2k seed43 steps", "512 8k seed43 steps", "512 15k seed43 steps"])
+    plot_curves(figures / "w1-seed43-fixed-view-curves.png", summaries,
+                ["512 2k seed43 clean", "512 8k seed43 clean", "512 15k seed43 clean"])
     plot_resolution(figures, per_view)
+    replay_panel(figures, completed)
+    seed43_tail_panel(figures, completed)
+    video_panel(figures, video)
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--chosen", choices=ARMS)
+    parser.add_argument("--chosen", choices=("512 15k seed42", "1024 15k seed42"))
     choice = parser.parse_args().chosen
     main(HERE / "figures", HERE / "W1_training_steps", HERE / "W2_resolution")
     if choice:

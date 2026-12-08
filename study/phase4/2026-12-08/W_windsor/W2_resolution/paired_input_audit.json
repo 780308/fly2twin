@@ -1,0 +1,42 @@
+[
+  {
+    "seed": 42,
+    "total_ordered_updates": 15000,
+    "identical_init_tensors": true,
+    "identical_train_ids": true,
+    "identical_holdout_ids": true,
+    "native_K_twice_in_first_two_rows": true,
+    "same_frozen_prior_and_mask": true,
+    "native_prior_count_independently_recomputed_per_grid": 154,
+    "low_resolution": [
+      512,
+      288
+    ],
+    "high_resolution": [
+      1024,
+      576
+    ],
+    "depth_valid_pixels_low": 11172020,
+    "depth_valid_pixels_high": 44768828
+  },
+  {
+    "seed": 43,
+    "total_ordered_updates": 15000,
+    "identical_init_tensors": true,
+    "identical_train_ids": true,
+    "identical_holdout_ids": true,
+    "native_K_twice_in_first_two_rows": true,
+    "same_frozen_prior_and_mask": true,
+    "native_prior_count_independently_recomputed_per_grid": 154,
+    "low_resolution": [
+      512,
+      288
+    ],
+    "high_resolution": [
+      1024,
+      576
+    ],
+    "depth_valid_pixels_low": 11172020,
+    "depth_valid_pixels_high": 44768828
+  }
+]

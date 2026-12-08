@@ -1,0 +1,13 @@
+{
+  "started": "2026-12-08T09:20:29.478+08:00",
+  "ended": "2026-12-08T09:22:42.174+08:00",
+  "argv": [
+    "bash",
+    "/home/dongxianghong/projects/fly2twin_phase4_20261208/study/phase4/2026-12-08/W_windsor/W3_final_assets/verify_bundle.sh",
+    "/home/dongxianghong/projects/fly2twin_work/phase4_20261208/w1_windsor_512_s42_r2",
+    "/home/dongxianghong/projects/fly2twin_work/phase4_20261208/w3_final_512_42_01",
+    "18784",
+    "/home/dongxianghong/projects/fly2twin_work/phase4_20261208/w3_final_512_42_01/formal-gpu-release"
+  ],
+  "wait_returncode": 0
+}

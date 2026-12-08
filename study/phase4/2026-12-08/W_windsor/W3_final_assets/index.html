@@ -1,0 +1,21 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Windsor silo · Phase IV</title>
+<style>
+:root{color-scheme:light;font-family:"Source Sans 3",system-ui,sans-serif;color:#1d302a;background:#f8f7f0;line-height:1.6}
+body{margin:0}main{max-width:1060px;margin:auto;padding:clamp(18px,5vw,64px)}h1{font:clamp(44px,8vw,85px)/1.1 Georgia,serif;margin:.2em 0}h2{margin:2rem 0 .3rem}
+a{color:#125842}nav{display:flex;align-items:center;gap:1rem;flex-wrap:wrap;margin:1.2rem 0}a.viewer{background:#165b47;color:#fff;padding:.6em 1em;text-decoration:none}
+img,video{display:block;width:100%;height:auto;background:#26352d}figure{margin:1rem 0}figcaption{font-size:.9rem}video{max-height:62vh}
+</style><main>
+<h1>Windsor silo</h1><p>MODEL_DESCRIPTION · 完整 SH3 模型含 GAUSSIAN_COUNT 个 Gaussian。154 张 RGB 用于训练，22 个固定开发视角参与过相机重建。</p>
+<nav><a class="viewer" href="viewer/index.html?manifest=/export/scene-web.json&amp;quality=high&amp;capture=1">打开交互模型</a>
+<a href="viewer/index.html?manifest=/export/scene-web.json&amp;quality=medium&amp;capture=1&amp;allowSoftware=1">软件渲染预览</a>
+<a href="surface.html?run=windsor">查询碰撞网格</a></nav><p>进入查看器后按 W 沿当前视线移动，按 V 切换融合点云。</p>
+<h2>原采集轨迹与侧移</h2><video preload="metadata" controls src="video/walkthrough.mp4"></video>
+<p>第 TURN_SECOND 秒起的一秒内，采集机位的视线方向变化最大。第 24 秒开始沿历史路线侧移。坐标使用 SfM 工作单位。</p>
+<h2>固定相机画质</h2><p>每幅图从左至右显示参考、独立重开的渲染和误差。展示第 2623 帧及按 1024 栅格 LPIPS 排序的五个最差视角。</p>VIEW_CARDS
+<h2>远处纹理与最差视角</h2><p>第 2623 帧的局部图标出各版本的红筒仓边缘、树线和道路线。第二张图用历史最差的五个相机固定对照，避免模型变化后更换展示位置。</p>
+<figure><a href="figures/w3-2623-paired-detail.jpg"><img loading="lazy" src="figures/w3-2623-paired-detail.jpg" alt="第 2623 帧多个模型的同位置局部细节"></a></figure>
+<figure><a href="figures/w3-historical-tail5.jpg"><img loading="lazy" src="figures/w3-historical-tail5.jpg" alt="历史五个最差相机的本轮固定比较"></a></figure>
+<h2>原始资产</h2><nav><a href="export/gaussians.ply">完整 SH3 PLY</a><a href="export/cloud.ply">融合点云</a>
+<a href="windsor/surface/collision.obj">碰撞 OBJ</a><a href="export/cameras.npz">相机</a><a href="export/scene.json">场景元数据</a>
+<a href="video/frames.npz">逐帧路线</a><a href="video/walkthrough.mp4">下载漫游</a></nav></main></html>

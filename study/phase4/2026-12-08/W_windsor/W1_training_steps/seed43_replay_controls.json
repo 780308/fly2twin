@@ -1,0 +1,74 @@
+{
+  "sensitivity_overlap": {
+    "seed": 43,
+    "same_seed_initial_parameters": true,
+    "same_frame_order": true,
+    "total_updates": 15000,
+    "same_prior_pixels": true,
+    "same_topology_event_schedule": true,
+    "actual_topology_event_data_equal": false,
+    "formal_final_count": 650285,
+    "replay_final_count": 639129,
+    "formal_git": "52e96d161f9d328f21e83a8a2546c270a5750f50",
+    "replay_git": "feaf782cd7877d9fe83a914233d5e31568ef770e",
+    "formal_code_sha256": {
+      "recon/gaussian/train.py": "7f8e54d9934749b448d116d56ec8a86fb209b9fa87cf480d66bb5c2dc9dc48a7",
+      "scripts/truck/appearance.py": "1b53d7f62477b7bad47ad5b1ee319d5b87ea6674387c5229fdd6e8f4e95015bd",
+      "recon/gaussian/render.py": "8c3ff0021f25cf55afb27a91fdbd31c8d6ff2764ef7c2d3c63a13b69a6a53f64",
+      "recon/gaussian/strategy.py": "e111f8297975d9e94868876ee14c7c1ba6e6c4b4033e3ab8af0580c3e3756f65",
+      "recon/gaussian/schedule.py": "085faa78b6c030f736abd4e372c71735a144d43a429e15bde2531290694c3952",
+      "study/phase4/2026-12-08/W_windsor/train_windsor.py": "58ed30eef1e5bb305e740217af08dabe6d3458cc46de819f4404e6bb0f5819f5"
+    },
+    "replay_code_sha256": {
+      "recon/gaussian/train.py": "7f8e54d9934749b448d116d56ec8a86fb209b9fa87cf480d66bb5c2dc9dc48a7",
+      "scripts/truck/appearance.py": "1b53d7f62477b7bad47ad5b1ee319d5b87ea6674387c5229fdd6e8f4e95015bd",
+      "recon/gaussian/render.py": "8c3ff0021f25cf55afb27a91fdbd31c8d6ff2764ef7c2d3c63a13b69a6a53f64",
+      "recon/gaussian/strategy.py": "e111f8297975d9e94868876ee14c7c1ba6e6c4b4033e3ab8af0580c3e3756f65",
+      "recon/gaussian/schedule.py": "085faa78b6c030f736abd4e372c71735a144d43a429e15bde2531290694c3952",
+      "study/phase4/2026-12-08/W_windsor/train_windsor.py": "180ae10aeeb8e9219de231d4093fd6e6afc6f16a71b0ccfd4d91643770ba908e"
+    },
+    "repeat_retained_steps": [
+      2000,
+      8000,
+      15000
+    ],
+    "official_512_run": "/home/dongxianghong/projects/fly2twin_work/phase4_20261208/w2_windsor_512_s43",
+    "incremental_512_run": "/home/dongxianghong/projects/fly2twin_work/phase4_20261208/w1_windsor_512_s43_steps"
+  },
+  "formal_exclusive": {
+    "seed": 43,
+    "same_seed_initial_parameters": true,
+    "same_frame_order": true,
+    "total_updates": 15000,
+    "same_prior_pixels": true,
+    "same_topology_event_schedule": true,
+    "actual_topology_event_data_equal": false,
+    "formal_final_count": 650285,
+    "replay_final_count": 644772,
+    "formal_git": "52e96d161f9d328f21e83a8a2546c270a5750f50",
+    "replay_git": "feaf782cd7877d9fe83a914233d5e31568ef770e",
+    "formal_code_sha256": {
+      "recon/gaussian/train.py": "7f8e54d9934749b448d116d56ec8a86fb209b9fa87cf480d66bb5c2dc9dc48a7",
+      "scripts/truck/appearance.py": "1b53d7f62477b7bad47ad5b1ee319d5b87ea6674387c5229fdd6e8f4e95015bd",
+      "recon/gaussian/render.py": "8c3ff0021f25cf55afb27a91fdbd31c8d6ff2764ef7c2d3c63a13b69a6a53f64",
+      "recon/gaussian/strategy.py": "e111f8297975d9e94868876ee14c7c1ba6e6c4b4033e3ab8af0580c3e3756f65",
+      "recon/gaussian/schedule.py": "085faa78b6c030f736abd4e372c71735a144d43a429e15bde2531290694c3952",
+      "study/phase4/2026-12-08/W_windsor/train_windsor.py": "58ed30eef1e5bb305e740217af08dabe6d3458cc46de819f4404e6bb0f5819f5"
+    },
+    "replay_code_sha256": {
+      "recon/gaussian/train.py": "7f8e54d9934749b448d116d56ec8a86fb209b9fa87cf480d66bb5c2dc9dc48a7",
+      "scripts/truck/appearance.py": "1b53d7f62477b7bad47ad5b1ee319d5b87ea6674387c5229fdd6e8f4e95015bd",
+      "recon/gaussian/render.py": "8c3ff0021f25cf55afb27a91fdbd31c8d6ff2764ef7c2d3c63a13b69a6a53f64",
+      "recon/gaussian/strategy.py": "e111f8297975d9e94868876ee14c7c1ba6e6c4b4033e3ab8af0580c3e3756f65",
+      "recon/gaussian/schedule.py": "085faa78b6c030f736abd4e372c71735a144d43a429e15bde2531290694c3952",
+      "study/phase4/2026-12-08/W_windsor/train_windsor.py": "180ae10aeeb8e9219de231d4093fd6e6afc6f16a71b0ccfd4d91643770ba908e"
+    },
+    "repeat_retained_steps": [
+      2000,
+      8000,
+      15000
+    ],
+    "official_512_run": "/home/dongxianghong/projects/fly2twin_work/phase4_20261208/w2_windsor_512_s43",
+    "incremental_512_run": "/home/dongxianghong/projects/fly2twin_work/phase4_20261208/w1_windsor_512_s43_steps_clean"
+  }
+}

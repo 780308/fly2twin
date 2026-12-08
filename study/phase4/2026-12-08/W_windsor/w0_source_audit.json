@@ -1,0 +1,38 @@
+{
+  "frame_id": 2623,
+  "pts": 1342976,
+  "time_base": "1/12288",
+  "native_resolution": [
+    3840,
+    2160
+  ],
+  "MP4_bytes": 1260154527,
+  "source_sha256": {
+    "/home/dongxianghong/projects/fly2twin_work/phase2_20261201/m7_video_01/windsor.mp4": "577496bcc26d2558b230faa479db9119b1cddf7452d91cf6eeddcf375241a302",
+    "/home/dongxianghong/projects/fly2twin_work/phase2_20261201/m7_video_01/extract/frames_sfm/02623.jpg": "9a42d509158aede8c426fb407ac1f83b22f06807cc25024e979d6b0b1f2605a8",
+    "/home/dongxianghong/projects/fly2twin_work/phase2_20261201/m7_video_01/camera/undistorted/images/02623.jpg": "39a1d058d0410d87422fd59cf6ed41f48518d42e856038272607c596912d9fe6",
+    "/home/dongxianghong/projects/fly2twin_work/phase2_20261201/m7_video_01/asset/export/gaussians.ply": "55d9e0fe1afeea14a5bb27a1b3bcb491625487b2b9e7f17eda342285063efe7f",
+    "/home/dongxianghong/projects/fly2twin_work/phase2_20261201/m7_video_01/asset/evaluation/ply/2623.png": "b8574414ff1939f7c09b0d0591fced34f30757acbe33b052efd1a4f194fbaf38",
+    "/home/dongxianghong/projects/fly2twin_work/phase2_20261201/m7_video_01/asset/evaluation/ply/views.csv": "2e892883727f38e89fcb5f58b27d967a1cda2e03333341ab88c36c3c195d91e1",
+    "/home/dongxianghong/projects/fly2twin_work/phase2_20261201/m7_video_01/camera/calibrations.json": "dbfc046bf65bace01fedde833d930cbe0198f3633890767f0414c8cc0e8e22ac",
+    "/home/dongxianghong/projects/fly2twin_work/phase2_20261201/m7_video_01/prepared/manifest.json": "4e1acbf9c31930b653fa9a52f3319753d5bd5179d109e1ed44fd95fe5287582a"
+  },
+  "derived_sha256": {
+    "/home/dongxianghong/projects/fly2twin_work/phase4_20261208/w0_quality/2623-error.png": "76ba2b1cba09c73161b345a49283828c61d6890447b1e485911dd111c2aa9e67",
+    "/home/dongxianghong/projects/fly2twin_work/phase4_20261208/w0_quality/2623-raw-4k.png": "f3b667cf39692b417810bbbf56d1daac1ecde6ed268209e0c388a4e9f82a35cc",
+    "/home/dongxianghong/projects/fly2twin_work/phase4_20261208/w0_quality/2623-raw-undistorted-4k.png": "e92d2b33aced70f0476f8b3e273055d53584c0d0ba3fb11b8de2a8201e8f6fae",
+    "/home/dongxianghong/projects/fly2twin_work/phase4_20261208/w0_quality/2623-render-512.png": "b8574414ff1939f7c09b0d0591fced34f30757acbe33b052efd1a4f194fbaf38",
+    "/home/dongxianghong/projects/fly2twin_work/phase4_20261208/w0_quality/2623-target-512.png": "2eef40b8c18d2bf705db56cb6cfafed920f771bcc458e167a8ad7cc266829273",
+    "study/phase4/2026-12-08/W_windsor/diagnose.py": "5d6676e09086f2183e22abd4a89b07fcf00b4ef026b40a40f5d7e83bd88f9a8e",
+    "study/phase4/2026-12-08/W_windsor/figures/w0-2623-heldout.jpg": "62cdd95763aff5f45f01a4fa16167327b0cd25ac52886a9db8b7f2883bcc3407",
+    "study/phase4/2026-12-08/W_windsor/figures/w0-2623-roi-detail.jpg": "330a9ff5de8619f5434fb7ae1be1f942c5f9ad8f844610d007ac29974675b371",
+    "study/phase4/2026-12-08/W_windsor/figures/w0-2623-roi-map.jpg": "39ff8c695f1e2da7fb22d07e9c49eef56e4fd853bdf40d317561475a8680be97",
+    "study/phase4/2026-12-08/W_windsor/figures/w0-2623-stages.jpg": "94a954f5fa34b8faca44111d196edd9eb2f08858a68ba093e2b3198d8907a908",
+    "study/phase4/2026-12-08/W_windsor/figures/w0-all-22-rank.csv": "0ccc1b5e48edabc4db5562af3baeda3a92c6deda4853357a22f7a0dccbbd0323",
+    "study/phase4/2026-12-08/W_windsor/figures/w0-local-metrics.csv": "a65ce5db57c154fd6ef9c68b56328813cf4d291d01091b303f933d4df98d6011",
+    "study/phase4/2026-12-08/W_windsor/figures/w0-method.json": "5379ab1e30201906e5b67daafdc746d61fe5bcb9fba2ffbe6f400f3e4bcce1e4",
+    "study/phase4/2026-12-08/W_windsor/figures/w0-undistortion-edge-metrics.csv": "0392ae75e4e444a2ea32291bc524a6e3026a06334fd5f103346e31e67ebcb09f",
+    "/home/dongxianghong/projects/fly2twin_work/phase4_20261208/w0_quality/2623-selected.jpg": "9a42d509158aede8c426fb407ac1f83b22f06807cc25024e979d6b0b1f2605a8",
+    "/home/dongxianghong/projects/fly2twin_work/phase4_20261208/w0_quality/2623-undistorted.jpg": "39a1d058d0410d87422fd59cf6ed41f48518d42e856038272607c596912d9fe6"
+  }
+}

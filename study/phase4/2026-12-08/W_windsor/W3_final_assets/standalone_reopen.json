@@ -1,0 +1,147 @@
+{
+  "source": "/home/dongxianghong/projects/fly2twin_work/phase4_20261208/w3_final_512_42_01/asset/export/gaussians.ply",
+  "reopen_seconds": 0.569233812391758,
+  "wall_seconds": 1.3908213172107935,
+  "gaussians": 669540,
+  "device": "NVIDIA RTX PRO 6000 Blackwell Workstation Edition",
+  "peak_allocated_gib": 0.40268802642822266,
+  "reference": "/home/dongxianghong/projects/fly2twin_work/phase4_20261208/w1_windsor_512_s42_r2/evaluation/ply-1024",
+  "grid": [
+    1024,
+    576
+  ],
+  "frames": [
+    {
+      "frame": 138,
+      "png_sha256": "21e3d213a52a31633ff596d5bf3cd4f3a066b291122332afeff0b86f22e709c0",
+      "max_channel": 0,
+      "mean_channel": 0.0
+    },
+    {
+      "frame": 290,
+      "png_sha256": "42af963f1103b14c7d68e0768730fe6fcf82937acad4f57d46e666f3c67e4e6c",
+      "max_channel": 0,
+      "mean_channel": 0.0
+    },
+    {
+      "frame": 446,
+      "png_sha256": "17cb2bdfb9901c721d43a47ea38b76b65ee4ca2e6fafbdde29115fd84388fc53",
+      "max_channel": 0,
+      "mean_channel": 0.0
+    },
+    {
+      "frame": 606,
+      "png_sha256": "fc01828afca5e784aea389e57439336eb9dcc573fbdb31b40f0af4b451b07a79",
+      "max_channel": 0,
+      "mean_channel": 0.0
+    },
+    {
+      "frame": 772,
+      "png_sha256": "c9eb692e48d990d39930235ec404b0bb7830c29c5bb6d8de4a5e1e6ce60fcf8d",
+      "max_channel": 0,
+      "mean_channel": 0.0
+    },
+    {
+      "frame": 908,
+      "png_sha256": "a35c2f59073b6b4bfa1fb02980a1d70b3ec89fd1dc2920cb3acb693bd771616f",
+      "max_channel": 0,
+      "mean_channel": 0.0
+    },
+    {
+      "frame": 1068,
+      "png_sha256": "397cf16585a99dcfbff7de7e80ebc8937c55ab24e5c6bf666bfc9971f603171c",
+      "max_channel": 0,
+      "mean_channel": 0.0
+    },
+    {
+      "frame": 1223,
+      "png_sha256": "be58e5d17b64f172d53846119439ae752aaae6a29be78ed99c17d2ad96724ad8",
+      "max_channel": 0,
+      "mean_channel": 0.0
+    },
+    {
+      "frame": 1389,
+      "png_sha256": "e12bd0cdde544bf0eda4f083f676fd4f6884d3872e457fdc6cc32c9e93034b99",
+      "max_channel": 0,
+      "mean_channel": 0.0
+    },
+    {
+      "frame": 1541,
+      "png_sha256": "1b45d480ed15451ee1b80ad5dfee962441cb559fd75882967e5ed863d66d9dc6",
+      "max_channel": 0,
+      "mean_channel": 0.0
+    },
+    {
+      "frame": 1699,
+      "png_sha256": "568a5777c63e5b9df50bafec290fc0d797b5936bef90c4ba87b2d49c0317fa39",
+      "max_channel": 0,
+      "mean_channel": 0.0
+    },
+    {
+      "frame": 1836,
+      "png_sha256": "db26e65dc7117b8cc0c41889e56849e15bb186fb57683cee37853e5709e6c0f0",
+      "max_channel": 0,
+      "mean_channel": 0.0
+    },
+    {
+      "frame": 2000,
+      "png_sha256": "99de6ac632f85a372c6dc07ce235c5e322ef982879e032f65c18d5b11f124299",
+      "max_channel": 0,
+      "mean_channel": 0.0
+    },
+    {
+      "frame": 2155,
+      "png_sha256": "6f61da07d4d25a5ab032966ac4c1aa629ff2c6a401e73b02757e6794090eb3b7",
+      "max_channel": 0,
+      "mean_channel": 0.0
+    },
+    {
+      "frame": 2317,
+      "png_sha256": "cbb553f54b81e322ff496632998b6128acb615bb1d2f7349cc073a92bc747a9e",
+      "max_channel": 0,
+      "mean_channel": 0.0
+    },
+    {
+      "frame": 2459,
+      "png_sha256": "8bb5b08adf3f44ce31019fb911243e62ac2df2cc583af2541071a4b5a8b2af00",
+      "max_channel": 0,
+      "mean_channel": 0.0
+    },
+    {
+      "frame": 2623,
+      "png_sha256": "6b2613963868afddbe00718fe5f550d5c08653610a651154f8a3e261b793fe80",
+      "max_channel": 0,
+      "mean_channel": 0.0
+    },
+    {
+      "frame": 2780,
+      "png_sha256": "57d78ef0e361102735009d328225b319b8d1da1671906bf9f2b9b539cb606b6c",
+      "max_channel": 0,
+      "mean_channel": 0.0
+    },
+    {
+      "frame": 2928,
+      "png_sha256": "72de6e16b9230110f5e6a1098b7e97fd73b4e93ef45877b6152bc6198eef6d3a",
+      "max_channel": 0,
+      "mean_channel": 0.0
+    },
+    {
+      "frame": 3075,
+      "png_sha256": "35fa75b8da44868f0efe4d3c88e9434618245fb767ca8b65a4e75fae4e82f415",
+      "max_channel": 0,
+      "mean_channel": 0.0
+    },
+    {
+      "frame": 3244,
+      "png_sha256": "124bf4113dc2fab02c5d5b369f5a681efd9fa56398e68c7f914affa673d3fe22",
+      "max_channel": 0,
+      "mean_channel": 0.0
+    },
+    {
+      "frame": 3380,
+      "png_sha256": "0075b2e9fd30ae15982237bd49d17b2d3805f56c607777d6c0d825ed42186416",
+      "max_channel": 0,
+      "mean_channel": 0.0
+    }
+  ]
+}

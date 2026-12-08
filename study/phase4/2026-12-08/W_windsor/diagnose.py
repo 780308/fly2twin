@@ -2,6 +2,7 @@
 import csv
 import json
 from pathlib import Path
+from shutil import copyfile
 import sys
 
 import cv2
@@ -108,9 +109,12 @@ def main(source, out, figures):
             save(raw_path, frame.to_ndarray(format="bgr24", src_colorspace="ITU709",
                                             src_color_range="MPEG", dst_color_range="JPEG"))
     raw = read(raw_path)
-    jpeg = read(source / "extract/frames_sfm/02623.jpg")
-    und = read(source / "camera/undistorted/images/02623.jpg")
-    render = read(source / "asset/evaluation/ply/2623.png")
+    selected_path = source / "extract/frames_sfm/02623.jpg"
+    undistorted_path = source / "camera/undistorted/images/02623.jpg"
+    render_path = source / "asset/evaluation/ply/2623.png"
+    jpeg = read(selected_path)
+    und = read(undistorted_path)
+    render = read(render_path)
     native = (und.shape[1], und.shape[0])
     calibration = json.loads((source / "camera/calibrations.json").read_text())
     f, cx, cy, k = calibration["source"][0]["params"]
@@ -139,9 +143,10 @@ def main(source, out, figures):
     }
     write_csv(figures / "w0-local-metrics.csv", metric_rows(common, BOXES, und))
     write_csv(figures / "w0-undistortion-edge-metrics.csv", undistortion_edge_rows(jpeg, und, jpeg_coordinates))
-    for filename, arr in {"2623-selected.jpg": jpeg, "2623-undistorted.jpg": und,
-                          "2623-target-512.png": target, "2623-render-512.png": render,
-                          "2623-raw-undistorted-4k.png": raw_high}.items():
+    for filename, path in {"2623-selected.jpg": selected_path, "2623-undistorted.jpg": undistorted_path,
+                           "2623-render-512.png": render_path}.items():
+        copyfile(path, out / filename)
+    for filename, arr in {"2623-target-512.png": target, "2623-raw-undistorted-4k.png": raw_high}.items():
         save(out / filename, arr)
     err = np.abs(target.astype("f4")-render).mean(2)
     heat = cv2.applyColorMap(np.minimum(err * 4, 255).astype("u1"), cv2.COLORMAP_INFERNO)

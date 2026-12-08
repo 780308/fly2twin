@@ -73,7 +73,7 @@ def verify_inputs(data, indices, source, historical, run):
                 depth_nonzero_holdout_slots=0, rgb_method="OpenCV INTER_AREA from fixed undistorted JPEGs")
 
 
-def train(run, source, width, seed):
+def train(run, source, width, seed, save_intermediate=False):
     cv2.setNumThreads(1)
     if torch.cuda.device_count() != 1:
         raise RuntimeError("Windsor uses exactly one local GPU")
@@ -101,6 +101,7 @@ def train(run, source, width, seed):
     controls = verify_inputs(data, indices, source, old, run)
     old_settings = load_json(source / "asset/train/config.json")["training_settings"]
     settings = dict(old_settings, steps=TOTAL_STEPS, seed=seed, audit_updates=True)
+    retained_steps = {2000, 8000} if (save_intermediate or (seed == 42 and width == 512)) else set()
     expected = frozen_plan(len(controls["train_ids"]), TOTAL_STEPS)
     if dict(expected, steps=HISTORICAL_STEPS) != old["schedule"]:
         raise ValueError("Phase II densification and SH schedules do not match")
@@ -131,6 +132,7 @@ def train(run, source, width, seed):
                             scene_scale=data["scene_scale"]),
          code_sha256={p: digest(REPO / p) for p in [*core_files, "recon/gaussian/render.py",
                       "recon/gaussian/strategy.py", "recon/gaussian/schedule.py", str(Path(__file__).relative_to(REPO))]},
+         retained_update_steps=[*sorted(retained_steps), TOTAL_STEPS],
          **controls))
 
     def record_initial(splats, plan):
@@ -139,7 +141,7 @@ def train(run, source, width, seed):
         dump(out / "initial-model.json", dict(parameter_sha256=fields, plan=plan))
 
     data["record_initial"] = record_initial
-    data["record_step"] = checkpoints(out, {2000, 8000} if seed == 42 and width == 512 else set(), 250)
+    data["record_step"] = checkpoints(out, retained_steps, 250)
 
     def scheduler(optimizer, gamma):
         return HistoricalMeanLR(optimizer, gamma=0.01**(1/HISTORICAL_STEPS))
@@ -159,18 +161,21 @@ def main():
     parser.add_argument("run", type=Path)
     parser.add_argument("--width", type=int, choices=[512, 1024], required=True)
     parser.add_argument("--seed", type=int, choices=[42, 43], required=True)
+    parser.add_argument("--save-intermediate", action="store_true", help="Also retain the 2k and 8k snapshots")
     args = parser.parse_args()
     run = args.run.resolve()
     if run.parent != PHASE or not run.name.startswith("w"):
         parser.error("Use an isolated Windsor run directory under the Phase IV work root")
     if args.op == "train":
-        train(run, M7, args.width, args.seed)
+        train(run, M7, args.width, args.seed, args.save_intermediate)
         return
     if not (PHASE / "w0_quality/2623-raw-4k.png").is_file():
         raise FileNotFoundError("Complete W0 before launching W1")
     run.mkdir(exist_ok=True)
     cmd = [sys.executable, "-B", "-u", str(Path(__file__).resolve()), "train", str(run),
            "--width", str(args.width), "--seed", str(args.seed)]
+    if args.save_intermediate:
+        cmd.append("--save-intermediate")
     RESOURCE.run_stage(run, run, "train", cmd, gpu=True)
 
 

@@ -1,0 +1,165 @@
+{
+  "model": "/home/dongxianghong/projects/fly2twin_work/phase4_20261208/w1_windsor_512_s42_r2",
+  "source_root": "/home/dongxianghong/projects/fly2twin_work/phase2_20261201/m7_video_01",
+  "full_sh3": 669540,
+  "web_high": {
+    "gaussians": 669540,
+    "shDegree": 3,
+    "bytes": 14680319,
+    "sha256": "48257007056f10b3cc552a990a18a678fbeeffd752a10560c0da08f1695868a0"
+  },
+  "geometry": {
+    "camera_arrays_identical": true,
+    "total_cameras": 176,
+    "heldout": 22,
+    "route_arrays_identical": true,
+    "cadence_fps": 24,
+    "transition_frame": 576,
+    "turn_start": 477,
+    "one_second_heading_change_deg": 42.435062735780406,
+    "max_side_offset_work": 0.15892898620799342,
+    "video": {
+      "codec_name": "h264",
+      "width": 640,
+      "height": 360,
+      "avg_frame_rate": "24/1",
+      "duration": "30.000000",
+      "nb_read_frames": "720"
+    },
+    "vertices": 62852,
+    "triangles": 116346,
+    "query_grid": "every 8th native pixel, first pixel 0",
+    "rays": [
+      {
+        "frame": 138,
+        "rays": 13816,
+        "hits": 8114
+      },
+      {
+        "frame": 290,
+        "rays": 13816,
+        "hits": 7957
+      },
+      {
+        "frame": 446,
+        "rays": 13816,
+        "hits": 8254
+      },
+      {
+        "frame": 606,
+        "rays": 13816,
+        "hits": 8443
+      },
+      {
+        "frame": 772,
+        "rays": 13816,
+        "hits": 8160
+      },
+      {
+        "frame": 908,
+        "rays": 13816,
+        "hits": 8618
+      },
+      {
+        "frame": 1068,
+        "rays": 13816,
+        "hits": 8413
+      },
+      {
+        "frame": 1223,
+        "rays": 13816,
+        "hits": 8374
+      },
+      {
+        "frame": 1389,
+        "rays": 13816,
+        "hits": 8103
+      },
+      {
+        "frame": 1541,
+        "rays": 13816,
+        "hits": 7734
+      },
+      {
+        "frame": 1699,
+        "rays": 13816,
+        "hits": 7612
+      },
+      {
+        "frame": 1836,
+        "rays": 13816,
+        "hits": 7979
+      },
+      {
+        "frame": 2000,
+        "rays": 13816,
+        "hits": 8211
+      },
+      {
+        "frame": 2155,
+        "rays": 13816,
+        "hits": 9599
+      },
+      {
+        "frame": 2317,
+        "rays": 13816,
+        "hits": 11332
+      },
+      {
+        "frame": 2459,
+        "rays": 13816,
+        "hits": 11041
+      },
+      {
+        "frame": 2623,
+        "rays": 13816,
+        "hits": 10892
+      },
+      {
+        "frame": 2780,
+        "rays": 13816,
+        "hits": 11004
+      },
+      {
+        "frame": 2928,
+        "rays": 13816,
+        "hits": 11530
+      },
+      {
+        "frame": 3075,
+        "rays": 13816,
+        "hits": 11286
+      },
+      {
+        "frame": 3244,
+        "rays": 13816,
+        "hits": 10878
+      },
+      {
+        "frame": 3380,
+        "rays": 13816,
+        "hits": 10626
+      }
+    ]
+  },
+  "selected_worst_by_1024_lpips": [
+    1068,
+    1836,
+    1699,
+    3380,
+    1389
+  ],
+  "sha256": {
+    "/home/dongxianghong/projects/fly2twin_work/phase4_20261208/w3_final_512_42_01/asset/export/gaussians.ply": "24afea51395eec798cf17643523930126edfe7d6cb7d89954147f8abc90f62be",
+    "/home/dongxianghong/projects/fly2twin_work/phase4_20261208/w3_final_512_42_01/asset/export/cloud.ply": "5795fece58cb080505b6ec22a2267ff59f51db1acdb57779f1bee603545c8d5e",
+    "/home/dongxianghong/projects/fly2twin_work/phase4_20261208/w3_final_512_42_01/asset/export/cameras.npz": "b6c79ab8e37024da73579b6f9f01ae6dfbc36050569a24e8d230df9a76cda6e4",
+    "/home/dongxianghong/projects/fly2twin_work/phase4_20261208/w3_final_512_42_01/asset/export/scene.json": "f9c44bb167b7a032bd0027c0448dc6326174fbbf9d2ee0ffedee1e98b2817c06",
+    "/home/dongxianghong/projects/fly2twin_work/phase4_20261208/w3_final_512_42_01/asset/export/high.spz": "48257007056f10b3cc552a990a18a678fbeeffd752a10560c0da08f1695868a0",
+    "/home/dongxianghong/projects/fly2twin_work/phase4_20261208/w3_final_512_42_01/asset/export/scene-web.json": "2dc9e062a8a54de916c593b06ac61a0aac280f47ee7a846f30295ca80621e481",
+    "/home/dongxianghong/projects/fly2twin_work/phase4_20261208/w3_final_512_42_01/asset/export/web-assets.json": "e94fe2415912e681e3f048d64faeb6dc5929f8b2f99e1000637a1e1524f47bab",
+    "/home/dongxianghong/projects/fly2twin_work/phase4_20261208/w3_final_512_42_01/showcase/windsor/surface/collision.obj": "6f73eb85a97f22235e20be90a2d4cc4522108e0a7e91167d21719eb2b748fb59",
+    "/home/dongxianghong/projects/fly2twin_work/phase4_20261208/w3_final_512_42_01/showcase/windsor/surface/surface.ply": "11c62c44068974e2b564aef07f8884898c2834debb7f4768a00521cb9bef500f",
+    "/home/dongxianghong/projects/fly2twin_work/phase4_20261208/w3_final_512_42_01/showcase/video/walkthrough.mp4": "9ceb673bc7f8665869ea74669d03c1b78e81679210b47e040f6c25f02ae22fff",
+    "/home/dongxianghong/projects/fly2twin_work/phase4_20261208/w3_final_512_42_01/showcase/video/frames.npz": "c4d142279a83e293acd37e013ecf401d01729d1b38f51a41778303eea2117f19"
+  }
+}
