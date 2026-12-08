@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fly2Twin · 物理轨迹回放</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#101b21;color:#e5f0ea;font:15px/1.5 'Noto Sans CJK SC','Source Sans 3',sans-serif}main{max-width:1240px;margin:auto;padding:28px 3vw}h1{font-size:clamp(23px,3vw,34px);margin:0;letter-spacing:.02em}header p{margin:5px 0 20px;color:#a7c5be}header small{float:right}a{color:#8fe5d3}select,button{background:#22343b;color:#edf4ed;border:1px solid #4a6568;padding:7px 10px;border-radius:4px;font:inherit}button{cursor:pointer}.controls{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin:12px 0}.grid{display:grid;grid-template-columns:minmax(0,1.32fr) minmax(0,1fr);gap:16px}section{min-width:0;background:#18272e;padding:12px}h2{font-size:16px;margin:0 0 8px}canvas{width:100%;height:auto;background:#142328;display:block;touch-action:none}input{accent-color:#5cd4bc}#time{flex:1;min-width:140px}.legend,small{font-size:13px;color:#b7cbc5}dl{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:12px 0}dt{color:#aac4c0;font-size:13px}dd{margin:0;font:19px/1.45 ui-monospace,monospace}output{font-variant-numeric:tabular-nums}footer{display:flex;flex-wrap:wrap;gap:16px;margin-top:14px}#event{color:#f9c478} @media(max-width:760px){.grid{grid-template-columns:1fr}dl{grid-template-columns:repeat(2,1fr)}header small{float:none;display:block}}
+</style>
+<main><header><small id="run"></small><h1 id="title"></h1><p id="robot"></p></header>
+<div class="controls"><label>用例 <select id="cases"></select></label><button id="play">播放</button><input id="time" type="range" aria-label="仿真时间" min="0" step="1" value="0"><output id="stamp"></output></div>
+<div class="grid"><section><h2>俯视地图与实轨</h2><canvas id="map" width="800" height="540" aria-label="米制俯视路径"></canvas><p class="legend">黄线为计划，青线为物理回读，圆圈为车身包络。深灰为未知，棕色为占据，橙框为试验障碍。</p></section>
+<section><h2 id="cloudTitle">实测几何与底盘</h2><canvas id="space" width="650" height="540" aria-label="可旋转三维回放"></canvas><p class="legend">拖动旋转，滚轮缩放。地面网格每格 0.25 m。机器人简图随物理状态移动。</p></section></div>
+<dl id="metrics"></dl><output id="event"></output>
+<footer><a id="trace">120 Hz 轨迹 CSV</a><a id="evidence">物理验收 JSON</a><a id="usd">动力学 USD</a><a id="video">MP4 回放</a></footer></main>
+<script>
+const data=/*PAYLOAD*/null;
+const el=id=>document.getElementById(id);
+const map=el('map'),space=el('space'),m=map.getContext('2d'),s=space.getContext('2d');
+el('title').textContent=data.scene;el('robot').textContent=data.model;el('run').textContent=data.run;
+el('usd').href=data.usd;el('video').href=data.video;el('evidence').href=data.evidence;
+if(!data.map)el('cloudTitle').textContent='平地与底盘';
+const picture=new Image();if(data.map)picture.src=data.map;
+const select=el('cases'),time=el('time'),labels=['速度 m/s','左 / 右轮 rad/s','地面法向合力 N','跟踪误差 m'];
+labels.forEach(t=>{const v=document.createElement('div');v.innerHTML='<dt></dt><dd>—</dd>';v.firstChild.textContent=t;el('metrics').append(v)});
+for(const [i,r] of data.runs.entries())select.add(new Option(r.name+' · '+r.id,i));
+let run,timer=false,angle=.63,elev=.55,zoom=1,drag=null,center,scale,pcScale;
+function choose(){run=data.runs[+select.value];time.max=run.trace.length-1;time.value=0;timer=false;el('play').textContent='播放';
+el('trace').href=run.source;const xy=[...run.trace.map(r=>r.slice(1,3)),...run.ref];
+const xs=xy.map(p=>p[0]),ys=xy.map(p=>p[1]);const dx=Math.max(...xs)-Math.min(...xs),dy=Math.max(...ys)-Math.min(...ys);
+center=[(Math.max(...xs)+Math.min(...xs))/2,(Math.max(...ys)+Math.min(...ys))/2];scale=Math.min(735/(Math.max(dx,.30)+.60),485/(Math.max(dy,.30)+.60));pcScale=Math.min(190,450/(Math.max(dx,dy)+1.1));draw()}
+function line(ctx,points,color,width=2){if(points.length<2)return;ctx.strokeStyle=color;ctx.lineWidth=width;ctx.beginPath();ctx.moveTo(...points[0]);for(const p of points.slice(1))ctx.lineTo(...p);ctx.stroke()}
+function top(p){return [(p[0]-center[0])*scale+400,270-(p[1]-center[1])*scale]}
+function project(p){let dx=p[0]-center[0],dy=p[1]-center[1],lx=Math.cos(angle)*dx+Math.sin(angle)*dy,ly=-Math.sin(angle)*dx+Math.cos(angle)*dy;return [325+pcScale*zoom*lx,365-pcScale*zoom*(ly*Math.sin(elev)+p[2]*Math.cos(elev))]}
+function box3(c,size,yaw,col){const corners=[];for(const z of [-1,1])for(const [x,y] of [[-1,-1],[1,-1],[1,1],[-1,1]]){let dx=x*size[0]/2,dy=y*size[1]/2;corners.push(project([c[0]+dx*Math.cos(yaw)-dy*Math.sin(yaw),c[1]+dx*Math.sin(yaw)+dy*Math.cos(yaw),c[2]+z*size[2]/2]))}
+for(const [i,j] of [[0,1],[1,2],[2,3],[3,0],[4,5],[5,6],[6,7],[7,4],[0,4],[1,5],[2,6],[3,7]])line(s,[corners[i],corners[j]],col,2)}
+function draw(){if(!run)return;const k=+time.value,r=run.trace[k],track=run.trace.slice(0,k+1);
+m.fillStyle=data.map?'#2d3641':'#c5d5cf';m.fillRect(0,0,800,540);
+if(data.map&&picture.complete&&picture.naturalWidth){let orig=top([data.origin[0],data.origin[1]+picture.height*.1]);m.imageSmoothingEnabled=false;m.drawImage(picture,...orig,picture.width*.1*scale,picture.height*.1*scale)}
+for(const b of run.boxes){const [x,y]=top([b.center[0]-b.size[0]/2,b.center[1]+b.size[1]/2]);m.fillStyle='#b5522c';m.fillRect(x,y,scale*b.size[0],scale*b.size[1])}
+line(m,run.ref.map(top),'#e8a216',4);if(run.events){const e=run.events.events.find(e=>e.waypoints_xy_m?.length&&e.t_s<=r[0]);if(e)line(m,e.waypoints_xy_m.map(top),'#a05cf3',3)}
+line(m,track.map(a=>top(a.slice(1,3))),'#00736c',4);
+let [x,y]=top(r.slice(1,3));m.beginPath();m.arc(x,y,.12371*scale,0,Math.PI*2);m.strokeStyle='#174a4c';m.lineWidth=2;m.stroke();line(m,[[x,y],[x+Math.cos(r[4])*.124*scale,y-Math.sin(r[4])*.124*scale]],'#173e45',4);
+let bar=scale>260?.20:.50;line(m,[[22,498],[22+bar*scale,498]],'#13282d',4);m.font='18px sans-serif';m.fillStyle='#13282d';m.fillText(bar+' m',22,488);
+s.fillStyle='#15262e';s.fillRect(0,0,650,540);
+for(let i=-10;i<=10;i++){let q=i*.25;line(s,[project([center[0]+q,center[1]-2.5,0]),project([center[0]+q,center[1]+2.5,0])],'#35474d',1);line(s,[project([center[0]-2.5,center[1]+q,0]),project([center[0]+2.5,center[1]+q,0])],'#35474d',1)}
+for(const p of data.cloud){const [u,v]=project(p);s.fillStyle=p[2]>.3?'#779398':'#688f80';s.fillRect(u,v,1.8,1.8)}
+for(const b of run.boxes)box3(b.center,b.size,0,'#f18f59');
+line(s,track.map(a=>project([a[1],a[2],a[3]])),'#43d0ad',3);
+const cy=Math.cos(r[4]),sy=Math.sin(r[4]);function local(dx,dy,dz){return [r[1]+dx*cy-dy*sy,r[2]+dx*sy+dy*cy,r[3]+dz]}
+box3(local(-.032,0,.07),[.14,.14,.143],r[4],'#f2f6dd');for(let side of [-1,1])box3(local(0,side*.08,.023),[.066,.018,.066],r[4],'#69ddce');
+el('stamp').textContent=r[0].toFixed(1)+' / '+run.trace.at(-1)[0].toFixed(1)+' s';
+const vals=[r[5].toFixed(3),r[6].toFixed(2)+' / '+r[7].toFixed(2),r[8].toFixed(2),r[11]==null?'—':r[11].toFixed(4)];
+[...el('metrics').querySelectorAll('dd')].forEach((d,i)=>d.textContent=vals[i]);
+el('event').textContent=run.events?(run.events.events.filter(e=>e.t_s<=r[0]).map(e=>e.event==='first_detection'?'射线发现新障碍':'实际停车并尝试重新规划').join(' · ')):'';
+}
+select.onchange=choose;time.oninput=draw;picture.onload=draw;el('play').onclick=()=>{if(+time.value===+time.max)time.value=0;timer=!timer;el('play').textContent=timer?'暂停':'播放'};
+setInterval(()=>{if(timer){time.value=Math.min(+time.max,+time.value+1);draw();if(+time.value>=+time.max){timer=false;el('play').textContent='播放'}}},100);
+space.onpointerdown=e=>{drag=[e.clientX,e.clientY];space.setPointerCapture(e.pointerId)};space.onpointerup=()=>drag=null;space.onpointermove=e=>{if(drag){angle+=(e.clientX-drag[0])*.013;elev=Math.max(.1,Math.min(1.4,elev+(e.clientY-drag[1])*.01));drag=[e.clientX,e.clientY];draw()}};
+space.onwheel=e=>{e.preventDefault();zoom=Math.min(4,Math.max(.4,zoom*Math.exp(-e.deltaY*.002)));draw()};choose();
+</script></html>
