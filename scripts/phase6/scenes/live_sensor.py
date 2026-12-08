@@ -70,6 +70,7 @@ class Monitor:
         with self.log.open('w',newline='') as stream:
             csv.writer(stream).writerow(['tick','t_s','beam_deg','range_m','world_x_m','world_y_m','world_z_m','collider','initial_map_state'])
         self.phase='tracking';self.first=None;self.stopped=0;self.n_scans=0
+        self.scan_tick=None; self.last_hits=[]
         self.events=[];self.observed=set()
         self.plane=np.asarray(self.cfg['floor_plane_z'])
         self.report()
@@ -101,10 +102,18 @@ class Monitor:
         with self.log.open('a',newline='') as stream: csv.writer(stream).writerows(rows)
         return anomaly
 
+    def sample(self,state,tick,dt):
+        """Uniform timestamped acquisitions, including turns, rest and braking."""
+        stride=max(1,round(1/(self.cfg['frequency_hz']*dt)))
+        if tick%stride==0 and tick!=self.scan_tick:
+            self.last_hits=self.scan(state,tick,dt); self.scan_tick=tick
+            self.report()
+        return self.last_hits if tick==self.scan_tick else []
+
     def observe(self,state,tick,dt,goal_xy):
         stride=max(1,round(1/(self.cfg['frequency_hz']*dt)))
         if tick%stride==0:
-            hits=self.scan(state,tick,dt)
+            hits=self.sample(state,tick,dt)
             if self.phase in ('tracking','braking') and len(hits)>=2:
                 self.observed.update(ij for ij,_ in hits)
                 if self.phase=='tracking':
