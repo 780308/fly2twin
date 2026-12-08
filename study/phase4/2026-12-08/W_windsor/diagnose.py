@@ -69,6 +69,8 @@ def write_csv(path, rows):
 
 
 def main(source, out, figures):
+    out.mkdir(parents=True, exist_ok=True)
+    figures.mkdir(parents=True, exist_ok=True)
     raw_path = out / "2623-raw-4k.png"
     if not raw_path.exists():
         import av

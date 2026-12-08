@@ -1,0 +1,13 @@
+{
+  "created": "2026-12-08T08:59:14.728465+08:00",
+  "experiment": "r3_conflict_01/G3-seed42",
+  "scope": "Frozen before the experimental G3 train acquired the GPU; 31-camera regional study guided this single screen.",
+  "inputs": {
+    "g3_policy.json": "604e25bd6ba6c3f6d9d69545091c97066d333c92f0a976db0a526764082cc714",
+    "weak.npy": "34b017b874d8295f7d1e44bbf0caca8688cc5fc2ce252cdc3aeb183bcd4ba13e",
+    "good.npy": "0695e44fbd1e9d9d8c96f8a4eb198d45846e11633137c95c4b4e7d2822698bc0",
+    "weights_by_frame.csv": "04785a03986ea6a39be08e607ac2669e79f658172716c55bdf175dac5837fbbb",
+    "prepare-42.check.log": "5781fa66ac0a9b94cc55b117871ad534ed32101b111f235174f1db671f274c0c"
+  },
+  "decision": "In the original good mask: w=0.5 if front_conflict > 0, otherwise 1. Preserve the existing zero masked domain and original G0 inputs, optimization and budget."
+}
