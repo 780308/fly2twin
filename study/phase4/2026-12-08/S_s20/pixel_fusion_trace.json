@@ -1,0 +1,243 @@
+{
+  "source_frame": 1046,
+  "native_u": 404,
+  "native_v": 612,
+  "sampled_u512": 202,
+  "sampled_v512": 306,
+  "native_rgb": [
+    127,
+    122,
+    126
+  ],
+  "native_camera_z_scene_unit": 0.04778119921684265,
+  "native_alpha": 0.9998661875724792,
+  "K_512": [
+    [
+      147.80166891254424,
+      0.0,
+      255.75
+    ],
+    [
+      0.0,
+      147.80166891254424,
+      255.75
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "c2w": [
+    [
+      0.8964989600380616,
+      -0.08966946560387351,
+      -0.4338767124299134,
+      -0.45699733923831776
+    ],
+    [
+      0.09801184433176968,
+      0.9951802407114021,
+      -0.003157034729083314,
+      -0.06462109942441996
+    ],
+    [
+      0.43206862073212277,
+      -0.03969477844643343,
+      0.9009667205522797,
+      -0.6036663014997645
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "source_xyz_scene_unit": [
+    -0.4947629437605993,
+    -0.05030854329097831,
+    -0.568769598432542
+  ],
+  "working_origin_scene_unit": [
+    -0.3964696512117254,
+    -0.07394609139691687,
+    -0.7713068154897385
+  ],
+  "working_units_per_scene_unit": 16.0,
+  "base_voxel_size_scene_unit": 0.00125,
+  "base_voxel_index": 184359,
+  "base_voxel_raw_points": 10,
+  "base_voxel_origin_scene_unit": [
+    -0.8538338301373802,
+    -0.2520152820048285,
+    -1.2073913587916953
+  ],
+  "base_voxel_mean_scene_unit": [
+    -0.49439446613765775,
+    -0.04991492670878453,
+    -0.5689697831783046
+  ],
+  "coarse_voxel_index": 127911,
+  "coarse_voxel_size_scene_unit": 0.0013750000000000001,
+  "coarse_voxel_base_points": 2,
+  "coarse_voxel_origin_scene_unit": [
+    -0.8538963301373803,
+    -0.2519284013158908,
+    -1.2074538587916954
+  ],
+  "coarse_voxel_mean_scene_unit": [
+    -0.49450552463531494,
+    -0.050145529210567474,
+    -0.5685763955116272
+  ],
+  "coarse_voxel_rgb": [
+    0.48330065359477126,
+    0.46486928104575165,
+    0.4678104575163399
+  ],
+  "random_seed": 42,
+  "sampled_initial_gaussian_row": 6185,
+  "initial_mean_normalized": [
+    -0.6979233622550964,
+    0.18960021436214447,
+    1.5161216259002686
+  ],
+  "geometric_in_image_neighbors": 6,
+  "required_neighbor_support": 2,
+  "passing_neighbor_support": 6,
+  "neighbor_projections": [
+    {
+      "frame": 1040,
+      "inside": true,
+      "u512": 279.29832422907606,
+      "v512": 281.5047236842902,
+      "sampled_u1024": 558,
+      "sampled_v1024": 564,
+      "projected_camera_z_scene_unit": 0.06114844412277751,
+      "observed_camera_z_scene_unit": 0.06160812824964523,
+      "abs_log_ratio": 0.007489395747406594,
+      "support": true
+    },
+    {
+      "frame": 1041,
+      "inside": true,
+      "u512": 266.5280108772391,
+      "v512": 286.2566654879984,
+      "sampled_u1024": 534,
+      "sampled_v1024": 572,
+      "projected_camera_z_scene_unit": 0.059397901212984425,
+      "observed_camera_z_scene_unit": 0.05987495929002762,
+      "abs_log_ratio": 0.007999483185187011,
+      "support": true
+    },
+    {
+      "frame": 1042,
+      "inside": true,
+      "u512": 264.1265538973844,
+      "v512": 284.29043696112063,
+      "sampled_u1024": 528,
+      "sampled_v1024": 568,
+      "projected_camera_z_scene_unit": 0.05776214207375113,
+      "observed_camera_z_scene_unit": 0.05794695392251015,
+      "abs_log_ratio": 0.003194424851820299,
+      "support": true
+    },
+    {
+      "frame": 1043,
+      "inside": true,
+      "u512": 250.94111755858106,
+      "v512": 292.44540494173873,
+      "sampled_u1024": 502,
+      "sampled_v1024": 584,
+      "projected_camera_z_scene_unit": 0.055084394516468585,
+      "observed_camera_z_scene_unit": 0.05572010949254036,
+      "abs_log_ratio": 0.011474659031383722,
+      "support": true
+    },
+    {
+      "frame": 1044,
+      "inside": true,
+      "u512": 228.69499274227263,
+      "v512": 297.40809887857466,
+      "sampled_u1024": 458,
+      "sampled_v1024": 594,
+      "projected_camera_z_scene_unit": 0.052652629476735394,
+      "observed_camera_z_scene_unit": 0.053636737167835236,
+      "abs_log_ratio": 0.01851804831226013,
+      "support": true
+    },
+    {
+      "frame": 1045,
+      "inside": true,
+      "u512": 219.16408936270724,
+      "v512": 292.53378829863107,
+      "sampled_u1024": 438,
+      "sampled_v1024": 586,
+      "projected_camera_z_scene_unit": 0.051477776593562244,
+      "observed_camera_z_scene_unit": 0.0513240322470665,
+      "abs_log_ratio": 0.002991084745561616,
+      "support": true
+    },
+    {
+      "frame": 1061,
+      "inside": false,
+      "u512": -135.28683573703103,
+      "v512": 346.96434364160876,
+      "sampled_u1024": -270,
+      "sampled_v1024": 694,
+      "projected_camera_z_scene_unit": 0.023315293185397788,
+      "observed_camera_z_scene_unit": null,
+      "abs_log_ratio": null,
+      "support": false
+    },
+    {
+      "frame": 1062,
+      "inside": false,
+      "u512": -274.50552692047063,
+      "v512": 381.54988320775914,
+      "sampled_u1024": -550,
+      "sampled_v1024": 764,
+      "projected_camera_z_scene_unit": 0.018255183087911325,
+      "observed_camera_z_scene_unit": null,
+      "abs_log_ratio": null,
+      "support": false
+    },
+    {
+      "frame": 1063,
+      "inside": false,
+      "u512": -523.362437208851,
+      "v512": 412.9867211437455,
+      "sampled_u1024": -1046,
+      "sampled_v1024": 826,
+      "projected_camera_z_scene_unit": 0.01308913470315659,
+      "observed_camera_z_scene_unit": null,
+      "abs_log_ratio": null,
+      "support": false
+    },
+    {
+      "frame": 1064,
+      "inside": false,
+      "u512": -292.16080547336037,
+      "v512": 331.0011204140077,
+      "sampled_u1024": -584,
+      "sampled_v1024": 662,
+      "projected_camera_z_scene_unit": 0.01896449199865089,
+      "observed_camera_z_scene_unit": null,
+      "abs_log_ratio": null,
+      "support": false
+    },
+    {
+      "frame": 1065,
+      "inside": false,
+      "u512": -1235.2729448881003,
+      "v512": 553.9233606640421,
+      "sampled_u1024": -2470,
+      "sampled_v1024": 1108,
+      "projected_camera_z_scene_unit": 0.007352244852965272,
+      "observed_camera_z_scene_unit": null,
+      "abs_log_ratio": null,
+      "support": false
+    }
+  ]
+}

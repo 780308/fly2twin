@@ -1,0 +1,23 @@
+{
+  "sampled_updates": 61,
+  "fixed_lambda": 0.1,
+  "reference": "unweighted and weighted depth loss at same G3 render",
+  "source_sha256": "32c8a545948537b88f46b4e286a57b9bffd7d35fe3967bda9c68057fcc311a60",
+  "grad_strength": {
+    "total_L1": {
+      "base": 0.03538308085485071,
+      "weighted": 0.037180571388645244,
+      "ratio_of_means": 1.0508008486080747
+    },
+    "total_L2": {
+      "base": 0.00025506814749962125,
+      "weighted": 0.00026434617172096985,
+      "ratio_of_means": 1.03637468775423
+    },
+    "weak_L1": {
+      "base": 0.0032871245681037665,
+      "weighted": 0.0019604002171372723,
+      "ratio_of_means": 0.5963875650347387
+    }
+  }
+}

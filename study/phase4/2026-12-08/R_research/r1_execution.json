@@ -120,5 +120,10 @@
       "rc": "1"
     }
   ],
-  "receipt_written_git": "52e96d161f9d328f21e83a8a2546c270a5750f50"
+  "receipt_written_git": "52e96d161f9d328f21e83a8a2546c270a5750f50",
+  "raw_pixel_manifest": {
+    "path": "/home/dongxianghong/projects/fly2twin_work/phase4_20261208/r1_truck_01/pixel_artifacts.sha256",
+    "sha256": "668d574168bc055f3b661f1d2a89aa8d317bbd9056c66e6acab4b7bd793c16f0"
+  },
+  "original_image_and_teacher_weight_identity_sha256": "68e529e2bafe4480f30f56a0f2431c81399c025e2fc5f8fa14513e34bf56710c"
 }

@@ -1,0 +1,21 @@
+{
+  "completed_steps": 15000,
+  "train_seconds": 145.77869526995346,
+  "final_gaussians": 817331,
+  "train_frames": 220,
+  "test_frames": 31,
+  "min_frame_visits": 68,
+  "max_frame_visits": 69,
+  "peak_allocated_gib": 1.4050512313842773,
+  "peak_reserved_gib": 1.904296875,
+  "peak_cpu_rss_gib": 2.319072723388672,
+  "gaussian_optimizer_step_calls": {
+    "means": 15000,
+    "opacities": 15000,
+    "quats": 15000,
+    "scales": 15000,
+    "sh0": 15000,
+    "shN": 15000
+  },
+  "camera_optimizer_step_calls": 0
+}

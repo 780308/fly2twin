@@ -1,0 +1,64 @@
+{
+  "S55": {
+    "source": "/home/dongxianghong/projects/fly2twin_work/phase4_20261208/s_ablation_01/S55/export/scene.json",
+    "sha256": "d45e3210b6f01553d81aa1089f7aa1174cd5580d7f865d1465e7c1b7885b18dd",
+    "units": "arbitrary",
+    "coordinate_system": "Z-up, right-handed world; optical camera right/down/forward; c2w maps camera into world",
+    "coordinates": {
+      "world_up": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "handedness": "right",
+      "quaternion_order": "wxyz",
+      "gravity_alignment": "Not inferred from images; Z-up is an input/display convention",
+      "basis_change": "Transform positions, Gaussian orientations and cameras together with a proper rigid transform",
+      "sh_basis": "source world; inverse-rotate lookup directions for a viewer basis change, or rotate SH bands when baking"
+    },
+    "world_from_normalized": {
+      "center": [
+        -0.40966531503169606,
+        -0.07319350777841044,
+        -0.7528775445345931
+      ],
+      "meters_per_unit": 0.12156092880595243
+    },
+    "world_up": [
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  "S80": {
+    "source": "/home/dongxianghong/projects/fly2twin_work/phase4_20261208/s_ablation_01/S80/export/scene.json",
+    "sha256": "830749c699deae9223941374b644e44cebd79f45fd928d99910c337a53133b78",
+    "units": "arbitrary",
+    "coordinate_system": "Z-up, right-handed world; optical camera right/down/forward; c2w maps camera into world",
+    "coordinates": {
+      "world_up": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "handedness": "right",
+      "quaternion_order": "wxyz",
+      "gravity_alignment": "Not inferred from images; Z-up is an input/display convention",
+      "basis_change": "Transform positions, Gaussian orientations and cameras together with a proper rigid transform",
+      "sh_basis": "source world; inverse-rotate lookup directions for a viewer basis change, or rotate SH bands when baking"
+    },
+    "world_from_normalized": {
+      "center": [
+        -0.40966531503169606,
+        -0.07319350777841044,
+        -0.7528775445345931
+      ],
+      "meters_per_unit": 0.12156092880595243
+    },
+    "world_up": [
+      0.0,
+      0.0,
+      1.0
+    ]
+  }
+}

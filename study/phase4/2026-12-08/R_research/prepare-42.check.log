@@ -1,0 +1,3 @@
+torch.float32 unit loss/gradient and uniform scaling parity, weighted closed form, zero gradient off-domain
+torch.float64 unit loss/gradient and uniform scaling parity, weighted closed form, zero gradient off-domain
+FP64 weighted finite differences passed

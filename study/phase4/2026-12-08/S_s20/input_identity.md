@@ -18,3 +18,7 @@ S55、S80 使用同一组 **80 张左相机训练 RGB**和同一组 **8 张固�
 历史周分支 `69a38c381083ea61867e6cf852be31ff2521485a` 发布 outdoor1 首轮、补覆盖和固定漫游。Phase II `e33edc6921458e6222caee089e877d0b75a8b4c5` 保留 outdoor1 与 Counter 为历史视觉基线，另处理 S20 九楼的米制几何。Phase III `f6e0a459dc2c73344239a21c9e6f29b21f0f1f40` 复核的时钟与位姿绑定涉及另一段九楼录制。Phase IV 的分支基于 Phase III 提交，深度、RGB、开发相机和漫游锚点直接取自周报 outdoor1 产物。两臂回访关闭的 CPU 云在 Phase IV 复算，S55、S80 的初始化 NPZ 分别与周报首轮、补覆盖版本字节相同。S55 仍需使用 80 RGB 训练，因为周报首轮只使用 72 RGB。[周报](../../../../reports/2026-11-29.md) · [Phase II 报告](../../../phase2/2026-12-01/final_report.md) · [Phase III 九楼决定](../../../phase3/2026-12-05/decision_notes.md)
 
 全分辨率深度有效域重检为 `观测域 ∧ z > 教师近限 ∧ α > 0`。把二维深度回投到三维再投回同帧的最大偏差是 `1.07×10⁻¹¹ px`。从每隔 2 个原像素取样以后，融合按历史相对深度边缘、有效 3×3 邻域、近远限和多视图支持筛选。Gaussian 训练另用 `α ≥ 0.5` 和原始有效掩码，经最近邻到训练分辨率。α 是教师光栅化的不透明度，用来约束支撑强弱。[几何回执](geometry_receipt.json) · [逐帧深度筛选](depth_support.csv)
+
+## 导出坐标字段
+
+两臂的 `scene.json` 声明 `units=arbitrary`，光学相机轴向右、下、前，`c2w` 把相机点映射到右手世界坐标。兼容字段 `world_from_normalized.meters_per_unit=0.12156092880595243` 是每个归一化单位对应的 **outdoor1 场景单位数**，没有测得米制比例。两臂 `world_up=[0,0,1]` 和 `Z-up` 指显示约定，重力方向未实测。两份导出保留原字节和各自 SHA。[原场景字段读回](coordinate_readback.json)

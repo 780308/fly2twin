@@ -1,0 +1,88 @@
+{
+  "seed": 42,
+  "sampled_per_fixed_laser_projection": 3000,
+  "sample_seed": 41208,
+  "sample_source": "finite pixels in frozen laser footprint; independent of the models",
+  "surface_source": "alpha-qualified expected-z pixel backprojections against frozen integer-pixel laser backprojections",
+  "domain": "visible sampled surfaces across 31 development views, each cropped to fixed laser pixel footprint; pooled views duplicate surfaces",
+  "metric_unit": "m",
+  "work_to_scan": [
+    [
+      1.6431784313199393,
+      -0.1200433227989721,
+      0.8694773523149194,
+      -2.804893930816361
+    ],
+    [
+      -0.8558213174484647,
+      -0.6288179626701433,
+      1.530553646598637,
+      1.6186216784005445
+    ],
+    [
+      0.19486184371999551,
+      -1.7494611150771517,
+      -0.6097961064054864,
+      -7.067307355043747
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "native_camera_sha256": "9f1f9f9d86ce7bb74acca5ca9741196f600a90e89b23d4297ef5bc7b7aefb340",
+  "laser_sha256": "da71355c9ddaa5a7bf473c09adeabdc72b7a132aaf10be5071c2175af5a9c4d8",
+  "sample_pixels_sha256": "565d73a353ec639fbfc8aa0ed33d9ec22fbcb00cab17c8c1beca0ed2d95cd1b5",
+  "arms": {
+    "G0": {
+      "model_points": 92991,
+      "laser_points": 93000,
+      "model_to_laser": {
+        "mean": 0.1058278949526993,
+        "median": 0.020853870109075506,
+        "p90": 0.2341997728410526,
+        "under_5_cm": 0.743975223408717
+      },
+      "laser_to_model": {
+        "mean": 0.019010400994501967,
+        "median": 0.014819062158240264,
+        "p90": 0.03383542677685845,
+        "under_5_cm": 0.9532043010752688
+      }
+    },
+    "G1": {
+      "model_points": 92991,
+      "laser_points": 93000,
+      "model_to_laser": {
+        "mean": 0.14790934366426797,
+        "median": 0.02960220556601507,
+        "p90": 0.2512686718914295,
+        "under_5_cm": 0.6525255132217096
+      },
+      "laser_to_model": {
+        "mean": 0.021718403825579883,
+        "median": 0.017617802656507364,
+        "p90": 0.040237314901156125,
+        "under_5_cm": 0.9435591397849462
+      }
+    },
+    "G3": {
+      "model_points": 92990,
+      "laser_points": 93000,
+      "model_to_laser": {
+        "mean": 0.2514670626496466,
+        "median": 0.024480809906463334,
+        "p90": 0.45444241310874284,
+        "under_5_cm": 0.6762340036563071
+      },
+      "laser_to_model": {
+        "mean": 0.020315199417124893,
+        "median": 0.015857856814091086,
+        "p90": 0.0360788935860883,
+        "under_5_cm": 0.9488494623655914
+      }
+    }
+  }
+}

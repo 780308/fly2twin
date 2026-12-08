@@ -1,0 +1,12 @@
+{
+  "files_equal": {
+    "init_indices.npy": true,
+    "initial_model.json": true,
+    "frame_sequence.npy": true,
+    "prior_pixels.json": true
+  },
+  "original_config_sha256": "969657ad389bd87a677478b3d21197e58b1f9e831c399bc11e06ba2d43f5c6e0",
+  "original_config_equal_before_weight_record": true,
+  "every_training_good_mask_equal": true,
+  "observed_depth_updates": 15000
+}
