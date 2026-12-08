@@ -1,0 +1,23 @@
+flowchart TD
+    W["Windsor MP4 → 显示帧、PTS 与清晰度"] --> B["关键帧 JPEG、帧清单和划分"]
+    D["Truck D 251 张 JPEG"] --> B
+    B --> C["特征与匹配 DB → SfM / BA"]
+    C --> K["cameras.npz: K、c2w、frame_ids"]
+    B --> V["VGGT-1B：RGB 窗口 → camera-z 与置信度"]
+    K --> S["已知轨迹锚与共享帧尺度"]
+    V --> S
+    P["outdoor1 历史 PGSR camera-z"] --> U["训练深度与布尔有效域"]
+    S --> U
+    U --> RV["可选 Revisit 逐帧修正"]
+    RV --> F["反投影、邻帧图像重投影、点云体素均值"]
+    U --> F
+    K --> F
+    F --> G["初始化索引 → Gaussian 参数"]
+    B --> L["固定训练相机与 RGB 目标"]
+    G --> T["渲染、损失、优化及动态增密"]
+    L --> T
+    U --> T
+    T --> E["31 张固定相机、漫游和 PLY 重开"]
+    T --> X["scene.json、全 SH PLY、量化 SPZ"]
+    U --> M["TSDF → OBJ/PLY 静态碰撞面"]
+    M --> H["独立扫描几何评价"]

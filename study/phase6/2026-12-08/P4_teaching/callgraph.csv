@@ -1,0 +1,33 @@
+chain,stage,entry,callee,data_handoff
+visual,generic_video,recon.cli:main,recon.pipeline:run → prepare,config → stage groups
+visual,generic_video,recon.video.stages:prepare_video,recon.video.extract_frames:main → probe → sharpness_scan → select → extract,video → frame identity and JPEG
+visual,windsor_extraction,scripts.truck.frontend_video:main,recon.video.extract_frames:display_chain → extract.py:expression/extract,PTS and PNG/JPEG ledger → frozen RGB
+visual,truck_sfm,scripts.truck.frontend:main,recon.video.sfm:main → pycolmap.incremental_mapping,verified B database → D registered cameras and sparse points
+visual,camera_adaptation,scripts.truck.frontend:main,recon.video.sfm:export,shared COLMAP → cameras.npz and common RGB pixels
+visual,prior_ba,study/phase2/2026-12-01/M6_navigation/external_ba.py:run,recon.poses.ba:build → recon.poses.options:known_model,registered model and external centers → BA model and cameras.npz
+visual,depth_io,scripts.truck.depth_vggt:infer,scripts.truck.depth_inputs:Inputs.load → depth_vggt:images_for_window,frame rows → RGB tensor
+visual,depth_model,scripts.truck.depth_vggt:run_model,model.aggregator → camera_head → pose_encoding_to_extri_intri → depth_head,RGB tensor → extrinsic intrinsic depth confidence
+visual,depth_cache,scripts.truck.depth_vggt:infer,scripts.truck.depth_vggt:verify_prediction → numpy.savez_compressed,validated array bundle → prediction.npz
+visual,scale,scripts.truck.depth_fuse:fuse,scripts.truck.depth_fuse:load_windows → window_scales,per-window arrays and camera IDs → scale graph
+visual,scale_solver,scripts.truck.depth_fuse:window_scales,recon_core.scale:trajectory_prior → shared_depth_ratio → solve_window_scales,trajectory priors and shared edges → scaled training depths
+visual,revisit,scripts.truck.depth_fuse:fuse,recon_core.revisit:frame_log_scale_corrections → member_points,cross-window points and plane support → per-frame corrections
+visual,fusion,scripts.truck.depth_fuse:fuse,recon_core.fusion:supported_points → frame_colors → cloud_from_frames → voxel_down_sample,depth and image evidence → initial.npz
+visual,gaussian_inputs,scripts.truck.run_arm:main,scripts.truck.appearance:main → inputs,common RGB and initial NPZ → normalized training samples and init_indices
+visual,gaussian_init,recon.gaussian.train:train,recon.gaussian.schedule:schedule → recon.gaussian.render:initialize,constants and point samples → splat parameters and optimizers
+visual,gaussian_update,recon.gaussian.train:train,recon.gaussian.render:render → gsplat.rasterization → recon.gaussian.strategy:BaselineStrategy.step_post_backward,RGB and prior losses → updated parameters and topology
+visual,evaluate,scripts.truck.appearance:main,scripts.truck.appearance:evaluate,checkpoints and fixed cameras → per-frame metrics
+visual,export,scripts.truck.appearance:main,recon.io.export:export_scene,model in normalized units → complete work-space PLY and scene.json
+visual,reopen,scripts.truck.appearance:main,scripts.reproduction.fit_scene:load_export → read_ply,complete PLY → reconstructed Gaussian parameters
+visual,web,scripts.truck.run_arm:main,viewer.tools.prepare_web:main → encode,complete PLY → scene-web.json and SPZ
+visual,mesh,scripts.truck.run_arm:main,scripts.truck.surface_asset:build → recon_core.fusion:supported_points → Open3D TSDF,training camera-z → Mesh and collision OBJ
+navigation,fastlio,FAST_LIO/src/laserMapping.cpp:main,sync_packages → p_imu.Process → UndistortPcl → update_iterated_dyn_share_modified → publish_odometry,LiDAR packets and IMU → deskewed observations and odometry
+navigation,lidar_rays,study/phase2/2026-12-01/M6_navigation/reproduce_s20.sh,read_recording.py:run → read_packet → valid_returns → point_poses,raw point and odometry → posed rays with ns identity
+navigation,public_rgbd,study/phase2/2026-12-01/M6_navigation/reproduce_tum.sh,tum_rgbd.py:run → associate/read_depth/projective_samples → tum_rays.py:run,depth PNG and mocap → metric rays
+navigation,occupancy,study/phase2/2026-12-01/M6_navigation/build_occupancy.py:run,fit_floor → endpoint_evidence → ray_evidence → floor_evidence,posed rays → occupancy.npz and collision PLY
+navigation,projection,study/phase5/2026-12-08/P0_robot_patrol/prepare.py:run,project → terrain → Clearance.path → plan_routes.astar,voxel grid → historic projected state and routes
+navigation,near_floor,scripts/phase6/scenes/prepare.py:run,scripts/phase6/scenes/near_floor.py:refine → floor_evidence,posed rays near floor → hits and free evidence
+navigation,planning,scripts/phase6/scenes/prepare.py:run,Field.path → plan_routes.astar → Field.segment,costmap and robot envelope → metric waypoints
+navigation,stage,scripts/phase6/dynamics/run.sh,physics.py → scene.build_stage → robot.write_model,source USD and robot model → active rigid stage and articulation
+navigation,control,scripts/phase6/dynamics/runner.py:CaseRun.follow,controller.Controller.drive/turn → safety.MapGuard.predict → CaseRun.step → articulation.set_dof_velocity_targets,waypoints and sensed state → left and right wheel command
+navigation,integrate,scripts/phase6/dynamics/runner.py:CaseRun.step,simulate/fetch_results → Contacts.at_tick → CaseRun.observe → Evidence.record,CPU PhysX updates → transforms DOFs impulses clearance and trajectory
+navigation,score,scripts/phase6/dynamics/runner.py:CaseRun.receipt,telemetry.Evidence.summarize → write_csv,step data → trajectory and contact CSV plus metrics and termination

@@ -1,0 +1,121 @@
+{
+  "frame": 18,
+  "pts": 9216,
+  "time_base": "1/12288",
+  "raw_video": "../fly2twin_work/phase2_20261201/m7_video_01/windsor.mp4",
+  "raw_geometry_wh": [
+    3840,
+    2160
+  ],
+  "raw_rgb_nearest_uv": [
+    1886,
+    1084
+  ],
+  "raw_rgb_nearest_rgb": [
+    194,
+    110,
+    104
+  ],
+  "raw_uv_index": [
+    1885.9373288859601,
+    1084.2143097494582
+  ],
+  "sfm_jpeg": "/home/dongxianghong/projects/fly2twin_work/phase2_20261201/m7_video_01/extract/frames_sfm/00018.jpg",
+  "sfm_jpeg_sha256": "5b602f59ff954c7aef2465248c5763278c4dbad449f1ec9e591c8eda8511363b",
+  "sfm_model": {
+    "id": 1,
+    "model": "SIMPLE_RADIAL",
+    "size": [
+      1280,
+      720
+    ],
+    "params": [
+      946.6287101199205,
+      640.0,
+      360.0,
+      0.0357964095679604
+    ]
+  },
+  "sfm_uv_colmap": [
+    628.8124429619867,
+    361.5714365831527
+  ],
+  "sfm_jpeg_nearest_uv": [
+    628,
+    361
+  ],
+  "sfm_jpeg_nearest_rgb": [
+    186,
+    104,
+    110
+  ],
+  "pinhole_jpeg": "/home/dongxianghong/projects/fly2twin_work/phase2_20261201/m7_video_01/camera/undistorted/images/00018.jpg",
+  "pinhole_jpeg_sha256": "be5bc36640859d3aef8b0ce0a62cf2795962e88dc2d001f78b25305f6291eda4",
+  "pinhole_model": {
+    "id": 1,
+    "model": "PINHOLE",
+    "size": [
+      1253,
+      704
+    ],
+    "params": [
+      946.6287101199205,
+      946.6287101199205,
+      626.5,
+      352.0
+    ]
+  },
+  "pinhole_uv_colmap": [
+    615.3125,
+    353.57142857142856
+  ],
+  "pinhole_jpeg_nearest_uv": [
+    615,
+    353
+  ],
+  "pinhole_jpeg_nearest_rgb": [
+    186,
+    104,
+    110
+  ],
+  "native_depth_uv": [
+    192,
+    112
+  ],
+  "native_depth_vggt_rgb_bicubic": [
+    187,
+    103,
+    109
+  ],
+  "native_depth_fusion_rgb_area": [
+    186,
+    102,
+    108
+  ],
+  "cloud_rgb": [
+    0.6698039174079895,
+    0.31654903292655945,
+    0.3446274399757385
+  ],
+  "cloud_rgb_dtype": "float32",
+  "initialization_seed": 42,
+  "initial_quat_raw_wxyz": [
+    0.8377469778060913,
+    0.03306269645690918,
+    0.8670234084129333,
+    0.48936450481414795
+  ],
+  "initial_quat_unit_wxyz": [
+    0.6436366438865662,
+    0.025401895865797997,
+    0.6661295294761658,
+    0.37597617506980896
+  ],
+  "initial_log_scale_xyz": [
+    -4.292438224419773,
+    -4.292438224419773,
+    -4.292438224419773
+  ],
+  "initial_logit_opacity": -2.197224577336219,
+  "initial_sh_higher_shape_and_value": "15 \u00d7 3 zeros"
+}

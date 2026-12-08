@@ -1,0 +1,81 @@
+{
+  "phase4_frame_manifest": "study/phase4/2026-12-08/S_s20/frame_manifest.csv",
+  "phase5_candidates": "study/phase5/2026-12-08/P1_s20_rgb_coverage/candidate_frames.csv",
+  "build_windows": {
+    "cal_build_01": {
+      "record_interval_ns": [
+        1785393525765998979,
+        1785393645762251579
+      ],
+      "visual_overlap": {
+        "development": 8,
+        "train": 80
+      }
+    },
+    "cal_build_02": {
+      "record_interval_ns": [
+        1785393755765194506,
+        1785393875763828647
+      ],
+      "visual_overlap": {
+        "development": 0,
+        "train": 0
+      }
+    },
+    "cal_build_03": {
+      "record_interval_ns": [
+        1785394335765697241,
+        1785394455763176882
+      ],
+      "visual_overlap": {
+        "development": 0,
+        "train": 0
+      }
+    }
+  },
+  "phase5_added_visual_exact_matches": [
+    {
+      "window": "cal_build_01",
+      "frame": 942,
+      "record_ns": 1785393536867461470,
+      "header_ns": 1735727039044182447,
+      "sequence": 1294,
+      "jpeg_sha256": "bfa807eb30dd08fb01a9459734d5f5b2e503a04aa447822061dd92a094567621"
+    },
+    {
+      "window": "cal_build_01",
+      "frame": 945,
+      "record_ns": 1785393538345432243,
+      "header_ns": 1735727040544190163,
+      "sequence": 1297,
+      "jpeg_sha256": "21ef4e6f9e7a847913eee4b18ca72fb022914ce26d9a400a34383f0b41e02ba5"
+    },
+    {
+      "window": "cal_build_01",
+      "frame": 946,
+      "record_ns": 1785393538866144046,
+      "header_ns": 1735727041044198163,
+      "sequence": 1298,
+      "jpeg_sha256": "686198e82f20a87f18122d350bfbca91d579cb2e52543580cb3e61c3f7e37a00"
+    },
+    {
+      "window": "cal_build_01",
+      "frame": 961,
+      "record_ns": 1785393546354623381,
+      "header_ns": 1735727048544266734,
+      "sequence": 1313,
+      "jpeg_sha256": "d8a50821f0eb89f1e3eec3bce89a04692676a2fcebfb1656bd3996274bdc402b"
+    }
+  ],
+  "historical_validation_L": {
+    "record_interval_ns": [
+      1785393905764867072,
+      1785394085764867072
+    ],
+    "visual_overlap": {
+      "development": 0,
+      "train": 0
+    },
+    "source": "../s20_work/calibration_runs/s20_s3_outdoor1_validation_twoarm_20260913T153000Z/run_manifest.json"
+  }
+}
