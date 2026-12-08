@@ -1,0 +1,94 @@
+{
+  "recorded_at": "2026-12-08T08:48:15.980396+08:00",
+  "base_commit": "f6e0a459dc2c73344239a21c9e6f29b21f0f1f40",
+  "source_worktree": "/home/dongxianghong/projects/fly2twin_phase4_20261208",
+  "remote_before": {
+    "refs/heads/gh-pages": "94f154c045ad07ae59de507a6a4ecda6bc46b3b1",
+    "refs/heads/main": "9e09834402b84417653a1193d400f82f6fa4e079",
+    "refs/heads/research/one-week-sprint-2026-12-01": "5e15bd174be190fca433ca10e472faf314441cd3",
+    "refs/heads/research/phase2-deep-validation-2026-12-01": "e33edc6921458e6222caee089e877d0b75a8b4c5",
+    "refs/heads/research/phase3-s20-calibration-view-selection-2026-12-05": "f6e0a459dc2c73344239a21c9e6f29b21f0f1f40",
+    "refs/heads/weekly/2026-11-29": "69a38c381083ea61867e6cf852be31ff2521485a"
+  },
+  "files": [
+    {
+      "path": "/home/dongxianghong/projects/fly2twin_work/phase2_20261201/m7_video_01/windsor.mp4",
+      "bytes": 1260154527,
+      "sha256": "577496bcc26d2558b230faa479db9119b1cddf7452d91cf6eeddcf375241a302"
+    },
+    {
+      "path": "/home/dongxianghong/projects/fly2twin_work/phase2_20261201/m7_video_01/frame_manifest.csv",
+      "bytes": 73246,
+      "sha256": "5bd9cda492ed9a8d9890c6a1d5ea1773b636b1e1b08b0ca5346d19eb3c86246f"
+    },
+    {
+      "path": "/home/dongxianghong/projects/fly2twin_work/phase2_20261201/m7_video_01/prepared/cameras.npz",
+      "bytes": 1534203,
+      "sha256": "8d1cab727e2eff039d23924915ddedb60770373ec1c4ecb975760faf5b2e87a2"
+    },
+    {
+      "path": "/home/dongxianghong/projects/fly2twin_work/phase2_20261201/m7_video_01/prepared/selection.json",
+      "bytes": 3414,
+      "sha256": "cea5058561583d1e14c1fd22bd93a948d0a86a10478895084f29a4c84144db7a"
+    },
+    {
+      "path": "/home/dongxianghong/projects/fly2twin_work/phase2_20261201/m7_video_01/fusion/initial.npz",
+      "bytes": 5645046,
+      "sha256": "626f173a27fba309620c17fbff20aef1e8fabec9dfaed103a0fb8ee11b6f592a"
+    },
+    {
+      "path": "/home/dongxianghong/projects/fly2twin_work/phase2_20261201/m7_video_01/fusion/scales.npz",
+      "bytes": 4490,
+      "sha256": "fce495e50bf94b54893e81abcf1b8b3e4603f26516180886cf8fba156607aace"
+    },
+    {
+      "path": "/home/dongxianghong/projects/fly2twin_work/phase2_20261201/m7_video_01/asset/train/init_indices.npy",
+      "bytes": 320128,
+      "sha256": "0af0c8323f07ecddd4f2bdcffad1a234831dbbf7fec4211cea3265ec49cae12c"
+    },
+    {
+      "path": "/home/dongxianghong/projects/fly2twin_work/phase2_20261201/m7_video_01/asset/video/frames.npz",
+      "bytes": 76118,
+      "sha256": "c4d142279a83e293acd37e013ecf401d01729d1b38f51a41778303eea2117f19"
+    },
+    {
+      "path": "/home/dongxianghong/projects/fly2twin_work/phase2_20261201/m7_video_01/asset/export/gaussians.ply",
+      "bytes": 164392051,
+      "sha256": "55d9e0fe1afeea14a5bb27a1b3bcb491625487b2b9e7f17eda342285063efe7f"
+    },
+    {
+      "path": "/home/dongxianghong/projects/fly2twin_work/phase2_20261201/m7_video_01/asset/surface/collision.obj",
+      "bytes": 8265188,
+      "sha256": "6f73eb85a97f22235e20be90a2d4cc4522108e0a7e91167d21719eb2b748fb59"
+    },
+    {
+      "path": "/home/dongxianghong/projects/fly2twin_work/phase2_20261201/m4_production_d_01/frozen.json",
+      "bytes": 7898,
+      "sha256": "77fe552cf74ea41894837e80185abbb7b189c50c7501895d2382848c0c220d2f"
+    },
+    {
+      "path": "/home/dongxianghong/projects/fly2twin_work/phase2_20261201/m4_production_d_01/paired_metrics.csv",
+      "bytes": 1045,
+      "sha256": "85a1ea563093262d7df41bf35a5256468b52ae44a03d9e91bf5b7adc393a5f3f"
+    },
+    {
+      "path": "/home/dongxianghong/projects/fly2twin_work/phase2_20261201/m4_production_d_01/artifacts.sha256",
+      "bytes": 113924,
+      "sha256": "6840eb836734bb430203b620226e726855ed3e75d6bcb47cf0f9f67f9a33c73a"
+    },
+    {
+      "path": "/home/dongxianghong/projects/fly2twin_work/s20/20261128_coverage/fuse/initial.npz",
+      "bytes": 5482422,
+      "sha256": "63b23d8f7d3845b2cf291fdc2db7eac53c85082158c87c9232bdc6d87e8a3499"
+    }
+  ],
+  "worktree_list": [
+    "/home/dongxianghong/projects/fly2twin                                             69a38c3 [weekly/2026-11-29]",
+    "/home/dongxianghong/projects/fly2twin_phase2_20261201                             e33edc6 [research/phase2-deep-validation-2026-12-01]",
+    "/home/dongxianghong/projects/fly2twin_phase3_20261205                             f6e0a45 [research/phase3-s20-calibration-view-selection-2026-12-05]",
+    "/home/dongxianghong/projects/fly2twin_phase4_20261208                             f6e0a45 [research/phase4-asset-quality-depth-supervision-2026-12-08]",
+    "/home/dongxianghong/projects/fly2twin_sprint_20261201                             5e15bd1 [research/one-week-sprint-2026-12-01]",
+    "/home/dongxianghong/projects/fly2twin_truck                                       f25cb8a [repro/truck-refined]",
+    "/home/dongxianghong/projects/fly2twin_work/environment/weekly-publish/pages-tree  94f154c [gh-pages]"
+  ]
+}

@@ -1,0 +1,2 @@
+experiment_id,question,hypothesis,base_git_sha,data_sha256_or_manifest,weights_sha256_or_receipt,config_sha256_or_receipt,seed,gpu,peak_memory,changed,fixed,command,start,end,exit_code,raw_log,artifact_sha256_or_manifest,independent_review
+W0-2623,Where does source detail disappear?,Resampling attenuates thin high-contrast edges,f6e0a459dc2c73344239a21c9e6f29b21f0f1f40,baseline_inputs.json,inherited M7,W_windsor/diagnose.py,none,CPU,n/a,image stage,"source frame, ray and ROI",see W_windsor/diagnose.py,2026-12-08 08:46,,,w0_quality,W_windsor/figures/w0-method.json,pending
