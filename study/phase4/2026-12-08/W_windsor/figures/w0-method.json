@@ -1,0 +1,56 @@
+{
+  "frame_id": 2623,
+  "pts": 1342976,
+  "time_base": "1/12288",
+  "boxes_undistorted_xyxy": {
+    "road-grass": [
+      73,
+      132,
+      356,
+      307
+    ],
+    "distant-trees": [
+      0,
+      3,
+      345,
+      132
+    ],
+    "distant-ground": [
+      427,
+      30,
+      837,
+      141
+    ],
+    "silo-edge": [
+      541,
+      146,
+      749,
+      370
+    ],
+    "near-ground": [
+      778,
+      429,
+      1198,
+      667
+    ]
+  },
+  "common_grid": [
+    1253,
+    704
+  ],
+  "target_downsample": "OpenCV INTER_AREA from actual prepared JPEG",
+  "raw_alignment": "3x ray grid via radial forward projection, Lanczos4; area to 1253x704 for metrics",
+  "selected_alignment": "same radial forward projection, bilinear; reference is actual COLMAP undistorted JPEG",
+  "comparison_resize": "linear expansion of 512/1024 to common native grid, for local diagnostic only",
+  "undistortion_source_center_xy_bounds": [
+    [
+      0.6108975410461426,
+      1278.38916015625
+    ],
+    [
+      0.7627483606338501,
+      718.2372436523438
+    ]
+  ],
+  "historical_test_count": 22
+}

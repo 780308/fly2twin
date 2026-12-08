@@ -1,0 +1,72 @@
+{
+  "torch": "2.7.0+cu128",
+  "cuda": "12.8",
+  "device": "NVIDIA RTX PRO 6000 Blackwell Workstation Edition",
+  "views": 31,
+  "resolution": [
+    640,
+    357
+  ],
+  "models": {
+    "G0-seed42": {
+      "seconds": 1.6195949469693005,
+      "gaussian_count": 999382,
+      "ply_sha256": "065d03d24d392f7ce33486d9e0e8b1cd76d969b452b3a934206c901984c41b6d",
+      "normalization_work_per_unit": 3.6476272167762676,
+      "rgb_png_max_channel_delta": 0,
+      "geometry_count_mismatch": [],
+      "peak_allocated_mib": 602.0615234375,
+      "peak_reserved_mib": 642.0
+    },
+    "G1-seed42": {
+      "seconds": 1.298267644830048,
+      "gaussian_count": 1045386,
+      "ply_sha256": "3c17e89202b34fc5496fcb300ca5d085cae63449beb60c5cb9434da267da784a",
+      "normalization_work_per_unit": 3.6476272167762676,
+      "rgb_png_max_channel_delta": 0,
+      "geometry_count_mismatch": [],
+      "peak_allocated_mib": 623.68505859375,
+      "peak_reserved_mib": 670.0
+    },
+    "G2-seed42": {
+      "seconds": 0.8933398490771651,
+      "gaussian_count": 656312,
+      "ply_sha256": "47ce4d576f7db691ab37c919732fc31b2ed88f7588a23916cbb840c0c304dcc2",
+      "normalization_work_per_unit": 3.6476272167762676,
+      "rgb_png_max_channel_delta": 0,
+      "geometry_count_mismatch": [],
+      "peak_allocated_mib": 417.9912109375,
+      "peak_reserved_mib": 462.0
+    },
+    "G0-seed43": {
+      "seconds": 1.1629580119624734,
+      "gaussian_count": 953518,
+      "ply_sha256": "8cae623bd4c23bf1c91d0edafcd915a8f828dde002a6576afc9e03773e2b7afe",
+      "normalization_work_per_unit": 3.6476272167762676,
+      "rgb_png_max_channel_delta": 0,
+      "geometry_count_mismatch": [],
+      "peak_allocated_mib": 575.89892578125,
+      "peak_reserved_mib": 622.0
+    },
+    "G1-seed43": {
+      "seconds": 1.0788627620786428,
+      "gaussian_count": 853162,
+      "ply_sha256": "e7887d90c44743e21b6be043dc7e6674c73520472c7add9f7f13e95932bf661d",
+      "normalization_work_per_unit": 3.6476272167762676,
+      "rgb_png_max_channel_delta": 0,
+      "geometry_count_mismatch": [],
+      "peak_allocated_mib": 517.90625,
+      "peak_reserved_mib": 554.0
+    },
+    "G2-seed43": {
+      "seconds": 0.9076980678364635,
+      "gaussian_count": 652029,
+      "ply_sha256": "ea11dacb0f8099a8eab53f8f51523e63acaf3d8ef2a2d272bec67fb3db03fc59",
+      "normalization_work_per_unit": 3.6476272167762676,
+      "rgb_png_max_channel_delta": 0,
+      "geometry_count_mismatch": [],
+      "peak_allocated_mib": 410.13232421875,
+      "peak_reserved_mib": 450.0
+    }
+  }
+}
