@@ -1,0 +1,82 @@
+{
+  "capture_size_px": [
+    1920,
+    1080
+  ],
+  "local_lap_xy_m": [
+    [
+      1.1,
+      -0.92
+    ],
+    [
+      1.22,
+      -0.895
+    ],
+    [
+      1.217,
+      -0.76
+    ],
+    [
+      1.1,
+      -0.92
+    ]
+  ],
+  "previews": [
+    {
+      "name": "01_rear_underside",
+      "isolate_robot": true,
+      "eye_xyz_m": [
+        0.81,
+        -1.13,
+        -0.16
+      ],
+      "target_xyz_m": [
+        1.06,
+        -0.926,
+        0.06
+      ],
+      "focal_mm": 32.0
+    },
+    {
+      "name": "02_wheels_and_support",
+      "isolate_robot": true,
+      "eye_xyz_m": [
+        1.027,
+        -0.87,
+        -0.32
+      ],
+      "target_xyz_m": [
+        1.067,
+        -0.924,
+        0.011
+      ],
+      "focal_mm": 32.0,
+      "up_xyz": [
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "name": "03_support_socket",
+      "isolate_robot": true,
+      "eye_xyz_m": [
+        0.946,
+        -1.001,
+        -0.139
+      ],
+      "target_xyz_m": [
+        1.021,
+        -0.9365,
+        0.005
+      ],
+      "focal_mm": 44.0,
+      "up_xyz": [
+        0.0,
+        1.0,
+        0.0
+      ]
+    }
+  ],
+  "shots": []
+}
