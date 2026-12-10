@@ -5,6 +5,7 @@ import json
 import re
 from pathlib import Path
 import shutil
+import subprocess
 from zipfile import ZipFile, ZIP_DEFLATED
 
 from PIL import Image
@@ -33,6 +34,21 @@ def write_zip(target, paths):
     with ZipFile(target, "x", ZIP_DEFLATED, compresslevel=5) as archive:
         for source, name in paths:
             archive.write(source, name)
+
+
+def archived_record_code(repo, final, output):
+    """Freeze the exact recorded file contents even if later inspection tools added features."""
+    revision = (final/"source_commit.txt").read_text().strip()
+    manifest = (final/"code.sha256").read_text()
+    with ZipFile(output/"recorded_source.zip","x",ZIP_DEFLATED, compresslevel=5) as archive:
+        for line in manifest.splitlines():
+            expected, relative = line.split("  ", 1)
+            raw = subprocess.check_output(["git","show",f"{revision}:{relative}"], cwd=repo)
+            if hashlib.sha256(raw).hexdigest() != expected:
+                raise ValueError(f"Recording commit does not match {relative}")
+            archive.writestr(relative,raw)
+        archive.writestr("recorded_code.sha256",manifest)
+        archive.writestr("source_commit.txt",revision+"\n")
 
 
 def portable_report(source, output, repo):
@@ -93,6 +109,7 @@ def bundle(spec, repo, output):
     write_zip(output/"scene_package.zip", ((p,p.relative_to(package)) for p in tree_files(package)))
     source_roots = ["scripts/phase6","scripts/phase7","scripts/phase8","study/phase6/2026-12-08/P0_robot_model/robot_description"]
     write_zip(output/"source.zip", ((p,p.relative_to(repo)) for r in source_roots for p in tree_files(repo/r)))
+    archived_record_code(repo, final, output)
     evidence = []
     for group, location in spec["evidence"].items():
         path = Path(location)

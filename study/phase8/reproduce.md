@@ -14,7 +14,7 @@ unzip evidence.zip -d evidence
 
 ## 使用已打包的场景复现
 
-在 Linux 项目 checkout 中运行。随包的 `source.zip` 保存录制与验收所用的脚本，可覆盖到同版本 Git checkout。原机使用 Docker、NVIDIA Container Toolkit、Isaac Sim 5.0.0 本地镜像 `isaac-sim-5.0.0-turbovnc:local`。录制采用宿主驱动匹配的图形库，位置可通过 `PHASE8_NVIDIA_GRAPHICS` 指定。CPU 短程重开可以独立运行。宿主封装使用 Python 3.11、Pillow、NumPy、带 libass 和 libx264 的 FFmpeg；中文短字幕使用 Noto Sans CJK SC。
+在 Linux 项目 checkout 中运行。随包的 `source.zip` 保存录制与验收所用的脚本，可解压到同版本 Git checkout。本次正式录像的逐文件源码和原始 SHA 清单另存为 `recorded_source.zip`。重现正式录像时将此包覆盖至源码目录，在仓库根执行 `sha256sum -c recorded_code.sha256` 即可核对。原机使用 Docker、NVIDIA Container Toolkit、Isaac Sim 5.0.0 本地镜像 `isaac-sim-5.0.0-turbovnc:local`。录制采用宿主驱动匹配的图形库，位置可通过 `PHASE8_NVIDIA_GRAPHICS` 指定。CPU 短程重开可以独立运行。宿主封装使用 Python 3.11、Pillow、NumPy、带 libass 和 libx264 的 FFmpeg；中文短字幕使用 Noto Sans CJK SC。
 
 ```bash
 # 在仓库根目录执行。将下列交付目录改为本机解压位置。

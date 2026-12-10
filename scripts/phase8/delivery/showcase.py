@@ -34,7 +34,7 @@ def build(folder):
     links = [("experiment_report.md","实验报告"),("scene_alignment_report.md","场景配准"),
              ("robot_asset_report.md","机器人装配"),("independent_review.md","独立验收"),
              ("reproduce.md","复现实验"),("scene_package.zip","完整 USD 工程"),
-             ("source.zip","运行源码"),("trajectory.csv","120 Hz 轨迹与控制"),
+             ("source.zip","运行与验收源码"),("recorded_source.zip","录制时的源码"),("trajectory.csv","120 Hz 轨迹与控制"),
              ("physics_validation.json","物理记录"),("video_receipt.json","成片记录"),
              ("native_frames.jsonl","逐帧索引"),("evidence.zip","运行与复核原始记录"),
              ("artifacts.sha256","文件校验值")]

@@ -42,7 +42,7 @@ def validate(folder, ffmpeg, ffprobe):
     parser = LocalLinks()
     parser.feed((folder/"index.html").read_text())
     check(parser.links <= listed, f"Broken HTML links: {parser.links-listed}")
-    for archive in ("scene_package.zip","source.zip","evidence.zip"):
+    for archive in ("scene_package.zip","source.zip","recorded_source.zip","evidence.zip"):
         with ZipFile(folder/archive) as z:
             check(z.testzip() is None, f"Damaged ZIP: {archive}")
             if archive == "scene_package.zip":
