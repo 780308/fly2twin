@@ -1,0 +1,29 @@
+{
+  "chapters": [
+    "00:00 房间全景",
+    "00:05 机器人出发",
+    "00:14 跟拍巡航",
+    "00:28 转向",
+    "00:46 停车"
+  ],
+  "media": [
+    {
+      "file": "robot_patrol_real_scene_final.mp4",
+      "width": 1920,
+      "height": 1080,
+      "duration": 55.666667,
+      "time": 14.550658,
+      "decodedFrames": 46
+    },
+    {
+      "file": "robot_patrol_technical_demo.mp4",
+      "width": 1760,
+      "height": 720,
+      "duration": 55.666667,
+      "time": 0.031695,
+      "decodedFrames": 5
+    }
+  ],
+  "imageCount": 8,
+  "errors": []
+}
