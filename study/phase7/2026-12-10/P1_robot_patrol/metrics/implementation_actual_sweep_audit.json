@@ -1,0 +1,198 @@
+{
+  "swept_actual": {
+    "closed_loop": {
+      "source_pose_rows_n": 3551,
+      "actual_swept_intervals_n": 3550,
+      "reference": "Exact cell-square distance less the larger of the planner envelope and the interval bound on actual full-robot projection, and half the interval XY length",
+      "planner_all_heading_circle_radius_m": 0.134,
+      "maximum_sampled_full_robot_projected_radius_m": 0.12492919641916979,
+      "maximum_interval_full_robot_projected_radius_bound_m": 0.1258160752521675,
+      "intervals_requiring_larger_radius_than_planner_n": 0,
+      "minimum_swept_envelope_known_space_clearance_m": 0.14524585384343966,
+      "clearance_by_map_revision_m": {
+        "before_runtime_map_update": 0.14524585384343966,
+        "after_runtime_map_update": null
+      },
+      "min_physical_test_box_swept_xy_clearance_m": null,
+      "base_xyz_z_minus_floor_m_range": [
+        0.009995979523403954,
+        0.012318820416663726
+      ]
+    },
+    "narrow_reference": {
+      "source_pose_rows_n": 2356,
+      "actual_swept_intervals_n": 2355,
+      "reference": "Exact cell-square distance less the larger of the planner envelope and the interval bound on actual full-robot projection, and half the interval XY length",
+      "planner_all_heading_circle_radius_m": 0.134,
+      "maximum_sampled_full_robot_projected_radius_m": 0.12400180868958967,
+      "maximum_interval_full_robot_projected_radius_bound_m": 0.1247252286451408,
+      "intervals_requiring_larger_radius_than_planner_n": 0,
+      "minimum_swept_envelope_known_space_clearance_m": 0.13405249185292686,
+      "clearance_by_map_revision_m": {
+        "before_runtime_map_update": 0.13405249185292686,
+        "after_runtime_map_update": null
+      },
+      "min_physical_test_box_swept_xy_clearance_m": null,
+      "base_xyz_z_minus_floor_m_range": [
+        0.009993074189674198,
+        0.012318817665326602
+      ]
+    },
+    "control_no_obstacle": {
+      "source_pose_rows_n": 946,
+      "actual_swept_intervals_n": 945,
+      "reference": "Exact cell-square distance less the larger of the planner envelope and the interval bound on actual full-robot projection, and half the interval XY length",
+      "planner_all_heading_circle_radius_m": 0.134,
+      "maximum_sampled_full_robot_projected_radius_m": 0.12371746728624657,
+      "maximum_interval_full_robot_projected_radius_bound_m": 0.12454317797696274,
+      "intervals_requiring_larger_radius_than_planner_n": 0,
+      "minimum_swept_envelope_known_space_clearance_m": 0.15514837806678827,
+      "clearance_by_map_revision_m": {
+        "before_runtime_map_update": 0.15514837806678827,
+        "after_runtime_map_update": null
+      },
+      "min_physical_test_box_swept_xy_clearance_m": null,
+      "base_xyz_z_minus_floor_m_range": [
+        0.009995979523403954,
+        0.012318820416663726
+      ]
+    },
+    "dynamic_obstacle": {
+      "source_pose_rows_n": 2517,
+      "actual_swept_intervals_n": 2516,
+      "reference": "Exact cell-square distance less the larger of the planner envelope and the interval bound on actual full-robot projection, and half the interval XY length",
+      "planner_all_heading_circle_radius_m": 0.134,
+      "maximum_sampled_full_robot_projected_radius_m": 0.12439434852752856,
+      "maximum_interval_full_robot_projected_radius_bound_m": 0.12496403583892328,
+      "intervals_requiring_larger_radius_than_planner_n": 0,
+      "minimum_swept_envelope_known_space_clearance_m": 0.13384304912984504,
+      "clearance_by_map_revision_m": {
+        "before_runtime_map_update": 0.465149286652501,
+        "after_runtime_map_update": 0.13384304912984504
+      },
+      "min_physical_test_box_swept_xy_clearance_m": 0.21156705865576392,
+      "base_xyz_z_minus_floor_m_range": [
+        0.009995979523403954,
+        0.012318820416663726
+      ]
+    },
+    "narrow_measured": {
+      "source_pose_rows_n": 1424,
+      "actual_swept_intervals_n": 1423,
+      "reference": "Exact cell-square distance less the larger of the planner envelope and the interval bound on actual full-robot projection, and half the interval XY length",
+      "planner_all_heading_circle_radius_m": 0.134,
+      "maximum_sampled_full_robot_projected_radius_m": 0.12491271586772448,
+      "maximum_interval_full_robot_projected_radius_bound_m": 0.125831646664648,
+      "intervals_requiring_larger_radius_than_planner_n": 0,
+      "minimum_swept_envelope_known_space_clearance_m": 0.19665947265718622,
+      "clearance_by_map_revision_m": {
+        "before_runtime_map_update": 0.19665947265718622,
+        "after_runtime_map_update": null
+      },
+      "min_physical_test_box_swept_xy_clearance_m": null,
+      "base_xyz_z_minus_floor_m_range": [
+        0.010001182176100534,
+        0.012318813876803399
+      ]
+    }
+  },
+  "pair_control": {
+    "prefix_identical_through_activation_tick": 136,
+    "prefix_pose_rows_n": 137,
+    "direct_known_space_envelope_clearance_before_and_after_m": [
+      0.15349999999999986,
+      -0.1365
+    ],
+    "replacement_path_clearance_lower_m": 0.13706864701622706,
+    "actual_detected_beams_on_activated_collider_n": 5,
+    "first_ray_hit_tick": 144,
+    "detection_tick": 168,
+    "replacement_route_planned_length_m": 1.6893200109119337
+  },
+  "measured_corridor": {
+    "input_height_offsets_m": [
+      0.16,
+      0.35,
+      0.75,
+      1.05
+    ],
+    "ray_alignment_tolerance_m": 0.001,
+    "query": "10cm map DDA to first nonfree boundary and independent original triangle rays",
+    "nominal_by_leg": {
+      "1": {
+        "sections_n": 73,
+        "matched_measured_both_sides_n": 24,
+        "matched_contiguous_groups": [
+          {
+            "sections_n": 24,
+            "distance_along_leg_min_max_m": [
+              0.49,
+              0.7199999999999995
+            ],
+            "costmap_width_min_max_m": [
+              1.9670247427791574,
+              1.9670247427791576
+            ],
+            "max_grid_vs_triangle_entry_delta_m": 2.468290793977701e-08
+          }
+        ]
+      },
+      "2": {
+        "sections_n": 46,
+        "matched_measured_both_sides_n": 11,
+        "matched_contiguous_groups": [
+          {
+            "sections_n": 11,
+            "distance_along_leg_min_max_m": [
+              0.21,
+              0.31
+            ],
+            "costmap_width_min_max_m": [
+              2.563626636399058,
+              2.5636266363990607
+            ],
+            "max_grid_vs_triangle_entry_delta_m": 5.8211068854063797e-08
+          }
+        ]
+      }
+    },
+    "physx_actual_by_leg": {
+      "1": {
+        "sections_n": 70,
+        "matched_measured_both_sides_n": 22,
+        "matched_contiguous_groups": [
+          {
+            "sections_n": 22,
+            "distance_along_leg_min_max_m": [
+              0.48920995093603026,
+              0.6998160962690818
+            ],
+            "costmap_width_min_max_m": [
+              1.9670247427791574,
+              1.9670247427791576
+            ],
+            "max_grid_vs_triangle_entry_delta_m": 2.468290793977701e-08
+          }
+        ]
+      },
+      "2": {
+        "sections_n": 42,
+        "matched_measured_both_sides_n": 11,
+        "matched_contiguous_groups": [
+          {
+            "sections_n": 11,
+            "distance_along_leg_min_max_m": [
+              0.20922910441245363,
+              0.31000303293951725
+            ],
+            "costmap_width_min_max_m": [
+              2.563626636399058,
+              2.5636266363990607
+            ],
+            "max_grid_vs_triangle_entry_delta_m": 5.821106863201919e-08
+          }
+        ]
+      }
+    }
+  }
+}

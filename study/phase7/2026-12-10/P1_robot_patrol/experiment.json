@@ -1,0 +1,216 @@
+{
+  "name": "s20_phase7_patrol",
+  "scene": "S20 Floor 9",
+  "floor_prim": "/World/Collision/Floor",
+  "floor_plane_z": [
+    -0.007896682933131057,
+    0.0028330493890199593,
+    0.0
+  ],
+  "gravity_m_s2": [
+    0,
+    0,
+    -9.809
+  ],
+  "p0_assets_sha256": {
+    "s20_patrol_scene.usdc": "502a353a6faae0bbb5f41bb291c115f66f5b7e960aa98a3a5dbeb95ed1a3404f",
+    "phase6_measured_scene.usdc": "924361507dbb54a76e511fffd9c4482390d54f624a3b99019639889566e939ed",
+    "burger_dynamics.usda": "929e0180f277ca0950b03cad22796fbb888065157166cf93825e5430b1f732bc",
+    "model.json": "272d506117870acef1474aaa17054cf54b89bbd27d5ecc90a7e052cb3892105d",
+    "costmap.npz": "f50e53a21787ce5499da434ab537d19dd151b4d1deb901d8fa98a34151e14457"
+  },
+  "cases": [
+    {
+      "id": "closed_loop",
+      "waypoints_xy_m": [
+        [
+          4.890000000000001,
+          -7.51
+        ],
+        [
+          6.01,
+          -7.51
+        ],
+        [
+          6.01,
+          -6.89
+        ],
+        [
+          4.890000000000001,
+          -6.89
+        ],
+        [
+          4.890000000000001,
+          -7.51
+        ]
+      ],
+      "planned_length_m": 3.4799999999999986,
+      "planned_envelope_clearance_lower_m": 0.13220057685088837,
+      "fixture_boxes": [],
+      "terminal_yaw_rad": 0.0,
+      "start_yaw_rad": 0.0
+    },
+    {
+      "id": "narrow_measured",
+      "description": "Known Free wide two-sided passage and 160 degree turn, at a separate placement in component 3",
+      "waypoints_xy_m": [
+        [
+          5.727037086855466,
+          0.05940952255126036
+        ],
+        [
+          6.422503681783595,
+          -0.12694018992255457
+        ],
+        [
+          6.053885261853549,
+          0.13116920643541613
+        ]
+      ],
+      "start_yaw_rad": -0.2617993877991494,
+      "terminal_yaw_rad": 2.530727415391778,
+      "known_component": 3,
+      "measured_sections": {
+        "sample_spacing_m": 0.01,
+        "heights_above_floor_m": [
+          0.16,
+          0.35,
+          0.75,
+          1.05
+        ]
+      },
+      "fixture_boxes": []
+    },
+    {
+      "id": "narrow_reference",
+      "waypoints_xy_m": [
+        [
+          3.9699999999999998,
+          -8.649999999999999
+        ],
+        [
+          4.6899999999999995,
+          -7.93
+        ],
+        [
+          6.450000000000001,
+          -6.6899999999999995
+        ]
+      ],
+      "planned_length_m": 3.171185227436291,
+      "planned_envelope_clearance_lower_m": 0.1322100568328129,
+      "fixture_boxes": [],
+      "description": "Historical known-space comparison. The nearest boundary can include Unknown."
+    },
+    {
+      "id": "control_no_obstacle",
+      "waypoints_xy_m": [
+        [
+          4.890000000000001,
+          -7.51
+        ],
+        [
+          6.01,
+          -7.51
+        ]
+      ],
+      "planned_length_m": 1.1199999999999992,
+      "planned_envelope_clearance_lower_m": 0.15349999999999986,
+      "fixture_boxes": [],
+      "start_yaw_rad": 0.0,
+      "live_sensor": true,
+      "sensor_config": {
+        "translation_from_base_m": [
+          0.065,
+          0.0,
+          0.085
+        ],
+        "floor_plane_z": [
+          -0.007896682933131057,
+          0.0028330493890199593,
+          0.0
+        ],
+        "orientation_from_base_xyzw": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "frequency_hz": 10,
+        "fan_deg": [
+          -60,
+          60
+        ],
+        "beams": 61,
+        "range_m": 0.9,
+        "alert_range_m": 0.53,
+        "return_rule": "closest PhysX hit, known-free discrepancy, minimum two beams",
+        "local_grid_m": 0.05,
+        "pose_source": "simulator ground truth",
+        "time_source": "physics tick"
+      }
+    },
+    {
+      "id": "dynamic_obstacle",
+      "waypoints_xy_m": [
+        [
+          4.890000000000001,
+          -7.51
+        ],
+        [
+          6.01,
+          -7.51
+        ]
+      ],
+      "planned_length_m": 1.1199999999999992,
+      "planned_envelope_clearance_lower_m": 0.15349999999999986,
+      "fixture_boxes": [],
+      "start_yaw_rad": 0.0,
+      "live_sensor": true,
+      "sensor_config": {
+        "translation_from_base_m": [
+          0.065,
+          0.0,
+          0.085
+        ],
+        "floor_plane_z": [
+          -0.007896682933131057,
+          0.0028330493890199593,
+          0.0
+        ],
+        "orientation_from_base_xyzw": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "frequency_hz": 10,
+        "fan_deg": [
+          -60,
+          60
+        ],
+        "beams": 61,
+        "range_m": 0.9,
+        "alert_range_m": 0.53,
+        "return_rule": "closest PhysX hit, known-free discrepancy, minimum two beams",
+        "local_grid_m": 0.05,
+        "pose_source": "simulator ground truth",
+        "time_source": "physics tick"
+      },
+      "during_motion_obstacle": {
+        "center_xyz_m": [
+          5.618,
+          -7.51,
+          0.009360234370129825
+        ],
+        "size_xyz_m": [
+          0.08,
+          0.1,
+          0.15
+        ],
+        "trigger_progress_m": 0.045,
+        "trigger_min_speed_m_s": 0.1
+      }
+    }
+  ]
+}

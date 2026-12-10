@@ -1,0 +1,81 @@
+{
+  "run_ids": [
+    "p1_initial_001",
+    "p1_reopen_002",
+    "p1_patrol_001"
+  ],
+  "independent_fresh_isaac_processes_n": 3,
+  "trajectories_and_contacts_bit_exact": true,
+  "engine": "Isaac Sim 5.0.0 CPU PhysX",
+  "stage_assets_sha256": {
+    "s20_patrol_scene.usdc": "502a353a6faae0bbb5f41bb291c115f66f5b7e960aa98a3a5dbeb95ed1a3404f",
+    "phase6_measured_scene.usdc": "924361507dbb54a76e511fffd9c4482390d54f624a3b99019639889566e939ed",
+    "burger_dynamics.usda": "929e0180f277ca0950b03cad22796fbb888065157166cf93825e5430b1f732bc",
+    "model.json": "272d506117870acef1474aaa17054cf54b89bbd27d5ecc90a7e052cb3892105d",
+    "costmap.npz": "f50e53a21787ce5499da434ab537d19dd151b4d1deb901d8fa98a34151e14457"
+  },
+  "files": {
+    "trajectory_closed_loop.csv": [
+      {
+        "server_path": "fly2twin_work/phase7_20261210/p1_initial_001/closed_loop/trajectory_closed_loop.csv",
+        "bytes": 3101636,
+        "sha256": "089b62b9eadf3e5c4f47fe09614a78fc49ad16a8662f2eaf6737ea0f8b56faf4"
+      },
+      {
+        "server_path": "fly2twin_work/phase7_20261210/p1_reopen_002/closed_loop/trajectory_closed_loop.csv",
+        "bytes": 3101636,
+        "sha256": "089b62b9eadf3e5c4f47fe09614a78fc49ad16a8662f2eaf6737ea0f8b56faf4"
+      },
+      {
+        "server_path": "fly2twin_work/phase7_20261210/p1_patrol_001/closed_loop/trajectory_closed_loop.csv",
+        "bytes": 3101636,
+        "sha256": "089b62b9eadf3e5c4f47fe09614a78fc49ad16a8662f2eaf6737ea0f8b56faf4"
+      }
+    ],
+    "contacts_closed_loop.csv": [
+      {
+        "server_path": "fly2twin_work/phase7_20261210/p1_initial_001/closed_loop/contacts_closed_loop.csv",
+        "bytes": 8850279,
+        "sha256": "12211f03fa6f7e513b50c1243dec48a29cda1c2a7c9d460b3f4b2eea17f7db5d"
+      },
+      {
+        "server_path": "fly2twin_work/phase7_20261210/p1_reopen_002/closed_loop/contacts_closed_loop.csv",
+        "bytes": 8850279,
+        "sha256": "12211f03fa6f7e513b50c1243dec48a29cda1c2a7c9d460b3f4b2eea17f7db5d"
+      },
+      {
+        "server_path": "fly2twin_work/phase7_20261210/p1_patrol_001/closed_loop/contacts_closed_loop.csv",
+        "bytes": 8850279,
+        "sha256": "12211f03fa6f7e513b50c1243dec48a29cda1c2a7c9d460b3f4b2eea17f7db5d"
+      }
+    ]
+  },
+  "result_receipts": [
+    {
+      "server_path": "fly2twin_work/phase7_20261210/p1_initial_001/closed_loop/metrics.json",
+      "bytes": 4760,
+      "sha256": "66fc94210147b95e26c792fe10c24496480dc4d5e9d933bc990eb5126cd63351"
+    },
+    {
+      "server_path": "fly2twin_work/phase7_20261210/p1_reopen_002/closed_loop/metrics.json",
+      "bytes": 4759,
+      "sha256": "c9607aedfe26178341924c04f1f3f6b930edee5b1787a23f1f90c9f3fef7222b"
+    },
+    {
+      "server_path": "fly2twin_work/phase7_20261210/p1_patrol_001/closed_loop/metrics.json",
+      "bytes": 4760,
+      "sha256": "66fc94210147b95e26c792fe10c24496480dc4d5e9d933bc990eb5126cd63351"
+    }
+  ],
+  "hook_frames_n": 889,
+  "hook_first_last_tick": [
+    0,
+    3550
+  ],
+  "hook_pose_source": "PhysX solver visualization writeback; world base checked against tensor readback at every hook tick",
+  "hook_receipt": {
+    "server_path": "fly2twin_work/phase7_20261210/p1_reopen_002/closed_loop/solver_usd_frame_hook.json",
+    "bytes": 135389,
+    "sha256": "ebc87d25a62ce8a7b671833f7c2b9347bf93fe64b5208495931b307592935d2d"
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "results": {
+    "server_path": "fly2twin_work/phase7_20261210/p1_patrol_001/status.json",
+    "bytes": 310,
+    "sha256": "e21b364dbba54b6d62c9ea3a42150615b71808c48f46c90aa628ac74230b1b7c"
+  },
+  "artifacts_manifest": {
+    "server_path": "fly2twin_work/phase7_20261210/p1_patrol_001/artifacts.sha256",
+    "bytes": 4226,
+    "sha256": "6753e8ee71fd001a767418fbdfa74e729bb4ae4606ab9773f6fdc3b36b208728"
+  },
+  "setup_resource_snapshot": {
+    "server_path": "fly2twin_work/phase7_20261210/p1_patrol_001/resources_before.txt",
+    "bytes": 5783,
+    "sha256": "94522ebf8a1b09a809ea2a04bd9811beab58694c8cdb5e6e458696b7b986008c"
+  },
+  "experiment": {
+    "server_path": "fly2twin_work/phase7_20261210/p1_patrol_001/experiment.json",
+    "bytes": 5164,
+    "sha256": "c0e4c9fcbf47a4a186494eeaa0fdaf27a2514f514f338f3159bf1fc4f73d586b"
+  },
+  "formal_rerun_matches_audit_inputs_by_sha256": {
+    "narrow_measured/trajectory_narrow_measured.csv": {
+      "server_path": "fly2twin_work/phase7_20261210/p1_patrol_001/narrow_measured/trajectory_narrow_measured.csv",
+      "bytes": 1234204,
+      "sha256": "02b6dac1fc3f6fb74ebffc64dd5052f07a4ba49cf89b157de40e18ad616b62d5"
+    },
+    "narrow_measured/contacts_narrow_measured.csv": {
+      "server_path": "fly2twin_work/phase7_20261210/p1_patrol_001/narrow_measured/contacts_narrow_measured.csv",
+      "bytes": 3438564,
+      "sha256": "1085effe7347be6742fb4272e6c06d15c5412ad3586635eed00b33afda0b1bf5"
+    },
+    "closed_loop/trajectory_closed_loop.csv": {
+      "server_path": "fly2twin_work/phase7_20261210/p1_patrol_001/closed_loop/trajectory_closed_loop.csv",
+      "bytes": 3101636,
+      "sha256": "089b62b9eadf3e5c4f47fe09614a78fc49ad16a8662f2eaf6737ea0f8b56faf4"
+    },
+    "closed_loop/contacts_closed_loop.csv": {
+      "server_path": "fly2twin_work/phase7_20261210/p1_patrol_001/closed_loop/contacts_closed_loop.csv",
+      "bytes": 8850279,
+      "sha256": "12211f03fa6f7e513b50c1243dec48a29cda1c2a7c9d460b3f4b2eea17f7db5d"
+    },
+    "narrow_reference/trajectory_narrow_reference.csv": {
+      "server_path": "fly2twin_work/phase7_20261210/p1_patrol_001/narrow_reference/trajectory_narrow_reference.csv",
+      "bytes": 2066108,
+      "sha256": "d22703520b5fa1598101c188c49206e6ba44eab533049d04696e958c74fe4535"
+    },
+    "narrow_reference/contacts_narrow_reference.csv": {
+      "server_path": "fly2twin_work/phase7_20261210/p1_patrol_001/narrow_reference/contacts_narrow_reference.csv",
+      "bytes": 5215832,
+      "sha256": "486130f49ec6cd875464ba559655031baf4dd637d3934ddeb9c7acd4f4961a15"
+    },
+    "control_no_obstacle/trajectory_control_no_obstacle.csv": {
+      "server_path": "fly2twin_work/phase7_20261210/p1_patrol_001/control_no_obstacle/trajectory_control_no_obstacle.csv",
+      "bytes": 832741,
+      "sha256": "97438145a29e4962d24733e3b53103d740b92ef3e5361b8eb816c7e8f1e6a503"
+    },
+    "control_no_obstacle/contacts_control_no_obstacle.csv": {
+      "server_path": "fly2twin_work/phase7_20261210/p1_patrol_001/control_no_obstacle/contacts_control_no_obstacle.csv",
+      "bytes": 2686569,
+      "sha256": "2b59dbdfc9cafdd8c9902723ee072d8beae798c79b98fe0df8eb29f756fdcd26"
+    },
+    "dynamic_obstacle/trajectory_dynamic_obstacle.csv": {
+      "server_path": "fly2twin_work/phase7_20261210/p1_patrol_001/dynamic_obstacle/trajectory_dynamic_obstacle.csv",
+      "bytes": 2190338,
+      "sha256": "e1232aa44b5deb71707da5979812c785355b5e7c492e9d0679248428ec73bc2a"
+    },
+    "dynamic_obstacle/contacts_dynamic_obstacle.csv": {
+      "server_path": "fly2twin_work/phase7_20261210/p1_patrol_001/dynamic_obstacle/contacts_dynamic_obstacle.csv",
+      "bytes": 6202719,
+      "sha256": "24c9042f94b52a51c65f60fe6f0b25874355b68be2b24934174919a7262d550e"
+    }
+  }
+}

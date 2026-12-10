@@ -1,0 +1,21 @@
+{
+  "cross_sections": {
+    "server_path": "fly2twin_work/phase7_20261210/p1_audit_002/measured_corridor_cross_sections.json",
+    "bytes": 1013167,
+    "sha256": "3e40c31e8159e3dcd78b7b3a59b3ebf61007f1cf0e9c1e0d75cd6763d02afbf5"
+  },
+  "nominal_sections_n": 119,
+  "physx_actual_sections_n": 112,
+  "sha256_source_stage": "502a353a6faae0bbb5f41bb291c115f66f5b7e960aa98a3a5dbeb95ed1a3404f",
+  "section_data": "Per leg, distance, XY, floor height, two strict first non-Free cells and eight exact measured mesh hit tests, including all misses.",
+  "physx_actual_trajectory": {
+    "server_path": "fly2twin_work/phase7_20261210/p1_measured_001/narrow_measured/trajectory_narrow_measured.csv",
+    "bytes": 1234204,
+    "sha256": "02b6dac1fc3f6fb74ebffc64dd5052f07a4ba49cf89b157de40e18ad616b62d5"
+  },
+  "sweep_receipt": {
+    "server_path": "fly2twin_work/phase7_20261210/p1_audit_002/patrol_audit.json",
+    "bytes": 7592,
+    "sha256": "49c4ec41e0b6953ae31b2fa6e31954f4c953b0f6049c7725c31811a1bb52aed4"
+  }
+}
