@@ -1,0 +1,27 @@
+{
+  "branch": "research/phase7-isaacsim-3d-patrol-demo-2026-12-10",
+  "base": "ebbc9cd524a10d85070cad6299d89f02420e1c75",
+  "fetched_phase6": "ebbc9cd524a10d85070cad6299d89f02420e1c75",
+  "fetched_main": "4466a0255ed2ba3484ced01814605ab62a5d8757",
+  "merge_base_main_phase6": "4466a0255ed2ba3484ced01814605ab62a5d8757",
+  "remote": "https://github.com/780308/fly2twin.git",
+  "original_worktree_branch": "weekly/2026-11-29",
+  "original_worktree_head": "69a38c381083ea61867e6cf852be31ff2521485a",
+  "original_worktree_changes": [
+    "?? .vscode/",
+    "?? plan.md",
+    "?? plan2.md",
+    "?? plan3.md",
+    "?? plan7.md",
+    "?? truck_reproduction_instruction.md"
+  ],
+  "image": "isaac-sim-5.0.0-turbovnc:local",
+  "image_id": "sha256:09619306e2f2ac8ab7f8ee9ebd2e4182e7cbf122148f706e9e8aa5caa3980da9",
+  "image_version": "5.0.0-rc.45+release.23960.184afb15.gl",
+  "host_python": "Python 3.11.16",
+  "inputs_sha256": {
+    "../fly2twin/plan7.md": "f11e917109b2d002314f183e0977651bab22e84b4ec775ef43551d39b22d3e94",
+    "AGENTS.md": "1ea7a43ce7cc2a6c0331c7b76ee60fd89eb2b9ff0c2c64f13e61a6a016303b4f",
+    ".codex/config.toml": "1c800c05ba7318a38310c45d2055bfb75805c3237001f5ef62b8a1166c1bbb86"
+  }
+}

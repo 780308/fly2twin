@@ -1,0 +1,11 @@
+{
+  "entry": "/workspace/fly2twin_phase7_p0_s20_001/s20_patrol_scene.usdc",
+  "layers": {
+    "s20_patrol_scene.usdc": "502a353a6faae0bbb5f41bb291c115f66f5b7e960aa98a3a5dbeb95ed1a3404f",
+    "burger_dynamics.usda": "929e0180f277ca0950b03cad22796fbb888065157166cf93825e5430b1f732bc",
+    "phase6_measured_scene.usdc": "924361507dbb54a76e511fffd9c4482390d54f624a3b99019639889566e939ed"
+  },
+  "unresolved": [],
+  "meters_per_unit": 1.0,
+  "up_axis": "Z"
+}

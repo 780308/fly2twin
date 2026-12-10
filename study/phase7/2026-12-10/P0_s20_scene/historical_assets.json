@@ -1,0 +1,502 @@
+{
+  "relative_paths_from": "Phase VII Git working tree root",
+  "historical_fingerprints_matched": 28,
+  "files": [
+    {
+      "path": "/data/dongxianghong/datasets/s20/s20_core_v0.1/captures/s20_indoor_floor9_20260729/windows/cal_dev_high_excitation/raw.bag",
+      "bytes": 689593281,
+      "sha256": "923789845c6b76b5055a72673f4f47b1d54497353753317f849642a487aaa566",
+      "source": "Livox MID-360 / ROS1 传感器采集",
+      "frame_units": "LiDAR（m）/ 设备点时（ns）",
+      "extent": {
+        "raw_packets": 900,
+        "raw_points": 17985792,
+        "retained_range_m": [
+          0.5,
+          20.0
+        ]
+      }
+    },
+    {
+      "path": "../s20_work/calibration_runs/s20_s3_fastlio_fixed_dev_20260913T041214Z/high_excitation_B_official_mid360_conditional_prior/records/consumer_topics.bag",
+      "bytes": 346412597,
+      "sha256": "d4557c872b802611fe4c15788db61773d32c55b8717c3179ef9c46feee0c4654",
+      "source": "FAST-LIO / 部署记录 high_excitation_B_official_mid360_conditional_prior，consumer_topics.bag",
+      "frame_units": "camera_init ← IMU（m、xyzw）",
+      "extent": {
+        "poses": 897,
+        "pose_header_ns": [
+          1735727260599967003,
+          1735727350200087547
+        ]
+      }
+    },
+    {
+      "path": "../fly2twin_work/phase2_20261201/m6_floor9_02/recording/rays.npz",
+      "bytes": 73987384,
+      "sha256": "f7086c98f4c19d02b180c2caa63abb132c1409bf1853a61390fcbbc79aa03d45",
+      "source": "study/phase2/2026-12-01/M6_navigation/read_recording.py",
+      "frame_units": "重力对齐 level / 米，尚未作 Map 平移",
+      "extent": {
+        "n": 2841690,
+        "min": [
+          -16.4472103,
+          -27.6496754,
+          -3.0552149
+        ],
+        "max": [
+          20.8194275,
+          20.4851131,
+          1.7926562
+        ]
+      }
+    },
+    {
+      "path": "../fly2twin_work/phase2_20261201/m6_floor9_02/recording/recording.json",
+      "bytes": 2067,
+      "sha256": "fcb6a304cbe140791df3bcc4331ed5b2160ea2d96af24eced2ee503848f0ccd8",
+      "source": "study/phase2/2026-12-01/M6_navigation/read_recording.py",
+      "frame_units": "设备点时、IMU 外参及重力状态",
+      "extent": {
+        "used_packets": 896,
+        "posed_rays": 2841690
+      }
+    },
+    {
+      "path": "../fly2twin_work/phase5_20261208/p0_patrol_01/package/lidar_preview.npy",
+      "bytes": 1676648,
+      "sha256": "f94aa4e37c6bba9c0ad547d65ac9990e75a1cb62ecd1c0f44c152995a3777d87",
+      "source": "study/phase2/2026-12-01/M6_navigation/isaac_navigation.py → study/phase5/2026-12-08/P0_robot_patrol/physics.py",
+      "frame_units": "Map / m，三维展示",
+      "extent": {
+        "n": 139710,
+        "min": [
+          -3.9974897,
+          -12.9997702,
+          -0.2754805
+        ],
+        "max": [
+          16.9929657,
+          4.9996839,
+          3.058126
+        ]
+      }
+    },
+    {
+      "path": "../fly2twin_work/phase5_20261208/p0_patrol_01/package/floor_collision.ply",
+      "bytes": 811553,
+      "sha256": "a1ebd7f98d5e439f63a24e19c65e293ea98658064dc55ef7437c86b6e0a3ca6a",
+      "source": "study/phase2/2026-12-01/M6_navigation/build_occupancy.py → study/phase5/2026-12-08/P0_robot_patrol/prepare.py",
+      "frame_units": "Map / m，几何外包框",
+      "extent": {
+        "vertices": {
+          "n": 21196,
+          "min": [
+            -3.9000001,
+            -13.0,
+            -0.2450142
+          ],
+          "max": [
+            17.0,
+            5.0,
+            0.020375
+          ]
+        },
+        "triangles": 42848
+      }
+    },
+    {
+      "path": "../fly2twin_work/phase5_20261208/p0_patrol_01/package/obstacle_collision.ply",
+      "bytes": 4528919,
+      "sha256": "afcda619d4a8dc1b23496cbe1599ee814a4d9994130798f8572ff8c8df3e8888",
+      "source": "study/phase2/2026-12-01/M6_navigation/build_occupancy.py → study/phase5/2026-12-08/P0_robot_patrol/prepare.py",
+      "frame_units": "Map / m，几何外包框",
+      "extent": {
+        "vertices": {
+          "n": 117356,
+          "min": [
+            -4.0,
+            -13.0,
+            -0.1
+          ],
+          "max": [
+            17.0,
+            5.0,
+            3.0999999
+          ]
+        },
+        "triangles": 240036
+      }
+    },
+    {
+      "path": "../fly2twin_work/phase5_20261208/p0_patrol_01/package/collision.npz",
+      "bytes": 1516869,
+      "sha256": "a58a565741804f673fa1715cad77b9af9abb8e8765d25d6a2205b321e05542c4",
+      "source": "study/phase2/2026-12-01/M6_navigation/build_occupancy.py",
+      "frame_units": "Map / m",
+      "extent": {
+        "floor_vertices": 21196,
+        "obstacle_vertices": 117356
+      }
+    },
+    {
+      "path": "../fly2twin_work/phase5_20261208/p0_patrol_01/package/occupancy.npz",
+      "bytes": 799227,
+      "sha256": "a3bdf5b5a4f531b16255c71992677c6788d4910559a6c8d59eb5548076b091d7",
+      "source": "study/phase2/2026-12-01/M6_navigation/build_occupancy.py",
+      "frame_units": "Map，体素边界 / m",
+      "extent": {
+        "min_m": [
+          -4.0,
+          -13.0,
+          -0.4
+        ],
+        "max_exclusive_m": [
+          17.0,
+          5.0,
+          3.6
+        ],
+        "voxel_m": 0.1
+      }
+    },
+    {
+      "path": "../fly2twin_work/phase5_20261208/p0_patrol_01/package/traversability.npz",
+      "bytes": 406910,
+      "sha256": "f6b2662907948d712da6ecb74cb534a670eae2251ac1fafe49adf658601ee0c3",
+      "source": "study/phase5/2026-12-08/P0_robot_patrol/prepare.py",
+      "frame_units": "Map / m，Phase V XY",
+      "extent": {
+        "shape": [
+          210,
+          180
+        ],
+        "unknown": 28906,
+        "free": 5159,
+        "occupied": 3735
+      }
+    },
+    {
+      "path": "../fly2twin_work/phase5_20261208/p0_patrol_01/package/coordinates.json",
+      "bytes": 3786,
+      "sha256": "a61a5f5a2738fd58c9f89ebff0a865cd3a94f9e77a0cf2c58dee0b05522b9217",
+      "source": "study/phase5/2026-12-08/P0_robot_patrol/prepare.py",
+      "frame_units": "右手列向量；T_destination_from_source；单位 m",
+      "extent": {
+        "ground_z_abc": [
+          -0.007896682933131057,
+          0.0028330493890199593,
+          0.0
+        ],
+        "gravity_map_m_s2": [
+          -8.326672684688674e-17,
+          2.7755575615628914e-17,
+          -9.80900630817095
+        ]
+      }
+    },
+    {
+      "path": "../fly2twin_work/phase5_20261208/p0_patrol_01/package/gravity_source_last200.csv",
+      "bytes": 5767,
+      "sha256": "bfc6bac84334d4c0b3d9d72d7d5801ebf8a9c2fefb164a9858e3074a2186a6f8",
+      "source": "study/phase5/2026-12-08/P0_robot_patrol/prepare.py",
+      "frame_units": "FAST-LIO camera_init / m/s²",
+      "extent": {
+        "n": 200,
+        "min": [
+          6.406038,
+          0.160797,
+          -7.426369
+        ],
+        "max": [
+          6.430627,
+          0.167938,
+          -7.405245
+        ]
+      }
+    },
+    {
+      "path": "../fly2twin_work/phase5_20261208/p0_patrol_01/package/survey_poses.csv",
+      "bytes": 140825,
+      "sha256": "eb1e81cc9616bca1ce69fc2785c7ccb058b46b8eb51134fe6ef7e57e250ead5c",
+      "source": "study/phase5/2026-12-08/P0_robot_patrol/prepare.py",
+      "frame_units": "FAST-LIO camera_init ← IMU / m，四元数 xyzw",
+      "extent": {
+        "n": 897,
+        "min": [
+          -0.4977763,
+          -8.1931434,
+          -0.4007414
+        ],
+        "max": [
+          9.3605025,
+          0.6940679,
+          7.8100561
+        ]
+      }
+    },
+    {
+      "path": "../fly2twin_work/phase5_20261208/p0_patrol_01/package/routes.json",
+      "bytes": 37010,
+      "sha256": "1307d4e23a834011fa392ae1291dfa2c8513311e4ac6dafe7a8822d5449e578a",
+      "source": "study/phase5/2026-12-08/P0_robot_patrol/prepare.py",
+      "frame_units": "Map / m，Phase V 路线归档",
+      "extent": {
+        "tests": 14,
+        "loop_legs": 5
+      }
+    },
+    {
+      "path": "../fly2twin_work/phase5_20261208/p0_patrol_01/package/waypoints.csv",
+      "bytes": 317,
+      "sha256": "0f1dd4606d67bae6a82313bce4ac5fc0612a359ddf6f4622483865d5edd75788",
+      "source": "study/phase5/2026-12-08/P0_robot_patrol/prepare.py",
+      "frame_units": "Map / m，Phase V 航点",
+      "extent": {
+        "n": 5,
+        "min": [
+          4.75,
+          -7.65,
+          -0.090365
+        ],
+        "max": [
+          8.95,
+          -6.95,
+          -0.0583322
+        ]
+      }
+    },
+    {
+      "path": "../fly2twin_work/phase5_20261208/p0_patrol_01/package/scene.usdc",
+      "bytes": 3780736,
+      "sha256": "6c43bddd0697c1276adfd262ddf7b0d3cd351a7e872942f82cbd60f237f33df0",
+      "source": "study/phase5/2026-12-08/P0_robot_patrol/physics.py",
+      "frame_units": "Map / m，Z-up",
+      "extent": {
+        "map_grid_extent": {
+          "min_m": [
+            -4.0,
+            -13.0,
+            -0.4
+          ],
+          "max_exclusive_m": [
+            17.0,
+            5.0,
+            3.6
+          ],
+          "voxel_m": 0.1
+        }
+      }
+    },
+    {
+      "path": "../fly2twin_work/phase6_20261208/p1_plan_02/source.usdc",
+      "bytes": 3780736,
+      "sha256": "6c43bddd0697c1276adfd262ddf7b0d3cd351a7e872942f82cbd60f237f33df0",
+      "source": "scripts/phase6/scenes/prepare.py",
+      "frame_units": "Map / m，Phase V 源层副本",
+      "extent": {
+        "equal_phase5": true
+      }
+    },
+    {
+      "path": "../fly2twin_work/phase6_20261208/p1_plan_02/costmap.npz",
+      "bytes": 108035,
+      "sha256": "f50e53a21787ce5499da434ab537d19dd151b4d1deb901d8fa98a34151e14457",
+      "source": "scripts/phase6/scenes/prepare.py",
+      "frame_units": "Map / m，近地 XY，0.10 m",
+      "extent": {
+        "shape": [
+          210,
+          180
+        ],
+        "unknown": 29829,
+        "free": 3877,
+        "occupied": 4094
+      }
+    },
+    {
+      "path": "../fly2twin_work/phase6_20261208/p1_exec_01/costmap.npz",
+      "bytes": 108035,
+      "sha256": "f50e53a21787ce5499da434ab537d19dd151b4d1deb901d8fa98a34151e14457",
+      "source": "scripts/phase6/scenes/prepare.py",
+      "frame_units": "Map / m，近地 XY，0.10 m",
+      "extent": {
+        "shape": [
+          210,
+          180
+        ],
+        "unknown": 29829,
+        "free": 3877,
+        "occupied": 4094
+      }
+    },
+    {
+      "path": "../fly2twin_work/phase6_20261208/p1_plan_02/experiment.json",
+      "bytes": 3005,
+      "sha256": "77c1db1ff1f7539618bc99fc69dcdddc920c53f2df423f784ac685b32e5bca90",
+      "source": "scripts/phase6/scenes/prepare.py",
+      "frame_units": "Map / m，Phase VI 正式用例",
+      "extent": {
+        "cases": [
+          "closed_loop",
+          "straight",
+          "turn",
+          "narrow",
+          "detour"
+        ],
+        "closed_loop_xy_m": [
+          [
+            4.890000000000001,
+            -7.51
+          ],
+          [
+            6.01,
+            -7.51
+          ],
+          [
+            6.01,
+            -6.89
+          ],
+          [
+            4.890000000000001,
+            -6.89
+          ],
+          [
+            4.890000000000001,
+            -7.51
+          ]
+        ]
+      }
+    },
+    {
+      "path": "../fly2twin_work/phase6_20261208/p1_plan_01/experiment.json",
+      "bytes": 2988,
+      "sha256": "67af9ce13b9377cae2d3e2ad991a415851475817932ebaf9fb852fb6d08de2e1",
+      "source": "scripts/phase6/scenes/prepare.py",
+      "frame_units": "Map / m，Phase VI 同路线第一版",
+      "extent": {
+        "same_cases": true
+      }
+    },
+    {
+      "path": "../fly2twin_work/phase6_20261208/p1_plan_02/planning_receipt.json",
+      "bytes": 4905,
+      "sha256": "d978878babb89c2814f2bc918fe28b9663485beb17713dcc1dda6c16c26cf898",
+      "source": "scripts/phase6/scenes/prepare.py",
+      "frame_units": "Map / m，中心净距扣除 0.134 m 包络",
+      "extent": {
+        "old_routes_eligible": 0
+      }
+    },
+    {
+      "path": "../fly2twin_work/phase6_20261208/p1_exec_01/dynamic_scene.usdc",
+      "bytes": 3781034,
+      "sha256": "924361507dbb54a76e511fffd9c4482390d54f624a3b99019639889566e939ed",
+      "source": "scripts/phase6/dynamics/scene.py",
+      "frame_units": "Map / m，Z-up",
+      "extent": {
+        "floor_triangles": 42848,
+        "obstacle_triangles": 240036
+      }
+    },
+    {
+      "path": "../fly2twin_work/phase6_20261208/p1_exec_01/burger_dynamics.usda",
+      "bytes": 10889,
+      "sha256": "929e0180f277ca0950b03cad22796fbb888065157166cf93825e5430b1f732bc",
+      "source": "scripts/phase6/dynamics/robot.py",
+      "frame_units": "底盘局部 / m，轮心分居 ±Y、两关节均沿局部 +Y",
+      "extent": {
+        "track_m": 0.16,
+        "radius_m": 0.033
+      }
+    },
+    {
+      "path": "../fly2twin_work/phase6_20261208/p1_exec_01/model.json",
+      "bytes": 2956,
+      "sha256": "272d506117870acef1474aaa17054cf54b89bbd27d5ecc90a7e052cb3892105d",
+      "source": "scripts/phase6/dynamics/model_source.py",
+      "frame_units": "底盘局部 / m，轮心分居 ±Y、两关节均沿局部 +Y",
+      "extent": {
+        "track_m": 0.16,
+        "radius_m": 0.033
+      }
+    },
+    {
+      "path": "../fly2twin_work/phase6_20261208/p1_exec_01/trajectory_closed_loop.csv",
+      "bytes": 3101636,
+      "sha256": "089b62b9eadf3e5c4f47fe09614a78fc49ad16a8662f2eaf6737ea0f8b56faf4",
+      "source": "scripts/phase6/dynamics/runner.py",
+      "frame_units": "Map / m，Phase VI PhysX 车身原点轨迹",
+      "extent": {
+        "n": 3551,
+        "min": [
+          4.8898964,
+          -7.5105524,
+          -0.0586299
+        ],
+        "max": [
+          6.0119147,
+          -6.8900547,
+          -0.0475722
+        ]
+      }
+    },
+    {
+      "path": "../fly2twin_work/phase6_20261208/p1_exec_01/contacts_closed_loop.csv",
+      "bytes": 8850279,
+      "sha256": "12211f03fa6f7e513b50c1243dec48a29cda1c2a7c9d460b3f4b2eea17f7db5d",
+      "source": "scripts/phase6/dynamics/runner.py",
+      "frame_units": "Map / m、N；Phase VI 历史接触",
+      "extent": {
+        "states": 3551
+      }
+    },
+    {
+      "path": "../fly2twin_work/phase6_20261208/p1_exec_01/metrics.csv",
+      "bytes": 1995,
+      "sha256": "dc8e26511632772ac820137dfbb184748001ff995bdd791f366568715f077887",
+      "source": "scripts/phase6/dynamics/telemetry.py",
+      "frame_units": "Map / m、rad；Phase VI 历史统计",
+      "extent": {
+        "cases": 5
+      }
+    }
+  ],
+  "raw_to_preview": {
+    "stride": 20,
+    "translation_m": [
+      0.0,
+      0.0,
+      1.5313849354160025
+    ],
+    "clip": {
+      "min_m": [
+        -4.0,
+        -13.0,
+        -0.4
+      ],
+      "max_exclusive_m": [
+        17.0,
+        5.0,
+        3.6
+      ],
+      "voxel_m": 0.1
+    },
+    "points_exactly_equal": 139710
+  },
+  "occupancy_3d": {
+    "unknown": 1194995,
+    "free": 244958,
+    "occupied": 72047
+  },
+  "phase5_xy": {
+    "unknown": 28906,
+    "free": 5159,
+    "occupied": 3735
+  },
+  "phase6_xy": {
+    "unknown": 29829,
+    "free": 3877,
+    "occupied": 4094
+  },
+  "nonfree_to_free_xy": 0
+}

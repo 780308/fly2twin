@@ -1,0 +1,6 @@
+run_id,stage,inputs,backend,scope,result,evidence
+p0_s20_001,P0,Phase II/V/VI S20,OpenUSD,geometry and 4 planned routes,PASS,P0_s20_scene/scene_preflight.json
+p0_s20_001,P0,packaged S20 USD,Isaac Sim 5 CPU PhysX,passive default settle 240 ticks,PASS,P0_s20_scene/scene_validation.json
+p0_s20_001,P0,packaged S20 USD,Isaac Sim 5 CPU PhysX,zero wheel target support 240 ticks,PASS_SUPPORT_ONLY,P0_s20_scene/scene_validation.json
+p0_reopen_001,P0,independent build from historical inputs,OpenUSD and Isaac Sim 5 CPU PhysX,19 SHA-256 comparisons,PASS,P0_s20_scene/cpu_reproduction.json
+p0_s20_001,P0,packaged S20 USD,Isaac Sim 5 Hydra RTX,5 native camera images,PASS,P0_s20_scene/render_receipt.json

@@ -1,0 +1,516 @@
+{
+  "scene_sha256": "502a353a6faae0bbb5f41bb291c115f66f5b7e960aa98a3a5dbeb95ed1a3404f",
+  "engine": "Isaac Sim CPU PhysX; independently reopened",
+  "coordinate_and_topology_readback": {
+    "layers": [
+      "burger_dynamics.usda",
+      "phase6_measured_scene.usdc",
+      "s20_patrol_scene.usdc"
+    ],
+    "meters_per_unit": 1.0,
+    "up_axis": "Z",
+    "gravity_m_s2": [
+      0.0,
+      0.0,
+      -9.809000015258789
+    ],
+    "static_colliders": [
+      "/World/Collision/Floor",
+      "/World/Collision/MeasuredObstacles"
+    ],
+    "track_m": 0.1599999964237213,
+    "wheel_dimensions": {
+      "LeftWheel": {
+        "joint_axis": "Y",
+        "anchor_relative_to_base_m": [
+          0.0,
+          0.07999999821186066,
+          0.023000000044703484
+        ],
+        "radius_m": 0.033,
+        "width_m": 0.018,
+        "drive_max_force_Nm": 0.07000000029802322,
+        "target_velocity_deg_s": 0.0,
+        "settled_world_axle_xyz_m": [
+          4.8931965827941895,
+          -7.4300971031188965,
+          -0.02668716013431549
+        ],
+        "settled_lowest_tire_z_m": -0.059712518623033166,
+        "settled_floor_under_axle_z_m": -0.059689853340387344,
+        "settled_tire_gap_to_under_axle_floor_m": -2.2665282645821516e-05
+      },
+      "RightWheel": {
+        "joint_axis": "Y",
+        "anchor_relative_to_base_m": [
+          0.0,
+          -0.07999999821186066,
+          0.023000000044703484
+        ],
+        "radius_m": 0.033,
+        "width_m": 0.018,
+        "drive_max_force_Nm": 0.07000000029802322,
+        "target_velocity_deg_s": 0.0,
+        "settled_world_axle_xyz_m": [
+          4.893198490142822,
+          -7.590096473693848,
+          -0.027140365913510323
+        ],
+        "settled_lowest_tire_z_m": -0.060165727160459176,
+        "settled_floor_under_axle_z_m": -0.06014315411448479,
+        "settled_tire_gap_to_under_axle_floor_m": -2.2573045974388917e-05
+      }
+    },
+    "rigid_bodies": {
+      "/World/DynamicRobot/Base": {
+        "mass_kg": 0.9397350549697876,
+        "center_of_mass_m": [
+          -0.00388194527477026,
+          0.0,
+          0.020865455269813538
+        ],
+        "principal_inertia_kg_m2": [
+          0.0030007455497980118,
+          0.006183710414916277,
+          0.0062858243472874165
+        ]
+      },
+      "/World/DynamicRobot/LeftWheel": {
+        "mass_kg": 0.02849894016981125,
+        "center_of_mass_m": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "principal_inertia_kg_m2": [
+          1.1175576219102368e-05,
+          1.1192412785021588e-05,
+          2.071256130875554e-05
+        ]
+      },
+      "/World/DynamicRobot/RightWheel": {
+        "mass_kg": 0.02849894016981125,
+        "center_of_mass_m": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "principal_inertia_kg_m2": [
+          1.1175576219102368e-05,
+          1.1192412785021588e-05,
+          2.071256130875554e-05
+        ]
+      },
+      "/World/DynamicRobot/Support0": {
+        "mass_kg": 0.004999999888241291,
+        "center_of_mass_m": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "principal_inertia_kg_m2": [
+          7.199999885187935e-08,
+          7.199999885187935e-08,
+          7.199999885187935e-08
+        ]
+      }
+    },
+    "total_mass_kg": 1.0017329351976514
+  },
+  "default_robot_static_contact": {
+    "metrics": {
+      "cpu_steps": 240,
+      "dt_s": 0.008333333333333333,
+      "duration_s": 2.0,
+      "tail_ticks": 60,
+      "initial_authored_base_xyz_m": [
+        4.890000000000001,
+        -7.51,
+        -0.0468909790995822
+      ],
+      "final_base_xyz_m": [
+        4.893016338348389,
+        -7.510031700134277,
+        -0.0499129556119442
+      ],
+      "final_base_height_over_physx_floor_m": 0.010001931339502335,
+      "base_drop_from_initial_authored_pose_m": 0.0030219765123619957,
+      "tail_position_range_m": 0.000725354233997527,
+      "tail_max_linear_speed_m_s": 0.0020808491036567933,
+      "tail_max_abs_roll_pitch_deg": 0.45138747834302534,
+      "support_window_tick_range": [
+        181,
+        240
+      ],
+      "last_positive_reported_support_tick": 240,
+      "mean_vertical_ground_force_in_support_window_N": 9.759427199911967,
+      "vertical_force_method": "Sum of absolute normal impulses projected onto world Z and divided by the physics step",
+      "tail_ground_force_samples_reported": 60,
+      "tail_max_speed_1_mm_s_diagnostic": "FAIL",
+      "tail_max_speed_under_phase6_still_reference_20_mm_s": true,
+      "expected_static_weight_N": 9.825998376638994,
+      "non_support_contact_samples": 0,
+      "positive_support_ticks_by_link": {
+        "RightWheel": 60,
+        "LeftWheel": 60,
+        "Support0": 60
+      },
+      "support_separation_min_max_m": {
+        "RightWheel": [
+          -5.10353004301578e-07,
+          3.762411324714776e-07
+        ],
+        "LeftWheel": [
+          -6.295542789302999e-07,
+          0.0009063695906661451
+        ],
+        "Support0": [
+          -4.470348358154297e-08,
+          3.3527612686157227e-08
+        ]
+      },
+      "wheel_velocity_targets": "Historical zero wheel velocity targets refreshed at each step to keep force readback awake",
+      "quiet_tail_interpretation": null,
+      "route_floor_raycasts": {
+        "closed_loop": {
+          "downward_physx_rays_n": 699,
+          "max_intersection_delta_m": 8.802140710750805e-09,
+          "unexpected_collider_paths": []
+        },
+        "straight": {
+          "downward_physx_rays_n": 225,
+          "max_intersection_delta_m": 8.31120927635709e-09,
+          "unexpected_collider_paths": []
+        },
+        "turn": {
+          "downward_physx_rays_n": 350,
+          "max_intersection_delta_m": 8.31120927635709e-09,
+          "unexpected_collider_paths": []
+        },
+        "narrow": {
+          "downward_physx_rays_n": 636,
+          "max_intersection_delta_m": 1.0667157449018028e-08,
+          "unexpected_collider_paths": []
+        }
+      },
+      "mapguard_rejected_goals": [
+        {
+          "label": "occupied",
+          "xy_m": [
+            4.85,
+            -6.55
+          ],
+          "clearance_m": -0.134
+        },
+        {
+          "label": "occupied",
+          "xy_m": [
+            4.950000000000001,
+            -6.55
+          ],
+          "clearance_m": -0.134
+        },
+        {
+          "label": "occupied",
+          "xy_m": [
+            4.75,
+            -6.55
+          ],
+          "clearance_m": -0.134
+        },
+        {
+          "label": "occupied",
+          "xy_m": [
+            4.65,
+            -6.55
+          ],
+          "clearance_m": -0.134
+        },
+        {
+          "label": "unknown",
+          "xy_m": [
+            5.15,
+            -8.149999999999999
+          ],
+          "clearance_m": -0.134
+        },
+        {
+          "label": "unknown",
+          "xy_m": [
+            4.25,
+            -7.1499999999999995
+          ],
+          "clearance_m": -0.134
+        },
+        {
+          "label": "unknown",
+          "xy_m": [
+            4.15,
+            -7.55
+          ],
+          "clearance_m": -0.134
+        },
+        {
+          "label": "unknown",
+          "xy_m": [
+            4.85,
+            -8.25
+          ],
+          "clearance_m": -0.134
+        }
+      ],
+      "mapguard_outside_map_probe": {
+        "xy_m": [
+          -4.1,
+          -13.1
+        ],
+        "clearance_m": -0.23399999999999965
+      },
+      "mapguard_margin_m": 0.12071067811865475
+    },
+    "criteria": {
+      "zero_non_support_impulses": true,
+      "both_driven_wheels_within_2_mm_of_floor": true,
+      "both_driven_wheels_support_at_least_95_percent_of_tail": true,
+      "vertical_support_within_10_percent_of_weight": true
+    },
+    "pass": true,
+    "wheel_dimensions": {
+      "LeftWheel": {
+        "joint_axis": "Y",
+        "anchor_relative_to_base_m": [
+          0.0,
+          0.07999999821186066,
+          0.023000000044703484
+        ],
+        "radius_m": 0.033,
+        "width_m": 0.018,
+        "drive_max_force_Nm": 0.07000000029802322,
+        "target_velocity_deg_s": 0.0,
+        "settled_world_axle_xyz_m": [
+          4.8931965827941895,
+          -7.4300971031188965,
+          -0.02668716013431549
+        ],
+        "settled_lowest_tire_z_m": -0.059712518623033166,
+        "settled_floor_under_axle_z_m": -0.059689853340387344,
+        "settled_tire_gap_to_under_axle_floor_m": -2.2665282645821516e-05
+      },
+      "RightWheel": {
+        "joint_axis": "Y",
+        "anchor_relative_to_base_m": [
+          0.0,
+          -0.07999999821186066,
+          0.023000000044703484
+        ],
+        "radius_m": 0.033,
+        "width_m": 0.018,
+        "drive_max_force_Nm": 0.07000000029802322,
+        "target_velocity_deg_s": 0.0,
+        "settled_world_axle_xyz_m": [
+          4.893198490142822,
+          -7.590096473693848,
+          -0.027140365913510323
+        ],
+        "settled_lowest_tire_z_m": -0.060165727160459176,
+        "settled_floor_under_axle_z_m": -0.06014315411448479,
+        "settled_tire_gap_to_under_axle_floor_m": -2.2573045974388917e-05
+      }
+    },
+    "state_csv": "settle_state.csv",
+    "contacts_csv": "settle_contacts.csv",
+    "state_csv_sha256": "cbe705ec1ad5a9e6b7f52c560357f5680bb376e82825d56e7995dbfb2b383447",
+    "contacts_csv_sha256": "5e2a123e4374bb8442eaa87e9ddbade09b9b766285c73726b0291ba8943aca48"
+  },
+  "passive_robot_static_contact": {
+    "metrics": {
+      "cpu_steps": 240,
+      "dt_s": 0.008333333333333333,
+      "duration_s": 2.0,
+      "tail_ticks": 60,
+      "initial_authored_base_xyz_m": [
+        4.890000000000001,
+        -7.51,
+        -0.0468909790995822
+      ],
+      "final_base_xyz_m": [
+        4.89073371887207,
+        -7.5100274085998535,
+        -0.04989495873451233
+      ],
+      "final_base_height_over_physx_floor_m": 0.010001890361309052,
+      "base_drop_from_initial_authored_pose_m": 0.003003979634930126,
+      "tail_position_range_m": 0.0,
+      "tail_max_linear_speed_m_s": 0.0,
+      "tail_max_abs_roll_pitch_deg": 0.45135502518061915,
+      "support_window_tick_range": [
+        20,
+        49
+      ],
+      "last_positive_reported_support_tick": 49,
+      "mean_vertical_ground_force_in_support_window_N": 9.654028189565189,
+      "vertical_force_method": "Sum of absolute normal impulses projected onto world Z and divided by the physics step",
+      "tail_ground_force_samples_reported": 0,
+      "tail_max_speed_1_mm_s_diagnostic": "PASS",
+      "tail_max_speed_under_phase6_still_reference_20_mm_s": true,
+      "expected_static_weight_N": 9.825998376638994,
+      "non_support_contact_samples": 0,
+      "positive_support_ticks_by_link": {
+        "RightWheel": 30,
+        "LeftWheel": 30,
+        "Support0": 30
+      },
+      "support_separation_min_max_m": {
+        "RightWheel": [
+          -4.880035930909798e-07,
+          6.779790737709845e-07
+        ],
+        "LeftWheel": [
+          -5.06623678120377e-07,
+          0.0014204896287992597
+        ],
+        "Support0": [
+          -3.864988684654236e-08,
+          3.725290298461914e-08
+        ]
+      },
+      "wheel_velocity_targets": "No body, joint, or pose writes after opening; authored zero targets",
+      "quiet_tail_interpretation": "After the last positive contact report, reported force samples are absent; resting pose remains measured",
+      "route_floor_raycasts": {},
+      "mapguard_rejected_goals": [
+        {
+          "label": "occupied",
+          "xy_m": [
+            4.85,
+            -6.55
+          ],
+          "clearance_m": -0.134
+        },
+        {
+          "label": "occupied",
+          "xy_m": [
+            4.950000000000001,
+            -6.55
+          ],
+          "clearance_m": -0.134
+        },
+        {
+          "label": "occupied",
+          "xy_m": [
+            4.75,
+            -6.55
+          ],
+          "clearance_m": -0.134
+        },
+        {
+          "label": "occupied",
+          "xy_m": [
+            4.65,
+            -6.55
+          ],
+          "clearance_m": -0.134
+        },
+        {
+          "label": "unknown",
+          "xy_m": [
+            5.15,
+            -8.149999999999999
+          ],
+          "clearance_m": -0.134
+        },
+        {
+          "label": "unknown",
+          "xy_m": [
+            4.25,
+            -7.1499999999999995
+          ],
+          "clearance_m": -0.134
+        },
+        {
+          "label": "unknown",
+          "xy_m": [
+            4.15,
+            -7.55
+          ],
+          "clearance_m": -0.134
+        },
+        {
+          "label": "unknown",
+          "xy_m": [
+            4.85,
+            -8.25
+          ],
+          "clearance_m": -0.134
+        }
+      ],
+      "mapguard_outside_map_probe": {
+        "xy_m": [
+          -4.1,
+          -13.1
+        ],
+        "clearance_m": -0.23399999999999965
+      },
+      "mapguard_margin_m": 0.12071067811865475
+    },
+    "criteria": {
+      "zero_non_support_impulses": true,
+      "both_driven_wheels_within_2_mm_of_floor": true,
+      "both_driven_wheels_report_positive_floor_impulse_before_tail": true,
+      "base_descended_from_initial_pose": true,
+      "tail_translation_range_under_1_mm": true,
+      "tail_linear_speed_under_1_mm_s": true,
+      "tail_abs_roll_pitch_under_2_deg": true
+    },
+    "pass": true,
+    "wheel_dimensions": {
+      "LeftWheel": {
+        "joint_axis": "Y",
+        "anchor_relative_to_base_m": [
+          0.0,
+          0.07999999821186066,
+          0.023000000044703484
+        ],
+        "radius_m": 0.033,
+        "width_m": 0.018,
+        "drive_max_force_Nm": 0.07000000029802322,
+        "target_velocity_deg_s": 0.0,
+        "settled_world_axle_xyz_m": [
+          4.8909173011779785,
+          -7.430092811584473,
+          -0.026669124141335487
+        ],
+        "settled_lowest_tire_z_m": -0.059694488434907794,
+        "settled_floor_under_axle_z_m": -0.05967184156179428,
+        "settled_tire_gap_to_under_axle_floor_m": -2.264687311351321e-05
+      },
+      "RightWheel": {
+        "joint_axis": "Y",
+        "anchor_relative_to_base_m": [
+          0.0,
+          -0.07999999821186066,
+          0.023000000044703484
+        ],
+        "radius_m": 0.033,
+        "width_m": 0.018,
+        "drive_max_force_Nm": 0.07000000029802322,
+        "target_velocity_deg_s": 0.0,
+        "settled_world_axle_xyz_m": [
+          4.8909125328063965,
+          -7.590092182159424,
+          -0.027122395113110542
+        ],
+        "settled_lowest_tire_z_m": -0.06014776050689549,
+        "settled_floor_under_axle_z_m": -0.060125090181827545,
+        "settled_tire_gap_to_under_axle_floor_m": -2.2670325067947195e-05
+      }
+    },
+    "state_csv": "passive_settle_state.csv",
+    "contacts_csv": "passive_settle_contacts.csv",
+    "state_csv_sha256": "64adeb5530d91702f7ac57c087436f2f8e51e9c74156df57a6486fa9d92e073c",
+    "contacts_csv_sha256": "cb11fe7db96f0ec2b29e323726ae76d8294b02d10dbc3cc2d38cc36567661424"
+  },
+  "contact_gate": {
+    "pass": true,
+    "basis": "Uncommanded default position stability and landing, plus sustained support with historical zero-velocity control"
+  }
+}

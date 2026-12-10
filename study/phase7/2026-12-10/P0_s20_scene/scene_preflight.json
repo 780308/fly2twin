@@ -1,0 +1,375 @@
+{
+  "raw_rays_n": 2841690,
+  "visual_lidar_returns_n": 139710,
+  "survey_poses_n": 897,
+  "measured_gravity_world_m_s2": [
+    -8.326672684688674e-17,
+    2.7755575615628914e-17,
+    -9.80900630817095
+  ],
+  "world_from_fastlio": [
+    [
+      0.7559014944708449,
+      -0.006220697844123261,
+      0.6546558130613944,
+      0.0
+    ],
+    [
+      -0.006220697844123261,
+      0.9998414694035755,
+      0.016683494215278462,
+      0.0
+    ],
+    [
+      -0.6546558130613944,
+      -0.016683494215278462,
+      0.7557429638744204,
+      1.5313849354160025
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "world_from_map": [
+    [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "voxel_origin_xyz_m": [
+    -4.0,
+    -13.0,
+    -0.4
+  ],
+  "voxel_resolution_m": 0.1,
+  "voxel_shape_xyz": [
+    210,
+    180,
+    40
+  ],
+  "map_upper_xyz_m": [
+    17.0,
+    5.0,
+    3.6
+  ],
+  "3d_occupancy_counts_unknown_free_occupied_codes": {
+    "-1": 1194995,
+    "0": 244958,
+    "1": 72047
+  },
+  "phase6_costmap_counts_unknown_free_occupied_codes": {
+    "-1": 29829,
+    "0": 3877,
+    "1": 4094
+  },
+  "non_free_goal_controls": [
+    {
+      "label": "occupied",
+      "xy_m": [
+        4.85,
+        -6.55
+      ],
+      "state": 1,
+      "planner_center_admitted": false,
+      "direct_swept_clearance_lower_m": -0.13648920459056257
+    },
+    {
+      "label": "occupied",
+      "xy_m": [
+        4.950000000000001,
+        -6.55
+      ],
+      "state": 1,
+      "planner_center_admitted": false,
+      "direct_swept_clearance_lower_m": -0.13649189941065515
+    },
+    {
+      "label": "occupied",
+      "xy_m": [
+        4.75,
+        -6.55
+      ],
+      "state": 1,
+      "planner_center_admitted": false,
+      "direct_swept_clearance_lower_m": -0.13648757596628408
+    },
+    {
+      "label": "occupied",
+      "xy_m": [
+        4.65,
+        -6.55
+      ],
+      "state": 1,
+      "planner_center_admitted": false,
+      "direct_swept_clearance_lower_m": -0.13649885189431374
+    },
+    {
+      "label": "unknown",
+      "xy_m": [
+        5.15,
+        -8.149999999999999
+      ],
+      "state": -1,
+      "planner_center_admitted": false,
+      "direct_swept_clearance_lower_m": -0.13648488000563605
+    },
+    {
+      "label": "unknown",
+      "xy_m": [
+        4.25,
+        -7.1499999999999995
+      ],
+      "state": -1,
+      "planner_center_admitted": false,
+      "direct_swept_clearance_lower_m": -0.13649762717696406
+    },
+    {
+      "label": "unknown",
+      "xy_m": [
+        4.15,
+        -7.55
+      ],
+      "state": -1,
+      "planner_center_admitted": false,
+      "direct_swept_clearance_lower_m": -0.13648684661928173
+    },
+    {
+      "label": "unknown",
+      "xy_m": [
+        4.85,
+        -8.25
+      ],
+      "state": -1,
+      "planner_center_admitted": false,
+      "direct_swept_clearance_lower_m": -0.13648684661928173
+    }
+  ],
+  "phase5_traversability_counts_unknown_free_occupied_codes": {
+    "-1": 28906,
+    "0": 5159,
+    "1": 3735
+  },
+  "phase5_occupancy_2d_counts_unknown_free_occupied_codes": {
+    "-1": 28902,
+    "0": 5186,
+    "1": 3712
+  },
+  "routes": {
+    "closed_loop": {
+      "waypoints_xyz_m": [
+        [
+          4.890000000000001,
+          -7.51,
+          -0.05989097909958221
+        ],
+        [
+          6.01,
+          -7.51,
+          -0.06873526508907953
+        ],
+        [
+          6.01,
+          -6.89,
+          -0.06697877697809723
+        ],
+        [
+          4.890000000000001,
+          -6.89,
+          -0.05813448987100465
+        ],
+        [
+          4.890000000000001,
+          -7.51,
+          -0.05989097909958221
+        ]
+      ],
+      "ground_samples_n": 699,
+      "floor_z_min_max_m": [
+        -0.06873526508907953,
+        -0.05813448987100465
+      ],
+      "max_adjacent_ground_z_change_m": 3.948364449118946e-05,
+      "max_mesh_minus_archived_plane_m": 3.4570961510160814e-09,
+      "continuous_envelope_clearance_lower_m": 0.13220057685088837
+    },
+    "straight": {
+      "waypoints_xyz_m": [
+        [
+          4.890000000000001,
+          -7.51,
+          -0.05989097909958221
+        ],
+        [
+          6.01,
+          -7.51,
+          -0.06873526508907953
+        ]
+      ],
+      "ground_samples_n": 225,
+      "floor_z_min_max_m": [
+        -0.06873526508907953,
+        -0.05989097909958221
+      ],
+      "max_adjacent_ground_z_change_m": 3.9483644476992485e-05,
+      "max_mesh_minus_archived_plane_m": 3.4570961510160814e-09,
+      "continuous_envelope_clearance_lower_m": 0.15349999999999986
+    },
+    "turn": {
+      "waypoints_xyz_m": [
+        [
+          4.890000000000001,
+          -7.51,
+          -0.05989097909958221
+        ],
+        [
+          6.01,
+          -7.51,
+          -0.06873526508907953
+        ],
+        [
+          6.01,
+          -6.89,
+          -0.06697877697809723
+        ]
+      ],
+      "ground_samples_n": 350,
+      "floor_z_min_max_m": [
+        -0.06873526508907953,
+        -0.05989097909958221
+      ],
+      "max_adjacent_ground_z_change_m": 3.9483644476992485e-05,
+      "max_mesh_minus_archived_plane_m": 3.4570961510160814e-09,
+      "continuous_envelope_clearance_lower_m": 0.15349999999999986
+    },
+    "narrow": {
+      "waypoints_xyz_m": [
+        [
+          3.9699999999999998,
+          -8.649999999999999,
+          -0.055855708818242894
+        ],
+        [
+          4.6899999999999995,
+          -7.93,
+          -0.05950152364866822
+        ],
+        [
+          6.450000000000001,
+          -6.6899999999999995,
+          -0.06988670690627444
+        ]
+      ],
+      "ground_samples_n": 636,
+      "floor_z_min_max_m": [
+        -0.06988670690627444,
+        -0.055855708818242894
+      ],
+      "max_adjacent_ground_z_change_m": 2.4095689933681386e-05,
+      "max_mesh_minus_archived_plane_m": 2.329561973879457e-09,
+      "continuous_envelope_clearance_lower_m": 0.1322100568328129
+    }
+  },
+  "route_sample_max_spacing_m": 0.005,
+  "base_excluded_fixture_case": "detour (an introduced static box was present in Phase VI)",
+  "historical_closed_loop": {
+    "source": "/home/dongxianghong/projects/fly2twin_work/phase6_20261208/p1_exec_01/trajectory_closed_loop.csv",
+    "rows": 3551,
+    "xy_length_m": 3.44571654208941,
+    "status": "PASS",
+    "base_to_collision_surface_z_m_min_max": [
+      0.009995979523403954,
+      0.012318820416663726
+    ]
+  },
+  "collision": {
+    "floor": {
+      "vertices": 21196,
+      "triangles": 42848,
+      "degenerate": 0,
+      "duplicate_faces": 0,
+      "open_edges": 0,
+      "nonmanifold_edges": 214,
+      "support_top_triangles": 17982,
+      "upward_top": 17982,
+      "nonmanifold_incident_face_counts": [
+        4
+      ],
+      "min_max_xyz_m": [
+        [
+          -3.9000000953674316,
+          -13.0,
+          -0.24501420557498932
+        ],
+        [
+          17.0,
+          5.0,
+          0.020375026389956474
+        ]
+      ],
+      "cause": "Globally shared grid vertices join diagonally adjacent voxel volumes along edges",
+      "non_manifold_edge_min_route_center_distance_lower_m": 0.6480389054603992,
+      "full_route_envelope_clear_of_nonmanifold_edges": true
+    },
+    "obstacle": {
+      "vertices": 117356,
+      "triangles": 240036,
+      "degenerate": 0,
+      "duplicate_faces": 0,
+      "open_edges": 0,
+      "nonmanifold_edges": 3495,
+      "nonmanifold_incident_face_counts": [
+        4
+      ],
+      "min_max_xyz_m": [
+        [
+          -4.0,
+          -13.0,
+          -0.10000000149011612
+        ],
+        [
+          17.0,
+          5.0,
+          3.0999999046325684
+        ]
+      ],
+      "cause": "Globally shared grid vertices join diagonally adjacent voxel volumes along edges",
+      "outward_winding_triangles_n": 240036
+    },
+    "support_top_normal": [
+      0.007896404987162821,
+      -0.002832949722148866,
+      0.9999648099729548
+    ],
+    "top_nonoverlap_and_no_hole_inside_supported_tiles": true,
+    "potential_floor_slab_obstacle_overlap_cells_n": 36,
+    "phase2_predicate_predicted_obstacle_voxels_n": 62278,
+    "potential_overlap_min_route_center_distance_lower_m": 3.5192258209721787
+  },
+  "visual_cut_world_z_m": 1.45,
+  "virtual_unknown_guard_segments_n": 2517,
+  "virtual_unknown_guard_collision_enabled": false,
+  "triangle_overlap_scope": "Indexed top faces, exact tile cover, and potential obstacle/floor slab voxel overlap. Triangle intersection across arbitrary non-walkable geometry was not computed."
+}

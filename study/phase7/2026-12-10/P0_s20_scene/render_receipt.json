@@ -1,0 +1,58 @@
+{
+  "renderer": "Isaac Sim 5.0.0 native Hydra RTX viewport",
+  "scene_sha256": "502a353a6faae0bbb5f41bb291c115f66f5b7e960aa98a3a5dbeb95ed1a3404f",
+  "overlay_changes": "Ephemeral USD session visibility and LiDAR glyph style only",
+  "frame_verification": "New native viewport per view, synchronized Hydra frame callbacks, discarded warm-up capture",
+  "shots": [
+    {
+      "file": "s20_01_overview.png",
+      "sha256": "0c22f94ca3608bde00175050a8905de7b9eadb3e93b920b2d09339e0dd7e36f2",
+      "camera_prim": "/World/Cameras/Global",
+      "width": 960,
+      "height": 600,
+      "rgb_std": 25.53924037383764,
+      "view": "Measured volumetric cutaway, planned route and historical PhysX trace",
+      "render_product": "/Render/OmniverseKit/HydraTextures/omni_kit_widget_viewport_ViewportTexture_1"
+    },
+    {
+      "file": "s20_02_patrol_area.png",
+      "sha256": "11966c543980f73b0da9c1d174f4a5f447f3a90b376d1f92c71f0cd4d74b930f",
+      "camera_prim": "/World/Cameras/Patrol",
+      "width": 960,
+      "height": 600,
+      "rgb_std": 41.13684730402844,
+      "view": "Local patrol region, measured obstacles and virtual boundary dashes",
+      "render_product": "/Render/OmniverseKit/HydraTextures/omni_kit_widget_viewport_ViewportTexture_2"
+    },
+    {
+      "file": "s20_03_robot_contact_view.png",
+      "sha256": "5647a143e4534f535db5183b1f37680bc8020cf146b31a1db59964d538a759db",
+      "camera_prim": "/World/Cameras/RobotAndFloor",
+      "width": 960,
+      "height": 600,
+      "rgb_std": 32.37130732064675,
+      "view": "Authored static initial pose of the Phase VI Burger",
+      "render_product": "/Render/OmniverseKit/HydraTextures/omni_kit_widget_viewport_ViewportTexture_3"
+    },
+    {
+      "file": "s20_04_tristate_and_guard.png",
+      "sha256": "bb5f37cb5a0cf2d35c49365876719e1ba32e3af33da85b9f78b48f13cda033df",
+      "camera_prim": "/World/Cameras/NearGroundMap",
+      "width": 960,
+      "height": 600,
+      "rgb_std": 60.05030860672088,
+      "view": "Phase VI near-floor Free/Occupied/Unknown diagnostic layer",
+      "render_product": "/Render/OmniverseKit/HydraTextures/omni_kit_widget_viewport_ViewportTexture_4"
+    },
+    {
+      "file": "s20_05_lidar_survey.png",
+      "sha256": "768faaf1b6ac61b35b7429b748e52be47186c9919cdaa1b77cd445e25c1a012a",
+      "camera_prim": "/World/Cameras/Lidar",
+      "width": 960,
+      "height": 600,
+      "rgb_std": 21.09762300821188,
+      "view": "Measured LiDAR return positions with enlarged glyphs and height pseudocolor",
+      "render_product": "/Render/OmniverseKit/HydraTextures/omni_kit_widget_viewport_ViewportTexture_5"
+    }
+  ]
+}

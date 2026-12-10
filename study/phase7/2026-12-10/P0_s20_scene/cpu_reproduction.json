@@ -1,0 +1,101 @@
+{
+  "source_run": "p0_s20_001",
+  "independent_run": "p0_reopen_001",
+  "compared": {
+    "s20_patrol_scene.usdc": {
+      "original_sha256": "502a353a6faae0bbb5f41bb291c115f66f5b7e960aa98a3a5dbeb95ed1a3404f",
+      "rebuild_sha256": "502a353a6faae0bbb5f41bb291c115f66f5b7e960aa98a3a5dbeb95ed1a3404f",
+      "matched": true
+    },
+    "phase6_measured_scene.usdc": {
+      "original_sha256": "924361507dbb54a76e511fffd9c4482390d54f624a3b99019639889566e939ed",
+      "rebuild_sha256": "924361507dbb54a76e511fffd9c4482390d54f624a3b99019639889566e939ed",
+      "matched": true
+    },
+    "burger_dynamics.usda": {
+      "original_sha256": "929e0180f277ca0950b03cad22796fbb888065157166cf93825e5430b1f732bc",
+      "rebuild_sha256": "929e0180f277ca0950b03cad22796fbb888065157166cf93825e5430b1f732bc",
+      "matched": true
+    },
+    "model.json": {
+      "original_sha256": "272d506117870acef1474aaa17054cf54b89bbd27d5ecc90a7e052cb3892105d",
+      "rebuild_sha256": "272d506117870acef1474aaa17054cf54b89bbd27d5ecc90a7e052cb3892105d",
+      "matched": true
+    },
+    "replay.json": {
+      "original_sha256": "0dfa2625c450b41d363164574eb5740a080d7ee445cc63f5a6755ec47ab26593",
+      "rebuild_sha256": "0dfa2625c450b41d363164574eb5740a080d7ee445cc63f5a6755ec47ab26593",
+      "matched": true
+    },
+    "costmap.npz": {
+      "original_sha256": "f50e53a21787ce5499da434ab537d19dd151b4d1deb901d8fa98a34151e14457",
+      "rebuild_sha256": "f50e53a21787ce5499da434ab537d19dd151b4d1deb901d8fa98a34151e14457",
+      "matched": true
+    },
+    "occupancy.npz": {
+      "original_sha256": "a3bdf5b5a4f531b16255c71992677c6788d4910559a6c8d59eb5548076b091d7",
+      "rebuild_sha256": "a3bdf5b5a4f531b16255c71992677c6788d4910559a6c8d59eb5548076b091d7",
+      "matched": true
+    },
+    "traversability.npz": {
+      "original_sha256": "f6b2662907948d712da6ecb74cb534a670eae2251ac1fafe49adf658601ee0c3",
+      "rebuild_sha256": "f6b2662907948d712da6ecb74cb534a670eae2251ac1fafe49adf658601ee0c3",
+      "matched": true
+    },
+    "survey_poses.csv": {
+      "original_sha256": "eb1e81cc9616bca1ce69fc2785c7ccb058b46b8eb51134fe6ef7e57e250ead5c",
+      "rebuild_sha256": "eb1e81cc9616bca1ce69fc2785c7ccb058b46b8eb51134fe6ef7e57e250ead5c",
+      "matched": true
+    },
+    "coordinates.json": {
+      "original_sha256": "a61a5f5a2738fd58c9f89ebff0a865cd3a94f9e77a0cf2c58dee0b05522b9217",
+      "rebuild_sha256": "a61a5f5a2738fd58c9f89ebff0a865cd3a94f9e77a0cf2c58dee0b05522b9217",
+      "matched": true
+    },
+    "assembly_inputs.npz": {
+      "original_sha256": "1bdcb2e375d5d143cdd9b53efffb318f459f9d00be93c73e7a2bb7164a83cf11",
+      "rebuild_sha256": "1bdcb2e375d5d143cdd9b53efffb318f459f9d00be93c73e7a2bb7164a83cf11",
+      "matched": true
+    },
+    "composition.json": {
+      "original_sha256": "dc51471b4c460acfcd9d23e8680c5be04dd67c916ea376018dc9b2f4b22286a3",
+      "rebuild_sha256": "dc51471b4c460acfcd9d23e8680c5be04dd67c916ea376018dc9b2f4b22286a3",
+      "matched": true
+    },
+    "input_assets.json": {
+      "original_sha256": "2d87ed15db710e3673550de603f44ce42d03ff490544f1760de4c7cac3e59478",
+      "rebuild_sha256": "2d87ed15db710e3673550de603f44ce42d03ff490544f1760de4c7cac3e59478",
+      "matched": true
+    },
+    "scene_preflight.json": {
+      "original_sha256": "37133ee40a3e2bb69971e0a578fd4902db5c5f0142469c2aed4b637604dc7ed1",
+      "rebuild_sha256": "37133ee40a3e2bb69971e0a578fd4902db5c5f0142469c2aed4b637604dc7ed1",
+      "matched": true
+    },
+    "scene_validation.json": {
+      "original_sha256": "4784338fd4dc69f8fe77d325da8b6f7766daa08697d1d182633f6e9a164c09ad",
+      "rebuild_sha256": "4784338fd4dc69f8fe77d325da8b6f7766daa08697d1d182633f6e9a164c09ad",
+      "matched": true
+    },
+    "settle_state.csv": {
+      "original_sha256": "cbe705ec1ad5a9e6b7f52c560357f5680bb376e82825d56e7995dbfb2b383447",
+      "rebuild_sha256": "cbe705ec1ad5a9e6b7f52c560357f5680bb376e82825d56e7995dbfb2b383447",
+      "matched": true
+    },
+    "settle_contacts.csv": {
+      "original_sha256": "5e2a123e4374bb8442eaa87e9ddbade09b9b766285c73726b0291ba8943aca48",
+      "rebuild_sha256": "5e2a123e4374bb8442eaa87e9ddbade09b9b766285c73726b0291ba8943aca48",
+      "matched": true
+    },
+    "passive_settle_state.csv": {
+      "original_sha256": "64adeb5530d91702f7ac57c087436f2f8e51e9c74156df57a6486fa9d92e073c",
+      "rebuild_sha256": "64adeb5530d91702f7ac57c087436f2f8e51e9c74156df57a6486fa9d92e073c",
+      "matched": true
+    },
+    "passive_settle_contacts.csv": {
+      "original_sha256": "cb11fe7db96f0ec2b29e323726ae76d8294b02d10dbc3cc2d38cc36567661424",
+      "rebuild_sha256": "cb11fe7db96f0ec2b29e323726ae76d8294b02d10dbc3cc2d38cc36567661424",
+      "matched": true
+    }
+  }
+}
