@@ -1,0 +1,117 @@
+{
+  "native_captures": {
+    "closed_loop": {
+      "case": "closed_loop",
+      "images_rehashed": 891,
+      "source_states": 445,
+      "max_eye_error_m": 1.2717264309667843e-14,
+      "max_unit_direction_error": 1.3415055304709119e-15,
+      "max_follow_camera_step_m": 0.013381611039697908,
+      "max_follow_turn_deg": 0.20563138864298244,
+      "follow_offset_switches": 0,
+      "first_last_ticks": [
+        0,
+        3550
+      ],
+      "native_fps": 15,
+      "native_resolution": [
+        1280,
+        720
+      ]
+    },
+    "narrow_measured_stable": {
+      "case": "narrow_measured",
+      "images_rehashed": 358,
+      "source_states": 179,
+      "max_eye_error_m": 2.886579864025407e-15,
+      "max_unit_direction_error": 6.425880329391634e-16,
+      "max_follow_camera_step_m": 0.013368688944175932,
+      "max_follow_turn_deg": 0.1998035634922389,
+      "follow_offset_switches": 0,
+      "first_last_ticks": [
+        0,
+        1423
+      ],
+      "native_fps": 15,
+      "native_resolution": [
+        1280,
+        720
+      ]
+    },
+    "dynamic_obstacle": {
+      "case": "dynamic_obstacle",
+      "images_rehashed": 632,
+      "source_states": 316,
+      "max_eye_error_m": 6.466036496704424e-15,
+      "max_unit_direction_error": 5.087681048627601e-16,
+      "max_follow_camera_step_m": 0.013379098503135256,
+      "max_follow_turn_deg": 0.18695905317365244,
+      "follow_offset_switches": 0,
+      "first_last_ticks": [
+        0,
+        2516
+      ],
+      "native_fps": 15,
+      "native_resolution": [
+        1280,
+        720
+      ]
+    },
+    "video_control_001": {
+      "case": "control_no_obstacle",
+      "images_rehashed": 120,
+      "source_states": 120,
+      "max_eye_error_m": 6.420123230733026e-15,
+      "max_unit_direction_error": 5.087681048627601e-16,
+      "max_follow_camera_step_m": 0.013381611039697908,
+      "max_follow_turn_deg": 0.08625634213984083,
+      "follow_offset_switches": 0,
+      "first_last_ticks": [
+        0,
+        945
+      ],
+      "native_fps": 15,
+      "native_resolution": [
+        1280,
+        720
+      ]
+    }
+  },
+  "decoded_movies": {
+    "s20_isaacsim_patrol_demo.mp4": {
+      "decoded_frames": 2391,
+      "duration_s": 79.7,
+      "source_map_verified": true
+    },
+    "normal_patrol.mp4": {
+      "decoded_frames": 890,
+      "duration_s": 29.666666666666668,
+      "source_map_verified": true
+    },
+    "dynamic_obstacle_replan.mp4": {
+      "decoded_frames": 631,
+      "duration_s": 21.033333333333335,
+      "source_map_verified": true
+    },
+    "top_down_route.mp4": {
+      "decoded_frames": 631,
+      "duration_s": 21.033333333333335,
+      "source_map_verified": true
+    },
+    "robot_view.mp4": {
+      "decoded_frames": 890,
+      "duration_s": 29.666666666666668,
+      "source_map_verified": true
+    },
+    "narrow_passage_raw.mp4": {
+      "decoded_frames": 358,
+      "duration_s": 11.933333333333334,
+      "source_map_verified": true
+    },
+    "no_obstacle_control.mp4": {
+      "decoded_frames": 238,
+      "duration_s": 7.933333333333334,
+      "source_map_verified": true
+    }
+  }
+}

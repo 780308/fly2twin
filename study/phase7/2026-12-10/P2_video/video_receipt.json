@@ -1,0 +1,411 @@
+{
+  "encoder": "ffmpeg version 7.0.2-static https://johnvansickle.com/ffmpeg/  Copyright (c) 2000-2024 the FFmpeg developers",
+  "presentation": "Native Isaac Sim viewport frames with Chinese annotations and explicitly marked playback speed.",
+  "temporal_resampling": "Hold each genuine source image until its next presentation timestamp. No motion interpolation.",
+  "spatial_resampling": "Lanczos resizing to the delivery resolution. Source dimensions are recorded in the capture receipts.",
+  "dynamic_event_cross_reference": {
+    "file": "dynamic_event_video_cross_reference.csv",
+    "sha256": "c2c2bddf90b31aa6b384d5474b1f3771e60206ff9c308701acfebe05827f9b42"
+  },
+  "media": [
+    {
+      "file": "s20_isaacsim_patrol_demo.mp4",
+      "sha256": "d61fb3c6a425a6ef1d9179987ff04a044922ba34851ce72496f27b250998d323",
+      "video_codec": "h264",
+      "width": 1920,
+      "height": 1080,
+      "encoded_fps": 30,
+      "encoded_frames": 2391,
+      "duration_s": 79.7,
+      "frame_map": "s20_isaacsim_patrol_demo.frames.csv",
+      "frame_map_sha256": "82ff7ab4b9935385d7c77b660a9042890c2c0a4bb47b2aab0c47581d1e7c0653",
+      "ass_subtitles": "s20_isaacsim_patrol_demo.ass",
+      "clips": [
+        {
+          "clip": 1,
+          "capture_case": "closed_loop",
+          "viewport": "overview",
+          "capture_run": "/home/dongxianghong/projects/fly2twin_work/phase7_20261210/video_release_002/closed_loop",
+          "video_frames_half_open": [
+            0,
+            240
+          ],
+          "video_seconds_half_open": [
+            0.0,
+            8.0
+          ],
+          "mapped_physics_tick_first_last": [
+            0,
+            0
+          ],
+          "capture_rate_fps": 15,
+          "playback_speed": 0,
+          "capture_receipt_sha256": "4f296e1114575e6edcb1945371993a4ca712b2fff7f1c9c1fbb79240c8999de0"
+        },
+        {
+          "clip": 2,
+          "capture_case": "closed_loop",
+          "viewport": "follow",
+          "capture_run": "/home/dongxianghong/projects/fly2twin_work/phase7_20261210/video_release_002/closed_loop",
+          "video_frames_half_open": [
+            240,
+            952
+          ],
+          "video_seconds_half_open": [
+            8.0,
+            31.733333333333334
+          ],
+          "mapped_physics_tick_first_last": [
+            0,
+            3550
+          ],
+          "capture_rate_fps": 15,
+          "playback_speed": 1.25,
+          "capture_receipt_sha256": "4f296e1114575e6edcb1945371993a4ca712b2fff7f1c9c1fbb79240c8999de0"
+        },
+        {
+          "clip": 3,
+          "capture_case": "narrow_measured",
+          "viewport": "follow",
+          "capture_run": "/home/dongxianghong/projects/fly2twin_work/phase7_20261210/video_release_002/narrow_measured_stable",
+          "video_frames_half_open": [
+            952,
+            1310
+          ],
+          "video_seconds_half_open": [
+            31.733333333333334,
+            43.666666666666664
+          ],
+          "mapped_physics_tick_first_last": [
+            0,
+            1423
+          ],
+          "capture_rate_fps": 15,
+          "playback_speed": 1.0,
+          "capture_receipt_sha256": "a72e625b96320045b50aed7a196a8a89f07d9d76652bc705d39c06fc2593d4bf"
+        },
+        {
+          "clip": 4,
+          "capture_case": "dynamic_obstacle",
+          "viewport": "follow",
+          "capture_run": "/home/dongxianghong/projects/fly2twin_work/phase7_20261210/video_release_002/dynamic_obstacle",
+          "video_frames_half_open": [
+            1310,
+            1338
+          ],
+          "video_seconds_half_open": [
+            43.666666666666664,
+            44.6
+          ],
+          "mapped_physics_tick_first_last": [
+            0,
+            104
+          ],
+          "capture_rate_fps": 15,
+          "playback_speed": 1.0,
+          "capture_receipt_sha256": "e2f65c422fe16aacebc345ead945fd6e755a37338f0062484a9f4c1eb2932c06"
+        },
+        {
+          "clip": 5,
+          "capture_case": "dynamic_obstacle",
+          "viewport": "follow",
+          "capture_run": "/home/dongxianghong/projects/fly2twin_work/phase7_20261210/video_release_002/dynamic_obstacle",
+          "video_frames_half_open": [
+            1338,
+            1578
+          ],
+          "video_seconds_half_open": [
+            44.6,
+            52.6
+          ],
+          "mapped_physics_tick_first_last": [
+            112,
+            344
+          ],
+          "capture_rate_fps": 15,
+          "playback_speed": 0.25,
+          "capture_receipt_sha256": "e2f65c422fe16aacebc345ead945fd6e755a37338f0062484a9f4c1eb2932c06"
+        },
+        {
+          "clip": 6,
+          "capture_case": "dynamic_obstacle",
+          "viewport": "follow",
+          "capture_run": "/home/dongxianghong/projects/fly2twin_work/phase7_20261210/video_release_002/dynamic_obstacle",
+          "video_frames_half_open": [
+            1578,
+            2121
+          ],
+          "video_seconds_half_open": [
+            52.6,
+            70.7
+          ],
+          "mapped_physics_tick_first_last": [
+            352,
+            2516
+          ],
+          "capture_rate_fps": 15,
+          "playback_speed": 1.0,
+          "capture_receipt_sha256": "e2f65c422fe16aacebc345ead945fd6e755a37338f0062484a9f4c1eb2932c06"
+        },
+        {
+          "clip": 7,
+          "capture_case": "dynamic_obstacle",
+          "viewport": "top",
+          "capture_run": "/home/dongxianghong/projects/fly2twin_work/phase7_20261210/video_release_002/dynamic_obstacle",
+          "video_frames_half_open": [
+            2121,
+            2301
+          ],
+          "video_seconds_half_open": [
+            70.7,
+            76.7
+          ],
+          "mapped_physics_tick_first_last": [
+            1800,
+            2516
+          ],
+          "capture_rate_fps": 15,
+          "playback_speed": 1.0,
+          "capture_receipt_sha256": "e2f65c422fe16aacebc345ead945fd6e755a37338f0062484a9f4c1eb2932c06"
+        },
+        {
+          "clip": 8,
+          "capture_case": "dynamic_obstacle",
+          "viewport": "top",
+          "capture_run": "/home/dongxianghong/projects/fly2twin_work/phase7_20261210/video_release_002/dynamic_obstacle",
+          "video_frames_half_open": [
+            2301,
+            2391
+          ],
+          "video_seconds_half_open": [
+            76.7,
+            79.7
+          ],
+          "mapped_physics_tick_first_last": [
+            2516,
+            2516
+          ],
+          "capture_rate_fps": 15,
+          "playback_speed": 0,
+          "capture_receipt_sha256": "e2f65c422fe16aacebc345ead945fd6e755a37338f0062484a9f4c1eb2932c06"
+        }
+      ]
+    },
+    {
+      "file": "normal_patrol.mp4",
+      "sha256": "728024a7ef40f577b140acf12a07b132ca911ae30f73971de0ffebef54a11363",
+      "video_codec": "h264",
+      "width": 1920,
+      "height": 1080,
+      "encoded_fps": 30,
+      "encoded_frames": 890,
+      "duration_s": 29.666666666666668,
+      "frame_map": "normal_patrol.frames.csv",
+      "frame_map_sha256": "9cc97309a153b765c70a6f865ec8edebfed93ca2af6c43251a931bce641f8221",
+      "ass_subtitles": "normal_patrol.ass",
+      "clips": [
+        {
+          "clip": 1,
+          "capture_case": "closed_loop",
+          "viewport": "follow",
+          "capture_run": "/home/dongxianghong/projects/fly2twin_work/phase7_20261210/video_release_002/closed_loop",
+          "video_frames_half_open": [
+            0,
+            890
+          ],
+          "video_seconds_half_open": [
+            0.0,
+            29.666666666666668
+          ],
+          "mapped_physics_tick_first_last": [
+            0,
+            3550
+          ],
+          "capture_rate_fps": 15,
+          "playback_speed": 1.0,
+          "capture_receipt_sha256": "4f296e1114575e6edcb1945371993a4ca712b2fff7f1c9c1fbb79240c8999de0"
+        }
+      ]
+    },
+    {
+      "file": "dynamic_obstacle_replan.mp4",
+      "sha256": "b41cf949ed21e35a95561274c1ff2b41d1297e37a6c0463f7d031a474934ea69",
+      "video_codec": "h264",
+      "width": 1920,
+      "height": 1080,
+      "encoded_fps": 30,
+      "encoded_frames": 631,
+      "duration_s": 21.033333333333335,
+      "frame_map": "dynamic_obstacle_replan.frames.csv",
+      "frame_map_sha256": "d0d1ba04a7ed234fa76537dd0442cc5844229b3ff2ea6a44d3f7a04a09790d81",
+      "ass_subtitles": "dynamic_obstacle_replan.ass",
+      "clips": [
+        {
+          "clip": 1,
+          "capture_case": "dynamic_obstacle",
+          "viewport": "follow",
+          "capture_run": "/home/dongxianghong/projects/fly2twin_work/phase7_20261210/video_release_002/dynamic_obstacle",
+          "video_frames_half_open": [
+            0,
+            631
+          ],
+          "video_seconds_half_open": [
+            0.0,
+            21.033333333333335
+          ],
+          "mapped_physics_tick_first_last": [
+            0,
+            2516
+          ],
+          "capture_rate_fps": 15,
+          "playback_speed": 1.0,
+          "capture_receipt_sha256": "e2f65c422fe16aacebc345ead945fd6e755a37338f0062484a9f4c1eb2932c06"
+        }
+      ]
+    },
+    {
+      "file": "top_down_route.mp4",
+      "sha256": "fc18e3dd447c8be3f77b11217989a16192cbfebe1811d5decd1fc79ebb20ca10",
+      "video_codec": "h264",
+      "width": 1920,
+      "height": 1080,
+      "encoded_fps": 30,
+      "encoded_frames": 631,
+      "duration_s": 21.033333333333335,
+      "frame_map": "top_down_route.frames.csv",
+      "frame_map_sha256": "c0ce557c6aa66a98620e002ab2121960d0746d7e928983c9fee0f956a277439d",
+      "ass_subtitles": "top_down_route.ass",
+      "clips": [
+        {
+          "clip": 1,
+          "capture_case": "dynamic_obstacle",
+          "viewport": "top",
+          "capture_run": "/home/dongxianghong/projects/fly2twin_work/phase7_20261210/video_release_002/dynamic_obstacle",
+          "video_frames_half_open": [
+            0,
+            631
+          ],
+          "video_seconds_half_open": [
+            0.0,
+            21.033333333333335
+          ],
+          "mapped_physics_tick_first_last": [
+            0,
+            2516
+          ],
+          "capture_rate_fps": 15,
+          "playback_speed": 1.0,
+          "capture_receipt_sha256": "e2f65c422fe16aacebc345ead945fd6e755a37338f0062484a9f4c1eb2932c06"
+        }
+      ]
+    },
+    {
+      "file": "robot_view.mp4",
+      "sha256": "813a10ac42a999d8ce1f7397e12869ca22c4b97d36b776835eadce9aaf2579c7",
+      "video_codec": "h264",
+      "width": 1920,
+      "height": 1080,
+      "encoded_fps": 30,
+      "encoded_frames": 890,
+      "duration_s": 29.666666666666668,
+      "frame_map": "robot_view.frames.csv",
+      "frame_map_sha256": "e04ba9cb3122c17240421979d5c5533cb3b57e0ae12441d331612c8f4feaf3d6",
+      "ass_subtitles": "robot_view.ass",
+      "clips": [
+        {
+          "clip": 1,
+          "capture_case": "closed_loop",
+          "viewport": "robot",
+          "capture_run": "/home/dongxianghong/projects/fly2twin_work/phase7_20261210/video_release_002/closed_loop",
+          "video_frames_half_open": [
+            0,
+            890
+          ],
+          "video_seconds_half_open": [
+            0.0,
+            29.666666666666668
+          ],
+          "mapped_physics_tick_first_last": [
+            0,
+            3550
+          ],
+          "capture_rate_fps": 15,
+          "playback_speed": 1.0,
+          "capture_receipt_sha256": "4f296e1114575e6edcb1945371993a4ca712b2fff7f1c9c1fbb79240c8999de0"
+        }
+      ]
+    },
+    {
+      "file": "narrow_passage_raw.mp4",
+      "sha256": "b4ed92a2936e5c7a8655ac27246b8b9bc43cf188a004babb80d1e029047bd710",
+      "video_codec": "h264",
+      "width": 1920,
+      "height": 1080,
+      "encoded_fps": 30,
+      "encoded_frames": 358,
+      "duration_s": 11.933333333333334,
+      "frame_map": "narrow_passage_raw.frames.csv",
+      "frame_map_sha256": "bcbcccb864141e1877bf93fd9aafe0e10814885d8657bf8de3c6943a8804279a",
+      "ass_subtitles": null,
+      "clips": [
+        {
+          "clip": 1,
+          "capture_case": "narrow_measured",
+          "viewport": "follow",
+          "capture_run": "/home/dongxianghong/projects/fly2twin_work/phase7_20261210/video_release_002/narrow_measured_stable",
+          "video_frames_half_open": [
+            0,
+            358
+          ],
+          "video_seconds_half_open": [
+            0.0,
+            11.933333333333334
+          ],
+          "mapped_physics_tick_first_last": [
+            0,
+            1423
+          ],
+          "capture_rate_fps": 15,
+          "playback_speed": 1.0,
+          "capture_receipt_sha256": "a72e625b96320045b50aed7a196a8a89f07d9d76652bc705d39c06fc2593d4bf"
+        }
+      ]
+    },
+    {
+      "file": "no_obstacle_control.mp4",
+      "sha256": "3adf091f3346e639fb8975c48e068feb52d5c967af4e2245744b94c0af2a1c55",
+      "video_codec": "h264",
+      "width": 1920,
+      "height": 1080,
+      "encoded_fps": 30,
+      "encoded_frames": 238,
+      "duration_s": 7.933333333333334,
+      "frame_map": "no_obstacle_control.frames.csv",
+      "frame_map_sha256": "c6fe8f0fd73990bc31d1f61ad20866c734d189632cbef9476ece2921b8a93ee2",
+      "ass_subtitles": "no_obstacle_control.ass",
+      "clips": [
+        {
+          "clip": 1,
+          "capture_case": "control_no_obstacle",
+          "viewport": "follow",
+          "capture_run": "/home/dongxianghong/projects/fly2twin_work/phase7_20261210/video_control_001",
+          "video_frames_half_open": [
+            0,
+            238
+          ],
+          "video_seconds_half_open": [
+            0.0,
+            7.933333333333334
+          ],
+          "mapped_physics_tick_first_last": [
+            0,
+            945
+          ],
+          "capture_rate_fps": 15,
+          "playback_speed": 1.0,
+          "capture_receipt_sha256": "23097f88d182d09756dbae2ff127505c9a5a20aa71ebc0bcabbb94ea946e0885"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+[package]
+title = "Fly2Twin S20 Live Patrol"
+version = "1.0.0"
+
+[dependencies]
+"omni.usd" = {}
+"omni.timeline" = {}
+"omni.physx" = {}
+"omni.physx.tensors" = {}
+"omni.hydra.rtx" = {}
+"omni.kit.viewport.window" = {}
+"omni.kit.viewport.utility" = {}
+"omni.kit.scripting" = {}
+"omni.kit.pip_archive" = {}
+"omni.ui" = {}
+
+[settings]
+app.name = "Fly2TwinS20Live"
+app.fastShutdown = true
+app.vulkan = true
+app.window.enabled = true
+app.window.title = "Fly2Twin S20 | Live PhysX"
+app.window.width = 1250
+app.window.height = 820
+app.renderer.skipWhileMinimized = true
+app.exts.registryEnabled = false
+renderer.multiGpu.enabled = false
+renderer.asyncInit = false
+renderer.gpuEnumeration.glInterop.enabled = false
+rtx.post.aa.op = 0
+rtx.materialDb.syncLoads = true
+
+[settings.app.exts.folders]
+'++' = ["/isaac-sim/exts", "/isaac-sim/extscache", "/isaac-sim/extsDeprecated"]

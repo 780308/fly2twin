@@ -4,3 +4,18 @@ p0_s20_001,P0,packaged S20 USD,Isaac Sim 5 CPU PhysX,passive default settle 240 
 p0_s20_001,P0,packaged S20 USD,Isaac Sim 5 CPU PhysX,zero wheel target support 240 ticks,PASS_SUPPORT_ONLY,P0_s20_scene/scene_validation.json
 p0_reopen_001,P0,independent build from historical inputs,OpenUSD and Isaac Sim 5 CPU PhysX,19 SHA-256 comparisons,PASS,P0_s20_scene/cpu_reproduction.json
 p0_s20_001,P0,packaged S20 USD,Isaac Sim 5 Hydra RTX,5 native camera images,PASS,P0_s20_scene/render_receipt.json
+p1_patrol_001,P1/P2 A,P0 S20; Phase VI Burger,Isaac Sim 5 CPU PhysX,closed_loop,PASS,P1_robot_patrol/metrics/patrol.csv
+p1_patrol_001,P2 B,P0 S20; measured component 3,Isaac Sim 5 CPU PhysX,narrow_measured,PASS,P1_robot_patrol/metrics/implementation_cross_sections_index.json
+p1_patrol_001,P2 B,P0 S20; historical known-space band,Isaac Sim 5 CPU PhysX,narrow_reference,PASS,P1_robot_patrol/metrics/patrol.csv
+p1_patrol_001,P2 C,P0 S20; matched direct route,Isaac Sim 5 CPU PhysX,control_no_obstacle,PASS,P1_robot_patrol/metrics/patrol.csv
+p1_patrol_001,P2 C,P0 S20; identical direct route,Isaac Sim 5 CPU PhysX,dynamic_obstacle,PASS,P1_robot_patrol/metrics/dynamic_events.json
+p1_audit_002,P2 B/C,five raw S20 trajectories and contacts,mesh/grid/pose readback,entire-body swept clearance and paired scans,PASS,P1_robot_patrol/metrics/implementation_actual_sweep_audit.json
+independent_patrol_001,Gate 6,P0 S20 stage; original Phase VI entry,fresh Isaac Sim 5 CPU PhysX,native closed loop and five trajectory readbacks,PASS,P1_robot_patrol/metrics/swept_clearance.json
+p1_reopen_002,Gate 6,P0 S20 stage; 889 render callbacks,fresh Isaac Sim 5 CPU PhysX,closed loop raw SHA comparisons,PASS,P1_robot_patrol/metrics/implementation_a_reopen.json
+teaching_phase7_001,tutorial,private experiment JSON; 0.16 m/s cap,fresh Isaac Sim 5 CPU PhysX,maintainer check of student CLI,PASS,teaching/speed_example.csv
+learner,tutorial,user-edited experiment.json,Isaac Sim 5 CPU PhysX,personal parameter change and interpretation,PENDING,teaching/ISAACSIM_SCENE_TO_ROBOT_TUTORIAL.md
+video_release_002 and video_control_001,P3 capture,P0 S20 and four Phase VII cases,Isaac Sim 5 Hydra RTX + CPU PhysX,2001 original images linked to solver ticks,PASS,P2_video/media_readback.json
+video_delivery_003,Gate 4/5,recorded native frames,H.264 at 30 fps,7 movies and 6029 decoded frames,PASS,P2_video/video_receipt.json
+dynamic_obstacle_gui_UXdqQJl7,Gate 2/6 GUI,P0 S20 and matched case configuration,interactive Isaac Sim 5 CPU PhysX and RTX,421 live viewport states and original telemetry SHA,PASS,P1_robot_patrol/live_view.md
+p4_tum_001,Gate 7,TUM Phase VI frozen metric scan and unchanged S20 robot/controller,Isaac Sim 5 CPU PhysX,closed_loop and narrow from separate processes,PASS,P3_tum_optional/verification.json
+p4_tum_reopen_001,Gate 7,TUM Phase VI replay,Isaac Sim 5 CPU PhysX,repeat both and compare raw trajectories and contacts,PASS,P3_tum_optional/scene_audit.md
