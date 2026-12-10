@@ -2,6 +2,7 @@
 import argparse
 import hashlib
 import json
+import re
 from pathlib import Path
 import shutil
 from zipfile import ZipFile, ZIP_DEFLATED
@@ -34,6 +35,36 @@ def write_zip(target, paths):
             archive.write(source, name)
 
 
+def portable_report(source, output, repo):
+    """Keep the report citations usable after moving the delivery directory."""
+    work = repo.parent / "fly2twin_work"
+    def resolve_link(match):
+        label, target = match.groups()
+        if target.startswith(("https://", "http://", "#")):
+            return match.group(0)
+        path = (source.parent / target).resolve()
+        if path.parent == source.parent and path.suffix == ".md":
+            return f"[{label}]({path.name})"
+        if path.is_relative_to(repo):
+            if path.is_relative_to(source.parent) and path.is_file():
+                dest = output / path.relative_to(source.parent)
+            else:
+                return f"[{label}](https://github.com/780308/fly2twin/blob/main/{path.relative_to(repo).as_posix()})"
+        elif path.is_relative_to(work):
+            if path.suffix in (".usd", ".usda", ".usdc") and "phase8_20261210" in path.parts:
+                return f"[{label}](scene_package.zip)（包内 `{path.name}`）"
+            if not path.is_file() or path.stat().st_size > 4_000_000 or path.suffix in (".mp4", ".zip"):
+                return f"{label}（服务器 `fly2twin_work/{path.relative_to(work)}`）"
+            dest = output / "references" / path.relative_to(work)
+        else:
+            return match.group(0)
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        copy_file(path, dest)
+        return f"[{label}]({dest.relative_to(output).as_posix()})"
+    text = re.sub(r"\[([^]\n]+)\]\(([^()\s]+)\)", resolve_link, source.read_text())
+    (output / source.name).write_text(text)
+
+
 def bundle(spec, repo, output):
     final = Path(spec["run"])
     media = Path(spec["film"])
@@ -54,7 +85,7 @@ def bundle(spec, repo, output):
         raise ValueError("Trajectory hash differs from recorded frames")
     copy_file(traj,output/"trajectory.csv")
     for name in ("experiment_report.md","scene_alignment_report.md","robot_asset_report.md","independent_review.md","reproduce.md"):
-        copy_file(repo/"study/phase8"/name,output/name)
+        portable_report(repo/"study/phase8"/name,output,repo)
     for name,path in spec["images"].items():
         with Image.open(path) as img:
             img.thumbnail((1600,900))

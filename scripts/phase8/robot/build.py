@@ -1,5 +1,6 @@
 """Compose a portable visual Burger on the frozen dynamic links of the measured room."""
 import argparse
+import hashlib
 import json
 import shutil
 from pathlib import Path
@@ -184,6 +185,9 @@ def build(scene, sources, package, description):
             "visual_bounds_in_base_m": [combined.min(0).tolist(), combined.max(0).tolist()],
             "collider_upright_radius_m":cfg["envelope_radius_m"],"visual_support_radius_m":ball.GetRadiusAttr().Get()}
     (package/"robot_geometry.json").write_text(json.dumps(info,indent=2)+"\n")
+    lines = [f"{hashlib.sha256(path.read_bytes()).hexdigest()}  ./{path.relative_to(package)}\n"
+             for path in sorted(package.rglob("*")) if path.is_file()]
+    (package/"inputs.sha256").write_text("".join(lines))
 
 
 if __name__ == "__main__":
