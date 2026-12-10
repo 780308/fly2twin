@@ -1,0 +1,85 @@
+"""Assemble a portable offline film, audit receipts, matching source and USD project."""
+import argparse
+import hashlib
+import json
+from pathlib import Path
+import shutil
+from zipfile import ZipFile, ZIP_DEFLATED
+
+from PIL import Image
+from showcase import build
+
+
+def copy_file(source, target):
+    if not source.is_file():
+        raise FileNotFoundError(source)
+    shutil.copyfile(source, target)
+
+
+def tree_files(root):
+    return sorted(p for p in root.rglob("*") if p.is_file() and "__pycache__" not in p.parts and p.suffix != ".pyc")
+
+
+def digest(path):
+    h = hashlib.sha256()
+    with path.open("rb") as f:
+        for b in iter(lambda: f.read(1024*1024), b""):
+            h.update(b)
+    return h.hexdigest()
+
+
+def write_zip(target, paths):
+    with ZipFile(target, "x", ZIP_DEFLATED, compresslevel=5) as archive:
+        for source, name in paths:
+            archive.write(source, name)
+
+
+def bundle(spec, repo, output):
+    final = Path(spec["run"])
+    media = Path(spec["film"])
+    package = Path(spec["package"])
+    data = json.loads((final/"physics_validation.json").read_text())
+    capture = json.loads((final/"capture_receipt.json").read_text())
+    if data["status"] != "PASS":
+        raise ValueError("Formal run failed its physics checks")
+    output.mkdir()
+    copy_file(media, output/"robot_patrol_real_scene_final.mp4")
+    if spec.get("technical"):
+        copy_file(Path(spec["technical"]),output/"robot_patrol_technical_demo.mp4")
+    for key in ("capture_receipt.json","physics_validation.json","native_frames.jsonl"):
+        copy_file(final/key,output/key)
+    copy_file(Path(spec["video_receipt"]),output/"video_receipt.json")
+    traj = final/capture["trajectory_file"]
+    if digest(traj) != capture["trajectory_sha256"]:
+        raise ValueError("Trajectory hash differs from recorded frames")
+    copy_file(traj,output/"trajectory.csv")
+    for name in ("experiment_report.md","scene_alignment_report.md","robot_asset_report.md","independent_review.md","reproduce.md"):
+        copy_file(repo/"study/phase8"/name,output/name)
+    for name,path in spec["images"].items():
+        with Image.open(path) as img:
+            img.thumbnail((1600,900))
+            img.convert("RGB").save(output/(name+".webp"), quality=89, method=4)
+    write_zip(output/"scene_package.zip", ((p,p.relative_to(package)) for p in tree_files(package)))
+    source_roots = ["scripts/phase6","scripts/phase7","scripts/phase8","study/phase6/2026-12-08/P0_robot_model/robot_description"]
+    write_zip(output/"source.zip", ((p,p.relative_to(repo)) for r in source_roots for p in tree_files(repo/r)))
+    evidence = []
+    for group, location in spec["evidence"].items():
+        path = Path(location)
+        if not path.is_dir():
+            raise FileNotFoundError(path)
+        files = [p for p in tree_files(path) if p.suffix in {".json",".jsonl",".csv",".txt",".log",".sha256",".npz",".md"}]
+        evidence.extend((p,Path(group)/p.relative_to(path)) for p in files)
+    write_zip(output/"evidence.zip",evidence)
+    build(output)
+    with (output/"artifacts.sha256").open("x") as f:
+        for p in tree_files(output):
+            if p.name != "artifacts.sha256":
+                f.write(f"{digest(p)}  {p.relative_to(output)}\n")
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("spec",type=Path)
+    parser.add_argument("new_output",type=Path)
+    args = parser.parse_args()
+    bundle(json.loads(args.spec.read_text()),Path(__file__).resolve().parents[3],args.new_output)
