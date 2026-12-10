@@ -1,11 +1,62 @@
 """Scout measured-only image coverage on the CPU. These are geometry diagnostics."""
 import argparse
+import csv
 import json
 from pathlib import Path
 
 import numpy as np
 import open3d as o3d
 from PIL import Image, ImageDraw
+
+
+def heldout_floor(scene, survey):
+    """Compare a local grid against Kinect measurements excluded before TSDF fusion."""
+    with np.load(survey / "survey.npz") as frozen:
+        poses, heldout, intrinsic = frozen["depth_c2w"], frozen["holdout"], frozen["K"]
+    with (survey / "frames.csv").open() as stream:
+        frames = list(csv.DictReader(stream))
+    capture = survey.parent / "input/rgbd_dataset_freiburg1_room"
+    grid = np.array([[x, y, 0.] for x in np.arange(1.04, 1.29, .025)
+                     for y in np.arange(-1., -.67, .025)])
+    measurements = []
+    for idx in heldout:
+        camera = poses[idx]
+        inv = np.linalg.inv(camera)
+        optical = grid @ inv[:3, :3].T + inv[:3, 3]
+        pixel = optical @ intrinsic.T
+        xy = np.rint(pixel[:, :2] / pixel[:, 2:3]).astype(int)
+        in_frame = ((optical[:, 2] > .05) & (xy[:, 0] >= 4) & (xy[:, 0] < 636) &
+                    (xy[:, 1] >= 4) & (xy[:, 1] < 476))
+        if not in_frame.any():
+            continue
+        eye = np.tile(camera[:3, 3], (len(grid), 1))
+        rays = o3d.core.Tensor(np.float32(np.c_[eye, grid-eye]))
+        fraction = scene.cast_rays(rays, nthreads=2)["t_hit"].numpy()
+        # Determine visibility from fused geometry, without consulting held-out depth.
+        visible = in_frame & np.isfinite(fraction) & (abs((fraction-1)*optical[:, 2]) < .06)
+        if not visible.any():
+            continue
+        depth = np.asarray(Image.open(capture / frames[idx]["depth"]), dtype=float) / 5000.
+        projected = xy[visible]
+        actual = depth[projected[:, 1], projected[:, 0]]
+        measured = actual > 0
+        plane = optical[visible, 2][measured]
+        actual = actual[measured]
+        mesh = fraction[visible][measured] * plane
+        measurements.append({
+            "held_out_frame_id": int(idx),
+            "raw_depth_frame": frames[idx]["depth"],
+            "in_fov": int(in_frame.sum()), "surface_visible": int(visible.sum()),
+            "valid_measured_depth": int(measured.sum()),
+            "measured_minus_plane_depth_p05_p50_p95_m":
+                np.percentile(actual-plane, [5, 50, 95]).tolist() if len(plane) else None,
+            "absolute_tsdf_to_measured_depth_p50_p95_m":
+                np.percentile(abs(actual-mesh), [50, 95]).tolist() if len(plane) else None,
+        })
+    return {"frozen_heldout_frames":len(heldout), "grid_samples": len(grid),
+            "grid_extents_xy_m":[grid[:, :2].min(0).tolist(), grid[:, :2].max(0).tolist()],
+            "grid_step_m": .025, "target_ground_z_m": 0., "visibility_window_optical_m": .06,
+            "frames":measurements}
 
 
 def evaluate(survey, output):
@@ -53,6 +104,7 @@ def evaluate(survey, output):
     output.mkdir(parents=True,exist_ok=False)
     tile.save(output / "cpu_coverage.jpg")
     (output / "rays.json").write_text(json.dumps(rows, indent=2)+"\n")
+    (output / "heldout_floor.json").write_text(json.dumps(heldout_floor(scene, survey), indent=2)+"\n")
 
 
 if __name__ == "__main__":
