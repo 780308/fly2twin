@@ -1,0 +1,33 @@
+{
+  "package": "../fly2twin_work/phase8_20261210/package_001",
+  "run": "../fly2twin_work/phase8_20261210/film_record_001",
+  "film": "../fly2twin_work/phase8_20261210/film_delivery_001/robot_patrol_real_scene_final.mp4",
+  "video_receipt": "../fly2twin_work/phase8_20261210/film_delivery_001/video_receipt.json",
+  "technical": "../fly2twin_work/phase8_20261210/technical_001/robot_patrol_technical_demo.mp4",
+  "images": {
+    "original": "../fly2twin_work/phase8_20261210/scene_001/camera_rgb_reference.jpg",
+    "source_view": "../fly2twin_work/phase8_20261210/film_robot_candidate_preview_001/original_173.png",
+    "room": "../fly2twin_work/phase8_20261210/film_robot_preview_001/01_room.png",
+    "robot": "../fly2twin_work/phase8_20261210/film_robot_preview_001/02_patrol_start.png",
+    "floor": "../fly2twin_work/phase8_20261210/film_robot_preview_001/03_floor_and_furniture.png",
+    "overlay": "../fly2twin_work/phase8_20261210/film_robot_preview_001/04_collision_overlay.png",
+    "poster": "../fly2twin_work/phase8_20261210/film_delivery_001/review/decoded_02.png",
+    "technical": "../fly2twin_work/phase8_20261210/technical_001/poster.png",
+    "underbody": "../fly2twin_work/phase8_20261210/film_support_preview_001/02_wheels_and_support.png",
+    "support": "../fly2twin_work/phase8_20261210/film_support_preview_001/03_support_socket.png"
+  },
+  "evidence": {
+    "record": "../fly2twin_work/phase8_20261210/film_record_001",
+    "video": "../fly2twin_work/phase8_20261210/film_delivery_001",
+    "static": "../fly2twin_work/phase8_20261210/film_robot_preview_001",
+    "short": "../fly2twin_work/phase8_20261210/film_short_004",
+    "rehearsal": "../fly2twin_work/phase8_20261210/film_rehearsal_001",
+    "scene": "../fly2twin_work/phase8_20261210/scene_001",
+    "sources": "../fly2twin_work/phase8_20261210/audit_assets_001",
+    "heldout": "../fly2twin_work/phase8_20261210/scene_camera_scout_003",
+    "cold": "../fly2twin_work/phase8_20261210/audit_reopen_final_001",
+    "assets": "../fly2twin_work/phase8_20261210/audit_assets_002",
+    "media_audit": "../fly2twin_work/phase8_20261210/audit_media_001",
+    "support_views": "../fly2twin_work/phase8_20261210/film_support_preview_001"
+  }
+}

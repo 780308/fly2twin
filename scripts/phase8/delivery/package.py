@@ -75,6 +75,8 @@ def portable_report(source, output, repo):
             else:
                 return f"[{label}](https://github.com/780308/fly2twin/blob/main/{path.relative_to(repo).as_posix()})"
         elif path.is_relative_to(work):
+            if path.parent.name == "delivery_001":
+                return f"[{label}]({path.name})"
             if path.suffix in (".usd", ".usda", ".usdc") and "phase8_20261210" in path.parts:
                 return f"[{label}](scene_package.zip)（包内 `{path.name}`）"
             if not path.is_file() or path.stat().st_size > 4_000_000 or path.suffix in (".mp4", ".zip"):
@@ -116,7 +118,9 @@ def bundle(spec, repo, output):
             img.convert("RGB").save(output/(name+".webp"), quality=89, method=4)
     write_zip(output/"scene_package.zip", ((p,p.relative_to(package)) for p in tree_files(package)))
     source_roots = ["scripts/phase6","scripts/phase7","scripts/phase8","study/phase6/2026-12-08/P0_robot_model/robot_description"]
-    write_zip(output/"source.zip", ((p,p.relative_to(repo)) for r in source_roots for p in tree_files(repo/r)))
+    source_files = [p for root in source_roots for p in tree_files(repo/root)]
+    source_files.append(repo/"study/phase8/delivery_spec.json")
+    write_zip(output/"source.zip", ((p,p.relative_to(repo)) for p in source_files))
     archived_record_code(repo, final, output)
     evidence = []
     for group, location in spec["evidence"].items():
