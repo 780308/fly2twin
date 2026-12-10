@@ -41,12 +41,19 @@ def archived_record_code(repo, final, output):
     revision = (final/"source_commit.txt").read_text().strip()
     manifest = (final/"code.sha256").read_text()
     with ZipFile(output/"recorded_source.zip","x",ZIP_DEFLATED, compresslevel=5) as archive:
+        recorded = set()
         for line in manifest.splitlines():
             expected, relative = line.split("  ", 1)
             raw = subprocess.check_output(["git","show",f"{revision}:{relative}"], cwd=repo)
             if hashlib.sha256(raw).hexdigest() != expected:
                 raise ValueError(f"Recording commit does not match {relative}")
             archive.writestr(relative,raw)
+            recorded.add(relative)
+        dependencies = subprocess.check_output(["git","ls-tree","-r","--name-only",revision,"--",
+                                                "scripts/phase6","scripts/phase7","scripts/phase8/film"],
+                                               text=True,cwd=repo).splitlines()
+        for relative in sorted(set(dependencies)-recorded):
+            archive.writestr(relative,subprocess.check_output(["git","show",f"{revision}:{relative}"],cwd=repo))
         archive.writestr("recorded_code.sha256",manifest)
         archive.writestr("source_commit.txt",revision+"\n")
 
@@ -115,7 +122,7 @@ def bundle(spec, repo, output):
         path = Path(location)
         if not path.is_dir():
             raise FileNotFoundError(path)
-        files = [p for p in tree_files(path) if p.suffix in {".json",".jsonl",".csv",".txt",".log",".sha256",".npz",".md"}]
+        files = [p for p in tree_files(path) if p.suffix in {".json",".jsonl",".csv",".txt",".log",".sha256",".npz",".md",".ass",".webp",".jpg"}]
         evidence.extend((p,Path(group)/p.relative_to(path)) for p in files)
     write_zip(output/"evidence.zip",evidence)
     build(output)

@@ -25,6 +25,9 @@ def build(folder):
         ("floor.webp", "局部地面", "本次巡航使用的已测地板和附近结构。"),
         ("overlay.webp", "物理碰撞层", "相同机位叠加冻结碰撞网格，便于对照可见表面。"),
     ]
+    if (folder / "underbody.webp").is_file():
+        figures.extend([("underbody.webp", "底盘装配", "原生静态仰视，可核对两驱动轮与后部支撑的相对位置。"),
+                        ("support.webp", "后支撑特写", "半径 6 mm 的被动滚珠。在装配检查视图中隐藏房间以观察底盘。")])
     cards = "".join(f'<figure><a href="{src}"><img loading="lazy" src="{src}" alt="{name}"></a><figcaption><strong>{name}</strong>{desc}</figcaption></figure>' for src,name,desc in figures)
     metrics = [(f'{stats["path_length_m"]:.2f} m','实测行程'),
                (f'{stats["end_error_m"]*1000:.1f} mm','闭环终点误差'),

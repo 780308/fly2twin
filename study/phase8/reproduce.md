@@ -53,3 +53,10 @@ usdpy=$(realpath ../s20_work/floor9_minimal_scene_pilot/environment/bin/python)
 ```
 
 核验正式路线时，再用 `scripts/phase8/scene/check_alignment.py WORK PACKAGE NEW_JSON --trajectory TRAJECTORY_CSV`。它以实际轨迹及轮地位置比较 TSDF 地板、冻结物理地面和车体高度范围内的测得几何。TUM 原始 RGB-D 及其动作捕捉位姿的注册说明见场景报告。
+
+单独检查车底时使用版本化的底盘机位配置。它只在装配静图的会话层隐藏环境，视口能观察两只轮和被动支撑的位置。执行该步使用当前验收源码，先前 `recorded_source.zip` 保留的是正式录像时使用的版本。
+
+```bash
+PHASE8_FILM_CONFIG="$PWD/scripts/phase8/film/assembly_preview.json" \
+  bash scripts/phase8/film/run.sh "$stage" preview "$trial/assembly"
+```
