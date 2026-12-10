@@ -6,6 +6,7 @@ import re
 from pathlib import Path
 import shutil
 import subprocess
+import tempfile
 from zipfile import ZipFile, ZIP_DEFLATED
 
 from PIL import Image
@@ -137,4 +138,10 @@ if __name__ == "__main__":
     parser.add_argument("spec",type=Path)
     parser.add_argument("new_output",type=Path)
     args = parser.parse_args()
-    bundle(json.loads(args.spec.read_text()),Path(__file__).resolve().parents[3],args.new_output)
+    target = args.new_output.resolve()
+    if target.exists():
+        raise FileExistsError(target)
+    with tempfile.TemporaryDirectory(dir=target.parent, prefix=".delivery-") as temp:
+        staged = Path(temp)/"bundle"
+        bundle(json.loads(args.spec.read_text()),Path(__file__).resolve().parents[3],staged)
+        staged.rename(target)

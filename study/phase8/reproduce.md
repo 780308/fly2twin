@@ -60,3 +60,12 @@ usdpy=$(realpath ../s20_work/floor9_minimal_scene_pilot/environment/bin/python)
 PHASE8_FILM_CONFIG="$PWD/scripts/phase8/film/assembly_preview.json" \
   bash scripts/phase8/film/run.sh "$stage" preview "$trial/assembly"
 ```
+
+## 重建离线交付
+
+`study/phase8/delivery_spec.json` 列出正式运行、独立复核、视频及预览各自的工作目录。依据这些输入可在新目录生成同样的展示页与数据包。在其他机器上先调整清单中工作盘路径。合成技术版所用代码和提取静图的依据均在源码与原始记录中。
+
+```bash
+"$py" scripts/phase8/delivery/package.py study/phase8/delivery_spec.json "$trial/delivery"
+"$py" scripts/phase8/delivery/check.py "$trial/delivery" --ffmpeg "$ffmpeg" --ffprobe "$ffprobe"
+```

@@ -29,11 +29,15 @@ async function main() {
     await page.waitForFunction(t => document.querySelector('#main').currentTime >= t + .12, chapter);
     const media = [];
     for (const element of await page.locator('video').all()) {
+      await element.scrollIntoViewIfNeeded();
       await element.evaluate(async v => {
         v.muted = true;
         await v.play();
       });
-      await element.evaluate(v => new Promise(resolve => v.requestVideoFrameCallback(() => resolve())));
+      await element.evaluate(v => new Promise((resolve, reject) => {
+        const timer = setTimeout(() => reject(new Error('No decoded video frame within ten seconds')), 10000);
+        v.requestVideoFrameCallback(() => { clearTimeout(timer); resolve(); });
+      }));
       media.push(await element.evaluate(v => {
         v.pause();
         return {file:v.currentSrc.split('/').pop(), width:v.videoWidth, height:v.videoHeight,
