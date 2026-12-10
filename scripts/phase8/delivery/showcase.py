@@ -18,7 +18,9 @@ def build(folder):
             chapters.append((row["t_s"], shot))
     buttons = "".join(f'<button data-time="{t:.4f}"><b>{int(t)//60:02}:{int(t)%60:02}</b> {html.escape(title.get(shot,shot))}</button>' for t,shot in chapters)
     figures = [
-        ("room.webp", "房间全景", "原始 RGB-D 采集重建的彩色表面。"),
+        ("original.webp", "TUM 原始照片", "第 173 帧可见木地板、方框、试验设备和白色支架。"),
+        ("source_view.webp", "从原采集机位看重建", "相机沿原光轴取景，16:9 裁幅。金色顶板机器人由本次仿真加入。"),
+        ("room.webp", "巡航区域", "建立镜头给出机器人、地面标记和周围结构的位置关系。"),
         ("robot.webp", "机器人近景", "ROBOTIS Burger 模型的驱动轮、分层底盘与激光雷达。"),
         ("floor.webp", "局部地面", "本次巡航使用的已测地板和附近结构。"),
         ("overlay.webp", "物理碰撞层", "相同机位叠加冻结碰撞网格，便于对照可见表面。"),
