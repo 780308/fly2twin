@@ -133,10 +133,10 @@ def subject_projection(render, look):
     return (clip[:2] / clip[3]).tolist()
 
 
-async def capture(camera, op, viewport, path, width, height, eyes, focal, settle_frames):
+async def capture(camera, op, viewport, path, width, height, eyes, focal, settle_frames, up=(0., 0., 1.)):
     eye, target = eyes
     camera.GetFocalLengthAttr().Set(focal)
-    set_camera(op, eye, target)
+    set_camera(op, eye, target, up)
     expected = np.asarray(camera.ComputeLocalToWorldTransform(Usd.TimeCode.Default()).GetInverse())
     api = viewport.viewport_api
     require(api.camera_path == camera.GetPath(), f"Wrong active camera {api.camera_path}")
@@ -166,20 +166,34 @@ async def previews(stage, config, output):
     shots = {shot["name"]: shot for shot in config["shots"]}
     anchor = np.array([*config["local_lap_xy_m"][0], .013])
     receipts = []
+    underside_fill = None
     try:
         for preview in config["previews"]:
+            isolated = preview.get("isolate_robot", False)
+            visibility(stage, ROOM, not isolated)
+            if isolated and underside_fill is None:
+                underside_fill = UsdLux.RectLight.Define(stage, f"{ROOT}/UndersideFill")
+                underside_fill.CreateWidthAttr(.40)
+                underside_fill.CreateHeightAttr(.36)
+                set_camera(underside_fill.AddTransformOp(), [.90, -.83, -.31], [1.08, -.92, .01])
+            if underside_fill:
+                underside_fill.CreateIntensityAttr(340. if isolated else 0.)
             visibility(stage, f"{ROOT}/Overlay", preview.get("overlay", False))
             shot = shots[preview["shot"]] if "shot" in preview else preview
             eyes = framing(shot, anchor)
             path = output / f"{preview['name']}.png"
-            row = await capture(camera, op, viewport, path, width, height, eyes, shot["focal_mm"], 9)
+            row = await capture(camera, op, viewport, path, width, height, eyes, shot["focal_mm"], 9,
+                                preview.get("up_xyz", (0., 0., 1.)))
             with Image.open(path) as image:
                 rgb = np.asarray(image.convert("RGB"))
             require(rgb.std() > 8, f"Blank or invalid screenshot {path}")
             row["rgb_std"] = float(rgb.std())
-            row["mesh_hits_before_robot_center_m"] = surface.intersections(eyes[0], anchor + [0., 0., .10])
+            row["room_mesh_visible"] = not isolated
+            if not isolated:
+                row["mesh_hits_before_robot_center_m"] = surface.intersections(eyes[0], anchor + [0., 0., .10])
             receipts.append(row)
-            print(f"Captured static {path.name}, RGB std {rgb.std():.2f}, obstruction {row['mesh_hits_before_robot_center_m']}", flush=True)
+            print(f"Captured static {path.name}, RGB std {rgb.std():.2f}, obstruction "
+                  f"{row.get('mesh_hits_before_robot_center_m', 'room visually isolated')}", flush=True)
     finally:
         viewport.destroy()
     return receipts
