@@ -1,0 +1,179 @@
+{
+  "capture_size_px": [
+    1920,
+    1080
+  ],
+  "capture_rate_hz": 30,
+  "local_lap_xy_m": [
+    [
+      1.1,
+      -0.92
+    ],
+    [
+      1.22,
+      -0.895
+    ],
+    [
+      1.217,
+      -0.76
+    ],
+    [
+      1.1,
+      -0.92
+    ]
+  ],
+  "laps": 4,
+  "start_hold_s": 5.5,
+  "stop_hold_s": 4.0,
+  "shots": [
+    {
+      "name": "room",
+      "start_s": 0.0,
+      "focal_mm": 25.0,
+      "eye_xyz_m": [
+        0.42,
+        -0.53,
+        1.38
+      ],
+      "target_xyz_m": [
+        1.4,
+        -1.05,
+        0.3
+      ],
+      "eye_motion_m": [
+        0.11,
+        -0.05,
+        -0.08
+      ]
+    },
+    {
+      "name": "departure",
+      "start_s": 5.0,
+      "focal_mm": 34.0,
+      "eye_offset_m": [
+        -0.36,
+        0.36,
+        0.267
+      ],
+      "target_offset_m": [
+        0.005,
+        0.013,
+        0.098
+      ],
+      "follow_weight": 0.65
+    },
+    {
+      "name": "follow",
+      "start_s": 14.3,
+      "focal_mm": 34.0,
+      "eye_offset_m": [
+        -0.43,
+        0.47,
+        0.637
+      ],
+      "target_offset_m": [
+        0.02,
+        0.04,
+        0.12
+      ],
+      "follow_weight": 0.8
+    },
+    {
+      "name": "turn",
+      "start_s": 28.2,
+      "focal_mm": 35.0,
+      "eye_offset_m": [
+        -0.47,
+        0.26,
+        0.48
+      ],
+      "target_offset_m": [
+        0.02,
+        0.016,
+        0.095
+      ],
+      "follow_weight": 0.65
+    },
+    {
+      "name": "park",
+      "start_s": 46.4,
+      "focal_mm": 33.0,
+      "eye_offset_m": [
+        -0.49,
+        0.22,
+        0.6
+      ],
+      "target_offset_m": [
+        0.012,
+        0.014,
+        0.082
+      ],
+      "follow_weight": 0.65
+    }
+  ],
+  "previews": [
+    {
+      "name": "01_room",
+      "shot": "room"
+    },
+    {
+      "name": "02_patrol_start",
+      "shot": "departure"
+    },
+    {
+      "name": "03_floor_and_furniture",
+      "shot": "follow"
+    },
+    {
+      "name": "04_collision_overlay",
+      "shot": "follow",
+      "overlay": true
+    },
+    {
+      "name": "05_robot_near",
+      "shot": "turn"
+    },
+    {
+      "name": "06_room_overview",
+      "eye_xyz_m": [
+        -1.35412,
+        0.40805,
+        1.31008
+      ],
+      "target_xyz_m": [
+        -1.2668,
+        1.26362,
+        0.79981
+      ],
+      "focal_mm": 29.53
+    },
+    {
+      "name": "07_robot_front",
+      "eye_xyz_m": [
+        1.45,
+        -0.73,
+        0.41
+      ],
+      "target_xyz_m": [
+        1.103,
+        -0.925,
+        0.1
+      ],
+      "focal_mm": 35.0
+    },
+    {
+      "name": "08_robot_rear",
+      "eye_xyz_m": [
+        0.69,
+        -0.6,
+        0.205
+      ],
+      "target_xyz_m": [
+        1.085,
+        -0.915,
+        0.063
+      ],
+      "focal_mm": 34.0
+    }
+  ]
+}
