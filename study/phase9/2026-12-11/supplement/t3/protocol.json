@@ -1,0 +1,34 @@
+{
+  "training": {
+    "comparison": ["T2", "T3"],
+    "base_protocol_sha256": "dfe084ce166ce272d0620d4d9e4a3a3dd8a8fff5d04e72101f4995434519a0bc",
+    "base_t2_initialization_sha256": "86b3a3352a624012ea3d35330f96ba15673289102b24da7d94b0ffd896007b1f",
+    "fixed_train_size": 362,
+    "width": 320,
+    "height": 240,
+    "optimizer_steps": 2000,
+    "seed": 42,
+    "pearson_weight": 0.10,
+    "metric_depth_weight": 0.20,
+    "metric_depth_beta_m": 0.05,
+    "metric_normalization_m": 1.0,
+    "depth_prediction": "Expected optical z, RGB timestamp",
+    "metric_loss": "Smooth L1 of prediction minus measured optical z in meters, averaged over the unchanged Kinect training mask",
+    "source": "Use the original T2 settings, seed points, sh schedule, disabled pose/exposure optimization and density strategy"
+  },
+  "evaluation": {
+    "models": ["T0", "T2", "T3"],
+    "new_holdout_size": 91,
+    "time_blocks": 5,
+    "new_holdout_selection": "One-to-one pairing in the remaining Freiburg1 Room RGB and depth, excluding all historical 453 RGB and all 453 depth files. Use timestamps and mocap validity/quality only, uniformly time-stratified.",
+    "legacy_holdout": "Supplemental; no acceptance gate",
+    "primary_quality_gates_relative_to_t2": {
+      "minimum_common_p50_improvement_fraction": 0.10,
+      "maximum_own_depth_coverage_drop": 0.01,
+      "maximum_common_p90_increase_m": 0.0,
+      "maximum_rgb_psnr_decrease_db": 0.3,
+      "maximum_lpips_alex_increase": 0.02
+    },
+    "notes": "Same capture sequence, adjacent and interpolated views can be correlated; Phase IX navigation may use part of the measured depth. No tuning if a gate fails."
+  }
+}
