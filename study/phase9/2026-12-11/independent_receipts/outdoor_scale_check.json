@@ -1,0 +1,55 @@
+{
+  "RTK": {
+    "m_per_unit": 118.75209688179307,
+    "train_inliers": 52,
+    "fit_rmse_m": 0.04055446282755559,
+    "holdout_rmse_m": 0.5136406151337588,
+    "rejected_indices": [
+      "left_000934",
+      "left_000935",
+      "left_000936",
+      "left_000937",
+      "left_000938",
+      "left_000939",
+      "left_000940",
+      "left_000941"
+    ]
+  },
+  "FAST_LIO": {
+    "m_per_unit": 119.15795727882411,
+    "train_inliers": 52,
+    "fit_rmse_m": 0.015466091857517617,
+    "holdout_rmse_m": 0.09872485333034849,
+    "rejected_indices": [
+      "left_000934",
+      "left_000935",
+      "left_000936",
+      "left_000937",
+      "left_000938",
+      "left_000939",
+      "left_000940",
+      "left_000941"
+    ]
+  },
+  "RTK_plain": {
+    "m_per_unit": 144.97337334663382,
+    "fit_rmse_m": 2.2361131582888105,
+    "heldout_rmse_m": 4.047974745434733
+  },
+  "discontinuity": {
+    "names": [
+      "left_000941",
+      "left_000962"
+    ],
+    "time_s": 10.500087287,
+    "RTK_displacement_m": 8.37352328947532,
+    "independent_lio_displacement_m": 8.407301258250737,
+    "visual_scaled_displacement_m": 0.43695194910597984
+  },
+  "depth_checks": {
+    "frames": 17,
+    "pairs": 163977,
+    "median_of_frame_medians_m": 0.6166574105488287,
+    "pixel_fraction_error_lt_20_cm": 0.2495532910103246
+  }
+}

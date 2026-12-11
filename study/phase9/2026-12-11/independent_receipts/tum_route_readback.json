@@ -1,0 +1,30 @@
+{
+  "strict": {
+    "components": [
+      69,
+      32,
+      3,
+      1,
+      1
+    ],
+    "maximum_shortest_path_m": 1.25,
+    "plan_centerline_m": 0.9732124598286487,
+    "replay_files_match": {
+      "observed_free_map.npz": true,
+      "conservative_navigation_map.npz": true,
+      "input_depth_manifest.csv": true
+    }
+  },
+  "eng": {
+    "components": [
+      95,
+      32,
+      2,
+      1,
+      1,
+      1
+    ],
+    "maximum_shortest_path_m": 1.85,
+    "plan_centerline_m": 1.534288611043571
+  }
+}

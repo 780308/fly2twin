@@ -1,0 +1,7 @@
+{
+  "rays": 3053,
+  "minimum_behind_robot_center_m": 0.11499153801561501,
+  "open3d_occlusion_indices": [],
+  "capture_occlusion_indices": [],
+  "identical": true
+}

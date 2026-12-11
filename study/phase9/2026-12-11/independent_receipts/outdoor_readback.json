@@ -1,0 +1,36 @@
+{
+  "occupancy_state_counts": [
+    50242991,
+    1962616,
+    116707
+  ],
+  "traversability_state_counts": [
+    551677,
+    50036,
+    6686
+  ],
+  "repeated_floor_cells": 54149,
+  "candidate_centres": 1297,
+  "largest_candidate_component_cells": 192,
+  "candidate_components": 122,
+  "resolution_m": 0.1,
+  "floor_slope_deg": 0.21094900282609041,
+  "solid_cells": 58493,
+  "mesh": {
+    "vertices": 186858,
+    "triangles": 389828,
+    "sha256": "2f508b7813eec78402a21180bb131767215c61eb67d80899f4ad67b13e1087b4",
+    "bounds_m": [
+      [
+        1.7000000476837158,
+        -58.79999923706055,
+        -1.7000000476837158
+      ],
+      [
+        62.20000076293945,
+        10.300000190734863,
+        -0.8999999761581421
+      ]
+    ]
+  }
+}

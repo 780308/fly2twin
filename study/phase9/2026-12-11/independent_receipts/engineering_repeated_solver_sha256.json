@@ -1,0 +1,12 @@
+{
+  "t0": {
+    "trajectory_tum_patrol.csv": "0a2015359411246d2213b7877062574a4a1bdd24deb097934c81a07a8d20b59a",
+    "contacts_tum_patrol.csv": "9f289d93c5f5dbd9c036c090f0fa5630044c76f54e836c88360559390ee40bc5",
+    "rigid_link_poses.jsonl": "1e24fcd80edf7a179097250ec0de22ca85febe1665ea25cc4f611ca38babc1a7"
+  },
+  "t2": {
+    "trajectory_tum_patrol.csv": "0a2015359411246d2213b7877062574a4a1bdd24deb097934c81a07a8d20b59a",
+    "contacts_tum_patrol.csv": "9f289d93c5f5dbd9c036c090f0fa5630044c76f54e836c88360559390ee40bc5",
+    "rigid_link_poses.jsonl": "1e24fcd80edf7a179097250ec0de22ca85febe1665ea25cc4f611ca38babc1a7"
+  }
+}

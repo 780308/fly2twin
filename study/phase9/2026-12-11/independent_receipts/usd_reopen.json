@@ -1,0 +1,151 @@
+{
+  "castle": {
+    "root_sha256": "cd5cc517bb5ea6f1eecbb1b9a80495020e08e24ae46f3a551c165d4fb9a5b81f",
+    "component_hashes_match": 13,
+    "standalone_actor_prims": {
+      "/World/DynamicRobot": "Xform",
+      "/World/DynamicRobot/Joints/LeftWheel": "PhysicsRevoluteJoint",
+      "/World/DynamicRobot/Joints/RightWheel": "PhysicsRevoluteJoint",
+      "/World/DynamicRobot/Joints/Support0": "PhysicsSphericalJoint"
+    },
+    "composed_physics_prims": 20,
+    "wheel": {
+      "mass_kg": 0.02849894,
+      "com_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "inertia_kg_m2": [
+        1.117557619594723e-05,
+        1.1192413106646861e-05,
+        2.0712561697405894e-05
+      ],
+      "inertia_axes_xyzw": [
+        -0.7071059301877858,
+        0.0006697631233031806,
+        0.0011100418807200986,
+        0.7071064436968792
+      ],
+      "x_m": 0.0,
+      "z_m": 0.023,
+      "track_m": 0.16,
+      "radius_m": 0.033,
+      "width_m": 0.018
+    }
+  },
+  "tum": {
+    "root_sha256": "2cfbcda84d94fe236727c25f606668a036449a5ea67d5f47947ecb70ce3f91a4",
+    "component_hashes_match": 12,
+    "standalone_actor_prims": {
+      "/World/DynamicRobot": "Xform",
+      "/World/DynamicRobot/Joints/LeftWheel": "PhysicsRevoluteJoint",
+      "/World/DynamicRobot/Joints/RightWheel": "PhysicsRevoluteJoint",
+      "/World/DynamicRobot/Joints/Support0": "PhysicsSphericalJoint"
+    },
+    "composed_physics_prims": 20,
+    "wheel": {
+      "mass_kg": 0.02849894,
+      "com_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "inertia_kg_m2": [
+        1.117557619594723e-05,
+        1.1192413106646861e-05,
+        2.0712561697405894e-05
+      ],
+      "inertia_axes_xyzw": [
+        -0.7071059301877858,
+        0.0006697631233031806,
+        0.0011100418807200986,
+        0.7071064436968792
+      ],
+      "x_m": 0.0,
+      "z_m": 0.023,
+      "track_m": 0.16,
+      "radius_m": 0.033,
+      "width_m": 0.018
+    },
+    "tsdf_max_float32_vertex_delta_m": 2.3841776819466531e-07,
+    "tsdf_visibility": "inherited"
+  },
+  "t0": {
+    "root_sha256": "2cfbcda84d94fe236727c25f606668a036449a5ea67d5f47947ecb70ce3f91a4",
+    "component_hashes_match": 12,
+    "standalone_actor_prims": {
+      "/World/DynamicRobot": "Xform",
+      "/World/DynamicRobot/Joints/LeftWheel": "PhysicsRevoluteJoint",
+      "/World/DynamicRobot/Joints/RightWheel": "PhysicsRevoluteJoint",
+      "/World/DynamicRobot/Joints/Support0": "PhysicsSphericalJoint"
+    },
+    "composed_physics_prims": 20,
+    "wheel": {
+      "mass_kg": 0.02849894,
+      "com_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "inertia_kg_m2": [
+        1.117557619594723e-05,
+        1.1192413106646861e-05,
+        2.0712561697405894e-05
+      ],
+      "inertia_axes_xyzw": [
+        -0.7071059301877858,
+        0.0006697631233031806,
+        0.0011100418807200986,
+        0.7071064436968792
+      ],
+      "x_m": 0.0,
+      "z_m": 0.023,
+      "track_m": 0.16,
+      "radius_m": 0.033,
+      "width_m": 0.018
+    },
+    "tsdf_max_float32_vertex_delta_m": 2.3841776819466531e-07,
+    "tsdf_visibility": "inherited"
+  },
+  "t2": {
+    "root_sha256": "a71ec2bd95b59f58d6c4a6d356b21e9d6fa8f711229b2bd0ddd3b3dc98e9738c",
+    "component_hashes_match": 14,
+    "standalone_actor_prims": {
+      "/World/DynamicRobot": "Xform",
+      "/World/DynamicRobot/Joints/LeftWheel": "PhysicsRevoluteJoint",
+      "/World/DynamicRobot/Joints/RightWheel": "PhysicsRevoluteJoint",
+      "/World/DynamicRobot/Joints/Support0": "PhysicsSphericalJoint"
+    },
+    "composed_physics_prims": 20,
+    "wheel": {
+      "mass_kg": 0.02849894,
+      "com_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "inertia_kg_m2": [
+        1.117557619594723e-05,
+        1.1192413106646861e-05,
+        2.0712561697405894e-05
+      ],
+      "inertia_axes_xyzw": [
+        -0.7071059301877858,
+        0.0006697631233031806,
+        0.0011100418807200986,
+        0.7071064436968792
+      ],
+      "x_m": 0.0,
+      "z_m": 0.023,
+      "track_m": 0.16,
+      "radius_m": 0.033,
+      "width_m": 0.018
+    },
+    "tsdf_max_float32_vertex_delta_m": 2.3841776819466531e-07,
+    "tsdf_visibility": "invisible",
+    "gaussians": 906517,
+    "full_coefficient_vectors": 14504272
+  },
+  "pair_identical_composed_physics": true
+}

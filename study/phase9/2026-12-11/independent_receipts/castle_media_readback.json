@@ -1,0 +1,41 @@
+{
+  "native_frames": 3053,
+  "compared_formal_trajectory_sha256": "12bae126bb9ba1c72a61c4ac7aa7e4297aec4f34d3a3f786809179ef9db92a10",
+  "max_png_to_csv_pose_delta": 0.0,
+  "max_rigid_usd_to_physx_position_m": 2.649708445252469e-07,
+  "hydra_center_projection_delta": 0.0,
+  "occluded_center_frames": [],
+  "outside_frames": [],
+  "movies": {
+    "kings_hall_long_range_robot_patrol.mp4": {
+      "sha256": "02c2e8b5f1645129ee9a069e1b06595922d267b0859d4cc3d5ab660080edc41c",
+      "n": 3053,
+      "fps": 30,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "last_presentation_s": 101.733333
+    },
+    "top_down_long_route.mp4": {
+      "sha256": "606faaf67ccb667d75ad7b5ae3086695af3ce2bcb69660c83a74b6681e3340a7",
+      "n": 3053,
+      "fps": 30,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "last_presentation_s": 101.733333
+    },
+    "technical_route_overlay.mp4": {
+      "sha256": "21f5860db3325538eb60065a12f7ea4a71975fca9c9fae6dd3a5253a6f3fe624",
+      "n": 3053,
+      "fps": 30,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "last_presentation_s": 101.733333
+    }
+  }
+}

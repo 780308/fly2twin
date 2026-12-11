@@ -1,0 +1,50 @@
+{
+  "T0": {
+    "measured_depth_pixels": 5277019,
+    "common_depth_pixels": 5096875,
+    "common_normals": 4022762,
+    "depth_p50_p90_m": [
+      0.015719354152679443,
+      0.08742156028747572
+    ],
+    "normal_error_p50_p90_deg": [
+      23.072573095887417,
+      57.4216040707047
+    ],
+    "mean_psnr_db": 15.001840084666313,
+    "worst_psnr_frame": 397,
+    "worst_psnr_db": 9.081333858358231
+  },
+  "T1": {
+    "measured_depth_pixels": 5277019,
+    "common_depth_pixels": 5096875,
+    "common_normals": 4022762,
+    "depth_p50_p90_m": [
+      0.16894114017486572,
+      0.8692795157432558
+    ],
+    "normal_error_p50_p90_deg": [
+      59.82827117589615,
+      109.8702783861423
+    ],
+    "mean_psnr_db": 18.382735195202535,
+    "worst_psnr_frame": 112,
+    "worst_psnr_db": 13.439761684688039
+  },
+  "T2": {
+    "measured_depth_pixels": 5277019,
+    "common_depth_pixels": 5096875,
+    "common_normals": 4022762,
+    "depth_p50_p90_m": [
+      0.08591759204864502,
+      0.23421642780303975
+    ],
+    "normal_error_p50_p90_deg": [
+      51.46701487513815,
+      99.88337275096309
+    ],
+    "mean_psnr_db": 18.95205443394696,
+    "worst_psnr_frame": 327,
+    "worst_psnr_db": 14.275510140432763
+  }
+}

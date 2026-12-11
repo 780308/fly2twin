@@ -1,0 +1,12 @@
+{
+  "inspected_native_frames": 3053,
+  "exact_or_near_pose_readback_frames": 3053,
+  "max_formal_pose_delta": 0.0,
+  "max_formal_wheel_position_delta": 0.0,
+  "max_robot_center_projection_delta": 0.0,
+  "failed_png_sha_indices": [],
+  "failed_projections": [],
+  "outside": [],
+  "occluded": [],
+  "last_s": 101.73333333333333
+}

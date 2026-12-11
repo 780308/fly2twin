@@ -1,0 +1,78 @@
+{
+  "castle_formal": {
+    "status": "PASS",
+    "scene": "castle",
+    "input_case_spec_sha256": "98f6db9d4e1d6bd8585a29df01ad1beae1b75bb59c6bf89611f139bcf84dd7fd",
+    "duration_s": 101.73333333333333,
+    "samples_n": 12209,
+    "trajectory_sha256": "12bae126bb9ba1c72a61c4ac7aa7e4297aec4f34d3a3f786809179ef9db92a10",
+    "contacts_sha256": "ad0a2170d8555813aca6b36b1bcfb125b8ffa494ea9cc21abe045522b295d7e1",
+    "all_ticks_consecutive": true,
+    "max_time_schedule_delta_s": 1.4210854715202004e-14,
+    "drive_xy_length_m": 12.438957815882187,
+    "drive_xy_steps": 9225,
+    "full_xy_length_m": 12.498648460011848,
+    "full_xyz_length_m": 12.510427035662781,
+    "start_goal_displacement_m": 5.322086526317114,
+    "base_z_range_m": [
+      0.007309257984161377,
+      0.03940097987651825
+    ],
+    "drive_polyline_rmse_m": 0.004270609699011524,
+    "controller_rmse_m": 0.0073675533680517555,
+    "goal_error_m": 0.010640527232966017,
+    "min_swept_clearance_after_radius_m": 0.12481781755933263,
+    "margin_m": 0.12071067811865475,
+    "motion_tiles_2m": [
+      [
+        -2,
+        -11
+      ],
+      [
+        -2,
+        -10
+      ],
+      [
+        -2,
+        -9
+      ],
+      [
+        -1,
+        -11
+      ],
+      [
+        -1,
+        -10
+      ],
+      [
+        -1,
+        -9
+      ],
+      [
+        0,
+        -11
+      ],
+      [
+        1,
+        -11
+      ]
+    ],
+    "allsweeps_pass": true,
+    "support_ticks_by_link": {
+      "/LeftWheel": 12205,
+      "/RightWheel": 12205,
+      "/Support0": 11730
+    },
+    "support_after_settling": [
+      11608,
+      11608
+    ],
+    "nonsupport_positive_contact_points": 0,
+    "nonsupport_contact_manifolds": 0,
+    "wheel_slip_ratio_abs_p95": 0.44645527399633433,
+    "wheel_slip_measurements": 21224,
+    "termination": null,
+    "guard_stops": 0,
+    "waypoints_reached": 13
+  }
+}

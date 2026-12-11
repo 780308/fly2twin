@@ -1,0 +1,35 @@
+{
+  "engineering_video": {
+    "sha256": "299fcd328914d5853a2e8811c4936eddd73a63568e2c99d7ae95138a3cc13cf9",
+    "n": 482,
+    "fps": 24,
+    "dimensions": [
+      1280,
+      550
+    ],
+    "last_presentation_s": 20.041667
+  },
+  "aligned_poses": 482,
+  "max_csv_pose_delta": 0.0,
+  "camera_switch_ticks_and_frames": [
+    [
+      0,
+      275
+    ],
+    [
+      450,
+      94
+    ]
+  ],
+  "minimum_visible_pixels_each_arm": 1179,
+  "progress_video": {
+    "sha256": "e02293514a225638f4beb7230a737d323b153faf0f29db3956a3990dcb49bf4f",
+    "n": 576,
+    "fps": 24,
+    "dimensions": [
+      1280,
+      720
+    ],
+    "last_presentation_s": 23.958333
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "subject": "Isaac Sim 6 strict-map native SH3 Gaussian viewport",
+  "status": "FAIL",
+  "attempts_reviewed": 3,
+  "delivered_native_frames": 0,
+  "attempts": [
+    {
+      "run": "visual_t2_native_001",
+      "exit_code": 137,
+      "elapsed_wall_s": 145.1030407375656,
+      "failure_stage": "python_import",
+      "capture_resolution_px": null,
+      "png_count": 0,
+      "native_frames_ledger_rows": null,
+      "rigid_link_ledger_rows": null,
+      "capture_receipt_present": false,
+      "physics_validation_present": false,
+      "native_visibility_receipt_present": false,
+      "process_receipt": "/home/dongxianghong/projects/fly2twin_work/phase9_20261211/visual_t2_native_001_record/receipt.json",
+      "process_receipt_sha256": "c8c7a8e160961d3229a38288a82c8586a82ae1af90da3aa42fa66c56b8c3bb7d",
+      "kit_log": "/home/dongxianghong/projects/fly2twin_work/phase9_20261211/visual_t2_native_001/kit.log",
+      "kit_log_sha256": "2ad11b00ff851f84605da6ad6220754f2d4a82babc6c7c0f2db667691393c8f2",
+      "first_matching_diagnostic_line": 154,
+      "first_matching_diagnostic": "2026-12-11T14:02:10Z [13,077ms] [Error] [carb.scripting-python.plugin] ModuleNotFoundError: No module named 'robot'"
+    },
+    {
+      "run": "visual_t2_native_002",
+      "exit_code": 1,
+      "elapsed_wall_s": 203.41116842487827,
+      "failure_stage": "first_viewport_frame_wait",
+      "capture_resolution_px": [
+        640,
+        480
+      ],
+      "png_count": 0,
+      "native_frames_ledger_rows": 0,
+      "rigid_link_ledger_rows": 1,
+      "capture_receipt_present": false,
+      "physics_validation_present": false,
+      "native_visibility_receipt_present": false,
+      "process_receipt": "/home/dongxianghong/projects/fly2twin_work/phase9_20261211/visual_t2_native_002_record/receipt.json",
+      "process_receipt_sha256": "5f996c6ea1b9a7b834e143b48d4812f6e874c46c98fb3d870668c6b3019b7ecb",
+      "kit_log": "/home/dongxianghong/projects/fly2twin_work/phase9_20261211/visual_t2_native_002/kit.log",
+      "kit_log_sha256": "996564c4ab842665c46903f1802cd457aad2ee3a9bdcf4d8816b315a77024e53",
+      "first_matching_diagnostic_line": 209,
+      "first_matching_diagnostic": "await asyncio.wait_for(self.api.wait_for_rendered_frames(wait), timeout=75.)",
+      "exception_path": "/home/dongxianghong/projects/fly2twin_work/phase9_20261211/visual_t2_native_002/gaussian_native_exception.txt",
+      "exception_sha256": "347efe5af604b9ca7dc3297ccda40f38a2dfb21c451eeea17c9c1f69a45ee1e6"
+    },
+    {
+      "run": "visual_t2_native_003",
+      "exit_code": 1,
+      "elapsed_wall_s": 196.07680596085265,
+      "failure_stage": "first_direct_capture_result_wait",
+      "capture_resolution_px": [
+        320,
+        240
+      ],
+      "png_count": 0,
+      "native_frames_ledger_rows": 0,
+      "rigid_link_ledger_rows": 1,
+      "capture_receipt_present": false,
+      "physics_validation_present": false,
+      "native_visibility_receipt_present": false,
+      "process_receipt": "/home/dongxianghong/projects/fly2twin_work/phase9_20261211/visual_t2_native_003_record/receipt.json",
+      "process_receipt_sha256": "f27565b8e651da966e4956a3c583cfae1844d20b6a754cdb2551e54bfe2cbb62",
+      "kit_log": "/home/dongxianghong/projects/fly2twin_work/phase9_20261211/visual_t2_native_003/kit.log",
+      "kit_log_sha256": "b5ce931e04ef3d4eddbdb381b4672c2c2bd0e42320c3ea8dab503e262e7edb7e",
+      "first_matching_diagnostic_line": 213,
+      "first_matching_diagnostic": "await asyncio.wait_for(capture.wait_for_result(), timeout=40.)",
+      "exception_path": "/home/dongxianghong/projects/fly2twin_work/phase9_20261211/visual_t2_native_003/gaussian_native_exception.txt",
+      "exception_sha256": "5f33b2d38440eadd4bd0af250ffbb55e5bf832820d8784922c4952b4c94ee827"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "page": "http://127.0.0.1:45003/",
+  "distinctLocalLinks": 12,
+  "nativeVideoSelectors": {
+    "kings_hall_long_range_robot_patrol.mp4": {
+      "duration": 101.766667,
+      "width": 1920,
+      "height": 1080
+    },
+    "top_down_long_route.mp4": {
+      "duration": 101.766667,
+      "width": 1920,
+      "height": 1080
+    },
+    "technical_route_overlay.mp4": {
+      "duration": 101.766667,
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  "pairedVideo": {
+    "duration": 20.083333,
+    "width": 1280,
+    "height": 550
+  },
+  "models": [
+    {
+      "arm": 1,
+      "gaussians": 694948,
+      "cloud": "points"
+    },
+    {
+      "arm": 2,
+      "gaussians": 906517,
+      "cloud": "points"
+    }
+  ],
+  "pageErrors": []
+}

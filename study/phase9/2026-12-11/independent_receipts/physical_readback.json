@@ -1,0 +1,110 @@
+{
+  "engineering_map": {
+    "artifact_sha256s_reproduced": {
+      "candidate_clear_provenance.npz": "bfdaa3113b6d4e1ad4318407343bcdbcf1accb91e1adba96fa76595e30b4eff0",
+      "conservative_navigation_map.npz": "ec8f499d4dfacbe31ad7ad18a4d52e8dffa290ad3d7fa2e76d5e69a60a4517c0",
+      "observed_free_map.npz": "003300260eec5ac739ccef4555dc52ef8fe0cdd502120260e96b173183a09536",
+      "native_depth_evidence.csv": "957ca4758f3e6ce57340618b8945d4f1c3838eecebcf25ae12f7f5204b208a49",
+      "map_summary.json": "72672b6311a49e6781df2c65c7ee3ed02ca8252f6a2bede6c24885cc99471e3e"
+    },
+    "strict_largest_connected_cells": 69,
+    "engineering_largest_connected_cells": 95,
+    "direct_new_free": 33,
+    "direct_cell_clear_frames_min_max": [
+      3,
+      15
+    ],
+    "direct_cell_floor_frames_min_max": [
+      3,
+      66
+    ],
+    "new_cell_largest_floor_slope_deg": 9.998020534332706,
+    "modeled_holes": 0
+  },
+  "t0": {
+    "trajectory_sha256": "0a2015359411246d2213b7877062574a4a1bdd24deb097934c81a07a8d20b59a",
+    "contact_sha256": "9f289d93c5f5dbd9c036c090f0fa5630044c76f54e836c88360559390ee40bc5",
+    "trajectory_samples": 2408,
+    "contact_rows": 29747,
+    "positive_non_ground_contact_rows": 0,
+    "guard_stops": 0,
+    "waypoints_reached": 2,
+    "waypoints_planned": 2,
+    "goal_error_m": 0.01379981845050872,
+    "xy_m": 1.5171121611580691,
+    "drive_xy_m": 1.5088884781142402,
+    "support_after_settle": [
+      2287,
+      2287
+    ],
+    "max_stop_xy_speed_m_s": 0.0007778379486379003,
+    "max_stop_yaw_rate_rad_s": 0.007123490795493126,
+    "track_rmse_m": 0.006055398567245797,
+    "wheel_slip_abs_p95": 0.22503030658567616,
+    "wheel_slip_samples": 4044,
+    "clearance_m_lower_upper": [
+      0.14509245533194223,
+      0.1455214146132151
+    ],
+    "strict_clearance_m_lower_upper": [
+      0.05563545061393212,
+      0.05605825840865103
+    ]
+  },
+  "t2": {
+    "trajectory_sha256": "0a2015359411246d2213b7877062574a4a1bdd24deb097934c81a07a8d20b59a",
+    "contact_sha256": "9f289d93c5f5dbd9c036c090f0fa5630044c76f54e836c88360559390ee40bc5",
+    "trajectory_samples": 2408,
+    "contact_rows": 29747,
+    "positive_non_ground_contact_rows": 0,
+    "guard_stops": 0,
+    "waypoints_reached": 2,
+    "waypoints_planned": 2,
+    "goal_error_m": 0.01379981845050872,
+    "xy_m": 1.5171121611580691,
+    "drive_xy_m": 1.5088884781142402,
+    "support_after_settle": [
+      2287,
+      2287
+    ],
+    "max_stop_xy_speed_m_s": 0.0007778379486379003,
+    "max_stop_yaw_rate_rad_s": 0.007123490795493126,
+    "track_rmse_m": 0.006055398567245797,
+    "wheel_slip_abs_p95": 0.22503030658567616,
+    "wheel_slip_samples": 4044,
+    "clearance_m_lower_upper": [
+      0.14509245533194223,
+      0.1455214146132151
+    ],
+    "strict_clearance_m_lower_upper": [
+      0.05563545061393212,
+      0.05605825840865103
+    ]
+  },
+  "castle": {
+    "trajectory_sha256": "12bae126bb9ba1c72a61c4ac7aa7e4297aec4f34d3a3f786809179ef9db92a10",
+    "contact_sha256": "ad0a2170d8555813aca6b36b1bcfb125b8ffa494ea9cc21abe045522b295d7e1",
+    "trajectory_samples": 12209,
+    "contact_rows": 124198,
+    "positive_non_ground_contact_rows": 0,
+    "guard_stops": 0,
+    "waypoints_reached": 13,
+    "waypoints_planned": 13,
+    "goal_error_m": 0.010640527232966017,
+    "xy_m": 12.498648460011848,
+    "drive_xy_m": 12.438767363522834,
+    "support_after_settle": [
+      11608,
+      11608
+    ],
+    "max_stop_xy_speed_m_s": 0.0012114663840757,
+    "max_stop_yaw_rate_rad_s": 0.01018594205379486,
+    "track_rmse_m": 0.007367553368051736,
+    "wheel_slip_abs_p95": 0.44645527399633433,
+    "wheel_slip_samples": 21224,
+    "clearance_m_lower_upper": [
+      0.12482057810254678,
+      0.12523648945644134
+    ]
+  }
+}
