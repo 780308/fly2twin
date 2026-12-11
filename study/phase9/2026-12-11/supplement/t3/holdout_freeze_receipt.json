@@ -1,0 +1,30 @@
+{
+  "dataset_root": "/home/dongxianghong/projects/fly2twin_work/phase2_20261201/m6_public_rgbd_01/input/rgbd_dataset_freiburg1_room",
+  "eligible_unique_pairs": 886,
+  "selected": 91,
+  "train_frames": 0,
+  "overlapping_old_rgb": 0,
+  "overlapping_old_depth": 0,
+  "time_span_s": 44.801969051361084,
+  "nearest_training_rgb_ms_min_median_max": [
+    28.950929641723633,
+    35.13193130493164,
+    64.11600112915039
+  ],
+  "max_rgb_depth_skew_s": 0.01780104637145996,
+  "max_pose_gap_s": 0.011399984359741211,
+  "selection": "Unique unpublished RGB and depth pairs, max 25 ms skew, max 40 ms mocap gap. Closest to each of 91 equal temporal-bin midpoints. No image or depth values read.",
+  "geometry": "Same-scene temporal interpolation; navigation used original off-survey depth images.",
+  "observed_at_freeze": {
+    "/home/dongxianghong/projects/fly2twin_work/phase2_20261201/m6_public_rgbd_01/survey/frames.csv": "0fe12993a31a40a589849024e4ad4d244c8e206a9c1602f4921517657ceea701",
+    "/home/dongxianghong/projects/fly2twin_work/phase2_20261201/m6_public_rgbd_01/survey/survey.npz": "a82582a9032de8676b5d3d8b97a7203ef5fb3150d88104f5000dab6ce08969ef",
+    "/home/dongxianghong/projects/fly2twin_work/phase2_20261201/m6_public_rgbd_01/input/rgbd_dataset_freiburg1_room/rgb.txt": "fe2f438ebe1b3d13a061e4db3b154df1136a82d95a723e4a6457b0e516c2451b",
+    "/home/dongxianghong/projects/fly2twin_work/phase2_20261201/m6_public_rgbd_01/input/rgbd_dataset_freiburg1_room/depth.txt": "86757dd3c8606f940477a353915ede7143811817b2288647414fe1459ed22c14",
+    "/home/dongxianghong/projects/fly2twin_work/phase2_20261201/m6_public_rgbd_01/input/rgbd_dataset_freiburg1_room/groundtruth.txt": "66b6770d887a5a3b69c94c3b186c3f76fe092ca25399772177f41aed984bd1b0",
+    "/home/dongxianghong/projects/fly2twin/scripts/phase9/t3/freeze_holdout.py": "4d5dee2335f7b4183c1c5be25762e8adf4bf5b05ccdd2dd119dd5b8d58dc305f"
+  },
+  "frozen_sha256": {
+    "frames.csv": "caefef409039aa971df4cf088d7cca304482677c8cac8ad4b3d3d169f90efdb9",
+    "survey.npz": "9ef77fe14d7496a395f353329e4cf38edce3523be1fc98376ad378c91779531a"
+  }
+}
