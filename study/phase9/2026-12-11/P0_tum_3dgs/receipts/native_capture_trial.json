@@ -1,0 +1,52 @@
+{
+  "stage": "Strict measured TUM route from visual_t2_paired_physx_001",
+  "status": "BLOCKED",
+  "reason": "Isaac Sim 6.0.0 existing headless RTX viewport produced zero native render files after both valid-stage capture routes",
+  "physical_evidence": [
+    "motion_pair.json",
+    "engineering_motion_pair.json"
+  ],
+  "offline_media": [
+    "shared_occlusion_composite.json",
+    "engineering_composite.json"
+  ],
+  "cpu_sdk_probe_002": {
+    "status": "INTERRUPTED",
+    "observed": "CPU-only extension loading reached PhysX tensor extension but launcher terminated (code 143); no physics receipt"
+  },
+  "native_runs": [
+    {
+      "run_id": "visual_t2_native_001",
+      "failure": "Python dependency robot was outside sys.path; only this run container was stopped",
+      "native_pngs": 0,
+      "kit_log_sha256": "2ad11b00ff851f84605da6ad6220754f2d4a82babc6c7c0f2db667691393c8f2",
+      "run_receipt": "runs/visual_t2_native_001.json",
+      "resolution": [
+        640,
+        480
+      ]
+    },
+    {
+      "run_id": "visual_t2_native_002",
+      "failure": "Loaded Vulkan RTX, native SH3 stage, calibrated camera and initial PhysX state; first wait_for_rendered_frames timed out",
+      "native_pngs": 0,
+      "kit_log_sha256": "996564c4ab842665c46903f1802cd457aad2ee3a9bdcf4d8816b315a77024e53",
+      "run_receipt": "runs/visual_t2_native_002.json",
+      "resolution": [
+        640,
+        480
+      ]
+    },
+    {
+      "run_id": "visual_t2_native_003",
+      "failure": "Reduced to 320x240/12fps, bypassed wait_for_rendered_frames and submitted direct viewport capture; wait_for_result timed out",
+      "native_pngs": 0,
+      "kit_log_sha256": "b5ce931e04ef3d4eddbdb381b4672c2c2bd0e42320c3ea8dab503e262e7edb7e",
+      "run_receipt": "runs/visual_t2_native_003.json",
+      "resolution": [
+        320,
+        240
+      ]
+    }
+  ]
+}

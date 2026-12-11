@@ -1,0 +1,16 @@
+{
+  "arm": "T1",
+  "mode": "formal",
+  "width": 320,
+  "height": 240,
+  "seed_count": 18768,
+  "actual_distinct_training_frames": 362,
+  "init_sha256": "93be26e0bb21344cdfd62e0259dd9edfb9dea5b7e439b3fe36b738766cf21826",
+  "export_sha256": {
+    "cameras.npz": "7a585ac3beb402c3fc5e3e195a380bde48ac53fcb5243543efedfcd4d52b7322",
+    "cloud.ply": "18881df9062a67bdc4e086886dce4c4d7e1c6a3de918cf6adcc09934d4177dfd",
+    "gaussians.ply": "6090693f6e5cd9197ae94d940e3cd77c01395fce5fa9a212c05c96f155dc5015",
+    "preview.splat": "0a90fbb8c3b3042ed4a0b72cf0a94a20fc70aa51ca8c1471f79d0219ea391167",
+    "scene.json": "154d9b11fd433aa53ed0c2c3e15e4ca030e2d92c524e8d37e5c100d36d960f54"
+  }
+}

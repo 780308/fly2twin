@@ -1,0 +1,213 @@
+{
+  "shots": [
+    {
+      "first_tick": 0,
+      "survey_frame": 275,
+      "role": "train",
+      "visible": 9,
+      "inside_border": 9,
+      "pixel_diameter_p10_p50_p90": [
+        103.06767693181098,
+        107.79693410127594,
+        113.06405371510505
+      ],
+      "pose_camera_to_world_optical": [
+        [
+          -0.23609718222064988,
+          0.7375483413402496,
+          -0.6326772990504059,
+          -0.9826797302262738
+        ],
+        [
+          0.9663139071161433,
+          0.10955777541198239,
+          -0.23288307529898328,
+          -0.2760730835134241
+        ],
+        [
+          -0.10244780847535753,
+          -0.6663479106540554,
+          -0.738569501472659,
+          1.2761985818291364
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "by_route_sample": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "capture_resolution": [
+        640,
+        480
+      ],
+      "intrinsic": [
+        [
+          525.0,
+          0.0,
+          319.5
+        ],
+        [
+          0.0,
+          525.0,
+          239.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "focal_mm_at_36mm_aperture": 29.53125,
+      "film_rate_hz": 24
+    },
+    {
+      "first_tick": 448,
+      "survey_frame": 94,
+      "role": "train",
+      "visible": 35,
+      "inside_border": 35,
+      "pixel_diameter_p10_p50_p90": [
+        53.574697896820595,
+        58.30791994759652,
+        71.31228279285614
+      ],
+      "pose_camera_to_world_optical": [
+        [
+          0.12613907447979844,
+          0.4897633366157555,
+          -0.86268233318898,
+          1.0045333676701926
+        ],
+        [
+          0.9881985684598442,
+          -0.1382200778228235,
+          0.0660212040224016,
+          0.40373095987547314
+        ],
+        [
+          -0.08690525406035478,
+          -0.8608293002643761,
+          -0.5014183808189028,
+          1.4816964084424482
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "by_route_sample": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "capture_resolution": [
+        640,
+        480
+      ],
+      "intrinsic": [
+        [
+          525.0,
+          0.0,
+          319.5
+        ],
+        [
+          0.0,
+          525.0,
+          239.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "focal_mm_at_36mm_aperture": 29.53125,
+      "film_rate_hz": 24
+    }
+  ],
+  "common_route_samples": 41
+}

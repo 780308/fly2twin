@@ -1,0 +1,37 @@
+Traceback (most recent call last):
+  File "/isaac-sim/kit/python/lib/python3.12/asyncio/tasks.py", line 520, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "/isaac-sim/extscache/omni.kit.widget.viewport-109.2.0+6312fa25/omni/kit/widget/viewport/api.py", line 224, in wait_for_rendered_frames
+    return await future
+           ^^^^^^^^^^^^
+asyncio.exceptions.CancelledError
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/scripts/phase7/scene_common.py", line 39, in finish
+    await result
+  File "/scripts/phase9/visual/isaac_capture.py", line 165, in film
+    result = await patrol.run_real_room()
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/scripts/phase8/film/simulation.py", line 191, in run_real_room
+    await self.frame("settle", force=True)
+  File "/scripts/phase7/patrol/patrol.py", line 145, in frame
+    await value
+  File "/scripts/phase9/visual/isaac_capture.py", line 124, in capture_state
+    await super().capture_state(frame)
+  File "/scripts/phase8/film/simulation.py", line 167, in capture_state
+    render = await self.film.capture_at(frame, self.frame_index)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/scripts/phase9/visual/isaac_capture.py", line 98, in capture_at
+    render_frame, view, projection, delta, retries = await self.read(path, 10 if index == 0 else 1)
+                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/scripts/phase9/visual/isaac_capture.py", line 65, in read
+    await asyncio.wait_for(self.api.wait_for_rendered_frames(wait), timeout=75.)
+  File "/isaac-sim/kit/python/lib/python3.12/asyncio/tasks.py", line 519, in wait_for
+    async with timeouts.timeout(timeout):
+               ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/isaac-sim/kit/python/lib/python3.12/asyncio/timeouts.py", line 115, in __aexit__
+    raise TimeoutError from exc_val
+TimeoutError

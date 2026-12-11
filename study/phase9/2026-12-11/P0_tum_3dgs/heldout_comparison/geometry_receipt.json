@@ -1,0 +1,8 @@
+{
+  "frames": 91,
+  "step_in_resized_pixels": 6,
+  "tsdf_sha256": "d458d60651ba3684fec98a2b730be7d0d0c3ab7833905f431fc682937401de9c",
+  "metrics": "3D nearest Eucidean distance on guaranteed common held-out camera rays; each direction computed separately. Third distance queries the exact triangle surface; T0 gives the renderer/ray self-distance control.",
+  "sampling": "Same fixed stride, sensor mask and common model visibility for all arms",
+  "interpretation": "View-conditioned common-support visible point distances; no off-view or watertight surface claim."
+}

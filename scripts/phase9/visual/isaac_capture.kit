@@ -1,0 +1,34 @@
+[package]
+title = "Fly2Twin TUM RGB-D Gaussian motion capture"
+version = "1.0.0"
+
+[dependencies]
+"omni.kit.pip_archive" = {}
+"omni.usd" = {}
+"omni.timeline" = {}
+"omni.physx" = {}
+"omni.physx.tensors" = {}
+"omni.usd.schema.usd_particle_field" = {}
+"omni.hydra.rtx" = {}
+"omni.kit.viewport.window" = {}
+"omni.kit.viewport.utility" = {}
+
+[settings]
+app.name = "Fly2TwinTUMGaussians"
+app.fastShutdown = true
+app.vulkan = true
+app.window.enabled = false
+app.renderer.resolution.width = 640
+app.renderer.resolution.height = 480
+app.renderer.skipWhileMinimized = false
+app.exts.registryEnabled = false
+renderer.multiGpu.enabled = false
+renderer.asyncInit = false
+renderer.gpuEnumeration.glInterop.enabled = false
+exts."omni.kit.renderer.core".present.enabled = false
+rtx.post.aa.op = 0
+rtx.materialDb.syncLoads = true
+rtx.sceneDb.textureStreaming.memoryBudget = 0.05
+
+[settings.app.exts.folders]
+'++' = ["/isaac-sim/exts", "/isaac-sim/extscache", "/isaac-sim/extsDeprecated"]

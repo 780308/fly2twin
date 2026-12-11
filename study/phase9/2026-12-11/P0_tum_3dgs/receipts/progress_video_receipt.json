@@ -1,0 +1,87 @@
+{
+  "video": "tum_3dgs_progress.mp4",
+  "sha256": "e02293514a225638f4beb7230a737d323b153faf0f29db3956a3990dcb49bf4f",
+  "decoded": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "24/1",
+        "nb_read_frames": "576"
+      }
+    ],
+    "format": {
+      "duration": "24.000000"
+    }
+  },
+  "shots": [
+    {
+      "start_seconds": 0,
+      "duration_seconds": 4,
+      "survey_frame": 47,
+      "mode": "rgb",
+      "source_sha256": "16695007ecf1c766b470089fc8da251b08dde4ae1a843d2bc3060233b8061490"
+    },
+    {
+      "start_seconds": 4,
+      "duration_seconds": 4,
+      "survey_frame": 47,
+      "mode": "roi",
+      "source_sha256": "03cf35b5a8e92531dfa5e03016a22e3cc52cc2208f94ff49b832fa8152bd5ea3"
+    },
+    {
+      "start_seconds": 8,
+      "duration_seconds": 4,
+      "survey_frame": 112,
+      "mode": "depth",
+      "source_sha256": "722c62e05bd425d9605c5463bd716198fa554435c0c99b7ac1f052ff78fe036f"
+    },
+    {
+      "start_seconds": 12,
+      "duration_seconds": 4,
+      "survey_frame": 247,
+      "mode": "roi",
+      "source_sha256": "173f3d7ca76b30273869cfa572cf622d24c788298ee86dd07f32f71fbe88939d"
+    },
+    {
+      "start_seconds": 16,
+      "duration_seconds": 4,
+      "survey_frame": 327,
+      "mode": "rgb",
+      "source_sha256": "db619ad366328ffff5b241937ed4cd5cdfe555c38520ca3400cfdebf0c9cb064"
+    },
+    {
+      "start_seconds": 20,
+      "duration_seconds": 4,
+      "survey_frame": 327,
+      "mode": "depth",
+      "source_sha256": "7981f0ec2488015a5e4cc8af6e830a23d93e5bc1cc87130dec7a928639792f4b"
+    }
+  ],
+  "encode_argv": [
+    "/home/dongxianghong/projects/s20_work/method_baselines/tools/ffmpeg_imageio_0_6_0/ffmpeg-linux-x86_64-v7.0.2",
+    "-v",
+    "error",
+    "-framerate",
+    "1/4",
+    "-i",
+    "/home/dongxianghong/projects/fly2twin_work/phase9_20261211/visual_video_002/%02d.png",
+    "-vf",
+    "fps=24",
+    "-c:v",
+    "libx264",
+    "-threads",
+    "3",
+    "-crf",
+    "19",
+    "-pix_fmt",
+    "yuv420p",
+    "-movflags",
+    "+faststart",
+    "/home/dongxianghong/projects/fly2twin_work/phase9_20261211/visual_video_002/tum_3dgs_progress.mp4"
+  ],
+  "kind": "Edited fixed-camera RGB and depth comparison, using saved sensor and render witnesses"
+}

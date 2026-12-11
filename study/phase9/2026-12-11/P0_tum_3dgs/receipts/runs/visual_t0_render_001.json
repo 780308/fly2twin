@@ -1,0 +1,75 @@
+{
+  "run_id": "visual_t0_render_001",
+  "source_head": "2be342d9a6422910815f97c75352b26640d04d73",
+  "source_sha256": {
+    "recon/gaussian/__init__.py": "6c6ec57de9f82ef42d82760f144a4571cb16b3cd6de33aaa7aa9fd65e8ab1fa1",
+    "recon/gaussian/camera.py": "241c49f8325ebf108b5bcf0eafc2252abcbecd054f9eaee53f0e4995cc0bd98a",
+    "recon/gaussian/losses.py": "bbfb8ed0befd6486f2ce83e2a63da9cb8692ccb0f031499fb57d980ec0c4af65",
+    "recon/gaussian/render.py": "8c3ff0021f25cf55afb27a91fdbd31c8d6ff2764ef7c2d3c63a13b69a6a53f64",
+    "recon/gaussian/schedule.py": "085faa78b6c030f736abd4e372c71735a144d43a429e15bde2531290694c3952",
+    "recon/gaussian/strategy.py": "e111f8297975d9e94868876ee14c7c1ba6e6c4b4033e3ab8af0580c3e3756f65",
+    "recon/gaussian/train.py": "7f8e54d9934749b448d116d56ec8a86fb209b9fa87cf480d66bb5c2dc9dc48a7",
+    "recon/geometry/transforms.py": "a7a3c1471a10ae549458ca2137f2a7f33c411954daf8fd683fc3dc4fd9131e8f",
+    "recon/io/export.py": "174435e860df01482175d44438515402e62cbd5458ebc26c85954791dd3e0dc1",
+    "scripts/phase9/visual/fit.py": "563cd2716e6e21533cf3a824994f5f8109293bb3bbf1978d56d8decc48c5398b",
+    "scripts/phase9/visual/initialize.py": "0c63ddda462bd8e4fe13ac818d06fe31d7ced69d3a9dc742e1e743f3abf0c15a",
+    "scripts/phase9/visual/input_data.py": "6d09f1a8edc849a3743328d90815e5f0f1e0e5673d9a3e0bc77c78170527bfda",
+    "scripts/phase9/visual/record.py": "b466a5598fb5639cf159554446b539cc9a86754e9ebf0aca3204407111906ee1",
+    "scripts/phase9/visual/render_views.py": "2c32f5dc1ea9955e0f8be001df4b50498c154c82cebb00375191a738842af6dc",
+    "scripts/phase9/visual/run_fit.sh": "2d1a242227939dd891eaa3f2c068e57e90fd390e886fca13403339394334ea34",
+    "scripts/truck/env.sh": "3f75dbf8aca39a65b22c56d5060a51d1fcdc4604fb792075e874fe2b7cfd98e6"
+  },
+  "config": "/home/dongxianghong/projects/fly2twin/study/phase9/2026-12-11/P0_tum_3dgs/configs/protocol.json",
+  "config_sha256": "dfe084ce166ce272d0620d4d9e4a3a3dd8a8fff5d04e72101f4995434519a0bc",
+  "input_sha256": {
+    "/home/dongxianghong/projects/fly2twin_work/phase2_20261201/m6_public_rgbd_01/survey/frames.csv": "0fe12993a31a40a589849024e4ad4d244c8e206a9c1602f4921517657ceea701",
+    "/home/dongxianghong/projects/fly2twin_work/phase2_20261201/m6_public_rgbd_01/survey/survey.npz": "a82582a9032de8676b5d3d8b97a7203ef5fb3150d88104f5000dab6ce08969ef",
+    "/home/dongxianghong/projects/fly2twin_work/phase2_20261201/m6_public_rgbd_01/survey/registered_rgbd_tsdf.ply": "d458d60651ba3684fec98a2b730be7d0d0c3ab7833905f431fc682937401de9c"
+  },
+  "environment": {
+    "python": "/home/dongxianghong/projects/s20_work/method_baselines/environments/pgsr_r0/bin/python",
+    "python_version": "3.11.16 (main, Sep  2 2026, 23:39:52) [GCC 15.3.0]",
+    "libraries": {
+      "numpy": "1.26.4",
+      "scipy": "1.15.3",
+      "open3d": "0.19.0",
+      "torch": "2.7.0+cu128",
+      "torchmetrics": "1.7.4"
+    },
+    "variables": {
+      "PYTHONPATH": "/home/dongxianghong/projects/fly2twin:/home/dongxianghong/projects/fly2twin_work/environment/truck/metrics",
+      "CUDA_HOME": "/home/dongxianghong/projects/s20_work/method_baselines/environments/p1_3dgs",
+      "CUDA_VISIBLE_DEVICES": null,
+      "OMP_NUM_THREADS": "2",
+      "OPENBLAS_NUM_THREADS": "2",
+      "TORCH_HOME": "/home/dongxianghong/projects/fly2twin_work/models/torch"
+    }
+  },
+  "output": "/home/dongxianghong/projects/fly2twin_work/phase9_20261211/visual_t0_render_001",
+  "cwd": "/home/dongxianghong/projects/fly2twin",
+  "argv": [
+    "/home/dongxianghong/projects/fly2twin/../s20_work/method_baselines/environments/pgsr_r0/bin/python",
+    "-u",
+    "-m",
+    "scripts.phase9.visual.render_views",
+    "/home/dongxianghong/projects/fly2twin_work/phase2_20261201/m6_public_rgbd_01/survey",
+    "/home/dongxianghong/projects/fly2twin_work/phase2_20261201/m6_public_rgbd_01/survey/registered_rgbd_tsdf.ply",
+    "/home/dongxianghong/projects/fly2twin_work/phase9_20261211/visual_t0_render_001",
+    "/home/dongxianghong/projects/fly2twin/study/phase9/2026-12-11/P0_tum_3dgs/configs/protocol.json",
+    "T0"
+  ],
+  "command": "/home/dongxianghong/projects/fly2twin/../s20_work/method_baselines/environments/pgsr_r0/bin/python -u -m scripts.phase9.visual.render_views /home/dongxianghong/projects/fly2twin_work/phase2_20261201/m6_public_rgbd_01/survey /home/dongxianghong/projects/fly2twin_work/phase2_20261201/m6_public_rgbd_01/survey/registered_rgbd_tsdf.ply /home/dongxianghong/projects/fly2twin_work/phase9_20261211/visual_t0_render_001 /home/dongxianghong/projects/fly2twin/study/phase9/2026-12-11/P0_tum_3dgs/configs/protocol.json T0",
+  "started_at_utc": "2026-12-11T11:18:51.775062+00:00",
+  "disk_free_bytes": 445896769536,
+  "gpu_before": {
+    "time_local": "2026/12/11 19:18:51.721",
+    "name": "NVIDIA RTX PRO 6000 Blackwell Workstation Edition",
+    "driver": "580.142",
+    "free_mib": "4455",
+    "temperature_c": "29",
+    "utilization_pct": "0"
+  },
+  "exit_code": 0,
+  "finished_at_utc": "2026-12-11T11:18:54.765247+00:00",
+  "elapsed_seconds": 2.91706328606233
+}

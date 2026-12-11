@@ -1,0 +1,15 @@
+{
+  "source_sha256": "7d2082fd71030dd6f00e1846a376d2db6b0a9dd522c804c7bc946cd003419e6e",
+  "frame_id": 112,
+  "dimensions": [
+    320,
+    240
+  ],
+  "renderer": "CPU reference using gsplat pure-Torch camera covariance and SH3, Numba depth-ordered alpha compositing",
+  "mean_alpha": 0.9790354371070862,
+  "optical_z": "Opacity-weighted expected depth",
+  "reference_sha256": "9aa1a8a19b755cb12ff918f672d52320f733df197285100d4a3fdef08fb0353e",
+  "cpu_cuda_psnr_db": 58.98815155029297,
+  "cpu_cuda_depth_p50_m": 2.487687971397534e-06,
+  "common_pixels": 75233
+}

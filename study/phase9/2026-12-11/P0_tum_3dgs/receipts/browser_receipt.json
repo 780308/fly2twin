@@ -1,0 +1,400 @@
+{
+  "gallery_camera_count": 11,
+  "gallery_decoded_images": 33,
+  "errors": [],
+  "scene_count": 2,
+  "plyTransfers": [
+    [
+      "http://127.0.0.1:8099/T1/gaussians.ply",
+      200
+    ],
+    [
+      "http://127.0.0.1:8099/T2/gaussians.ply",
+      200
+    ]
+  ],
+  "results": [
+    {
+      "arm": "T1",
+      "start": {
+        "droneModel": {
+          "loaded": true,
+          "url": "built-in quadrotor",
+          "scale": 1,
+          "rotationDeg": [
+            0,
+            0,
+            0
+          ],
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "meshCount": 11
+        },
+        "droneVisible": false,
+        "ready": true,
+        "quality": "high",
+        "assetUrl": "http://127.0.0.1:8099/T1/gaussians.ply",
+        "resolutionScale": 0.4,
+        "drawingScale": 0.4,
+        "renderLoopRunning": true,
+        "idleSettled": false,
+        "duplicateAnimationFrames": 0,
+        "resizeCount": 1,
+        "resizeWallMs": 0.6999998092651367,
+        "minResizeIntervalMs": null,
+        "renderFrame": 5,
+        "drawingBuffer": [
+          409,
+          307
+        ],
+        "gpuName": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+        "yaw": 0.3556589998270285,
+        "pitch": -0.14023534320655773,
+        "collisionHits": 0,
+        "collisionBounds": {
+          "min": [
+            -3.8531325483322143,
+            -1.6338974901288748,
+            -4.385662505626682
+          ],
+          "max": [
+            3.959616913795473,
+            3.665674504041673,
+            4.663282451629639
+          ]
+        },
+        "gaussianCount": 694948,
+        "flight": false,
+        "cruise": false,
+        "guard": false,
+        "position": [
+          0.03095036745071411,
+          1.576096773147583,
+          0.21473047137260437
+        ],
+        "camera": [
+          0.03095036745071411,
+          1.576096773147583,
+          0.21473047137260437
+        ],
+        "scene": "scene",
+        "representation": "splat",
+        "points": true,
+        "intro": false,
+        "cameraQuaternion": [
+          -0.07443727317964488,
+          0.17421748808849363,
+          -0.018301366441000458,
+          0.9817191127661022
+        ],
+        "dronePosition": [
+          0,
+          0,
+          0
+        ],
+        "contactPosition": [
+          0,
+          0,
+          0
+        ],
+        "groundY": -0.9,
+        "droneForward": [
+          0,
+          0,
+          -1
+        ],
+        "guardReferenceDistance": 0,
+        "angleErrorDeg": 0.008608631303071379,
+        "corridorDistance": 0
+      },
+      "moved": {
+        "droneModel": {
+          "loaded": true,
+          "url": "built-in quadrotor",
+          "scale": 1,
+          "rotationDeg": [
+            0,
+            0,
+            0
+          ],
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "meshCount": 11
+        },
+        "droneVisible": false,
+        "ready": true,
+        "quality": "high",
+        "assetUrl": "http://127.0.0.1:8099/T1/gaussians.ply",
+        "resolutionScale": 0.4,
+        "drawingScale": 0.4,
+        "renderLoopRunning": true,
+        "idleSettled": false,
+        "duplicateAnimationFrames": 0,
+        "resizeCount": 3,
+        "resizeWallMs": 2223.2999997138977,
+        "minResizeIntervalMs": 707.5999999046326,
+        "renderFrame": 10,
+        "drawingBuffer": [
+          409,
+          307
+        ],
+        "gpuName": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+        "yaw": 0.42547216990680164,
+        "pitch": -0.14023534320655773,
+        "collisionHits": 0,
+        "collisionBounds": {
+          "min": [
+            -3.8531325483322143,
+            -1.6338974901288748,
+            -4.385662505626682
+          ],
+          "max": [
+            3.959616913795473,
+            3.665674504041673,
+            4.663282451629639
+          ]
+        },
+        "gaussianCount": 694948,
+        "flight": false,
+        "cruise": false,
+        "guard": false,
+        "position": [
+          0.11095036745071413,
+          1.576096773147583,
+          0.21473047137260437
+        ],
+        "camera": [
+          0.11095036745071413,
+          1.576096773147583,
+          0.21473047137260437
+        ],
+        "scene": "scene",
+        "representation": "splat",
+        "points": true,
+        "intro": false,
+        "cameraQuaternion": [
+          -0.07503063636732159,
+          0.20837286226662316,
+          -0.015692394388085833,
+          0.975040974849518
+        ],
+        "dronePosition": [
+          0.03095036745071411,
+          1.576096773147583,
+          0.21473047137260437
+        ],
+        "contactPosition": [
+          0.03095036745071411,
+          -0.8879999999999999,
+          0.21473047137260437
+        ],
+        "groundY": -0.9,
+        "droneForward": [
+          -0.3482081985891024,
+          0,
+          -0.9374172232444485
+        ],
+        "guardReferenceDistance": 0.038082646395962885,
+        "angleErrorDeg": 12.963939281073422,
+        "corridorDistance": 0.038082646395962885
+      }
+    },
+    {
+      "arm": "T2",
+      "start": {
+        "droneModel": {
+          "loaded": true,
+          "url": "built-in quadrotor",
+          "scale": 1,
+          "rotationDeg": [
+            0,
+            0,
+            0
+          ],
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "meshCount": 11
+        },
+        "droneVisible": false,
+        "ready": true,
+        "quality": "high",
+        "assetUrl": "http://127.0.0.1:8099/T2/gaussians.ply",
+        "resolutionScale": 0.4,
+        "drawingScale": 0.4,
+        "renderLoopRunning": true,
+        "idleSettled": false,
+        "duplicateAnimationFrames": 0,
+        "resizeCount": 1,
+        "resizeWallMs": 7.700000286102295,
+        "minResizeIntervalMs": null,
+        "renderFrame": 5,
+        "drawingBuffer": [
+          409,
+          307
+        ],
+        "gpuName": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+        "yaw": 0.3556589998270285,
+        "pitch": -0.14023534320655773,
+        "collisionHits": 0,
+        "collisionBounds": {
+          "min": [
+            -8.081157422065735,
+            -1.6124999970197678,
+            -4.5606559836864475
+          ],
+          "max": [
+            4.9959963786602035,
+            4.542988661527634,
+            7.332748863697052
+          ]
+        },
+        "gaussianCount": 906517,
+        "flight": false,
+        "cruise": false,
+        "guard": false,
+        "position": [
+          0.03095036745071411,
+          1.576096773147583,
+          0.21473047137260437
+        ],
+        "camera": [
+          0.03095036745071411,
+          1.576096773147583,
+          0.21473047137260437
+        ],
+        "scene": "scene-1",
+        "representation": "splat",
+        "points": true,
+        "intro": false,
+        "cameraQuaternion": [
+          -0.07443727317964488,
+          0.17421748808849363,
+          -0.018301366441000458,
+          0.9817191127661022
+        ],
+        "dronePosition": [
+          0,
+          0,
+          0
+        ],
+        "contactPosition": [
+          0,
+          0,
+          0
+        ],
+        "groundY": -0.9,
+        "droneForward": [
+          0,
+          0,
+          -1
+        ],
+        "guardReferenceDistance": 0,
+        "angleErrorDeg": 0.008608631303071379,
+        "corridorDistance": 0
+      },
+      "moved": {
+        "droneModel": {
+          "loaded": true,
+          "url": "built-in quadrotor",
+          "scale": 1,
+          "rotationDeg": [
+            0,
+            0,
+            0
+          ],
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "meshCount": 11
+        },
+        "droneVisible": false,
+        "ready": true,
+        "quality": "high",
+        "assetUrl": "http://127.0.0.1:8099/T2/gaussians.ply",
+        "resolutionScale": 0.4,
+        "drawingScale": 0.4,
+        "renderLoopRunning": true,
+        "idleSettled": false,
+        "duplicateAnimationFrames": 0,
+        "resizeCount": 3,
+        "resizeWallMs": 2711.7000002861023,
+        "minResizeIntervalMs": 712.2000002861023,
+        "renderFrame": 10,
+        "drawingBuffer": [
+          409,
+          307
+        ],
+        "gpuName": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+        "yaw": 0.42547216990680164,
+        "pitch": -0.14023534320655773,
+        "collisionHits": 0,
+        "collisionBounds": {
+          "min": [
+            -8.081157422065735,
+            -1.6124999970197678,
+            -4.5606559836864475
+          ],
+          "max": [
+            4.9959963786602035,
+            4.542988661527634,
+            7.332748863697052
+          ]
+        },
+        "gaussianCount": 906517,
+        "flight": false,
+        "cruise": false,
+        "guard": false,
+        "position": [
+          0.11095036745071413,
+          1.576096773147583,
+          0.21473047137260437
+        ],
+        "camera": [
+          0.11095036745071413,
+          1.576096773147583,
+          0.21473047137260437
+        ],
+        "scene": "scene-1",
+        "representation": "splat",
+        "points": true,
+        "intro": false,
+        "cameraQuaternion": [
+          -0.07503063636732159,
+          0.20837286226662316,
+          -0.015692394388085833,
+          0.975040974849518
+        ],
+        "dronePosition": [
+          0.03095036745071411,
+          1.576096773147583,
+          0.21473047137260437
+        ],
+        "contactPosition": [
+          0.03095036745071411,
+          -0.8879999999999999,
+          0.21473047137260437
+        ],
+        "groundY": -0.9,
+        "droneForward": [
+          -0.3482081985891024,
+          0,
+          -0.9374172232444485
+        ],
+        "guardReferenceDistance": 0.038082646395962885,
+        "angleErrorDeg": 12.963939281073422,
+        "corridorDistance": 0.038082646395962885
+      }
+    }
+  ]
+}

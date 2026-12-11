@@ -1,0 +1,43 @@
+{
+  "camera_frame": 95,
+  "movie": "tum_t0_t2_physx_composite.mp4",
+  "movie_sha256": "f4d4f76ff8f7b2867b8e9676bf4be59b6ebfbce7e4a3fdcf8ca65d4c711a6b22",
+  "decoded": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "width": 1280,
+        "height": 550,
+        "r_frame_rate": "24/1",
+        "nb_read_frames": "339"
+      }
+    ],
+    "format": {
+      "duration": "14.125000"
+    }
+  },
+  "solver": "Isaac Sim 5.0.0 CPU PhysX",
+  "solver_states": 1693,
+  "solver_tick_stride": 5,
+  "first_and_last_tick": [
+    0,
+    1690
+  ],
+  "frame_ledger_sha256": "1ed26b52bc59cb14331b84c9077c3b4f50e675d493481a5afcc7c2cd90c69657",
+  "input_sha256": {
+    "/home/dongxianghong/projects/fly2twin_work/phase9_20261211/visual_t2_camera_001/selected_camera.json": "66a19201d756185a27a70d1694365280d849f9dd0294346dc322f4daebde5a64",
+    "/home/dongxianghong/projects/fly2twin_work/phase9_20261211/visual_t2_cad_002/cad_parts.npz": "b7341f8e1e78e85977b6db514eed91ecb56b8e0fa1d4447ed731a6196e858e70",
+    "/home/dongxianghong/projects/fly2twin_work/phase2_20261201/m6_public_rgbd_01/survey/registered_rgbd_tsdf.ply": "d458d60651ba3684fec98a2b730be7d0d0c3ab7833905f431fc682937401de9c",
+    "/home/dongxianghong/projects/fly2twin_work/phase9_20261211/visual_t2_cpu_plate_001/background.npz": "42ee41628343018f8ff5bc4f5d755a49fbcc8e5e1a8ba4a7d76bac33ef37e4af",
+    "/home/dongxianghong/projects/fly2twin_work/phase9_20261211/visual_t2_paired_physx_001/trajectory_tum_patrol.csv": "22e2644a81da54a362189a330977db20a8c9b3d1207cc3a8bebbaed5f6b9974c",
+    "/home/dongxianghong/projects/fly2twin_work/phase9_20261211/visual_t2_paired_physx_001/rigid_link_poses.jsonl": "d5af0475a72ff2045800ab64f0e712af63791e7f915f804f9b97601b8edf0281"
+  },
+  "role": "Offline CAD composites from unchanged measured collision and live-solver link states, not a native Isaac Sim render",
+  "occlusion": "T0 mesh first optical-z hit; T2 alpha >=0.6 expected optical z; expected z is approximate at semi-transparent boundaries",
+  "robot_visible_pixels_min_t0_t2": [
+    1237,
+    0
+  ]
+}

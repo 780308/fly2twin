@@ -1,0 +1,31 @@
+{
+  "frozen_survey_sha256": {
+    "frames.csv": "0fe12993a31a40a589849024e4ad4d244c8e206a9c1602f4921517657ceea701",
+    "survey.npz": "a82582a9032de8676b5d3d8b97a7203ef5fb3150d88104f5000dab6ce08969ef",
+    "survey.json": "d46cea78d96afb1bb997f4c80906d2e35361fcfe5ef06150c623f613cac7848b",
+    "registered_rgbd_tsdf.ply": "d458d60651ba3684fec98a2b730be7d0d0c3ab7833905f431fc682937401de9c"
+  },
+  "official_archive_sha256": "5ace47a1d2e53696bc939a84999293a04a7226958e848a609666691fd3cc38da",
+  "seed": 42,
+  "max_initial_points": 60000,
+  "rgb_initialization": {
+    "pair_offsets_in_training_order": [3, 8, 16, 28],
+    "sift_max_features": 1600,
+    "min_baseline_m": 0.045,
+    "min_forward_dot_product": 0.65,
+    "mutual_ratio": 0.75,
+    "max_reprojection_px": 2,
+    "min_parallax_deg": 1.5,
+    "max_range_m": 12,
+    "voxel_m": 0.02
+  },
+  "smoke": {"width": 160, "height": 120, "steps": 64, "sh_interval": 16},
+  "formal": {"width": 320, "height": 240, "steps": 2000, "sh_interval": 500},
+  "depth_lambda": {"T1": 0.0, "T2": 0.1},
+  "depth_range_m": [0.5, 6.0],
+  "prediction_alpha_min": 0.6,
+  "normal_stencil_max_depth_jump_m": 0.09,
+  "witness_holdout_ordinals": [9, 29, 49, 69, 89],
+  "witness_training_ordinals": [40, 150, 240],
+  "local_roi": [80, 60, 240, 180]
+}

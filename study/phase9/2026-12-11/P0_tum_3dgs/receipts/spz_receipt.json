@@ -1,0 +1,20 @@
+{
+  "T1": {
+    "gaussians": 694948,
+    "shDegree": 3,
+    "bytes": 12086941,
+    "sha256": "f5d2aabc1f3b0b08edb8ce677fd3246c42a2398eaa71dcbaa1225600f06b6831",
+    "filename": "T1_full_sh3.spz",
+    "source_ply_sha256": "6090693f6e5cd9197ae94d940e3cd77c01395fce5fa9a212c05c96f155dc5015",
+    "format": "SPZ v3 full count; lossy quantization"
+  },
+  "T2": {
+    "gaussians": 906517,
+    "shDegree": 3,
+    "bytes": 15834916,
+    "sha256": "8a5c43a0d11a3354d0315df7ad6471ce1e9ef393f6e5847fd14f99e6de1e5de9",
+    "filename": "T2_full_sh3.spz",
+    "source_ply_sha256": "7d2082fd71030dd6f00e1846a376d2db6b0a9dd522c804c7bc946cd003419e6e",
+    "format": "SPZ v3 full count; lossy quantization"
+  }
+}

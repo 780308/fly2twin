@@ -1,0 +1,20 @@
+{
+  "reference_case": "nav_tum_physx_001",
+  "physics_rate_hz": 120,
+  "absolute": {
+    "positive_nonsupport_contact_rows_max": 0,
+    "guard_stops_max": 0,
+    "ground_swept_clearance_min_m": 0.12071067811865475,
+    "terminal_xy_error_max_m": 0.025,
+    "terminal_speed_max_m_s": 0.02,
+    "terminal_yaw_rate_max_rad_s": 0.08,
+    "settled_support_fraction_min": 0.975,
+    "complete_all_route_waypoints": true
+  },
+  "relative_t2_against_t0": {
+    "tracking_rmse_increase_max_m": 0.005,
+    "terminal_error_increase_max_m": 0.005,
+    "path_length_relative_delta_max": 0.02,
+    "wheel_slip_p95_increase_max": 0.1
+  }
+}

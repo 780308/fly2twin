@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TUM Freiburg1 Room · 固定视角对照</title><link rel="icon" href="data:,">
+<style>
+:root{color-scheme:dark;font-family:system-ui,sans-serif;background:#13171b;color:#f0f2f4}
+main{max-width:1280px;margin:auto;padding:clamp(16px,4vw,48px)}
+h1{font-weight:620;line-height:1.15;letter-spacing:-.03em;margin-top:0}
+a{color:#b7e9f3} p,caption{line-height:1.65;color:#c4cdd4} label{margin-right:1rem;display:inline-block}
+select{background:#202830;color:inherit;border:1px solid #59636e;font:inherit;padding:.35rem .6rem;margin-left:.4rem}
+img{width:100%;display:block;margin-top:1rem} table{border-collapse:collapse;margin:1.3rem 0;width:100%;text-align:right}
+caption{text-align:left;margin-bottom:.5rem} td,th{padding:.5rem;border-bottom:1px solid #404850}
+td:first-child,th:first-child{text-align:left} .scroll{overflow:auto}
+@media(max-width:650px){label{margin-bottom:.5rem}img{min-width:640px}}
+</style></head>
+<body><main>
+<h1>TUM Freiburg1 Room</h1>
+<p>同一动捕机位查看 RGB、中心细节和光轴深度。T0 为彩色 TSDF，T1 为 RGB 高斯，T2 为 RGB-D 高斯。</p>
+<label>相机<select id="frame"><option value="047">047 · 留出</option><option value="147">147 · 留出</option><option value="247">247 · 留出</option><option value="347">347 · 留出</option><option value="447">447 · 留出</option><option value="050">050 · 训练</option><option value="188">188 · 训练</option><option value="300">300 · 训练</option><option value="397">397 · 留出 · T0 最低 PSNR</option><option value="112">112 · 留出 · T1 最低 PSNR</option><option value="327">327 · 留出 · T2 最低 PSNR</option></select></label>
+<label>比较<select id="display"><option value="rgb">RGB</option><option value="roi">中心区域 · 2 倍</option><option value="depth">深度 · 0.5–6 米</option></select></label>
+<div class="scroll"><img id="panel" src="frames/047_rgb.webp" alt="原图、T0、T1 和 T2 四列对照"></div>
+<p id="detail">从左到右为原图、T0、T1 和 T2。深度图黑色表示该像素缺少支持。</p>
+<div class="scroll"><table><caption>91 张留出相机 · 320 × 240 · 共同深度支持 5,096,875 / 5,277,019 像素</caption>
+<thead><tr><th>模型</th><th>PSNR (dB)</th><th>SSIM</th><th>LPIPS</th><th>深度误差 P50 (cm)</th><th>法线角差 P50 (°)</th></tr></thead>
+<tbody><tr><td>T0</td><td>15.00</td><td>0.524</td><td>0.454</td><td>1.57</td><td>23.07</td></tr><tr><td>T1</td><td>18.38</td><td>0.628</td><td>0.345</td><td>16.89</td><td>59.83</td></tr><tr><td>T2</td><td>18.95</td><td>0.670</td><td>0.282</td><td>8.59</td><td>51.47</td></tr></tbody></table></div>
+<p><a href="metrics.csv" download>下载汇总指标</a> · <a href="heldout_per_frame.csv" download>下载逐帧指标</a></p>
+<p>场景使用 TUM RGB-D Benchmark Freiburg1 Room，由 J. Sturm 等人采集，按 CC BY 3.0 分发。 <a href="https://cvg.cit.tum.de/data/datasets/rgbd-dataset">数据集</a></p>
+</main>
+<script>
+const frame = document.querySelector('#frame');
+const display = document.querySelector('#display');
+const panel = document.querySelector('#panel');
+function show() { panel.src = 'frames/' + frame.value + '_' + display.value + '.webp'; }
+frame.addEventListener('change', show); display.addEventListener('change', show);
+</script>
+</body></html>
