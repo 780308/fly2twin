@@ -1,0 +1,50 @@
+{
+  "nav_tum_physx_001": {
+    "status": "PASS",
+    "scene": "tum",
+    "input_case_spec_sha256": "5187d1c2c545ab4fe0ed07434635c8a0ca8fa63da80890e2823c133bf3f94442",
+    "duration_s": 14.1,
+    "samples_n": 1693,
+    "trajectory_sha256": "22e2644a81da54a362189a330977db20a8c9b3d1207cc3a8bebbaed5f6b9974c",
+    "contacts_sha256": "ebde8c6156ef2dc9da2758e8019ec1372be3a003b0773e2c6ae2e4483e51d51f",
+    "all_ticks_consecutive": true,
+    "max_time_schedule_delta_s": 1.7763568394002505e-15,
+    "drive_xy_length_m": 0.9549391828521143,
+    "drive_xy_steps": 1219,
+    "full_xy_length_m": 0.95990635587531,
+    "full_xyz_length_m": 0.9622065487708902,
+    "start_goal_displacement_m": 0.9527563659920387,
+    "base_z_range_m": [
+      0.010001201182603836,
+      0.012322520837187767
+    ],
+    "drive_polyline_rmse_m": 0.0008478551874830366,
+    "controller_rmse_m": 0.00428915686755226,
+    "goal_error_m": 0.01369681709795617,
+    "min_swept_clearance_after_radius_m": 0.13608015049223116,
+    "margin_m": 0.12071067811865475,
+    "motion_tiles_2m": [
+      [
+        -1,
+        -1
+      ]
+    ],
+    "allsweeps_pass": true,
+    "support_ticks_by_link": {
+      "/LeftWheel": 1691,
+      "/RightWheel": 1691,
+      "/Support0": 1689
+    },
+    "support_after_settling": [
+      1572,
+      1572
+    ],
+    "nonsupport_positive_contact_points": 0,
+    "nonsupport_contact_manifolds": 0,
+    "wheel_slip_ratio_abs_p95": 0.25850015521822656,
+    "wheel_slip_measurements": 2586,
+    "termination": null,
+    "guard_stops": 0,
+    "waypoints_reached": 2
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "historical_sha256": "b11ec2a25138495e9e860c2d80d47373a48dc750dd560d4baff62ffee17d928d",
+  "historical_grid_fine_reconstruction_2cm": [
+    {
+      "radius_m": 0.0,
+      "margin_and_reserve_m": 0.0,
+      "cells": 9500,
+      "largest_cells": 4100,
+      "largest_area_m2": 1.6400000000000001,
+      "largest_span_m": [
+        1.98,
+        3.08
+      ]
+    },
+    {
+      "radius_m": 0.134,
+      "margin_and_reserve_m": 0.0,
+      "cells": 2109,
+      "largest_cells": 916,
+      "largest_area_m2": 0.3664,
+      "largest_span_m": [
+        0.8,
+        1.02
+      ]
+    },
+    {
+      "radius_m": 0.134,
+      "margin_and_reserve_m": 0.12071067811865475,
+      "cells": 181,
+      "largest_cells": 181,
+      "largest_area_m2": 0.0724,
+      "largest_span_m": [
+        0.26,
+        0.54
+      ]
+    },
+    {
+      "radius_m": 0.134,
+      "margin_and_reserve_m": 0.13271067811865475,
+      "cells": 126,
+      "largest_cells": 126,
+      "largest_area_m2": 0.0504,
+      "largest_span_m": [
+        0.22,
+        0.48
+      ]
+    }
+  ],
+  "new_grid_5cm_strict": {
+    "cells": 106,
+    "largest_cells": 69,
+    "largest_area_m2": 0.17250000000000004,
+    "largest_span_m": [
+      0.9500000000000001,
+      0.4
+    ]
+  },
+  "new_grid_5cm_without_extra_planning_reserve": {
+    "cells": 198,
+    "largest_cells": 104,
+    "largest_area_m2": 0.26000000000000006,
+    "largest_span_m": [
+      1.05,
+      0.45
+    ]
+  },
+  "new_grid_5cm_inside_old_crop": {
+    "cells": 106,
+    "largest_cells": 69,
+    "largest_area_m2": 0.17250000000000004,
+    "largest_span_m": [
+      0.9500000000000001,
+      0.4
+    ]
+  },
+  "new_free_cells_outside_old_crop": 0,
+  "new_safe_center_cells_outside_old_crop": 0,
+  "new_repeated_floor_support_missing_body_band_free_cells": 2199,
+  "new_ray_free_body_band_missing_repeated_floor_support_cells": 391,
+  "new_occupied_body_band_cells_with_floor_support": 1157,
+  "new_map_undilated": {
+    "cells": 2655,
+    "largest_cells": 1207,
+    "largest_area_m2": 3.0175000000000005,
+    "largest_span_m": [
+      2.45,
+      4.1000000000000005
+    ]
+  }
+}

@@ -1,0 +1,440 @@
+{
+  "case": "castle_patrol",
+  "status": "PASS",
+  "criteria": {
+    "phase6_native_route_pass": true,
+    "no_positive_nonsupport_normal_impulses": true,
+    "rest_at_goal": true,
+    "continuous_minimum_clearance": true,
+    "no_guard_stops": true,
+    "completed_all_waypoints": true,
+    "forward_drive_samples": true,
+    "distance_gate": true
+  },
+  "engine": "Isaac Sim 5.0.0 CPU PhysX",
+  "stage_assets_sha256": {
+    "burger_dynamics.usda": "929e0180f277ca0950b03cad22796fbb888065157166cf93825e5430b1f732bc",
+    "castle_patrol.usda": "cd5cc517bb5ea6f1eecbb1b9a80495020e08e24ae46f3a551c165d4fb9a5b81f",
+    "costmap.npz": "5636af92579be6d017d0682191c6eb9881873e0730d86495df1ecb9f7977d48e",
+    "dynamic_scene.usdc": "362a1f886080ad35988d22055e91bb0e89c1155599a03e2beda2f4b5f9cd1b50",
+    "measured_collision.usdc": "75346488bb2b6c1881c2ddda99e1eb727a101e50ca1d3bd60151e80c2ac6a459",
+    "model.json": "272d506117870acef1474aaa17054cf54b89bbd27d5ecc90a7e052cb3892105d",
+    "replay.json": "731b28dba3e15e5ae4b982f821992b8f84e7b5f50488f0d6a7cad012cfcffc57",
+    "robot_geometry.json": "b72627a158b1bab0a8c1f3cad2c0e58ed961f3eb2bb0959e2ed78bb106010495",
+    "robot_visual.usdc": "43293991069e044b165997efc91b195f5e16eb621ddfea885ba9e4f4db4df6cc",
+    "route.json": "7b0301cf8f605dc1f9180f84113074a26319c16f0f12ac54ba1a467ae3fd4b7f",
+    "route_overlay.usdc": "afd0bb29ca1013b3cf924061e964d9088f0df0b16bb8f355214f7e650c25af92",
+    "scan_texture.jpg": "ea43d9c233812aa107cd18ed51a4519b8820a4ccf702527d5e788026ce84edda",
+    "survey_visual.usdc": "6b868d6c116b50092c7cd7994840c1e4bcacf31bd408969f67726419efe83736"
+  },
+  "motion_source": "Phase VI force drives and measured rigid-body state; authored pose only during setup",
+  "guard_margin_m": 0.12071067811865475,
+  "full_robot_circle_radius_m": 0.134,
+  "planned_xy_length_m": 12.502674824688569,
+  "planned_envelope_clearance_lower_m": 0.1310313071870859,
+  "planned_waypoints_xy_m": [
+    [
+      2.624999618530275,
+      -21.624999618530275
+    ],
+    [
+      -0.5750003814697262,
+      -20.974999618530273
+    ],
+    [
+      -3.425000381469726,
+      -21.424999618530272
+    ],
+    [
+      -3.575000381469726,
+      -20.974999618530273
+    ],
+    [
+      -3.575000381469726,
+      -20.274999618530273
+    ],
+    [
+      -3.325000381469726,
+      -20.124999618530275
+    ],
+    [
+      -2.7250003814697266,
+      -18.324999618530274
+    ],
+    [
+      -2.175000381469726,
+      -17.774999618530273
+    ],
+    [
+      -2.125000381469726,
+      -17.774999618530273
+    ],
+    [
+      -1.7250003814697266,
+      -17.924999618530272
+    ],
+    [
+      -1.2750003814697255,
+      -18.174999618530272
+    ],
+    [
+      -0.6750003814697259,
+      -17.824999618530274
+    ],
+    [
+      -0.5250003814697255,
+      -17.374999618530275
+    ],
+    [
+      -0.5250003814697255,
+      -17.32499961853027
+    ]
+  ],
+  "effective_controller": {
+    "max_speed_m_s": 0.2,
+    "acceleration_m_s2": 0.4,
+    "max_yaw_rate_rad_s": 1.15,
+    "angular_acceleration_rad_s2": 2.2,
+    "heading_gain_s_1": 4.5,
+    "distance_gain_s_1": 2.1,
+    "position_tolerance_m": 0.025,
+    "heading_tolerance_rad": 0.035,
+    "stopped_speed_m_s": 0.02,
+    "stopped_yaw_rate_rad_s": 0.08,
+    "guard_latency_s": 0.05,
+    "guard_minimum_braking_m_s2": 0.4
+  },
+  "native_metrics": {
+    "duration_s": 101.73333333333333,
+    "samples_n": 12209,
+    "physx_steps_n": 12208,
+    "path_length_m": 12.498648460011848,
+    "tracking_rmse_m": 0.0073675533680517555,
+    "tracking_samples_n": 11008,
+    "clearance_samples_n": 12209,
+    "min_map_swept_clearance_m": 0.12481781755933263,
+    "max_speed_m_s": 0.21017808103651928,
+    "max_yaw_rate_rad_s": 1.233192801475525,
+    "max_abs_roll_rad": 0.029544910920885795,
+    "max_abs_pitch_rad": 0.03981974643204839,
+    "peak_ground_normal_force_N": 48.571824883982515,
+    "ground_force_mean_after_settle_N": 9.80793240613117,
+    "peak_collision_force_N": 0.0,
+    "collision_samples_n": 0,
+    "collision_events_n": 0,
+    "ground_contact_samples_n": 12205,
+    "supported_after_settling_samples_n": 11608,
+    "after_settling_samples_n": 11608,
+    "peak_abs_projected_joint_Nm": 0.046055130660533905,
+    "peak_abs_drive_law_Nm": 0.07,
+    "abs_drive_energy_proxy_J": 9.968253567241044,
+    "slip_abs_ratio_p95": 0.44645527399633433,
+    "slip_wheel_samples_n": 21224,
+    "final_odom_error_m": 0.1765084655084889,
+    "odom_rmse_m": 0.14119557361631901,
+    "odom_final_yaw_error_rad": 0.1385636015433238,
+    "id": "castle_patrol",
+    "kind": "route",
+    "waypoints": [
+      {
+        "xy_m": [
+          -0.5750003814697262,
+          -20.974999618530273
+        ],
+        "error_m": 0.014642780866112618,
+        "t_s": 22.05
+      },
+      {
+        "xy_m": [
+          -3.425000381469726,
+          -21.424999618530272
+        ],
+        "error_m": 0.015016060715328081,
+        "t_s": 38.141666666666666
+      },
+      {
+        "xy_m": [
+          -3.575000381469726,
+          -20.974999618530273
+        ],
+        "error_m": 0.01491729269041153,
+        "t_s": 43.175
+      },
+      {
+        "xy_m": [
+          -3.575000381469726,
+          -20.274999618530273
+        ],
+        "error_m": 0.014898388026939565,
+        "t_s": 48.18333333333333
+      },
+      {
+        "xy_m": [
+          -3.325000381469726,
+          -20.124999618530275
+        ],
+        "error_m": 0.014890320961858527,
+        "t_s": 53.00833333333333
+      },
+      {
+        "xy_m": [
+          -2.7250003814697266,
+          -18.324999618530274
+        ],
+        "error_m": 0.014769383252020951,
+        "t_s": 64.41666666666667
+      },
+      {
+        "xy_m": [
+          -2.175000381469726,
+          -17.774999618530273
+        ],
+        "error_m": 0.014805726184860176,
+        "t_s": 69.94166666666666
+      },
+      {
+        "xy_m": [
+          -2.125000381469726,
+          -17.774999618530273
+        ],
+        "error_m": 0.014757393908111746,
+        "t_s": 71.86666666666666
+      },
+      {
+        "xy_m": [
+          -1.7250003814697266,
+          -17.924999618530272
+        ],
+        "error_m": 0.014865775124996365,
+        "t_s": 75.73333333333333
+      },
+      {
+        "xy_m": [
+          -1.2750003814697255,
+          -18.174999618530272
+        ],
+        "error_m": 0.014709894645594726,
+        "t_s": 79.68333333333334
+      },
+      {
+        "xy_m": [
+          -0.6750003814697259,
+          -17.824999618530274
+        ],
+        "error_m": 0.01478214021816616,
+        "t_s": 88.5
+      },
+      {
+        "xy_m": [
+          -0.5250003814697255,
+          -17.374999618530275
+        ],
+        "error_m": 0.014846938927999575,
+        "t_s": 94.81666666666666
+      },
+      {
+        "xy_m": [
+          -0.5250003814697255,
+          -17.32499961853027
+        ],
+        "error_m": 0.014739749700992132,
+        "t_s": 96.44166666666666
+      }
+    ],
+    "planned_waypoints_n": 13,
+    "end_error_m": 0.010640527232966017,
+    "end_heading_error_rad": 0.03037746754002235,
+    "start_xyz_m": [
+      2.624999523162842,
+      -21.625,
+      0.02769658714532852
+    ],
+    "end_xyz_m": [
+      -0.5255370736122131,
+      -17.33562660217285,
+      0.038920819759368896
+    ],
+    "end_yaw_rad": 1.5404188592548742,
+    "first_contact_tick": null,
+    "contact_pairs": [],
+    "guard_stops_n": 0,
+    "guard_label": "virtual_unknown_guard",
+    "termination": null,
+    "after_brake_max_consecutive_still_s": 5.0,
+    "trajectory_file": "trajectory_castle_patrol.csv",
+    "trajectory_sha256": "12bae126bb9ba1c72a61c4ac7aa7e4297aec4f34d3a3f786809179ef9db92a10",
+    "contact_file": "contacts_castle_patrol.csv",
+    "contact_sha256": "ad0a2170d8555813aca6b36b1bcfb125b8ffa494ea9cc21abe045522b295d7e1",
+    "status": "PASS"
+  },
+  "positive_nonsupport_contact_rows_n": 0,
+  "all_nonsupport_contact_rows_n": 2542,
+  "peak_nonsupport_normal_impulse_Ns": 0.0,
+  "final_half_second_peak_speed_m_s": 0.0012114663840757,
+  "events_file": "events.json",
+  "sensor_file": null,
+  "online_events": null,
+  "simulation_tick_frames": true,
+  "mode": "formal",
+  "scene": "castle",
+  "gravity_m_s2": [
+    0.0,
+    0.0,
+    -9.8100004196167
+  ],
+  "motion": {
+    "ticks_total": 12209,
+    "ticks_by_phase": {
+      "settle": 601,
+      "turn": 1748,
+      "drive": 9225,
+      "brake": 600
+    },
+    "path_progress_by_5_s_window": [
+      {
+        "begin_t_s": 0.0,
+        "end_t_s": 5.0,
+        "path_progress_m": 0.006571956395354168
+      },
+      {
+        "begin_t_s": 5.0,
+        "end_t_s": 10.0,
+        "path_progress_m": 0.9430720493344804
+      },
+      {
+        "begin_t_s": 10.0,
+        "end_t_s": 15.0,
+        "path_progress_m": 0.9956274737948936
+      },
+      {
+        "begin_t_s": 15.0,
+        "end_t_s": 20.0,
+        "path_progress_m": 1.0010990816123846
+      },
+      {
+        "begin_t_s": 20.0,
+        "end_t_s": 25.0,
+        "path_progress_m": 0.6698728517586177
+      },
+      {
+        "begin_t_s": 25.0,
+        "end_t_s": 30.0,
+        "path_progress_m": 0.9982260840017738
+      },
+      {
+        "begin_t_s": 30.0,
+        "end_t_s": 35.0,
+        "path_progress_m": 1.001166637854677
+      },
+      {
+        "begin_t_s": 35.0,
+        "end_t_s": 40.0,
+        "path_progress_m": 0.5404845021369251
+      },
+      {
+        "begin_t_s": 40.0,
+        "end_t_s": 45.0,
+        "path_progress_m": 0.6166746518876112
+      },
+      {
+        "begin_t_s": 45.0,
+        "end_t_s": 50.0,
+        "path_progress_m": 0.5509875859008311
+      },
+      {
+        "begin_t_s": 50.0,
+        "end_t_s": 55.0,
+        "path_progress_m": 0.39965516076323926
+      },
+      {
+        "begin_t_s": 55.0,
+        "end_t_s": 60.0,
+        "path_progress_m": 0.9931100583811805
+      },
+      {
+        "begin_t_s": 60.0,
+        "end_t_s": 65.0,
+        "path_progress_m": 0.7871779025277945
+      },
+      {
+        "begin_t_s": 65.0,
+        "end_t_s": 70.0,
+        "path_progress_m": 0.7772135077096021
+      },
+      {
+        "begin_t_s": 70.0,
+        "end_t_s": 75.0,
+        "path_progress_m": 0.4227356240620921
+      },
+      {
+        "begin_t_s": 75.0,
+        "end_t_s": 80.0,
+        "path_progress_m": 0.5720288304100567
+      },
+      {
+        "begin_t_s": 80.0,
+        "end_t_s": 85.0,
+        "path_progress_m": 0.3754630653565698
+      },
+      {
+        "begin_t_s": 85.0,
+        "end_t_s": 90.0,
+        "path_progress_m": 0.3378475209844911
+      },
+      {
+        "begin_t_s": 90.0,
+        "end_t_s": 95.0,
+        "path_progress_m": 0.4558060720941679
+      },
+      {
+        "begin_t_s": 95.0,
+        "end_t_s": 100.0,
+        "path_progress_m": 0.052878163035689596
+      },
+      {
+        "begin_t_s": 100.0,
+        "end_t_s": 101.73333333333333,
+        "path_progress_m": 0.0009496800094002111
+      }
+    ],
+    "xy_swept_bounds_m": [
+      [
+        -3.5750880241394043,
+        -21.626012802124023
+      ],
+      [
+        2.6299641132354736,
+        -17.33562660217285
+      ]
+    ],
+    "base_z_range_m": [
+      0.007309257984161377,
+      0.03940097987651825
+    ],
+    "observed_initial_gravity_drop_m": 0.00833992287516594,
+    "start_xy_error_m": 3.9320999286417704e-07,
+    "finish_xy_error_m": 0.010640527232966017,
+    "start_hold_peak_speed_m_s": 0.003053966327541949,
+    "end_hold_peak_speed_m_s": 0.0012114663840757,
+    "end_hold_peak_yaw_rate_rad_s": 0.01018594205379486,
+    "drive_forward_peak_m_s": 0.21013829302739825,
+    "turn_yaw_accumulated_rad": 7.476775130407711,
+    "positive_margin_m": 0.004107139440677879
+  },
+  "raw_rigid_link_poses_file": "rigid_link_poses.jsonl",
+  "raw_rigid_link_poses_sha256": "948a4d6f617e9d3c636c1d29c640e7251a06cda13f4ac23e40e864281ae3967f",
+  "trajectory_rate_hz": 120,
+  "elapsed_wall_s": 24.361465846188366,
+  "actual_xyz_length_m": 12.510427035662781,
+  "actual_xy_path_while_driving_m": 12.438957815882238,
+  "planned_turns_over_25_deg": 7,
+  "planned_2m_spatial_tiles": 8,
+  "rigid_link_and_visual_readback": {
+    "checked_ticks_n": 1527,
+    "max_rigid_translation_delta_m": 2.6202988915725976e-07,
+    "max_rigid_rotation_delta_rad": 9.777712737038546e-05,
+    "max_visual_world_matrix_abs_delta": 6.496136459363815e-05,
+    "max_visual_matrix_inheritance_abs_delta": 0.0,
+    "max_relative_wheel_angle_delta_rad": 5.139700573801723e-07
+  }
+}

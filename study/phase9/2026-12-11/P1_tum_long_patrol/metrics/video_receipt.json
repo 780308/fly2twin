@@ -1,0 +1,111 @@
+{
+  "status": "PASS",
+  "scene": "King's Hall, Skokloster Castle",
+  "recorder": "Isaac Sim 5.0.0 native Hydra RTX viewport LdrColor",
+  "capture_resolution": [
+    1920,
+    1080
+  ],
+  "capture_fps": 30,
+  "solver_hz": 120,
+  "duration_s": 101.76666666666667,
+  "native_frame_count": 3053,
+  "solver_tick_range": [
+    0,
+    12208
+  ],
+  "solver_state_count": 12209,
+  "capture_receipt_sha256": "85408caf38edac26a9d4a3b9d8a866297b5bf8a0b84bc2f0ce3ba61ee1679fad",
+  "video_receipt_sha256": "48607e6ec1dec25201baae37b1021c686e950a8cd44eb533b8aad77b636e7b1b",
+  "source_trajectory_sha256": "12bae126bb9ba1c72a61c4ac7aa7e4297aec4f34d3a3f786809179ef9db92a10",
+  "native_frame_ledger_sha256": "e9eb7464efea7422fa26076b7a02612c3e8dc8f52b1bd617b9d1bc3038402027",
+  "capture_run": "/home/dongxianghong/projects/fly2twin_work/phase9_20261211/nav_castle_record_005",
+  "media_run": "/home/dongxianghong/projects/fly2twin_work/phase9_20261211/nav_castle_media_001",
+  "videos": {
+    "kings_hall_long_range_robot_patrol.mp4": {
+      "sha256": "02c2e8b5f1645129ee9a069e1b06595922d267b0859d4cc3d5ab660080edc41c",
+      "fps": 30,
+      "codec": "h264",
+      "resolution_px": [
+        1920,
+        1080
+      ],
+      "decoded_frames": 3053,
+      "full_decode_with_xerror": "PASS",
+      "time_base": "1/15360",
+      "method": "Native Hydra RGB from the live simulation"
+    },
+    "top_down_long_route.mp4": {
+      "sha256": "606faaf67ccb667d75ad7b5ae3086695af3ce2bcb69660c83a74b6681e3340a7",
+      "fps": 30,
+      "codec": "h264",
+      "resolution_px": [
+        1920,
+        1080
+      ],
+      "decoded_frames": 3053,
+      "full_decode_with_xerror": "PASS",
+      "time_base": "1/15360",
+      "method": "Map and actual trajectory read directly from solver CSV"
+    },
+    "technical_route_overlay.mp4": {
+      "sha256": "21f5860db3325538eb60065a12f7ea4a71975fca9c9fae6dd3a5253a6f3fe624",
+      "fps": 30,
+      "codec": "h264",
+      "resolution_px": [
+        1920,
+        1080
+      ],
+      "decoded_frames": 3053,
+      "full_decode_with_xerror": "PASS",
+      "time_base": "1/15360",
+      "method": "Native RGB with a map and solver-telemetry inset"
+    }
+  },
+  "formal_receipts_with_identical_trajectory": {
+    "nav_castle_physx_formal_002": "938042e115d8a47901dc089fe5c3c7afa467ee38a2752d65c094de4140f703be",
+    "nav_castle_physx_formal_003": "9a42a2e71ce6caedbb9f1bfe969f72fd100d254e13091bb9706041e44828b4b7",
+    "nav_castle_physx_formal_004": "81ac9c05fbcbb40c5f773046577d2191a8d0e34a553da64a91ca40fb203cc7e5"
+  },
+  "camera_matrix_max_abs_delta": 1.0658141036401503e-14,
+  "solver_pose_max_abs_delta": 0.0,
+  "stale_capture_attempts_discarded": 344,
+  "frames_with_robot_center_occluded_n": 0,
+  "frames_with_robot_center_outside_n": 0,
+  "first_and_last_frame_to_solver": [
+    {
+      "frame": 0,
+      "pts": "0/30",
+      "t_s": 0.0,
+      "physx_tick": 0,
+      "phase": "settle",
+      "shot": "overview",
+      "native_frame_index": 0,
+      "native_file": "frames/000000.png",
+      "native_sha256": "32aed4e28745fe681b29f44351073fd7834253d020a57310165c25b40942ba22",
+      "hydra_frame_number": 5,
+      "mp4_presentation_timestamps": {
+        "kings_hall_long_range_robot_patrol.mp4": 0,
+        "top_down_long_route.mp4": 0,
+        "technical_route_overlay.mp4": 0
+      }
+    },
+    {
+      "frame": 3052,
+      "pts": "3052/30",
+      "t_s": 101.73333333333333,
+      "physx_tick": 12208,
+      "phase": "brake",
+      "shot": "arrival",
+      "native_frame_index": 3052,
+      "native_file": "frames/003052.png",
+      "native_sha256": "eebecc00d6a4e47a5d2ffd2b950117cb643ec31540f46c7ef87558e10c9ad9c9",
+      "hydra_frame_number": 5482,
+      "mp4_presentation_timestamps": {
+        "kings_hall_long_range_robot_patrol.mp4": 1562624,
+        "top_down_long_route.mp4": 1562624,
+        "technical_route_overlay.mp4": 1562624
+      }
+    }
+  ]
+}

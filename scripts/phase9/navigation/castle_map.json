@@ -1,0 +1,11 @@
+{
+  "resolution_m": 0.05,
+  "max_floor_slope_deg": 12.0,
+  "max_height_variation_inside_cell_m": 0.025,
+  "floor_range_m": 0.10,
+  "obstacle_lowest_z_m": 0.025,
+  "obstacle_highest_z_m": 0.35,
+  "radius_m": 0.134,
+  "min_margin_m": 0.12071067811865475,
+  "planning_reserve_m": 0.025
+}

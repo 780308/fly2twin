@@ -1,0 +1,13 @@
+{
+  "resolution_m": 0.05,
+  "max_pose_gap_s": 0.04,
+  "pixel_stride": 5,
+  "optical_depth_range_m": [0.5, 6.0],
+  "floor_endpoint_band_m": 0.04,
+  "max_floor_slope_deg": 15,
+  "floor_min_frames": 3,
+  "free_min_frames": 3,
+  "occupied_min_frames": 3,
+  "clearance_band_above_floor_m": [0.05, 0.21],
+  "planning_reserve_m": 0.015
+}

@@ -1,0 +1,63 @@
+{
+  "drive": {
+    "states": 9225,
+    "coverage_speed_p05_p50_p95_m_s": [
+      0.04473582746586771,
+      0.19790049979573884,
+      0.2021109034447658
+    ],
+    "slip_ratio_abs_p95_all": 0.09364939326657869,
+    "slip_ratio_abs_p95_while_above_0_10_m_s": 0.04940598414927934
+  },
+  "turn": {
+    "states": 1748,
+    "coverage_speed_p05_p50_p95_m_s": [
+      0.0010791308326049322,
+      0.004256534549311121,
+      0.009554903935895106
+    ],
+    "slip_ratio_abs_p95_all": 1.335190836059118,
+    "slip_ratio_abs_p95_while_above_0_10_m_s": null
+  },
+  "settle": {
+    "states": 601,
+    "coverage_speed_p05_p50_p95_m_s": [
+      0.0004827796645172991,
+      0.0015250864232718446,
+      0.0033648214983298167
+    ],
+    "slip_ratio_abs_p95_all": 0.4857258513426346,
+    "slip_ratio_abs_p95_while_above_0_10_m_s": null
+  },
+  "brake": {
+    "states": 600,
+    "coverage_speed_p05_p50_p95_m_s": [
+      0.00024054172399164063,
+      0.0005374995015163291,
+      0.0013891150241445924
+    ],
+    "slip_ratio_abs_p95_all": 0.21280161936671543,
+    "slip_ratio_abs_p95_while_above_0_10_m_s": null
+  },
+  "LeftWheel": {
+    "positive_contact_samples": 13942,
+    "measured_contact_z_bounds_m": [
+      -0.003072533756494522,
+      0.03124310076236725
+    ]
+  },
+  "RightWheel": {
+    "positive_contact_samples": 13803,
+    "measured_contact_z_bounds_m": [
+      -0.002814488485455513,
+      0.03211358189582825
+    ]
+  },
+  "Support0": {
+    "positive_contact_samples": 11730,
+    "measured_contact_z_bounds_m": [
+      -0.003726113587617874,
+      0.029399225488305092
+    ]
+  }
+}

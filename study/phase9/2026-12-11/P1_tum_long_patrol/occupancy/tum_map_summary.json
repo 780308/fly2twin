@@ -1,0 +1,128 @@
+{
+  "indexed_depth_frames": 1360,
+  "qualified_mocap_depth_frames": 1359,
+  "outside_mocap_bounds": 0,
+  "mocap_gap_too_large": 1,
+  "frozen_depth_holdout_count": 91,
+  "frozen_depth_holdout_qualified": 91,
+  "depth_frames_used": 1268,
+  "input_sha256": {
+    "survey_frames": "0fe12993a31a40a589849024e4ad4d244c8e206a9c1602f4921517657ceea701",
+    "survey": "a82582a9032de8676b5d3d8b97a7203ef5fb3150d88104f5000dab6ce08969ef",
+    "survey_parameters": "d46cea78d96afb1bb997f4c80906d2e35361fcfe5ef06150c623f613cac7848b",
+    "depth_index": "86757dd3c8606f940477a353915ede7143811817b2288647414fe1459ed22c14",
+    "groundtruth": "66b6770d887a5a3b69c94c3b186c3f76fe092ca25399772177f41aed984bd1b0",
+    "accelerometer": "1a413a335aa4bf79cc7e89c64d796f1736487e98b3e26fb3584a1030482a2233",
+    "config": "29c859db07f9be67d1beb570656f8a2b6d5b93ff9279084de98cdcb0810726b7"
+  },
+  "frame": "frozen TUM survey world, metric right-handed Z-up",
+  "config": {
+    "resolution_m": 0.05,
+    "max_pose_gap_s": 0.04,
+    "pixel_stride": 5,
+    "optical_depth_range_m": [
+      0.5,
+      6.0
+    ],
+    "floor_endpoint_band_m": 0.04,
+    "max_floor_slope_deg": 15,
+    "floor_min_frames": 3,
+    "free_min_frames": 3,
+    "occupied_min_frames": 3,
+    "clearance_band_above_floor_m": [
+      0.05,
+      0.21
+    ],
+    "planning_reserve_m": 0.015
+  },
+  "historical_costmap": {
+    "origin_xy_m": [
+      -4.0,
+      -4.0
+    ],
+    "span_xy_m": [
+      8.0,
+      8.0
+    ],
+    "shape": [
+      80,
+      80
+    ],
+    "resolution_m": 0.1,
+    "state_counts": {
+      "unknown": 4943,
+      "free": 380,
+      "occupied": 1077
+    },
+    "envelope_radius_m": 0.134,
+    "min_margin_m": 0.12071067811865475,
+    "sha256": "b11ec2a25138495e9e860c2d80d47373a48dc750dd560d4baff62ffee17d928d"
+  },
+  "camera_bounds_m": [
+    [
+      -1.5261736014562597,
+      -1.0895354757915814,
+      1.164139064603174
+    ],
+    [
+      1.018282102806597,
+      1.1212239722157569,
+      1.6730285796910966
+    ]
+  ],
+  "depth_endpoint_bounds_m": [
+    [
+      -6.967215061187744,
+      -6.874557971954346,
+      -0.9122481346130371
+    ],
+    [
+      4.375012397766113,
+      4.830942153930664,
+      3.1527717113494873
+    ]
+  ],
+  "grid_origin_m": [
+    -7.05,
+    -6.95,
+    -1.0
+  ],
+  "grid_shape": [
+    230,
+    237,
+    85
+  ],
+  "state_3d": {
+    "unknown": 4196673,
+    "free": 334138,
+    "occupied": 102539
+  },
+  "state_2d": {
+    "unknown": 49497,
+    "free": 2655,
+    "occupied": 2358
+  },
+  "qualified_rays": 11774907,
+  "rays_blocked_by_repeated_hit_voxel": 10356238,
+  "valid_ray_fraction_by_frame_p05_p50_p95": [
+    0.6529387011114093,
+    0.7849966227625802,
+    0.8526942138951555
+  ],
+  "horizontal_floor_endpoints": 622540,
+  "repeated_floor_cells": 4854,
+  "center_components_at_reserve": [
+    69,
+    32,
+    3,
+    1,
+    1
+  ],
+  "body_band_voxel_bottoms_m": [
+    0.050000000000000044,
+    0.10000000000000009,
+    0.15000000000000013,
+    0.20000000000000018
+  ],
+  "depth_manifest_sha256": "b7a8ecaf462cd0cfea4a8aee3a3b2cfdea56ddddfe7da5287642fa1ad012bcde"
+}

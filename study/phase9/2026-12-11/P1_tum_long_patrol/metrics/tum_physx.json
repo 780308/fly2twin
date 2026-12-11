@@ -1,0 +1,217 @@
+{
+  "case": "tum_patrol",
+  "status": "PASS",
+  "criteria": {
+    "phase6_native_route_pass": true,
+    "no_positive_nonsupport_normal_impulses": true,
+    "rest_at_goal": true,
+    "continuous_minimum_clearance": true,
+    "no_guard_stops": true,
+    "completed_all_waypoints": true,
+    "forward_drive_samples": true,
+    "distance_gate": true
+  },
+  "engine": "Isaac Sim 5.0.0 CPU PhysX",
+  "stage_assets_sha256": {
+    "burger_dynamics.usda": "929e0180f277ca0950b03cad22796fbb888065157166cf93825e5430b1f732bc",
+    "costmap.npz": "75187a4e9e7b009003fab8874244846c7a5634c9aa62407fa4a2cbab4842ec0e",
+    "dynamic_scene.usdc": "362a1f886080ad35988d22055e91bb0e89c1155599a03e2beda2f4b5f9cd1b50",
+    "measured_collision.usdc": "56aea9daafd0a525375d25d55b8472b779f6d91b2638f50b8a76bd739188a0e6",
+    "model.json": "272d506117870acef1474aaa17054cf54b89bbd27d5ecc90a7e052cb3892105d",
+    "replay.json": "78ac5e45b45ca7684af074bcd51203a057e546e8a288ae370cede7ff95487a86",
+    "robot_geometry.json": "b72627a158b1bab0a8c1f3cad2c0e58ed961f3eb2bb0959e2ed78bb106010495",
+    "robot_visual.usdc": "43293991069e044b165997efc91b195f5e16eb621ddfea885ba9e4f4db4df6cc",
+    "route.json": "001ca244c6d25b2510d61af1206067ffb29687a6731e3ae5ef8be3c9065e661c",
+    "route_overlay.usdc": "26786ec177997da2095c964aec35ffdc1f90f845d239cbca0589bd50faa2e551",
+    "survey_visual.usdc": "46281da5f272662402ea1773ec52f56cff04276bdb6f505a41a90e90d7fda3a7",
+    "tum_patrol.usda": "2cfbcda84d94fe236727c25f606668a036449a5ea67d5f47947ecb70ce3f91a4"
+  },
+  "motion_source": "Phase VI force drives and measured rigid-body state; authored pose only during setup",
+  "guard_margin_m": 0.12071067811865475,
+  "full_robot_circle_radius_m": 0.134,
+  "planned_xy_length_m": 0.9732124598286487,
+  "planned_envelope_clearance_lower_m": 0.13343566207728458,
+  "planned_waypoints_xy_m": [
+    [
+      -1.3749999999999991,
+      -0.625
+    ],
+    [
+      -0.5749999999999993,
+      -0.27499999999999947
+    ],
+    [
+      -0.47499999999999964,
+      -0.27499999999999947
+    ]
+  ],
+  "effective_controller": {
+    "max_speed_m_s": 0.1,
+    "acceleration_m_s2": 0.4,
+    "max_yaw_rate_rad_s": 1.15,
+    "angular_acceleration_rad_s2": 2.2,
+    "heading_gain_s_1": 4.5,
+    "distance_gain_s_1": 2.1,
+    "position_tolerance_m": 0.025,
+    "heading_tolerance_rad": 0.035,
+    "stopped_speed_m_s": 0.02,
+    "stopped_yaw_rate_rad_s": 0.08,
+    "guard_latency_s": 0.05,
+    "guard_minimum_braking_m_s2": 0.4
+  },
+  "native_metrics": {
+    "duration_s": 14.1,
+    "samples_n": 1693,
+    "physx_steps_n": 1692,
+    "path_length_m": 0.95990635587531,
+    "tracking_rmse_m": 0.00428915686755226,
+    "tracking_samples_n": 1332,
+    "clearance_samples_n": 1693,
+    "min_map_swept_clearance_m": 0.13608015049223116,
+    "max_speed_m_s": 0.10134153909519156,
+    "max_yaw_rate_rad_s": 0.8785589933395386,
+    "max_abs_roll_rad": 0.0007896062810665181,
+    "max_abs_pitch_rad": 0.0005639789998497672,
+    "peak_ground_normal_force_N": 29.017631538084025,
+    "ground_force_mean_after_settle_N": 9.74770325960597,
+    "peak_collision_force_N": 0.0,
+    "collision_samples_n": 0,
+    "collision_events_n": 0,
+    "ground_contact_samples_n": 1691,
+    "supported_after_settling_samples_n": 1572,
+    "after_settling_samples_n": 1572,
+    "peak_abs_projected_joint_Nm": 0.02212514355778694,
+    "peak_abs_drive_law_Nm": 0.07,
+    "abs_drive_energy_proxy_J": 0.4923399354695953,
+    "slip_abs_ratio_p95": 0.25850015521822656,
+    "slip_wheel_samples_n": 2586,
+    "final_odom_error_m": 0.003191067938486814,
+    "odom_rmse_m": 0.001694491625907274,
+    "odom_final_yaw_error_rad": 0.012628386396208818,
+    "id": "tum_patrol",
+    "kind": "route",
+    "waypoints": [
+      {
+        "xy_m": [
+          -0.5749999999999993,
+          -0.27499999999999947
+        ],
+        "error_m": 0.014588695570399405,
+        "t_s": 9.825
+      },
+      {
+        "xy_m": [
+          -0.47499999999999964,
+          -0.27499999999999947
+        ],
+        "error_m": 0.014811950523911722,
+        "t_s": 12.025
+      }
+    ],
+    "planned_waypoints_n": 2,
+    "end_error_m": 0.01369681709795617,
+    "end_heading_error_rad": 0.033467599126251316,
+    "start_xyz_m": [
+      -1.3749969005584717,
+      -0.6249833703041077,
+      0.012322520837187767
+    ],
+    "end_xyz_m": [
+      -0.48869088292121887,
+      -0.27540314197540283,
+      0.01000150665640831
+    ],
+    "end_yaw_rad": 0.033467599126251316,
+    "first_contact_tick": null,
+    "contact_pairs": [],
+    "guard_stops_n": 0,
+    "guard_label": "virtual_unknown_guard",
+    "termination": null,
+    "after_brake_max_consecutive_still_s": 2.0,
+    "trajectory_file": "trajectory_tum_patrol.csv",
+    "trajectory_sha256": "22e2644a81da54a362189a330977db20a8c9b3d1207cc3a8bebbaed5f6b9974c",
+    "contact_file": "contacts_tum_patrol.csv",
+    "contact_sha256": "ebde8c6156ef2dc9da2758e8019ec1372be3a003b0773e2c6ae2e4483e51d51f",
+    "status": "PASS"
+  },
+  "positive_nonsupport_contact_rows_n": 0,
+  "all_nonsupport_contact_rows_n": 0,
+  "peak_nonsupport_normal_impulse_Ns": 0.0,
+  "final_half_second_peak_speed_m_s": 0.0005138837829432506,
+  "events_file": "events.json",
+  "sensor_file": null,
+  "online_events": null,
+  "simulation_tick_frames": true,
+  "mode": "dry",
+  "scene": "tum",
+  "gravity_m_s2": [
+    0.04698970168828964,
+    0.23962943255901337,
+    -9.755736351013184
+  ],
+  "motion": {
+    "ticks_total": 1693,
+    "ticks_by_phase": {
+      "settle": 121,
+      "turn": 104,
+      "drive": 1219,
+      "brake": 240
+    },
+    "path_progress_by_5_s_window": [
+      {
+        "begin_t_s": 0.0,
+        "end_t_s": 5.0,
+        "path_progress_m": 0.3923472826926145
+      },
+      {
+        "begin_t_s": 5.0,
+        "end_t_s": 10.0,
+        "path_progress_m": 0.4671708068502058
+      },
+      {
+        "begin_t_s": 10.0,
+        "end_t_s": 14.1,
+        "path_progress_m": 0.10038826633248865
+      }
+    ],
+    "xy_swept_bounds_m": [
+      [
+        -1.3749969005584717,
+        -0.6249833703041077
+      ],
+      [
+        -0.48868080973625183,
+        -0.2754027545452118
+      ]
+    ],
+    "base_z_range_m": [
+      0.010001201182603836,
+      0.012322520837187767
+    ],
+    "observed_initial_gravity_drop_m": 0.0023208940401673317,
+    "start_xy_error_m": 1.691606701492639e-05,
+    "finish_xy_error_m": 0.01369681709795617,
+    "start_hold_peak_speed_m_s": 0.001896569771375032,
+    "end_hold_peak_speed_m_s": 0.0005138837829432506,
+    "end_hold_peak_yaw_rate_rad_s": 0.009783541783690453,
+    "drive_forward_peak_m_s": 0.1013415390446602,
+    "turn_yaw_accumulated_rad": 0.33452115394717963,
+    "positive_margin_m": 0.015369472373576401
+  },
+  "raw_rigid_link_poses_file": "rigid_link_poses.jsonl",
+  "raw_rigid_link_poses_sha256": "d5af0475a72ff2045800ab64f0e712af63791e7f915f804f9b97601b8edf0281",
+  "trajectory_rate_hz": 120,
+  "elapsed_wall_s": 3.439315088093281,
+  "actual_xyz_length_m": 0.9622065487708902,
+  "actual_xy_path_while_driving_m": 0.9549391828521137,
+  "planned_turns_over_25_deg": 0,
+  "planned_2m_spatial_tiles": 1,
+  "rigid_link_and_visual_readback": {
+    "checked_ticks_n": 212,
+    "max_rigid_translation_delta_m": 2.981994819388133e-08,
+    "max_rigid_rotation_delta_rad": 0.0004839873720454524,
+    "max_visual_world_matrix_abs_delta": 0.00043942336576224816,
+    "max_visual_matrix_inheritance_abs_delta": 0.0,
+    "max_relative_wheel_angle_delta_rad": 3.0015502325773906e-07
+  }
+}
