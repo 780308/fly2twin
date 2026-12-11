@@ -1,0 +1,67 @@
+{
+  "indexed_depth_frames": 1360,
+  "qualified_mocap_depth_frames": 1359,
+  "outside_mocap_bounds": 0,
+  "mocap_gap_too_large": 1,
+  "frozen_depth_holdout_count": 91,
+  "frozen_depth_holdout_qualified": 91,
+  "depth_frames_used": 1268,
+  "config": {
+    "resolution_m": 0.05,
+    "max_pose_gap_s": 0.04,
+    "pixel_stride": 5,
+    "optical_depth_range_m": [
+      0.5,
+      6.0
+    ],
+    "floor_endpoint_band_m": 0.04,
+    "max_floor_slope_deg": 15,
+    "floor_min_frames": 3,
+    "free_min_frames": 3,
+    "occupied_min_frames": 3,
+    "clearance_band_above_floor_m": [
+      0.05,
+      0.21
+    ],
+    "planning_reserve_m": 0.015
+  },
+  "source_sha256": "a6a0471d730bc0495e04a2cfc5fd077e30998afb64948ae57d6ab40769083caf",
+  "strict_sha256": "75187a4e9e7b009003fab8874244846c7a5634c9aa62407fa4a2cbab4842ec0e",
+  "native_pixels_per_frame": 307200,
+  "native_candidate_columns": 4058,
+  "column_z_slabs_m": [
+    0.025,
+    0.06,
+    0.1,
+    0.14,
+    0.18,
+    0.215
+  ],
+  "column_depth_margin_m": 0.012,
+  "original_state_counts": {
+    "-1": 49497,
+    "0": 2655,
+    "1": 2358
+  },
+  "engineering_state_counts": {
+    "-1": 49464,
+    "0": 2688,
+    "1": 2358
+  },
+  "strict_largest_center": 69,
+  "engineering_components": [
+    95,
+    32,
+    2,
+    1,
+    1,
+    1
+  ],
+  "native_new_free": 33,
+  "native_clear_ge_3": 191,
+  "native_clear_and_support_ge_3": 182,
+  "native_veto_count": 149,
+  "new_collision_floor_cells": 14,
+  "modeled_gap_cells": 0,
+  "input_manifest_sha256": "b7a8ecaf462cd0cfea4a8aee3a3b2cfdea56ddddfe7da5287642fa1ad012bcde"
+}

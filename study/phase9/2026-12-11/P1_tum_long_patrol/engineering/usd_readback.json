@@ -1,0 +1,32 @@
+{
+  "stage_paths": [
+    "/runs/eng_t0_assets_002/tum_patrol.usda",
+    "/runs/eng_t2_assets_002/tum_gaussian_patrol.usda"
+  ],
+  "same_composed_physics": [
+    "/World/DynamicRobot",
+    "/World/DynamicRobot/Base",
+    "/World/DynamicRobot/Base/Chassis",
+    "/World/DynamicRobot/Base/SensorHousing",
+    "/World/DynamicRobot/LeftWheel",
+    "/World/DynamicRobot/LeftWheel/Tire",
+    "/World/DynamicRobot/Joints/LeftWheel",
+    "/World/DynamicRobot/Joints/RightWheel",
+    "/World/DynamicRobot/Joints/Support0",
+    "/World/DynamicRobot/RightWheel",
+    "/World/DynamicRobot/RightWheel/Tire",
+    "/World/DynamicRobot/Support0",
+    "/World/DynamicRobot/Support0/Contact",
+    "/World/Collision/Floor",
+    "/World/Collision/MeasuredObstacles",
+    "/World/PhaseVIPhysics"
+  ],
+  "composed_physics_prim_count": 16,
+  "t2_prim": "/World/Visual/PhaseIXGaussian",
+  "gaussian_count": 906517,
+  "sh_degree": 3,
+  "t0_tsdf_visible": true,
+  "t2_tsdf_visible": false,
+  "t2_gaussian_collision_enabled": false,
+  "world_axes": "metric Z-up; Gaussian world transform identity"
+}
