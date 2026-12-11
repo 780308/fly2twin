@@ -1,0 +1,371 @@
+{
+  "window": "high",
+  "arms": {
+    "linear_slerp": {
+      "reused_heldout_poses_total": 120,
+      "arm_status_counts": {
+        "no_pose_interpolation": 1,
+        "pnp_failed": 17,
+        "ok": 102
+      },
+      "separate_PnP_attempt_counts_before_camera_time_gating": {
+        "ok": 102,
+        "pnp_failed": 17,
+        "outside_registered_training_span": 1
+      },
+      "valid_heldout_views_ge_20_pairs": 94,
+      "views_below_20_of_located": 8,
+      "heldout_view_medians_m_p50_p90": [
+        0.20813925649047693,
+        0.613218072048405
+      ],
+      "holdout_translation_m_p50_p90": [
+        0.04189376899940548,
+        0.1280632720102886
+      ],
+      "holdout_SO3_deg_p50_p90": [
+        1.482126978362342,
+        2.6612813460582716
+      ],
+      "rotation_p90_le_5deg_diagnostic": true,
+      "shifted_point_cloud_ge_20_views": 91,
+      "shifted_cloud_view_medians_m_p50_p90": [
+        0.6699010667632375,
+        1.3328283929796223
+      ],
+      "measured_at_fixed_pnp_view_projection_totals": {
+        "matched_rgb_pixels": 20884,
+        "rgb_pixel_outside_image": 0,
+        "invalid_rgb_landmark_camera_depth": 0,
+        "no_finite_local_sample_7px": 1952,
+        "depth_discontinuity_or_possible_occlusion": 5742,
+        "depth_pairs": 13190,
+        "local_returns": 27976319,
+        "returns_behind_or_near_or_nonfinite": 16282392,
+        "returns_projected_outside_image": 7436535,
+        "returns_projected_inside_image": 4257392
+      },
+      "local_lidar_before_decimation_totals_over_scored_views": {
+        "local_lidar_before_pose_and_decimation": 56045421,
+        "local_lidar_excluded_by_lio_time": 92829,
+        "local_lidar_excluded_by_interpolator": 0
+      },
+      "sensor_pose_sensitivity_valid_views": 94,
+      "sensor_pose_sensitivity_view_medians_m_p50_p90": [
+        0.21831189128019157,
+        0.6489750286523059
+      ],
+      "depth_gate_pass": false
+    },
+    "imu_anchored": {
+      "reused_heldout_poses_total": 120,
+      "arm_status_counts": {
+        "no_pose_interpolation": 1,
+        "pnp_failed": 17,
+        "ok": 102
+      },
+      "separate_PnP_attempt_counts_before_camera_time_gating": {
+        "ok": 102,
+        "pnp_failed": 17,
+        "outside_registered_training_span": 1
+      },
+      "valid_heldout_views_ge_20_pairs": 94,
+      "views_below_20_of_located": 8,
+      "heldout_view_medians_m_p50_p90": [
+        0.21608294983595838,
+        0.6320667170772816
+      ],
+      "holdout_translation_m_p50_p90": [
+        0.04233961591839577,
+        0.1273118506961031
+      ],
+      "holdout_SO3_deg_p50_p90": [
+        1.4212012911998815,
+        2.6931533529845013
+      ],
+      "rotation_p90_le_5deg_diagnostic": true,
+      "shifted_point_cloud_ge_20_views": 91,
+      "shifted_cloud_view_medians_m_p50_p90": [
+        0.6976515977133104,
+        1.3394988096688212
+      ],
+      "measured_at_fixed_pnp_view_projection_totals": {
+        "matched_rgb_pixels": 20884,
+        "rgb_pixel_outside_image": 0,
+        "invalid_rgb_landmark_camera_depth": 0,
+        "no_finite_local_sample_7px": 1979,
+        "depth_discontinuity_or_possible_occlusion": 5642,
+        "depth_pairs": 13263,
+        "local_returns": 27976319,
+        "returns_behind_or_near_or_nonfinite": 16282453,
+        "returns_projected_outside_image": 7436606,
+        "returns_projected_inside_image": 4257260
+      },
+      "local_lidar_before_decimation_totals_over_scored_views": {
+        "local_lidar_before_pose_and_decimation": 56045421,
+        "local_lidar_excluded_by_lio_time": 92829,
+        "local_lidar_excluded_by_interpolator": 0
+      },
+      "sensor_pose_sensitivity_valid_views": 94,
+      "sensor_pose_sensitivity_view_medians_m_p50_p90": [
+        0.21747634823733686,
+        0.6447309623706974
+      ],
+      "depth_gate_pass": false
+    },
+    "lio_spline": {
+      "reused_heldout_poses_total": 120,
+      "arm_status_counts": {
+        "no_pose_interpolation": 1,
+        "pnp_failed": 17,
+        "ok": 102
+      },
+      "separate_PnP_attempt_counts_before_camera_time_gating": {
+        "ok": 102,
+        "pnp_failed": 17,
+        "outside_registered_training_span": 1
+      },
+      "valid_heldout_views_ge_20_pairs": 94,
+      "views_below_20_of_located": 8,
+      "heldout_view_medians_m_p50_p90": [
+        0.21804533169869955,
+        0.6635156418391744
+      ],
+      "holdout_translation_m_p50_p90": [
+        0.041905178061388104,
+        0.12768442826153853
+      ],
+      "holdout_SO3_deg_p50_p90": [
+        1.4402027165169997,
+        2.650683251659198
+      ],
+      "rotation_p90_le_5deg_diagnostic": true,
+      "shifted_point_cloud_ge_20_views": 91,
+      "shifted_cloud_view_medians_m_p50_p90": [
+        0.7013266932034785,
+        1.3584973404824296
+      ],
+      "measured_at_fixed_pnp_view_projection_totals": {
+        "matched_rgb_pixels": 20884,
+        "rgb_pixel_outside_image": 0,
+        "invalid_rgb_landmark_camera_depth": 0,
+        "no_finite_local_sample_7px": 1940,
+        "depth_discontinuity_or_possible_occlusion": 5801,
+        "depth_pairs": 13143,
+        "local_returns": 27976319,
+        "returns_behind_or_near_or_nonfinite": 16282423,
+        "returns_projected_outside_image": 7436647,
+        "returns_projected_inside_image": 4257249
+      },
+      "local_lidar_before_decimation_totals_over_scored_views": {
+        "local_lidar_before_pose_and_decimation": 56045421,
+        "local_lidar_excluded_by_lio_time": 92829,
+        "local_lidar_excluded_by_interpolator": 0
+      },
+      "sensor_pose_sensitivity_valid_views": 95,
+      "sensor_pose_sensitivity_view_medians_m_p50_p90": [
+        0.23195579959340917,
+        0.6291851454858286
+      ],
+      "depth_gate_pass": false
+    },
+    "mcu_event_fixed": {
+      "reused_heldout_poses_total": 120,
+      "arm_status_counts": {
+        "no_pose_interpolation": 1,
+        "pnp_failed": 17,
+        "ok": 102
+      },
+      "separate_PnP_attempt_counts_before_camera_time_gating": {
+        "ok": 102,
+        "pnp_failed": 17,
+        "outside_registered_training_span": 1
+      },
+      "valid_heldout_views_ge_20_pairs": 94,
+      "views_below_20_of_located": 8,
+      "heldout_view_medians_m_p50_p90": [
+        0.21608294983595838,
+        0.6320667170772816
+      ],
+      "holdout_translation_m_p50_p90": [
+        0.04401844082664402,
+        0.12268126808615455
+      ],
+      "holdout_SO3_deg_p50_p90": [
+        1.4492209101012161,
+        2.6859014007981754
+      ],
+      "rotation_p90_le_5deg_diagnostic": true,
+      "shifted_point_cloud_ge_20_views": 91,
+      "shifted_cloud_view_medians_m_p50_p90": [
+        0.6976515977133104,
+        1.3394988096688212
+      ],
+      "measured_at_fixed_pnp_view_projection_totals": {
+        "matched_rgb_pixels": 20884,
+        "rgb_pixel_outside_image": 0,
+        "invalid_rgb_landmark_camera_depth": 0,
+        "no_finite_local_sample_7px": 1979,
+        "depth_discontinuity_or_possible_occlusion": 5642,
+        "depth_pairs": 13263,
+        "local_returns": 27976319,
+        "returns_behind_or_near_or_nonfinite": 16282453,
+        "returns_projected_outside_image": 7436606,
+        "returns_projected_inside_image": 4257260
+      },
+      "local_lidar_before_decimation_totals_over_scored_views": {
+        "local_lidar_before_pose_and_decimation": 56045421,
+        "local_lidar_excluded_by_lio_time": 92829,
+        "local_lidar_excluded_by_interpolator": 0
+      },
+      "sensor_pose_sensitivity_valid_views": 94,
+      "sensor_pose_sensitivity_view_medians_m_p50_p90": [
+        0.21907589419561446,
+        0.6219499651150752
+      ],
+      "depth_gate_pass": false
+    },
+    "C_fit_high": {
+      "reused_heldout_poses_total": 120,
+      "arm_status_counts": {
+        "no_pose_interpolation": 1,
+        "pnp_failed": 17,
+        "ok": 102
+      },
+      "separate_PnP_attempt_counts_before_camera_time_gating": {
+        "ok": 102,
+        "pnp_failed": 17,
+        "outside_registered_training_span": 1
+      },
+      "valid_heldout_views_ge_20_pairs": 94,
+      "views_below_20_of_located": 8,
+      "heldout_view_medians_m_p50_p90": [
+        0.21608294983595838,
+        0.6320667170772816
+      ],
+      "holdout_translation_m_p50_p90": [
+        0.04243922230416261,
+        0.12488432677133368
+      ],
+      "holdout_SO3_deg_p50_p90": [
+        2.0406937554793645,
+        3.394093392753616
+      ],
+      "rotation_p90_le_5deg_diagnostic": true,
+      "shifted_point_cloud_ge_20_views": 91,
+      "shifted_cloud_view_medians_m_p50_p90": [
+        0.6976515977133104,
+        1.3394988096688212
+      ],
+      "measured_at_fixed_pnp_view_projection_totals": {
+        "matched_rgb_pixels": 20884,
+        "rgb_pixel_outside_image": 0,
+        "invalid_rgb_landmark_camera_depth": 0,
+        "no_finite_local_sample_7px": 1979,
+        "depth_discontinuity_or_possible_occlusion": 5642,
+        "depth_pairs": 13263,
+        "local_returns": 27976319,
+        "returns_behind_or_near_or_nonfinite": 16282453,
+        "returns_projected_outside_image": 7436606,
+        "returns_projected_inside_image": 4257260
+      },
+      "local_lidar_before_decimation_totals_over_scored_views": {
+        "local_lidar_before_pose_and_decimation": 56045421,
+        "local_lidar_excluded_by_lio_time": 92829,
+        "local_lidar_excluded_by_interpolator": 0
+      },
+      "sensor_pose_sensitivity_valid_views": 94,
+      "sensor_pose_sensitivity_view_medians_m_p50_p90": [
+        0.3085936001585676,
+        0.5811726533494316
+      ],
+      "depth_gate_pass": false
+    },
+    "C_fit_low": {
+      "reused_heldout_poses_total": 120,
+      "arm_status_counts": {
+        "no_pose_interpolation": 1,
+        "pnp_failed": 17,
+        "ok": 102
+      },
+      "separate_PnP_attempt_counts_before_camera_time_gating": {
+        "ok": 102,
+        "pnp_failed": 17,
+        "outside_registered_training_span": 1
+      },
+      "valid_heldout_views_ge_20_pairs": 94,
+      "views_below_20_of_located": 8,
+      "heldout_view_medians_m_p50_p90": [
+        0.21608294983595838,
+        0.6320667170772816
+      ],
+      "holdout_translation_m_p50_p90": [
+        0.04245015860831486,
+        0.12928457594535311
+      ],
+      "holdout_SO3_deg_p50_p90": [
+        2.2301098971346685,
+        3.168561110087499
+      ],
+      "rotation_p90_le_5deg_diagnostic": true,
+      "shifted_point_cloud_ge_20_views": 91,
+      "shifted_cloud_view_medians_m_p50_p90": [
+        0.6976515977133104,
+        1.3394988096688212
+      ],
+      "measured_at_fixed_pnp_view_projection_totals": {
+        "matched_rgb_pixels": 20884,
+        "rgb_pixel_outside_image": 0,
+        "invalid_rgb_landmark_camera_depth": 0,
+        "no_finite_local_sample_7px": 1979,
+        "depth_discontinuity_or_possible_occlusion": 5642,
+        "depth_pairs": 13263,
+        "local_returns": 27976319,
+        "returns_behind_or_near_or_nonfinite": 16282453,
+        "returns_projected_outside_image": 7436606,
+        "returns_projected_inside_image": 4257260
+      },
+      "local_lidar_before_decimation_totals_over_scored_views": {
+        "local_lidar_before_pose_and_decimation": 56045421,
+        "local_lidar_excluded_by_lio_time": 92829,
+        "local_lidar_excluded_by_interpolator": 0
+      },
+      "sensor_pose_sensitivity_valid_views": 94,
+      "sensor_pose_sensitivity_view_medians_m_p50_p90": [
+        0.17125185156940104,
+        0.5927271712626752
+      ],
+      "depth_gate_pass": false
+    }
+  },
+  "all_arms_shared_views_ge_20": 94,
+  "paired_view_medians_m_p50_p90": {
+    "linear_slerp": [
+      0.20813925649047693,
+      0.613218072048405
+    ],
+    "imu_anchored": [
+      0.21608294983595838,
+      0.6320667170772816
+    ],
+    "lio_spline": [
+      0.21804533169869955,
+      0.6635156418391744
+    ],
+    "mcu_event_fixed": [
+      0.21608294983595838,
+      0.6320667170772816
+    ],
+    "C_fit_high": [
+      0.21608294983595838,
+      0.6320667170772816
+    ],
+    "C_fit_low": [
+      0.21608294983595838,
+      0.6320667170772816
+    ]
+  },
+  "frozen_phaseII_source_ba_model": "/home/dongxianghong/projects/fly2twin_work/phase2_20261201/m6_floor9_02/visual_ba/model_prior",
+  "phaseII_legacy_spatial_holdout_used_in_old_clock": true,
+  "note": "Frozen Phase II BA is trained from RGB and Phase II FAST-LIO location priors. Phase III calibration fits do not reuse holdout RGB. Reported depth gate uses held-out PnP pose and independent Livox returns, with all arms keeping the inherited model fixed. The alternative direct-sensor view projection is sensitivity only."
+}

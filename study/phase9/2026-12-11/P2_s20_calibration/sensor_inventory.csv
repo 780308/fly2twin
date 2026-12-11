@@ -1,0 +1,11 @@
+window,capture_role,stream,topic,records,measurement_time,coordinates_and_units,authority,input_bag_sha256
+high,CAL_DEV,rgb,/usb_cam/image_raw/compressed,1799,Header matches MCU event,cam0 OpenCV 640x480 undistorted pixels,RGB source,923789845c6b76b5055a72673f4f47b1d54497353753317f849642a487aaa566
+high,CAL_DEV,lidar,/livox/lidar,900,timebase + offset_time ns,MID-360 XYZ m,raw range scale,923789845c6b76b5055a72673f4f47b1d54497353753317f849642a487aaa566
+high,CAL_DEV,imu,/livox/imu,18000,Header ns,body gyro rad/s; acceleration near-g units,raw inertial samples,923789845c6b76b5055a72673f4f47b1d54497353753317f849642a487aaa566
+high,CAL_DEV,FAST-LIO,/Odometry,897,preprocessed scan end,camera_init <- IMU body; m; xyzw,historical fixed B replay anchors,see Phase III replay audit
+high,CAL_DEV,MCU,/sharevins/shot,1799,ns after MCU calendar conversion,matched uniquely to cam0,event label only; exposure timing unavailable,metadata/info.bag
+low,CAL_DEV,rgb,/usb_cam/image_raw/compressed,1798,Header matches MCU event,cam0 OpenCV 640x480 undistorted pixels,RGB source,d56bbb4c215bbdb745b5b6dc02867de44970626e02199e72412d6bf6389be4a3
+low,CAL_DEV,lidar,/livox/lidar,900,timebase + offset_time ns,MID-360 XYZ m,raw range scale,d56bbb4c215bbdb745b5b6dc02867de44970626e02199e72412d6bf6389be4a3
+low,CAL_DEV,imu,/livox/imu,18000,Header ns,body gyro rad/s; acceleration near-g units,raw inertial samples,d56bbb4c215bbdb745b5b6dc02867de44970626e02199e72412d6bf6389be4a3
+low,CAL_DEV,FAST-LIO,/Odometry,897,preprocessed scan end,camera_init <- IMU body; m; xyzw,historical fixed B replay anchors,see Phase III replay audit
+low,CAL_DEV,MCU,/sharevins/shot,1798,ns after MCU calendar conversion,matched uniquely to cam0,event label only; exposure timing unavailable,metadata/info.bag

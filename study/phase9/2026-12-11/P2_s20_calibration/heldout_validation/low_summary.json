@@ -1,0 +1,2691 @@
+{
+  "strict_time_and_space": {
+    "vendor_zero": {
+      "frames": 36,
+      "pnp_status": {
+        "fewer_than_20_pnp_pixels": 5,
+        "no_matches": 1,
+        "ok": 29,
+        "pnp_failed": 1
+      },
+      "reserve_pixels": 3537,
+      "reserved_px_status": {
+        "reserved_visual_reprojection_gt3px_or_behind": 271,
+        "ok": 2284,
+        "lidar_spread_ge_25cm": 754,
+        "no_lidar_near_pixel": 228
+      },
+      "frame_with_min_20_depth": 29,
+      "median_frame_held_feature_reprojection_p50_p90": [
+        0.6825730142493889,
+        0.9226248556295892
+      ],
+      "frame_candidate_feature_reprojection_p50_p90": [
+        14.264799187411878,
+        20.73330484542863
+      ],
+      "median_frame_depth_error_m_p50_p90": [
+        0.10237747901720073,
+        0.5278444513962068
+      ],
+      "median_frame_structure_edge_px_p50_p90": [
+        5.197654485702515,
+        19.407244491577167
+      ],
+      "fixed_pnp_to_candidate_position_m_p50_p90": [
+        0.0352201250382432,
+        0.058158959736882676
+      ],
+      "fixed_pnp_to_candidate_angle_deg_p50_p90": [
+        1.7970305971665206,
+        4.8266331597263745
+      ],
+      "distance_bands_visual_z_m": {
+        "0.5": {
+          "accepted_of_visual_reference": [
+            280,
+            412
+          ],
+          "depth_error_m_p50_p90": [
+            0.04112002509567936,
+            0.5839330584496768
+          ],
+          "lidar_over_visual_z_p50_p90": [
+            1.0182365832380658,
+            1.392048152495277
+          ]
+        },
+        "2": {
+          "accepted_of_visual_reference": [
+            1064,
+            1501
+          ],
+          "depth_error_m_p50_p90": [
+            0.08782929571112663,
+            0.4787389073737993
+          ],
+          "lidar_over_visual_z_p50_p90": [
+            1.0209649073999323,
+            1.1033412252559773
+          ]
+        },
+        "4": {
+          "accepted_of_visual_reference": [
+            936,
+            1605
+          ],
+          "depth_error_m_p50_p90": [
+            0.2529284598813053,
+            1.6460866434283714
+          ],
+          "lidar_over_visual_z_p50_p90": [
+            0.9962463042675551,
+            1.07640937067472
+          ]
+        },
+        "12": {
+          "accepted_of_visual_reference": [
+            4,
+            14
+          ],
+          "depth_error_m_p50_p90": [
+            4.5568988924280625,
+            13.883261190092112
+          ],
+          "lidar_over_visual_z_p50_p90": [
+            0.6843495245980464,
+            0.8450352838192977
+          ]
+        }
+      }
+    },
+    "high_early_zero": {
+      "frames": 36,
+      "pnp_status": {
+        "fewer_than_20_pnp_pixels": 5,
+        "no_matches": 1,
+        "ok": 29,
+        "pnp_failed": 1
+      },
+      "reserve_pixels": 3537,
+      "reserved_px_status": {
+        "reserved_visual_reprojection_gt3px_or_behind": 271,
+        "ok": 2352,
+        "no_lidar_near_pixel": 265,
+        "lidar_spread_ge_25cm": 649
+      },
+      "frame_with_min_20_depth": 29,
+      "median_frame_held_feature_reprojection_p50_p90": [
+        0.6825730142493889,
+        0.9226248556295892
+      ],
+      "frame_candidate_feature_reprojection_p50_p90": [
+        46.34888565547099,
+        67.47828889959752
+      ],
+      "median_frame_depth_error_m_p50_p90": [
+        0.37001691790147095,
+        1.0583517258453257
+      ],
+      "median_frame_structure_edge_px_p50_p90": [
+        10.00536584854126,
+        34.33402385711671
+      ],
+      "fixed_pnp_to_candidate_position_m_p50_p90": [
+        0.31071601317960157,
+        0.34186707685000234
+      ],
+      "fixed_pnp_to_candidate_angle_deg_p50_p90": [
+        2.6105272652462164,
+        4.35575302683303
+      ],
+      "distance_bands_visual_z_m": {
+        "0.5": {
+          "accepted_of_visual_reference": [
+            313,
+            412
+          ],
+          "depth_error_m_p50_p90": [
+            0.4133360253971994,
+            2.8909043951917437
+          ],
+          "lidar_over_visual_z_p50_p90": [
+            1.2392312747283982,
+            2.9182321558015816
+          ]
+        },
+        "2": {
+          "accepted_of_visual_reference": [
+            1127,
+            1501
+          ],
+          "depth_error_m_p50_p90": [
+            0.3228746228555712,
+            2.3740166046204774
+          ],
+          "lidar_over_visual_z_p50_p90": [
+            1.0949179341858448,
+            1.707529070529714
+          ]
+        },
+        "4": {
+          "accepted_of_visual_reference": [
+            905,
+            1605
+          ],
+          "depth_error_m_p50_p90": [
+            0.4260344427560874,
+            2.840768450741452
+          ],
+          "lidar_over_visual_z_p50_p90": [
+            1.0147161516485212,
+            1.1347127561314374
+          ]
+        },
+        "12": {
+          "accepted_of_visual_reference": [
+            7,
+            14
+          ],
+          "depth_error_m_p50_p90": [
+            5.082864544825318,
+            10.5379911829946
+          ],
+          "lidar_over_visual_z_p50_p90": [
+            0.6715082874581222,
+            0.8502056921944412
+          ]
+        }
+      }
+    },
+    "high_early_time": {
+      "frames": 36,
+      "pnp_status": {
+        "fewer_than_20_pnp_pixels": 5,
+        "no_matches": 1,
+        "ok": 29,
+        "pnp_failed": 1
+      },
+      "reserve_pixels": 3537,
+      "reserved_px_status": {
+        "reserved_visual_reprojection_gt3px_or_behind": 271,
+        "ok": 2353,
+        "no_lidar_near_pixel": 261,
+        "lidar_spread_ge_25cm": 652
+      },
+      "frame_with_min_20_depth": 29,
+      "median_frame_held_feature_reprojection_p50_p90": [
+        0.6825730142493889,
+        0.9226248556295892
+      ],
+      "frame_candidate_feature_reprojection_p50_p90": [
+        32.43017668272527,
+        56.51929808108696
+      ],
+      "median_frame_depth_error_m_p50_p90": [
+        0.3536461038759171,
+        0.8181934890748123
+      ],
+      "median_frame_structure_edge_px_p50_p90": [
+        9.367318630218506,
+        25.22001152038575
+      ],
+      "fixed_pnp_to_candidate_position_m_p50_p90": [
+        0.3197460269857314,
+        0.34847369813092116
+      ],
+      "fixed_pnp_to_candidate_angle_deg_p50_p90": [
+        2.497849129721538,
+        3.6154986515553778
+      ],
+      "distance_bands_visual_z_m": {
+        "0.5": {
+          "accepted_of_visual_reference": [
+            327,
+            412
+          ],
+          "depth_error_m_p50_p90": [
+            0.39485459288490743,
+            2.9037959761308985
+          ],
+          "lidar_over_visual_z_p50_p90": [
+            1.2203976208477245,
+            2.9204908695904384
+          ]
+        },
+        "2": {
+          "accepted_of_visual_reference": [
+            1140,
+            1501
+          ],
+          "depth_error_m_p50_p90": [
+            0.31152765695211526,
+            1.4239193029293875
+          ],
+          "lidar_over_visual_z_p50_p90": [
+            1.098244752745868,
+            1.3920334391205629
+          ]
+        },
+        "4": {
+          "accepted_of_visual_reference": [
+            877,
+            1605
+          ],
+          "depth_error_m_p50_p90": [
+            0.39576146635931586,
+            2.450641671448863
+          ],
+          "lidar_over_visual_z_p50_p90": [
+            1.0204645087146882,
+            1.1131268198001547
+          ]
+        },
+        "12": {
+          "accepted_of_visual_reference": [
+            9,
+            14
+          ],
+          "depth_error_m_p50_p90": [
+            5.597685510997982,
+            9.637201646831473
+          ],
+          "lidar_over_visual_z_p50_p90": [
+            0.6368001871122901,
+            1.018795554145626
+          ]
+        }
+      }
+    },
+    "high_late_zero": {
+      "frames": 36,
+      "pnp_status": {
+        "fewer_than_20_pnp_pixels": 5,
+        "no_matches": 1,
+        "ok": 29,
+        "pnp_failed": 1
+      },
+      "reserve_pixels": 3537,
+      "reserved_px_status": {
+        "reserved_visual_reprojection_gt3px_or_behind": 271,
+        "ok": 2286,
+        "lidar_spread_ge_25cm": 811,
+        "no_lidar_near_pixel": 169
+      },
+      "frame_with_min_20_depth": 29,
+      "median_frame_held_feature_reprojection_p50_p90": [
+        0.6825730142493889,
+        0.9226248556295892
+      ],
+      "frame_candidate_feature_reprojection_p50_p90": [
+        16.727759061258705,
+        21.369920000633375
+      ],
+      "median_frame_depth_error_m_p50_p90": [
+        0.24696733341167043,
+        0.4312132471993148
+      ],
+      "median_frame_structure_edge_px_p50_p90": [
+        5.893037796020508,
+        22.747817993164066
+      ],
+      "fixed_pnp_to_candidate_position_m_p50_p90": [
+        0.17503162502087627,
+        0.18906825418594989
+      ],
+      "fixed_pnp_to_candidate_angle_deg_p50_p90": [
+        2.106533700786041,
+        4.6591506070095745
+      ],
+      "distance_bands_visual_z_m": {
+        "0.5": {
+          "accepted_of_visual_reference": [
+            299,
+            412
+          ],
+          "depth_error_m_p50_p90": [
+            0.1713724569311026,
+            2.180175773997244
+          ],
+          "lidar_over_visual_z_p50_p90": [
+            1.097684226882462,
+            2.1862238065826727
+          ]
+        },
+        "2": {
+          "accepted_of_visual_reference": [
+            1080,
+            1501
+          ],
+          "depth_error_m_p50_p90": [
+            0.2337451098639578,
+            0.5547527328413312
+          ],
+          "lidar_over_visual_z_p50_p90": [
+            1.0765748925849667,
+            1.160882225336088
+          ]
+        },
+        "4": {
+          "accepted_of_visual_reference": [
+            898,
+            1605
+          ],
+          "depth_error_m_p50_p90": [
+            0.29004816399886035,
+            1.4859760485313342
+          ],
+          "lidar_over_visual_z_p50_p90": [
+            1.030765972544613,
+            1.089062022975582
+          ]
+        },
+        "12": {
+          "accepted_of_visual_reference": [
+            9,
+            14
+          ],
+          "depth_error_m_p50_p90": [
+            4.352953600703106,
+            7.610443849783586
+          ],
+          "lidar_over_visual_z_p50_p90": [
+            0.6851895097319639,
+            0.9858337741552576
+          ]
+        }
+      }
+    },
+    "high_late_time": {
+      "frames": 36,
+      "pnp_status": {
+        "fewer_than_20_pnp_pixels": 5,
+        "no_matches": 1,
+        "ok": 29,
+        "pnp_failed": 1
+      },
+      "reserve_pixels": 3537,
+      "reserved_px_status": {
+        "reserved_visual_reprojection_gt3px_or_behind": 271,
+        "ok": 2266,
+        "lidar_spread_ge_25cm": 833,
+        "no_lidar_near_pixel": 167
+      },
+      "frame_with_min_20_depth": 29,
+      "median_frame_held_feature_reprojection_p50_p90": [
+        0.6825730142493889,
+        0.9226248556295892
+      ],
+      "frame_candidate_feature_reprojection_p50_p90": [
+        16.281056663576056,
+        21.336593124757513
+      ],
+      "median_frame_depth_error_m_p50_p90": [
+        0.2450024633355059,
+        0.44938404835275414
+      ],
+      "median_frame_structure_edge_px_p50_p90": [
+        6.03282356262207,
+        21.260030937194827
+      ],
+      "fixed_pnp_to_candidate_position_m_p50_p90": [
+        0.17327175259673516,
+        0.18814359378364406
+      ],
+      "fixed_pnp_to_candidate_angle_deg_p50_p90": [
+        1.9856152808528202,
+        4.815561454574785
+      ],
+      "distance_bands_visual_z_m": {
+        "0.5": {
+          "accepted_of_visual_reference": [
+            305,
+            412
+          ],
+          "depth_error_m_p50_p90": [
+            0.1730903548879008,
+            2.7254197028539386
+          ],
+          "lidar_over_visual_z_p50_p90": [
+            1.0980824208957964,
+            2.6304624354594397
+          ]
+        },
+        "2": {
+          "accepted_of_visual_reference": [
+            1080,
+            1501
+          ],
+          "depth_error_m_p50_p90": [
+            0.22888649472654787,
+            0.5087452991259641
+          ],
+          "lidar_over_visual_z_p50_p90": [
+            1.0752523783701051,
+            1.154991189354484
+          ]
+        },
+        "4": {
+          "accepted_of_visual_reference": [
+            874,
+            1605
+          ],
+          "depth_error_m_p50_p90": [
+            0.29200628495309466,
+            1.4400519539683112
+          ],
+          "lidar_over_visual_z_p50_p90": [
+            1.0299595471589884,
+            1.0870704997937266
+          ]
+        },
+        "12": {
+          "accepted_of_visual_reference": [
+            7,
+            14
+          ],
+          "depth_error_m_p50_p90": [
+            4.629611421056845,
+            10.090734840527336
+          ],
+          "lidar_over_visual_z_p50_p90": [
+            0.6816558981925254,
+            0.9919493305645707
+          ]
+        }
+      }
+    },
+    "low_early_zero": {
+      "frames": 36,
+      "pnp_status": {
+        "fewer_than_20_pnp_pixels": 5,
+        "no_matches": 1,
+        "ok": 29,
+        "pnp_failed": 1
+      },
+      "reserve_pixels": 3537,
+      "reserved_px_status": {
+        "reserved_visual_reprojection_gt3px_or_behind": 271,
+        "no_lidar_near_pixel": 244,
+        "ok": 2348,
+        "lidar_spread_ge_25cm": 674
+      },
+      "frame_with_min_20_depth": 29,
+      "median_frame_held_feature_reprojection_p50_p90": [
+        0.6825730142493889,
+        0.9226248556295892
+      ],
+      "frame_candidate_feature_reprojection_p50_p90": [
+        23.387352892726014,
+        33.24958250434245
+      ],
+      "median_frame_depth_error_m_p50_p90": [
+        0.1737338416315113,
+        0.6189713594481947
+      ],
+      "median_frame_structure_edge_px_p50_p90": [
+        9.939064025878906,
+        29.083621025085474
+      ],
+      "fixed_pnp_to_candidate_position_m_p50_p90": [
+        0.09937069629558841,
+        0.12170156663203166
+      ],
+      "fixed_pnp_to_candidate_angle_deg_p50_p90": [
+        3.3641511215365085,
+        4.560979837895303
+      ],
+      "distance_bands_visual_z_m": {
+        "0.5": {
+          "accepted_of_visual_reference": [
+            287,
+            412
+          ],
+          "depth_error_m_p50_p90": [
+            0.06944240816656233,
+            1.470591108314102
+          ],
+          "lidar_over_visual_z_p50_p90": [
+            0.9887334911251253,
+            1.7736144026175071
+          ]
+        },
+        "2": {
+          "accepted_of_visual_reference": [
+            1142,
+            1501
+          ],
+          "depth_error_m_p50_p90": [
+            0.12261369653323739,
+            0.5050024824300271
+          ],
+          "lidar_over_visual_z_p50_p90": [
+            0.9820629848280267,
+            1.100460704268098
+          ]
+        },
+        "4": {
+          "accepted_of_visual_reference": [
+            916,
+            1605
+          ],
+          "depth_error_m_p50_p90": [
+            0.3686507856880512,
+            2.0474277032012935
+          ],
+          "lidar_over_visual_z_p50_p90": [
+            0.9754722363344114,
+            1.0764334171242607
+          ]
+        },
+        "12": {
+          "accepted_of_visual_reference": [
+            3,
+            14
+          ],
+          "depth_error_m_p50_p90": [
+            0.7423788960975131,
+            14.22308823365804
+          ],
+          "lidar_over_visual_z_p50_p90": [
+            0.997056092201792,
+            1.0423629584648515
+          ]
+        }
+      }
+    },
+    "low_early_time": {
+      "frames": 36,
+      "pnp_status": {
+        "fewer_than_20_pnp_pixels": 5,
+        "no_matches": 1,
+        "ok": 29,
+        "pnp_failed": 1
+      },
+      "reserve_pixels": 3537,
+      "reserved_px_status": {
+        "reserved_visual_reprojection_gt3px_or_behind": 271,
+        "no_lidar_near_pixel": 233,
+        "ok": 2352,
+        "lidar_spread_ge_25cm": 681
+      },
+      "frame_with_min_20_depth": 29,
+      "median_frame_held_feature_reprojection_p50_p90": [
+        0.6825730142493889,
+        0.9226248556295892
+      ],
+      "frame_candidate_feature_reprojection_p50_p90": [
+        23.42123937982546,
+        33.846597966572034
+      ],
+      "median_frame_depth_error_m_p50_p90": [
+        0.17736076610461682,
+        0.6320315844178732
+      ],
+      "median_frame_structure_edge_px_p50_p90": [
+        10.293208122253418,
+        27.78939552307131
+      ],
+      "fixed_pnp_to_candidate_position_m_p50_p90": [
+        0.1068429575811796,
+        0.12482078377384347
+      ],
+      "fixed_pnp_to_candidate_angle_deg_p50_p90": [
+        3.211270994542009,
+        4.477902441202849
+      ],
+      "distance_bands_visual_z_m": {
+        "0.5": {
+          "accepted_of_visual_reference": [
+            293,
+            412
+          ],
+          "depth_error_m_p50_p90": [
+            0.06740209831836341,
+            2.6776514676194565
+          ],
+          "lidar_over_visual_z_p50_p90": [
+            0.9978428832133934,
+            2.5126180072522217
+          ]
+        },
+        "2": {
+          "accepted_of_visual_reference": [
+            1136,
+            1501
+          ],
+          "depth_error_m_p50_p90": [
+            0.12236467164604514,
+            0.5239728606492569
+          ],
+          "lidar_over_visual_z_p50_p90": [
+            0.984137660092157,
+            1.0998148687768032
+          ]
+        },
+        "4": {
+          "accepted_of_visual_reference": [
+            915,
+            1605
+          ],
+          "depth_error_m_p50_p90": [
+            0.38248032914526764,
+            2.2168246869863864
+          ],
+          "lidar_over_visual_z_p50_p90": [
+            0.9759022661750604,
+            1.080514422851394
+          ]
+        },
+        "12": {
+          "accepted_of_visual_reference": [
+            8,
+            14
+          ],
+          "depth_error_m_p50_p90": [
+            3.1165989128616696,
+            9.118554831463964
+          ],
+          "lidar_over_visual_z_p50_p90": [
+            0.8644188255537999,
+            1.1021087504244373
+          ]
+        }
+      }
+    },
+    "low_late_zero": {
+      "frames": 36,
+      "pnp_status": {
+        "fewer_than_20_pnp_pixels": 5,
+        "no_matches": 1,
+        "ok": 29,
+        "pnp_failed": 1
+      },
+      "reserve_pixels": 3537,
+      "reserved_px_status": {
+        "reserved_visual_reprojection_gt3px_or_behind": 271,
+        "ok": 2283,
+        "lidar_spread_ge_25cm": 735,
+        "no_lidar_near_pixel": 248
+      },
+      "frame_with_min_20_depth": 29,
+      "median_frame_held_feature_reprojection_p50_p90": [
+        0.6825730142493889,
+        0.9226248556295892
+      ],
+      "frame_candidate_feature_reprojection_p50_p90": [
+        40.15728748102815,
+        43.89287906928434
+      ],
+      "median_frame_depth_error_m_p50_p90": [
+        0.26665901388077895,
+        0.7290958563910236
+      ],
+      "median_frame_structure_edge_px_p50_p90": [
+        8.45293664932251,
+        32.30741271972661
+      ],
+      "fixed_pnp_to_candidate_position_m_p50_p90": [
+        0.09397504408624395,
+        0.12531445440110062
+      ],
+      "fixed_pnp_to_candidate_angle_deg_p50_p90": [
+        5.92241162254097,
+        9.879901445696673
+      ],
+      "distance_bands_visual_z_m": {
+        "0.5": {
+          "accepted_of_visual_reference": [
+            298,
+            412
+          ],
+          "depth_error_m_p50_p90": [
+            0.16288772367147086,
+            2.7048887144451252
+          ],
+          "lidar_over_visual_z_p50_p90": [
+            1.0951588541514,
+            2.7719097554415892
+          ]
+        },
+        "2": {
+          "accepted_of_visual_reference": [
+            1038,
+            1501
+          ],
+          "depth_error_m_p50_p90": [
+            0.25596600428014527,
+            0.9373571433906458
+          ],
+          "lidar_over_visual_z_p50_p90": [
+            1.0826778281982046,
+            1.3277098750327614
+          ]
+        },
+        "4": {
+          "accepted_of_visual_reference": [
+            940,
+            1605
+          ],
+          "depth_error_m_p50_p90": [
+            0.3933793400731127,
+            2.8798194618910893
+          ],
+          "lidar_over_visual_z_p50_p90": [
+            1.028012357013378,
+            1.3381652431263595
+          ]
+        },
+        "12": {
+          "accepted_of_visual_reference": [
+            7,
+            14
+          ],
+          "depth_error_m_p50_p90": [
+            5.1057986390862435,
+            10.263352065419522
+          ],
+          "lidar_over_visual_z_p50_p90": [
+            0.6588162941415111,
+            0.6938943115778057
+          ]
+        }
+      }
+    },
+    "low_late_time": {
+      "frames": 36,
+      "pnp_status": {
+        "fewer_than_20_pnp_pixels": 5,
+        "no_matches": 1,
+        "ok": 29,
+        "pnp_failed": 1
+      },
+      "reserve_pixels": 3537,
+      "reserved_px_status": {
+        "reserved_visual_reprojection_gt3px_or_behind": 271,
+        "ok": 2247,
+        "lidar_spread_ge_25cm": 769,
+        "no_lidar_near_pixel": 250
+      },
+      "frame_with_min_20_depth": 29,
+      "median_frame_held_feature_reprojection_p50_p90": [
+        0.6825730142493889,
+        0.9226248556295892
+      ],
+      "frame_candidate_feature_reprojection_p50_p90": [
+        40.21866665833996,
+        47.46219260195356
+      ],
+      "median_frame_depth_error_m_p50_p90": [
+        0.36863040668222036,
+        0.7250437448512895
+      ],
+      "median_frame_structure_edge_px_p50_p90": [
+        8.650867938995361,
+        38.54916114807134
+      ],
+      "fixed_pnp_to_candidate_position_m_p50_p90": [
+        0.19853533128621567,
+        0.21420181761360318
+      ],
+      "fixed_pnp_to_candidate_angle_deg_p50_p90": [
+        5.560396555515957,
+        9.519445783977174
+      ],
+      "distance_bands_visual_z_m": {
+        "0.5": {
+          "accepted_of_visual_reference": [
+            296,
+            412
+          ],
+          "depth_error_m_p50_p90": [
+            0.29909192093335,
+            2.9438858770244805
+          ],
+          "lidar_over_visual_z_p50_p90": [
+            1.1688169327236413,
+            2.9473590558983394
+          ]
+        },
+        "2": {
+          "accepted_of_visual_reference": [
+            1072,
+            1501
+          ],
+          "depth_error_m_p50_p90": [
+            0.3521072971966046,
+            1.073980014216375
+          ],
+          "lidar_over_visual_z_p50_p90": [
+            1.1204309110867419,
+            1.3891102125191175
+          ]
+        },
+        "4": {
+          "accepted_of_visual_reference": [
+            872,
+            1605
+          ],
+          "depth_error_m_p50_p90": [
+            0.4223596695532872,
+            2.8897922350871563
+          ],
+          "lidar_over_visual_z_p50_p90": [
+            1.0442455570206202,
+            1.3238221612551149
+          ]
+        },
+        "12": {
+          "accepted_of_visual_reference": [
+            7,
+            14
+          ],
+          "depth_error_m_p50_p90": [
+            3.695700065657613,
+            9.918419423113782
+          ],
+          "lidar_over_visual_z_p50_p90": [
+            0.7214606803092593,
+            0.7760355064898208
+          ]
+        }
+      }
+    },
+    "bad_control": {
+      "frames": 36,
+      "pnp_status": {
+        "fewer_than_20_pnp_pixels": 5,
+        "no_matches": 1,
+        "ok": 29,
+        "pnp_failed": 1
+      },
+      "reserve_pixels": 3537,
+      "reserved_px_status": {
+        "reserved_visual_reprojection_gt3px_or_behind": 271,
+        "ok": 2447,
+        "no_lidar_near_pixel": 270,
+        "lidar_spread_ge_25cm": 549
+      },
+      "frame_with_min_20_depth": 29,
+      "median_frame_held_feature_reprojection_p50_p90": [
+        0.6825730142493889,
+        0.9226248556295892
+      ],
+      "frame_candidate_feature_reprojection_p50_p90": [
+        72.45868103426544,
+        85.90049313327371
+      ],
+      "median_frame_depth_error_m_p50_p90": [
+        0.22433947216053296,
+        2.162310795791479
+      ],
+      "median_frame_structure_edge_px_p50_p90": [
+        12.947595119476318,
+        58.43829231262209
+      ],
+      "fixed_pnp_to_candidate_position_m_p50_p90": [
+        0.17481842117175772,
+        0.18770026948157925
+      ],
+      "fixed_pnp_to_candidate_angle_deg_p50_p90": [
+        7.041627410000013,
+        9.589839091897643
+      ],
+      "distance_bands_visual_z_m": {
+        "0.5": {
+          "accepted_of_visual_reference": [
+            330,
+            412
+          ],
+          "depth_error_m_p50_p90": [
+            0.18944420001635331,
+            2.6149061016286326
+          ],
+          "lidar_over_visual_z_p50_p90": [
+            1.1066236264496554,
+            2.863378543347457
+          ]
+        },
+        "2": {
+          "accepted_of_visual_reference": [
+            1107,
+            1501
+          ],
+          "depth_error_m_p50_p90": [
+            0.1815401487639039,
+            2.700409615066506
+          ],
+          "lidar_over_visual_z_p50_p90": [
+            1.0346813383044031,
+            2.0327548394950505
+          ]
+        },
+        "4": {
+          "accepted_of_visual_reference": [
+            1006,
+            1605
+          ],
+          "depth_error_m_p50_p90": [
+            0.7477229890600172,
+            3.213699792924521
+          ],
+          "lidar_over_visual_z_p50_p90": [
+            1.0141293500456325,
+            1.4167852293047503
+          ]
+        },
+        "12": {
+          "accepted_of_visual_reference": [
+            4,
+            14
+          ],
+          "depth_error_m_p50_p90": [
+            6.621754335077156,
+            14.4571357536834
+          ],
+          "lidar_over_visual_z_p50_p90": [
+            0.5425662649183446,
+            0.6952177000959409
+          ]
+        }
+      }
+    },
+    "fixed_pnp": {
+      "frames": 29,
+      "pnp_status": {
+        "ok": 29
+      },
+      "reserve_pixels": 3537,
+      "reserved_px_status": {
+        "reserved_visual_reprojection_gt3px_or_behind": 271,
+        "ok": 2306,
+        "lidar_spread_ge_25cm": 741,
+        "no_lidar_near_pixel": 219
+      },
+      "frame_with_min_20_depth": 29,
+      "median_frame_held_feature_reprojection_p50_p90": [
+        0.6825730142493889,
+        0.9226248556295892
+      ],
+      "frame_candidate_feature_reprojection_p50_p90": [
+        0.6519172130177933,
+        0.833494390751601
+      ],
+      "median_frame_depth_error_m_p50_p90": [
+        0.1124801956769983,
+        0.6129740154119514
+      ],
+      "median_frame_structure_edge_px_p50_p90": [
+        5.111372232437134,
+        12.204766464233412
+      ],
+      "fixed_pnp_to_candidate_position_m_p50_p90": [
+        0.0,
+        0.0
+      ],
+      "fixed_pnp_to_candidate_angle_deg_p50_p90": [
+        0.0,
+        0.0
+      ],
+      "distance_bands_visual_z_m": {
+        "0.5": {
+          "accepted_of_visual_reference": [
+            292,
+            412
+          ],
+          "depth_error_m_p50_p90": [
+            0.05336852212334264,
+            2.5513171312206264
+          ],
+          "lidar_over_visual_z_p50_p90": [
+            1.0220462244678656,
+            2.506095561240753
+          ]
+        },
+        "2": {
+          "accepted_of_visual_reference": [
+            1131,
+            1501
+          ],
+          "depth_error_m_p50_p90": [
+            0.0740572665941297,
+            0.4878208577226908
+          ],
+          "lidar_over_visual_z_p50_p90": [
+            1.00076144743145,
+            1.0769078383663158
+          ]
+        },
+        "4": {
+          "accepted_of_visual_reference": [
+            877,
+            1605
+          ],
+          "depth_error_m_p50_p90": [
+            0.27623708992902873,
+            1.701060028064466
+          ],
+          "lidar_over_visual_z_p50_p90": [
+            0.9920213976141717,
+            1.0652545324015084
+          ]
+        },
+        "12": {
+          "accepted_of_visual_reference": [
+            6,
+            14
+          ],
+          "depth_error_m_p50_p90": [
+            4.109210336988245,
+            12.219123911941711
+          ],
+          "lidar_over_visual_z_p50_p90": [
+            0.7142083374345475,
+            0.9816526277914706
+          ]
+        }
+      }
+    }
+  },
+  "near_space": {
+    "vendor_zero": {
+      "frames": 84,
+      "pnp_status": {
+        "no_matches": 19,
+        "fewer_than_20_pnp_pixels": 10,
+        "ok": 55
+      },
+      "reserve_pixels": 7814,
+      "reserved_px_status": {
+        "lidar_spread_ge_25cm": 1008,
+        "ok": 5595,
+        "reserved_visual_reprojection_gt3px_or_behind": 606,
+        "no_lidar_near_pixel": 605
+      },
+      "frame_with_min_20_depth": 51,
+      "median_frame_held_feature_reprojection_p50_p90": [
+        0.7313098805233071,
+        1.0514728816283272
+      ],
+      "frame_candidate_feature_reprojection_p50_p90": [
+        8.355598464866775,
+        40.860557219375345
+      ],
+      "median_frame_depth_error_m_p50_p90": [
+        0.12888395417363085,
+        0.2770805787443036
+      ],
+      "median_frame_structure_edge_px_p50_p90": [
+        6.352673053741455,
+        64.88742065429688
+      ],
+      "fixed_pnp_to_candidate_position_m_p50_p90": [
+        0.0221512108116037,
+        0.047512349517666586
+      ],
+      "fixed_pnp_to_candidate_angle_deg_p50_p90": [
+        1.6144215957691903,
+        5.083191975238461
+      ],
+      "distance_bands_visual_z_m": {
+        "0.5": {
+          "accepted_of_visual_reference": [
+            2803,
+            3682
+          ],
+          "depth_error_m_p50_p90": [
+            0.04492708727148664,
+            0.15558620361901107
+          ],
+          "lidar_over_visual_z_p50_p90": [
+            1.0305312300529328,
+            1.1144383029498812
+          ]
+        },
+        "2": {
+          "accepted_of_visual_reference": [
+            1482,
+            2163
+          ],
+          "depth_error_m_p50_p90": [
+            0.09543622980243605,
+            1.7461640648484598
+          ],
+          "lidar_over_visual_z_p50_p90": [
+            0.983674481806372,
+            1.0553347308934944
+          ]
+        },
+        "4": {
+          "accepted_of_visual_reference": [
+            1255,
+            1842
+          ],
+          "depth_error_m_p50_p90": [
+            0.28280915114315075,
+            2.450141319906599
+          ],
+          "lidar_over_visual_z_p50_p90": [
+            0.9703768149991034,
+            1.1164850387783276
+          ]
+        },
+        "12": {
+          "accepted_of_visual_reference": [
+            55,
+            83
+          ],
+          "depth_error_m_p50_p90": [
+            10.50973232012413,
+            13.111231529893718
+          ],
+          "lidar_over_visual_z_p50_p90": [
+            0.4218110555965963,
+            0.4769279928310344
+          ]
+        }
+      }
+    },
+    "high_early_zero": {
+      "frames": 84,
+      "pnp_status": {
+        "no_matches": 19,
+        "fewer_than_20_pnp_pixels": 10,
+        "ok": 55
+      },
+      "reserve_pixels": 7814,
+      "reserved_px_status": {
+        "ok": 5557,
+        "reserved_visual_reprojection_gt3px_or_behind": 606,
+        "no_lidar_near_pixel": 598,
+        "lidar_spread_ge_25cm": 1053
+      },
+      "frame_with_min_20_depth": 51,
+      "median_frame_held_feature_reprojection_p50_p90": [
+        0.7313098805233071,
+        1.0514728816283272
+      ],
+      "frame_candidate_feature_reprojection_p50_p90": [
+        75.63709525742276,
+        117.04283696853794
+      ],
+      "median_frame_depth_error_m_p50_p90": [
+        0.6880674798320463,
+        1.2203964591071714
+      ],
+      "median_frame_structure_edge_px_p50_p90": [
+        26.636430740356445,
+        77.72442169189453
+      ],
+      "fixed_pnp_to_candidate_position_m_p50_p90": [
+        0.3099056458823244,
+        0.3296355106342643
+      ],
+      "fixed_pnp_to_candidate_angle_deg_p50_p90": [
+        3.08138674130807,
+        4.9720230110261525
+      ],
+      "distance_bands_visual_z_m": {
+        "0.5": {
+          "accepted_of_visual_reference": [
+            2800,
+            3682
+          ],
+          "depth_error_m_p50_p90": [
+            0.33109941821666833,
+            0.9372017368171827
+          ],
+          "lidar_over_visual_z_p50_p90": [
+            1.264771595289085,
+            2.014027491479974
+          ]
+        },
+        "2": {
+          "accepted_of_visual_reference": [
+            1481,
+            2163
+          ],
+          "depth_error_m_p50_p90": [
+            0.586172611676659,
+            1.7502911497514178
+          ],
+          "lidar_over_visual_z_p50_p90": [
+            1.1163065334062814,
+            1.4748226320493447
+          ]
+        },
+        "4": {
+          "accepted_of_visual_reference": [
+            1233,
+            1842
+          ],
+          "depth_error_m_p50_p90": [
+            0.9480559638853068,
+            2.685479519844425
+          ],
+          "lidar_over_visual_z_p50_p90": [
+            0.9737964500609828,
+            1.2746235756832234
+          ]
+        },
+        "12": {
+          "accepted_of_visual_reference": [
+            43,
+            83
+          ],
+          "depth_error_m_p50_p90": [
+            8.745548757332092,
+            9.979246031822226
+          ],
+          "lidar_over_visual_z_p50_p90": [
+            0.4851332165675962,
+            0.5823947271947201
+          ]
+        }
+      }
+    },
+    "high_early_time": {
+      "frames": 84,
+      "pnp_status": {
+        "no_matches": 19,
+        "fewer_than_20_pnp_pixels": 10,
+        "ok": 55
+      },
+      "reserve_pixels": 7814,
+      "reserved_px_status": {
+        "ok": 5452,
+        "reserved_visual_reprojection_gt3px_or_behind": 606,
+        "no_lidar_near_pixel": 659,
+        "lidar_spread_ge_25cm": 1097
+      },
+      "frame_with_min_20_depth": 51,
+      "median_frame_held_feature_reprojection_p50_p90": [
+        0.7313098805233071,
+        1.0514728816283272
+      ],
+      "frame_candidate_feature_reprojection_p50_p90": [
+        60.318086396809974,
+        98.21028408007948
+      ],
+      "median_frame_depth_error_m_p50_p90": [
+        0.4957314425325645,
+        0.8472609568872226
+      ],
+      "median_frame_structure_edge_px_p50_p90": [
+        23.71442413330078,
+        72.73211059570313
+      ],
+      "fixed_pnp_to_candidate_position_m_p50_p90": [
+        0.3106980471128925,
+        0.3318382463380108
+      ],
+      "fixed_pnp_to_candidate_angle_deg_p50_p90": [
+        3.218685941683705,
+        4.324083279509283
+      ],
+      "distance_bands_visual_z_m": {
+        "0.5": {
+          "accepted_of_visual_reference": [
+            2771,
+            3682
+          ],
+          "depth_error_m_p50_p90": [
+            0.25471754142647063,
+            0.8982945434038934
+          ],
+          "lidar_over_visual_z_p50_p90": [
+            1.2139338497607208,
+            2.0486027040631187
+          ]
+        },
+        "2": {
+          "accepted_of_visual_reference": [
+            1474,
+            2163
+          ],
+          "depth_error_m_p50_p90": [
+            0.44880639259765065,
+            1.6695873232816452
+          ],
+          "lidar_over_visual_z_p50_p90": [
+            1.060564611684014,
+            1.3557872040507561
+          ]
+        },
+        "4": {
+          "accepted_of_visual_reference": [
+            1167,
+            1842
+          ],
+          "depth_error_m_p50_p90": [
+            0.5729269720605448,
+            2.518312227185649
+          ],
+          "lidar_over_visual_z_p50_p90": [
+            0.975940423476437,
+            1.1809595132767285
+          ]
+        },
+        "12": {
+          "accepted_of_visual_reference": [
+            40,
+            83
+          ],
+          "depth_error_m_p50_p90": [
+            12.956750075742445,
+            13.72614115517055
+          ],
+          "lidar_over_visual_z_p50_p90": [
+            0.2560321630677936,
+            0.5847278481817472
+          ]
+        }
+      }
+    },
+    "high_late_zero": {
+      "frames": 84,
+      "pnp_status": {
+        "no_matches": 19,
+        "fewer_than_20_pnp_pixels": 10,
+        "ok": 55
+      },
+      "reserve_pixels": 7814,
+      "reserved_px_status": {
+        "ok": 5556,
+        "lidar_spread_ge_25cm": 1192,
+        "reserved_visual_reprojection_gt3px_or_behind": 606,
+        "no_lidar_near_pixel": 460
+      },
+      "frame_with_min_20_depth": 51,
+      "median_frame_held_feature_reprojection_p50_p90": [
+        0.7313098805233071,
+        1.0514728816283272
+      ],
+      "frame_candidate_feature_reprojection_p50_p90": [
+        16.454810071125127,
+        35.82887927629202
+      ],
+      "median_frame_depth_error_m_p50_p90": [
+        0.20441952494453908,
+        0.2942090062679972
+      ],
+      "median_frame_structure_edge_px_p50_p90": [
+        7.9481000900268555,
+        45.13643188476563
+      ],
+      "fixed_pnp_to_candidate_position_m_p50_p90": [
+        0.17553897045423927,
+        0.1898527026651238
+      ],
+      "fixed_pnp_to_candidate_angle_deg_p50_p90": [
+        1.9820797394185838,
+        4.81023284282631
+      ],
+      "distance_bands_visual_z_m": {
+        "0.5": {
+          "accepted_of_visual_reference": [
+            2755,
+            3682
+          ],
+          "depth_error_m_p50_p90": [
+            0.19015160353992044,
+            0.376758966110086
+          ],
+          "lidar_over_visual_z_p50_p90": [
+            1.1727042236715732,
+            1.327224159771434
+          ]
+        },
+        "2": {
+          "accepted_of_visual_reference": [
+            1497,
+            2163
+          ],
+          "depth_error_m_p50_p90": [
+            0.18011093884677676,
+            1.7394912887198943
+          ],
+          "lidar_over_visual_z_p50_p90": [
+            1.0353489967533427,
+            1.1198934657966293
+          ]
+        },
+        "4": {
+          "accepted_of_visual_reference": [
+            1252,
+            1842
+          ],
+          "depth_error_m_p50_p90": [
+            0.3148630656717879,
+            2.2271266869413813
+          ],
+          "lidar_over_visual_z_p50_p90": [
+            1.0021465155085745,
+            1.1564164308746558
+          ]
+        },
+        "12": {
+          "accepted_of_visual_reference": [
+            52,
+            83
+          ],
+          "depth_error_m_p50_p90": [
+            10.26290662864224,
+            12.970282676934042
+          ],
+          "lidar_over_visual_z_p50_p90": [
+            0.4313242064895727,
+            0.4873945524062604
+          ]
+        }
+      }
+    },
+    "high_late_time": {
+      "frames": 84,
+      "pnp_status": {
+        "no_matches": 19,
+        "fewer_than_20_pnp_pixels": 10,
+        "ok": 55
+      },
+      "reserve_pixels": 7814,
+      "reserved_px_status": {
+        "ok": 5525,
+        "lidar_spread_ge_25cm": 1221,
+        "reserved_visual_reprojection_gt3px_or_behind": 606,
+        "no_lidar_near_pixel": 462
+      },
+      "frame_with_min_20_depth": 51,
+      "median_frame_held_feature_reprojection_p50_p90": [
+        0.7313098805233071,
+        1.0514728816283272
+      ],
+      "frame_candidate_feature_reprojection_p50_p90": [
+        16.056944918566263,
+        35.70176667860383
+      ],
+      "median_frame_depth_error_m_p50_p90": [
+        0.20493596353971544,
+        0.29368857780229485
+      ],
+      "median_frame_structure_edge_px_p50_p90": [
+        7.998258590698242,
+        44.78144912719727
+      ],
+      "fixed_pnp_to_candidate_position_m_p50_p90": [
+        0.17331211435120086,
+        0.18792786718954002
+      ],
+      "fixed_pnp_to_candidate_angle_deg_p50_p90": [
+        2.1135720590380465,
+        4.983775531637092
+      ],
+      "distance_bands_visual_z_m": {
+        "0.5": {
+          "accepted_of_visual_reference": [
+            2747,
+            3682
+          ],
+          "depth_error_m_p50_p90": [
+            0.1879088121090755,
+            0.37533658884502663
+          ],
+          "lidar_over_visual_z_p50_p90": [
+            1.1704976435546997,
+            1.3232090474544334
+          ]
+        },
+        "2": {
+          "accepted_of_visual_reference": [
+            1479,
+            2163
+          ],
+          "depth_error_m_p50_p90": [
+            0.17615669282807955,
+            1.7206921013021823
+          ],
+          "lidar_over_visual_z_p50_p90": [
+            1.0352635425922438,
+            1.1161189576381942
+          ]
+        },
+        "4": {
+          "accepted_of_visual_reference": [
+            1255,
+            1842
+          ],
+          "depth_error_m_p50_p90": [
+            0.314091910835506,
+            2.347218457931263
+          ],
+          "lidar_over_visual_z_p50_p90": [
+            0.9999729145474678,
+            1.138305061404695
+          ]
+        },
+        "12": {
+          "accepted_of_visual_reference": [
+            44,
+            83
+          ],
+          "depth_error_m_p50_p90": [
+            10.127453027629056,
+            12.952197564385429
+          ],
+          "lidar_over_visual_z_p50_p90": [
+            0.4333996516431839,
+            0.4885121056111517
+          ]
+        }
+      }
+    },
+    "low_early_zero": {
+      "frames": 84,
+      "pnp_status": {
+        "no_matches": 19,
+        "fewer_than_20_pnp_pixels": 10,
+        "ok": 55
+      },
+      "reserve_pixels": 7814,
+      "reserved_px_status": {
+        "ok": 5655,
+        "no_lidar_near_pixel": 758,
+        "reserved_visual_reprojection_gt3px_or_behind": 606,
+        "lidar_spread_ge_25cm": 795
+      },
+      "frame_with_min_20_depth": 52,
+      "median_frame_held_feature_reprojection_p50_p90": [
+        0.7313098805233071,
+        1.0514728816283272
+      ],
+      "frame_candidate_feature_reprojection_p50_p90": [
+        36.863178279375965,
+        58.81814032803073
+      ],
+      "median_frame_depth_error_m_p50_p90": [
+        0.22656849295830916,
+        0.555691889258336
+      ],
+      "median_frame_structure_edge_px_p50_p90": [
+        14.553508758544922,
+        106.99494934082031
+      ],
+      "fixed_pnp_to_candidate_position_m_p50_p90": [
+        0.09062344796879257,
+        0.10997489325053224
+      ],
+      "fixed_pnp_to_candidate_angle_deg_p50_p90": [
+        3.9864315756164794,
+        5.081841094008748
+      ],
+      "distance_bands_visual_z_m": {
+        "0.5": {
+          "accepted_of_visual_reference": [
+            2807,
+            3682
+          ],
+          "depth_error_m_p50_p90": [
+            0.07537521280398485,
+            0.2760793823842511
+          ],
+          "lidar_over_visual_z_p50_p90": [
+            1.0529823227241824,
+            1.2396821466294072
+          ]
+        },
+        "2": {
+          "accepted_of_visual_reference": [
+            1452,
+            2163
+          ],
+          "depth_error_m_p50_p90": [
+            0.23227895148229183,
+            1.4830472699802106
+          ],
+          "lidar_over_visual_z_p50_p90": [
+            1.0298375867424512,
+            1.180627140778972
+          ]
+        },
+        "4": {
+          "accepted_of_visual_reference": [
+            1337,
+            1842
+          ],
+          "depth_error_m_p50_p90": [
+            0.6302547681298858,
+            2.334577990733367
+          ],
+          "lidar_over_visual_z_p50_p90": [
+            0.8956522774632014,
+            1.0969189873543552
+          ]
+        },
+        "12": {
+          "accepted_of_visual_reference": [
+            59,
+            83
+          ],
+          "depth_error_m_p50_p90": [
+            13.07656997460933,
+            13.94960300555681
+          ],
+          "lidar_over_visual_z_p50_p90": [
+            0.2503362698426853,
+            0.2672584311874864
+          ]
+        }
+      }
+    },
+    "low_early_time": {
+      "frames": 84,
+      "pnp_status": {
+        "no_matches": 19,
+        "fewer_than_20_pnp_pixels": 10,
+        "ok": 55
+      },
+      "reserve_pixels": 7814,
+      "reserved_px_status": {
+        "ok": 5716,
+        "no_lidar_near_pixel": 735,
+        "reserved_visual_reprojection_gt3px_or_behind": 606,
+        "lidar_spread_ge_25cm": 757
+      },
+      "frame_with_min_20_depth": 52,
+      "median_frame_held_feature_reprojection_p50_p90": [
+        0.7313098805233071,
+        1.0514728816283272
+      ],
+      "frame_candidate_feature_reprojection_p50_p90": [
+        37.99986599817109,
+        57.39112324712651
+      ],
+      "median_frame_depth_error_m_p50_p90": [
+        0.21275146991007765,
+        0.5329340626504637
+      ],
+      "median_frame_structure_edge_px_p50_p90": [
+        14.326659202575684,
+        104.18169250488282
+      ],
+      "fixed_pnp_to_candidate_position_m_p50_p90": [
+        0.09245896717485212,
+        0.11482334727019489
+      ],
+      "fixed_pnp_to_candidate_angle_deg_p50_p90": [
+        4.064435615774815,
+        5.297416115758831
+      ],
+      "distance_bands_visual_z_m": {
+        "0.5": {
+          "accepted_of_visual_reference": [
+            2819,
+            3682
+          ],
+          "depth_error_m_p50_p90": [
+            0.07657867823923237,
+            0.2726429377669427
+          ],
+          "lidar_over_visual_z_p50_p90": [
+            1.0557521252451412,
+            1.2377590456359975
+          ]
+        },
+        "2": {
+          "accepted_of_visual_reference": [
+            1480,
+            2163
+          ],
+          "depth_error_m_p50_p90": [
+            0.2313598674057884,
+            1.499112141254712
+          ],
+          "lidar_over_visual_z_p50_p90": [
+            1.0299797353996485,
+            1.188906671819814
+          ]
+        },
+        "4": {
+          "accepted_of_visual_reference": [
+            1361,
+            1842
+          ],
+          "depth_error_m_p50_p90": [
+            0.639239562530264,
+            2.371874007881697
+          ],
+          "lidar_over_visual_z_p50_p90": [
+            0.8905428203677678,
+            1.1002098235041666
+          ]
+        },
+        "12": {
+          "accepted_of_visual_reference": [
+            56,
+            83
+          ],
+          "depth_error_m_p50_p90": [
+            13.061044906345863,
+            13.86829745073923
+          ],
+          "lidar_over_visual_z_p50_p90": [
+            0.25402237313649956,
+            0.26731317441530067
+          ]
+        }
+      }
+    },
+    "low_late_zero": {
+      "frames": 84,
+      "pnp_status": {
+        "no_matches": 19,
+        "fewer_than_20_pnp_pixels": 10,
+        "ok": 55
+      },
+      "reserve_pixels": 7814,
+      "reserved_px_status": {
+        "ok": 5446,
+        "reserved_visual_reprojection_gt3px_or_behind": 606,
+        "lidar_spread_ge_25cm": 1118,
+        "no_lidar_near_pixel": 644
+      },
+      "frame_with_min_20_depth": 52,
+      "median_frame_held_feature_reprojection_p50_p90": [
+        0.7313098805233071,
+        1.0514728816283272
+      ],
+      "frame_candidate_feature_reprojection_p50_p90": [
+        31.82518925183129,
+        65.81353062974054
+      ],
+      "median_frame_depth_error_m_p50_p90": [
+        0.25066302432859194,
+        0.9405986292792134
+      ],
+      "median_frame_structure_edge_px_p50_p90": [
+        6.762622356414795,
+        38.36177368164063
+      ],
+      "fixed_pnp_to_candidate_position_m_p50_p90": [
+        0.09811454326735784,
+        0.10909682897530198
+      ],
+      "fixed_pnp_to_candidate_angle_deg_p50_p90": [
+        5.672571302227889,
+        10.077026929794489
+      ],
+      "distance_bands_visual_z_m": {
+        "0.5": {
+          "accepted_of_visual_reference": [
+            2753,
+            3682
+          ],
+          "depth_error_m_p50_p90": [
+            0.11200611245540415,
+            0.2896503120459211
+          ],
+          "lidar_over_visual_z_p50_p90": [
+            1.104130689164996,
+            1.2416010032362343
+          ]
+        },
+        "2": {
+          "accepted_of_visual_reference": [
+            1467,
+            2163
+          ],
+          "depth_error_m_p50_p90": [
+            0.3104823615417591,
+            1.9343281977036886
+          ],
+          "lidar_over_visual_z_p50_p90": [
+            1.0223410579707597,
+            1.3079237454108894
+          ]
+        },
+        "4": {
+          "accepted_of_visual_reference": [
+            1172,
+            1842
+          ],
+          "depth_error_m_p50_p90": [
+            0.7043687362732083,
+            3.3398705057904117
+          ],
+          "lidar_over_visual_z_p50_p90": [
+            0.9636552339903748,
+            1.3759419599652416
+          ]
+        },
+        "12": {
+          "accepted_of_visual_reference": [
+            54,
+            83
+          ],
+          "depth_error_m_p50_p90": [
+            9.203638331926507,
+            10.061219621464193
+          ],
+          "lidar_over_visual_z_p50_p90": [
+            0.47838850915555015,
+            0.49330255381429367
+          ]
+        }
+      }
+    },
+    "low_late_time": {
+      "frames": 84,
+      "pnp_status": {
+        "no_matches": 19,
+        "fewer_than_20_pnp_pixels": 10,
+        "ok": 55
+      },
+      "reserve_pixels": 7814,
+      "reserved_px_status": {
+        "ok": 5536,
+        "no_lidar_near_pixel": 516,
+        "reserved_visual_reprojection_gt3px_or_behind": 606,
+        "lidar_spread_ge_25cm": 1156
+      },
+      "frame_with_min_20_depth": 52,
+      "median_frame_held_feature_reprojection_p50_p90": [
+        0.7313098805233071,
+        1.0514728816283272
+      ],
+      "frame_candidate_feature_reprojection_p50_p90": [
+        42.46224393392915,
+        72.27319294837999
+      ],
+      "median_frame_depth_error_m_p50_p90": [
+        0.31685934112856884,
+        1.0740574582282034
+      ],
+      "median_frame_structure_edge_px_p50_p90": [
+        7.434253215789795,
+        45.513508605957036
+      ],
+      "fixed_pnp_to_candidate_position_m_p50_p90": [
+        0.1946922718277285,
+        0.21042784123996144
+      ],
+      "fixed_pnp_to_candidate_angle_deg_p50_p90": [
+        5.655766481469394,
+        9.577764466788057
+      ],
+      "distance_bands_visual_z_m": {
+        "0.5": {
+          "accepted_of_visual_reference": [
+            2833,
+            3682
+          ],
+          "depth_error_m_p50_p90": [
+            0.17509370728700513,
+            0.4168088352872187
+          ],
+          "lidar_over_visual_z_p50_p90": [
+            1.1606197926013164,
+            1.356717177270761
+          ]
+        },
+        "2": {
+          "accepted_of_visual_reference": [
+            1443,
+            2163
+          ],
+          "depth_error_m_p50_p90": [
+            0.38179723943285904,
+            2.0538337393810386
+          ],
+          "lidar_over_visual_z_p50_p90": [
+            1.044050627454164,
+            1.5358944714271356
+          ]
+        },
+        "4": {
+          "accepted_of_visual_reference": [
+            1207,
+            1842
+          ],
+          "depth_error_m_p50_p90": [
+            0.6987828486071548,
+            3.218858390816739
+          ],
+          "lidar_over_visual_z_p50_p90": [
+            0.970476847526374,
+            1.3205762575030826
+          ]
+        },
+        "12": {
+          "accepted_of_visual_reference": [
+            53,
+            83
+          ],
+          "depth_error_m_p50_p90": [
+            9.2625293552292,
+            12.607262087638123
+          ],
+          "lidar_over_visual_z_p50_p90": [
+            0.47523579560645923,
+            0.49825770295376726
+          ]
+        }
+      }
+    },
+    "bad_control": {
+      "frames": 84,
+      "pnp_status": {
+        "no_matches": 19,
+        "fewer_than_20_pnp_pixels": 10,
+        "ok": 55
+      },
+      "reserve_pixels": 7814,
+      "reserved_px_status": {
+        "ok": 5507,
+        "reserved_visual_reprojection_gt3px_or_behind": 606,
+        "no_lidar_near_pixel": 747,
+        "lidar_spread_ge_25cm": 953,
+        "candidate_landmark_behind": 1
+      },
+      "frame_with_min_20_depth": 52,
+      "median_frame_held_feature_reprojection_p50_p90": [
+        0.7313098805233071,
+        1.0514728816283272
+      ],
+      "frame_candidate_feature_reprojection_p50_p90": [
+        72.76002625324283,
+        129.60045205260852
+      ],
+      "median_frame_depth_error_m_p50_p90": [
+        0.24695498205237412,
+        1.7164852442954717
+      ],
+      "median_frame_structure_edge_px_p50_p90": [
+        9.299056053161621,
+        69.42607116699219
+      ],
+      "fixed_pnp_to_candidate_position_m_p50_p90": [
+        0.18036364535629723,
+        0.19581844543191562
+      ],
+      "fixed_pnp_to_candidate_angle_deg_p50_p90": [
+        6.048878861968291,
+        10.15228658930201
+      ],
+      "distance_bands_visual_z_m": {
+        "0.5": {
+          "accepted_of_visual_reference": [
+            2790,
+            3682
+          ],
+          "depth_error_m_p50_p90": [
+            0.1254067405208601,
+            0.29872647755107157
+          ],
+          "lidar_over_visual_z_p50_p90": [
+            0.9699828537435133,
+            1.2211574947990644
+          ]
+        },
+        "2": {
+          "accepted_of_visual_reference": [
+            1477,
+            2163
+          ],
+          "depth_error_m_p50_p90": [
+            0.206794999646573,
+            2.164673799727078
+          ],
+          "lidar_over_visual_z_p50_p90": [
+            0.9958033893176509,
+            1.3876780314627686
+          ]
+        },
+        "4": {
+          "accepted_of_visual_reference": [
+            1183,
+            1842
+          ],
+          "depth_error_m_p50_p90": [
+            1.5712441224743348,
+            3.5319380699805722
+          ],
+          "lidar_over_visual_z_p50_p90": [
+            0.9651558114173843,
+            1.4484835060695127
+          ]
+        },
+        "12": {
+          "accepted_of_visual_reference": [
+            57,
+            83
+          ],
+          "depth_error_m_p50_p90": [
+            9.671541716203935,
+            12.04217511717631
+          ],
+          "lidar_over_visual_z_p50_p90": [
+            0.4580893333889992,
+            0.48540323982785427
+          ]
+        }
+      }
+    },
+    "fixed_pnp": {
+      "frames": 55,
+      "pnp_status": {
+        "ok": 55
+      },
+      "reserve_pixels": 7814,
+      "reserved_px_status": {
+        "ok": 5593,
+        "reserved_visual_reprojection_gt3px_or_behind": 606,
+        "no_lidar_near_pixel": 612,
+        "lidar_spread_ge_25cm": 1003
+      },
+      "frame_with_min_20_depth": 51,
+      "median_frame_held_feature_reprojection_p50_p90": [
+        0.7313098805233071,
+        1.0514728816283272
+      ],
+      "frame_candidate_feature_reprojection_p50_p90": [
+        0.6915051791455484,
+        0.8704767260468557
+      ],
+      "median_frame_depth_error_m_p50_p90": [
+        0.15479152612759517,
+        0.2774859089475439
+      ],
+      "median_frame_structure_edge_px_p50_p90": [
+        4.312954902648926,
+        7.903060722351076
+      ],
+      "fixed_pnp_to_candidate_position_m_p50_p90": [
+        0.0,
+        0.0
+      ],
+      "fixed_pnp_to_candidate_angle_deg_p50_p90": [
+        0.0,
+        0.0
+      ],
+      "distance_bands_visual_z_m": {
+        "0.5": {
+          "accepted_of_visual_reference": [
+            2740,
+            3682
+          ],
+          "depth_error_m_p50_p90": [
+            0.057448879053296265,
+            0.2279304245609012
+          ],
+          "lidar_over_visual_z_p50_p90": [
+            1.0376726455845944,
+            1.170758117451771
+          ]
+        },
+        "2": {
+          "accepted_of_visual_reference": [
+            1534,
+            2163
+          ],
+          "depth_error_m_p50_p90": [
+            0.1630209411799317,
+            1.7539068382855905
+          ],
+          "lidar_over_visual_z_p50_p90": [
+            0.9928628769391367,
+            1.1656581795494847
+          ]
+        },
+        "4": {
+          "accepted_of_visual_reference": [
+            1281,
+            1842
+          ],
+          "depth_error_m_p50_p90": [
+            0.3176250840816026,
+            2.4448692784165975
+          ],
+          "lidar_over_visual_z_p50_p90": [
+            0.9674461004841216,
+            1.1221822849379934
+          ]
+        },
+        "12": {
+          "accepted_of_visual_reference": [
+            38,
+            83
+          ],
+          "depth_error_m_p50_p90": [
+            10.145021051279123,
+            13.068428526366091
+          ],
+          "lidar_over_visual_z_p50_p90": [
+            0.43720488058880647,
+            0.47998098172036013
+          ]
+        }
+      }
+    }
+  },
+  "strict_time_only": {
+    "vendor_zero": {
+      "frames": 16,
+      "pnp_status": {
+        "edge_only_in_historical_ba": 16
+      },
+      "reserve_pixels": 0,
+      "reserved_px_status": {},
+      "frame_with_min_20_depth": 0,
+      "median_frame_held_feature_reprojection_p50_p90": null,
+      "frame_candidate_feature_reprojection_p50_p90": null,
+      "median_frame_depth_error_m_p50_p90": null,
+      "median_frame_structure_edge_px_p50_p90": [
+        6.1746134757995605,
+        30.494302368164067
+      ],
+      "fixed_pnp_to_candidate_position_m_p50_p90": null,
+      "fixed_pnp_to_candidate_angle_deg_p50_p90": null,
+      "distance_bands_visual_z_m": {
+        "0.5": {
+          "accepted_of_visual_reference": [
+            0,
+            0
+          ],
+          "depth_error_m_p50_p90": null,
+          "lidar_over_visual_z_p50_p90": null
+        },
+        "2": {
+          "accepted_of_visual_reference": [
+            0,
+            0
+          ],
+          "depth_error_m_p50_p90": null,
+          "lidar_over_visual_z_p50_p90": null
+        },
+        "4": {
+          "accepted_of_visual_reference": [
+            0,
+            0
+          ],
+          "depth_error_m_p50_p90": null,
+          "lidar_over_visual_z_p50_p90": null
+        },
+        "12": {
+          "accepted_of_visual_reference": [
+            0,
+            0
+          ],
+          "depth_error_m_p50_p90": null,
+          "lidar_over_visual_z_p50_p90": null
+        }
+      }
+    },
+    "high_early_zero": {
+      "frames": 16,
+      "pnp_status": {
+        "edge_only_in_historical_ba": 16
+      },
+      "reserve_pixels": 0,
+      "reserved_px_status": {},
+      "frame_with_min_20_depth": 0,
+      "median_frame_held_feature_reprojection_p50_p90": null,
+      "frame_candidate_feature_reprojection_p50_p90": null,
+      "median_frame_depth_error_m_p50_p90": null,
+      "median_frame_structure_edge_px_p50_p90": [
+        13.637192726135254,
+        24.45530853271485
+      ],
+      "fixed_pnp_to_candidate_position_m_p50_p90": null,
+      "fixed_pnp_to_candidate_angle_deg_p50_p90": null,
+      "distance_bands_visual_z_m": {
+        "0.5": {
+          "accepted_of_visual_reference": [
+            0,
+            0
+          ],
+          "depth_error_m_p50_p90": null,
+          "lidar_over_visual_z_p50_p90": null
+        },
+        "2": {
+          "accepted_of_visual_reference": [
+            0,
+            0
+          ],
+          "depth_error_m_p50_p90": null,
+          "lidar_over_visual_z_p50_p90": null
+        },
+        "4": {
+          "accepted_of_visual_reference": [
+            0,
+            0
+          ],
+          "depth_error_m_p50_p90": null,
+          "lidar_over_visual_z_p50_p90": null
+        },
+        "12": {
+          "accepted_of_visual_reference": [
+            0,
+            0
+          ],
+          "depth_error_m_p50_p90": null,
+          "lidar_over_visual_z_p50_p90": null
+        }
+      }
+    },
+    "high_early_time": {
+      "frames": 16,
+      "pnp_status": {
+        "edge_only_in_historical_ba": 16
+      },
+      "reserve_pixels": 0,
+      "reserved_px_status": {},
+      "frame_with_min_20_depth": 0,
+      "median_frame_held_feature_reprojection_p50_p90": null,
+      "frame_candidate_feature_reprojection_p50_p90": null,
+      "median_frame_depth_error_m_p50_p90": null,
+      "median_frame_structure_edge_px_p50_p90": [
+        8.903423309326172,
+        20.291516876220705
+      ],
+      "fixed_pnp_to_candidate_position_m_p50_p90": null,
+      "fixed_pnp_to_candidate_angle_deg_p50_p90": null,
+      "distance_bands_visual_z_m": {
+        "0.5": {
+          "accepted_of_visual_reference": [
+            0,
+            0
+          ],
+          "depth_error_m_p50_p90": null,
+          "lidar_over_visual_z_p50_p90": null
+        },
+        "2": {
+          "accepted_of_visual_reference": [
+            0,
+            0
+          ],
+          "depth_error_m_p50_p90": null,
+          "lidar_over_visual_z_p50_p90": null
+        },
+        "4": {
+          "accepted_of_visual_reference": [
+            0,
+            0
+          ],
+          "depth_error_m_p50_p90": null,
+          "lidar_over_visual_z_p50_p90": null
+        },
+        "12": {
+          "accepted_of_visual_reference": [
+            0,
+            0
+          ],
+          "depth_error_m_p50_p90": null,
+          "lidar_over_visual_z_p50_p90": null
+        }
+      }
+    },
+    "high_late_zero": {
+      "frames": 16,
+      "pnp_status": {
+        "edge_only_in_historical_ba": 16
+      },
+      "reserve_pixels": 0,
+      "reserved_px_status": {},
+      "frame_with_min_20_depth": 0,
+      "median_frame_held_feature_reprojection_p50_p90": null,
+      "frame_candidate_feature_reprojection_p50_p90": null,
+      "median_frame_depth_error_m_p50_p90": null,
+      "median_frame_structure_edge_px_p50_p90": [
+        8.19561767578125,
+        23.335183715820317
+      ],
+      "fixed_pnp_to_candidate_position_m_p50_p90": null,
+      "fixed_pnp_to_candidate_angle_deg_p50_p90": null,
+      "distance_bands_visual_z_m": {
+        "0.5": {
+          "accepted_of_visual_reference": [
+            0,
+            0
+          ],
+          "depth_error_m_p50_p90": null,
+          "lidar_over_visual_z_p50_p90": null
+        },
+        "2": {
+          "accepted_of_visual_reference": [
+            0,
+            0
+          ],
+          "depth_error_m_p50_p90": null,
+          "lidar_over_visual_z_p50_p90": null
+        },
+        "4": {
+          "accepted_of_visual_reference": [
+            0,
+            0
+          ],
+          "depth_error_m_p50_p90": null,
+          "lidar_over_visual_z_p50_p90": null
+        },
+        "12": {
+          "accepted_of_visual_reference": [
+            0,
+            0
+          ],
+          "depth_error_m_p50_p90": null,
+          "lidar_over_visual_z_p50_p90": null
+        }
+      }
+    },
+    "high_late_time": {
+      "frames": 16,
+      "pnp_status": {
+        "edge_only_in_historical_ba": 16
+      },
+      "reserve_pixels": 0,
+      "reserved_px_status": {},
+      "frame_with_min_20_depth": 0,
+      "median_frame_held_feature_reprojection_p50_p90": null,
+      "frame_candidate_feature_reprojection_p50_p90": null,
+      "median_frame_depth_error_m_p50_p90": null,
+      "median_frame_structure_edge_px_p50_p90": [
+        9.233480453491211,
+        23.427688598632816
+      ],
+      "fixed_pnp_to_candidate_position_m_p50_p90": null,
+      "fixed_pnp_to_candidate_angle_deg_p50_p90": null,
+      "distance_bands_visual_z_m": {
+        "0.5": {
+          "accepted_of_visual_reference": [
+            0,
+            0
+          ],
+          "depth_error_m_p50_p90": null,
+          "lidar_over_visual_z_p50_p90": null
+        },
+        "2": {
+          "accepted_of_visual_reference": [
+            0,
+            0
+          ],
+          "depth_error_m_p50_p90": null,
+          "lidar_over_visual_z_p50_p90": null
+        },
+        "4": {
+          "accepted_of_visual_reference": [
+            0,
+            0
+          ],
+          "depth_error_m_p50_p90": null,
+          "lidar_over_visual_z_p50_p90": null
+        },
+        "12": {
+          "accepted_of_visual_reference": [
+            0,
+            0
+          ],
+          "depth_error_m_p50_p90": null,
+          "lidar_over_visual_z_p50_p90": null
+        }
+      }
+    },
+    "low_early_zero": {
+      "frames": 16,
+      "pnp_status": {
+        "edge_only_in_historical_ba": 16
+      },
+      "reserve_pixels": 0,
+      "reserved_px_status": {},
+      "frame_with_min_20_depth": 0,
+      "median_frame_held_feature_reprojection_p50_p90": null,
+      "frame_candidate_feature_reprojection_p50_p90": null,
+      "median_frame_depth_error_m_p50_p90": null,
+      "median_frame_structure_edge_px_p50_p90": [
+        12.479965209960938,
+        39.417964172363284
+      ],
+      "fixed_pnp_to_candidate_position_m_p50_p90": null,
+      "fixed_pnp_to_candidate_angle_deg_p50_p90": null,
+      "distance_bands_visual_z_m": {
+        "0.5": {
+          "accepted_of_visual_reference": [
+            0,
+            0
+          ],
+          "depth_error_m_p50_p90": null,
+          "lidar_over_visual_z_p50_p90": null
+        },
+        "2": {
+          "accepted_of_visual_reference": [
+            0,
+            0
+          ],
+          "depth_error_m_p50_p90": null,
+          "lidar_over_visual_z_p50_p90": null
+        },
+        "4": {
+          "accepted_of_visual_reference": [
+            0,
+            0
+          ],
+          "depth_error_m_p50_p90": null,
+          "lidar_over_visual_z_p50_p90": null
+        },
+        "12": {
+          "accepted_of_visual_reference": [
+            0,
+            0
+          ],
+          "depth_error_m_p50_p90": null,
+          "lidar_over_visual_z_p50_p90": null
+        }
+      }
+    },
+    "low_early_time": {
+      "frames": 16,
+      "pnp_status": {
+        "edge_only_in_historical_ba": 16
+      },
+      "reserve_pixels": 0,
+      "reserved_px_status": {},
+      "frame_with_min_20_depth": 0,
+      "median_frame_held_feature_reprojection_p50_p90": null,
+      "frame_candidate_feature_reprojection_p50_p90": null,
+      "median_frame_depth_error_m_p50_p90": null,
+      "median_frame_structure_edge_px_p50_p90": [
+        12.363614082336426,
+        38.770928955078126
+      ],
+      "fixed_pnp_to_candidate_position_m_p50_p90": null,
+      "fixed_pnp_to_candidate_angle_deg_p50_p90": null,
+      "distance_bands_visual_z_m": {
+        "0.5": {
+          "accepted_of_visual_reference": [
+            0,
+            0
+          ],
+          "depth_error_m_p50_p90": null,
+          "lidar_over_visual_z_p50_p90": null
+        },
+        "2": {
+          "accepted_of_visual_reference": [
+            0,
+            0
+          ],
+          "depth_error_m_p50_p90": null,
+          "lidar_over_visual_z_p50_p90": null
+        },
+        "4": {
+          "accepted_of_visual_reference": [
+            0,
+            0
+          ],
+          "depth_error_m_p50_p90": null,
+          "lidar_over_visual_z_p50_p90": null
+        },
+        "12": {
+          "accepted_of_visual_reference": [
+            0,
+            0
+          ],
+          "depth_error_m_p50_p90": null,
+          "lidar_over_visual_z_p50_p90": null
+        }
+      }
+    },
+    "low_late_zero": {
+      "frames": 16,
+      "pnp_status": {
+        "edge_only_in_historical_ba": 16
+      },
+      "reserve_pixels": 0,
+      "reserved_px_status": {},
+      "frame_with_min_20_depth": 0,
+      "median_frame_held_feature_reprojection_p50_p90": null,
+      "frame_candidate_feature_reprojection_p50_p90": null,
+      "median_frame_depth_error_m_p50_p90": null,
+      "median_frame_structure_edge_px_p50_p90": [
+        8.440155982971191,
+        26.384175109863293
+      ],
+      "fixed_pnp_to_candidate_position_m_p50_p90": null,
+      "fixed_pnp_to_candidate_angle_deg_p50_p90": null,
+      "distance_bands_visual_z_m": {
+        "0.5": {
+          "accepted_of_visual_reference": [
+            0,
+            0
+          ],
+          "depth_error_m_p50_p90": null,
+          "lidar_over_visual_z_p50_p90": null
+        },
+        "2": {
+          "accepted_of_visual_reference": [
+            0,
+            0
+          ],
+          "depth_error_m_p50_p90": null,
+          "lidar_over_visual_z_p50_p90": null
+        },
+        "4": {
+          "accepted_of_visual_reference": [
+            0,
+            0
+          ],
+          "depth_error_m_p50_p90": null,
+          "lidar_over_visual_z_p50_p90": null
+        },
+        "12": {
+          "accepted_of_visual_reference": [
+            0,
+            0
+          ],
+          "depth_error_m_p50_p90": null,
+          "lidar_over_visual_z_p50_p90": null
+        }
+      }
+    },
+    "low_late_time": {
+      "frames": 16,
+      "pnp_status": {
+        "edge_only_in_historical_ba": 16
+      },
+      "reserve_pixels": 0,
+      "reserved_px_status": {},
+      "frame_with_min_20_depth": 0,
+      "median_frame_held_feature_reprojection_p50_p90": null,
+      "frame_candidate_feature_reprojection_p50_p90": null,
+      "median_frame_depth_error_m_p50_p90": null,
+      "median_frame_structure_edge_px_p50_p90": [
+        8.256563186645508,
+        25.444102478027354
+      ],
+      "fixed_pnp_to_candidate_position_m_p50_p90": null,
+      "fixed_pnp_to_candidate_angle_deg_p50_p90": null,
+      "distance_bands_visual_z_m": {
+        "0.5": {
+          "accepted_of_visual_reference": [
+            0,
+            0
+          ],
+          "depth_error_m_p50_p90": null,
+          "lidar_over_visual_z_p50_p90": null
+        },
+        "2": {
+          "accepted_of_visual_reference": [
+            0,
+            0
+          ],
+          "depth_error_m_p50_p90": null,
+          "lidar_over_visual_z_p50_p90": null
+        },
+        "4": {
+          "accepted_of_visual_reference": [
+            0,
+            0
+          ],
+          "depth_error_m_p50_p90": null,
+          "lidar_over_visual_z_p50_p90": null
+        },
+        "12": {
+          "accepted_of_visual_reference": [
+            0,
+            0
+          ],
+          "depth_error_m_p50_p90": null,
+          "lidar_over_visual_z_p50_p90": null
+        }
+      }
+    },
+    "bad_control": {
+      "frames": 16,
+      "pnp_status": {
+        "edge_only_in_historical_ba": 16
+      },
+      "reserve_pixels": 0,
+      "reserved_px_status": {},
+      "frame_with_min_20_depth": 0,
+      "median_frame_held_feature_reprojection_p50_p90": null,
+      "frame_candidate_feature_reprojection_p50_p90": null,
+      "median_frame_depth_error_m_p50_p90": null,
+      "median_frame_structure_edge_px_p50_p90": [
+        11.322299003601074,
+        46.431805419921886
+      ],
+      "fixed_pnp_to_candidate_position_m_p50_p90": null,
+      "fixed_pnp_to_candidate_angle_deg_p50_p90": null,
+      "distance_bands_visual_z_m": {
+        "0.5": {
+          "accepted_of_visual_reference": [
+            0,
+            0
+          ],
+          "depth_error_m_p50_p90": null,
+          "lidar_over_visual_z_p50_p90": null
+        },
+        "2": {
+          "accepted_of_visual_reference": [
+            0,
+            0
+          ],
+          "depth_error_m_p50_p90": null,
+          "lidar_over_visual_z_p50_p90": null
+        },
+        "4": {
+          "accepted_of_visual_reference": [
+            0,
+            0
+          ],
+          "depth_error_m_p50_p90": null,
+          "lidar_over_visual_z_p50_p90": null
+        },
+        "12": {
+          "accepted_of_visual_reference": [
+            0,
+            0
+          ],
+          "depth_error_m_p50_p90": null,
+          "lidar_over_visual_z_p50_p90": null
+        }
+      }
+    }
+  }
+}

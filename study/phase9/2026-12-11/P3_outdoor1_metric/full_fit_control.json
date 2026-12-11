@@ -1,0 +1,85 @@
+{
+  "method": "Proper Sim(3), unweighted centres, fixed-PVT same device clock. Candidate maps normalized SfM to local ENU metres relative to first GNSS fix. Camera/antenna lever uncorrected.",
+  "image_count": 80,
+  "pvt_count": 1201,
+  "pvt_types": {
+    "50": 1160,
+    "16": 11,
+    "34": 30
+  },
+  "fit_count": 60,
+  "test_count": 17,
+  "fit_span_s": 41.50040603,
+  "test_span_s": 20.550149723,
+  "origin_lat_lon_msl": [
+    39.97583459707,
+    116.38415958913,
+    47.205501556396484
+  ],
+  "candidate_scale_m_per_S80_unit": 144.9733733466338,
+  "R": [
+    [
+      0.6761618240971505,
+      -0.01733483773174029,
+      -0.7365491776075979
+    ],
+    [
+      0.7330739643775116,
+      0.11561494399166114,
+      0.6702505109864854
+    ],
+    [
+      0.07353740806863986,
+      -0.9931428336984662,
+      0.09088212964013925
+    ]
+  ],
+  "translation": [
+    -70.87068366348585,
+    119.08777928388324,
+    3.7143302291840006
+  ],
+  "uncalibrated_gravity_up_candidate_sfm": [
+    0.07353740806863986,
+    -0.9931428336984662,
+    0.09088212964013925
+  ],
+  "fit_rmse_m": 2.236113158288811,
+  "heldout_rmse_m": 4.047974745434724,
+  "heldout_p50_p95_m": [
+    3.791232322630681,
+    5.173108851203385
+  ],
+  "reported_heldout_position_std_m": [
+    0.03400000184774399,
+    0.07069999724626541,
+    0.1185000017285347
+  ],
+  "heldout_horizontal_chord_per_sfm_chord_ratio_p10_p50_p90": [
+    118.17008934545149,
+    119.12219954099254,
+    119.61075398898164
+  ],
+  "heldout_horizontal_chord_count": 112,
+  "fit_scales_leave_quarter_out": [
+    118.60586622394361,
+    149.055657117937,
+    144.5541537896211,
+    160.93992346782395
+  ],
+  "fit_singular_values_m": [
+    73.91381891249685,
+    2.1645283653590823,
+    0.24045810439843146
+  ],
+  "heldout_displacement_m": 16.50999918663008,
+  "max_timestamp_bracket_s": 0.099999905,
+  "inputs": {
+    "/home/dongxianghong/projects/fly2twin_work/phase4_20261208/s_ablation_01/S80/input/views.json": "e07918ddd99e88569f35cb47072422b003e63d9c026086bbc258223e22ed7492",
+    "/home/dongxianghong/projects/fly2twin/study/phase4/2026-12-08/S_s20/frame_manifest.csv": "b5c97c2a0ac71380f8287db9d3e67f96254d0df8400ee227efeb46f24e218c11",
+    "/data/dongxianghong/datasets/s20/s20_core_v0.1/captures/s20_outdoor1_20260730/windows/cal_build_01/raw.bag": "4467555f3b6cd8420e55c8c0d2e7b7e034d42ecaec305bde050e05e9e44ea4ab",
+    "/data/dongxianghong/datasets/s20/s20_core_v0.1/captures/s20_outdoor1_20260730/metadata/calibration.yaml": "4d38350f522cc8a708530f311308c0e3e4d1976aa618b305d4d0828260c3cb19",
+    "/home/dongxianghong/projects/fly2twin/scripts/phase9/sensors/outdoor_rtk.py": "4a0a010b79bd2751b246a6fdbeb08b85db0712c6c863e4274bd744db90817768",
+    "/home/dongxianghong/projects/fly2twin/scripts/phase9/sensors/trajectory.py": "fd68932513c689ff2a3e42c026c921d1198befb5e39ce3dbc4c4251c7f01ee94"
+  }
+}

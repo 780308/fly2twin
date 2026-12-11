@@ -1,0 +1,56 @@
+{
+  "all_best_free_time": {
+    "max_translation_m": 0.2733587386259404,
+    "max_rotation_deg": 7.436381910889453,
+    "clock_range_s": [
+      -0.03994273370490856,
+      -0.005356374806037153
+    ]
+  },
+  "all_best_zero_time": {
+    "max_translation_m": 0.291223282982734,
+    "max_rotation_deg": 8.266478612095403,
+    "clock_range_s": [
+      0.0,
+      0.0
+    ]
+  },
+  "each_block_free_time_all_starts": {
+    "high": {
+      "early": {
+        "max_translation_m": 0.0023230143533268786,
+        "max_rotation_deg": 3.6966249204572263,
+        "clock_range_s": [
+          -0.03999999999999999,
+          -0.034288331450906984
+        ]
+      },
+      "late": {
+        "max_translation_m": 0.09073458952595129,
+        "max_rotation_deg": 0.6351375204012532,
+        "clock_range_s": [
+          -0.0053774311253294675,
+          -0.004170115152422905
+        ]
+      }
+    },
+    "low": {
+      "early": {
+        "max_translation_m": 0.18797502671630004,
+        "max_rotation_deg": 7.874539916695089,
+        "clock_range_s": [
+          -0.02,
+          0.018957109762839194
+        ]
+      },
+      "late": {
+        "max_translation_m": 0.23273164597224985,
+        "max_rotation_deg": 4.463943509610183,
+        "clock_range_s": [
+          -0.035601055703732586,
+          0.019998347423070696
+        ]
+      }
+    }
+  }
+}

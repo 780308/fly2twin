@@ -1,0 +1,53 @@
+{
+  "outdoor_align_001/results.json": {
+    "same_sha256": false,
+    "original_sha256": "4fd74baff5ae135b3b555bd0482d2bd5ccedd35d2b7a4f7e28b128d8a775bd14",
+    "replay_sha256": "7ba7909cc129dbe78286e685833cd9f1f125010557003aca7da98c43a7d93c98",
+    "all_numeric_entries_equal": true
+  },
+  "outdoor_map_002/map.json": {
+    "same_sha256": true,
+    "original_sha256": "b6b8ef27e4356f0c1039d2c3a7e91b416a94e468f83419510d1835a44c277aa5",
+    "replay_sha256": "b6b8ef27e4356f0c1039d2c3a7e91b416a94e468f83419510d1835a44c277aa5"
+  },
+  "outdoor_rtk_001/fixed_trajectory.csv": {
+    "same_sha256": true,
+    "original_sha256": "9cbea91aab7c0e6ff94cefa9508b86c1e7b0217f5c241df927cdf3090c9bec94",
+    "replay_sha256": "9cbea91aab7c0e6ff94cefa9508b86c1e7b0217f5c241df927cdf3090c9bec94"
+  },
+  "outdoor_map_002/occupancy_map.npz": {
+    "same_sha256": true,
+    "original_sha256": "27af340300d35093e6ecceaa4fdbb377dc4095608bbd6a95a89d42f210300573",
+    "replay_sha256": "27af340300d35093e6ecceaa4fdbb377dc4095608bbd6a95a89d42f210300573"
+  },
+  "outdoor_map_002/traversability_map.npz": {
+    "same_sha256": true,
+    "original_sha256": "9c9e379156398156a6b69fd3af394624baa16e6dc32da6a6664e8a9255bc36f3",
+    "replay_sha256": "9c9e379156398156a6b69fd3af394624baa16e6dc32da6a6664e8a9255bc36f3"
+  },
+  "outdoor_map_002/collision_mesh.ply": {
+    "same_sha256": true,
+    "original_sha256": "2f508b7813eec78402a21180bb131767215c61eb67d80899f4ad67b13e1087b4",
+    "replay_sha256": "2f508b7813eec78402a21180bb131767215c61eb67d80899f4ad67b13e1087b4"
+  },
+  "vggt_001/results.json": {
+    "same_sha256": true,
+    "original_sha256": "99141a858beece921a3a34e35dbf51ce1d21fea2947db322909ee3d4f74663a6",
+    "replay_sha256": "99141a858beece921a3a34e35dbf51ce1d21fea2947db322909ee3d4f74663a6"
+  },
+  "vggt_001/high.npz": {
+    "same_sha256": true,
+    "original_sha256": "88422deecb4827a06ed4e911f075247e8b701aaecf2527941099ae4434ba40c8",
+    "replay_sha256": "88422deecb4827a06ed4e911f075247e8b701aaecf2527941099ae4434ba40c8"
+  },
+  "vggt_001/low.npz": {
+    "same_sha256": true,
+    "original_sha256": "018461040c0ac8e8a76ad65491168feabbdba358fdc286ed0696a617d17629ca",
+    "replay_sha256": "018461040c0ac8e8a76ad65491168feabbdba358fdc286ed0696a617d17629ca"
+  },
+  "vggt_001/outdoor1.npz": {
+    "same_sha256": true,
+    "original_sha256": "587c1be10bb8d7e7ab0dc949157d73eab2bf118f24117b11338a364e6b4bc825",
+    "replay_sha256": "587c1be10bb8d7e7ab0dc949157d73eab2bf118f24117b11338a364e6b4bc825"
+  }
+}

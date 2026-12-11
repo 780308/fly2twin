@@ -1,0 +1,200 @@
+{
+  "high": {
+    "files": [
+      "/home/dongxianghong/projects/fly2twin_work/phase2_20261201/m6_floor9_02/visual/images/000060.jpg",
+      "/home/dongxianghong/projects/fly2twin_work/phase2_20261201/m6_floor9_02/visual/images/000066.jpg",
+      "/home/dongxianghong/projects/fly2twin_work/phase2_20261201/m6_floor9_02/visual/images/000073.jpg",
+      "/home/dongxianghong/projects/fly2twin_work/phase2_20261201/m6_floor9_02/visual/images/000079.jpg",
+      "/home/dongxianghong/projects/fly2twin_work/phase2_20261201/m6_floor9_02/visual/images/000085.jpg",
+      "/home/dongxianghong/projects/fly2twin_work/phase2_20261201/m6_floor9_02/visual/images/000091.jpg",
+      "/home/dongxianghong/projects/fly2twin_work/phase2_20261201/m6_floor9_02/visual/images/000098.jpg",
+      "/home/dongxianghong/projects/fly2twin_work/phase2_20261201/m6_floor9_02/visual/images/000104.jpg"
+    ],
+    "sha256": [
+      "0c396bea86f93b8e250df8b94596b2236e3f1d56ec05896b67b78c0c7de64b7f",
+      "6a91016f3bf62ad9fdb5e64fc4a075b5513bb6ff0fb7d299fbe54375797de127",
+      "72dd5236920820fc43d8a758880fe7d9969abd436986a4da072dbf005bab6656",
+      "b36f6800faa317caadd7f9cbe24c817a31941a7a739ef08acb018b5eefe5773c",
+      "5c11de56427461412d341a0a6d75d83c73515a74d422ef223a698d7bd2d8e6ce",
+      "cddcad07a3f3f04b8d4a87b2069b27a75cf6e47616d6487425eeb398049d9b03",
+      "a09c1ab50e018ab1b65673cebd80549f4e6c7345aa5ca00f0c16aae59684b056",
+      "bb60bac0bf13ef5f45aac7c1268bceb1a93d422669be29f5dfbd3e57b967b672"
+    ],
+    "image_grid": [
+      294,
+      224
+    ],
+    "fit_indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "reference_check_indices": [
+      5,
+      6,
+      7
+    ],
+    "units": "m (FAST-LIO + vendor)",
+    "scale": 6.313493528877625,
+    "residual_each": [
+      0.49750385984802376,
+      0.2902371477124807,
+      0.09050324760346741,
+      0.6409917965108018,
+      0.833466963589485,
+      1.3942933373489053,
+      1.9821915420578067,
+      2.429689328757727
+    ],
+    "relative_rotation_error_deg": [
+      1.6509613972297332e-15,
+      0.795003268963685,
+      2.2818492492189755,
+      4.547792105774395,
+      55.27506785346049,
+      53.26001142110995,
+      56.7992079240856,
+      52.27796946700428
+    ],
+    "optical_depth_range": [
+      0.05838476121425629,
+      1.874897837638855
+    ],
+    "weights_sha256": "f164acf60724910d8fe1578bb499d800850c7bb0948db7555c413f9fbe60467e",
+    "source_commit": "a288dd0f14786c93483e45524328726ab7b1b4ce"
+  },
+  "low": {
+    "files": [
+      "/home/dongxianghong/projects/fly2twin_work/phase2_20261201/m6_floor9_low_01/visual/images/000060.jpg",
+      "/home/dongxianghong/projects/fly2twin_work/phase2_20261201/m6_floor9_low_01/visual/images/000066.jpg",
+      "/home/dongxianghong/projects/fly2twin_work/phase2_20261201/m6_floor9_low_01/visual/images/000073.jpg",
+      "/home/dongxianghong/projects/fly2twin_work/phase2_20261201/m6_floor9_low_01/visual/images/000079.jpg",
+      "/home/dongxianghong/projects/fly2twin_work/phase2_20261201/m6_floor9_low_01/visual/images/000085.jpg",
+      "/home/dongxianghong/projects/fly2twin_work/phase2_20261201/m6_floor9_low_01/visual/images/000091.jpg",
+      "/home/dongxianghong/projects/fly2twin_work/phase2_20261201/m6_floor9_low_01/visual/images/000098.jpg",
+      "/home/dongxianghong/projects/fly2twin_work/phase2_20261201/m6_floor9_low_01/visual/images/000104.jpg"
+    ],
+    "sha256": [
+      "26b0e898dd246201bedbbb2620ff17e86dcfdec13b6d5da30d9ab73def835a41",
+      "c50bf3774fe16ebb8ea30eaf56908be908925214eecb87716e916bdbfa7c9651",
+      "64c894d8d1912ff492f352f6aec620bd3c08e7db77651aecf34926f2d8e30b76",
+      "9ad8b6b9363f27f050baad0b4e8655a4985665c1ae8344475f2088e74c088e7e",
+      "29d8a811efe833d905bd8c614ffed3759bb6a5bc36f1a128e550077851f481b6",
+      "0b6bd798dd4272739cb5a45f01b269dde355c889a60bc6b9b1d66aeac17d0064",
+      "d39db3f5874a7eb933601692f534f168fde409175c882525b29def419d9613a3",
+      "69d6361a77408043840711e9af5dd39ba7f287b04ff65f24c5ec8796526b9664"
+    ],
+    "image_grid": [
+      294,
+      224
+    ],
+    "fit_indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "reference_check_indices": [
+      5,
+      6,
+      7
+    ],
+    "units": "m (FAST-LIO + vendor)",
+    "scale": 1.9179131572328876,
+    "residual_each": [
+      0.02487405851966702,
+      0.03278041893123019,
+      0.04936280531671763,
+      0.02407021121328409,
+      0.02352139757020846,
+      0.062115013980469806,
+      0.14973426823405347,
+      0.13249986585158852
+    ],
+    "relative_rotation_error_deg": [
+      1.389605899684949e-15,
+      1.4777572742013902,
+      2.0358340615603967,
+      1.0588504372625718,
+      1.9187796329627274,
+      2.603645090533704,
+      2.6546742964424577,
+      3.779863151095811
+    ],
+    "optical_depth_range": [
+      0.14071281254291534,
+      0.9507258534431458
+    ],
+    "weights_sha256": "f164acf60724910d8fe1578bb499d800850c7bb0948db7555c413f9fbe60467e",
+    "source_commit": "a288dd0f14786c93483e45524328726ab7b1b4ce"
+  },
+  "outdoor1": {
+    "files": [
+      "/home/dongxianghong/projects/s20_work/s20_gs_outdoor1/outdoor1_pgsr_readiness_20261002T075645Z/input_prepare_v2/results/left_000964.png",
+      "/home/dongxianghong/projects/s20_work/s20_gs_outdoor1/outdoor1_pgsr_readiness_20261002T075645Z/input_prepare_v2/results/left_000969.png",
+      "/home/dongxianghong/projects/s20_work/s20_gs_outdoor1/outdoor1_pgsr_readiness_20261002T075645Z/input_prepare_v2/results/left_000973.png",
+      "/home/dongxianghong/projects/s20_work/s20_gs_outdoor1/outdoor1_pgsr_readiness_20261002T075645Z/input_prepare_v2/results/left_000977.png",
+      "/home/dongxianghong/projects/s20_work/s20_gs_outdoor1/outdoor1_pgsr_readiness_20261002T075645Z/input_prepare_v2/results/left_000981.png",
+      "/home/dongxianghong/projects/s20_work/s20_gs_outdoor1/outdoor1_pgsr_readiness_20261002T075645Z/input_prepare_v2/results/left_000985.png",
+      "/home/dongxianghong/projects/s20_work/s20_gs_outdoor1/outdoor1_pgsr_readiness_20261002T075645Z/input_prepare_v2/results/left_000989.png",
+      "/home/dongxianghong/projects/s20_work/s20_gs_outdoor1/outdoor1_pgsr_readiness_20261002T075645Z/input_prepare_v2/results/left_000993.png"
+    ],
+    "sha256": [
+      "93d589dc4ff145158845030d1755886a9b2f05ca8922714ae8fc3a9ce48eea48",
+      "898c6351c2e86c4179b7b1f8852fc08979de84b479596531fa58730d4e89b95b",
+      "d33fd76cdea8c04fb6dee17f32b9ea2695756f483d82c7c0b1216935d09b6d02",
+      "9c3f73ca3ea7f0d9dd7e2622bc1341f790353ba2d4c7a1bb5a7e00ceb89dc1df",
+      "2ed6e2981e14bf3ddd7009a1c3322a81ba5f62d426227413d8b7539f364bd8c5",
+      "56688f068ea791e7bfd0d5c971db74a28f2ae75c5eb5b8db9404a6ad650997a6",
+      "ab09d5e88c59475a74239236c8dd6e0f2a70025e08cd9d918e218a03fc385218",
+      "3a4199fcbf06a1c8eec152b9c6fbf4b43c106ce5ad066432b9f5301f5e92f2e0"
+    ],
+    "image_grid": [
+      294,
+      294
+    ],
+    "fit_indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "reference_check_indices": [
+      5,
+      6,
+      7
+    ],
+    "units": "S80 scene units",
+    "scale": 0.19426751260429412,
+    "residual_each": [
+      0.0009911463968861006,
+      0.0009861311152634276,
+      0.002297870812701053,
+      0.0010782993684574057,
+      0.0008410390706931641,
+      0.005663424012025961,
+      0.00650250427629614,
+      0.010668300625973936
+    ],
+    "relative_rotation_error_deg": [
+      7.635262328210978e-15,
+      1.1115847763927813,
+      2.8453046870778502,
+      2.0578486346440776,
+      2.895203130791016,
+      2.9613384238315765,
+      2.7963377731686583,
+      3.1434112900011746
+    ],
+    "optical_depth_range": [
+      0.037712033838033676,
+      2.146929979324341
+    ],
+    "weights_sha256": "f164acf60724910d8fe1578bb499d800850c7bb0948db7555c413f9fbe60467e",
+    "source_commit": "a288dd0f14786c93483e45524328726ab7b1b4ce"
+  }
+}

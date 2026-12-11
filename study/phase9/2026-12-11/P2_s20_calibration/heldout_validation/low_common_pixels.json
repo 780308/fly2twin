@@ -1,0 +1,486 @@
+{
+  "strict_time_and_space": {
+    "fixed_pnp": {
+      "common_accepted_pixels": 1807,
+      "common_frames_ge20": 28,
+      "vendor_then_candidate_depth_m_p50_p90": [
+        [
+          0.10031044988682103,
+          0.40039356857745123
+        ],
+        [
+          0.10307289957471677,
+          0.5730509272531276
+        ]
+      ],
+      "vendor_then_candidate_reprojection_px_p50_p90": [
+        [
+          13.871129357198743,
+          19.642552521600773
+        ],
+        [
+          0.6092610676846781,
+          0.8129164644407751
+        ]
+      ]
+    },
+    "high_early_zero": {
+      "common_accepted_pixels": 1771,
+      "common_frames_ge20": 29,
+      "vendor_then_candidate_depth_m_p50_p90": [
+        [
+          0.11033843385623499,
+          0.4477170056967543
+        ],
+        [
+          0.33765329078011486,
+          0.8175021385034423
+        ]
+      ],
+      "vendor_then_candidate_reprojection_px_p50_p90": [
+        [
+          14.31300780253299,
+          20.183321112277515
+        ],
+        [
+          46.6714074280991,
+          67.3857860447278
+        ]
+      ]
+    },
+    "high_early_time": {
+      "common_accepted_pixels": 1822,
+      "common_frames_ge20": 28,
+      "vendor_then_candidate_depth_m_p50_p90": [
+        [
+          0.10110107096223397,
+          0.5243269768934296
+        ],
+        [
+          0.3181813498848932,
+          0.5771733393448496
+        ]
+      ],
+      "vendor_then_candidate_reprojection_px_p50_p90": [
+        [
+          14.172523333185088,
+          19.73985919989248
+        ],
+        [
+          32.07586162686015,
+          56.51274958429192
+        ]
+      ]
+    },
+    "high_late_zero": {
+      "common_accepted_pixels": 1824,
+      "common_frames_ge20": 28,
+      "vendor_then_candidate_depth_m_p50_p90": [
+        [
+          0.10085361425632744,
+          0.45881376019865916
+        ],
+        [
+          0.2435259956482354,
+          0.4206130162215498
+        ]
+      ],
+      "vendor_then_candidate_reprojection_px_p50_p90": [
+        [
+          14.053754705704646,
+          20.804156687543525
+        ],
+        [
+          16.05625646475127,
+          20.637461776792353
+        ]
+      ]
+    },
+    "high_late_time": {
+      "common_accepted_pixels": 1834,
+      "common_frames_ge20": 28,
+      "vendor_then_candidate_depth_m_p50_p90": [
+        [
+          0.1008103099387232,
+          0.4825264795509405
+        ],
+        [
+          0.23878551499048384,
+          0.40772392380429706
+        ]
+      ],
+      "vendor_then_candidate_reprojection_px_p50_p90": [
+        [
+          14.240509588060597,
+          20.87476750957033
+        ],
+        [
+          16.127868254015063,
+          20.754866433096186
+        ]
+      ]
+    },
+    "low_early_zero": {
+      "common_accepted_pixels": 1816,
+      "common_frames_ge20": 28,
+      "vendor_then_candidate_depth_m_p50_p90": [
+        [
+          0.10091056651128216,
+          0.4751877891635279
+        ],
+        [
+          0.15515539770955744,
+          0.553087447844012
+        ]
+      ],
+      "vendor_then_candidate_reprojection_px_p50_p90": [
+        [
+          14.23605814091267,
+          21.052548237214133
+        ],
+        [
+          23.54028934201385,
+          34.010128291487334
+        ]
+      ]
+    },
+    "low_early_time": {
+      "common_accepted_pixels": 1819,
+      "common_frames_ge20": 29,
+      "vendor_then_candidate_depth_m_p50_p90": [
+        [
+          0.10106513921955251,
+          0.5853641774324331
+        ],
+        [
+          0.15052389635358843,
+          0.6291518687136534
+        ]
+      ],
+      "vendor_then_candidate_reprojection_px_p50_p90": [
+        [
+          14.30968056185436,
+          19.536885635563582
+        ],
+        [
+          23.44001402312639,
+          34.24758372823856
+        ]
+      ]
+    },
+    "low_late_zero": {
+      "common_accepted_pixels": 1777,
+      "common_frames_ge20": 28,
+      "vendor_then_candidate_depth_m_p50_p90": [
+        [
+          0.10070053765931397,
+          0.5247751252103063
+        ],
+        [
+          0.2511098803707221,
+          0.6716495499435472
+        ]
+      ],
+      "vendor_then_candidate_reprojection_px_p50_p90": [
+        [
+          14.012894733301366,
+          20.244718205819833
+        ],
+        [
+          40.238670816005666,
+          44.306992222446596
+        ]
+      ]
+    },
+    "low_late_time": {
+      "common_accepted_pixels": 1734,
+      "common_frames_ge20": 28,
+      "vendor_then_candidate_depth_m_p50_p90": [
+        [
+          0.09812868676199854,
+          0.43101854575845583
+        ],
+        [
+          0.3617573767988055,
+          0.5668944787094076
+        ]
+      ],
+      "vendor_then_candidate_reprojection_px_p50_p90": [
+        [
+          13.863532297621472,
+          20.219573526399117
+        ],
+        [
+          40.549804302547564,
+          48.256188930153165
+        ]
+      ]
+    },
+    "bad_control": {
+      "common_accepted_pixels": 1810,
+      "common_frames_ge20": 29,
+      "vendor_then_candidate_depth_m_p50_p90": [
+        [
+          0.11121106576796569,
+          0.5037526879496989
+        ],
+        [
+          0.18188949697576895,
+          1.4426695017445492
+        ]
+      ],
+      "vendor_then_candidate_reprojection_px_p50_p90": [
+        [
+          13.846450708941072,
+          19.500596196210576
+        ],
+        [
+          70.4330563179446,
+          85.92803781976725
+        ]
+      ]
+    }
+  },
+  "near_space": {
+    "fixed_pnp": {
+      "common_accepted_pixels": 4763,
+      "common_frames_ge20": 50,
+      "vendor_then_candidate_depth_m_p50_p90": [
+        [
+          0.12038519545921145,
+          0.24009494638610074
+        ],
+        [
+          0.14262068250770277,
+          0.2677754025903875
+        ]
+      ],
+      "vendor_then_candidate_reprojection_px_p50_p90": [
+        [
+          7.719405038340866,
+          37.03162587468055
+        ],
+        [
+          0.6713766654676827,
+          0.8866469585713319
+        ]
+      ]
+    },
+    "high_early_zero": {
+      "common_accepted_pixels": 4350,
+      "common_frames_ge20": 50,
+      "vendor_then_candidate_depth_m_p50_p90": [
+        [
+          0.11690754751647903,
+          0.2263880006215971
+        ],
+        [
+          0.6608963161828681,
+          0.9862286542103811
+        ]
+      ],
+      "vendor_then_candidate_reprojection_px_p50_p90": [
+        [
+          8.040736466356552,
+          37.010246667176794
+        ],
+        [
+          75.03505259403373,
+          117.21590577449092
+        ]
+      ]
+    },
+    "high_early_time": {
+      "common_accepted_pixels": 4305,
+      "common_frames_ge20": 50,
+      "vendor_then_candidate_depth_m_p50_p90": [
+        [
+          0.11613937068867353,
+          0.24232150997323515
+        ],
+        [
+          0.4413424351911843,
+          0.7876153577023155
+        ]
+      ],
+      "vendor_then_candidate_reprojection_px_p50_p90": [
+        [
+          8.172870809420688,
+          37.23097587957963
+        ],
+        [
+          58.250445271529045,
+          96.45243414045363
+        ]
+      ]
+    },
+    "high_late_zero": {
+      "common_accepted_pixels": 4611,
+      "common_frames_ge20": 51,
+      "vendor_then_candidate_depth_m_p50_p90": [
+        [
+          0.12381172359641601,
+          0.22552947492936593
+        ],
+        [
+          0.1958689200419994,
+          0.2620847097129171
+        ]
+      ],
+      "vendor_then_candidate_reprojection_px_p50_p90": [
+        [
+          7.95434546144473,
+          36.86815004182631
+        ],
+        [
+          14.472015334921686,
+          35.57543896606205
+        ]
+      ]
+    },
+    "high_late_time": {
+      "common_accepted_pixels": 4619,
+      "common_frames_ge20": 51,
+      "vendor_then_candidate_depth_m_p50_p90": [
+        [
+          0.1278885659381892,
+          0.2088406386085273
+        ],
+        [
+          0.19429735424079242,
+          0.2588653702698198
+        ]
+      ],
+      "vendor_then_candidate_reprojection_px_p50_p90": [
+        [
+          7.725891922824337,
+          37.16377867320094
+        ],
+        [
+          14.518236125481492,
+          35.46960160936217
+        ]
+      ]
+    },
+    "low_early_zero": {
+      "common_accepted_pixels": 4535,
+      "common_frames_ge20": 51,
+      "vendor_then_candidate_depth_m_p50_p90": [
+        [
+          0.12663101539801858,
+          0.214198170092605
+        ],
+        [
+          0.19347297473663994,
+          0.4985760358975553
+        ]
+      ],
+      "vendor_then_candidate_reprojection_px_p50_p90": [
+        [
+          7.962129899205369,
+          36.95350335606446
+        ],
+        [
+          37.01222421735755,
+          56.90709999645912
+        ]
+      ]
+    },
+    "low_early_time": {
+      "common_accepted_pixels": 4570,
+      "common_frames_ge20": 51,
+      "vendor_then_candidate_depth_m_p50_p90": [
+        [
+          0.12560876097195223,
+          0.2131949306284575
+        ],
+        [
+          0.1932933893210913,
+          0.5049879892144062
+        ]
+      ],
+      "vendor_then_candidate_reprojection_px_p50_p90": [
+        [
+          7.962129899205369,
+          36.86815004182631
+        ],
+        [
+          37.37051294532666,
+          56.28284278854757
+        ]
+      ]
+    },
+    "low_late_zero": {
+      "common_accepted_pixels": 4378,
+      "common_frames_ge20": 50,
+      "vendor_then_candidate_depth_m_p50_p90": [
+        [
+          0.11893635188907148,
+          0.3166943467888333
+        ],
+        [
+          0.22428413277009163,
+          0.776478467936402
+        ]
+      ],
+      "vendor_then_candidate_reprojection_px_p50_p90": [
+        [
+          7.7730725536035195,
+          38.70612962625679
+        ],
+        [
+          32.230446117979724,
+          66.2754623771846
+        ]
+      ]
+    },
+    "low_late_time": {
+      "common_accepted_pixels": 4412,
+      "common_frames_ge20": 50,
+      "vendor_then_candidate_depth_m_p50_p90": [
+        [
+          0.1278859002110679,
+          0.3020634376009995
+        ],
+        [
+          0.2775417908778367,
+          0.7956593753390523
+        ]
+      ],
+      "vendor_then_candidate_reprojection_px_p50_p90": [
+        [
+          8.564788436835657,
+          38.74763128773405
+        ],
+        [
+          41.198638020962456,
+          74.27765985525909
+        ]
+      ]
+    },
+    "bad_control": {
+      "common_accepted_pixels": 4345,
+      "common_frames_ge20": 49,
+      "vendor_then_candidate_depth_m_p50_p90": [
+        [
+          0.11939587526564255,
+          0.24693188004490518
+        ],
+        [
+          0.1950197509279339,
+          1.4890757803450274
+        ]
+      ],
+      "vendor_then_candidate_reprojection_px_p50_p90": [
+        [
+          8.016393792402303,
+          37.653118240465886
+        ],
+        [
+          71.66943337667269,
+          121.93283835113209
+        ]
+      ]
+    }
+  }
+}

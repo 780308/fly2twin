@@ -1,0 +1,40 @@
+{
+  "role": "Local FAST-LIO diagnostic; pose backend uses all scans; no RGB physics approval.",
+  "axes": "xyz array index; 0 unknown, 1 observed free, 2 return",
+  "shape": [
+    781,
+    779,
+    86
+  ],
+  "odometry": 1197,
+  "mapping_scans": 957,
+  "withheld_scans": 240,
+  "floor_plane_z_from_xy": [
+    0.0004204010434440386,
+    -0.0036576909091790843,
+    -1.5515810366578646
+  ],
+  "floor_slope_deg": 0.21094900282609041,
+  "below_sensor_checker_points": 87679,
+  "in_observed_support": 54973,
+  "fraction_within_10cm_on_support": 0.9143761482909792,
+  "median_p95_residual_on_support_m": [
+    0.019350982611136436,
+    0.5296628427610987
+  ],
+  "state_counts_3d": [
+    50242991,
+    1962616,
+    116707
+  ],
+  "state_counts_2d": [
+    551677,
+    50036,
+    6686
+  ],
+  "supported_cells": 54149,
+  "candidate_centres": 1297,
+  "mesh_vertices": 186858,
+  "mesh_triangles": 389828,
+  "mesh_scope": "Observed repeated LiDAR hit cells within [-0.12, 0.4] m of fitted plane. Voxel envelope has gaps and is not wheel support certification."
+}
