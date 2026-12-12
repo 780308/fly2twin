@@ -1,5 +1,118 @@
 <!doctype html>
-<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Fly2Twin · 重建研究周报</title>
-<meta http-equiv="refresh" content="0;url=weekly/2026-11-29/">
-<a href="weekly/2026-11-29/">打开 Fly2Twin 三维重建周报 · 2026-11-29</a></html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <title>Fly2Twin · 从实景三维重建到轮式机器人仿真</title>
+  <meta name="description" content="Fly2Twin 中期成果展示。观看轮式机器人在重建房间中行驶、三维高斯重建效果对比，以及在 King’s Hall 实景扫描大厅中的跨区巡航。">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Fly2Twin · 从实景三维重建到轮式机器人仿真">
+  <meta property="og:description" content="三段完整视频，展示重建房间中的机器人运动、三维高斯重建优化和实景大厅的长程巡航。">
+  <meta property="og:url" content="https://780308.github.io/fly2twin/">
+  <meta property="og:image" content="https://780308.github.io/fly2twin/assets/midterm/tum.webp">
+  <link rel="icon" href="assets/midterm/mark.svg" type="image/svg+xml">
+  <link rel="preload" as="image" href="assets/midterm/tum.webp">
+  <link rel="stylesheet" href="assets/midterm/page.css">
+  <script src="assets/midterm/page.js" defer></script>
+</head>
+<body>
+  <header class="mast">
+    <h1><img src="assets/midterm/mark.svg" alt="" width="62" height="62"><span>Fly2Twin</span></h1>
+    <p class="title">从实景三维重建到轮式机器人仿真</p>
+    <p class="edition">中期成果展示<span aria-hidden="true">·</span><time datetime="2026-12">2026 年 12 月</time></p>
+  </header>
+
+  <nav aria-label="项目展示">
+    <div class="nav-inner">
+      <a href="#tum" aria-current="location">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="14" rx="4"/><path d="M12 6V2m-4 10v2m8-2v2M3 13H1m22 0h-2"/></svg>
+        房间仿真
+      </a>
+      <a href="#reconstruction">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 9 5v10l-9 5-9-5V7l9-5Zm0 20V12l9-5M3 7l9 5"/></svg>
+        重建对比
+      </a>
+      <a href="#hall">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="18" r="3"/><circle cx="19" cy="6" r="3"/><path d="M8 18h9a3 3 0 0 0 0-6H7a3 3 0 0 1 0-6h9"/></svg>
+        跨区巡航
+      </a>
+      <a class="repo" href="https://github.com/780308/fly2twin" aria-label="GitHub 项目仓库">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" stroke="none" d="M12 .8A11.5 11.5 0 0 0 8.4 23.2c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.4-4-1.4-.5-1.4-1.3-1.7-1.3-1.7-1-.8.1-.8.1-.8 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.4 1 .1-.7.4-1.2.8-1.5-2.6-.3-5.4-1.3-5.4-5.8 0-1.3.5-2.4 1.3-3.2-.2-.4-.6-1.6.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 5.9 0C17.5 4.7 18.5 5 18.5 5c.7 1.6.3 2.8.1 3.2.8.8 1.3 1.9 1.3 3.2 0 4.5-2.8 5.5-5.4 5.8.4.4.8 1.1.8 2.2v3.2c0 .3.2.7.8.6A11.5 11.5 0 0 0 12 .8Z"/></svg>
+        <span>GitHub</span>
+      </a>
+    </div>
+  </nav>
+
+  <main>
+    <section id="tum" aria-labelledby="tum-title">
+      <div class="section-heading">
+        <h2 id="tum-title"><span>01</span>小车在重建房间中行驶</h2>
+        <span class="location" lang="en">TUM Freiburg1 Room</span>
+      </div>
+      <figure>
+        <div class="player">
+          <video width="1920" height="1080" controls playsinline preload="metadata" data-duration="0:20" poster="assets/midterm/tum.webp" src="assets/midterm/tum.mp4" aria-labelledby="tum-title" aria-describedby="tum-caption"></video>
+        </div>
+        <figcaption id="tum-caption">TurtleBot3 Burger 靠车轮驱动，沿桌边转弯后停在终点。小车的位置由 Isaac Sim 提供。</figcaption>
+      </figure>
+      <dl class="results" aria-label="房间仿真结果">
+        <div><dt>连续行驶</dt><dd>1.52 <small>m</small></dd></div>
+        <div><dt>与障碍物碰撞</dt><dd>0 <small>次</small></dd></div>
+        <div><dt>原生录像</dt><dd>20.07 <small>秒</small></dd></div>
+      </dl>
+    </section>
+
+    <section id="reconstruction" aria-labelledby="recon-title">
+      <div class="section-heading">
+        <h2 id="recon-title"><span>02</span>三维高斯重建效果对比</h2>
+        <span class="location" lang="en">TUM Freiburg1 Room</span>
+      </div>
+      <figure>
+        <div class="player">
+          <video width="1920" height="1080" controls playsinline preload="none" data-duration="0:24" poster="assets/midterm/reconstruction.webp" src="assets/midterm/reconstruction.mp4" aria-labelledby="recon-title" aria-describedby="recon-caption"></video>
+        </div>
+        <figcaption id="recon-caption">左边是原始照片，中间和右边分别是优化前后的重建画面。看下方放大的玩具熊，右图能更清楚地还原眼睛和毛绒纹理。</figcaption>
+      </figure>
+      <dl class="results" aria-label="高斯模型的重建结果">
+        <div><dt>高斯基元</dt><dd>149.8 <small>万</small></dd></div>
+        <div><dt>图像质量 · PSNR</dt><dd>18.85 <span>→</span> 22.03 <small>dB</small></dd></div>
+        <div><dt>感知误差降低</dt><dd>35.1<small>%</small></dd></div>
+      </dl>
+      <p class="note">画质对比采用相同的 182 个视角，两次训练的提升幅度相近。第一段仿真中的房间外观来自实拍照片贴图。</p>
+    </section>
+
+    <section id="hall" aria-labelledby="hall-title">
+      <div class="section-heading">
+        <h2 id="hall-title"><span>03</span>实景大厅中的跨区巡航</h2>
+        <span class="location" lang="en">King’s Hall · Skokloster Castle</span>
+      </div>
+      <figure>
+        <div class="player">
+          <video width="1920" height="1080" controls playsinline preload="none" data-duration="1:42" poster="assets/midterm/hall.webp" src="assets/midterm/hall.mp4" aria-labelledby="hall-title" aria-describedby="hall-caption"></video>
+        </div>
+        <figcaption id="hall-caption">在城堡大厅的公开扫描场景中，小车连续穿过 8 个区域。三次复跑均到达终点，途中没有碰到家具或墙壁。</figcaption>
+      </figure>
+      <dl class="results" aria-label="大厅巡航结果">
+        <div><dt>连续行驶</dt><dd>12.50 <small>m</small></dd></div>
+        <div><dt>复跑成功</dt><dd>3 <span>/</span> 3 <small>次</small></dd></div>
+        <div><dt>原生录像</dt><dd>101.77 <small>秒</small></dd></div>
+      </dl>
+    </section>
+  </main>
+
+  <footer>
+    <div class="foot-links">
+      <a href="https://github.com/780308/fly2twin">Fly2Twin</a>
+      <a href="weekly/2026-11-29/">往期周报</a>
+      <a href="showcase/windsor/">Windsor 展示</a>
+    </div>
+    <details>
+      <summary>数据来源与致谢</summary>
+      <p>房间照片与重建数据来自 <a href="https://cvg.cit.tum.de/data/datasets/rgbd-dataset">TUM RGB-D Benchmark</a> 的 Freiburg1 Room 序列（Sturm 等，<a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>）。项目据此重建场景、训练模型并录制机器人仿真。</p>
+      <p>机器人外观基于 <a href="https://github.com/ROBOTIS-GIT/turtlebot3/tree/90a68bd2e3c61c12966779da89d8eeaec82730e9/turtlebot3_description">ROBOTIS TurtleBot3 Burger</a>（<a href="https://www.apache.org/licenses/LICENSE-2.0">Apache 2.0</a>），展示配色经过调整。</p>
+      <p>大厅采用 Skokloster Castle（Skoklosters slott）的 <a href="https://sketchfab.com/3d-models/the-king-s-hall-d18155613363445b9b68c0c67196d98d">The King’s Hall</a> 扫描（<a href="https://github.com/facebookresearch/habitat-sim#license">原作许可</a>为 <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>）。项目使用 <a href="https://huggingface.co/datasets/ai-habitat/habitat_test_scenes">Habitat Test Scenes</a> 分发版本（<a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a>），转换场景格式后录制巡航，用于非商业研究展示。</p>
+    </details>
+  </footer>
+</body>
+</html>
