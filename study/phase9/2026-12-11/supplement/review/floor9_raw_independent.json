@@ -1,0 +1,26 @@
+{
+  "high": {
+    "raw_file": "/data/dongxianghong/datasets/s20/s20_core_v0.1/captures/s20_indoor_floor9_20260729/windows/cal_dev_high_excitation/raw.bag",
+    "metadata_file": "/data/dongxianghong/datasets/s20/s20_core_v0.1/captures/s20_indoor_floor9_20260729/metadata/info.bag",
+    "matched_raw_records": {
+      "cam0": 45,
+      "lidar": 900,
+      "left": 45,
+      "right": 45,
+      "trigger": 45
+    },
+    "hash_means": "stereo JPEG SHA-256, topic/header/record for all, Livox header/timebase/count"
+  },
+  "low": {
+    "raw_file": "/data/dongxianghong/datasets/s20/s20_core_v0.1/captures/s20_indoor_floor9_20260729/windows/cal_dev_low_excitation_stress/raw.bag",
+    "metadata_file": "/data/dongxianghong/datasets/s20/s20_core_v0.1/captures/s20_indoor_floor9_20260729/metadata/info.bag",
+    "matched_raw_records": {
+      "cam0": 45,
+      "left": 45,
+      "right": 45,
+      "lidar": 900,
+      "trigger": 45
+    },
+    "hash_means": "stereo JPEG SHA-256, topic/header/record for all, Livox header/timebase/count"
+  }
+}

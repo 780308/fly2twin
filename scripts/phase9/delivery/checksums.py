@@ -16,7 +16,28 @@ def write_manifest(root, files, output):
             manifest.write(f'{digest.hexdigest()}  {path.relative_to(root)}\n')
 
 
-def main(run):
+def completion_files(root):
+    # Bundle contents are verified by their own manifests. The private session
+    # transcript, transient display sockets and shader caches are not deliverables.
+    for folder in sorted(root.iterdir()):
+        if not folder.is_dir():
+            if folder.suffix == '.time':
+                yield folder
+            continue
+        if folder.name.startswith(('session_recovery_', 'native_rtx_cache_', 'completion_http_')):
+            continue
+        if folder.name.startswith('completion_delivery_'):
+            yield folder / 'artifacts.sha256'
+            continue
+        for path in folder.rglob('*'):
+            if any(part in {'__pycache__', 'cache_snapshot', 'relocated_delivery_003_tum_usd'}
+                   for part in path.relative_to(root).parts):
+                continue
+            if path.is_file():
+                yield path
+
+
+def main(run, completion=None):
     repo = Path(__file__).resolve().parents[3]
     docs = repo / 'study/phase9/2026-12-11'
     # The delivery manifest verifies every local viewer asset. Per-frame PNG identities
@@ -57,6 +78,8 @@ def main(run):
                 raise FileNotFoundError(run / match)
             server_files.update(files)
     write_manifest(run, server_files, docs / 'server_artifacts.sha256')
+    if completion is not None:
+        write_manifest(completion, completion_files(completion), docs / 'supplement/server_artifacts.sha256')
     tracked_evidence = list(docs.rglob('*')) + list((repo / 'scripts/phase9').rglob('*'))
     write_manifest(repo, [p for p in tracked_evidence if '__pycache__' not in p.parts],
                    docs / 'artifacts.sha256')
@@ -65,4 +88,6 @@ def main(run):
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('run', type=Path)
-    main(parser.parse_args().run.resolve())
+    parser.add_argument('--completion', type=Path)
+    args = parser.parse_args()
+    main(args.run.resolve(), args.completion.resolve() if args.completion else None)

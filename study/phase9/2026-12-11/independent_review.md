@@ -1,5 +1,13 @@
 # 第九阶段独立复核
 
+## 2026-12-12 终验
+
+独立复核进程重新读取两个 91 帧划分的原始像素、全部高斯与 USD、原始 ROS 消息、传感器时刻、逐点几何误差、PhysX 轨迹接触、逐帧 RGB 与视频 PTS。全量 PLY 与 USD 的 SH 系数逐点相同；轮驱动力学和实测碰撞的 20 个物理 prim 一致。展示包已迁移路径重新打开，1,424/1,424 项哈希通过。两个三维入口、两份模型的移动视角与点云切换、五条首页录像和各分项子片均通过浏览器操作。
+
+[复核索引与操作](supplement/review/README.md) · [逐步净距](supplement/review/clearance_independent.json) · [迁移后 USD 与地图](supplement/review/delivery_003_assets_independent.json) · [浏览器操作](supplement/review/delivery_003_independent.json) · [008 原始像素](supplement/review/native_probe_008_independent.json) · [决策签署](supplement/decision/acceptance.md)
+
+## 2026-12-11 首轮复核
+
 复核角色为 reconstruction_reviewer，gpt-6.2-sol / high。复核在单独的 Isaac、浏览器和传感器处理进程中完成，核查数字使用导出资产、逐步日志和原始观测。原始复算脚本、图像、试验日志位于 [review_001](../../../../fly2twin_work/phase9_20261211/review_001)。
 
 **Gate 6 主交付 PASS。** 两种 TUM 视觉资产、实测碰撞层、轮式动力学、长程路线、原生影片、九楼标定诊断和 outdoor1 诊断地图均在独立进程完成核查。九楼米制绑定和 outdoor1 联合导航沿用各自的未通过结论。

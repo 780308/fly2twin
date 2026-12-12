@@ -1,0 +1,62 @@
+{
+  "camera_frames": [
+    {
+      "frame": 275,
+      "first_tick": 0
+    },
+    {
+      "frame": 94,
+      "first_tick": 448
+    }
+  ],
+  "movie": "tum_t0_t3_physx_composite.mp4",
+  "movie_sha256": "6b72ddb094370c59a43729c95061c557f4aae9aba66fbd9d578dffb4e414f3c1",
+  "decoded": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "width": 1280,
+        "height": 550,
+        "r_frame_rate": "24/1",
+        "nb_read_frames": "482"
+      }
+    ],
+    "format": {
+      "duration": "20.083333"
+    }
+  },
+  "solver": "Isaac Sim 5.0.0 CPU PhysX",
+  "solver_states": 2408,
+  "solver_tick_stride": 5,
+  "first_and_last_tick": [
+    0,
+    2405
+  ],
+  "frame_ledger_sha256": "31b72e9a0d01b176b8c9817bb813d3b2e6bece81bcbc535198ddcb7da162869d",
+  "input_sha256": {
+    "../fly2twin_work/phase9_20261211/visual_t2_eng_camera_002/shot_sequence.json": "73b3a52c325c1d931f61f1d320f939f4c54090dca60dd3a505f4f2a6a5f6f166",
+    "../fly2twin_work/phase9_20261211/visual_t2_cad_002/cad_parts.npz": "b7341f8e1e78e85977b6db514eed91ecb56b8e0fa1d4447ed731a6196e858e70",
+    "../fly2twin_work/phase2_20261201/m6_public_rgbd_01/survey/registered_rgbd_tsdf.ply": "d458d60651ba3684fec98a2b730be7d0d0c3ab7833905f431fc682937401de9c",
+    "../fly2twin_work/phase9_completion_20261211/native_t3_physx_001/trajectory_tum_patrol.csv": "0a2015359411246d2213b7877062574a4a1bdd24deb097934c81a07a8d20b59a",
+    "../fly2twin_work/phase9_completion_20261211/native_t3_physx_001/rigid_link_poses.jsonl": "1e24fcd80edf7a179097250ec0de22ca85febe1665ea25cc4f611ca38babc1a7",
+    "../fly2twin_work/phase9_completion_20261211/native_t3_plate_set_001/275.npz": "df7884b9b464b08e6071a76b64af786b4b5d8d9e6952d6cebdf20a29a24341e3",
+    "../fly2twin_work/phase9_completion_20261211/native_t3_plate_set_001/094.npz": "effa3afd0e6b1171708b720da62495af505b30e80baec88bd5466f7a18cb0c2a"
+  },
+  "paired_t0_t3_same_solver_files_sha256": {
+    "rigid_link_poses.jsonl": "1e24fcd80edf7a179097250ec0de22ca85febe1665ea25cc4f611ca38babc1a7",
+    "trajectory_tum_patrol.csv": "0a2015359411246d2213b7877062574a4a1bdd24deb097934c81a07a8d20b59a",
+    "contacts_tum_patrol.csv": "9f289d93c5f5dbd9c036c090f0fa5630044c76f54e836c88360559390ee40bc5"
+  },
+  "role": "Offline CAD composites from unchanged measured collision and live-solver link states, not a native Isaac Sim render",
+  "occlusion": "Both arms use the same measured TSDF first optical-z hit; Gaussian is the appearance plate only",
+  "robot_visible_pixels_min_t0_t3": [
+    1179,
+    1179
+  ],
+  "robot_visible_frames_t0_t3": [
+    482,
+    482
+  ]
+}

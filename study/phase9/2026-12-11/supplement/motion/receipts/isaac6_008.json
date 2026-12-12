@@ -1,0 +1,72 @@
+{
+  "renderer": "PathTracing",
+  "api": "native active viewport",
+  "resolution": [
+    320,
+    240
+  ],
+  "cube_center": {
+    "sha256": "40d27f77db48398191c43e7be9df8ac4b9cacce2461cbcdd31cdf4865c105ec7",
+    "rgb_std": 57.41521345675484,
+    "shape": [
+      240,
+      320,
+      3
+    ],
+    "viewport_camera": "/World/ControlCamera",
+    "viewport_product": "/Render/OmniverseKit/HydraTextures/omni_kit_widget_viewport_ViewportTexture_0"
+  },
+  "cube_shifted": {
+    "sha256": "2fe9fb1225b62ee6986a0d0ead4463a9ec730a62e26bb7e4b73cfc12108a1677",
+    "rgb_std": 21.441076000310712,
+    "shape": [
+      240,
+      320,
+      3
+    ],
+    "viewport_camera": "/World/ControlCamera",
+    "viewport_product": "/Render/OmniverseKit/HydraTextures/omni_kit_widget_viewport_ViewportTexture_0"
+  },
+  "cube_motion_changed_fraction": 0.8908854166666667,
+  "explicit_material": "ParticleFieldEmissive, emission_intensity=1",
+  "same_camera_measured_surface": {
+    "sha256": "9ba78a890a663cb55bfe49bf580c633ef80101e1056b90d66006c0329a5435c7",
+    "rgb_std": 68.3960131495207,
+    "shape": [
+      240,
+      320,
+      3
+    ],
+    "viewport_camera": "/World/TUMSurveyCamera",
+    "viewport_product": "/Render/OmniverseKit/HydraTextures/omni_kit_widget_viewport_ViewportTexture_0"
+  },
+  "gaussian_hidden": {
+    "sha256": "2183fd019bd4f158af0f6bedb0e0e5bc8770d73840d42764403a63eb32a2e0fa",
+    "rgb_std": 14.455076769068592,
+    "shape": [
+      240,
+      320,
+      3
+    ],
+    "viewport_camera": "/World/TUMSurveyCamera",
+    "viewport_product": "/Render/OmniverseKit/HydraTextures/omni_kit_widget_viewport_ViewportTexture_0"
+  },
+  "gaussian_visible": {
+    "sha256": "2183fd019bd4f158af0f6bedb0e0e5bc8770d73840d42764403a63eb32a2e0fa",
+    "rgb_std": 14.455076769068592,
+    "shape": [
+      240,
+      320,
+      3
+    ],
+    "viewport_camera": "/World/TUMSurveyCamera",
+    "viewport_product": "/Render/OmniverseKit/HydraTextures/omni_kit_widget_viewport_ViewportTexture_0"
+  },
+  "status": "FAIL",
+  "gaussian_changed_fraction": 0.0,
+  "particle_count": 977383,
+  "sh_degree": 3,
+  "source_camera": 95,
+  "stage_sha256": "ca7340197fc794f5b9267b9524834f84b81a32c1b939bf5280eb1141158709c5",
+  "gaussian_layer_sha256": "663b7574c5ffc64db011da608be01ffd4c2ed9f8b53c73bcb2352360346eb0db"
+}

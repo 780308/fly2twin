@@ -1,0 +1,69 @@
+{
+  "input_training_membership": "80 S80 train and six previously admitted training-side bridge candidates; no protected guard/eval images decoded",
+  "all_S80_training": {
+    "frames": 80,
+    "jpeg_and_meta_identity_verified": 80,
+    "pinhole_pixels_equal": 80,
+    "max_pinhole_RGB_error": 0,
+    "mcu_unique_exact_header_matches": 0,
+    "right_unique_exact_header_matches": 0,
+    "cam_bag_minus_mcu_record_ms_min_p05_p50_p95_max": null,
+    "clock_reference_notes": "Shared Header or MCU event alignment establishes message association, independent physical exposure time was not measured."
+  },
+  "S80_final_sensor_holdout_17_all_training_rgb": {
+    "frames": 17,
+    "jpeg_and_meta_identity_verified": 17,
+    "pinhole_pixels_equal": 17,
+    "max_pinhole_RGB_error": 0,
+    "mcu_unique_exact_header_matches": 0,
+    "right_unique_exact_header_matches": 0,
+    "cam_bag_minus_mcu_record_ms_min_p05_p50_p95_max": null,
+    "clock_reference_notes": "Shared Header or MCU event alignment establishes message association, independent physical exposure time was not measured."
+  },
+  "training_bridge": {
+    "frames": 6,
+    "jpeg_and_meta_identity_verified": 6,
+    "pinhole_pixels_equal": 6,
+    "max_pinhole_RGB_error": 0,
+    "mcu_unique_exact_header_matches": 0,
+    "right_unique_exact_header_matches": 0,
+    "cam_bag_minus_mcu_record_ms_min_p05_p50_p95_max": null,
+    "clock_reference_notes": "Shared Header or MCU event alignment establishes message association, independent physical exposure time was not measured."
+  },
+  "bag_interruption_diagnostics": {
+    "sequence_gap": 21,
+    "observed_left_headers_including_endpoints": 22,
+    "duration_device_s": 10.500087287,
+    "duration_linux_bag_s": 10.470620552,
+    "consecutive_device_gap_s": [
+      0.499929983,
+      0.499949316,
+      0.500015,
+      0.500032024,
+      0.500047441
+    ],
+    "consecutive_linux_bag_gap_s": [
+      0.449492795,
+      0.465375796,
+      0.501141092,
+      0.525525595,
+      0.527831762
+    ]
+  },
+  "all_left_messages": 240,
+  "all_right_messages": 240,
+  "metadata_topic_counts": {
+    "/camera_agent/shot_trigger": 2813,
+    "/sharevins/shot": 28235,
+    "/ssync/sync_time": 1412
+  },
+  "sync_messages_in_B01": 120,
+  "sync_minus_rtk_ns_in_B01": [
+    -4.966649800408e+16,
+    -4.966649800407e+16,
+    -4.966649800402e+16,
+    -4.966649800397e+16,
+    -4.966649800397e+16
+  ],
+  "exact_mcu_match_physical_exposure_guaranteed": false
+}

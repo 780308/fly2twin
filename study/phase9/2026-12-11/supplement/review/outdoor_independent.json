@@ -1,0 +1,3091 @@
+{
+  "frozen_holdout": [
+    925,
+    929,
+    945,
+    949,
+    953,
+    957,
+    1060,
+    1064,
+    1068,
+    1072,
+    1076,
+    1080
+  ],
+  "fit_frames": {
+    "early": [
+      920,
+      923,
+      926,
+      932,
+      935,
+      938,
+      941
+    ],
+    "late": [
+      962,
+      965,
+      968,
+      971,
+      974,
+      977,
+      980,
+      983,
+      986,
+      989,
+      992,
+      995,
+      998,
+      1001,
+      1004,
+      1007,
+      1010,
+      1013,
+      1016,
+      1019,
+      1022,
+      1025,
+      1028,
+      1031,
+      1034
+    ]
+  },
+  "known_role_exposure": [
+    945,
+    949,
+    953,
+    957,
+    1064
+  ],
+  "excluded_guard_frame": 1060,
+  "left_right_camera_metadata_present_rows": 181,
+  "camera_device_sampling_s": {
+    "n": 180,
+    "p": [
+      0.449996191,
+      0.5000122625000001,
+      0.5501419
+    ]
+  },
+  "camera_record_sampling_s": {
+    "n": 180,
+    "p": [
+      0.430717668,
+      0.498782759,
+      0.589323309
+    ]
+  },
+  "sensor_scans_header_minus_timebase_ns": {
+    "n": 82,
+    "p": [
+      -197.0,
+      34.0,
+      201.0
+    ]
+  },
+  "bridge_db": [
+    {
+      "pair": [
+        "left_000941",
+        "left_000962"
+      ],
+      "db_matches": [
+        180
+      ],
+      "db_inliers_config": [
+        105,
+        2
+      ],
+      "historical_shared_points": "0",
+      "lio_cam_translation_m": "8.40507939071676",
+      "vendor_cam_translation_m": "8.305602528071416",
+      "RTK_antenna_translation_m": "8.373522858526943"
+    }
+  ],
+  "scored_scan_frame_count": 11,
+  "scored_scan_rows": 82,
+  "raw_scan_count_unique": 82,
+  "replay_raw_artifact_hashes_matching": [
+    96,
+    96
+  ],
+  "scores": {
+    "historical_map_segmented": {
+      "early__0.5\u20133": {
+        "match_n": 73,
+        "frames_with_matches": 2,
+        "requested_frames": 2,
+        "p50_p95_m": [
+          0.022867898838361034,
+          0.0823774346773894
+        ],
+        "suspected_occlusion": 0,
+        "sensor_supported": 73,
+        "points_by_frame": {
+          "925": 34,
+          "929": 39
+        },
+        "passes_one_band": false
+      },
+      "bridge__0.5\u20133": {
+        "match_n": 3,
+        "frames_with_matches": 1,
+        "requested_frames": 4,
+        "p50_p95_m": [
+          0.03468992981611256,
+          0.11096464672021675
+        ],
+        "suspected_occlusion": 0,
+        "sensor_supported": 3,
+        "points_by_frame": {
+          "945": 3,
+          "949": 0,
+          "953": 0,
+          "957": 0
+        },
+        "passes_one_band": false
+      },
+      "late__0.5\u20133": {
+        "match_n": 101,
+        "frames_with_matches": 5,
+        "requested_frames": 6,
+        "p50_p95_m": [
+          0.15493172509727055,
+          0.17381701531221982
+        ],
+        "suspected_occlusion": 0,
+        "sensor_supported": 101,
+        "points_by_frame": {
+          "1064": 5,
+          "1068": 12,
+          "1072": 19,
+          "1076": 40,
+          "1080": 25
+        },
+        "passes_one_band": false
+      },
+      "all_12__0.5\u20133": {
+        "match_n": 177,
+        "frames_with_matches": 8,
+        "requested_frames": 12,
+        "p50_p95_m": [
+          0.12845662653291257,
+          0.17209149840915
+        ],
+        "suspected_occlusion": 0,
+        "sensor_supported": 177,
+        "points_by_frame": {
+          "925": 34,
+          "929": 39,
+          "945": 3,
+          "949": 0,
+          "953": 0,
+          "957": 0,
+          "1064": 5,
+          "1068": 12,
+          "1072": 19,
+          "1076": 40,
+          "1080": 25
+        },
+        "passes_one_band": false
+      },
+      "without_known_role_exposure__0.5\u20133": {
+        "match_n": 169,
+        "frames_with_matches": 6,
+        "requested_frames": 7,
+        "p50_p95_m": [
+          0.13446077564354209,
+          0.17225955663570133
+        ],
+        "suspected_occlusion": 0,
+        "sensor_supported": 169,
+        "points_by_frame": {
+          "925": 34,
+          "929": 39,
+          "1068": 12,
+          "1072": 19,
+          "1076": 40,
+          "1080": 25
+        },
+        "passes_one_band": false
+      },
+      "early__3\u20138": {
+        "match_n": 212,
+        "frames_with_matches": 2,
+        "requested_frames": 2,
+        "p50_p95_m": [
+          0.08532264395263195,
+          0.4639281917536047
+        ],
+        "suspected_occlusion": 24,
+        "sensor_supported": 212,
+        "points_by_frame": {
+          "925": 107,
+          "929": 105
+        },
+        "passes_one_band": false
+      },
+      "bridge__3\u20138": {
+        "match_n": 96,
+        "frames_with_matches": 4,
+        "requested_frames": 4,
+        "p50_p95_m": [
+          0.06471908529323869,
+          0.35651797518495193
+        ],
+        "suspected_occlusion": 13,
+        "sensor_supported": 96,
+        "points_by_frame": {
+          "945": 65,
+          "949": 28,
+          "953": 2,
+          "957": 1
+        },
+        "passes_one_band": false
+      },
+      "late__3\u20138": {
+        "match_n": 308,
+        "frames_with_matches": 5,
+        "requested_frames": 6,
+        "p50_p95_m": [
+          0.10527022421506296,
+          0.2868346619484571
+        ],
+        "suspected_occlusion": 32,
+        "sensor_supported": 309,
+        "points_by_frame": {
+          "1064": 66,
+          "1068": 70,
+          "1072": 59,
+          "1076": 60,
+          "1080": 53
+        },
+        "passes_one_band": false
+      },
+      "all_12__3\u20138": {
+        "match_n": 616,
+        "frames_with_matches": 11,
+        "requested_frames": 12,
+        "p50_p95_m": [
+          0.09131455441850803,
+          0.4046344373025516
+        ],
+        "suspected_occlusion": 69,
+        "sensor_supported": 617,
+        "points_by_frame": {
+          "925": 107,
+          "929": 105,
+          "945": 65,
+          "949": 28,
+          "953": 2,
+          "957": 1,
+          "1064": 66,
+          "1068": 70,
+          "1072": 59,
+          "1076": 60,
+          "1080": 53
+        },
+        "passes_one_band": false
+      },
+      "without_known_role_exposure__3\u20138": {
+        "match_n": 454,
+        "frames_with_matches": 6,
+        "requested_frames": 7,
+        "p50_p95_m": [
+          0.10228428956023544,
+          0.4152824337661859
+        ],
+        "suspected_occlusion": 49,
+        "sensor_supported": 455,
+        "points_by_frame": {
+          "925": 107,
+          "929": 105,
+          "1068": 70,
+          "1072": 59,
+          "1076": 60,
+          "1080": 53
+        },
+        "passes_one_band": false
+      },
+      "early__8\u201320": {
+        "match_n": 170,
+        "frames_with_matches": 2,
+        "requested_frames": 2,
+        "p50_p95_m": [
+          0.48763147697005693,
+          4.132463944034932
+        ],
+        "suspected_occlusion": 56,
+        "sensor_supported": 172,
+        "points_by_frame": {
+          "925": 78,
+          "929": 92
+        },
+        "passes_one_band": false
+      },
+      "bridge__8\u201320": {
+        "match_n": 140,
+        "frames_with_matches": 4,
+        "requested_frames": 4,
+        "p50_p95_m": [
+          0.41852833533856804,
+          8.311741639680207
+        ],
+        "suspected_occlusion": 64,
+        "sensor_supported": 141,
+        "points_by_frame": {
+          "945": 78,
+          "949": 24,
+          "953": 23,
+          "957": 15
+        },
+        "passes_one_band": false
+      },
+      "late__8\u201320": {
+        "match_n": 240,
+        "frames_with_matches": 5,
+        "requested_frames": 6,
+        "p50_p95_m": [
+          0.13796550287160678,
+          2.2850414309395277
+        ],
+        "suspected_occlusion": 98,
+        "sensor_supported": 240,
+        "points_by_frame": {
+          "1064": 56,
+          "1068": 65,
+          "1072": 37,
+          "1076": 42,
+          "1080": 40
+        },
+        "passes_one_band": false
+      },
+      "all_12__8\u201320": {
+        "match_n": 550,
+        "frames_with_matches": 11,
+        "requested_frames": 12,
+        "p50_p95_m": [
+          0.23974398398944424,
+          4.8750924972383105
+        ],
+        "suspected_occlusion": 218,
+        "sensor_supported": 553,
+        "points_by_frame": {
+          "925": 78,
+          "929": 92,
+          "945": 78,
+          "949": 24,
+          "953": 23,
+          "957": 15,
+          "1064": 56,
+          "1068": 65,
+          "1072": 37,
+          "1076": 42,
+          "1080": 40
+        },
+        "passes_one_band": false
+      },
+      "without_known_role_exposure__8\u201320": {
+        "match_n": 354,
+        "frames_with_matches": 6,
+        "requested_frames": 7,
+        "p50_p95_m": [
+          0.2248598533187383,
+          3.4818601437904606
+        ],
+        "suspected_occlusion": 133,
+        "sensor_supported": 356,
+        "points_by_frame": {
+          "925": 78,
+          "929": 92,
+          "1068": 65,
+          "1072": 37,
+          "1076": 42,
+          "1080": 40
+        },
+        "passes_one_band": false
+      }
+    },
+    "historical_map_single": {
+      "early__0.5\u20133": {
+        "match_n": 73,
+        "frames_with_matches": 2,
+        "requested_frames": 2,
+        "p50_p95_m": [
+          0.28277308248038713,
+          0.3264961535210017
+        ],
+        "suspected_occlusion": 73,
+        "sensor_supported": 73,
+        "points_by_frame": {
+          "925": 34,
+          "929": 39
+        },
+        "passes_one_band": false
+      },
+      "bridge__0.5\u20133": {
+        "match_n": 3,
+        "frames_with_matches": 1,
+        "requested_frames": 4,
+        "p50_p95_m": [
+          0.3769339466645003,
+          0.4221804543337284
+        ],
+        "suspected_occlusion": 3,
+        "sensor_supported": 3,
+        "points_by_frame": {
+          "945": 3,
+          "949": 0,
+          "953": 0,
+          "957": 0
+        },
+        "passes_one_band": false
+      },
+      "late__0.5\u20133": {
+        "match_n": 101,
+        "frames_with_matches": 5,
+        "requested_frames": 6,
+        "p50_p95_m": [
+          0.7545405727208319,
+          0.8787407034074775
+        ],
+        "suspected_occlusion": 101,
+        "sensor_supported": 101,
+        "points_by_frame": {
+          "1064": 5,
+          "1068": 12,
+          "1072": 19,
+          "1076": 40,
+          "1080": 25
+        },
+        "passes_one_band": false
+      },
+      "all_12__0.5\u20133": {
+        "match_n": 177,
+        "frames_with_matches": 8,
+        "requested_frames": 12,
+        "p50_p95_m": [
+          0.5993334901781033,
+          0.8285427970155805
+        ],
+        "suspected_occlusion": 177,
+        "sensor_supported": 177,
+        "points_by_frame": {
+          "925": 34,
+          "929": 39,
+          "945": 3,
+          "949": 0,
+          "953": 0,
+          "957": 0,
+          "1064": 5,
+          "1068": 12,
+          "1072": 19,
+          "1076": 40,
+          "1080": 25
+        },
+        "passes_one_band": false
+      },
+      "without_known_role_exposure__0.5\u20133": {
+        "match_n": 169,
+        "frames_with_matches": 6,
+        "requested_frames": 7,
+        "p50_p95_m": [
+          0.6002489440236833,
+          0.8338288774037067
+        ],
+        "suspected_occlusion": 169,
+        "sensor_supported": 169,
+        "points_by_frame": {
+          "925": 34,
+          "929": 39,
+          "1068": 12,
+          "1072": 19,
+          "1076": 40,
+          "1080": 25
+        },
+        "passes_one_band": false
+      },
+      "early__3\u20138": {
+        "match_n": 212,
+        "frames_with_matches": 2,
+        "requested_frames": 2,
+        "p50_p95_m": [
+          0.4409797229593927,
+          4.077241238482423
+        ],
+        "suspected_occlusion": 211,
+        "sensor_supported": 212,
+        "points_by_frame": {
+          "925": 107,
+          "929": 105
+        },
+        "passes_one_band": false
+      },
+      "bridge__3\u20138": {
+        "match_n": 96,
+        "frames_with_matches": 4,
+        "requested_frames": 4,
+        "p50_p95_m": [
+          1.201067127293476,
+          5.038390686732523
+        ],
+        "suspected_occlusion": 96,
+        "sensor_supported": 96,
+        "points_by_frame": {
+          "945": 65,
+          "949": 28,
+          "953": 2,
+          "957": 1
+        },
+        "passes_one_band": false
+      },
+      "late__3\u20138": {
+        "match_n": 308,
+        "frames_with_matches": 5,
+        "requested_frames": 6,
+        "p50_p95_m": [
+          0.9199487775037284,
+          5.675176479482758
+        ],
+        "suspected_occlusion": 308,
+        "sensor_supported": 309,
+        "points_by_frame": {
+          "1064": 66,
+          "1068": 70,
+          "1072": 59,
+          "1076": 60,
+          "1080": 53
+        },
+        "passes_one_band": false
+      },
+      "all_12__3\u20138": {
+        "match_n": 616,
+        "frames_with_matches": 11,
+        "requested_frames": 12,
+        "p50_p95_m": [
+          0.7996131375332478,
+          5.123904731238834
+        ],
+        "suspected_occlusion": 615,
+        "sensor_supported": 617,
+        "points_by_frame": {
+          "925": 107,
+          "929": 105,
+          "945": 65,
+          "949": 28,
+          "953": 2,
+          "957": 1,
+          "1064": 66,
+          "1068": 70,
+          "1072": 59,
+          "1076": 60,
+          "1080": 53
+        },
+        "passes_one_band": false
+      },
+      "without_known_role_exposure__3\u20138": {
+        "match_n": 454,
+        "frames_with_matches": 6,
+        "requested_frames": 7,
+        "p50_p95_m": [
+          0.7668121282900577,
+          5.321549929978335
+        ],
+        "suspected_occlusion": 453,
+        "sensor_supported": 455,
+        "points_by_frame": {
+          "925": 107,
+          "929": 105,
+          "1068": 70,
+          "1072": 59,
+          "1076": 60,
+          "1080": 53
+        },
+        "passes_one_band": false
+      },
+      "early__8\u201320": {
+        "match_n": 170,
+        "frames_with_matches": 2,
+        "requested_frames": 2,
+        "p50_p95_m": [
+          3.071396528713291,
+          8.217372982282917
+        ],
+        "suspected_occlusion": 170,
+        "sensor_supported": 172,
+        "points_by_frame": {
+          "925": 78,
+          "929": 92
+        },
+        "passes_one_band": false
+      },
+      "bridge__8\u201320": {
+        "match_n": 140,
+        "frames_with_matches": 4,
+        "requested_frames": 4,
+        "p50_p95_m": [
+          3.7392922791755794,
+          8.999945395292274
+        ],
+        "suspected_occlusion": 138,
+        "sensor_supported": 141,
+        "points_by_frame": {
+          "945": 78,
+          "949": 24,
+          "953": 23,
+          "957": 15
+        },
+        "passes_one_band": false
+      },
+      "late__8\u201320": {
+        "match_n": 240,
+        "frames_with_matches": 5,
+        "requested_frames": 6,
+        "p50_p95_m": [
+          5.2312621126066405,
+          9.030032883422617
+        ],
+        "suspected_occlusion": 240,
+        "sensor_supported": 240,
+        "points_by_frame": {
+          "1064": 56,
+          "1068": 65,
+          "1072": 37,
+          "1076": 42,
+          "1080": 40
+        },
+        "passes_one_band": false
+      },
+      "all_12__8\u201320": {
+        "match_n": 550,
+        "frames_with_matches": 11,
+        "requested_frames": 12,
+        "p50_p95_m": [
+          3.8735408320452547,
+          8.989941368249488
+        ],
+        "suspected_occlusion": 548,
+        "sensor_supported": 553,
+        "points_by_frame": {
+          "925": 78,
+          "929": 92,
+          "945": 78,
+          "949": 24,
+          "953": 23,
+          "957": 15,
+          "1064": 56,
+          "1068": 65,
+          "1072": 37,
+          "1076": 42,
+          "1080": 40
+        },
+        "passes_one_band": false
+      },
+      "without_known_role_exposure__8\u201320": {
+        "match_n": 354,
+        "frames_with_matches": 6,
+        "requested_frames": 7,
+        "p50_p95_m": [
+          3.89168054206771,
+          9.072709366696827
+        ],
+        "suspected_occlusion": 354,
+        "sensor_supported": 356,
+        "points_by_frame": {
+          "925": 78,
+          "929": 92,
+          "1068": 65,
+          "1072": 37,
+          "1076": 42,
+          "1080": 40
+        },
+        "passes_one_band": false
+      }
+    },
+    "segmented_sim3": {
+      "early__0.5\u20133": {
+        "match_n": 15,
+        "frames_with_matches": 2,
+        "requested_frames": 2,
+        "p50_p95_m": [
+          0.023402701910928046,
+          0.05837100112760569
+        ],
+        "suspected_occlusion": 0,
+        "sensor_supported": 73,
+        "points_by_frame": {
+          "925": 4,
+          "929": 11
+        },
+        "passes_one_band": false
+      },
+      "bridge__0.5\u20133": {
+        "match_n": 0,
+        "frames_with_matches": 0,
+        "requested_frames": 4,
+        "p50_p95_m": null,
+        "suspected_occlusion": 0,
+        "sensor_supported": 3,
+        "points_by_frame": {
+          "945": 0,
+          "949": 0,
+          "953": 0,
+          "957": 0
+        },
+        "passes_one_band": false
+      },
+      "late__0.5\u20133": {
+        "match_n": 0,
+        "frames_with_matches": 0,
+        "requested_frames": 6,
+        "p50_p95_m": null,
+        "suspected_occlusion": 0,
+        "sensor_supported": 101,
+        "points_by_frame": {
+          "1064": 0,
+          "1068": 0,
+          "1072": 0,
+          "1076": 0,
+          "1080": 0
+        },
+        "passes_one_band": false
+      },
+      "all_12__0.5\u20133": {
+        "match_n": 15,
+        "frames_with_matches": 2,
+        "requested_frames": 12,
+        "p50_p95_m": [
+          0.023402701910928046,
+          0.05837100112760569
+        ],
+        "suspected_occlusion": 0,
+        "sensor_supported": 177,
+        "points_by_frame": {
+          "925": 4,
+          "929": 11,
+          "945": 0,
+          "949": 0,
+          "953": 0,
+          "957": 0,
+          "1064": 0,
+          "1068": 0,
+          "1072": 0,
+          "1076": 0,
+          "1080": 0
+        },
+        "passes_one_band": false
+      },
+      "without_known_role_exposure__0.5\u20133": {
+        "match_n": 15,
+        "frames_with_matches": 2,
+        "requested_frames": 7,
+        "p50_p95_m": [
+          0.023402701910928046,
+          0.05837100112760569
+        ],
+        "suspected_occlusion": 0,
+        "sensor_supported": 169,
+        "points_by_frame": {
+          "925": 4,
+          "929": 11,
+          "1068": 0,
+          "1072": 0,
+          "1076": 0,
+          "1080": 0
+        },
+        "passes_one_band": false
+      },
+      "early__3\u20138": {
+        "match_n": 91,
+        "frames_with_matches": 2,
+        "requested_frames": 2,
+        "p50_p95_m": [
+          0.07274836290496753,
+          0.27071219438928884
+        ],
+        "suspected_occlusion": 0,
+        "sensor_supported": 212,
+        "points_by_frame": {
+          "925": 45,
+          "929": 46
+        },
+        "passes_one_band": false
+      },
+      "bridge__3\u20138": {
+        "match_n": 21,
+        "frames_with_matches": 2,
+        "requested_frames": 4,
+        "p50_p95_m": [
+          0.049785317551652754,
+          0.22095597560198554
+        ],
+        "suspected_occlusion": 0,
+        "sensor_supported": 96,
+        "points_by_frame": {
+          "945": 14,
+          "949": 7,
+          "953": 0,
+          "957": 0
+        },
+        "passes_one_band": false
+      },
+      "late__3\u20138": {
+        "match_n": 0,
+        "frames_with_matches": 0,
+        "requested_frames": 6,
+        "p50_p95_m": null,
+        "suspected_occlusion": 0,
+        "sensor_supported": 309,
+        "points_by_frame": {
+          "1064": 0,
+          "1068": 0,
+          "1072": 0,
+          "1076": 0,
+          "1080": 0
+        },
+        "passes_one_band": false
+      },
+      "all_12__3\u20138": {
+        "match_n": 112,
+        "frames_with_matches": 4,
+        "requested_frames": 12,
+        "p50_p95_m": [
+          0.05929452057150876,
+          0.2667198985919598
+        ],
+        "suspected_occlusion": 0,
+        "sensor_supported": 617,
+        "points_by_frame": {
+          "925": 45,
+          "929": 46,
+          "945": 14,
+          "949": 7,
+          "953": 0,
+          "957": 0,
+          "1064": 0,
+          "1068": 0,
+          "1072": 0,
+          "1076": 0,
+          "1080": 0
+        },
+        "passes_one_band": true
+      },
+      "without_known_role_exposure__3\u20138": {
+        "match_n": 91,
+        "frames_with_matches": 2,
+        "requested_frames": 7,
+        "p50_p95_m": [
+          0.07274836290496753,
+          0.27071219438928884
+        ],
+        "suspected_occlusion": 0,
+        "sensor_supported": 455,
+        "points_by_frame": {
+          "925": 45,
+          "929": 46,
+          "1068": 0,
+          "1072": 0,
+          "1076": 0,
+          "1080": 0
+        },
+        "passes_one_band": false
+      },
+      "early__8\u201320": {
+        "match_n": 98,
+        "frames_with_matches": 2,
+        "requested_frames": 2,
+        "p50_p95_m": [
+          0.3440762400314641,
+          1.89871520654739
+        ],
+        "suspected_occlusion": 26,
+        "sensor_supported": 172,
+        "points_by_frame": {
+          "925": 46,
+          "929": 52
+        },
+        "passes_one_band": false
+      },
+      "bridge__8\u201320": {
+        "match_n": 58,
+        "frames_with_matches": 4,
+        "requested_frames": 4,
+        "p50_p95_m": [
+          0.3248859749950952,
+          1.976710156544948
+        ],
+        "suspected_occlusion": 17,
+        "sensor_supported": 141,
+        "points_by_frame": {
+          "945": 27,
+          "949": 8,
+          "953": 12,
+          "957": 11
+        },
+        "passes_one_band": false
+      },
+      "late__8\u201320": {
+        "match_n": 0,
+        "frames_with_matches": 0,
+        "requested_frames": 6,
+        "p50_p95_m": null,
+        "suspected_occlusion": 0,
+        "sensor_supported": 240,
+        "points_by_frame": {
+          "1064": 0,
+          "1068": 0,
+          "1072": 0,
+          "1076": 0,
+          "1080": 0
+        },
+        "passes_one_band": false
+      },
+      "all_12__8\u201320": {
+        "match_n": 156,
+        "frames_with_matches": 6,
+        "requested_frames": 12,
+        "p50_p95_m": [
+          0.3248859749950952,
+          2.018798036205474
+        ],
+        "suspected_occlusion": 43,
+        "sensor_supported": 553,
+        "points_by_frame": {
+          "925": 46,
+          "929": 52,
+          "945": 27,
+          "949": 8,
+          "953": 12,
+          "957": 11,
+          "1064": 0,
+          "1068": 0,
+          "1072": 0,
+          "1076": 0,
+          "1080": 0
+        },
+        "passes_one_band": false
+      },
+      "without_known_role_exposure__8\u201320": {
+        "match_n": 98,
+        "frames_with_matches": 2,
+        "requested_frames": 7,
+        "p50_p95_m": [
+          0.3440762400314641,
+          1.89871520654739
+        ],
+        "suspected_occlusion": 26,
+        "sensor_supported": 356,
+        "points_by_frame": {
+          "925": 46,
+          "929": 52,
+          "1068": 0,
+          "1072": 0,
+          "1076": 0,
+          "1080": 0
+        },
+        "passes_one_band": false
+      },
+      "early__poses_chords": {
+        "LIO_centre_error_m": {
+          "n": 2,
+          "p": [
+            0.013118227506255643,
+            0.017359007840274155
+          ]
+        },
+        "LIO_camera_rot_error_deg": {
+          "n": 2,
+          "p": [
+            4.475014386843018,
+            4.504080373159023
+          ]
+        },
+        "RTK_antenna_error_m": {
+          "n": 2,
+          "p": [
+            0.07845013348199506,
+            0.08029557636870774
+          ]
+        },
+        "requested_frames": 2,
+        "FAST_LIO_camera__chord_error_pct": {
+          "n": 1,
+          "p": [
+            0.002028227845074504,
+            0.002028227845074504
+          ],
+          "potential_chords": 1
+        },
+        "fixed_RTK_antenna__chord_error_pct": {
+          "n": 1,
+          "p": [
+            0.39715161857274417,
+            0.39715161857274417
+          ],
+          "potential_chords": 1
+        }
+      },
+      "bridge__poses_chords": {
+        "LIO_centre_error_m": {
+          "n": 4,
+          "p": [
+            0.036801918025701964,
+            0.04486572445922169
+          ]
+        },
+        "LIO_camera_rot_error_deg": {
+          "n": 4,
+          "p": [
+            2.5810230428187517,
+            4.40940802642525
+          ]
+        },
+        "RTK_antenna_error_m": {
+          "n": 4,
+          "p": [
+            0.04302961881475394,
+            0.07209406509283535
+          ]
+        },
+        "requested_frames": 4,
+        "FAST_LIO_camera__chord_error_pct": {
+          "n": 6,
+          "p": [
+            0.9465135058000396,
+            2.2484085828894718
+          ],
+          "potential_chords": 6
+        },
+        "fixed_RTK_antenna__chord_error_pct": {
+          "n": 6,
+          "p": [
+            0.8821877481292151,
+            2.8498079343338367
+          ],
+          "potential_chords": 6
+        }
+      },
+      "late__poses_chords": {
+        "LIO_centre_error_m": {
+          "n": 5,
+          "p": [
+            0.14137472315781763,
+            0.16187559206044042
+          ]
+        },
+        "LIO_camera_rot_error_deg": {
+          "n": 5,
+          "p": [
+            0.640105458573691,
+            0.6693864631907405
+          ]
+        },
+        "RTK_antenna_error_m": {
+          "n": 5,
+          "p": [
+            1.2465862954058853,
+            1.3566990382113455
+          ]
+        },
+        "requested_frames": 6,
+        "FAST_LIO_camera__chord_error_pct": {
+          "n": 10,
+          "p": [
+            0.5577022042103197,
+            1.647244679041681
+          ],
+          "potential_chords": 15
+        },
+        "fixed_RTK_antenna__chord_error_pct": {
+          "n": 10,
+          "p": [
+            1.0260446271190549,
+            1.3413671410955241
+          ],
+          "potential_chords": 15
+        }
+      },
+      "all_12__poses_chords": {
+        "LIO_centre_error_m": {
+          "n": 11,
+          "p": [
+            0.045509003675716954,
+            0.16031005341703533
+          ]
+        },
+        "LIO_camera_rot_error_deg": {
+          "n": 11,
+          "p": [
+            0.6740016863178148,
+            4.475014386843018
+          ]
+        },
+        "RTK_antenna_error_m": {
+          "n": 11,
+          "p": [
+            0.08050062557834248,
+            1.3478036426510238
+          ]
+        },
+        "requested_frames": 12,
+        "FAST_LIO_camera__chord_error_pct": {
+          "n": 55,
+          "p": [
+            0.07482966421064052,
+            1.3849441590139842
+          ],
+          "potential_chords": 66
+        },
+        "fixed_RTK_antenna__chord_error_pct": {
+          "n": 55,
+          "p": [
+            0.29151638983526684,
+            1.4068690537746513
+          ],
+          "potential_chords": 66
+        }
+      },
+      "without_known_role_exposure__poses_chords": {
+        "LIO_centre_error_m": {
+          "n": 6,
+          "p": [
+            0.13162997362696674,
+            0.16161466895320623
+          ]
+        },
+        "LIO_camera_rot_error_deg": {
+          "n": 6,
+          "p": [
+            0.6624636285001289,
+            4.491162157018576
+          ]
+        },
+        "RTK_antenna_error_m": {
+          "n": 6,
+          "p": [
+            1.1866005235169474,
+            1.3552164722846252
+          ]
+        },
+        "requested_frames": 7,
+        "FAST_LIO_camera__chord_error_pct": {
+          "n": 15,
+          "p": [
+            0.04790121694533411,
+            1.4811083606904634
+          ],
+          "potential_chords": 21
+        },
+        "fixed_RTK_antenna__chord_error_pct": {
+          "n": 15,
+          "p": [
+            0.29173275089318107,
+            1.3388351686052635
+          ],
+          "potential_chords": 21
+        }
+      }
+    },
+    "single_sim3": {
+      "early__0.5\u20133": {
+        "match_n": 15,
+        "frames_with_matches": 2,
+        "requested_frames": 2,
+        "p50_p95_m": [
+          0.30270337926454216,
+          0.32714973087519084
+        ],
+        "suspected_occlusion": 15,
+        "sensor_supported": 73,
+        "points_by_frame": {
+          "925": 4,
+          "929": 11
+        },
+        "passes_one_band": false
+      },
+      "bridge__0.5\u20133": {
+        "match_n": 0,
+        "frames_with_matches": 0,
+        "requested_frames": 4,
+        "p50_p95_m": null,
+        "suspected_occlusion": 0,
+        "sensor_supported": 3,
+        "points_by_frame": {
+          "945": 0,
+          "949": 0,
+          "953": 0,
+          "957": 0
+        },
+        "passes_one_band": false
+      },
+      "late__0.5\u20133": {
+        "match_n": 0,
+        "frames_with_matches": 0,
+        "requested_frames": 6,
+        "p50_p95_m": null,
+        "suspected_occlusion": 0,
+        "sensor_supported": 101,
+        "points_by_frame": {
+          "1064": 0,
+          "1068": 0,
+          "1072": 0,
+          "1076": 0,
+          "1080": 0
+        },
+        "passes_one_band": false
+      },
+      "all_12__0.5\u20133": {
+        "match_n": 15,
+        "frames_with_matches": 2,
+        "requested_frames": 12,
+        "p50_p95_m": [
+          0.30270337926454216,
+          0.32714973087519084
+        ],
+        "suspected_occlusion": 15,
+        "sensor_supported": 177,
+        "points_by_frame": {
+          "925": 4,
+          "929": 11,
+          "945": 0,
+          "949": 0,
+          "953": 0,
+          "957": 0,
+          "1064": 0,
+          "1068": 0,
+          "1072": 0,
+          "1076": 0,
+          "1080": 0
+        },
+        "passes_one_band": false
+      },
+      "without_known_role_exposure__0.5\u20133": {
+        "match_n": 15,
+        "frames_with_matches": 2,
+        "requested_frames": 7,
+        "p50_p95_m": [
+          0.30270337926454216,
+          0.32714973087519084
+        ],
+        "suspected_occlusion": 15,
+        "sensor_supported": 169,
+        "points_by_frame": {
+          "925": 4,
+          "929": 11,
+          "1068": 0,
+          "1072": 0,
+          "1076": 0,
+          "1080": 0
+        },
+        "passes_one_band": false
+      },
+      "early__3\u20138": {
+        "match_n": 91,
+        "frames_with_matches": 2,
+        "requested_frames": 2,
+        "p50_p95_m": [
+          0.43437107648285456,
+          4.074137302032876
+        ],
+        "suspected_occlusion": 91,
+        "sensor_supported": 212,
+        "points_by_frame": {
+          "925": 45,
+          "929": 46
+        },
+        "passes_one_band": false
+      },
+      "bridge__3\u20138": {
+        "match_n": 21,
+        "frames_with_matches": 2,
+        "requested_frames": 4,
+        "p50_p95_m": [
+          1.3580307451198272,
+          5.050483071675994
+        ],
+        "suspected_occlusion": 21,
+        "sensor_supported": 96,
+        "points_by_frame": {
+          "945": 14,
+          "949": 7,
+          "953": 0,
+          "957": 0
+        },
+        "passes_one_band": false
+      },
+      "late__3\u20138": {
+        "match_n": 0,
+        "frames_with_matches": 0,
+        "requested_frames": 6,
+        "p50_p95_m": null,
+        "suspected_occlusion": 0,
+        "sensor_supported": 309,
+        "points_by_frame": {
+          "1064": 0,
+          "1068": 0,
+          "1072": 0,
+          "1076": 0,
+          "1080": 0
+        },
+        "passes_one_band": false
+      },
+      "all_12__3\u20138": {
+        "match_n": 112,
+        "frames_with_matches": 4,
+        "requested_frames": 12,
+        "p50_p95_m": [
+          0.5222185105764351,
+          4.288044924125864
+        ],
+        "suspected_occlusion": 112,
+        "sensor_supported": 617,
+        "points_by_frame": {
+          "925": 45,
+          "929": 46,
+          "945": 14,
+          "949": 7,
+          "953": 0,
+          "957": 0,
+          "1064": 0,
+          "1068": 0,
+          "1072": 0,
+          "1076": 0,
+          "1080": 0
+        },
+        "passes_one_band": false
+      },
+      "without_known_role_exposure__3\u20138": {
+        "match_n": 91,
+        "frames_with_matches": 2,
+        "requested_frames": 7,
+        "p50_p95_m": [
+          0.43437107648285456,
+          4.074137302032876
+        ],
+        "suspected_occlusion": 91,
+        "sensor_supported": 455,
+        "points_by_frame": {
+          "925": 45,
+          "929": 46,
+          "1068": 0,
+          "1072": 0,
+          "1076": 0,
+          "1080": 0
+        },
+        "passes_one_band": false
+      },
+      "early__8\u201320": {
+        "match_n": 98,
+        "frames_with_matches": 2,
+        "requested_frames": 2,
+        "p50_p95_m": [
+          3.030756012971971,
+          7.760920891238774
+        ],
+        "suspected_occlusion": 98,
+        "sensor_supported": 172,
+        "points_by_frame": {
+          "925": 46,
+          "929": 52
+        },
+        "passes_one_band": false
+      },
+      "bridge__8\u201320": {
+        "match_n": 65,
+        "frames_with_matches": 4,
+        "requested_frames": 4,
+        "p50_p95_m": [
+          3.1356992571528006,
+          7.997307537759725
+        ],
+        "suspected_occlusion": 63,
+        "sensor_supported": 141,
+        "points_by_frame": {
+          "945": 27,
+          "949": 10,
+          "953": 17,
+          "957": 11
+        },
+        "passes_one_band": false
+      },
+      "late__8\u201320": {
+        "match_n": 0,
+        "frames_with_matches": 0,
+        "requested_frames": 6,
+        "p50_p95_m": null,
+        "suspected_occlusion": 0,
+        "sensor_supported": 240,
+        "points_by_frame": {
+          "1064": 0,
+          "1068": 0,
+          "1072": 0,
+          "1076": 0,
+          "1080": 0
+        },
+        "passes_one_band": false
+      },
+      "all_12__8\u201320": {
+        "match_n": 163,
+        "frames_with_matches": 6,
+        "requested_frames": 12,
+        "p50_p95_m": [
+          3.039678500903138,
+          7.838818422069947
+        ],
+        "suspected_occlusion": 161,
+        "sensor_supported": 553,
+        "points_by_frame": {
+          "925": 46,
+          "929": 52,
+          "945": 27,
+          "949": 10,
+          "953": 17,
+          "957": 11,
+          "1064": 0,
+          "1068": 0,
+          "1072": 0,
+          "1076": 0,
+          "1080": 0
+        },
+        "passes_one_band": false
+      },
+      "without_known_role_exposure__8\u201320": {
+        "match_n": 98,
+        "frames_with_matches": 2,
+        "requested_frames": 7,
+        "p50_p95_m": [
+          3.030756012971971,
+          7.760920891238774
+        ],
+        "suspected_occlusion": 98,
+        "sensor_supported": 356,
+        "points_by_frame": {
+          "925": 46,
+          "929": 52,
+          "1068": 0,
+          "1072": 0,
+          "1076": 0,
+          "1080": 0
+        },
+        "passes_one_band": false
+      },
+      "early__poses_chords": {
+        "LIO_centre_error_m": {
+          "n": 2,
+          "p": [
+            3.2501069119204713,
+            3.382615715747217
+          ]
+        },
+        "LIO_camera_rot_error_deg": {
+          "n": 2,
+          "p": [
+            2.7625713247310326,
+            2.786112304742614
+          ]
+        },
+        "RTK_antenna_error_m": {
+          "n": 2,
+          "p": [
+            3.171152896594605,
+            3.3060312620070884
+          ]
+        },
+        "requested_frames": 2,
+        "FAST_LIO_camera__chord_error_pct": {
+          "n": 1,
+          "p": [
+            19.65185117319834,
+            19.65185117319834
+          ],
+          "potential_chords": 1
+        },
+        "fixed_RTK_antenna__chord_error_pct": {
+          "n": 1,
+          "p": [
+            20.124614035914323,
+            20.124614035914323
+          ],
+          "potential_chords": 1
+        }
+      },
+      "bridge__poses_chords": {
+        "LIO_centre_error_m": {
+          "n": 4,
+          "p": [
+            4.632819306202364,
+            4.928473511855084
+          ]
+        },
+        "LIO_camera_rot_error_deg": {
+          "n": 4,
+          "p": [
+            2.95780298992315,
+            3.228557232880753
+          ]
+        },
+        "RTK_antenna_error_m": {
+          "n": 4,
+          "p": [
+            4.634274425761108,
+            4.8904643223174515
+          ]
+        },
+        "requested_frames": 4,
+        "FAST_LIO_camera__chord_error_pct": {
+          "n": 6,
+          "p": [
+            49.79964402889645,
+            318.7610999663805
+          ],
+          "potential_chords": 6
+        },
+        "fixed_RTK_antenna__chord_error_pct": {
+          "n": 6,
+          "p": [
+            50.735264799472425,
+            316.9495904173949
+          ],
+          "potential_chords": 6
+        }
+      },
+      "late__poses_chords": {
+        "LIO_centre_error_m": {
+          "n": 5,
+          "p": [
+            4.6700550682777875,
+            5.184093109125965
+          ]
+        },
+        "LIO_camera_rot_error_deg": {
+          "n": 5,
+          "p": [
+            3.1649261306514225,
+            3.2124141434928584
+          ]
+        },
+        "RTK_antenna_error_m": {
+          "n": 5,
+          "p": [
+            4.723341532923404,
+            5.202530313253671
+          ]
+        },
+        "requested_frames": 6,
+        "FAST_LIO_camera__chord_error_pct": {
+          "n": 10,
+          "p": [
+            20.165029777034203,
+            21.826207698004747
+          ],
+          "potential_chords": 15
+        },
+        "fixed_RTK_antenna__chord_error_pct": {
+          "n": 10,
+          "p": [
+            18.724758298401568,
+            20.574287639595585
+          ],
+          "potential_chords": 15
+        }
+      },
+      "all_12__poses_chords": {
+        "LIO_centre_error_m": {
+          "n": 11,
+          "p": [
+            4.587229745580311,
+            5.109754943324537
+          ]
+        },
+        "LIO_camera_rot_error_deg": {
+          "n": 11,
+          "p": [
+            3.075014522202768,
+            3.2399544259208164
+          ]
+        },
+        "RTK_antenna_error_m": {
+          "n": 11,
+          "p": [
+            4.631586301516881,
+            5.121133609626335
+          ]
+        },
+        "requested_frames": 12,
+        "FAST_LIO_camera__chord_error_pct": {
+          "n": 55,
+          "p": [
+            19.819454176303395,
+            79.69980611819712
+          ],
+          "potential_chords": 66
+        },
+        "fixed_RTK_antenna__chord_error_pct": {
+          "n": 55,
+          "p": [
+            19.19360669382364,
+            80.07796959020446
+          ],
+          "potential_chords": 66
+        }
+      },
+      "without_known_role_exposure__poses_chords": {
+        "LIO_centre_error_m": {
+          "n": 6,
+          "p": [
+            4.529025031935734,
+            5.168389556460311
+          ]
+        },
+        "LIO_camera_rot_error_deg": {
+          "n": 6,
+          "p": [
+            3.1623130803587918,
+            3.2094537177439997
+          ]
+        },
+        "RTK_antenna_error_m": {
+          "n": 6,
+          "p": [
+            4.594243084970994,
+            5.188964195982448
+          ]
+        },
+        "requested_frames": 7,
+        "FAST_LIO_camera__chord_error_pct": {
+          "n": 15,
+          "p": [
+            3.5671221848270207,
+            20.816746690708147
+          ],
+          "potential_chords": 21
+        },
+        "fixed_RTK_antenna__chord_error_pct": {
+          "n": 15,
+          "p": [
+            3.8967467959006186,
+            19.240018283132986
+          ],
+          "potential_chords": 21
+        }
+      }
+    },
+    "trajectory_guided_pnp": {
+      "early__0.5\u20133": {
+        "match_n": 8,
+        "frames_with_matches": 2,
+        "requested_frames": 2,
+        "p50_p95_m": [
+          0.40772526779887697,
+          0.5371728684016218
+        ],
+        "suspected_occlusion": 8,
+        "sensor_supported": 73,
+        "points_by_frame": {
+          "925": 4,
+          "929": 4
+        },
+        "passes_one_band": false
+      },
+      "bridge__0.5\u20133": {
+        "match_n": 0,
+        "frames_with_matches": 0,
+        "requested_frames": 4,
+        "p50_p95_m": null,
+        "suspected_occlusion": 0,
+        "sensor_supported": 3,
+        "points_by_frame": {
+          "945": 0,
+          "949": 0,
+          "953": 0,
+          "957": 0
+        },
+        "passes_one_band": false
+      },
+      "late__0.5\u20133": {
+        "match_n": 0,
+        "frames_with_matches": 0,
+        "requested_frames": 6,
+        "p50_p95_m": null,
+        "suspected_occlusion": 0,
+        "sensor_supported": 101,
+        "points_by_frame": {
+          "1064": 0,
+          "1068": 0,
+          "1072": 0,
+          "1076": 0,
+          "1080": 0
+        },
+        "passes_one_band": false
+      },
+      "all_12__0.5\u20133": {
+        "match_n": 8,
+        "frames_with_matches": 2,
+        "requested_frames": 12,
+        "p50_p95_m": [
+          0.40772526779887697,
+          0.5371728684016218
+        ],
+        "suspected_occlusion": 8,
+        "sensor_supported": 177,
+        "points_by_frame": {
+          "925": 4,
+          "929": 4,
+          "945": 0,
+          "949": 0,
+          "953": 0,
+          "957": 0,
+          "1064": 0,
+          "1068": 0,
+          "1072": 0,
+          "1076": 0,
+          "1080": 0
+        },
+        "passes_one_band": false
+      },
+      "without_known_role_exposure__0.5\u20133": {
+        "match_n": 8,
+        "frames_with_matches": 2,
+        "requested_frames": 7,
+        "p50_p95_m": [
+          0.40772526779887697,
+          0.5371728684016218
+        ],
+        "suspected_occlusion": 8,
+        "sensor_supported": 169,
+        "points_by_frame": {
+          "925": 4,
+          "929": 4,
+          "1068": 0,
+          "1072": 0,
+          "1076": 0,
+          "1080": 0
+        },
+        "passes_one_band": false
+      },
+      "early__3\u20138": {
+        "match_n": 34,
+        "frames_with_matches": 2,
+        "requested_frames": 2,
+        "p50_p95_m": [
+          0.3987177243970109,
+          0.665495411916225
+        ],
+        "suspected_occlusion": 25,
+        "sensor_supported": 212,
+        "points_by_frame": {
+          "925": 22,
+          "929": 12
+        },
+        "passes_one_band": false
+      },
+      "bridge__3\u20138": {
+        "match_n": 18,
+        "frames_with_matches": 2,
+        "requested_frames": 4,
+        "p50_p95_m": [
+          0.6506037015934466,
+          1.0540088906581657
+        ],
+        "suspected_occlusion": 16,
+        "sensor_supported": 96,
+        "points_by_frame": {
+          "945": 12,
+          "949": 6,
+          "953": 0,
+          "957": 0
+        },
+        "passes_one_band": false
+      },
+      "late__3\u20138": {
+        "match_n": 0,
+        "frames_with_matches": 0,
+        "requested_frames": 6,
+        "p50_p95_m": null,
+        "suspected_occlusion": 0,
+        "sensor_supported": 309,
+        "points_by_frame": {
+          "1064": 0,
+          "1068": 0,
+          "1072": 0,
+          "1076": 0,
+          "1080": 0
+        },
+        "passes_one_band": false
+      },
+      "all_12__3\u20138": {
+        "match_n": 52,
+        "frames_with_matches": 4,
+        "requested_frames": 12,
+        "p50_p95_m": [
+          0.4552563546112082,
+          0.9685697456330661
+        ],
+        "suspected_occlusion": 41,
+        "sensor_supported": 617,
+        "points_by_frame": {
+          "925": 22,
+          "929": 12,
+          "945": 12,
+          "949": 6,
+          "953": 0,
+          "957": 0,
+          "1064": 0,
+          "1068": 0,
+          "1072": 0,
+          "1076": 0,
+          "1080": 0
+        },
+        "passes_one_band": false
+      },
+      "without_known_role_exposure__3\u20138": {
+        "match_n": 34,
+        "frames_with_matches": 2,
+        "requested_frames": 7,
+        "p50_p95_m": [
+          0.3987177243970109,
+          0.665495411916225
+        ],
+        "suspected_occlusion": 25,
+        "sensor_supported": 455,
+        "points_by_frame": {
+          "925": 22,
+          "929": 12,
+          "1068": 0,
+          "1072": 0,
+          "1076": 0,
+          "1080": 0
+        },
+        "passes_one_band": false
+      },
+      "early__8\u201320": {
+        "match_n": 14,
+        "frames_with_matches": 2,
+        "requested_frames": 2,
+        "p50_p95_m": [
+          1.4643209702089657,
+          6.105114201365858
+        ],
+        "suspected_occlusion": 12,
+        "sensor_supported": 172,
+        "points_by_frame": {
+          "925": 8,
+          "929": 6
+        },
+        "passes_one_band": false
+      },
+      "bridge__8\u201320": {
+        "match_n": 23,
+        "frames_with_matches": 4,
+        "requested_frames": 4,
+        "p50_p95_m": [
+          1.5496791311423594,
+          9.523655181095483
+        ],
+        "suspected_occlusion": 22,
+        "sensor_supported": 141,
+        "points_by_frame": {
+          "945": 12,
+          "949": 2,
+          "953": 3,
+          "957": 6
+        },
+        "passes_one_band": false
+      },
+      "late__8\u201320": {
+        "match_n": 0,
+        "frames_with_matches": 0,
+        "requested_frames": 6,
+        "p50_p95_m": null,
+        "suspected_occlusion": 0,
+        "sensor_supported": 240,
+        "points_by_frame": {
+          "1064": 0,
+          "1068": 0,
+          "1072": 0,
+          "1076": 0,
+          "1080": 0
+        },
+        "passes_one_band": false
+      },
+      "all_12__8\u201320": {
+        "match_n": 37,
+        "frames_with_matches": 6,
+        "requested_frames": 12,
+        "p50_p95_m": [
+          1.5496791311423594,
+          9.48092509183553
+        ],
+        "suspected_occlusion": 34,
+        "sensor_supported": 553,
+        "points_by_frame": {
+          "925": 8,
+          "929": 6,
+          "945": 12,
+          "949": 2,
+          "953": 3,
+          "957": 6,
+          "1064": 0,
+          "1068": 0,
+          "1072": 0,
+          "1076": 0,
+          "1080": 0
+        },
+        "passes_one_band": false
+      },
+      "without_known_role_exposure__8\u201320": {
+        "match_n": 14,
+        "frames_with_matches": 2,
+        "requested_frames": 7,
+        "p50_p95_m": [
+          1.4643209702089657,
+          6.105114201365858
+        ],
+        "suspected_occlusion": 12,
+        "sensor_supported": 356,
+        "points_by_frame": {
+          "925": 8,
+          "929": 6,
+          "1068": 0,
+          "1072": 0,
+          "1076": 0,
+          "1080": 0
+        },
+        "passes_one_band": false
+      },
+      "early__poses_chords": {
+        "LIO_centre_error_m": {
+          "n": 2,
+          "p": [
+            0.2174967047238574,
+            0.28683032449532164
+          ]
+        },
+        "LIO_camera_rot_error_deg": {
+          "n": 2,
+          "p": [
+            1.031404459618542,
+            1.4913321637120234
+          ]
+        },
+        "RTK_antenna_error_m": {
+          "n": 2,
+          "p": [
+            0.14191422403025838,
+            0.21356845149554304
+          ]
+        },
+        "requested_frames": 2,
+        "FAST_LIO_camera__chord_error_pct": {
+          "n": 1,
+          "p": [
+            9.716258642830944,
+            9.716258642830944
+          ],
+          "potential_chords": 1
+        },
+        "fixed_RTK_antenna__chord_error_pct": {
+          "n": 1,
+          "p": [
+            10.149764451674548,
+            10.149764451674548
+          ],
+          "potential_chords": 1
+        }
+      },
+      "bridge__poses_chords": {
+        "LIO_centre_error_m": {
+          "n": 2,
+          "p": [
+            0.27709635954752143,
+            0.40807424475940995
+          ]
+        },
+        "LIO_camera_rot_error_deg": {
+          "n": 2,
+          "p": [
+            1.8262908096272188,
+            2.884204238620617
+          ]
+        },
+        "RTK_antenna_error_m": {
+          "n": 2,
+          "p": [
+            0.2863716933114397,
+            0.4006924509987724
+          ]
+        },
+        "requested_frames": 4,
+        "FAST_LIO_camera__chord_error_pct": {
+          "n": 1,
+          "p": [
+            7.495708341608687,
+            7.495708341608687
+          ],
+          "potential_chords": 6
+        },
+        "fixed_RTK_antenna__chord_error_pct": {
+          "n": 1,
+          "p": [
+            7.214583307350475,
+            7.214583307350475
+          ],
+          "potential_chords": 6
+        }
+      },
+      "late__poses_chords": {
+        "LIO_centre_error_m": {
+          "n": 0,
+          "p": null
+        },
+        "LIO_camera_rot_error_deg": {
+          "n": 0,
+          "p": null
+        },
+        "RTK_antenna_error_m": {
+          "n": 0,
+          "p": null
+        },
+        "requested_frames": 6,
+        "FAST_LIO_camera__chord_error_pct": {
+          "n": 0,
+          "p": null,
+          "potential_chords": 15
+        },
+        "fixed_RTK_antenna__chord_error_pct": {
+          "n": 0,
+          "p": null,
+          "potential_chords": 15
+        }
+      },
+      "all_12__poses_chords": {
+        "LIO_centre_error_m": {
+          "n": 4,
+          "p": [
+            0.2174967047238574,
+            0.4034133506526661
+          ]
+        },
+        "LIO_camera_rot_error_deg": {
+          "n": 4,
+          "p": [
+            1.0966333430118156,
+            2.782852935190818
+          ]
+        },
+        "RTK_antenna_error_m": {
+          "n": 4,
+          "p": [
+            0.19043933076971123,
+            0.3846150486459574
+          ]
+        },
+        "requested_frames": 12,
+        "FAST_LIO_camera__chord_error_pct": {
+          "n": 6,
+          "p": [
+            2.8835781520713977,
+            9.161121067525379
+          ],
+          "potential_chords": 66
+        },
+        "fixed_RTK_antenna__chord_error_pct": {
+          "n": 6,
+          "p": [
+            2.4594917939106065,
+            9.41596916559353
+          ],
+          "potential_chords": 66
+        }
+      },
+      "without_known_role_exposure__poses_chords": {
+        "LIO_centre_error_m": {
+          "n": 2,
+          "p": [
+            0.2174967047238574,
+            0.28683032449532164
+          ]
+        },
+        "LIO_camera_rot_error_deg": {
+          "n": 2,
+          "p": [
+            1.031404459618542,
+            1.4913321637120234
+          ]
+        },
+        "RTK_antenna_error_m": {
+          "n": 2,
+          "p": [
+            0.14191422403025838,
+            0.21356845149554304
+          ]
+        },
+        "requested_frames": 7,
+        "FAST_LIO_camera__chord_error_pct": {
+          "n": 1,
+          "p": [
+            9.716258642830944,
+            9.716258642830944
+          ],
+          "potential_chords": 21
+        },
+        "fixed_RTK_antenna__chord_error_pct": {
+          "n": 1,
+          "p": [
+            10.149764451674548,
+            10.149764451674548
+          ],
+          "potential_chords": 21
+        }
+      }
+    },
+    "vendor_axis_calibrated": {
+      "early__0.5\u20133": {
+        "match_n": 8,
+        "frames_with_matches": 2,
+        "requested_frames": 2,
+        "p50_p95_m": [
+          0.40772526779887697,
+          0.5371728684016218
+        ],
+        "suspected_occlusion": 8,
+        "sensor_supported": 73,
+        "points_by_frame": {
+          "925": 4,
+          "929": 4
+        },
+        "passes_one_band": false
+      },
+      "bridge__0.5\u20133": {
+        "match_n": 0,
+        "frames_with_matches": 0,
+        "requested_frames": 4,
+        "p50_p95_m": null,
+        "suspected_occlusion": 0,
+        "sensor_supported": 3,
+        "points_by_frame": {
+          "945": 0,
+          "949": 0,
+          "953": 0,
+          "957": 0
+        },
+        "passes_one_band": false
+      },
+      "late__0.5\u20133": {
+        "match_n": 0,
+        "frames_with_matches": 0,
+        "requested_frames": 6,
+        "p50_p95_m": null,
+        "suspected_occlusion": 0,
+        "sensor_supported": 101,
+        "points_by_frame": {
+          "1064": 0,
+          "1068": 0,
+          "1072": 0,
+          "1076": 0,
+          "1080": 0
+        },
+        "passes_one_band": false
+      },
+      "all_12__0.5\u20133": {
+        "match_n": 8,
+        "frames_with_matches": 2,
+        "requested_frames": 12,
+        "p50_p95_m": [
+          0.40772526779887697,
+          0.5371728684016218
+        ],
+        "suspected_occlusion": 8,
+        "sensor_supported": 177,
+        "points_by_frame": {
+          "925": 4,
+          "929": 4,
+          "945": 0,
+          "949": 0,
+          "953": 0,
+          "957": 0,
+          "1064": 0,
+          "1068": 0,
+          "1072": 0,
+          "1076": 0,
+          "1080": 0
+        },
+        "passes_one_band": false
+      },
+      "without_known_role_exposure__0.5\u20133": {
+        "match_n": 8,
+        "frames_with_matches": 2,
+        "requested_frames": 7,
+        "p50_p95_m": [
+          0.40772526779887697,
+          0.5371728684016218
+        ],
+        "suspected_occlusion": 8,
+        "sensor_supported": 169,
+        "points_by_frame": {
+          "925": 4,
+          "929": 4,
+          "1068": 0,
+          "1072": 0,
+          "1076": 0,
+          "1080": 0
+        },
+        "passes_one_band": false
+      },
+      "early__3\u20138": {
+        "match_n": 34,
+        "frames_with_matches": 2,
+        "requested_frames": 2,
+        "p50_p95_m": [
+          0.3987177243970109,
+          0.665495411916225
+        ],
+        "suspected_occlusion": 25,
+        "sensor_supported": 212,
+        "points_by_frame": {
+          "925": 22,
+          "929": 12
+        },
+        "passes_one_band": false
+      },
+      "bridge__3\u20138": {
+        "match_n": 18,
+        "frames_with_matches": 2,
+        "requested_frames": 4,
+        "p50_p95_m": [
+          0.6506037015934466,
+          1.0540088906581657
+        ],
+        "suspected_occlusion": 16,
+        "sensor_supported": 96,
+        "points_by_frame": {
+          "945": 12,
+          "949": 6,
+          "953": 0,
+          "957": 0
+        },
+        "passes_one_band": false
+      },
+      "late__3\u20138": {
+        "match_n": 0,
+        "frames_with_matches": 0,
+        "requested_frames": 6,
+        "p50_p95_m": null,
+        "suspected_occlusion": 0,
+        "sensor_supported": 309,
+        "points_by_frame": {
+          "1064": 0,
+          "1068": 0,
+          "1072": 0,
+          "1076": 0,
+          "1080": 0
+        },
+        "passes_one_band": false
+      },
+      "all_12__3\u20138": {
+        "match_n": 52,
+        "frames_with_matches": 4,
+        "requested_frames": 12,
+        "p50_p95_m": [
+          0.4552563546112082,
+          0.9685697456330661
+        ],
+        "suspected_occlusion": 41,
+        "sensor_supported": 617,
+        "points_by_frame": {
+          "925": 22,
+          "929": 12,
+          "945": 12,
+          "949": 6,
+          "953": 0,
+          "957": 0,
+          "1064": 0,
+          "1068": 0,
+          "1072": 0,
+          "1076": 0,
+          "1080": 0
+        },
+        "passes_one_band": false
+      },
+      "without_known_role_exposure__3\u20138": {
+        "match_n": 34,
+        "frames_with_matches": 2,
+        "requested_frames": 7,
+        "p50_p95_m": [
+          0.3987177243970109,
+          0.665495411916225
+        ],
+        "suspected_occlusion": 25,
+        "sensor_supported": 455,
+        "points_by_frame": {
+          "925": 22,
+          "929": 12,
+          "1068": 0,
+          "1072": 0,
+          "1076": 0,
+          "1080": 0
+        },
+        "passes_one_band": false
+      },
+      "early__8\u201320": {
+        "match_n": 14,
+        "frames_with_matches": 2,
+        "requested_frames": 2,
+        "p50_p95_m": [
+          1.4643209702089657,
+          6.105114201365858
+        ],
+        "suspected_occlusion": 12,
+        "sensor_supported": 172,
+        "points_by_frame": {
+          "925": 8,
+          "929": 6
+        },
+        "passes_one_band": false
+      },
+      "bridge__8\u201320": {
+        "match_n": 23,
+        "frames_with_matches": 4,
+        "requested_frames": 4,
+        "p50_p95_m": [
+          1.5496791311423594,
+          9.523655181095483
+        ],
+        "suspected_occlusion": 22,
+        "sensor_supported": 141,
+        "points_by_frame": {
+          "945": 12,
+          "949": 2,
+          "953": 3,
+          "957": 6
+        },
+        "passes_one_band": false
+      },
+      "late__8\u201320": {
+        "match_n": 0,
+        "frames_with_matches": 0,
+        "requested_frames": 6,
+        "p50_p95_m": null,
+        "suspected_occlusion": 0,
+        "sensor_supported": 240,
+        "points_by_frame": {
+          "1064": 0,
+          "1068": 0,
+          "1072": 0,
+          "1076": 0,
+          "1080": 0
+        },
+        "passes_one_band": false
+      },
+      "all_12__8\u201320": {
+        "match_n": 37,
+        "frames_with_matches": 6,
+        "requested_frames": 12,
+        "p50_p95_m": [
+          1.5496791311423594,
+          9.48092509183553
+        ],
+        "suspected_occlusion": 34,
+        "sensor_supported": 553,
+        "points_by_frame": {
+          "925": 8,
+          "929": 6,
+          "945": 12,
+          "949": 2,
+          "953": 3,
+          "957": 6,
+          "1064": 0,
+          "1068": 0,
+          "1072": 0,
+          "1076": 0,
+          "1080": 0
+        },
+        "passes_one_band": false
+      },
+      "without_known_role_exposure__8\u201320": {
+        "match_n": 14,
+        "frames_with_matches": 2,
+        "requested_frames": 7,
+        "p50_p95_m": [
+          1.4643209702089657,
+          6.105114201365858
+        ],
+        "suspected_occlusion": 12,
+        "sensor_supported": 356,
+        "points_by_frame": {
+          "925": 8,
+          "929": 6,
+          "1068": 0,
+          "1072": 0,
+          "1076": 0,
+          "1080": 0
+        },
+        "passes_one_band": false
+      },
+      "early__poses_chords": {
+        "LIO_centre_error_m": {
+          "n": 2,
+          "p": [
+            0.05925366239273236,
+            0.0799446348512096
+          ]
+        },
+        "LIO_camera_rot_error_deg": {
+          "n": 2,
+          "p": [
+            1.272148737783392,
+            1.6952934521743774
+          ]
+        },
+        "RTK_antenna_error_m": {
+          "n": 2,
+          "p": [
+            0.032597462708211025,
+            0.0405293830739476
+          ]
+        },
+        "requested_frames": 2,
+        "FAST_LIO_camera__chord_error_pct": {
+          "n": 1,
+          "p": [
+            2.9841924982336954,
+            2.9841924982336954
+          ],
+          "potential_chords": 1
+        },
+        "fixed_RTK_antenna__chord_error_pct": {
+          "n": 1,
+          "p": [
+            2.6008681247825405,
+            2.6008681247825405
+          ],
+          "potential_chords": 1
+        }
+      },
+      "bridge__poses_chords": {
+        "LIO_centre_error_m": {
+          "n": 4,
+          "p": [
+            0.04908386629574085,
+            0.12016919524869599
+          ]
+        },
+        "LIO_camera_rot_error_deg": {
+          "n": 4,
+          "p": [
+            0.7808198916415758,
+            1.0050152853439953
+          ]
+        },
+        "RTK_antenna_error_m": {
+          "n": 4,
+          "p": [
+            0.06328314057308265,
+            0.1619395372882239
+          ]
+        },
+        "requested_frames": 4,
+        "FAST_LIO_camera__chord_error_pct": {
+          "n": 6,
+          "p": [
+            4.2761197086328195,
+            9.57806410347052
+          ],
+          "potential_chords": 6
+        },
+        "fixed_RTK_antenna__chord_error_pct": {
+          "n": 6,
+          "p": [
+            4.939924991173378,
+            9.950699642814643
+          ],
+          "potential_chords": 6
+        }
+      },
+      "late__poses_chords": {
+        "LIO_centre_error_m": {
+          "n": 6,
+          "p": [
+            0.42607490643533236,
+            0.4920055432588413
+          ]
+        },
+        "LIO_camera_rot_error_deg": {
+          "n": 6,
+          "p": [
+            2.7396268909485597,
+            3.324357687452718
+          ]
+        },
+        "RTK_antenna_error_m": {
+          "n": 6,
+          "p": [
+            0.9318906487266552,
+            1.0587010330224285
+          ]
+        },
+        "requested_frames": 6,
+        "FAST_LIO_camera__chord_error_pct": {
+          "n": 15,
+          "p": [
+            2.9498081500766604,
+            14.998799497898059
+          ],
+          "potential_chords": 15
+        },
+        "fixed_RTK_antenna__chord_error_pct": {
+          "n": 15,
+          "p": [
+            3.4898875864563195,
+            16.81648792194874
+          ],
+          "potential_chords": 15
+        }
+      },
+      "all_12__poses_chords": {
+        "LIO_centre_error_m": {
+          "n": 12,
+          "p": [
+            0.21060202717049167,
+            0.4860115157387438
+          ]
+        },
+        "LIO_camera_rot_error_deg": {
+          "n": 12,
+          "p": [
+            1.7523759824556449,
+            3.3185721244400326
+          ]
+        },
+        "RTK_antenna_error_m": {
+          "n": 12,
+          "p": [
+            0.4505304681832718,
+            1.0485763209921275
+          ]
+        },
+        "requested_frames": 12,
+        "FAST_LIO_camera__chord_error_pct": {
+          "n": 66,
+          "p": [
+            0.313698851101496,
+            10.479823908066916
+          ],
+          "potential_chords": 66
+        },
+        "fixed_RTK_antenna__chord_error_pct": {
+          "n": 66,
+          "p": [
+            0.43003218296516765,
+            10.641184898510382
+          ],
+          "potential_chords": 66
+        }
+      },
+      "without_known_role_exposure__poses_chords": {
+        "LIO_centre_error_m": {
+          "n": 7,
+          "p": [
+            0.41728440667939815,
+            0.4910065386721584
+          ]
+        },
+        "LIO_camera_rot_error_deg": {
+          "n": 7,
+          "p": [
+            2.065768659362799,
+            3.1804363957369186
+          ]
+        },
+        "RTK_antenna_error_m": {
+          "n": 7,
+          "p": [
+            0.9031134474994724,
+            1.0570135810173784
+          ]
+        },
+        "requested_frames": 7,
+        "FAST_LIO_camera__chord_error_pct": {
+          "n": 21,
+          "p": [
+            0.3754926309498474,
+            14.528360689917674
+          ],
+          "potential_chords": 21
+        },
+        "fixed_RTK_antenna__chord_error_pct": {
+          "n": 21,
+          "p": [
+            0.787394493311977,
+            16.81495210745777
+          ],
+          "potential_chords": 21
+        }
+      }
+    },
+    "vendor_trajectory": {
+      "early__0.5\u20133": {
+        "match_n": 0,
+        "frames_with_matches": 0,
+        "requested_frames": 2,
+        "p50_p95_m": null,
+        "suspected_occlusion": 0,
+        "sensor_supported": 73,
+        "points_by_frame": {
+          "925": 0,
+          "929": 0
+        },
+        "passes_one_band": false
+      },
+      "bridge__0.5\u20133": {
+        "match_n": 0,
+        "frames_with_matches": 0,
+        "requested_frames": 4,
+        "p50_p95_m": null,
+        "suspected_occlusion": 0,
+        "sensor_supported": 3,
+        "points_by_frame": {
+          "945": 0,
+          "949": 0,
+          "953": 0,
+          "957": 0
+        },
+        "passes_one_band": false
+      },
+      "late__0.5\u20133": {
+        "match_n": 0,
+        "frames_with_matches": 0,
+        "requested_frames": 6,
+        "p50_p95_m": null,
+        "suspected_occlusion": 0,
+        "sensor_supported": 101,
+        "points_by_frame": {
+          "1064": 0,
+          "1068": 0,
+          "1072": 0,
+          "1076": 0,
+          "1080": 0
+        },
+        "passes_one_band": false
+      },
+      "all_12__0.5\u20133": {
+        "match_n": 0,
+        "frames_with_matches": 0,
+        "requested_frames": 12,
+        "p50_p95_m": null,
+        "suspected_occlusion": 0,
+        "sensor_supported": 177,
+        "points_by_frame": {
+          "925": 0,
+          "929": 0,
+          "945": 0,
+          "949": 0,
+          "953": 0,
+          "957": 0,
+          "1064": 0,
+          "1068": 0,
+          "1072": 0,
+          "1076": 0,
+          "1080": 0
+        },
+        "passes_one_band": false
+      },
+      "without_known_role_exposure__0.5\u20133": {
+        "match_n": 0,
+        "frames_with_matches": 0,
+        "requested_frames": 7,
+        "p50_p95_m": null,
+        "suspected_occlusion": 0,
+        "sensor_supported": 169,
+        "points_by_frame": {
+          "925": 0,
+          "929": 0,
+          "1068": 0,
+          "1072": 0,
+          "1076": 0,
+          "1080": 0
+        },
+        "passes_one_band": false
+      },
+      "early__3\u20138": {
+        "match_n": 0,
+        "frames_with_matches": 0,
+        "requested_frames": 2,
+        "p50_p95_m": null,
+        "suspected_occlusion": 0,
+        "sensor_supported": 212,
+        "points_by_frame": {
+          "925": 0,
+          "929": 0
+        },
+        "passes_one_band": false
+      },
+      "bridge__3\u20138": {
+        "match_n": 0,
+        "frames_with_matches": 0,
+        "requested_frames": 4,
+        "p50_p95_m": null,
+        "suspected_occlusion": 0,
+        "sensor_supported": 96,
+        "points_by_frame": {
+          "945": 0,
+          "949": 0,
+          "953": 0,
+          "957": 0
+        },
+        "passes_one_band": false
+      },
+      "late__3\u20138": {
+        "match_n": 0,
+        "frames_with_matches": 0,
+        "requested_frames": 6,
+        "p50_p95_m": null,
+        "suspected_occlusion": 0,
+        "sensor_supported": 309,
+        "points_by_frame": {
+          "1064": 0,
+          "1068": 0,
+          "1072": 0,
+          "1076": 0,
+          "1080": 0
+        },
+        "passes_one_band": false
+      },
+      "all_12__3\u20138": {
+        "match_n": 0,
+        "frames_with_matches": 0,
+        "requested_frames": 12,
+        "p50_p95_m": null,
+        "suspected_occlusion": 0,
+        "sensor_supported": 617,
+        "points_by_frame": {
+          "925": 0,
+          "929": 0,
+          "945": 0,
+          "949": 0,
+          "953": 0,
+          "957": 0,
+          "1064": 0,
+          "1068": 0,
+          "1072": 0,
+          "1076": 0,
+          "1080": 0
+        },
+        "passes_one_band": false
+      },
+      "without_known_role_exposure__3\u20138": {
+        "match_n": 0,
+        "frames_with_matches": 0,
+        "requested_frames": 7,
+        "p50_p95_m": null,
+        "suspected_occlusion": 0,
+        "sensor_supported": 455,
+        "points_by_frame": {
+          "925": 0,
+          "929": 0,
+          "1068": 0,
+          "1072": 0,
+          "1076": 0,
+          "1080": 0
+        },
+        "passes_one_band": false
+      },
+      "early__8\u201320": {
+        "match_n": 10,
+        "frames_with_matches": 2,
+        "requested_frames": 2,
+        "p50_p95_m": [
+          1.7790184468788337,
+          3.0974145721218482
+        ],
+        "suspected_occlusion": 7,
+        "sensor_supported": 172,
+        "points_by_frame": {
+          "925": 6,
+          "929": 4
+        },
+        "passes_one_band": false
+      },
+      "bridge__8\u201320": {
+        "match_n": 6,
+        "frames_with_matches": 1,
+        "requested_frames": 4,
+        "p50_p95_m": [
+          4.27244345472383,
+          10.01177034314741
+        ],
+        "suspected_occlusion": 6,
+        "sensor_supported": 141,
+        "points_by_frame": {
+          "945": 6,
+          "949": 0,
+          "953": 0,
+          "957": 0
+        },
+        "passes_one_band": false
+      },
+      "late__8\u201320": {
+        "match_n": 0,
+        "frames_with_matches": 0,
+        "requested_frames": 6,
+        "p50_p95_m": null,
+        "suspected_occlusion": 0,
+        "sensor_supported": 240,
+        "points_by_frame": {
+          "1064": 0,
+          "1068": 0,
+          "1072": 0,
+          "1076": 0,
+          "1080": 0
+        },
+        "passes_one_band": false
+      },
+      "all_12__8\u201320": {
+        "match_n": 16,
+        "frames_with_matches": 3,
+        "requested_frames": 12,
+        "p50_p95_m": [
+          2.3686407100604927,
+          8.3504515363942
+        ],
+        "suspected_occlusion": 13,
+        "sensor_supported": 553,
+        "points_by_frame": {
+          "925": 6,
+          "929": 4,
+          "945": 6,
+          "949": 0,
+          "953": 0,
+          "957": 0,
+          "1064": 0,
+          "1068": 0,
+          "1072": 0,
+          "1076": 0,
+          "1080": 0
+        },
+        "passes_one_band": false
+      },
+      "without_known_role_exposure__8\u201320": {
+        "match_n": 10,
+        "frames_with_matches": 2,
+        "requested_frames": 7,
+        "p50_p95_m": [
+          1.7790184468788337,
+          3.0974145721218482
+        ],
+        "suspected_occlusion": 7,
+        "sensor_supported": 356,
+        "points_by_frame": {
+          "925": 6,
+          "929": 4,
+          "1068": 0,
+          "1072": 0,
+          "1076": 0,
+          "1080": 0
+        },
+        "passes_one_band": false
+      },
+      "early__poses_chords": {
+        "LIO_centre_error_m": {
+          "n": 2,
+          "p": [
+            0.05925366239273236,
+            0.0799446348512096
+          ]
+        },
+        "LIO_camera_rot_error_deg": {
+          "n": 2,
+          "p": [
+            24.421582861339687,
+            24.845325014494136
+          ]
+        },
+        "RTK_antenna_error_m": {
+          "n": 2,
+          "p": [
+            0.032597462708211025,
+            0.0405293830739476
+          ]
+        },
+        "requested_frames": 2,
+        "FAST_LIO_camera__chord_error_pct": {
+          "n": 1,
+          "p": [
+            2.9841924982336954,
+            2.9841924982336954
+          ],
+          "potential_chords": 1
+        },
+        "fixed_RTK_antenna__chord_error_pct": {
+          "n": 1,
+          "p": [
+            2.6008681247825405,
+            2.6008681247825405
+          ],
+          "potential_chords": 1
+        }
+      },
+      "bridge__poses_chords": {
+        "LIO_centre_error_m": {
+          "n": 4,
+          "p": [
+            0.04908386629574085,
+            0.12016919524869599
+          ]
+        },
+        "LIO_camera_rot_error_deg": {
+          "n": 4,
+          "p": [
+            23.312084306015286,
+            23.953722263301515
+          ]
+        },
+        "RTK_antenna_error_m": {
+          "n": 4,
+          "p": [
+            0.06328314057308265,
+            0.1619395372882239
+          ]
+        },
+        "requested_frames": 4,
+        "FAST_LIO_camera__chord_error_pct": {
+          "n": 6,
+          "p": [
+            4.2761197086328195,
+            9.57806410347052
+          ],
+          "potential_chords": 6
+        },
+        "fixed_RTK_antenna__chord_error_pct": {
+          "n": 6,
+          "p": [
+            4.939924991173378,
+            9.950699642814643
+          ],
+          "potential_chords": 6
+        }
+      },
+      "late__poses_chords": {
+        "LIO_centre_error_m": {
+          "n": 6,
+          "p": [
+            0.42607490643533236,
+            0.4920055432588413
+          ]
+        },
+        "LIO_camera_rot_error_deg": {
+          "n": 6,
+          "p": [
+            25.803790783453962,
+            26.036757901035582
+          ]
+        },
+        "RTK_antenna_error_m": {
+          "n": 6,
+          "p": [
+            0.9318906487266552,
+            1.0587010330224285
+          ]
+        },
+        "requested_frames": 6,
+        "FAST_LIO_camera__chord_error_pct": {
+          "n": 15,
+          "p": [
+            2.9498081500766604,
+            14.998799497898059
+          ],
+          "potential_chords": 15
+        },
+        "fixed_RTK_antenna__chord_error_pct": {
+          "n": 15,
+          "p": [
+            3.4898875864563195,
+            16.81648792194874
+          ],
+          "potential_chords": 15
+        }
+      },
+      "all_12__poses_chords": {
+        "LIO_centre_error_m": {
+          "n": 12,
+          "p": [
+            0.21060202717049167,
+            0.4860115157387438
+          ]
+        },
+        "LIO_camera_rot_error_deg": {
+          "n": 12,
+          "p": [
+            24.667807715722912,
+            25.995843104606063
+          ]
+        },
+        "RTK_antenna_error_m": {
+          "n": 12,
+          "p": [
+            0.4505304681832718,
+            1.0485763209921275
+          ]
+        },
+        "requested_frames": 12,
+        "FAST_LIO_camera__chord_error_pct": {
+          "n": 66,
+          "p": [
+            0.313698851101496,
+            10.479823908066916
+          ],
+          "potential_chords": 66
+        },
+        "fixed_RTK_antenna__chord_error_pct": {
+          "n": 66,
+          "p": [
+            0.43003218296516765,
+            10.641184898510382
+          ],
+          "potential_chords": 66
+        }
+      },
+      "without_known_role_exposure__poses_chords": {
+        "LIO_centre_error_m": {
+          "n": 7,
+          "p": [
+            0.41728440667939815,
+            0.4910065386721584
+          ]
+        },
+        "LIO_camera_rot_error_deg": {
+          "n": 7,
+          "p": [
+            24.892407475955743,
+            25.901184372998596
+          ]
+        },
+        "RTK_antenna_error_m": {
+          "n": 7,
+          "p": [
+            0.9031134474994724,
+            1.0570135810173784
+          ]
+        },
+        "requested_frames": 7,
+        "FAST_LIO_camera__chord_error_pct": {
+          "n": 21,
+          "p": [
+            0.3754926309498474,
+            14.528360689917674
+          ],
+          "potential_chords": 21
+        },
+        "fixed_RTK_antenna__chord_error_pct": {
+          "n": 21,
+          "p": [
+            0.787394493311977,
+            16.81495210745777
+          ],
+          "potential_chords": 21
+        }
+      }
+    }
+  }
+}

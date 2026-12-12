@@ -1,0 +1,523 @@
+{
+  "old_frames": 453,
+  "new_frames": 91,
+  "train": 362,
+  "legacy_holdout": 91,
+  "raw_input_sha256_verified": 364,
+  "overlap_between_new_and_all_historical": {
+    "rgb": 0,
+    "depth": 0
+  },
+  "new_train": 0,
+  "same_training_steps": 2000,
+  "pose_max_abs_delta": {
+    "rgb": 0.0,
+    "depth": 0.0
+  },
+  "nearest_train_rgb_ms": [
+    28.950929641723633,
+    35.13193130493164,
+    64.11600112915039
+  ],
+  "asset_and_input_sha256": {
+    "/home/dongxianghong/projects/fly2twin_work/phase9_completion_20261211/t3_holdout_001/frames.csv": "caefef409039aa971df4cf088d7cca304482677c8cac8ad4b3d3d169f90efdb9",
+    "/home/dongxianghong/projects/fly2twin_work/phase9_completion_20261211/t3_holdout_001/survey.npz": "9ef77fe14d7496a395f353329e4cf38edce3523be1fc98376ad378c91779531a",
+    "/home/dongxianghong/projects/fly2twin_work/phase2_20261201/m6_public_rgbd_01/survey/frames.csv": "0fe12993a31a40a589849024e4ad4d244c8e206a9c1602f4921517657ceea701",
+    "/home/dongxianghong/projects/fly2twin_work/phase2_20261201/m6_public_rgbd_01/survey/survey.npz": "a82582a9032de8676b5d3d8b97a7203ef5fb3150d88104f5000dab6ce08969ef",
+    "/home/dongxianghong/projects/fly2twin_work/phase2_20261201/m6_public_rgbd_01/survey/registered_rgbd_tsdf.ply": "d458d60651ba3684fec98a2b730be7d0d0c3ab7833905f431fc682937401de9c",
+    "/home/dongxianghong/projects/fly2twin_work/phase9_20261211/visual_t2_001/export/gaussians.ply": "7d2082fd71030dd6f00e1846a376d2db6b0a9dd522c804c7bc946cd003419e6e",
+    "/home/dongxianghong/projects/fly2twin_work/phase9_20261211/visual_t2_001/export/cloud.ply": "d9532d282b75f53183f0714dee32ec33a926c519034141aaa1141a12c6eec399",
+    "/home/dongxianghong/projects/fly2twin_work/phase9_20261211/visual_t2_001/export/scene.json": "da0780580214f2f46f97febcae86948a03fef6f7863a467af106e66ee9398f99",
+    "/home/dongxianghong/projects/fly2twin_work/phase9_20261211/visual_t2_001/export/cameras.npz": "7a585ac3beb402c3fc5e3e195a380bde48ac53fcb5243543efedfcd4d52b7322",
+    "/home/dongxianghong/projects/fly2twin_work/phase9_completion_20261211/t3_fit_001/export/gaussians.ply": "2ce29a5d9d55c0195d02b203e5ce4464a6523e658864c12d2451ed0472ad405d",
+    "/home/dongxianghong/projects/fly2twin_work/phase9_completion_20261211/t3_fit_001/export/cloud.ply": "d9532d282b75f53183f0714dee32ec33a926c519034141aaa1141a12c6eec399",
+    "/home/dongxianghong/projects/fly2twin_work/phase9_completion_20261211/t3_fit_001/export/scene.json": "e5615fb1bc1d1c98d77df74b04f1208eb29c60d8cb5c10962f957e3ca74633e1",
+    "/home/dongxianghong/projects/fly2twin_work/phase9_completion_20261211/t3_fit_001/export/cameras.npz": "7a585ac3beb402c3fc5e3e195a380bde48ac53fcb5243543efedfcd4d52b7322"
+  },
+  "extra": {
+    "arms": {
+      "T0": {
+        "depth_common_n": 5088572,
+        "depth_valid_n": 5262252,
+        "own_coverage": 0.9892388277870388,
+        "own_n": 5205624,
+        "common_p50_p90_m": [
+          0.01522153615951538,
+          0.08557173013687147
+        ],
+        "pair_p50_p90_m": [
+          0.015456318855285645,
+          0.09647314548492436
+        ],
+        "nn1_p50_p90_m": [
+          0.016289088380310558,
+          0.053997466437578454
+        ],
+        "nn2_p50_p90_m": [
+          0.016266068806337595,
+          0.052633121446330845
+        ],
+        "tsdf_p50_p90_m": [
+          5.960464477539063e-08,
+          2.384185791015625e-07
+        ],
+        "psnr_db": 15.024182575421914,
+        "lpips_alex": 0.4522051447695428,
+        "worst_psnr": {
+          "frame": 79,
+          "p50": 0.018174171447753906,
+          "p90": 0.07221431732177741,
+          "psnr": 8.623612158547392,
+          "lpips": 0.5135728120803833,
+          "own": 43437,
+          "common": 43258,
+          "measured": 43731
+        },
+        "worst_depth_p90": {
+          "frame": 13,
+          "p50": 0.030278563499450684,
+          "p90": 0.375710129737854,
+          "psnr": 11.357935566295756,
+          "lpips": 0.5758674740791321,
+          "own": 51117,
+          "common": 51096,
+          "measured": 51625
+        },
+        "visible_points_n": 140678
+      },
+      "T2": {
+        "depth_common_n": 5088572,
+        "depth_valid_n": 5262252,
+        "own_coverage": 0.982233652056192,
+        "own_n": 5168761,
+        "common_p50_p90_m": [
+          0.0871347188949585,
+          0.23788272142410283
+        ],
+        "pair_p50_p90_m": [
+          0.08745092153549194,
+          0.24003930091857928
+        ],
+        "nn1_p50_p90_m": [
+          0.05976017068407834,
+          0.1557484025744214
+        ],
+        "nn2_p50_p90_m": [
+          0.05083521793361341,
+          0.12160307783471988
+        ],
+        "tsdf_p50_p90_m": [
+          0.05760078690946102,
+          0.1475552722811699
+        ],
+        "psnr_db": 18.892988422089477,
+        "lpips_alex": 0.27545972086571074,
+        "worst_psnr": {
+          "frame": 70,
+          "p50": 0.14326822757720947,
+          "p90": 0.5106135606765747,
+          "psnr": 12.77551120178437,
+          "lpips": 0.35108432173728943,
+          "own": 42105,
+          "common": 41676,
+          "measured": 42237
+        },
+        "worst_depth_p90": {
+          "frame": 50,
+          "p50": 0.12933623790740967,
+          "p90": 0.613184762001038,
+          "psnr": 18.607336157751654,
+          "lpips": 0.26554134488105774,
+          "own": 54815,
+          "common": 51578,
+          "measured": 55896
+        },
+        "visible_points_n": 140678
+      },
+      "T3": {
+        "depth_common_n": 5088572,
+        "depth_valid_n": 5262252,
+        "own_coverage": 0.9843707598951932,
+        "own_n": 5180007,
+        "common_p50_p90_m": [
+          0.03661823272705078,
+          0.13816654682159424
+        ],
+        "pair_p50_p90_m": [
+          0.03685331344604492,
+          0.14037513732910156
+        ],
+        "nn1_p50_p90_m": [
+          0.032345629799106025,
+          0.08965225982784975
+        ],
+        "nn2_p50_p90_m": [
+          0.030059840377590914,
+          0.07024762649460345
+        ],
+        "tsdf_p50_p90_m": [
+          0.02447561454027891,
+          0.07690020427107813
+        ],
+        "psnr_db": 18.978429540321727,
+        "lpips_alex": 0.2640001829508897,
+        "worst_psnr": {
+          "frame": 70,
+          "p50": 0.05572187900543213,
+          "p90": 0.42685365676879883,
+          "psnr": 12.965958405401768,
+          "lpips": 0.33886775374412537,
+          "own": 41999,
+          "common": 41676,
+          "measured": 42237
+        },
+        "worst_depth_p90": {
+          "frame": 70,
+          "p50": 0.05572187900543213,
+          "p90": 0.42685365676879883,
+          "psnr": 12.965958405401768,
+          "lpips": 0.33886775374412537,
+          "own": 41999,
+          "common": 41676,
+          "measured": 42237
+        },
+        "visible_points_n": 140678
+      }
+    },
+    "paired": {
+      "minimum_common_p50_improvement_fraction": 0.5797515250930652,
+      "maximum_own_depth_coverage_drop": -0.002137107839001229,
+      "maximum_common_p90_increase_m": -0.09971617460250859,
+      "maximum_rgb_psnr_decrease_db": -0.08544111823225009,
+      "maximum_lpips_alex_increase": -0.011459537914821072
+    },
+    "gates": {
+      "minimum_common_p50_improvement_fraction": true,
+      "maximum_own_depth_coverage_drop": true,
+      "maximum_common_p90_increase_m": true,
+      "maximum_rgb_psnr_decrease_db": true,
+      "maximum_lpips_alex_increase": true
+    },
+    "max_delta_from_producer_per_frame": {
+      "PSNR": 1.917365189285647e-06,
+      "LPIPS": 0,
+      "depth_P50_m": 0,
+      "depth_P90_m": 0,
+      "own_count": 0,
+      "common_count": 0,
+      "measured_count": 0
+    },
+    "worst_P50_deterioration": {
+      "T0": {
+        "frame": 78,
+        "p50": 0.04043698310852051,
+        "p90": 0.20661303997039793,
+        "psnr": 14.553897335855728,
+        "lpips": 0.4636814594268799,
+        "own": 59144,
+        "common": 57755,
+        "measured": 59311
+      },
+      "T2": {
+        "frame": 78,
+        "p50": 0.03093773126602173,
+        "p90": 0.12516181468963622,
+        "psnr": 15.352404698075235,
+        "lpips": 0.32754379510879517,
+        "own": 58066,
+        "common": 57755,
+        "measured": 59311
+      },
+      "T3": {
+        "frame": 78,
+        "p50": 0.03143876791000366,
+        "p90": 0.14014973640441894,
+        "psnr": 15.323814508237062,
+        "lpips": 0.32015007734298706,
+        "own": 58157,
+        "common": 57755,
+        "measured": 59311
+      }
+    },
+    "worst_psnr_deterioration": {
+      "T0": {
+        "frame": 56,
+        "p50": 0.01187044382095337,
+        "p90": 0.023624181747436523,
+        "psnr": 16.629518934953815,
+        "lpips": 0.4924854040145874,
+        "own": 62902,
+        "common": 62896,
+        "measured": 64051
+      },
+      "T2": {
+        "frame": 56,
+        "p50": 0.14425742626190186,
+        "p90": 0.19744139909744263,
+        "psnr": 22.526459727773968,
+        "lpips": 0.3623955249786377,
+        "own": 64034,
+        "common": 62896,
+        "measured": 64051
+      },
+      "T3": {
+        "frame": 56,
+        "p50": 0.03574371337890625,
+        "p90": 0.0949566662311554,
+        "psnr": 21.203049453036115,
+        "lpips": 0.35023069381713867,
+        "own": 64051,
+        "common": 62896,
+        "measured": 64051
+      }
+    },
+    "per_frame_improved": {
+      "p50": 90,
+      "p90": 90,
+      "lpips": 78
+    }
+  },
+  "legacy": {
+    "arms": {
+      "T0": {
+        "depth_common_n": 5100720,
+        "depth_valid_n": 5277019,
+        "own_coverage": 0.9879013132224841,
+        "own_n": 5213174,
+        "common_p50_p90_m": [
+          0.015695691108703613,
+          0.08723081350326545
+        ],
+        "pair_p50_p90_m": [
+          0.015964269638061523,
+          0.09973465204238907
+        ],
+        "nn1_p50_p90_m": [
+          0.01678932017186931,
+          0.05445428966301949
+        ],
+        "nn2_p50_p90_m": [
+          0.016770685522695596,
+          0.05312185232598682
+        ],
+        "tsdf_p50_p90_m": [
+          5.960464477539063e-08,
+          2.384185791015625e-07
+        ],
+        "psnr_db": 15.001840083462767,
+        "lpips_alex": 0.4541505732379117,
+        "worst_psnr": {
+          "frame": 397,
+          "p50": 0.027832746505737305,
+          "p90": 0.08017115592956553,
+          "psnr": 9.081333858380349,
+          "lpips": 0.5706633925437927,
+          "own": 43131,
+          "common": 43023,
+          "measured": 44448
+        },
+        "worst_depth_p90": {
+          "frame": 67,
+          "p50": 0.04980325698852539,
+          "p90": 0.3803596019744873,
+          "psnr": 10.525355409146593,
+          "lpips": 0.6304245591163635,
+          "own": 50435,
+          "common": 50417,
+          "measured": 51285
+        },
+        "visible_points_n": 140996
+      },
+      "T2": {
+        "depth_common_n": 5100720,
+        "depth_valid_n": 5277019,
+        "own_coverage": 0.982871958581161,
+        "own_n": 5186634,
+        "common_p50_p90_m": [
+          0.08578991889953613,
+          0.2333923101425175
+        ],
+        "pair_p50_p90_m": [
+          0.0861748456954956,
+          0.23615643978118905
+        ],
+        "nn1_p50_p90_m": [
+          0.05905893524938598,
+          0.1537767789225794
+        ],
+        "nn2_p50_p90_m": [
+          0.05030777423845317,
+          0.11927666682342218
+        ],
+        "tsdf_p50_p90_m": [
+          0.05754675902426243,
+          0.14690687507390976
+        ],
+        "psnr_db": 18.95205443397926,
+        "lpips_alex": 0.28212065536242265,
+        "worst_psnr": {
+          "frame": 327,
+          "p50": 0.050165653228759766,
+          "p90": 0.1365736484527588,
+          "psnr": 14.275510140655312,
+          "lpips": 0.37903884053230286,
+          "own": 56309,
+          "common": 53787,
+          "measured": 62630
+        },
+        "worst_depth_p90": {
+          "frame": 72,
+          "p50": 0.12662553787231445,
+          "p90": 0.5313413143157959,
+          "psnr": 14.5092295905852,
+          "lpips": 0.3572198748588562,
+          "own": 47658,
+          "common": 47472,
+          "measured": 48583
+        },
+        "visible_points_n": 140996
+      },
+      "T3": {
+        "depth_common_n": 5100720,
+        "depth_valid_n": 5277019,
+        "own_coverage": 0.9848315876823639,
+        "own_n": 5196975,
+        "common_p50_p90_m": [
+          0.036275267601013184,
+          0.13648390769958496
+        ],
+        "pair_p50_p90_m": [
+          0.03655397891998291,
+          0.13916103839874272
+        ],
+        "nn1_p50_p90_m": [
+          0.032064845741887234,
+          0.08874711302803083
+        ],
+        "nn2_p50_p90_m": [
+          0.029825813528129172,
+          0.06963094340365951
+        ],
+        "tsdf_p50_p90_m": [
+          0.024504240602254868,
+          0.0764256976544857
+        ],
+        "psnr_db": 19.058785675993906,
+        "lpips_alex": 0.2688070109912327,
+        "worst_psnr": {
+          "frame": 327,
+          "p50": 0.02373480796813965,
+          "p90": 0.08867204189300537,
+          "psnr": 14.192580946775898,
+          "lpips": 0.3520234227180481,
+          "own": 55770,
+          "common": 53787,
+          "measured": 62630
+        },
+        "worst_depth_p90": {
+          "frame": 72,
+          "p50": 0.08213603496551514,
+          "p90": 0.3783456563949586,
+          "psnr": 14.478482982197988,
+          "lpips": 0.3336448669433594,
+          "own": 47793,
+          "common": 47472,
+          "measured": 48583
+        },
+        "visible_points_n": 140996
+      }
+    },
+    "paired": {
+      "minimum_common_p50_improvement_fraction": 0.5771616517845977,
+      "maximum_own_depth_coverage_drop": -0.001959629101202842,
+      "maximum_common_p90_increase_m": -0.09690840244293253,
+      "maximum_rgb_psnr_decrease_db": -0.10673124201464645,
+      "maximum_lpips_alex_increase": -0.013313644371189925
+    },
+    "gates": {
+      "minimum_common_p50_improvement_fraction": true,
+      "maximum_own_depth_coverage_drop": true,
+      "maximum_common_p90_increase_m": true,
+      "maximum_rgb_psnr_decrease_db": true,
+      "maximum_lpips_alex_increase": true
+    },
+    "max_delta_from_producer_per_frame": {
+      "PSNR": 2.3746764981069646e-06,
+      "LPIPS": 0,
+      "depth_P50_m": 0,
+      "depth_P90_m": 0,
+      "own_count": 0,
+      "common_count": 0,
+      "measured_count": 0
+    },
+    "worst_P50_deterioration": {
+      "T0": {
+        "frame": 387,
+        "p50": 0.021662473678588867,
+        "p90": 0.07484530210494997,
+        "psnr": 16.24112772529748,
+        "lpips": 0.47440671920776367,
+        "own": 54946,
+        "common": 53982,
+        "measured": 55972
+      },
+      "T2": {
+        "frame": 387,
+        "p50": 0.027625948190689087,
+        "p90": 0.07333518266677859,
+        "psnr": 18.722601655401863,
+        "lpips": 0.2759856581687927,
+        "own": 55078,
+        "common": 53982,
+        "measured": 55972
+      },
+      "T3": {
+        "frame": 387,
+        "p50": 0.025657862424850464,
+        "p90": 0.06424472928047183,
+        "psnr": 18.794067267962646,
+        "lpips": 0.2672477662563324,
+        "own": 55465,
+        "common": 53982,
+        "measured": 55972
+      }
+    },
+    "worst_psnr_deterioration": {
+      "T0": {
+        "frame": 282,
+        "p50": 0.014447331428527832,
+        "p90": 0.06220026016235353,
+        "psnr": 17.30603932953121,
+        "lpips": 0.5472174882888794,
+        "own": 62292,
+        "common": 62287,
+        "measured": 63368
+      },
+      "T2": {
+        "frame": 282,
+        "p50": 0.13851886987686157,
+        "p90": 0.18569808006286623,
+        "psnr": 21.827541966176,
+        "lpips": 0.47149908542633057,
+        "own": 63368,
+        "common": 62287,
+        "measured": 63368
+      },
+      "T3": {
+        "frame": 282,
+        "p50": 0.034310340881347656,
+        "p90": 0.09359276294708252,
+        "psnr": 21.2417306536745,
+        "lpips": 0.4409848153591156,
+        "own": 63361,
+        "common": 62287,
+        "measured": 63368
+      }
+    },
+    "per_frame_improved": {
+      "p50": 91,
+      "p90": 90,
+      "lpips": 77
+    }
+  }
+}

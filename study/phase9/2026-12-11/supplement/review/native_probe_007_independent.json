@@ -1,0 +1,43 @@
+{
+  "cube_center__cube_shifted": {
+    "pixels": 76800,
+    "changed_fraction_any": 1.0,
+    "changed_fraction_gt_8": 0.9851171875,
+    "changed_fraction_gt_12": 0.8960546875,
+    "changed_fraction_gt_20": 0.8895963541666667,
+    "sha256": [
+      "ead9aadca5094de1fc6a903dce9f714c0dff922784335132821c81f7e3532483",
+      "5da325784da715086e1a7f5c75c5223fe111ca29325d87f486079924560f2ea6"
+    ],
+    "std": [
+      57.30604475238159,
+      21.19245821742111
+    ]
+  },
+  "gaussian_hidden__gaussian_visible": {
+    "pixels": 76800,
+    "changed_fraction_any": 0.016822916666666667,
+    "changed_fraction_gt_8": 1.3020833333333334e-05,
+    "changed_fraction_gt_12": 1.3020833333333334e-05,
+    "changed_fraction_gt_20": 0.0,
+    "sha256": [
+      "d4ba177037a73e40b4071ce7897f088771eab03984d36bfa04e495f68d12f1f8",
+      "94fae58397fad431629a8a7526508dcd667bb80e1a189c9c6cc3fe866226d7b3"
+    ],
+    "std": [
+      14.472543666684212,
+      14.487230832947438
+    ],
+    "count_max_rgb_change_gt_12": 1,
+    "max_diff": 13,
+    "changed_pixel_count_any": 1292
+  },
+  "same_camera_measured_surface": {
+    "std": 67.94856291751039,
+    "sha256": "749666ef5b237f2c789ba0db2869b9bf473595815b4c70c4c9838eb145447ef3",
+    "width_height": [
+      320,
+      240
+    ]
+  }
+}

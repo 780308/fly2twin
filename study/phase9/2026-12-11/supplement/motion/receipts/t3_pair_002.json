@@ -1,0 +1,109 @@
+{
+  "status": "PASS",
+  "T0": {
+    "scored_values": {
+      "contact_rows": 0,
+      "guard_stops": 0,
+      "path_length_m": 1.5171121611580691,
+      "rmse_m": 0.006055398567245797,
+      "min_clearance_m": 0.14509195219299376,
+      "finish_xy_error_m": 0.01379981845050872,
+      "terminal_speed_m_s": 0.0007778379486379003,
+      "terminal_yaw_rate_rad_s": 0.007123490795493126,
+      "support_fraction": 1.0,
+      "slip_p95": 0.22503030658567616,
+      "waypoints": 2,
+      "expected_waypoints": 2
+    },
+    "gates": {
+      "engine_pass": true,
+      "physics_rate": true,
+      "positive_non_support_contacts": true,
+      "guard_stops": true,
+      "clearance": true,
+      "terminal_distance": true,
+      "terminal_speed": true,
+      "terminal_turn": true,
+      "settled_support": true,
+      "route_complete": true
+    }
+  },
+  "T3": {
+    "scored_values": {
+      "contact_rows": 0,
+      "guard_stops": 0,
+      "path_length_m": 1.5171121611580691,
+      "rmse_m": 0.006055398567245797,
+      "min_clearance_m": 0.14509195219299376,
+      "finish_xy_error_m": 0.01379981845050872,
+      "terminal_speed_m_s": 0.0007778379486379003,
+      "terminal_yaw_rate_rad_s": 0.007123490795493126,
+      "support_fraction": 1.0,
+      "slip_p95": 0.22503030658567616,
+      "waypoints": 2,
+      "expected_waypoints": 2
+    },
+    "gates": {
+      "engine_pass": true,
+      "physics_rate": true,
+      "positive_non_support_contacts": true,
+      "guard_stops": true,
+      "clearance": true,
+      "terminal_distance": true,
+      "terminal_speed": true,
+      "terminal_turn": true,
+      "settled_support": true,
+      "route_complete": true
+    }
+  },
+  "deltas": {
+    "rmse_increase_m": 0.0,
+    "goal_increase_m": 0.0,
+    "path_length_delta": 0.0,
+    "slip_p95_increase": 0.0
+  },
+  "paired_gates": {
+    "rmse": true,
+    "terminal_error": true,
+    "path_length": true,
+    "slip_p95": true
+  },
+  "same_physics_inputs": {
+    "same_physics_files": true,
+    "same_case": true,
+    "same_controller": true,
+    "same_initial_pose": true
+  },
+  "raw_hash_matches": {
+    "trajectory_tum_patrol.csv": {
+      "same": true,
+      "T0_sha256": "0a2015359411246d2213b7877062574a4a1bdd24deb097934c81a07a8d20b59a",
+      "T3_sha256": "0a2015359411246d2213b7877062574a4a1bdd24deb097934c81a07a8d20b59a"
+    },
+    "contacts_tum_patrol.csv": {
+      "same": true,
+      "T0_sha256": "9f289d93c5f5dbd9c036c090f0fa5630044c76f54e836c88360559390ee40bc5",
+      "T3_sha256": "9f289d93c5f5dbd9c036c090f0fa5630044c76f54e836c88360559390ee40bc5"
+    },
+    "rigid_link_poses.jsonl": {
+      "same": true,
+      "T0_sha256": "1e24fcd80edf7a179097250ec0de22ca85febe1665ea25cc4f611ca38babc1a7",
+      "T3_sha256": "1e24fcd80edf7a179097250ec0de22ca85febe1665ea25cc4f611ca38babc1a7"
+    },
+    "costmaps_before_after.npz": {
+      "same": true,
+      "T0_sha256": "c1f0975078aa26ac45b599474a73da34b5635bc5ed70f1af225896fd70f472ad",
+      "T3_sha256": "c1f0975078aa26ac45b599474a73da34b5635bc5ed70f1af225896fd70f472ad"
+    },
+    "events.json": {
+      "same": true,
+      "T0_sha256": "66d13e425ad6be9976451e8b594361faf0f0b79f12ec797129d0d6e4fe09bede",
+      "T3_sha256": "66d13e425ad6be9976451e8b594361faf0f0b79f12ec797129d0d6e4fe09bede"
+    }
+  },
+  "gates_sha256": "903b9fa75d95cf4195d12440000528f25ac9848267343231f65d5b7156c2ef05",
+  "input_runs": [
+    "eng_t0_physx_001",
+    "native_t3_physx_002"
+  ]
+}

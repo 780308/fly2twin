@@ -1,0 +1,32 @@
+{
+  "frames": 482,
+  "fixed_camera": true,
+  "scope": "Every native full RGB pixel, including live CAD and unmodelled/occluded pixels; these two surveyed training views are correlated.",
+  "output": "No spatial or photometric alignment; per-frame RGB PSNR against the original training camera.",
+  "camera_means": {
+    "275": {
+      "t0_db": 8.875675635676751,
+      "surface_db": 9.827534365985766,
+      "pixel_change_over_12_fraction": 0.4061444227430555,
+      "projected_pixels": 304584.0,
+      "projected_changed12": 0.4096240920220512,
+      "outside_changed12": 0.001002378525314305,
+      "projected_mae8": 9.20240994559394,
+      "outside_mae8": 0.36999235219425625,
+      "frames": 90,
+      "t0_hold_change_fraction_median": 4.8828125e-06
+    },
+    "94": {
+      "t0_db": 13.497770290310617,
+      "surface_db": 14.205753061441655,
+      "pixel_change_over_12_fraction": 0.3398083662175808,
+      "projected_pixels": 301359.0,
+      "projected_changed12": 0.34635922400776187,
+      "outside_changed12": 0.0018251522488810625,
+      "projected_mae8": 10.546684907407176,
+      "outside_mae8": 0.7471036614508045,
+      "frames": 392,
+      "t0_hold_change_fraction_median": 0.0
+    }
+  }
+}

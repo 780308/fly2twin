@@ -31,6 +31,26 @@ FAILURES = {
     "completion_http_001": "HTTP 200 startup only; process ended",
     "completion_http_002": "HTTP 200 local preview; availability limited to serving process",
 }
+OUTCOMES = {
+    "t3_fit_001": "completed before interruption: 2000 steps, 977383 SH3 Gaussians",
+    "t3_eval_001_score": "PASS: 5/5 preregistered visual gates on 91 new frames",
+    "t3_spz_001": "PASS: lossy SPZ decoded and independently checked against full PLY",
+    "native_t3_physx_001": "PASS: 1.517112 m, 2408 states",
+    "native_t3_physx_002": "PASS: 1.517112 m independent repeat",
+    "native_t3_pair_001": "PASS: T0/T3 absolute and paired motion gates",
+    "native_t3_pair_002": "PASS: independent repeat of matched motion",
+    "native_t0_film_001": "PASS: 482 native frames on measured scene",
+    "native_t3_surface_film_001": "PASS: 482 native frames on measured surface with local T3 colors",
+    "floor9_002": "completed: both windows fail all four calibration gates",
+    "floor9_003": "reproduced: diagnosed; RGB-LiDAR binding blocked",
+    "outdoor_cpu_002": "completed: local scale partial, joint navigation blocked",
+    "outdoor_cpu_003": "reproduced: 88 point archives identical",
+    "review_001": "raw image binding and breakpoint clock checks completed",
+    "review_002": "independent numerical, raw sensor, solver, visibility and bundle readback completed",
+    "completion_delivery_003": "PASS: 1424 checksums, offline HTTP and relocated assets",
+    "completion_archive_001": "PASS: ZIP CRC and SHA",
+    "completion_http_003": "HTTP 200, 24-hour loopback preview",
+}
 WITNESSES = (
     "receipt.json", "probe_receipt.json", "probe_exception.txt", "capture_receipt.json",
     "composition_receipt.json", "motion_pair.json", "physics_validation.json", "media_receipt.json",
@@ -135,15 +155,17 @@ def register(history, root):
         when = witness.stat().st_mtime if witness else folder.stat().st_mtime
         start = recorded.get("started_at_utc") or read(folder,"start_utc.txt")
         finish = recorded.get("finished_at_utc") or read(folder,"finish_utc.txt","end_utc.txt")
-        base = recorded.get("source_head") or read(folder,"git_sha.txt","source_commit.txt")
+        sensor = load(first_file(folder, ("high/capture_receipt.json", "results.json")))
+        base = (recorded.get("source_head") or read(folder,"git_sha.txt","source_commit.txt")
+                or sensor.get("commit") or sensor.get("git"))
         provenance = "per-run recorded HEAD; see working-source fingerprints"
         if not base:
             # copy2 preserves source mtimes, so use the run directory when metadata is missing.
             asof = start or utc(folder.stat().st_mtime)
             base = subprocess.check_output(["git","-C",str(REPO),"rev-list","-1","--before="+asof,"HEAD"],text=True).strip()
             provenance = "branch commit inferred at directory timestamp; recipe and working-source hashes govern"
-        environment = wrapper or first_file(folder, ("image_id.txt","isaac_image_id.txt","high/capture_receipt.json","frozen_execution.json","docker.txt"))
-        row = dict(run_id="completion/"+name, base_source_commit=base, status=FAILURES.get(name, "recorded"),
+        environment = wrapper or first_file(folder, ("image_id.txt","isaac_image_id.txt","high/capture_receipt.json","results.json","docker.txt"))
+        row = dict(run_id="completion/"+name, base_source_commit=base, status=FAILURES.get(name, OUTCOMES.get(name, "recorded")),
                    commit_provenance=provenance, start_utc=start, finish_utc=finish,
                    last_evidence_utc=utc(when), witness_mtime_utc=utc(when),
                    command_or_recipe=recorded.get("command") or read(folder,"command.sh") or str(instructions.relative_to(REPO)),

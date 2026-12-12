@@ -1,0 +1,113 @@
+{
+  "T2": {
+    "model": {
+      "n": 906517,
+      "properties": 62,
+      "SHA256": "7d2082fd71030dd6f00e1846a376d2db6b0a9dd522c804c7bc946cd003419e6e",
+      "file_bytes": 224817747,
+      "trailing_bytes": 0,
+      "has_all_finite_positions": true
+    },
+    "initial_cloud": {
+      "n": 18768,
+      "properties": 6,
+      "SHA256": "d9532d282b75f53183f0714dee32ec33a926c519034141aaa1141a12c6eec399",
+      "file_bytes": 281699,
+      "trailing_bytes": 0,
+      "has_all_finite_positions": true
+    },
+    "visible_depth_points": {
+      "n": 111166,
+      "properties": 6,
+      "SHA256": "5995aeaa72b968fdd6355e766eab33edc9b07c6197f579567fbae82780645903",
+      "file_bytes": 1667670,
+      "trailing_bytes": 0,
+      "has_all_finite_positions": true
+    },
+    "full_sh_degree": 3
+  },
+  "T3": {
+    "model": {
+      "n": 977383,
+      "properties": 62,
+      "SHA256": "2ce29a5d9d55c0195d02b203e5ce4464a6523e658864c12d2451ed0472ad405d",
+      "file_bytes": 242392515,
+      "trailing_bytes": 0,
+      "has_all_finite_positions": true
+    },
+    "initial_cloud": {
+      "n": 18768,
+      "properties": 6,
+      "SHA256": "d9532d282b75f53183f0714dee32ec33a926c519034141aaa1141a12c6eec399",
+      "file_bytes": 281699,
+      "trailing_bytes": 0,
+      "has_all_finite_positions": true
+    },
+    "visible_depth_points": {
+      "n": 106950,
+      "properties": 6,
+      "SHA256": "b2a1020d245f66714417debb9cac3d47b880b4fae1598ae3b80e7ffcd38e1018",
+      "file_bytes": 1604430,
+      "trailing_bytes": 0,
+      "has_all_finite_positions": true
+    },
+    "full_sh_degree": 3
+  },
+  "usd": {
+    "stage_Z_up": "Z",
+    "stage_metres_per_unit": 1.0,
+    "native_prim_type": "ParticleField3DGaussianSplat",
+    "gaussian_count": 977383,
+    "sh_degree": 3,
+    "coefficients_per_splat_per_channel": 16,
+    "source_ply_hash_matches": true,
+    "gaussian_world_transform": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "readback_max_difference": {
+      "positions_m": 0.0,
+      "sh_dc": 0.0,
+      "sh_rest": 0.0,
+      "linear_scales_m": 2.9802322387695312e-08,
+      "linear_opacities": 5.960464477539063e-08,
+      "orientations_raw": 1.7881393432617188e-07,
+      "orientations_sign_invariant_normalized": 1.7377590211253846e-07
+    },
+    "count_physics_prims": 20,
+    "full_composed_physics_identical": true,
+    "byte_identical_files": [
+      "dynamic_scene.usdc",
+      "measured_collision.usdc",
+      "burger_dynamics.usda",
+      "model.json",
+      "route.json",
+      "replay.json",
+      "costmap.npz",
+      "robot_visual.usdc"
+    ],
+    "survey_visibility_in_t3": "invisible"
+  }
+}

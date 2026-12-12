@@ -1,0 +1,2 @@
+# Preserve the original CSV bytes used for the independent run-to-run comparison.
+*.csv -text whitespace=trailing-space,space-before-tab,cr-at-eol

@@ -11,3 +11,9 @@
 [视觉逐帧表](P0_tum_3dgs/heldout_comparison/heldout_per_frame.csv) · [工程对照门槛](P1_tum_long_patrol/engineering/gate.md) · [九楼双窗结论](P2_s20_calibration/calibration_conclusion.md) · [室外1逐帧与时标](P3_outdoor1_metric/rtk_camera_pairs.csv)
 
 工程图在原始深度提供多帧证据处补通 33 格，2,358 个占据格均保留，最大车心分量扩大为 95 格。T0/T2 同一工程路线均实走 1.517 m，相对严格图增加 58.0%。其中 0.356 m 经过严格图净距不足的路段，补通后逐步净距下界最小 0.14509 m。[工程组判定](P1_tum_long_patrol/engineering/results.md)
+
+## 2026-12-12 补验
+
+相对于 Phase VIII 的局部四圈路线，TUM 的工程图能沿有观测的一条路线实走 1.517 m。三次独立的 12.499 m 长巡航来自 King’s Hall。相对于首轮 T2，完整 T3 在新增 91 帧上的深度 P50/P90 从 8.71/23.79 cm 降至 3.66/13.82 cm，同一路线上的求解器轨迹和接触保持一致。九楼引入厂家基线和双窗原始逐点去畸变 LiDAR，outdoor1 引入桥段及分层独立表面，均确认了联合导航的实测限制。
+
+[逐问题报告](final_report.md) · [决策验收](supplement/decision/acceptance.md)

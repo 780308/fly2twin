@@ -1,0 +1,64 @@
+{
+  "run": "outdoor_cpu_002",
+  "local_file": true,
+  "raw_bridge_indices": [
+    941,
+    942,
+    943,
+    944,
+    945,
+    946,
+    947,
+    948,
+    949,
+    950,
+    951,
+    952,
+    953,
+    954,
+    955,
+    956,
+    957,
+    958,
+    959,
+    960,
+    961,
+    962
+  ],
+  "frozen_holdout_frames": [
+    925,
+    929,
+    945,
+    949,
+    953,
+    957,
+    1060,
+    1064,
+    1068,
+    1072,
+    1076,
+    1080
+  ],
+  "methods": [
+    "single_sim3",
+    "segmented_sim3",
+    "vendor_trajectory",
+    "vendor_axis_calibrated",
+    "trajectory_guided_pnp",
+    "historical_map_single",
+    "historical_map_segmented"
+  ],
+  "image_decodes": {
+    "bridge": 22,
+    "holdout": 33
+  },
+  "guard_1060_pixels_loaded": 0,
+  "exported_artifact_links": 10,
+  "video": {
+    "width": 1280,
+    "height": 720,
+    "duration_s": 39.083333
+  },
+  "page_errors": [],
+  "external_requests": []
+}

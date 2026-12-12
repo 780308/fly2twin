@@ -1,0 +1,65 @@
+{
+  "engine": "Isaac Sim 6.0.0 native ParticleField3DGaussianSplat USD converter",
+  "gaussian_prim": "/World/Visual/PhaseIXGaussian",
+  "gaussians": 977383,
+  "sh_degree": 3,
+  "positions_max_error_m": 0.0,
+  "gaussian_world_transform": [
+    [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "gaussian_extents_m": [
+    [
+      -7.0842766761779785,
+      -6.619362831115723,
+      -0.5792426466941833
+    ],
+    [
+      4.38909912109375,
+      3.898016929626465,
+      3.667375326156616
+    ]
+  ],
+  "input_gaussians_sha256": "2ce29a5d9d55c0195d02b203e5ce4464a6523e658864c12d2451ed0472ad405d",
+  "new_usd_gaussian_sha256": "663b7574c5ffc64db011da608be01ffd4c2ed9f8b53c73bcb2352360346eb0db",
+  "same_physics_authored_bytes": {
+    "dynamic_scene.usdc": "362a1f886080ad35988d22055e91bb0e89c1155599a03e2beda2f4b5f9cd1b50",
+    "measured_collision.usdc": "edfb4c02d5c652e891081c967cefa677c0a71995bf0b95c41bbee1de2ea2ad7d",
+    "burger_dynamics.usda": "929e0180f277ca0950b03cad22796fbb888065157166cf93825e5430b1f732bc",
+    "model.json": "272d506117870acef1474aaa17054cf54b89bbd27d5ecc90a7e052cb3892105d",
+    "replay.json": "78ac5e45b45ca7684af074bcd51203a057e546e8a288ae370cede7ff95487a86",
+    "route.json": "f1475d5a5a81242a6954f969ed4ada4b274a97f40a978e0e36f83483c916c3ba",
+    "costmap.npz": "ec8f499d4dfacbe31ad7ad18a4d52e8dffa290ad3d7fa2e76d5e69a60a4517c0"
+  },
+  "physics_prim_count": 20,
+  "same_composed_physics_prim_schema_and_world_transform": true,
+  "tsdf_visual_hidden": true,
+  "source_mesh_retained_for_camera_ray_queries": true,
+  "stage_file": "package/tum_gaussian_patrol.usda",
+  "source_directory_names": [
+    "native_t0_package_002",
+    "t3_fit_001"
+  ]
+}

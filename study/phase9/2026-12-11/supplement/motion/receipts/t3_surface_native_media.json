@@ -1,0 +1,34 @@
+{
+  "visual_layer": "t3_surface",
+  "renderer": "Isaac Sim 5.0.0 native Hydra RTX viewport LdrColor",
+  "native_frames": 482,
+  "decoded_frames": 482,
+  "fps": 24,
+  "dimensions": [
+    640,
+    480
+  ],
+  "actual_xy_m": 1.5171121611580691,
+  "frame_ticks": [
+    0,
+    2405
+  ],
+  "tick_stride": 5,
+  "trajectory_states": 2408,
+  "same_reference_hash": {
+    "trajectory_tum_patrol.csv": true,
+    "contacts_tum_patrol.csv": true
+  },
+  "robot_center_max_abs_ndc": 0.8181484428337638,
+  "mesh_occluded_frames": 0,
+  "minimum_rgb_std": 46.04639808329056,
+  "unique_image_hashes": 482,
+  "pts_matches": 482,
+  "movie": "tum_t3_surface_native_physx.mp4",
+  "sha256": {
+    "../fly2twin_work/phase9_completion_20261211/native_t3_surface_film_001/native_frames.jsonl": "2641755bb6a466670b1bae5bc0b7b0d58f5fd2d2f6b3c968cf15ded59eb742eb",
+    "../fly2twin_work/phase9_completion_20261211/native_t3_surface_film_001/trajectory_tum_patrol.csv": "0a2015359411246d2213b7877062574a4a1bdd24deb097934c81a07a8d20b59a",
+    "../fly2twin_work/phase9_completion_20261211/native_t3_surface_film_001/physics_validation.json": "1ddaad02b6aa9fbad688748c933b6d1534d843eb2b3db32b92877dca19078c3d",
+    "../fly2twin_work/phase9_completion_20261211/native_t3_surface_media_001/tum_t3_surface_native_physx.mp4": "6837046bf86ca17b6c068903387ebfb03fb2f243ff3febd2d315757eefbaa57a"
+  }
+}

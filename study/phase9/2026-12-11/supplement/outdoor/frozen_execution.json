@@ -1,0 +1,86 @@
+{
+  "protocol_sha256": "800a6801be3c526ad4def0ac76ebda441d1a6ac85fed86ca113a18db66ccd1ff",
+  "frozen_holdout": [
+    925,
+    929,
+    945,
+    949,
+    953,
+    957,
+    1060,
+    1064,
+    1068,
+    1072,
+    1076,
+    1080
+  ],
+  "guard_policy": "1060 camera, timing, and historical pose metadata only. No pixels, tracks, scans or PnP.",
+  "previously_exposed": {
+    "945": "Phase V selected candidate; excluded from all new fitting",
+    "957": "old development image",
+    "1064": "S80 RGB train and historical sensor holdout"
+  },
+  "fit_by_segment": {
+    "early": [
+      920,
+      923,
+      926,
+      932,
+      935,
+      938,
+      941
+    ],
+    "late": [
+      962,
+      965,
+      968,
+      971,
+      974,
+      977,
+      980,
+      983,
+      986,
+      989,
+      992,
+      995,
+      998,
+      1001,
+      1004,
+      1007,
+      1010,
+      1013,
+      1016,
+      1019,
+      1022,
+      1025,
+      1028,
+      1031,
+      1034
+    ]
+  },
+  "fit_rule": "Every third starting at each lower endpoint; exclude the new 12, old 8/17 and protected historic roles",
+  "segment_rule": "Before 952 early; from 952 late, based on midpoint of 941 and 962; thus bridge/tail extrapolate",
+  "geometry_filters": {
+    "tri_min_observations": 2,
+    "ray_system_eigenvalue_per_observation_min": 0.0001,
+    "maximum_fit_ray_residual_deg": 0.6,
+    "raw_echo_time_window_ms": 350,
+    "echo_voxel_m": 0.025,
+    "raw_range_m": [
+      0.5,
+      60
+    ],
+    "image_front_layer_cell_px": 4,
+    "max_front_layer_m": 0.12,
+    "plane_nearest_px": 6,
+    "plane_support_radius_m": 0.35,
+    "plane_min_returns": 8,
+    "plane_point_abs_p95_max_m": 0.06,
+    "minimum_projected_incidence_abs": 0.2,
+    "point_ray_radial_difference_occlusion_m": 0.3,
+    "occlusions_preserved_in_absolute_errors": true
+  },
+  "trajectory_prior": "One scale-fixed vendor-to-FAST-LIO transform on listed fit centres; T_vendor_from_lidar assumption. A second trajectory arm applies one fixed camera-axis correction from the same anchors.",
+  "pnp": "Trajectory prior and historical observed track IDs scored against train-only triangulation; no sensor data for query alignment",
+  "historical_points_control": "Use the unchanged complete historical COLMAP points. Historical evaluations do not enter its training, and some other holdout RGB did."
+}

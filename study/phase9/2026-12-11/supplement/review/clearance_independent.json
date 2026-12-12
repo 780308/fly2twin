@@ -1,0 +1,60 @@
+{
+  "tum_strict": {
+    "independent_minimum_m": 0.13608015049223116,
+    "independent_worst_tick": 349,
+    "logged_clearance_at_worst_tick_m": 0.13608015049223116,
+    "min_logged_m": 0.13608015049223116,
+    "gate_m": 0.12071067811865475,
+    "all_steps": 1692,
+    "margin_m": 0.015369472373576401
+  },
+  "tum_engineering_T0": {
+    "independent_minimum_m": 0.14509195219299376,
+    "independent_worst_tick": 460,
+    "logged_clearance_at_worst_tick_m": 0.14509195219299376,
+    "min_logged_m": 0.14509195219299376,
+    "gate_m": 0.12071067811865475,
+    "all_steps": 2407,
+    "margin_m": 0.024381274074339
+  },
+  "tum_engineering_T3": {
+    "independent_minimum_m": 0.14509195219299376,
+    "independent_worst_tick": 460,
+    "logged_clearance_at_worst_tick_m": 0.14509195219299376,
+    "min_logged_m": 0.14509195219299376,
+    "gate_m": 0.12071067811865475,
+    "all_steps": 2407,
+    "margin_m": 0.024381274074339
+  },
+  "kings_hall": {
+    "independent_minimum_m": 0.12481781755933263,
+    "independent_worst_tick": 9980,
+    "logged_clearance_at_worst_tick_m": 0.12481781755933263,
+    "min_logged_m": 0.12481781755933263,
+    "gate_m": 0.12071067811865475,
+    "all_steps": 12208,
+    "margin_m": 0.004107139440677879
+  },
+  "historical_126": {
+    "fine_uninflated": {
+      "threshold_m": 0,
+      "cells": 9500,
+      "largest_4connected_cells": 4100
+    },
+    "footprint": {
+      "threshold_m": 0.134,
+      "cells": 2109,
+      "largest_4connected_cells": 916
+    },
+    "footprint_and_margin": {
+      "threshold_m": 0.2547106781186548,
+      "cells": 181,
+      "largest_4connected_cells": 181
+    },
+    "footprint_margin_and_reserve": {
+      "threshold_m": 0.2667106781186548,
+      "cells": 126,
+      "largest_4connected_cells": 126
+    }
+  }
+}

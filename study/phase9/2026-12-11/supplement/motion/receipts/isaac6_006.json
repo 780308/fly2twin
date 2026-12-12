@@ -1,0 +1,32 @@
+{
+  "renderer": "RealTimePathTracing",
+  "api": "Isaac Sim 6 Replicator RenderProduct RGB",
+  "resolution": [
+    320,
+    240
+  ],
+  "cube_center": {
+    "sha256": "475edc76f9e3573dab3bde8dba931fd79dddbd4c6aed7feb03cf2374afe21c89",
+    "rgb_std": 57.308252077267774
+  },
+  "cube_shifted": {
+    "sha256": "6552e51f35302c7a263d5b2e1c117d8a710b40f18869d25ffcc4ee824674361a",
+    "rgb_std": 37.046391491474395
+  },
+  "cube_motion_changed_fraction": 0.8928255208333333,
+  "gaussian_hidden": {
+    "sha256": "f8919e417f3af6aa277c1c6f802130118bd9ca3f43a3fbe95f0378872be6df12",
+    "rgb_std": 0.0
+  },
+  "gaussian_visible": {
+    "sha256": "f8919e417f3af6aa277c1c6f802130118bd9ca3f43a3fbe95f0378872be6df12",
+    "rgb_std": 0.0
+  },
+  "status": "FAIL",
+  "gaussian_changed_fraction": 0.0,
+  "particle_count": 977383,
+  "sh_degree": 3,
+  "source_camera": 95,
+  "stage_sha256": "ca7340197fc794f5b9267b9524834f84b81a32c1b939bf5280eb1141158709c5",
+  "gaussian_layer_sha256": "663b7574c5ffc64db011da608be01ffd4c2ed9f8b53c73bcb2352360346eb0db"
+}

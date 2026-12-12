@@ -1,0 +1,51 @@
+{
+  "cube_center__cube_shifted": {
+    "pixels": 76800,
+    "changed_fraction_any": 1.0,
+    "changed_fraction_gt_8": 0.9990104166666667,
+    "changed_fraction_gt_12": 0.8908854166666667,
+    "changed_fraction_gt_20": 0.8875,
+    "sha256": [
+      "40d27f77db48398191c43e7be9df8ac4b9cacce2461cbcdd31cdf4865c105ec7",
+      "2fe9fb1225b62ee6986a0d0ead4463a9ec730a62e26bb7e4b73cfc12108a1677"
+    ],
+    "std": [
+      57.415213456754834,
+      21.44107600031071
+    ]
+  },
+  "gaussian_hidden__gaussian_visible": {
+    "pixels": 76800,
+    "changed_fraction_any": 0.0,
+    "changed_fraction_gt_8": 0.0,
+    "changed_fraction_gt_12": 0.0,
+    "changed_fraction_gt_20": 0.0,
+    "sha256": [
+      "2183fd019bd4f158af0f6bedb0e0e5bc8770d73840d42764403a63eb32a2e0fa",
+      "2183fd019bd4f158af0f6bedb0e0e5bc8770d73840d42764403a63eb32a2e0fa"
+    ],
+    "std": [
+      14.455076769068592,
+      14.455076769068592
+    ]
+  },
+  "same_camera_measured_surface": {
+    "std": 68.3960131495207,
+    "sha256": "9ba78a890a663cb55bfe49bf580c633ef80101e1056b90d66006c0329a5435c7",
+    "width_height": [
+      320,
+      240
+    ]
+  },
+  "recorded_conditions": {
+    "renderer": "PathTracing",
+    "api": "native active viewport",
+    "explicit_material": "ParticleFieldEmissive, emission_intensity=1",
+    "source_camera": 95,
+    "particle_count": 977383,
+    "sh_degree": 3,
+    "status": "FAIL",
+    "stage_sha256": "ca7340197fc794f5b9267b9524834f84b81a32c1b939bf5280eb1141158709c5",
+    "gaussian_layer_sha256": "663b7574c5ffc64db011da608be01ffd4c2ed9f8b53c73bcb2352360346eb0db"
+  }
+}

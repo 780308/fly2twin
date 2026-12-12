@@ -1,0 +1,11 @@
+{
+  "T3": {
+    "gaussians": 977383,
+    "shDegree": 3,
+    "bytes": 17059708,
+    "sha256": "e76bf8fdfb551ea9487ccf94f904975b11bfcf1b7eec23c9747b8d63ea6ac9cd",
+    "filename": "T3_full_sh3.spz",
+    "source_ply_sha256": "2ce29a5d9d55c0195d02b203e5ce4464a6523e658864c12d2451ed0472ad405d",
+    "format": "SPZ v3 full count; lossy quantization"
+  }
+}

@@ -1,0 +1,2466 @@
+{
+  "source_run": "outdoor_cpu_002",
+  "independence": "These subset checks leave the frozen full denominator intact. All subsets can use historical visual outputs; reference measurements are independent of this fit.",
+  "results": {
+    "all_12": {
+      "denominator": 12,
+      "included": [
+        925,
+        929,
+        945,
+        949,
+        953,
+        957,
+        1060,
+        1064,
+        1068,
+        1072,
+        1076,
+        1080
+      ],
+      "excluded": [],
+      "camera_and_chord": {
+        "segmented_sim3": {
+          "camera_centre_LIO_m": {
+            "n": 11,
+            "p50": 0.045509003675716954,
+            "p95": 0.16031005341703533,
+            "rmse": 0.09839061855322191
+          },
+          "camera_LIO_rotation_deg": {
+            "n": 11,
+            "p50": 0.6740016863178148,
+            "p95": 4.475014386843018,
+            "rmse": 2.720722600933864
+          },
+          "RTK_antenna_m": {
+            "n": 11,
+            "p50": 0.08050062557834248,
+            "p95": 1.3478036426510238,
+            "rmse": 0.8221160762330464
+          },
+          "pair_metrics": {
+            "FAST_LIO_camera": {
+              "requested": 66,
+              "reference_over_1m": 66,
+              "percent_abs_relative_error": {
+                "n": 55,
+                "p50": 0.07482966421063945,
+                "p95": 1.3849441590139837,
+                "rmse": 0.5949461441247467
+              }
+            },
+            "fixed_RTK_antenna": {
+              "requested": 66,
+              "reference_over_1m": 66,
+              "percent_abs_relative_error": {
+                "n": 55,
+                "p50": 0.2915163898352665,
+                "p95": 1.4068690537746529,
+                "rmse": 0.7621833551847524
+              }
+            }
+          }
+        },
+        "single_sim3": {
+          "camera_centre_LIO_m": {
+            "n": 11,
+            "p50": 4.587229745580311,
+            "p95": 5.109754943324537,
+            "rmse": 4.433403058297607
+          },
+          "camera_LIO_rotation_deg": {
+            "n": 11,
+            "p50": 3.075014522202768,
+            "p95": 3.2399544259208164,
+            "rmse": 3.0232264479406967
+          },
+          "RTK_antenna_m": {
+            "n": 11,
+            "p50": 4.631586301516881,
+            "p95": 5.121133609626335,
+            "rmse": 4.447812983838227
+          },
+          "pair_metrics": {
+            "FAST_LIO_camera": {
+              "requested": 66,
+              "reference_over_1m": 66,
+              "percent_abs_relative_error": {
+                "n": 55,
+                "p50": 19.819454176303402,
+                "p95": 79.69980611819712,
+                "rmse": 60.386452061806466
+              }
+            },
+            "fixed_RTK_antenna": {
+              "requested": 66,
+              "reference_over_1m": 66,
+              "percent_abs_relative_error": {
+                "n": 55,
+                "p50": 19.193606693823632,
+                "p95": 80.07796959020446,
+                "rmse": 60.090395786545095
+              }
+            }
+          }
+        },
+        "trajectory_guided_pnp": {
+          "camera_centre_LIO_m": {
+            "n": 4,
+            "p50": 0.2174967047238574,
+            "p95": 0.4034133506526661,
+            "rmse": 0.2749556603623458
+          },
+          "camera_LIO_rotation_deg": {
+            "n": 4,
+            "p50": 1.0966333430118156,
+            "p95": 2.782852935190818,
+            "rmse": 1.7381010415378186
+          },
+          "RTK_antenna_m": {
+            "n": 4,
+            "p50": 0.19043933076971123,
+            "p95": 0.3846150486459574,
+            "rmse": 0.2496216431473837
+          },
+          "pair_metrics": {
+            "FAST_LIO_camera": {
+              "requested": 66,
+              "reference_over_1m": 66,
+              "percent_abs_relative_error": {
+                "n": 6,
+                "p50": 2.883578152071398,
+                "p95": 9.161121067525386,
+                "rmse": 5.331833236366788
+              }
+            },
+            "fixed_RTK_antenna": {
+              "requested": 66,
+              "reference_over_1m": 66,
+              "percent_abs_relative_error": {
+                "n": 6,
+                "p50": 2.4594917939106073,
+                "p95": 9.415969165593527,
+                "rmse": 5.343148508884834
+              }
+            }
+          }
+        },
+        "vendor_axis_calibrated": {
+          "camera_centre_LIO_m": {
+            "n": 12,
+            "p50": 0.21060202717049167,
+            "p95": 0.4860115157387438,
+            "rmse": 0.2980251273079505
+          },
+          "camera_LIO_rotation_deg": {
+            "n": 12,
+            "p50": 1.7523759824556449,
+            "p95": 3.3185721244400326,
+            "rmse": 2.0573675833162253
+          },
+          "RTK_antenna_m": {
+            "n": 12,
+            "p50": 0.4505304681832718,
+            "p95": 1.0485763209921275,
+            "rmse": 0.6527912644279955
+          },
+          "pair_metrics": {
+            "FAST_LIO_camera": {
+              "requested": 66,
+              "reference_over_1m": 66,
+              "percent_abs_relative_error": {
+                "n": 66,
+                "p50": 0.3136988511014915,
+                "p95": 10.479823908066912,
+                "rmse": 3.992411596618138
+              }
+            },
+            "fixed_RTK_antenna": {
+              "requested": 66,
+              "reference_over_1m": 66,
+              "percent_abs_relative_error": {
+                "n": 66,
+                "p50": 0.4300321829651682,
+                "p95": 10.641184898510389,
+                "rmse": 4.279340582176941
+              }
+            }
+          }
+        },
+        "vendor_trajectory": {
+          "camera_centre_LIO_m": {
+            "n": 12,
+            "p50": 0.21060202717049167,
+            "p95": 0.4860115157387438,
+            "rmse": 0.2980251273079505
+          },
+          "camera_LIO_rotation_deg": {
+            "n": 12,
+            "p50": 24.667807715722912,
+            "p95": 25.995843104606063,
+            "rmse": 24.612863858865563
+          },
+          "RTK_antenna_m": {
+            "n": 12,
+            "p50": 0.4505304681832718,
+            "p95": 1.0485763209921275,
+            "rmse": 0.6527912644279955
+          },
+          "pair_metrics": {
+            "FAST_LIO_camera": {
+              "requested": 66,
+              "reference_over_1m": 66,
+              "percent_abs_relative_error": {
+                "n": 66,
+                "p50": 0.3136988511014915,
+                "p95": 10.479823908066912,
+                "rmse": 3.992411596618138
+              }
+            },
+            "fixed_RTK_antenna": {
+              "requested": 66,
+              "reference_over_1m": 66,
+              "percent_abs_relative_error": {
+                "n": 66,
+                "p50": 0.4300321829651682,
+                "p95": 10.641184898510389,
+                "rmse": 4.279340582176941
+              }
+            }
+          }
+        }
+      },
+      "surface": {
+        "historical_map_segmented": {
+          "0.5–3": {
+            "surface_m": {
+              "n": 177,
+              "p50": 0.12845662653291257,
+              "p95": 0.17209149840915,
+              "rmse": 0.11981205409945933
+            },
+            "available_reference_tracks": 177,
+            "scored_frames": 8,
+            "suspect_occlusions": 0
+          },
+          "3–8": {
+            "surface_m": {
+              "n": 616,
+              "p50": 0.09131455441850803,
+              "p95": 0.4046344373025516,
+              "rmse": 0.9576289118019228
+            },
+            "available_reference_tracks": 617,
+            "scored_frames": 11,
+            "suspect_occlusions": 69
+          },
+          "8–20": {
+            "surface_m": {
+              "n": 550,
+              "p50": 0.23974398398944424,
+              "p95": 4.8750924972383105,
+              "rmse": 2.0554895654686525
+            },
+            "available_reference_tracks": 553,
+            "scored_frames": 11,
+            "suspect_occlusions": 218
+          }
+        },
+        "historical_map_single": {
+          "0.5–3": {
+            "surface_m": {
+              "n": 177,
+              "p50": 0.5993334901781033,
+              "p95": 0.8285427970155805,
+              "rmse": 0.5854111186218022
+            },
+            "available_reference_tracks": 177,
+            "scored_frames": 8,
+            "suspect_occlusions": 177
+          },
+          "3–8": {
+            "surface_m": {
+              "n": 616,
+              "p50": 0.7996131375332478,
+              "p95": 5.123904731238834,
+              "rmse": 2.7448846842801946
+            },
+            "available_reference_tracks": 617,
+            "scored_frames": 11,
+            "suspect_occlusions": 615
+          },
+          "8–20": {
+            "surface_m": {
+              "n": 550,
+              "p50": 3.8735408320452547,
+              "p95": 8.989941368249488,
+              "rmse": 5.2853459665730576
+            },
+            "available_reference_tracks": 553,
+            "scored_frames": 11,
+            "suspect_occlusions": 548
+          }
+        },
+        "segmented_sim3": {
+          "0.5–3": {
+            "surface_m": {
+              "n": 15,
+              "p50": 0.023402701910928046,
+              "p95": 0.05837100112760569,
+              "rmse": 0.03281759623615368
+            },
+            "available_reference_tracks": 177,
+            "scored_frames": 2,
+            "suspect_occlusions": 0
+          },
+          "3–8": {
+            "surface_m": {
+              "n": 112,
+              "p50": 0.05929452057150876,
+              "p95": 0.2667198985919598,
+              "rmse": 0.1382825686297974
+            },
+            "available_reference_tracks": 617,
+            "scored_frames": 4,
+            "suspect_occlusions": 0
+          },
+          "8–20": {
+            "surface_m": {
+              "n": 156,
+              "p50": 0.3248859749950952,
+              "p95": 2.018798036205474,
+              "rmse": 1.0291956609188702
+            },
+            "available_reference_tracks": 553,
+            "scored_frames": 6,
+            "suspect_occlusions": 43
+          }
+        },
+        "single_sim3": {
+          "0.5–3": {
+            "surface_m": {
+              "n": 15,
+              "p50": 0.30270337926454216,
+              "p95": 0.32714973087519084,
+              "rmse": 0.27672876976513866
+            },
+            "available_reference_tracks": 177,
+            "scored_frames": 2,
+            "suspect_occlusions": 15
+          },
+          "3–8": {
+            "surface_m": {
+              "n": 112,
+              "p50": 0.5222185105764351,
+              "p95": 4.288044924125864,
+              "rmse": 1.7815738824318221
+            },
+            "available_reference_tracks": 617,
+            "scored_frames": 4,
+            "suspect_occlusions": 112
+          },
+          "8–20": {
+            "surface_m": {
+              "n": 163,
+              "p50": 3.039678500903138,
+              "p95": 7.838818422069947,
+              "rmse": 4.081414867422762
+            },
+            "available_reference_tracks": 553,
+            "scored_frames": 6,
+            "suspect_occlusions": 161
+          }
+        },
+        "trajectory_guided_pnp": {
+          "0.5–3": {
+            "surface_m": {
+              "n": 8,
+              "p50": 0.40772526779887697,
+              "p95": 0.5371728684016218,
+              "rmse": 0.4169750024896668
+            },
+            "available_reference_tracks": 177,
+            "scored_frames": 2,
+            "suspect_occlusions": 8
+          },
+          "3–8": {
+            "surface_m": {
+              "n": 52,
+              "p50": 0.4552563546112082,
+              "p95": 0.9685697456330661,
+              "rmse": 0.5453387144176964
+            },
+            "available_reference_tracks": 617,
+            "scored_frames": 4,
+            "suspect_occlusions": 41
+          },
+          "8–20": {
+            "surface_m": {
+              "n": 37,
+              "p50": 1.5496791311423594,
+              "p95": 9.48092509183553,
+              "rmse": 4.022355370469326
+            },
+            "available_reference_tracks": 553,
+            "scored_frames": 6,
+            "suspect_occlusions": 34
+          }
+        },
+        "vendor_axis_calibrated": {
+          "0.5–3": {
+            "surface_m": {
+              "n": 8,
+              "p50": 0.40772526779887697,
+              "p95": 0.5371728684016218,
+              "rmse": 0.4169750024896668
+            },
+            "available_reference_tracks": 177,
+            "scored_frames": 2,
+            "suspect_occlusions": 8
+          },
+          "3–8": {
+            "surface_m": {
+              "n": 52,
+              "p50": 0.4552563546112082,
+              "p95": 0.9685697456330661,
+              "rmse": 0.5453387144176964
+            },
+            "available_reference_tracks": 617,
+            "scored_frames": 4,
+            "suspect_occlusions": 41
+          },
+          "8–20": {
+            "surface_m": {
+              "n": 37,
+              "p50": 1.5496791311423594,
+              "p95": 9.48092509183553,
+              "rmse": 4.022355370469326
+            },
+            "available_reference_tracks": 553,
+            "scored_frames": 6,
+            "suspect_occlusions": 34
+          }
+        },
+        "vendor_trajectory": {
+          "0.5–3": {
+            "surface_m": {
+              "n": 0,
+              "p50": null,
+              "p95": null,
+              "rmse": null
+            },
+            "available_reference_tracks": 177,
+            "scored_frames": 0,
+            "suspect_occlusions": 0
+          },
+          "3–8": {
+            "surface_m": {
+              "n": 0,
+              "p50": null,
+              "p95": null,
+              "rmse": null
+            },
+            "available_reference_tracks": 617,
+            "scored_frames": 0,
+            "suspect_occlusions": 0
+          },
+          "8–20": {
+            "surface_m": {
+              "n": 16,
+              "p50": 2.3686407100604927,
+              "p95": 8.3504515363942,
+              "rmse": 4.1065080263675
+            },
+            "available_reference_tracks": 553,
+            "scored_frames": 3,
+            "suspect_occlusions": 13
+          }
+        }
+      }
+    },
+    "9_excluding_old_S80_and_guard": {
+      "denominator": 9,
+      "included": [
+        925,
+        929,
+        945,
+        949,
+        953,
+        1068,
+        1072,
+        1076,
+        1080
+      ],
+      "excluded": [
+        957,
+        1060,
+        1064
+      ],
+      "camera_and_chord": {
+        "segmented_sim3": {
+          "camera_centre_LIO_m": {
+            "n": 9,
+            "p50": 0.045509003675716954,
+            "p95": 0.16083189963150368,
+            "rmse": 0.1007686340845535
+          },
+          "camera_LIO_rotation_deg": {
+            "n": 9,
+            "p50": 0.6740016863178148,
+            "p95": 4.481473494913241,
+            "rmse": 2.990746570408494
+          },
+          "RTK_antenna_m": {
+            "n": 9,
+            "p50": 0.08050062557834248,
+            "p95": 1.3507687745044643,
+            "rmse": 0.8483337414670387
+          },
+          "pair_metrics": {
+            "FAST_LIO_camera": {
+              "requested": 36,
+              "reference_over_1m": 36,
+              "percent_abs_relative_error": {
+                "n": 36,
+                "p50": 0.08392920036812783,
+                "p95": 1.5640509132732023,
+                "rmse": 0.6431721694407384
+              }
+            },
+            "fixed_RTK_antenna": {
+              "requested": 36,
+              "reference_over_1m": 36,
+              "percent_abs_relative_error": {
+                "n": 36,
+                "p50": 0.29162457036422207,
+                "p95": 1.3967116600752107,
+                "rmse": 0.8059925866803308
+              }
+            }
+          }
+        },
+        "single_sim3": {
+          "camera_centre_LIO_m": {
+            "n": 9,
+            "p50": 4.6700550682777875,
+            "p95": 5.137185418617346,
+            "rmse": 4.493866578549695
+          },
+          "camera_LIO_rotation_deg": {
+            "n": 9,
+            "p50": 3.075014522202768,
+            "p95": 3.2005724404974227,
+            "rmse": 2.9923188542217214
+          },
+          "RTK_antenna_m": {
+            "n": 9,
+            "p50": 4.636962550005334,
+            "p95": 5.1482658441687805,
+            "rmse": 4.499417872256629
+          },
+          "pair_metrics": {
+            "FAST_LIO_camera": {
+              "requested": 36,
+              "reference_over_1m": 36,
+              "percent_abs_relative_error": {
+                "n": 36,
+                "p50": 19.184797333538096,
+                "p95": 86.70529918593564,
+                "rmse": 71.07179601454929
+              }
+            },
+            "fixed_RTK_antenna": {
+              "requested": 36,
+              "reference_over_1m": 36,
+              "percent_abs_relative_error": {
+                "n": 36,
+                "p50": 18.2784449681913,
+                "p95": 86.607937511137,
+                "rmse": 70.67067934783287
+              }
+            }
+          }
+        },
+        "trajectory_guided_pnp": {
+          "camera_centre_LIO_m": {
+            "n": 3,
+            "p50": 0.2945340600254843,
+            "p95": 0.40981801480720625,
+            "rmse": 0.30827099144786185
+          },
+          "camera_LIO_rotation_deg": {
+            "n": 3,
+            "p50": 1.5424352419446326,
+            "p95": 2.8558186818523588,
+            "rmse": 1.9714968385956093
+          },
+          "RTK_antenna_m": {
+            "n": 3,
+            "p50": 0.22153003232501914,
+            "p95": 0.3942082849001303,
+            "rmse": 0.27316165743498827
+          },
+          "pair_metrics": {
+            "FAST_LIO_camera": {
+              "requested": 36,
+              "reference_over_1m": 36,
+              "percent_abs_relative_error": {
+                "n": 3,
+                "p50": 1.1353346701946072,
+                "p95": 8.858166245567316,
+                "rmse": 5.6707916477510265
+              }
+            },
+            "fixed_RTK_antenna": {
+              "requested": 36,
+              "reference_over_1m": 36,
+              "percent_abs_relative_error": {
+                "n": 3,
+                "p50": 1.6538556597088476,
+                "p95": 9.300173572477972,
+                "rmse": 5.9405517184042
+              }
+            }
+          }
+        },
+        "vendor_axis_calibrated": {
+          "camera_centre_LIO_m": {
+            "n": 9,
+            "p50": 0.13051557439346578,
+            "p95": 0.48900852949879253,
+            "rmse": 0.31054578709359326
+          },
+          "camera_LIO_rotation_deg": {
+            "n": 9,
+            "p50": 1.7423095315511536,
+            "p95": 3.137283934342223,
+            "rmse": 2.0073326524654393
+          },
+          "RTK_antenna_m": {
+            "n": 9,
+            "p50": 0.17187275759280746,
+            "p95": 1.053638677007278,
+            "rmse": 0.6657155309933682
+          },
+          "pair_metrics": {
+            "FAST_LIO_camera": {
+              "requested": 36,
+              "reference_over_1m": 36,
+              "percent_abs_relative_error": {
+                "n": 36,
+                "p50": 0.3356000532059984,
+                "p95": 14.171896579573684,
+                "rmse": 4.927570729021586
+              }
+            },
+            "fixed_RTK_antenna": {
+              "requested": 36,
+              "reference_over_1m": 36,
+              "percent_abs_relative_error": {
+                "n": 36,
+                "p50": 0.5068167769145254,
+                "p95": 15.052977048712114,
+                "rmse": 5.273591100277474
+              }
+            }
+          }
+        },
+        "vendor_trajectory": {
+          "camera_centre_LIO_m": {
+            "n": 9,
+            "p50": 0.13051557439346578,
+            "p95": 0.48900852949879253,
+            "rmse": 0.31054578709359326
+          },
+          "camera_LIO_rotation_deg": {
+            "n": 9,
+            "p50": 24.61868073960757,
+            "p95": 25.890088860677533,
+            "rmse": 24.590904410585487
+          },
+          "RTK_antenna_m": {
+            "n": 9,
+            "p50": 0.17187275759280746,
+            "p95": 1.053638677007278,
+            "rmse": 0.6657155309933682
+          },
+          "pair_metrics": {
+            "FAST_LIO_camera": {
+              "requested": 36,
+              "reference_over_1m": 36,
+              "percent_abs_relative_error": {
+                "n": 36,
+                "p50": 0.3356000532059984,
+                "p95": 14.171896579573684,
+                "rmse": 4.927570729021586
+              }
+            },
+            "fixed_RTK_antenna": {
+              "requested": 36,
+              "reference_over_1m": 36,
+              "percent_abs_relative_error": {
+                "n": 36,
+                "p50": 0.5068167769145254,
+                "p95": 15.052977048712114,
+                "rmse": 5.273591100277474
+              }
+            }
+          }
+        }
+      },
+      "surface": {
+        "historical_map_segmented": {
+          "0.5–3": {
+            "surface_m": {
+              "n": 172,
+              "p50": 0.13027053853352571,
+              "p95": 0.17219653480074457,
+              "rmse": 0.11984553961844009
+            },
+            "available_reference_tracks": 172,
+            "scored_frames": 7,
+            "suspect_occlusions": 0
+          },
+          "3–8": {
+            "surface_m": {
+              "n": 549,
+              "p50": 0.09365878189245737,
+              "p95": 0.4006391337914498,
+              "rmse": 0.3266955428032044
+            },
+            "available_reference_tracks": 550,
+            "scored_frames": 9,
+            "suspect_occlusions": 61
+          },
+          "8–20": {
+            "surface_m": {
+              "n": 479,
+              "p50": 0.2735895850590596,
+              "p95": 4.834097650422811,
+              "rmse": 2.0429008704068368
+            },
+            "available_reference_tracks": 482,
+            "scored_frames": 9,
+            "suspect_occlusions": 189
+          }
+        },
+        "historical_map_single": {
+          "0.5–3": {
+            "surface_m": {
+              "n": 172,
+              "p50": 0.5946546494768953,
+              "p95": 0.8318465972581593,
+              "rmse": 0.5846521214813515
+            },
+            "available_reference_tracks": 172,
+            "scored_frames": 7,
+            "suspect_occlusions": 172
+          },
+          "3–8": {
+            "surface_m": {
+              "n": 549,
+              "p50": 0.8260944039557345,
+              "p95": 5.158547931228739,
+              "rmse": 2.5073831503418265
+            },
+            "available_reference_tracks": 550,
+            "scored_frames": 9,
+            "suspect_occlusions": 548
+          },
+          "8–20": {
+            "surface_m": {
+              "n": 479,
+              "p50": 3.8511656366056757,
+              "p95": 9.02743418187546,
+              "rmse": 5.323048709190045
+            },
+            "available_reference_tracks": 482,
+            "scored_frames": 9,
+            "suspect_occlusions": 479
+          }
+        },
+        "segmented_sim3": {
+          "0.5–3": {
+            "surface_m": {
+              "n": 15,
+              "p50": 0.023402701910928046,
+              "p95": 0.05837100112760569,
+              "rmse": 0.03281759623615368
+            },
+            "available_reference_tracks": 172,
+            "scored_frames": 2,
+            "suspect_occlusions": 0
+          },
+          "3–8": {
+            "surface_m": {
+              "n": 112,
+              "p50": 0.05929452057150876,
+              "p95": 0.2667198985919598,
+              "rmse": 0.1382825686297974
+            },
+            "available_reference_tracks": 550,
+            "scored_frames": 4,
+            "suspect_occlusions": 0
+          },
+          "8–20": {
+            "surface_m": {
+              "n": 145,
+              "p50": 0.3896243500124369,
+              "p95": 1.8745783620632945,
+              "rmse": 1.034544454592817
+            },
+            "available_reference_tracks": 482,
+            "scored_frames": 5,
+            "suspect_occlusions": 39
+          }
+        },
+        "single_sim3": {
+          "0.5–3": {
+            "surface_m": {
+              "n": 15,
+              "p50": 0.30270337926454216,
+              "p95": 0.32714973087519084,
+              "rmse": 0.27672876976513866
+            },
+            "available_reference_tracks": 172,
+            "scored_frames": 2,
+            "suspect_occlusions": 15
+          },
+          "3–8": {
+            "surface_m": {
+              "n": 112,
+              "p50": 0.5222185105764351,
+              "p95": 4.288044924125864,
+              "rmse": 1.7815738824318221
+            },
+            "available_reference_tracks": 550,
+            "scored_frames": 4,
+            "suspect_occlusions": 112
+          },
+          "8–20": {
+            "surface_m": {
+              "n": 152,
+              "p50": 3.1645488223697984,
+              "p95": 7.92928567728393,
+              "rmse": 4.196643335719429
+            },
+            "available_reference_tracks": 482,
+            "scored_frames": 5,
+            "suspect_occlusions": 152
+          }
+        },
+        "trajectory_guided_pnp": {
+          "0.5–3": {
+            "surface_m": {
+              "n": 8,
+              "p50": 0.40772526779887697,
+              "p95": 0.5371728684016218,
+              "rmse": 0.4169750024896668
+            },
+            "available_reference_tracks": 172,
+            "scored_frames": 2,
+            "suspect_occlusions": 8
+          },
+          "3–8": {
+            "surface_m": {
+              "n": 52,
+              "p50": 0.4552563546112082,
+              "p95": 0.9685697456330661,
+              "rmse": 0.5453387144176964
+            },
+            "available_reference_tracks": 550,
+            "scored_frames": 4,
+            "suspect_occlusions": 41
+          },
+          "8–20": {
+            "surface_m": {
+              "n": 31,
+              "p50": 2.0187216738594813,
+              "p95": 9.499237987232654,
+              "rmse": 4.368572374070929
+            },
+            "available_reference_tracks": 482,
+            "scored_frames": 5,
+            "suspect_occlusions": 29
+          }
+        },
+        "vendor_axis_calibrated": {
+          "0.5–3": {
+            "surface_m": {
+              "n": 8,
+              "p50": 0.40772526779887697,
+              "p95": 0.5371728684016218,
+              "rmse": 0.4169750024896668
+            },
+            "available_reference_tracks": 172,
+            "scored_frames": 2,
+            "suspect_occlusions": 8
+          },
+          "3–8": {
+            "surface_m": {
+              "n": 52,
+              "p50": 0.4552563546112082,
+              "p95": 0.9685697456330661,
+              "rmse": 0.5453387144176964
+            },
+            "available_reference_tracks": 550,
+            "scored_frames": 4,
+            "suspect_occlusions": 41
+          },
+          "8–20": {
+            "surface_m": {
+              "n": 31,
+              "p50": 2.0187216738594813,
+              "p95": 9.499237987232654,
+              "rmse": 4.368572374070929
+            },
+            "available_reference_tracks": 482,
+            "scored_frames": 5,
+            "suspect_occlusions": 29
+          }
+        },
+        "vendor_trajectory": {
+          "0.5–3": {
+            "surface_m": {
+              "n": 0,
+              "p50": null,
+              "p95": null,
+              "rmse": null
+            },
+            "available_reference_tracks": 172,
+            "scored_frames": 0,
+            "suspect_occlusions": 0
+          },
+          "3–8": {
+            "surface_m": {
+              "n": 0,
+              "p50": null,
+              "p95": null,
+              "rmse": null
+            },
+            "available_reference_tracks": 550,
+            "scored_frames": 0,
+            "suspect_occlusions": 0
+          },
+          "8–20": {
+            "surface_m": {
+              "n": 16,
+              "p50": 2.3686407100604927,
+              "p95": 8.3504515363942,
+              "rmse": 4.1065080263675
+            },
+            "available_reference_tracks": 482,
+            "scored_frames": 3,
+            "suspect_occlusions": 13
+          }
+        }
+      }
+    },
+    "8_also_excluding_selected_945": {
+      "denominator": 8,
+      "included": [
+        925,
+        929,
+        949,
+        953,
+        1068,
+        1072,
+        1076,
+        1080
+      ],
+      "excluded": [
+        945,
+        957,
+        1060,
+        1064
+      ],
+      "camera_and_chord": {
+        "segmented_sim3": {
+          "camera_centre_LIO_m": {
+            "n": 8,
+            "p50": 0.0836971138859164,
+            "p95": 0.16109282273873787,
+            "rmse": 0.10630959570460902
+          },
+          "camera_LIO_rotation_deg": {
+            "n": 8,
+            "p50": 0.6624636285001289,
+            "p95": 4.484703048948353,
+            "rmse": 2.760876343044022
+          },
+          "RTK_antenna_m": {
+            "n": 8,
+            "p50": 0.6035576886031759,
+            "p95": 1.3522513404311847,
+            "rmse": 0.899757165790187
+          },
+          "pair_metrics": {
+            "FAST_LIO_camera": {
+              "requested": 28,
+              "reference_over_1m": 28,
+              "percent_abs_relative_error": {
+                "n": 28,
+                "p50": 0.06788874459880728,
+                "p95": 1.71369920638217,
+                "rmse": 0.6702522413855108
+              }
+            },
+            "fixed_RTK_antenna": {
+              "requested": 28,
+              "reference_over_1m": 28,
+              "percent_abs_relative_error": {
+                "n": 28,
+                "p50": 0.29394368421128847,
+                "p95": 1.3423799300916324,
+                "rmse": 0.8371189916337806
+              }
+            }
+          }
+        },
+        "single_sim3": {
+          "camera_centre_LIO_m": {
+            "n": 8,
+            "p50": 4.62864240692905,
+            "p95": 5.15090065626375,
+            "rmse": 4.470263162095048
+          },
+          "camera_LIO_rotation_deg": {
+            "n": 8,
+            "p50": 3.117357276134465,
+            "p95": 3.2035328662462814,
+            "rmse": 3.024968082400748
+          },
+          "RTK_antenna_m": {
+            "n": 8,
+            "p50": 4.677463917220143,
+            "p95": 5.1618319614400034,
+            "rmse": 4.481928003277292
+          },
+          "pair_metrics": {
+            "FAST_LIO_camera": {
+              "requested": 28,
+              "reference_over_1m": 28,
+              "percent_abs_relative_error": {
+                "n": 28,
+                "p50": 19.36640367461905,
+                "p95": 78.59649972511372,
+                "rmse": 78.23195879366675
+              }
+            },
+            "fixed_RTK_antenna": {
+              "requested": 28,
+              "reference_over_1m": 28,
+              "percent_abs_relative_error": {
+                "n": 28,
+                "p50": 18.2784449681913,
+                "p95": 78.52479415369274,
+                "rmse": 77.75790158856965
+              }
+            }
+          }
+        },
+        "trajectory_guided_pnp": {
+          "camera_centre_LIO_m": {
+            "n": 2,
+            "p50": 0.2174967047238574,
+            "p95": 0.28683032449532164,
+            "rmse": 0.23073701627091808
+          },
+          "camera_LIO_rotation_deg": {
+            "n": 2,
+            "p50": 1.031404459618542,
+            "p95": 1.4913321637120234,
+            "rmse": 1.1510636905948484
+          },
+          "RTK_antenna_m": {
+            "n": 2,
+            "p50": 0.14191422403025838,
+            "p95": 0.21356845149554304,
+            "rmse": 0.16272161476748706
+          },
+          "pair_metrics": {
+            "FAST_LIO_camera": {
+              "requested": 28,
+              "reference_over_1m": 28,
+              "percent_abs_relative_error": {
+                "n": 1,
+                "p50": 9.716258642830951,
+                "p95": 9.716258642830951,
+                "rmse": 9.716258642830951
+              }
+            },
+            "fixed_RTK_antenna": {
+              "requested": 28,
+              "reference_over_1m": 28,
+              "percent_abs_relative_error": {
+                "n": 1,
+                "p50": 10.149764451674542,
+                "p95": 10.149764451674542,
+                "rmse": 10.149764451674542
+              }
+            }
+          }
+        },
+        "vendor_axis_calibrated": {
+          "camera_centre_LIO_m": {
+            "n": 8,
+            "p50": 0.2497640192352193,
+            "p95": 0.4900075340854755,
+            "rmse": 0.3261352974179117
+          },
+          "camera_LIO_rotation_deg": {
+            "n": 8,
+            "p50": 1.9040390954569761,
+            "p95": 3.1588601650395707,
+            "rmse": 2.100752801817161
+          },
+          "RTK_antenna_m": {
+            "n": 8,
+            "p50": 0.5043823681975281,
+            "p95": 1.0553261290123281,
+            "rmse": 0.7034783462418622
+          },
+          "pair_metrics": {
+            "FAST_LIO_camera": {
+              "requested": 28,
+              "reference_over_1m": 28,
+              "percent_abs_relative_error": {
+                "n": 28,
+                "p50": 0.3177458587304963,
+                "p95": 14.362010771757143,
+                "rmse": 5.134129589291278
+              }
+            },
+            "fixed_RTK_antenna": {
+              "requested": 28,
+              "reference_over_1m": 28,
+              "percent_abs_relative_error": {
+                "n": 28,
+                "p50": 0.30428577514911337,
+                "p95": 15.99269708004313,
+                "rmse": 5.551337797275147
+              }
+            }
+          }
+        },
+        "vendor_trajectory": {
+          "camera_centre_LIO_m": {
+            "n": 8,
+            "p50": 0.2497640192352193,
+            "p95": 0.4900075340854755,
+            "rmse": 0.3261352974179117
+          },
+          "camera_LIO_rotation_deg": {
+            "n": 8,
+            "p50": 24.755544107781656,
+            "p95": 25.895636616838065,
+            "rmse": 24.829490744577257
+          },
+          "RTK_antenna_m": {
+            "n": 8,
+            "p50": 0.5043823681975281,
+            "p95": 1.0553261290123281,
+            "rmse": 0.7034783462418622
+          },
+          "pair_metrics": {
+            "FAST_LIO_camera": {
+              "requested": 28,
+              "reference_over_1m": 28,
+              "percent_abs_relative_error": {
+                "n": 28,
+                "p50": 0.3177458587304963,
+                "p95": 14.362010771757143,
+                "rmse": 5.134129589291278
+              }
+            },
+            "fixed_RTK_antenna": {
+              "requested": 28,
+              "reference_over_1m": 28,
+              "percent_abs_relative_error": {
+                "n": 28,
+                "p50": 0.30428577514911337,
+                "p95": 15.99269708004313,
+                "rmse": 5.551337797275147
+              }
+            }
+          }
+        }
+      },
+      "surface": {
+        "historical_map_segmented": {
+          "0.5–3": {
+            "surface_m": {
+              "n": 169,
+              "p50": 0.13446077564354209,
+              "p95": 0.17225955663570133,
+              "rmse": 0.12050758723140438
+            },
+            "available_reference_tracks": 169,
+            "scored_frames": 6,
+            "suspect_occlusions": 0
+          },
+          "3–8": {
+            "surface_m": {
+              "n": 484,
+              "p50": 0.09927339091239573,
+              "p95": 0.4124048991187492,
+              "rmse": 0.34270996781768476
+            },
+            "available_reference_tracks": 485,
+            "scored_frames": 8,
+            "suspect_occlusions": 52
+          },
+          "8–20": {
+            "surface_m": {
+              "n": 401,
+              "p50": 0.23144631314396105,
+              "p95": 4.738255063021471,
+              "rmse": 2.106148870068045
+            },
+            "available_reference_tracks": 403,
+            "scored_frames": 8,
+            "suspect_occlusions": 158
+          }
+        },
+        "historical_map_single": {
+          "0.5–3": {
+            "surface_m": {
+              "n": 169,
+              "p50": 0.6002489440236833,
+              "p95": 0.8338288774037067,
+              "rmse": 0.5875948214264913
+            },
+            "available_reference_tracks": 169,
+            "scored_frames": 6,
+            "suspect_occlusions": 169
+          },
+          "3–8": {
+            "surface_m": {
+              "n": 484,
+              "p50": 0.7752591612222016,
+              "p95": 5.335036816038845,
+              "rmse": 2.5091233250015175
+            },
+            "available_reference_tracks": 485,
+            "scored_frames": 8,
+            "suspect_occlusions": 483
+          },
+          "8–20": {
+            "surface_m": {
+              "n": 401,
+              "p50": 3.9296993709801082,
+              "p95": 9.022920136210251,
+              "rmse": 5.304355179414076
+            },
+            "available_reference_tracks": 403,
+            "scored_frames": 8,
+            "suspect_occlusions": 401
+          }
+        },
+        "segmented_sim3": {
+          "0.5–3": {
+            "surface_m": {
+              "n": 15,
+              "p50": 0.023402701910928046,
+              "p95": 0.05837100112760569,
+              "rmse": 0.03281759623615368
+            },
+            "available_reference_tracks": 169,
+            "scored_frames": 2,
+            "suspect_occlusions": 0
+          },
+          "3–8": {
+            "surface_m": {
+              "n": 98,
+              "p50": 0.06466663865466876,
+              "p95": 0.26833795632727964,
+              "rmse": 0.14330215948117253
+            },
+            "available_reference_tracks": 485,
+            "scored_frames": 3,
+            "suspect_occlusions": 0
+          },
+          "8–20": {
+            "surface_m": {
+              "n": 118,
+              "p50": 0.21832643672522678,
+              "p95": 2.3672033109263473,
+              "rmse": 1.0991811279387003
+            },
+            "available_reference_tracks": 403,
+            "scored_frames": 4,
+            "suspect_occlusions": 32
+          }
+        },
+        "single_sim3": {
+          "0.5–3": {
+            "surface_m": {
+              "n": 15,
+              "p50": 0.30270337926454216,
+              "p95": 0.32714973087519084,
+              "rmse": 0.27672876976513866
+            },
+            "available_reference_tracks": 169,
+            "scored_frames": 2,
+            "suspect_occlusions": 15
+          },
+          "3–8": {
+            "surface_m": {
+              "n": 98,
+              "p50": 0.46306430844458457,
+              "p95": 4.055662108031198,
+              "rmse": 1.564157685769474
+            },
+            "available_reference_tracks": 485,
+            "scored_frames": 3,
+            "suspect_occlusions": 98
+          },
+          "8–20": {
+            "surface_m": {
+              "n": 125,
+              "p50": 3.0218335250408037,
+              "p95": 8.060721172008563,
+              "rmse": 4.1581041173943945
+            },
+            "available_reference_tracks": 403,
+            "scored_frames": 4,
+            "suspect_occlusions": 125
+          }
+        },
+        "trajectory_guided_pnp": {
+          "0.5–3": {
+            "surface_m": {
+              "n": 8,
+              "p50": 0.40772526779887697,
+              "p95": 0.5371728684016218,
+              "rmse": 0.4169750024896668
+            },
+            "available_reference_tracks": 169,
+            "scored_frames": 2,
+            "suspect_occlusions": 8
+          },
+          "3–8": {
+            "surface_m": {
+              "n": 40,
+              "p50": 0.3987177243970109,
+              "p95": 0.8859125006309418,
+              "rmse": 0.48822904217657154
+            },
+            "available_reference_tracks": 485,
+            "scored_frames": 3,
+            "suspect_occlusions": 30
+          },
+          "8–20": {
+            "surface_m": {
+              "n": 19,
+              "p50": 0.4555731765517244,
+              "p95": 5.682256778797986,
+              "rmse": 2.512002199499453
+            },
+            "available_reference_tracks": 403,
+            "scored_frames": 4,
+            "suspect_occlusions": 17
+          }
+        },
+        "vendor_axis_calibrated": {
+          "0.5–3": {
+            "surface_m": {
+              "n": 8,
+              "p50": 0.40772526779887697,
+              "p95": 0.5371728684016218,
+              "rmse": 0.4169750024896668
+            },
+            "available_reference_tracks": 169,
+            "scored_frames": 2,
+            "suspect_occlusions": 8
+          },
+          "3–8": {
+            "surface_m": {
+              "n": 40,
+              "p50": 0.3987177243970109,
+              "p95": 0.8859125006309418,
+              "rmse": 0.48822904217657154
+            },
+            "available_reference_tracks": 485,
+            "scored_frames": 3,
+            "suspect_occlusions": 30
+          },
+          "8–20": {
+            "surface_m": {
+              "n": 19,
+              "p50": 0.4555731765517244,
+              "p95": 5.682256778797986,
+              "rmse": 2.512002199499453
+            },
+            "available_reference_tracks": 403,
+            "scored_frames": 4,
+            "suspect_occlusions": 17
+          }
+        },
+        "vendor_trajectory": {
+          "0.5–3": {
+            "surface_m": {
+              "n": 0,
+              "p50": null,
+              "p95": null,
+              "rmse": null
+            },
+            "available_reference_tracks": 169,
+            "scored_frames": 0,
+            "suspect_occlusions": 0
+          },
+          "3–8": {
+            "surface_m": {
+              "n": 0,
+              "p50": null,
+              "p95": null,
+              "rmse": null
+            },
+            "available_reference_tracks": 485,
+            "scored_frames": 0,
+            "suspect_occlusions": 0
+          },
+          "8–20": {
+            "surface_m": {
+              "n": 10,
+              "p50": 1.7790184468788337,
+              "p95": 3.0974145721218482,
+              "rmse": 2.063798968180655
+            },
+            "available_reference_tracks": 403,
+            "scored_frames": 2,
+            "suspect_occlusions": 7
+          }
+        }
+      }
+    },
+    "7_also_excluding_eval_949_953_from_9": {
+      "denominator": 7,
+      "included": [
+        925,
+        929,
+        945,
+        1068,
+        1072,
+        1076,
+        1080
+      ],
+      "excluded": [
+        949,
+        953,
+        957,
+        1060,
+        1064
+      ],
+      "camera_and_chord": {
+        "segmented_sim3": {
+          "camera_centre_LIO_m": {
+            "n": 7,
+            "p50": 0.12188522409611585,
+            "p95": 0.16135374584597204,
+            "rmse": 0.11187918325202213
+          },
+          "camera_LIO_rotation_deg": {
+            "n": 7,
+            "p50": 0.6740016863178148,
+            "p95": 4.487932602983465,
+            "rmse": 2.9584305427601967
+          },
+          "RTK_antenna_m": {
+            "n": 7,
+            "p50": 1.1266147516280094,
+            "p95": 1.3537339063579048,
+            "rmse": 0.9613734177215265
+          },
+          "pair_metrics": {
+            "FAST_LIO_camera": {
+              "requested": 21,
+              "reference_over_1m": 21,
+              "percent_abs_relative_error": {
+                "n": 21,
+                "p50": 0.07473725374551651,
+                "p95": 1.2817447786690046,
+                "rmse": 0.5419734898998577
+              }
+            },
+            "fixed_RTK_antenna": {
+              "requested": 21,
+              "reference_over_1m": 21,
+              "percent_abs_relative_error": {
+                "n": 21,
+                "p50": 0.2915163898352665,
+                "p95": 1.335796801616956,
+                "rmse": 0.7136094078705219
+              }
+            }
+          }
+        },
+        "single_sim3": {
+          "camera_centre_LIO_m": {
+            "n": 7,
+            "p50": 4.6700550682777875,
+            "p95": 5.152686003794657,
+            "rmse": 4.4075273016830305
+          },
+          "camera_LIO_rotation_deg": {
+            "n": 7,
+            "p50": 3.1597000300661615,
+            "p95": 3.2064932919951405,
+            "rmse": 3.0014538140941402
+          },
+          "RTK_antenna_m": {
+            "n": 7,
+            "p50": 4.636962550005334,
+            "p95": 5.1753980787112255,
+            "rmse": 4.414182672980773
+          },
+          "pair_metrics": {
+            "FAST_LIO_camera": {
+              "requested": 21,
+              "reference_over_1m": 21,
+              "percent_abs_relative_error": {
+                "n": 21,
+                "p50": 3.2885763273037765,
+                "p95": 20.219963280114197,
+                "rmse": 13.18492327349828
+              }
+            },
+            "fixed_RTK_antenna": {
+              "requested": 21,
+              "reference_over_1m": 21,
+              "percent_abs_relative_error": {
+                "n": 21,
+                "p50": 3.6213250346407158,
+                "p95": 20.529110767577876,
+                "rmse": 12.688163637389046
+              }
+            }
+          }
+        },
+        "trajectory_guided_pnp": {
+          "camera_centre_LIO_m": {
+            "n": 3,
+            "p50": 0.2945340600254843,
+            "p95": 0.40981801480720625,
+            "rmse": 0.30827099144786185
+          },
+          "camera_LIO_rotation_deg": {
+            "n": 3,
+            "p50": 1.5424352419446326,
+            "p95": 2.8558186818523588,
+            "rmse": 1.9714968385956093
+          },
+          "RTK_antenna_m": {
+            "n": 3,
+            "p50": 0.22153003232501914,
+            "p95": 0.3942082849001303,
+            "rmse": 0.27316165743498827
+          },
+          "pair_metrics": {
+            "FAST_LIO_camera": {
+              "requested": 21,
+              "reference_over_1m": 21,
+              "percent_abs_relative_error": {
+                "n": 3,
+                "p50": 1.1353346701946072,
+                "p95": 8.858166245567316,
+                "rmse": 5.6707916477510265
+              }
+            },
+            "fixed_RTK_antenna": {
+              "requested": 21,
+              "reference_over_1m": 21,
+              "percent_abs_relative_error": {
+                "n": 3,
+                "p50": 1.6538556597088476,
+                "p95": 9.300173572477972,
+                "rmse": 5.9405517184042
+              }
+            }
+          }
+        },
+        "vendor_axis_calibrated": {
+          "camera_centre_LIO_m": {
+            "n": 7,
+            "p50": 0.41728440667939815,
+            "p95": 0.4910065386721584,
+            "rmse": 0.35110146660531694
+          },
+          "camera_LIO_rotation_deg": {
+            "n": 7,
+            "p50": 2.065768659362799,
+            "p95": 3.1804363957369186,
+            "rmse": 2.2332038074596325
+          },
+          "RTK_antenna_m": {
+            "n": 7,
+            "p50": 0.9031134474994724,
+            "p95": 1.0570135810173784,
+            "rmse": 0.7537520321797669
+          },
+          "pair_metrics": {
+            "FAST_LIO_camera": {
+              "requested": 21,
+              "reference_over_1m": 21,
+              "percent_abs_relative_error": {
+                "n": 21,
+                "p50": 0.34598251972856797,
+                "p95": 14.52836068991767,
+                "rmse": 5.834026081339812
+              }
+            },
+            "fixed_RTK_antenna": {
+              "requested": 21,
+              "reference_over_1m": 21,
+              "percent_abs_relative_error": {
+                "n": 21,
+                "p50": 0.6306697691110434,
+                "p95": 16.814952107457774,
+                "rmse": 6.290333357014831
+              }
+            }
+          }
+        },
+        "vendor_trajectory": {
+          "camera_centre_LIO_m": {
+            "n": 7,
+            "p50": 0.41728440667939815,
+            "p95": 0.4910065386721584,
+            "rmse": 0.35110146660531694
+          },
+          "camera_LIO_rotation_deg": {
+            "n": 7,
+            "p50": 24.892407475955743,
+            "p95": 25.901184372998596,
+            "rmse": 24.825112117482472
+          },
+          "RTK_antenna_m": {
+            "n": 7,
+            "p50": 0.9031134474994724,
+            "p95": 1.0570135810173784,
+            "rmse": 0.7537520321797669
+          },
+          "pair_metrics": {
+            "FAST_LIO_camera": {
+              "requested": 21,
+              "reference_over_1m": 21,
+              "percent_abs_relative_error": {
+                "n": 21,
+                "p50": 0.34598251972856797,
+                "p95": 14.52836068991767,
+                "rmse": 5.834026081339812
+              }
+            },
+            "fixed_RTK_antenna": {
+              "requested": 21,
+              "reference_over_1m": 21,
+              "percent_abs_relative_error": {
+                "n": 21,
+                "p50": 0.6306697691110434,
+                "p95": 16.814952107457774,
+                "rmse": 6.290333357014831
+              }
+            }
+          }
+        }
+      },
+      "surface": {
+        "historical_map_segmented": {
+          "0.5–3": {
+            "surface_m": {
+              "n": 172,
+              "p50": 0.13027053853352571,
+              "p95": 0.17219653480074457,
+              "rmse": 0.11984553961844009
+            },
+            "available_reference_tracks": 172,
+            "scored_frames": 7,
+            "suspect_occlusions": 0
+          },
+          "3–8": {
+            "surface_m": {
+              "n": 519,
+              "p50": 0.09886367398935396,
+              "p95": 0.4020609649610829,
+              "rmse": 0.3275805215937505
+            },
+            "available_reference_tracks": 520,
+            "scored_frames": 7,
+            "suspect_occlusions": 58
+          },
+          "8–20": {
+            "surface_m": {
+              "n": 432,
+              "p50": 0.27206682079416544,
+              "p95": 3.7214688370119355,
+              "rmse": 1.7040862472581504
+            },
+            "available_reference_tracks": 435,
+            "scored_frames": 7,
+            "suspect_occlusions": 164
+          }
+        },
+        "historical_map_single": {
+          "0.5–3": {
+            "surface_m": {
+              "n": 172,
+              "p50": 0.5946546494768953,
+              "p95": 0.8318465972581593,
+              "rmse": 0.5846521214813515
+            },
+            "available_reference_tracks": 172,
+            "scored_frames": 7,
+            "suspect_occlusions": 172
+          },
+          "3–8": {
+            "surface_m": {
+              "n": 519,
+              "p50": 0.8168339205394406,
+              "p95": 5.109057645528872,
+              "rmse": 2.5446871208900306
+            },
+            "available_reference_tracks": 520,
+            "scored_frames": 7,
+            "suspect_occlusions": 518
+          },
+          "8–20": {
+            "surface_m": {
+              "n": 432,
+              "p50": 3.8391535729244097,
+              "p95": 9.086934861121568,
+              "rmse": 5.333187779714375
+            },
+            "available_reference_tracks": 435,
+            "scored_frames": 7,
+            "suspect_occlusions": 432
+          }
+        },
+        "segmented_sim3": {
+          "0.5–3": {
+            "surface_m": {
+              "n": 15,
+              "p50": 0.023402701910928046,
+              "p95": 0.05837100112760569,
+              "rmse": 0.03281759623615368
+            },
+            "available_reference_tracks": 172,
+            "scored_frames": 2,
+            "suspect_occlusions": 0
+          },
+          "3–8": {
+            "surface_m": {
+              "n": 105,
+              "p50": 0.05929452057153008,
+              "p95": 0.2671020522247972,
+              "rmse": 0.139950719492978
+            },
+            "available_reference_tracks": 520,
+            "scored_frames": 3,
+            "suspect_occlusions": 0
+          },
+          "8–20": {
+            "surface_m": {
+              "n": 125,
+              "p50": 0.4179171092467474,
+              "p95": 1.6837831346541612,
+              "rmse": 1.0519584186638433
+            },
+            "available_reference_tracks": 435,
+            "scored_frames": 3,
+            "suspect_occlusions": 33
+          }
+        },
+        "single_sim3": {
+          "0.5–3": {
+            "surface_m": {
+              "n": 15,
+              "p50": 0.30270337926454216,
+              "p95": 0.32714973087519084,
+              "rmse": 0.27672876976513866
+            },
+            "available_reference_tracks": 172,
+            "scored_frames": 2,
+            "suspect_occlusions": 15
+          },
+          "3–8": {
+            "surface_m": {
+              "n": 105,
+              "p50": 0.4993159080431715,
+              "p95": 4.420522487998211,
+              "rmse": 1.8220043072755787
+            },
+            "available_reference_tracks": 520,
+            "scored_frames": 3,
+            "suspect_occlusions": 105
+          },
+          "8–20": {
+            "surface_m": {
+              "n": 125,
+              "p50": 3.1665445764252866,
+              "p95": 7.696359625269459,
+              "rmse": 4.119432042954592
+            },
+            "available_reference_tracks": 435,
+            "scored_frames": 3,
+            "suspect_occlusions": 125
+          }
+        },
+        "trajectory_guided_pnp": {
+          "0.5–3": {
+            "surface_m": {
+              "n": 8,
+              "p50": 0.40772526779887697,
+              "p95": 0.5371728684016218,
+              "rmse": 0.4169750024896668
+            },
+            "available_reference_tracks": 172,
+            "scored_frames": 2,
+            "suspect_occlusions": 8
+          },
+          "3–8": {
+            "surface_m": {
+              "n": 46,
+              "p50": 0.4552563546112082,
+              "p95": 0.9878168377577266,
+              "rmse": 0.5329312439603489
+            },
+            "available_reference_tracks": 520,
+            "scored_frames": 3,
+            "suspect_occlusions": 36
+          },
+          "8–20": {
+            "surface_m": {
+              "n": 26,
+              "p50": 2.6382627494626147,
+              "p95": 9.514498733396923,
+              "rmse": 4.759780587899597
+            },
+            "available_reference_tracks": 435,
+            "scored_frames": 3,
+            "suspect_occlusions": 24
+          }
+        },
+        "vendor_axis_calibrated": {
+          "0.5–3": {
+            "surface_m": {
+              "n": 8,
+              "p50": 0.40772526779887697,
+              "p95": 0.5371728684016218,
+              "rmse": 0.4169750024896668
+            },
+            "available_reference_tracks": 172,
+            "scored_frames": 2,
+            "suspect_occlusions": 8
+          },
+          "3–8": {
+            "surface_m": {
+              "n": 46,
+              "p50": 0.4552563546112082,
+              "p95": 0.9878168377577266,
+              "rmse": 0.5329312439603489
+            },
+            "available_reference_tracks": 520,
+            "scored_frames": 3,
+            "suspect_occlusions": 36
+          },
+          "8–20": {
+            "surface_m": {
+              "n": 26,
+              "p50": 2.6382627494626147,
+              "p95": 9.514498733396923,
+              "rmse": 4.759780587899597
+            },
+            "available_reference_tracks": 435,
+            "scored_frames": 3,
+            "suspect_occlusions": 24
+          }
+        },
+        "vendor_trajectory": {
+          "0.5–3": {
+            "surface_m": {
+              "n": 0,
+              "p50": null,
+              "p95": null,
+              "rmse": null
+            },
+            "available_reference_tracks": 172,
+            "scored_frames": 0,
+            "suspect_occlusions": 0
+          },
+          "3–8": {
+            "surface_m": {
+              "n": 0,
+              "p50": null,
+              "p95": null,
+              "rmse": null
+            },
+            "available_reference_tracks": 520,
+            "scored_frames": 0,
+            "suspect_occlusions": 0
+          },
+          "8–20": {
+            "surface_m": {
+              "n": 16,
+              "p50": 2.3686407100604927,
+              "p95": 8.3504515363942,
+              "rmse": 4.1065080263675
+            },
+            "available_reference_tracks": 435,
+            "scored_frames": 3,
+            "suspect_occlusions": 13
+          }
+        }
+      }
+    },
+    "6_also_excluding_945_and_eval_949_953": {
+      "denominator": 6,
+      "included": [
+        925,
+        929,
+        1068,
+        1072,
+        1076,
+        1080
+      ],
+      "excluded": [
+        945,
+        949,
+        953,
+        957,
+        1060,
+        1064
+      ],
+      "camera_and_chord": {
+        "segmented_sim3": {
+          "camera_centre_LIO_m": {
+            "n": 6,
+            "p50": 0.13162997362696674,
+            "p95": 0.16161466895320623,
+            "rmse": 0.12016907817016025
+          },
+          "camera_LIO_rotation_deg": {
+            "n": 6,
+            "p50": 0.6624636285001289,
+            "p95": 4.491162157018576,
+            "rmse": 2.6376946674228074
+          },
+          "RTK_antenna_m": {
+            "n": 6,
+            "p50": 1.1866005235169474,
+            "p95": 1.3552164722846252,
+            "rmse": 1.0383596330297549
+          },
+          "pair_metrics": {
+            "FAST_LIO_camera": {
+              "requested": 15,
+              "reference_over_1m": 15,
+              "percent_abs_relative_error": {
+                "n": 15,
+                "p50": 0.04790121694533063,
+                "p95": 1.4811083606904654,
+                "rmse": 0.6329730288375836
+              }
+            },
+            "fixed_RTK_antenna": {
+              "requested": 15,
+              "reference_over_1m": 15,
+              "percent_abs_relative_error": {
+                "n": 15,
+                "p50": 0.2917327508931777,
+                "p95": 1.3388351686052682,
+                "rmse": 0.7886388199421962
+              }
+            }
+          }
+        },
+        "single_sim3": {
+          "camera_centre_LIO_m": {
+            "n": 6,
+            "p50": 4.529025031935734,
+            "p95": 5.168389556460311,
+            "rmse": 4.36074475444252
+          },
+          "camera_LIO_rotation_deg": {
+            "n": 6,
+            "p50": 3.1623130803587918,
+            "p95": 3.2094537177439997,
+            "rmse": 3.0462758973143678
+          },
+          "RTK_antenna_m": {
+            "n": 6,
+            "p50": 4.594243084970994,
+            "p95": 5.188964195982448,
+            "rmse": 4.375950163544556
+          },
+          "pair_metrics": {
+            "FAST_LIO_camera": {
+              "requested": 15,
+              "reference_over_1m": 15,
+              "percent_abs_relative_error": {
+                "n": 15,
+                "p50": 3.5671221848270207,
+                "p95": 20.816746690708154,
+                "rmse": 13.781142835442525
+              }
+            },
+            "fixed_RTK_antenna": {
+              "requested": 15,
+              "reference_over_1m": 15,
+              "percent_abs_relative_error": {
+                "n": 15,
+                "p50": 3.8967467959006163,
+                "p95": 19.24001828313298,
+                "rmse": 12.973977033592865
+              }
+            }
+          }
+        },
+        "trajectory_guided_pnp": {
+          "camera_centre_LIO_m": {
+            "n": 2,
+            "p50": 0.2174967047238574,
+            "p95": 0.28683032449532164,
+            "rmse": 0.23073701627091808
+          },
+          "camera_LIO_rotation_deg": {
+            "n": 2,
+            "p50": 1.031404459618542,
+            "p95": 1.4913321637120234,
+            "rmse": 1.1510636905948484
+          },
+          "RTK_antenna_m": {
+            "n": 2,
+            "p50": 0.14191422403025838,
+            "p95": 0.21356845149554304,
+            "rmse": 0.16272161476748706
+          },
+          "pair_metrics": {
+            "FAST_LIO_camera": {
+              "requested": 15,
+              "reference_over_1m": 15,
+              "percent_abs_relative_error": {
+                "n": 1,
+                "p50": 9.716258642830951,
+                "p95": 9.716258642830951,
+                "rmse": 9.716258642830951
+              }
+            },
+            "fixed_RTK_antenna": {
+              "requested": 15,
+              "reference_over_1m": 15,
+              "percent_abs_relative_error": {
+                "n": 1,
+                "p50": 10.149764451674542,
+                "p95": 10.149764451674542,
+                "rmse": 10.149764451674542
+              }
+            }
+          }
+        },
+        "vendor_axis_calibrated": {
+          "camera_centre_LIO_m": {
+            "n": 6,
+            "p50": 0.42607490643533236,
+            "p95": 0.4920055432588413,
+            "rmse": 0.3754711182429294
+          },
+          "camera_LIO_rotation_deg": {
+            "n": 6,
+            "p50": 2.3333266376429336,
+            "p95": 3.2020126264342665,
+            "rmse": 2.3787683786440548
+          },
+          "RTK_antenna_m": {
+            "n": 6,
+            "p50": 0.9318906487266552,
+            "p95": 1.0587010330224285,
+            "rmse": 0.8111159634831655
+          },
+          "pair_metrics": {
+            "FAST_LIO_camera": {
+              "requested": 15,
+              "reference_over_1m": 15,
+              "percent_abs_relative_error": {
+                "n": 15,
+                "p50": 0.35159754883848204,
+                "p95": 14.998799497898057,
+                "rmse": 6.836557233246449
+              }
+            },
+            "fixed_RTK_antenna": {
+              "requested": 15,
+              "reference_over_1m": 15,
+              "percent_abs_relative_error": {
+                "n": 15,
+                "p50": 0.30463107337926515,
+                "p95": 16.816487921948745,
+                "rmse": 7.399423424986973
+              }
+            }
+          }
+        },
+        "vendor_trajectory": {
+          "camera_centre_LIO_m": {
+            "n": 6,
+            "p50": 0.42607490643533236,
+            "p95": 0.4920055432588413,
+            "rmse": 0.3754711182429294
+          },
+          "camera_LIO_rotation_deg": {
+            "n": 6,
+            "p50": 25.33823662805625,
+            "p95": 25.906732129159128,
+            "rmse": 25.178095668736987
+          },
+          "RTK_antenna_m": {
+            "n": 6,
+            "p50": 0.9318906487266552,
+            "p95": 1.0587010330224285,
+            "rmse": 0.8111159634831655
+          },
+          "pair_metrics": {
+            "FAST_LIO_camera": {
+              "requested": 15,
+              "reference_over_1m": 15,
+              "percent_abs_relative_error": {
+                "n": 15,
+                "p50": 0.35159754883848204,
+                "p95": 14.998799497898057,
+                "rmse": 6.836557233246449
+              }
+            },
+            "fixed_RTK_antenna": {
+              "requested": 15,
+              "reference_over_1m": 15,
+              "percent_abs_relative_error": {
+                "n": 15,
+                "p50": 0.30463107337926515,
+                "p95": 16.816487921948745,
+                "rmse": 7.399423424986973
+              }
+            }
+          }
+        }
+      },
+      "surface": {
+        "historical_map_segmented": {
+          "0.5–3": {
+            "surface_m": {
+              "n": 169,
+              "p50": 0.13446077564354209,
+              "p95": 0.17225955663570133,
+              "rmse": 0.12050758723140438
+            },
+            "available_reference_tracks": 169,
+            "scored_frames": 6,
+            "suspect_occlusions": 0
+          },
+          "3–8": {
+            "surface_m": {
+              "n": 454,
+              "p50": 0.10228428956023544,
+              "p95": 0.4152824337661859,
+              "rmse": 0.3447033818616343
+            },
+            "available_reference_tracks": 455,
+            "scored_frames": 6,
+            "suspect_occlusions": 49
+          },
+          "8–20": {
+            "surface_m": {
+              "n": 354,
+              "p50": 0.2248598533187383,
+              "p95": 3.4818601437904606,
+              "rmse": 1.7092226746242611
+            },
+            "available_reference_tracks": 356,
+            "scored_frames": 6,
+            "suspect_occlusions": 133
+          }
+        },
+        "historical_map_single": {
+          "0.5–3": {
+            "surface_m": {
+              "n": 169,
+              "p50": 0.6002489440236833,
+              "p95": 0.8338288774037067,
+              "rmse": 0.5875948214264913
+            },
+            "available_reference_tracks": 169,
+            "scored_frames": 6,
+            "suspect_occlusions": 169
+          },
+          "3–8": {
+            "surface_m": {
+              "n": 454,
+              "p50": 0.7668121282900577,
+              "p95": 5.321549929978335,
+              "rmse": 2.551807491059476
+            },
+            "available_reference_tracks": 455,
+            "scored_frames": 6,
+            "suspect_occlusions": 453
+          },
+          "8–20": {
+            "surface_m": {
+              "n": 354,
+              "p50": 3.89168054206771,
+              "p95": 9.072709366696827,
+              "rmse": 5.314288129977338
+            },
+            "available_reference_tracks": 356,
+            "scored_frames": 6,
+            "suspect_occlusions": 354
+          }
+        },
+        "segmented_sim3": {
+          "0.5–3": {
+            "surface_m": {
+              "n": 15,
+              "p50": 0.023402701910928046,
+              "p95": 0.05837100112760569,
+              "rmse": 0.03281759623615368
+            },
+            "available_reference_tracks": 169,
+            "scored_frames": 2,
+            "suspect_occlusions": 0
+          },
+          "3–8": {
+            "surface_m": {
+              "n": 91,
+              "p50": 0.07274836290496753,
+              "p95": 0.27071219438928884,
+              "rmse": 0.1455327302538723
+            },
+            "available_reference_tracks": 455,
+            "scored_frames": 2,
+            "suspect_occlusions": 0
+          },
+          "8–20": {
+            "surface_m": {
+              "n": 98,
+              "p50": 0.3440762400314641,
+              "p95": 1.89871520654739,
+              "rmse": 1.1325591444032803
+            },
+            "available_reference_tracks": 356,
+            "scored_frames": 2,
+            "suspect_occlusions": 26
+          }
+        },
+        "single_sim3": {
+          "0.5–3": {
+            "surface_m": {
+              "n": 15,
+              "p50": 0.30270337926454216,
+              "p95": 0.32714973087519084,
+              "rmse": 0.27672876976513866
+            },
+            "available_reference_tracks": 169,
+            "scored_frames": 2,
+            "suspect_occlusions": 15
+          },
+          "3–8": {
+            "surface_m": {
+              "n": 91,
+              "p50": 0.43437107648285456,
+              "p95": 4.074137302032876,
+              "rmse": 1.5996070955628283
+            },
+            "available_reference_tracks": 455,
+            "scored_frames": 2,
+            "suspect_occlusions": 91
+          },
+          "8–20": {
+            "surface_m": {
+              "n": 98,
+              "p50": 3.030756012971971,
+              "p95": 7.760920891238774,
+              "rmse": 4.047483284925256
+            },
+            "available_reference_tracks": 356,
+            "scored_frames": 2,
+            "suspect_occlusions": 98
+          }
+        },
+        "trajectory_guided_pnp": {
+          "0.5–3": {
+            "surface_m": {
+              "n": 8,
+              "p50": 0.40772526779887697,
+              "p95": 0.5371728684016218,
+              "rmse": 0.4169750024896668
+            },
+            "available_reference_tracks": 169,
+            "scored_frames": 2,
+            "suspect_occlusions": 8
+          },
+          "3–8": {
+            "surface_m": {
+              "n": 34,
+              "p50": 0.3987177243970109,
+              "p95": 0.665495411916225,
+              "rmse": 0.45809459279597853
+            },
+            "available_reference_tracks": 455,
+            "scored_frames": 2,
+            "suspect_occlusions": 25
+          },
+          "8–20": {
+            "surface_m": {
+              "n": 14,
+              "p50": 1.4643209702089657,
+              "p95": 6.105114201365858,
+              "rmse": 2.8948115669212635
+            },
+            "available_reference_tracks": 356,
+            "scored_frames": 2,
+            "suspect_occlusions": 12
+          }
+        },
+        "vendor_axis_calibrated": {
+          "0.5–3": {
+            "surface_m": {
+              "n": 8,
+              "p50": 0.40772526779887697,
+              "p95": 0.5371728684016218,
+              "rmse": 0.4169750024896668
+            },
+            "available_reference_tracks": 169,
+            "scored_frames": 2,
+            "suspect_occlusions": 8
+          },
+          "3–8": {
+            "surface_m": {
+              "n": 34,
+              "p50": 0.3987177243970109,
+              "p95": 0.665495411916225,
+              "rmse": 0.45809459279597853
+            },
+            "available_reference_tracks": 455,
+            "scored_frames": 2,
+            "suspect_occlusions": 25
+          },
+          "8–20": {
+            "surface_m": {
+              "n": 14,
+              "p50": 1.4643209702089657,
+              "p95": 6.105114201365858,
+              "rmse": 2.8948115669212635
+            },
+            "available_reference_tracks": 356,
+            "scored_frames": 2,
+            "suspect_occlusions": 12
+          }
+        },
+        "vendor_trajectory": {
+          "0.5–3": {
+            "surface_m": {
+              "n": 0,
+              "p50": null,
+              "p95": null,
+              "rmse": null
+            },
+            "available_reference_tracks": 169,
+            "scored_frames": 0,
+            "suspect_occlusions": 0
+          },
+          "3–8": {
+            "surface_m": {
+              "n": 0,
+              "p50": null,
+              "p95": null,
+              "rmse": null
+            },
+            "available_reference_tracks": 455,
+            "scored_frames": 0,
+            "suspect_occlusions": 0
+          },
+          "8–20": {
+            "surface_m": {
+              "n": 10,
+              "p50": 1.7790184468788337,
+              "p95": 3.0974145721218482,
+              "rmse": 2.063798968180655
+            },
+            "available_reference_tracks": 356,
+            "scored_frames": 2,
+            "suspect_occlusions": 7
+          }
+        }
+      }
+    }
+  },
+  "trajectory_guided_pnp": {
+    "successful_frames": [
+      {
+        "frame": 925,
+        "RGB_map_track_candidates": 299,
+        "PnP_RANSAC_inliers": 219,
+        "success_reprojection_candidates": 299,
+        "success_final_reprojection_under_3px": 219,
+        "success_final_reprojection_px": {
+          "n": 299,
+          "p50": 0.5141422317281302,
+          "p95": 18.52229468101814,
+          "rmse": 6.667857099589082
+        },
+        "FAST_LIO_centre_error_m": 0.14045934942223046,
+        "RTK_antenna_error_m": 0.06229841573549764,
+        "FAST_LIO_rotation_error_deg": 0.5203736772924514
+      },
+      {
+        "frame": 929,
+        "RGB_map_track_candidates": 167,
+        "PnP_RANSAC_inliers": 46,
+        "success_reprojection_candidates": 167,
+        "success_final_reprojection_under_3px": 47,
+        "success_final_reprojection_px": {
+          "n": 167,
+          "p50": 8.020955232008845,
+          "p95": 50.21584830965514,
+          "rmse": 20.830895696661017
+        },
+        "FAST_LIO_centre_error_m": 0.2945340600254843,
+        "RTK_antenna_error_m": 0.22153003232501914,
+        "FAST_LIO_rotation_error_deg": 1.5424352419446326
+      },
+      {
+        "frame": 945,
+        "RGB_map_track_candidates": 95,
+        "PnP_RANSAC_inliers": 27,
+        "success_reprojection_candidates": 95,
+        "success_final_reprojection_under_3px": 27,
+        "success_final_reprojection_px": {
+          "n": 95,
+          "p50": 7.7830692751219,
+          "p95": 46.01796255296198,
+          "rmse": 21.45453644998216
+        },
+        "FAST_LIO_centre_error_m": 0.42262734311628647,
+        "RTK_antenna_error_m": 0.41339475740847603,
+        "FAST_LIO_rotation_error_deg": 3.0017501751754394
+      },
+      {
+        "frame": 957,
+        "RGB_map_track_candidates": 62,
+        "PnP_RANSAC_inliers": 43,
+        "success_reprojection_candidates": 62,
+        "success_final_reprojection_under_3px": 44,
+        "success_final_reprojection_px": {
+          "n": 62,
+          "p50": 1.9491691620760718,
+          "p95": 42.53927818832751,
+          "rmse": 53.89733878165075
+        },
+        "FAST_LIO_centre_error_m": 0.13156537597875634,
+        "RTK_antenna_error_m": 0.15934862921440332,
+        "FAST_LIO_rotation_error_deg": 0.6508314440789984
+      }
+    ],
+    "requested_frames": 12,
+    "surface_points_equal_to_fixed_vendor_axis_map": true,
+    "scope": "The PnP arm only adds a camera pose on 4 frames. Its map-level surface data use the same train-side triangulated metric points and the same fixed FAST-LIO visibility reference; scoring these points does not imply a localized camera."
+  }
+}

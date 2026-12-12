@@ -1,0 +1,263 @@
+{
+  "package": "completion_delivery_003",
+  "home": [
+    {
+      "src": "/first/kings_hall_long_range_robot_patrol.mp4",
+      "duration": 101.766667,
+      "width": 1920,
+      "height": 1080,
+      "seek": 61.06,
+      "advance": 0.21745599999999854
+    },
+    {
+      "src": "/motion/01_tum_t0_t3_physx_composite.mp4",
+      "duration": 20.083333,
+      "width": 1280,
+      "height": 550,
+      "seek": 12.049999,
+      "advance": 0.22028099999999995
+    },
+    {
+      "src": "/motion/02_tum_t0_t3_physx_composite.mp4",
+      "duration": 20.083333,
+      "width": 1280,
+      "height": 550,
+      "seek": 12.049999,
+      "advance": 0.22048600000000107
+    },
+    {
+      "src": "/motion/03_tum_t0_native_physx.mp4",
+      "duration": 20.083333,
+      "width": 640,
+      "height": 480,
+      "seek": 12.049999,
+      "advance": 0.2202680000000008
+    },
+    {
+      "src": "/motion/04_tum_t3_surface_native_physx.mp4",
+      "duration": 20.083333,
+      "width": 640,
+      "height": 480,
+      "seek": 12.049999,
+      "advance": 0.22046700000000108
+    }
+  ],
+  "t3": [
+    {
+      "src": "/t3/frames/extra/070_error.webp",
+      "width": 1280,
+      "height": 265,
+      "text": "共同有效像素绝对误差，0–30 cm 色标，超出颜色饱和。帧 070 · T2 / T3 PSNR 12.78 / 12.97 dB · 共同深度像素 41,676。"
+    },
+    {
+      "src": "/t3/frames/extra/056_roi.webp",
+      "width": 1280,
+      "height": 265,
+      "text": "固定中心区域，最近邻放大 2 倍。帧 056 · T2 / T3 PSNR 22.53 / 21.20 dB · 共同深度像素 62,896。"
+    },
+    {
+      "src": "/t3/frames/extra/078_depth.webp",
+      "width": 1280,
+      "height": 265,
+      "text": "0.5–6 m 光轴深度，黑色为缺少支持。帧 078 · T2 / T3 PSNR 15.35 / 15.32 dB · 共同深度像素 57,755。"
+    }
+  ],
+  "floor": [
+    {
+      "src": "/floor9/score/overlays/high_32.jpg",
+      "width": 1280,
+      "height": 1012,
+      "status": "时间留出 ｜序号 755 ｜设备 ns 1735727324171425586 ｜中心 0.5–3 m 有效 0 / 19 ｜P50 / P95 无有效配对"
+    },
+    {
+      "src": "/floor9/score/overlays/low_37.jpg",
+      "width": 1280,
+      "height": 1012,
+      "status": "时间留出 ｜序号 370 ｜设备 ns 1735726554162520913 ｜中心 0.5–3 m 有效 16 / 58 ｜P50 / P95 159.4 / 196.2 cm"
+    }
+  ],
+  "outdoor": [
+    {
+      "frame": "925",
+      "images": [
+        {
+          "src": "/outdoor/frames/pinhole_0925.webp",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "src": "/outdoor/frames/echo_0925.webp",
+          "width": 640,
+          "height": 640
+        },
+        {
+          "src": "/outdoor/frames/residual_segmented_sim3_0925.webp",
+          "width": 640,
+          "height": 640
+        }
+      ],
+      "text": "独立回波已读回 · 有回波栅格 11178/65536，仅表示回波投影支持"
+    },
+    {
+      "frame": "949",
+      "images": [
+        {
+          "src": "/outdoor/frames/pinhole_0949.webp",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "src": "/outdoor/frames/echo_0949.webp",
+          "width": 640,
+          "height": 640
+        },
+        {
+          "src": "/outdoor/frames/residual_segmented_sim3_0949.webp",
+          "width": 640,
+          "height": 640
+        }
+      ],
+      "text": "独立回波已读回 · 历史角色 evaluation · 有回波栅格 12378/65536，仅表示回波投影支持"
+    },
+    {
+      "frame": "1060",
+      "images": [],
+      "text": "历史 guard，仅核对元数据 · 历史角色 guard"
+    },
+    {
+      "frame": "1080",
+      "images": [
+        {
+          "src": "/outdoor/frames/pinhole_1080.webp",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "src": "/outdoor/frames/echo_1080.webp",
+          "width": 640,
+          "height": 640
+        },
+        {
+          "src": "/outdoor/frames/residual_segmented_sim3_1080.webp",
+          "width": 640,
+          "height": 640
+        }
+      ],
+      "text": "独立回波已读回 · 有回波栅格 6855/65536，仅表示回波投影支持"
+    }
+  ],
+  "viewers": [
+    {
+      "url": "http://127.0.0.1:40937/t3/viewer/?manifest=../T2/scene.json,../T3/scene.json&guided=1&quality=high",
+      "gaussian": "cbfef4e33d66425028600a6732d9fe6cfb24d594f82b7fa02c545d90be394bb1",
+      "points": "12dd8bfa19ae781ae09f4fc6877659f6813ba520564ff87eaed5c526e2154e57",
+      "motion": [
+        [
+          -1.237280011177063,
+          1.5356794595718384,
+          -0.8628683686256409
+        ],
+        [
+          -1.147280011177063,
+          1.5356794595718384,
+          -0.8628683686256409
+        ]
+      ],
+      "file": "/t3/T3/cloud.ply",
+      "renderer": {
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+        "software": true,
+        "quality": "high"
+      }
+    },
+    {
+      "url": "http://127.0.0.1:40937/t3/viewer/?manifest=../T2/visible_scene.json,../T3/visible_scene.json&guided=1&quality=high",
+      "gaussian": "cbfef4e33d66425028600a6732d9fe6cfb24d594f82b7fa02c545d90be394bb1",
+      "points": "7cd93bf43053bcc5e10e29cdf42fa81dd7207caee5b4f8e92742f6fb2183c255",
+      "motion": [
+        [
+          -1.237280011177063,
+          1.5356794595718384,
+          -0.8628683686256409
+        ],
+        [
+          -1.147280011177063,
+          1.5356794595718384,
+          -0.8628683686256409
+        ]
+      ],
+      "file": "/t3/T3/visible_depth.ply",
+      "renderer": {
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+        "software": true,
+        "quality": "high"
+      }
+    }
+  ],
+  "first": {
+    "src": "/first/top_down_long_route.mp4",
+    "duration": 101.766667,
+    "width": 1920,
+    "height": 1080,
+    "seek": 61.06,
+    "advance": 0.22029299999999807
+  },
+  "t3Film": {
+    "src": "/t3/t3_progress.mp4",
+    "duration": 28,
+    "width": 1280,
+    "height": 720,
+    "seek": 16.8,
+    "advance": 0.2204909999999991
+  },
+  "floorFilm": {
+    "src": "/floor9/review/progress.mp4",
+    "duration": 14.666667,
+    "width": 1280,
+    "height": 1012,
+    "seek": 8.8,
+    "advance": 0.22020899999999877
+  },
+  "outdoorFilm": {
+    "src": "/outdoor/progress.mp4",
+    "duration": 39.083333,
+    "width": 1280,
+    "height": 720,
+    "seek": 23.449999,
+    "advance": 0.22025100000000108
+  },
+  "passed": true,
+  "errs": [],
+  "replies": [
+    {
+      "url": "/t3/T2/gaussians.ply",
+      "status": 200,
+      "size": 224817747
+    },
+    {
+      "url": "/t3/T3/gaussians.ply",
+      "status": 200,
+      "size": 242392515
+    },
+    {
+      "url": "/t3/T3/cloud.ply",
+      "status": 200,
+      "size": 281699
+    },
+    {
+      "url": "/t3/T2/gaussians.ply",
+      "status": 200,
+      "size": 224817747
+    },
+    {
+      "url": "/t3/T3/gaussians.ply",
+      "status": 200,
+      "size": 242392515
+    },
+    {
+      "url": "/t3/T3/visible_depth.ply",
+      "status": 200,
+      "size": 1604430
+    }
+  ]
+}

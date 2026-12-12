@@ -1,0 +1,118 @@
+{
+  "relative_USD": {
+    "tum_gaussian_patrol.usda": {
+      "all_dependencies_local": true,
+      "resolved_relative_layers": {
+        "tum_gaussian_patrol.usda": [
+          "./gaussian_visual.usdc",
+          "dynamic_scene.usdc",
+          "measured_collision.usdc",
+          "robot_visual.usdc",
+          "route_overlay.usdc",
+          "survey_visual.usdc"
+        ],
+        "burger_dynamics.usda": [],
+        "dynamic_scene.usdc": [
+          "burger_dynamics.usda"
+        ],
+        "gaussian_visual.usdc": [],
+        "measured_collision.usdc": [],
+        "robot_visual.usdc": [],
+        "route_overlay.usdc": [],
+        "survey_visual.usdc": []
+      },
+      "default_prim": "/World",
+      "axis": "Z",
+      "metres_per_unit": 1.0,
+      "prim_type": "ParticleField3DGaussianSplat",
+      "payload_arrays": {
+        "positions": 977383,
+        "orientations": 977383,
+        "scales": 977383,
+        "opacities": 977383,
+        "radiance:sphericalHarmonicsCoefficients": 15638128
+      },
+      "sh": 3,
+      "source_PLY_sha256": "2ce29a5d9d55c0195d02b203e5ce4464a6523e658864c12d2451ed0472ad405d",
+      "all_20_physics_prims_match_T0": true
+    },
+    "tum_patrol.usda": {
+      "all_dependencies_local": true,
+      "resolved_relative_layers": {
+        "tum_patrol.usda": [
+          "dynamic_scene.usdc",
+          "measured_collision.usdc",
+          "robot_visual.usdc",
+          "route_overlay.usdc",
+          "survey_visual.usdc"
+        ],
+        "burger_dynamics.usda": [],
+        "dynamic_scene.usdc": [
+          "burger_dynamics.usda"
+        ],
+        "measured_collision.usdc": [],
+        "robot_visual.usdc": [],
+        "route_overlay.usdc": [],
+        "survey_visual.usdc": []
+      },
+      "default_prim": "/World",
+      "axis": "Z",
+      "metres_per_unit": 1.0
+    }
+  },
+  "outdoor_LiDAR_maps_in_local_gravity_frame": {
+    "shape_xyz": [
+      781,
+      779,
+      86
+    ],
+    "occupancy_counts_unknown_free_hit": [
+      50242991,
+      1962616,
+      116707
+    ],
+    "2d_counts_unknown_free_hit": [
+      551677,
+      50036,
+      6686
+    ],
+    "resolution_m": 0.1,
+    "origin_m": [
+      -12.0,
+      -64.9,
+      -4.2
+    ],
+    "R_det": 0.9999999999999999,
+    "R_orthonormality_max_abs_err": 2.220446049250313e-16,
+    "supported_floor_cells": 54149,
+    "navigation_candidate_centres": 1297,
+    "four_neighbour_components": 122,
+    "largest_4neighbour_component": 192,
+    "mesh_vertices": 186858,
+    "mesh_faces": 389828,
+    "mesh_bbox_m": [
+      [
+        1.7000000476837158,
+        -58.79999923706055,
+        -1.7000000476837158
+      ],
+      [
+        62.20000076293945,
+        10.300000190734863,
+        -0.8999999761581421
+      ]
+    ],
+    "mesh_min_max_triangle_area_m2": [
+      0.004999847617000341,
+      0.0050002289935946465
+    ],
+    "asset_hashes": {
+      "collision_mesh.ply": "2f508b7813eec78402a21180bb131767215c61eb67d80899f4ad67b13e1087b4",
+      "traversability_map.npz": "9c9e379156398156a6b69fd3af394624baa16e6dc32da6a6664e8a9255bc36f3",
+      "map.json": "b6b8ef27e4356f0c1039d2c3a7e91b416a94e468f83419510d1835a44c277aa5",
+      "occupancy_map.npz": "27af340300d35093e6ecceaa4fdbb377dc4095608bbd6a95a89d42f210300573"
+    }
+  },
+  "SPZ_hash": "e76bf8fdfb551ea9487ccf94f904975b11bfcf1b7eec23c9747b8d63ea6ac9cd",
+  "T3_PhysX_logs_match_source": "native_t3_physx_001"
+}

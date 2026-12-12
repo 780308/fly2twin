@@ -1,0 +1,1346 @@
+[
+  {
+    "arm": "single_sim3",
+    "group": "early",
+    "band_m": "0.5–3",
+    "point_to_independent_local_plane_m": {
+      "n": 15,
+      "p50": 0.30270337926454216,
+      "p95": 0.32714973087519084,
+      "rmse": 0.27672876976513866
+    },
+    "requested_frames": 2,
+    "frames_with_matches": 2,
+    "sensor_supported_track_count": 73,
+    "suspected_occlusion_count": 15,
+    "suspected_occlusion_fraction": 1.0
+  },
+  {
+    "arm": "single_sim3",
+    "group": "all_12",
+    "band_m": "0.5–3",
+    "point_to_independent_local_plane_m": {
+      "n": 15,
+      "p50": 0.30270337926454216,
+      "p95": 0.32714973087519084,
+      "rmse": 0.27672876976513866
+    },
+    "requested_frames": 12,
+    "frames_with_matches": 2,
+    "sensor_supported_track_count": 177,
+    "suspected_occlusion_count": 15,
+    "suspected_occlusion_fraction": 1.0
+  },
+  {
+    "arm": "single_sim3",
+    "group": "early",
+    "band_m": "3–8",
+    "point_to_independent_local_plane_m": {
+      "n": 91,
+      "p50": 0.43437107648285456,
+      "p95": 4.074137302032876,
+      "rmse": 1.5996070955628283
+    },
+    "requested_frames": 2,
+    "frames_with_matches": 2,
+    "sensor_supported_track_count": 212,
+    "suspected_occlusion_count": 91,
+    "suspected_occlusion_fraction": 1.0
+  },
+  {
+    "arm": "single_sim3",
+    "group": "all_12",
+    "band_m": "3–8",
+    "point_to_independent_local_plane_m": {
+      "n": 112,
+      "p50": 0.5222185105764351,
+      "p95": 4.288044924125864,
+      "rmse": 1.7815738824318221
+    },
+    "requested_frames": 12,
+    "frames_with_matches": 4,
+    "sensor_supported_track_count": 617,
+    "suspected_occlusion_count": 112,
+    "suspected_occlusion_fraction": 1.0
+  },
+  {
+    "arm": "single_sim3",
+    "group": "early",
+    "band_m": "8–20",
+    "point_to_independent_local_plane_m": {
+      "n": 98,
+      "p50": 3.030756012971971,
+      "p95": 7.760920891238774,
+      "rmse": 4.047483284925256
+    },
+    "requested_frames": 2,
+    "frames_with_matches": 2,
+    "sensor_supported_track_count": 172,
+    "suspected_occlusion_count": 98,
+    "suspected_occlusion_fraction": 1.0
+  },
+  {
+    "arm": "single_sim3",
+    "group": "all_12",
+    "band_m": "8–20",
+    "point_to_independent_local_plane_m": {
+      "n": 163,
+      "p50": 3.039678500903138,
+      "p95": 7.838818422069947,
+      "rmse": 4.081414867422762
+    },
+    "requested_frames": 12,
+    "frames_with_matches": 6,
+    "sensor_supported_track_count": 553,
+    "suspected_occlusion_count": 161,
+    "suspected_occlusion_fraction": 0.9877300613496932
+  },
+  {
+    "arm": "segmented_sim3",
+    "group": "early",
+    "band_m": "0.5–3",
+    "point_to_independent_local_plane_m": {
+      "n": 15,
+      "p50": 0.023402701910928046,
+      "p95": 0.05837100112760569,
+      "rmse": 0.03281759623615368
+    },
+    "requested_frames": 2,
+    "frames_with_matches": 2,
+    "sensor_supported_track_count": 73,
+    "suspected_occlusion_count": 0,
+    "suspected_occlusion_fraction": 0.0
+  },
+  {
+    "arm": "segmented_sim3",
+    "group": "all_12",
+    "band_m": "0.5–3",
+    "point_to_independent_local_plane_m": {
+      "n": 15,
+      "p50": 0.023402701910928046,
+      "p95": 0.05837100112760569,
+      "rmse": 0.03281759623615368
+    },
+    "requested_frames": 12,
+    "frames_with_matches": 2,
+    "sensor_supported_track_count": 177,
+    "suspected_occlusion_count": 0,
+    "suspected_occlusion_fraction": 0.0
+  },
+  {
+    "arm": "segmented_sim3",
+    "group": "early",
+    "band_m": "3–8",
+    "point_to_independent_local_plane_m": {
+      "n": 91,
+      "p50": 0.07274836290496753,
+      "p95": 0.27071219438928884,
+      "rmse": 0.1455327302538723
+    },
+    "requested_frames": 2,
+    "frames_with_matches": 2,
+    "sensor_supported_track_count": 212,
+    "suspected_occlusion_count": 0,
+    "suspected_occlusion_fraction": 0.0
+  },
+  {
+    "arm": "segmented_sim3",
+    "group": "all_12",
+    "band_m": "3–8",
+    "point_to_independent_local_plane_m": {
+      "n": 112,
+      "p50": 0.05929452057150876,
+      "p95": 0.2667198985919598,
+      "rmse": 0.1382825686297974
+    },
+    "requested_frames": 12,
+    "frames_with_matches": 4,
+    "sensor_supported_track_count": 617,
+    "suspected_occlusion_count": 0,
+    "suspected_occlusion_fraction": 0.0
+  },
+  {
+    "arm": "segmented_sim3",
+    "group": "early",
+    "band_m": "8–20",
+    "point_to_independent_local_plane_m": {
+      "n": 98,
+      "p50": 0.3440762400314641,
+      "p95": 1.89871520654739,
+      "rmse": 1.1325591444032803
+    },
+    "requested_frames": 2,
+    "frames_with_matches": 2,
+    "sensor_supported_track_count": 172,
+    "suspected_occlusion_count": 26,
+    "suspected_occlusion_fraction": 0.2653061224489796
+  },
+  {
+    "arm": "segmented_sim3",
+    "group": "all_12",
+    "band_m": "8–20",
+    "point_to_independent_local_plane_m": {
+      "n": 156,
+      "p50": 0.3248859749950952,
+      "p95": 2.018798036205474,
+      "rmse": 1.0291956609188702
+    },
+    "requested_frames": 12,
+    "frames_with_matches": 6,
+    "sensor_supported_track_count": 553,
+    "suspected_occlusion_count": 43,
+    "suspected_occlusion_fraction": 0.27564102564102566
+  },
+  {
+    "arm": "vendor_trajectory",
+    "group": "early",
+    "band_m": "0.5–3",
+    "point_to_independent_local_plane_m": {
+      "n": 0,
+      "p50": null,
+      "p95": null,
+      "rmse": null
+    },
+    "requested_frames": 2,
+    "frames_with_matches": 0,
+    "sensor_supported_track_count": 73,
+    "suspected_occlusion_count": 0,
+    "suspected_occlusion_fraction": null
+  },
+  {
+    "arm": "vendor_trajectory",
+    "group": "all_12",
+    "band_m": "0.5–3",
+    "point_to_independent_local_plane_m": {
+      "n": 0,
+      "p50": null,
+      "p95": null,
+      "rmse": null
+    },
+    "requested_frames": 12,
+    "frames_with_matches": 0,
+    "sensor_supported_track_count": 177,
+    "suspected_occlusion_count": 0,
+    "suspected_occlusion_fraction": null
+  },
+  {
+    "arm": "vendor_trajectory",
+    "group": "early",
+    "band_m": "3–8",
+    "point_to_independent_local_plane_m": {
+      "n": 0,
+      "p50": null,
+      "p95": null,
+      "rmse": null
+    },
+    "requested_frames": 2,
+    "frames_with_matches": 0,
+    "sensor_supported_track_count": 212,
+    "suspected_occlusion_count": 0,
+    "suspected_occlusion_fraction": null
+  },
+  {
+    "arm": "vendor_trajectory",
+    "group": "all_12",
+    "band_m": "3–8",
+    "point_to_independent_local_plane_m": {
+      "n": 0,
+      "p50": null,
+      "p95": null,
+      "rmse": null
+    },
+    "requested_frames": 12,
+    "frames_with_matches": 0,
+    "sensor_supported_track_count": 617,
+    "suspected_occlusion_count": 0,
+    "suspected_occlusion_fraction": null
+  },
+  {
+    "arm": "vendor_trajectory",
+    "group": "early",
+    "band_m": "8–20",
+    "point_to_independent_local_plane_m": {
+      "n": 10,
+      "p50": 1.7790184468788337,
+      "p95": 3.0974145721218482,
+      "rmse": 2.063798968180655
+    },
+    "requested_frames": 2,
+    "frames_with_matches": 2,
+    "sensor_supported_track_count": 172,
+    "suspected_occlusion_count": 7,
+    "suspected_occlusion_fraction": 0.7
+  },
+  {
+    "arm": "vendor_trajectory",
+    "group": "all_12",
+    "band_m": "8–20",
+    "point_to_independent_local_plane_m": {
+      "n": 16,
+      "p50": 2.3686407100604927,
+      "p95": 8.3504515363942,
+      "rmse": 4.1065080263675
+    },
+    "requested_frames": 12,
+    "frames_with_matches": 3,
+    "sensor_supported_track_count": 553,
+    "suspected_occlusion_count": 13,
+    "suspected_occlusion_fraction": 0.8125
+  },
+  {
+    "arm": "vendor_axis_calibrated",
+    "group": "early",
+    "band_m": "0.5–3",
+    "point_to_independent_local_plane_m": {
+      "n": 8,
+      "p50": 0.40772526779887697,
+      "p95": 0.5371728684016218,
+      "rmse": 0.4169750024896668
+    },
+    "requested_frames": 2,
+    "frames_with_matches": 2,
+    "sensor_supported_track_count": 73,
+    "suspected_occlusion_count": 8,
+    "suspected_occlusion_fraction": 1.0
+  },
+  {
+    "arm": "vendor_axis_calibrated",
+    "group": "all_12",
+    "band_m": "0.5–3",
+    "point_to_independent_local_plane_m": {
+      "n": 8,
+      "p50": 0.40772526779887697,
+      "p95": 0.5371728684016218,
+      "rmse": 0.4169750024896668
+    },
+    "requested_frames": 12,
+    "frames_with_matches": 2,
+    "sensor_supported_track_count": 177,
+    "suspected_occlusion_count": 8,
+    "suspected_occlusion_fraction": 1.0
+  },
+  {
+    "arm": "vendor_axis_calibrated",
+    "group": "early",
+    "band_m": "3–8",
+    "point_to_independent_local_plane_m": {
+      "n": 34,
+      "p50": 0.3987177243970109,
+      "p95": 0.665495411916225,
+      "rmse": 0.45809459279597853
+    },
+    "requested_frames": 2,
+    "frames_with_matches": 2,
+    "sensor_supported_track_count": 212,
+    "suspected_occlusion_count": 25,
+    "suspected_occlusion_fraction": 0.7352941176470589
+  },
+  {
+    "arm": "vendor_axis_calibrated",
+    "group": "all_12",
+    "band_m": "3–8",
+    "point_to_independent_local_plane_m": {
+      "n": 52,
+      "p50": 0.4552563546112082,
+      "p95": 0.9685697456330661,
+      "rmse": 0.5453387144176964
+    },
+    "requested_frames": 12,
+    "frames_with_matches": 4,
+    "sensor_supported_track_count": 617,
+    "suspected_occlusion_count": 41,
+    "suspected_occlusion_fraction": 0.7884615384615384
+  },
+  {
+    "arm": "vendor_axis_calibrated",
+    "group": "early",
+    "band_m": "8–20",
+    "point_to_independent_local_plane_m": {
+      "n": 14,
+      "p50": 1.4643209702089657,
+      "p95": 6.105114201365858,
+      "rmse": 2.8948115669212635
+    },
+    "requested_frames": 2,
+    "frames_with_matches": 2,
+    "sensor_supported_track_count": 172,
+    "suspected_occlusion_count": 12,
+    "suspected_occlusion_fraction": 0.8571428571428571
+  },
+  {
+    "arm": "vendor_axis_calibrated",
+    "group": "all_12",
+    "band_m": "8–20",
+    "point_to_independent_local_plane_m": {
+      "n": 37,
+      "p50": 1.5496791311423594,
+      "p95": 9.48092509183553,
+      "rmse": 4.022355370469326
+    },
+    "requested_frames": 12,
+    "frames_with_matches": 6,
+    "sensor_supported_track_count": 553,
+    "suspected_occlusion_count": 34,
+    "suspected_occlusion_fraction": 0.918918918918919
+  },
+  {
+    "arm": "trajectory_guided_pnp",
+    "group": "early",
+    "band_m": "0.5–3",
+    "point_to_independent_local_plane_m": {
+      "n": 8,
+      "p50": 0.40772526779887697,
+      "p95": 0.5371728684016218,
+      "rmse": 0.4169750024896668
+    },
+    "requested_frames": 2,
+    "frames_with_matches": 2,
+    "sensor_supported_track_count": 73,
+    "suspected_occlusion_count": 8,
+    "suspected_occlusion_fraction": 1.0
+  },
+  {
+    "arm": "trajectory_guided_pnp",
+    "group": "all_12",
+    "band_m": "0.5–3",
+    "point_to_independent_local_plane_m": {
+      "n": 8,
+      "p50": 0.40772526779887697,
+      "p95": 0.5371728684016218,
+      "rmse": 0.4169750024896668
+    },
+    "requested_frames": 12,
+    "frames_with_matches": 2,
+    "sensor_supported_track_count": 177,
+    "suspected_occlusion_count": 8,
+    "suspected_occlusion_fraction": 1.0
+  },
+  {
+    "arm": "trajectory_guided_pnp",
+    "group": "early",
+    "band_m": "3–8",
+    "point_to_independent_local_plane_m": {
+      "n": 34,
+      "p50": 0.3987177243970109,
+      "p95": 0.665495411916225,
+      "rmse": 0.45809459279597853
+    },
+    "requested_frames": 2,
+    "frames_with_matches": 2,
+    "sensor_supported_track_count": 212,
+    "suspected_occlusion_count": 25,
+    "suspected_occlusion_fraction": 0.7352941176470589
+  },
+  {
+    "arm": "trajectory_guided_pnp",
+    "group": "all_12",
+    "band_m": "3–8",
+    "point_to_independent_local_plane_m": {
+      "n": 52,
+      "p50": 0.4552563546112082,
+      "p95": 0.9685697456330661,
+      "rmse": 0.5453387144176964
+    },
+    "requested_frames": 12,
+    "frames_with_matches": 4,
+    "sensor_supported_track_count": 617,
+    "suspected_occlusion_count": 41,
+    "suspected_occlusion_fraction": 0.7884615384615384
+  },
+  {
+    "arm": "trajectory_guided_pnp",
+    "group": "early",
+    "band_m": "8–20",
+    "point_to_independent_local_plane_m": {
+      "n": 14,
+      "p50": 1.4643209702089657,
+      "p95": 6.105114201365858,
+      "rmse": 2.8948115669212635
+    },
+    "requested_frames": 2,
+    "frames_with_matches": 2,
+    "sensor_supported_track_count": 172,
+    "suspected_occlusion_count": 12,
+    "suspected_occlusion_fraction": 0.8571428571428571
+  },
+  {
+    "arm": "trajectory_guided_pnp",
+    "group": "all_12",
+    "band_m": "8–20",
+    "point_to_independent_local_plane_m": {
+      "n": 37,
+      "p50": 1.5496791311423594,
+      "p95": 9.48092509183553,
+      "rmse": 4.022355370469326
+    },
+    "requested_frames": 12,
+    "frames_with_matches": 6,
+    "sensor_supported_track_count": 553,
+    "suspected_occlusion_count": 34,
+    "suspected_occlusion_fraction": 0.918918918918919
+  },
+  {
+    "arm": "historical_map_single",
+    "group": "early",
+    "band_m": "0.5–3",
+    "point_to_independent_local_plane_m": {
+      "n": 73,
+      "p50": 0.28277308248038713,
+      "p95": 0.3264961535210017,
+      "rmse": 0.2668064109912975
+    },
+    "requested_frames": 2,
+    "frames_with_matches": 2,
+    "sensor_supported_track_count": 73,
+    "suspected_occlusion_count": 73,
+    "suspected_occlusion_fraction": 1.0
+  },
+  {
+    "arm": "historical_map_single",
+    "group": "all_12",
+    "band_m": "0.5–3",
+    "point_to_independent_local_plane_m": {
+      "n": 177,
+      "p50": 0.5993334901781033,
+      "p95": 0.8285427970155805,
+      "rmse": 0.5854111186218022
+    },
+    "requested_frames": 12,
+    "frames_with_matches": 8,
+    "sensor_supported_track_count": 177,
+    "suspected_occlusion_count": 177,
+    "suspected_occlusion_fraction": 1.0
+  },
+  {
+    "arm": "historical_map_single",
+    "group": "early",
+    "band_m": "3–8",
+    "point_to_independent_local_plane_m": {
+      "n": 212,
+      "p50": 0.4409797229593927,
+      "p95": 4.077241238482423,
+      "rmse": 1.7143194648017608
+    },
+    "requested_frames": 2,
+    "frames_with_matches": 2,
+    "sensor_supported_track_count": 212,
+    "suspected_occlusion_count": 211,
+    "suspected_occlusion_fraction": 0.9952830188679245
+  },
+  {
+    "arm": "historical_map_single",
+    "group": "all_12",
+    "band_m": "3–8",
+    "point_to_independent_local_plane_m": {
+      "n": 616,
+      "p50": 0.7996131375332478,
+      "p95": 5.123904731238834,
+      "rmse": 2.7448846842801946
+    },
+    "requested_frames": 12,
+    "frames_with_matches": 11,
+    "sensor_supported_track_count": 617,
+    "suspected_occlusion_count": 615,
+    "suspected_occlusion_fraction": 0.9983766233766234
+  },
+  {
+    "arm": "historical_map_single",
+    "group": "early",
+    "band_m": "8–20",
+    "point_to_independent_local_plane_m": {
+      "n": 170,
+      "p50": 3.071396528713291,
+      "p95": 8.217372982282917,
+      "rmse": 4.7856424104415565
+    },
+    "requested_frames": 2,
+    "frames_with_matches": 2,
+    "sensor_supported_track_count": 172,
+    "suspected_occlusion_count": 170,
+    "suspected_occlusion_fraction": 1.0
+  },
+  {
+    "arm": "historical_map_single",
+    "group": "all_12",
+    "band_m": "8–20",
+    "point_to_independent_local_plane_m": {
+      "n": 550,
+      "p50": 3.8735408320452547,
+      "p95": 8.989941368249488,
+      "rmse": 5.2853459665730576
+    },
+    "requested_frames": 12,
+    "frames_with_matches": 11,
+    "sensor_supported_track_count": 553,
+    "suspected_occlusion_count": 548,
+    "suspected_occlusion_fraction": 0.9963636363636363
+  },
+  {
+    "arm": "historical_map_segmented",
+    "group": "early",
+    "band_m": "0.5–3",
+    "point_to_independent_local_plane_m": {
+      "n": 73,
+      "p50": 0.022867898838361034,
+      "p95": 0.0823774346773894,
+      "rmse": 0.04169091651047832
+    },
+    "requested_frames": 2,
+    "frames_with_matches": 2,
+    "sensor_supported_track_count": 73,
+    "suspected_occlusion_count": 0,
+    "suspected_occlusion_fraction": 0.0
+  },
+  {
+    "arm": "historical_map_segmented",
+    "group": "all_12",
+    "band_m": "0.5–3",
+    "point_to_independent_local_plane_m": {
+      "n": 177,
+      "p50": 0.12845662653291257,
+      "p95": 0.17209149840915,
+      "rmse": 0.11981205409945933
+    },
+    "requested_frames": 12,
+    "frames_with_matches": 8,
+    "sensor_supported_track_count": 177,
+    "suspected_occlusion_count": 0,
+    "suspected_occlusion_fraction": 0.0
+  },
+  {
+    "arm": "historical_map_segmented",
+    "group": "early",
+    "band_m": "3–8",
+    "point_to_independent_local_plane_m": {
+      "n": 212,
+      "p50": 0.08532264395263195,
+      "p95": 0.4639281917536047,
+      "rmse": 0.21624316592031675
+    },
+    "requested_frames": 2,
+    "frames_with_matches": 2,
+    "sensor_supported_track_count": 212,
+    "suspected_occlusion_count": 24,
+    "suspected_occlusion_fraction": 0.11320754716981132
+  },
+  {
+    "arm": "historical_map_segmented",
+    "group": "all_12",
+    "band_m": "3–8",
+    "point_to_independent_local_plane_m": {
+      "n": 616,
+      "p50": 0.09131455441850803,
+      "p95": 0.4046344373025516,
+      "rmse": 0.9576289118019228
+    },
+    "requested_frames": 12,
+    "frames_with_matches": 11,
+    "sensor_supported_track_count": 617,
+    "suspected_occlusion_count": 69,
+    "suspected_occlusion_fraction": 0.11201298701298701
+  },
+  {
+    "arm": "historical_map_segmented",
+    "group": "early",
+    "band_m": "8–20",
+    "point_to_independent_local_plane_m": {
+      "n": 170,
+      "p50": 0.48763147697005693,
+      "p95": 4.132463944034932,
+      "rmse": 2.1343306397625135
+    },
+    "requested_frames": 2,
+    "frames_with_matches": 2,
+    "sensor_supported_track_count": 172,
+    "suspected_occlusion_count": 56,
+    "suspected_occlusion_fraction": 0.32941176470588235
+  },
+  {
+    "arm": "historical_map_segmented",
+    "group": "all_12",
+    "band_m": "8–20",
+    "point_to_independent_local_plane_m": {
+      "n": 550,
+      "p50": 0.23974398398944424,
+      "p95": 4.8750924972383105,
+      "rmse": 2.0554895654686525
+    },
+    "requested_frames": 12,
+    "frames_with_matches": 11,
+    "sensor_supported_track_count": 553,
+    "suspected_occlusion_count": 218,
+    "suspected_occlusion_fraction": 0.39636363636363636
+  },
+  {
+    "arm": "single_sim3",
+    "group": "bridge",
+    "band_m": "0.5–3",
+    "point_to_independent_local_plane_m": {
+      "n": 0,
+      "p50": null,
+      "p95": null,
+      "rmse": null
+    },
+    "requested_frames": 4,
+    "frames_with_matches": 0,
+    "sensor_supported_track_count": 3,
+    "suspected_occlusion_count": 0,
+    "suspected_occlusion_fraction": null
+  },
+  {
+    "arm": "single_sim3",
+    "group": "bridge",
+    "band_m": "3–8",
+    "point_to_independent_local_plane_m": {
+      "n": 21,
+      "p50": 1.3580307451198272,
+      "p95": 5.050483071675994,
+      "rmse": 2.4166389052246937
+    },
+    "requested_frames": 4,
+    "frames_with_matches": 2,
+    "sensor_supported_track_count": 96,
+    "suspected_occlusion_count": 21,
+    "suspected_occlusion_fraction": 1.0
+  },
+  {
+    "arm": "single_sim3",
+    "group": "bridge",
+    "band_m": "8–20",
+    "point_to_independent_local_plane_m": {
+      "n": 65,
+      "p50": 3.1356992571528006,
+      "p95": 7.997307537759725,
+      "rmse": 4.132046542428606
+    },
+    "requested_frames": 4,
+    "frames_with_matches": 4,
+    "sensor_supported_track_count": 141,
+    "suspected_occlusion_count": 63,
+    "suspected_occlusion_fraction": 0.9692307692307692
+  },
+  {
+    "arm": "segmented_sim3",
+    "group": "bridge",
+    "band_m": "0.5–3",
+    "point_to_independent_local_plane_m": {
+      "n": 0,
+      "p50": null,
+      "p95": null,
+      "rmse": null
+    },
+    "requested_frames": 4,
+    "frames_with_matches": 0,
+    "sensor_supported_track_count": 3,
+    "suspected_occlusion_count": 0,
+    "suspected_occlusion_fraction": null
+  },
+  {
+    "arm": "segmented_sim3",
+    "group": "bridge",
+    "band_m": "3–8",
+    "point_to_independent_local_plane_m": {
+      "n": 21,
+      "p50": 0.049785317551652754,
+      "p95": 0.22095597560198554,
+      "rmse": 0.10102147975021851
+    },
+    "requested_frames": 4,
+    "frames_with_matches": 2,
+    "sensor_supported_track_count": 96,
+    "suspected_occlusion_count": 0,
+    "suspected_occlusion_fraction": 0.0
+  },
+  {
+    "arm": "segmented_sim3",
+    "group": "bridge",
+    "band_m": "8–20",
+    "point_to_independent_local_plane_m": {
+      "n": 58,
+      "p50": 0.3248859749950952,
+      "p95": 1.976710156544948,
+      "rmse": 0.8256489338367456
+    },
+    "requested_frames": 4,
+    "frames_with_matches": 4,
+    "sensor_supported_track_count": 141,
+    "suspected_occlusion_count": 17,
+    "suspected_occlusion_fraction": 0.29310344827586204
+  },
+  {
+    "arm": "vendor_trajectory",
+    "group": "bridge",
+    "band_m": "0.5–3",
+    "point_to_independent_local_plane_m": {
+      "n": 0,
+      "p50": null,
+      "p95": null,
+      "rmse": null
+    },
+    "requested_frames": 4,
+    "frames_with_matches": 0,
+    "sensor_supported_track_count": 3,
+    "suspected_occlusion_count": 0,
+    "suspected_occlusion_fraction": null
+  },
+  {
+    "arm": "vendor_trajectory",
+    "group": "bridge",
+    "band_m": "3–8",
+    "point_to_independent_local_plane_m": {
+      "n": 0,
+      "p50": null,
+      "p95": null,
+      "rmse": null
+    },
+    "requested_frames": 4,
+    "frames_with_matches": 0,
+    "sensor_supported_track_count": 96,
+    "suspected_occlusion_count": 0,
+    "suspected_occlusion_fraction": null
+  },
+  {
+    "arm": "vendor_trajectory",
+    "group": "bridge",
+    "band_m": "8–20",
+    "point_to_independent_local_plane_m": {
+      "n": 6,
+      "p50": 4.27244345472383,
+      "p95": 10.01177034314741,
+      "rmse": 6.15388588507695
+    },
+    "requested_frames": 4,
+    "frames_with_matches": 1,
+    "sensor_supported_track_count": 141,
+    "suspected_occlusion_count": 6,
+    "suspected_occlusion_fraction": 1.0
+  },
+  {
+    "arm": "vendor_axis_calibrated",
+    "group": "bridge",
+    "band_m": "0.5–3",
+    "point_to_independent_local_plane_m": {
+      "n": 0,
+      "p50": null,
+      "p95": null,
+      "rmse": null
+    },
+    "requested_frames": 4,
+    "frames_with_matches": 0,
+    "sensor_supported_track_count": 3,
+    "suspected_occlusion_count": 0,
+    "suspected_occlusion_fraction": null
+  },
+  {
+    "arm": "vendor_axis_calibrated",
+    "group": "bridge",
+    "band_m": "3–8",
+    "point_to_independent_local_plane_m": {
+      "n": 18,
+      "p50": 0.6506037015934466,
+      "p95": 1.0540088906581657,
+      "rmse": 0.6802606525263245
+    },
+    "requested_frames": 4,
+    "frames_with_matches": 2,
+    "sensor_supported_track_count": 96,
+    "suspected_occlusion_count": 16,
+    "suspected_occlusion_fraction": 0.8888888888888888
+  },
+  {
+    "arm": "vendor_axis_calibrated",
+    "group": "bridge",
+    "band_m": "8–20",
+    "point_to_independent_local_plane_m": {
+      "n": 23,
+      "p50": 1.5496791311423594,
+      "p95": 9.523655181095483,
+      "rmse": 4.574582921178482
+    },
+    "requested_frames": 4,
+    "frames_with_matches": 4,
+    "sensor_supported_track_count": 141,
+    "suspected_occlusion_count": 22,
+    "suspected_occlusion_fraction": 0.9565217391304348
+  },
+  {
+    "arm": "trajectory_guided_pnp",
+    "group": "bridge",
+    "band_m": "0.5–3",
+    "point_to_independent_local_plane_m": {
+      "n": 0,
+      "p50": null,
+      "p95": null,
+      "rmse": null
+    },
+    "requested_frames": 4,
+    "frames_with_matches": 0,
+    "sensor_supported_track_count": 3,
+    "suspected_occlusion_count": 0,
+    "suspected_occlusion_fraction": null
+  },
+  {
+    "arm": "trajectory_guided_pnp",
+    "group": "bridge",
+    "band_m": "3–8",
+    "point_to_independent_local_plane_m": {
+      "n": 18,
+      "p50": 0.6506037015934466,
+      "p95": 1.0540088906581657,
+      "rmse": 0.6802606525263245
+    },
+    "requested_frames": 4,
+    "frames_with_matches": 2,
+    "sensor_supported_track_count": 96,
+    "suspected_occlusion_count": 16,
+    "suspected_occlusion_fraction": 0.8888888888888888
+  },
+  {
+    "arm": "trajectory_guided_pnp",
+    "group": "bridge",
+    "band_m": "8–20",
+    "point_to_independent_local_plane_m": {
+      "n": 23,
+      "p50": 1.5496791311423594,
+      "p95": 9.523655181095483,
+      "rmse": 4.574582921178482
+    },
+    "requested_frames": 4,
+    "frames_with_matches": 4,
+    "sensor_supported_track_count": 141,
+    "suspected_occlusion_count": 22,
+    "suspected_occlusion_fraction": 0.9565217391304348
+  },
+  {
+    "arm": "historical_map_single",
+    "group": "bridge",
+    "band_m": "0.5–3",
+    "point_to_independent_local_plane_m": {
+      "n": 3,
+      "p50": 0.3769339466645003,
+      "p95": 0.4221804543337284,
+      "rmse": 0.3840472227877805
+    },
+    "requested_frames": 4,
+    "frames_with_matches": 1,
+    "sensor_supported_track_count": 3,
+    "suspected_occlusion_count": 3,
+    "suspected_occlusion_fraction": 1.0
+  },
+  {
+    "arm": "historical_map_single",
+    "group": "bridge",
+    "band_m": "3–8",
+    "point_to_independent_local_plane_m": {
+      "n": 96,
+      "p50": 1.201067127293476,
+      "p95": 5.038390686732523,
+      "rmse": 2.2725942463693465
+    },
+    "requested_frames": 4,
+    "frames_with_matches": 4,
+    "sensor_supported_track_count": 96,
+    "suspected_occlusion_count": 96,
+    "suspected_occlusion_fraction": 1.0
+  },
+  {
+    "arm": "historical_map_single",
+    "group": "bridge",
+    "band_m": "8–20",
+    "point_to_independent_local_plane_m": {
+      "n": 140,
+      "p50": 3.7392922791755794,
+      "p95": 8.999945395292274,
+      "rmse": 5.304863175761699
+    },
+    "requested_frames": 4,
+    "frames_with_matches": 4,
+    "sensor_supported_track_count": 141,
+    "suspected_occlusion_count": 138,
+    "suspected_occlusion_fraction": 0.9857142857142858
+  },
+  {
+    "arm": "historical_map_segmented",
+    "group": "bridge",
+    "band_m": "0.5–3",
+    "point_to_independent_local_plane_m": {
+      "n": 3,
+      "p50": 0.03468992981611256,
+      "p95": 0.11096464672021675,
+      "rmse": 0.0734772049692961
+    },
+    "requested_frames": 4,
+    "frames_with_matches": 1,
+    "sensor_supported_track_count": 3,
+    "suspected_occlusion_count": 0,
+    "suspected_occlusion_fraction": 0.0
+  },
+  {
+    "arm": "historical_map_segmented",
+    "group": "bridge",
+    "band_m": "3–8",
+    "point_to_independent_local_plane_m": {
+      "n": 96,
+      "p50": 0.06471908529323869,
+      "p95": 0.35651797518495193,
+      "rmse": 0.22190112551160648
+    },
+    "requested_frames": 4,
+    "frames_with_matches": 4,
+    "sensor_supported_track_count": 96,
+    "suspected_occlusion_count": 13,
+    "suspected_occlusion_fraction": 0.13541666666666666
+  },
+  {
+    "arm": "historical_map_segmented",
+    "group": "bridge",
+    "band_m": "8–20",
+    "point_to_independent_local_plane_m": {
+      "n": 140,
+      "p50": 0.41852833533856804,
+      "p95": 8.311741639680207,
+      "rmse": 2.995572972836565
+    },
+    "requested_frames": 4,
+    "frames_with_matches": 4,
+    "sensor_supported_track_count": 141,
+    "suspected_occlusion_count": 64,
+    "suspected_occlusion_fraction": 0.45714285714285713
+  },
+  {
+    "arm": "single_sim3",
+    "group": "late",
+    "band_m": "0.5–3",
+    "point_to_independent_local_plane_m": {
+      "n": 0,
+      "p50": null,
+      "p95": null,
+      "rmse": null
+    },
+    "requested_frames": 6,
+    "frames_with_matches": 0,
+    "sensor_supported_track_count": 101,
+    "suspected_occlusion_count": 0,
+    "suspected_occlusion_fraction": null
+  },
+  {
+    "arm": "single_sim3",
+    "group": "late",
+    "band_m": "3–8",
+    "point_to_independent_local_plane_m": {
+      "n": 0,
+      "p50": null,
+      "p95": null,
+      "rmse": null
+    },
+    "requested_frames": 6,
+    "frames_with_matches": 0,
+    "sensor_supported_track_count": 309,
+    "suspected_occlusion_count": 0,
+    "suspected_occlusion_fraction": null
+  },
+  {
+    "arm": "single_sim3",
+    "group": "late",
+    "band_m": "8–20",
+    "point_to_independent_local_plane_m": {
+      "n": 0,
+      "p50": null,
+      "p95": null,
+      "rmse": null
+    },
+    "requested_frames": 6,
+    "frames_with_matches": 0,
+    "sensor_supported_track_count": 240,
+    "suspected_occlusion_count": 0,
+    "suspected_occlusion_fraction": null
+  },
+  {
+    "arm": "segmented_sim3",
+    "group": "late",
+    "band_m": "0.5–3",
+    "point_to_independent_local_plane_m": {
+      "n": 0,
+      "p50": null,
+      "p95": null,
+      "rmse": null
+    },
+    "requested_frames": 6,
+    "frames_with_matches": 0,
+    "sensor_supported_track_count": 101,
+    "suspected_occlusion_count": 0,
+    "suspected_occlusion_fraction": null
+  },
+  {
+    "arm": "segmented_sim3",
+    "group": "late",
+    "band_m": "3–8",
+    "point_to_independent_local_plane_m": {
+      "n": 0,
+      "p50": null,
+      "p95": null,
+      "rmse": null
+    },
+    "requested_frames": 6,
+    "frames_with_matches": 0,
+    "sensor_supported_track_count": 309,
+    "suspected_occlusion_count": 0,
+    "suspected_occlusion_fraction": null
+  },
+  {
+    "arm": "segmented_sim3",
+    "group": "late",
+    "band_m": "8–20",
+    "point_to_independent_local_plane_m": {
+      "n": 0,
+      "p50": null,
+      "p95": null,
+      "rmse": null
+    },
+    "requested_frames": 6,
+    "frames_with_matches": 0,
+    "sensor_supported_track_count": 240,
+    "suspected_occlusion_count": 0,
+    "suspected_occlusion_fraction": null
+  },
+  {
+    "arm": "vendor_trajectory",
+    "group": "late",
+    "band_m": "0.5–3",
+    "point_to_independent_local_plane_m": {
+      "n": 0,
+      "p50": null,
+      "p95": null,
+      "rmse": null
+    },
+    "requested_frames": 6,
+    "frames_with_matches": 0,
+    "sensor_supported_track_count": 101,
+    "suspected_occlusion_count": 0,
+    "suspected_occlusion_fraction": null
+  },
+  {
+    "arm": "vendor_trajectory",
+    "group": "late",
+    "band_m": "3–8",
+    "point_to_independent_local_plane_m": {
+      "n": 0,
+      "p50": null,
+      "p95": null,
+      "rmse": null
+    },
+    "requested_frames": 6,
+    "frames_with_matches": 0,
+    "sensor_supported_track_count": 309,
+    "suspected_occlusion_count": 0,
+    "suspected_occlusion_fraction": null
+  },
+  {
+    "arm": "vendor_trajectory",
+    "group": "late",
+    "band_m": "8–20",
+    "point_to_independent_local_plane_m": {
+      "n": 0,
+      "p50": null,
+      "p95": null,
+      "rmse": null
+    },
+    "requested_frames": 6,
+    "frames_with_matches": 0,
+    "sensor_supported_track_count": 240,
+    "suspected_occlusion_count": 0,
+    "suspected_occlusion_fraction": null
+  },
+  {
+    "arm": "vendor_axis_calibrated",
+    "group": "late",
+    "band_m": "0.5–3",
+    "point_to_independent_local_plane_m": {
+      "n": 0,
+      "p50": null,
+      "p95": null,
+      "rmse": null
+    },
+    "requested_frames": 6,
+    "frames_with_matches": 0,
+    "sensor_supported_track_count": 101,
+    "suspected_occlusion_count": 0,
+    "suspected_occlusion_fraction": null
+  },
+  {
+    "arm": "vendor_axis_calibrated",
+    "group": "late",
+    "band_m": "3–8",
+    "point_to_independent_local_plane_m": {
+      "n": 0,
+      "p50": null,
+      "p95": null,
+      "rmse": null
+    },
+    "requested_frames": 6,
+    "frames_with_matches": 0,
+    "sensor_supported_track_count": 309,
+    "suspected_occlusion_count": 0,
+    "suspected_occlusion_fraction": null
+  },
+  {
+    "arm": "vendor_axis_calibrated",
+    "group": "late",
+    "band_m": "8–20",
+    "point_to_independent_local_plane_m": {
+      "n": 0,
+      "p50": null,
+      "p95": null,
+      "rmse": null
+    },
+    "requested_frames": 6,
+    "frames_with_matches": 0,
+    "sensor_supported_track_count": 240,
+    "suspected_occlusion_count": 0,
+    "suspected_occlusion_fraction": null
+  },
+  {
+    "arm": "trajectory_guided_pnp",
+    "group": "late",
+    "band_m": "0.5–3",
+    "point_to_independent_local_plane_m": {
+      "n": 0,
+      "p50": null,
+      "p95": null,
+      "rmse": null
+    },
+    "requested_frames": 6,
+    "frames_with_matches": 0,
+    "sensor_supported_track_count": 101,
+    "suspected_occlusion_count": 0,
+    "suspected_occlusion_fraction": null
+  },
+  {
+    "arm": "trajectory_guided_pnp",
+    "group": "late",
+    "band_m": "3–8",
+    "point_to_independent_local_plane_m": {
+      "n": 0,
+      "p50": null,
+      "p95": null,
+      "rmse": null
+    },
+    "requested_frames": 6,
+    "frames_with_matches": 0,
+    "sensor_supported_track_count": 309,
+    "suspected_occlusion_count": 0,
+    "suspected_occlusion_fraction": null
+  },
+  {
+    "arm": "trajectory_guided_pnp",
+    "group": "late",
+    "band_m": "8–20",
+    "point_to_independent_local_plane_m": {
+      "n": 0,
+      "p50": null,
+      "p95": null,
+      "rmse": null
+    },
+    "requested_frames": 6,
+    "frames_with_matches": 0,
+    "sensor_supported_track_count": 240,
+    "suspected_occlusion_count": 0,
+    "suspected_occlusion_fraction": null
+  },
+  {
+    "arm": "historical_map_single",
+    "group": "late",
+    "band_m": "0.5–3",
+    "point_to_independent_local_plane_m": {
+      "n": 101,
+      "p50": 0.7545405727208319,
+      "p95": 0.8787407034074775,
+      "rmse": 0.7380732436662104
+    },
+    "requested_frames": 6,
+    "frames_with_matches": 5,
+    "sensor_supported_track_count": 101,
+    "suspected_occlusion_count": 101,
+    "suspected_occlusion_fraction": 1.0
+  },
+  {
+    "arm": "historical_map_single",
+    "group": "late",
+    "band_m": "3–8",
+    "point_to_independent_local_plane_m": {
+      "n": 308,
+      "p50": 0.9199487775037284,
+      "p95": 5.675176479482758,
+      "rmse": 3.381736070634473
+    },
+    "requested_frames": 6,
+    "frames_with_matches": 5,
+    "sensor_supported_track_count": 309,
+    "suspected_occlusion_count": 308,
+    "suspected_occlusion_fraction": 1.0
+  },
+  {
+    "arm": "historical_map_single",
+    "group": "late",
+    "band_m": "8–20",
+    "point_to_independent_local_plane_m": {
+      "n": 240,
+      "p50": 5.2312621126066405,
+      "p95": 9.030032883422617,
+      "rmse": 5.601696681550053
+    },
+    "requested_frames": 6,
+    "frames_with_matches": 5,
+    "sensor_supported_track_count": 240,
+    "suspected_occlusion_count": 240,
+    "suspected_occlusion_fraction": 1.0
+  },
+  {
+    "arm": "historical_map_segmented",
+    "group": "late",
+    "band_m": "0.5–3",
+    "point_to_independent_local_plane_m": {
+      "n": 101,
+      "p50": 0.15493172509727055,
+      "p95": 0.17381701531221982,
+      "rmse": 0.15407796462754653
+    },
+    "requested_frames": 6,
+    "frames_with_matches": 5,
+    "sensor_supported_track_count": 101,
+    "suspected_occlusion_count": 0,
+    "suspected_occlusion_fraction": 0.0
+  },
+  {
+    "arm": "historical_map_segmented",
+    "group": "late",
+    "band_m": "3–8",
+    "point_to_independent_local_plane_m": {
+      "n": 308,
+      "p50": 0.10527022421506296,
+      "p95": 0.2868346619484571,
+      "rmse": 1.336627278812466
+    },
+    "requested_frames": 6,
+    "frames_with_matches": 5,
+    "sensor_supported_track_count": 309,
+    "suspected_occlusion_count": 32,
+    "suspected_occlusion_fraction": 0.1038961038961039
+  },
+  {
+    "arm": "historical_map_segmented",
+    "group": "late",
+    "band_m": "8–20",
+    "point_to_independent_local_plane_m": {
+      "n": 240,
+      "p50": 0.13796550287160678,
+      "p95": 2.2850414309395277,
+      "rmse": 1.105052913532112
+    },
+    "requested_frames": 6,
+    "frames_with_matches": 5,
+    "sensor_supported_track_count": 240,
+    "suspected_occlusion_count": 98,
+    "suspected_occlusion_fraction": 0.4083333333333333
+  }
+]

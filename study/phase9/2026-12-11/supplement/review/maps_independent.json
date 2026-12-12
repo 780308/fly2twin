@@ -1,0 +1,103 @@
+{
+  "nav_tum_map_002": {
+    "four_neighbour_components": [
+      69,
+      32,
+      3,
+      1,
+      1
+    ],
+    "maximum_component_graph_diameter_m": 1.25,
+    "max_no_revisit_grid_distance_bound_m": 3.4000000000000004,
+    "largest_component_xy_bounds_m": [
+      [
+        112,
+        126
+      ],
+      [
+        131,
+        134
+      ]
+    ],
+    "plan_length_m": 0.9732124598286487,
+    "pixel_states": {
+      "-1": 49497,
+      "1": 2358,
+      "0": 2655
+    },
+    "sampled_camera_centres": 1268,
+    "camera_xyz_aabb": [
+      [
+        -1.5261736014562597,
+        -1.0895354757915814,
+        1.164139064603174
+      ],
+      [
+        1.018282102806597,
+        1.1212239722157569,
+        1.6730285796910966
+      ]
+    ],
+    "t3_new_holdout_depth_files_already_used": [
+      91,
+      91,
+      1268
+    ]
+  },
+  "eng_map_001": {
+    "four_neighbour_components": [
+      95,
+      32,
+      2,
+      1,
+      1,
+      1
+    ],
+    "maximum_component_graph_diameter_m": 1.85,
+    "max_no_revisit_grid_distance_bound_m": 4.7,
+    "largest_component_xy_bounds_m": [
+      [
+        109,
+        117
+      ],
+      [
+        131,
+        134
+      ]
+    ],
+    "plan_length_m": 1.534288611043571,
+    "pixel_states": {
+      "-1": 49464,
+      "1": 2358,
+      "0": 2688
+    },
+    "sampled_camera_centres": 1268,
+    "camera_xyz_aabb": [
+      [
+        -1.5261736014562597,
+        -1.0895354757915814,
+        1.164139064603174
+      ],
+      [
+        1.018282102806597,
+        1.1212239722157569,
+        1.6730285796910966
+      ]
+    ]
+  },
+  "engineering_change": {
+    "strict_unknown_to_engineering_free": 33,
+    "strict_occupied_removed": 0,
+    "strict_free_removed": 0,
+    "minimum_raw_clear_frames": 3,
+    "minimum_raw_floor_frames": 3,
+    "maximum_body_hit_frames": 2
+  },
+  "nav_tum_map_001": {
+    "t3_new_holdout_depth_files_already_used": [
+      91,
+      91,
+      1268
+    ]
+  }
+}

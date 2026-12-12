@@ -1,0 +1,1430 @@
+{
+  "4_gate_results": {
+    "high": {
+      "vendor_deskew": {
+        "pixel": {
+          "depth": {
+            "n": 0,
+            "p": null
+          },
+          "frames": 0,
+          "possible_frames": 30,
+          "states": {},
+          "gate": false,
+          "worst_frame_P95_m_pair_n": null
+        },
+        "distance": {
+          "depth": {
+            "n": 4279,
+            "p": [
+              0.8120097314553769,
+              2.445072513631373
+            ]
+          },
+          "frames": 26,
+          "possible_frames": 30,
+          "states": {
+            "occlusion_candidate": 1051,
+            "ok": 4279,
+            "sparse": 5936,
+            "no_support": 1327
+          },
+          "gate": false,
+          "worst_frame_P95_m_pair_n": [
+            4.611891549792345,
+            7,
+            131
+          ]
+        },
+        "time": {
+          "depth": {
+            "n": 1449,
+            "p": [
+              0.252566035389032,
+              2.390726725943489
+            ]
+          },
+          "frames": 12,
+          "possible_frames": 15,
+          "states": {
+            "sparse": 1764,
+            "ok": 1449,
+            "no_support": 369,
+            "occlusion_candidate": 147
+          },
+          "gate": false,
+          "worst_frame_P95_m_pair_n": [
+            3.701049914438451,
+            40,
+            102
+          ]
+        },
+        "time_pixel_distance": {
+          "depth": {
+            "n": 0,
+            "p": null
+          },
+          "frames": 0,
+          "possible_frames": 15,
+          "states": {},
+          "gate": false,
+          "worst_frame_P95_m_pair_n": null
+        }
+      },
+      "vendor_scan_end": {
+        "pixel": {
+          "depth": {
+            "n": 0,
+            "p": null
+          },
+          "frames": 0,
+          "possible_frames": 30,
+          "states": {},
+          "gate": false,
+          "worst_frame_P95_m_pair_n": null
+        },
+        "distance": {
+          "depth": {
+            "n": 2680,
+            "p": [
+              0.8947095430162417,
+              2.6282771511383562
+            ]
+          },
+          "frames": 28,
+          "possible_frames": 30,
+          "states": {
+            "occlusion_candidate": 2729,
+            "sparse": 6157,
+            "ok": 2680,
+            "no_support": 1027
+          },
+          "gate": false,
+          "worst_frame_P95_m_pair_n": [
+            4.532243133792031,
+            8,
+            142
+          ]
+        },
+        "time": {
+          "depth": {
+            "n": 1370,
+            "p": [
+              0.2316181686639629,
+              1.83631805342501
+            ]
+          },
+          "frames": 12,
+          "possible_frames": 15,
+          "states": {
+            "ok": 1370,
+            "sparse": 1756,
+            "no_support": 331,
+            "occlusion_candidate": 272
+          },
+          "gate": false,
+          "worst_frame_P95_m_pair_n": [
+            3.7494895669233235,
+            40,
+            46
+          ]
+        },
+        "time_pixel_distance": {
+          "depth": {
+            "n": 0,
+            "p": null
+          },
+          "frames": 0,
+          "possible_frames": 15,
+          "states": {},
+          "gate": false,
+          "worst_frame_P95_m_pair_n": null
+        }
+      },
+      "local_time": {
+        "pixel": {
+          "depth": {
+            "n": 0,
+            "p": null
+          },
+          "frames": 0,
+          "possible_frames": 30,
+          "states": {},
+          "gate": false,
+          "worst_frame_P95_m_pair_n": null
+        },
+        "distance": {
+          "depth": {
+            "n": 4216,
+            "p": [
+              0.8031106776637769,
+              2.401935414443132
+            ]
+          },
+          "frames": 26,
+          "possible_frames": 30,
+          "states": {
+            "occlusion_candidate": 1021,
+            "sparse": 6036,
+            "ok": 4216,
+            "no_support": 1320
+          },
+          "gate": false,
+          "worst_frame_P95_m_pair_n": [
+            4.429437059613425,
+            7,
+            130
+          ]
+        },
+        "time": {
+          "depth": {
+            "n": 1370,
+            "p": [
+              0.23308077373633784,
+              2.394769757761677
+            ]
+          },
+          "frames": 11,
+          "possible_frames": 15,
+          "states": {
+            "ok": 1370,
+            "sparse": 1788,
+            "no_support": 392,
+            "occlusion_candidate": 179
+          },
+          "gate": false,
+          "worst_frame_P95_m_pair_n": [
+            3.705875011370169,
+            40,
+            100
+          ]
+        },
+        "time_pixel_distance": {
+          "depth": {
+            "n": 0,
+            "p": null
+          },
+          "frames": 0,
+          "possible_frames": 15,
+          "states": {},
+          "gate": false,
+          "worst_frame_P95_m_pair_n": null
+        }
+      },
+      "local_space": {
+        "pixel": {
+          "depth": {
+            "n": 0,
+            "p": null
+          },
+          "frames": 0,
+          "possible_frames": 30,
+          "states": {},
+          "gate": false,
+          "worst_frame_P95_m_pair_n": null
+        },
+        "distance": {
+          "depth": {
+            "n": 4436,
+            "p": [
+              0.48873822202467565,
+              3.1056935458906283
+            ]
+          },
+          "frames": 26,
+          "possible_frames": 30,
+          "states": {
+            "sparse": 5975,
+            "occlusion_candidate": 843,
+            "no_support": 1339,
+            "ok": 4436
+          },
+          "gate": false,
+          "worst_frame_P95_m_pair_n": [
+            4.323515861388329,
+            1,
+            152
+          ]
+        },
+        "time": {
+          "depth": {
+            "n": 1145,
+            "p": [
+              0.081142895115899,
+              1.5541739254985967
+            ]
+          },
+          "frames": 12,
+          "possible_frames": 15,
+          "states": {
+            "ok": 1145,
+            "sparse": 1922,
+            "no_support": 628,
+            "occlusion_candidate": 34
+          },
+          "gate": false,
+          "worst_frame_P95_m_pair_n": [
+            3.4933180304129974,
+            31,
+            5
+          ]
+        },
+        "time_pixel_distance": {
+          "depth": {
+            "n": 0,
+            "p": null
+          },
+          "frames": 0,
+          "possible_frames": 15,
+          "states": {},
+          "gate": false,
+          "worst_frame_P95_m_pair_n": null
+        }
+      },
+      "local_joint": {
+        "pixel": {
+          "depth": {
+            "n": 0,
+            "p": null
+          },
+          "frames": 0,
+          "possible_frames": 30,
+          "states": {},
+          "gate": false,
+          "worst_frame_P95_m_pair_n": null
+        },
+        "distance": {
+          "depth": {
+            "n": 4419,
+            "p": [
+              0.4772712119250828,
+              3.0903333449193577
+            ]
+          },
+          "frames": 26,
+          "possible_frames": 30,
+          "states": {
+            "sparse": 6002,
+            "occlusion_candidate": 790,
+            "ok": 4419,
+            "no_support": 1382
+          },
+          "gate": false,
+          "worst_frame_P95_m_pair_n": [
+            4.281015655456105,
+            1,
+            151
+          ]
+        },
+        "time": {
+          "depth": {
+            "n": 1179,
+            "p": [
+              0.081437334791433,
+              1.537412466022999
+            ]
+          },
+          "frames": 12,
+          "possible_frames": 15,
+          "states": {
+            "ok": 1179,
+            "sparse": 1865,
+            "no_support": 642,
+            "occlusion_candidate": 43
+          },
+          "gate": false,
+          "worst_frame_P95_m_pair_n": [
+            3.570334780705909,
+            31,
+            4
+          ]
+        },
+        "time_pixel_distance": {
+          "depth": {
+            "n": 0,
+            "p": null
+          },
+          "frames": 0,
+          "possible_frames": 15,
+          "states": {},
+          "gate": false,
+          "worst_frame_P95_m_pair_n": null
+        }
+      },
+      "transfer_joint": {
+        "pixel": {
+          "depth": {
+            "n": 0,
+            "p": null
+          },
+          "frames": 0,
+          "possible_frames": 30,
+          "states": {},
+          "gate": false,
+          "worst_frame_P95_m_pair_n": null
+        },
+        "distance": {
+          "depth": {
+            "n": 3851,
+            "p": [
+              0.8207900192264943,
+              2.522960190011614
+            ]
+          },
+          "frames": 26,
+          "possible_frames": 30,
+          "states": {
+            "ok": 3851,
+            "sparse": 6237,
+            "occlusion_candidate": 1062,
+            "no_support": 1443
+          },
+          "gate": false,
+          "worst_frame_P95_m_pair_n": [
+            4.222009993552709,
+            7,
+            116
+          ]
+        },
+        "time": {
+          "depth": {
+            "n": 1316,
+            "p": [
+              0.1884202270291433,
+              2.367235514394514
+            ]
+          },
+          "frames": 12,
+          "possible_frames": 15,
+          "states": {
+            "sparse": 1909,
+            "ok": 1316,
+            "no_support": 428,
+            "occlusion_candidate": 76
+          },
+          "gate": false,
+          "worst_frame_P95_m_pair_n": [
+            3.610859285304194,
+            40,
+            116
+          ]
+        },
+        "time_pixel_distance": {
+          "depth": {
+            "n": 0,
+            "p": null
+          },
+          "frames": 0,
+          "possible_frames": 15,
+          "states": {},
+          "gate": false,
+          "worst_frame_P95_m_pair_n": null
+        }
+      },
+      "pooled_joint": {
+        "pixel": {
+          "depth": {
+            "n": 0,
+            "p": null
+          },
+          "frames": 0,
+          "possible_frames": 30,
+          "states": {},
+          "gate": false,
+          "worst_frame_P95_m_pair_n": null
+        },
+        "distance": {
+          "depth": {
+            "n": 4386,
+            "p": [
+              0.5612262856400831,
+              2.5537335460611414
+            ]
+          },
+          "frames": 26,
+          "possible_frames": 30,
+          "states": {
+            "no_support": 1296,
+            "sparse": 6093,
+            "ok": 4386,
+            "occlusion_candidate": 818
+          },
+          "gate": false,
+          "worst_frame_P95_m_pair_n": [
+            4.204393523250648,
+            1,
+            180
+          ]
+        },
+        "time": {
+          "depth": {
+            "n": 1199,
+            "p": [
+              0.10611573812575559,
+              2.040568218196237
+            ]
+          },
+          "frames": 12,
+          "possible_frames": 15,
+          "states": {
+            "sparse": 1928,
+            "ok": 1199,
+            "no_support": 551,
+            "occlusion_candidate": 51
+          },
+          "gate": false,
+          "worst_frame_P95_m_pair_n": [
+            3.3823179577383717,
+            40,
+            71
+          ]
+        },
+        "time_pixel_distance": {
+          "depth": {
+            "n": 0,
+            "p": null
+          },
+          "frames": 0,
+          "possible_frames": 15,
+          "states": {},
+          "gate": false,
+          "worst_frame_P95_m_pair_n": null
+        }
+      }
+    },
+    "low": {
+      "vendor_deskew": {
+        "pixel": {
+          "depth": {
+            "n": 0,
+            "p": null
+          },
+          "frames": 0,
+          "possible_frames": 30,
+          "states": {},
+          "gate": false,
+          "worst_frame_P95_m_pair_n": null
+        },
+        "distance": {
+          "depth": {
+            "n": 1594,
+            "p": [
+              1.040126738223058,
+              2.2859387781342666
+            ]
+          },
+          "frames": 23,
+          "possible_frames": 30,
+          "states": {
+            "no_pose": 67,
+            "ok": 1594,
+            "sparse": 2666,
+            "no_support": 1152,
+            "occlusion_candidate": 129
+          },
+          "gate": false,
+          "worst_frame_P95_m_pair_n": [
+            5.049193916433379,
+            12,
+            9
+          ]
+        },
+        "time": {
+          "depth": {
+            "n": 3947,
+            "p": [
+              0.2802690702897066,
+              0.6582305222544618
+            ]
+          },
+          "frames": 15,
+          "possible_frames": 15,
+          "states": {
+            "sparse": 4481,
+            "no_support": 1302,
+            "ok": 3947,
+            "occlusion_candidate": 86
+          },
+          "gate": false,
+          "worst_frame_P95_m_pair_n": [
+            3.4687534313432375,
+            35,
+            29
+          ]
+        },
+        "time_pixel_distance": {
+          "depth": {
+            "n": 0,
+            "p": null
+          },
+          "frames": 0,
+          "possible_frames": 15,
+          "states": {},
+          "gate": false,
+          "worst_frame_P95_m_pair_n": null
+        }
+      },
+      "vendor_scan_end": {
+        "pixel": {
+          "depth": {
+            "n": 0,
+            "p": null
+          },
+          "frames": 0,
+          "possible_frames": 30,
+          "states": {},
+          "gate": false,
+          "worst_frame_P95_m_pair_n": null
+        },
+        "distance": {
+          "depth": {
+            "n": 1344,
+            "p": [
+              1.0389495632771317,
+              2.2970713265768596
+            ]
+          },
+          "frames": 24,
+          "possible_frames": 30,
+          "states": {
+            "no_pose": 67,
+            "ok": 1344,
+            "no_support": 967,
+            "sparse": 2894,
+            "occlusion_candidate": 336
+          },
+          "gate": false,
+          "worst_frame_P95_m_pair_n": [
+            4.521453918736582,
+            10,
+            5
+          ]
+        },
+        "time": {
+          "depth": {
+            "n": 3719,
+            "p": [
+              0.2893746294954287,
+              0.6651304239087279
+            ]
+          },
+          "frames": 15,
+          "possible_frames": 15,
+          "states": {
+            "ok": 3719,
+            "sparse": 4601,
+            "no_support": 1329,
+            "occlusion_candidate": 167
+          },
+          "gate": false,
+          "worst_frame_P95_m_pair_n": [
+            2.835323262661017,
+            37,
+            20
+          ]
+        },
+        "time_pixel_distance": {
+          "depth": {
+            "n": 0,
+            "p": null
+          },
+          "frames": 0,
+          "possible_frames": 15,
+          "states": {},
+          "gate": false,
+          "worst_frame_P95_m_pair_n": null
+        }
+      },
+      "local_time": {
+        "pixel": {
+          "depth": {
+            "n": 0,
+            "p": null
+          },
+          "frames": 0,
+          "possible_frames": 30,
+          "states": {},
+          "gate": false,
+          "worst_frame_P95_m_pair_n": null
+        },
+        "distance": {
+          "depth": {
+            "n": 1628,
+            "p": [
+              1.0117923179396215,
+              2.3801651554402463
+            ]
+          },
+          "frames": 23,
+          "possible_frames": 30,
+          "states": {
+            "no_pose": 67,
+            "ok": 1628,
+            "occlusion_candidate": 143,
+            "sparse": 2622,
+            "no_support": 1148
+          },
+          "gate": false,
+          "worst_frame_P95_m_pair_n": [
+            5.112286374681517,
+            12,
+            9
+          ]
+        },
+        "time": {
+          "depth": {
+            "n": 3983,
+            "p": [
+              0.2674557324534024,
+              0.6557709523353503
+            ]
+          },
+          "frames": 15,
+          "possible_frames": 15,
+          "states": {
+            "sparse": 4523,
+            "no_support": 1243,
+            "ok": 3983,
+            "occlusion_candidate": 67
+          },
+          "gate": false,
+          "worst_frame_P95_m_pair_n": [
+            3.5891077538360108,
+            35,
+            26
+          ]
+        },
+        "time_pixel_distance": {
+          "depth": {
+            "n": 0,
+            "p": null
+          },
+          "frames": 0,
+          "possible_frames": 15,
+          "states": {},
+          "gate": false,
+          "worst_frame_P95_m_pair_n": null
+        }
+      },
+      "local_space": {
+        "pixel": {
+          "depth": {
+            "n": 0,
+            "p": null
+          },
+          "frames": 0,
+          "possible_frames": 30,
+          "states": {},
+          "gate": false,
+          "worst_frame_P95_m_pair_n": null
+        },
+        "distance": {
+          "depth": {
+            "n": 1474,
+            "p": [
+              0.9976878276983567,
+              2.3157109332759256
+            ]
+          },
+          "frames": 21,
+          "possible_frames": 30,
+          "states": {
+            "no_pose": 67,
+            "sparse": 2764,
+            "no_support": 1199,
+            "ok": 1474,
+            "occlusion_candidate": 104
+          },
+          "gate": false,
+          "worst_frame_P95_m_pair_n": [
+            4.899435078843362,
+            12,
+            6
+          ]
+        },
+        "time": {
+          "depth": {
+            "n": 3439,
+            "p": [
+              0.2348230028200189,
+              0.6544519578987024
+            ]
+          },
+          "frames": 15,
+          "possible_frames": 15,
+          "states": {
+            "sparse": 4774,
+            "no_support": 1538,
+            "ok": 3439,
+            "occlusion_candidate": 65
+          },
+          "gate": false,
+          "worst_frame_P95_m_pair_n": [
+            3.823679364910581,
+            35,
+            21
+          ]
+        },
+        "time_pixel_distance": {
+          "depth": {
+            "n": 0,
+            "p": null
+          },
+          "frames": 0,
+          "possible_frames": 15,
+          "states": {},
+          "gate": false,
+          "worst_frame_P95_m_pair_n": null
+        }
+      },
+      "local_joint": {
+        "pixel": {
+          "depth": {
+            "n": 0,
+            "p": null
+          },
+          "frames": 0,
+          "possible_frames": 30,
+          "states": {},
+          "gate": false,
+          "worst_frame_P95_m_pair_n": null
+        },
+        "distance": {
+          "depth": {
+            "n": 1498,
+            "p": [
+              0.9895827006397855,
+              2.3387029530856833
+            ]
+          },
+          "frames": 21,
+          "possible_frames": 30,
+          "states": {
+            "no_pose": 67,
+            "sparse": 2729,
+            "ok": 1498,
+            "occlusion_candidate": 105,
+            "no_support": 1209
+          },
+          "gate": false,
+          "worst_frame_P95_m_pair_n": [
+            5.0869145585009115,
+            12,
+            14
+          ]
+        },
+        "time": {
+          "depth": {
+            "n": 3457,
+            "p": [
+              0.23566391002720266,
+              0.6658755918053896
+            ]
+          },
+          "frames": 15,
+          "possible_frames": 15,
+          "states": {
+            "sparse": 4801,
+            "ok": 3457,
+            "no_support": 1505,
+            "occlusion_candidate": 53
+          },
+          "gate": false,
+          "worst_frame_P95_m_pair_n": [
+            3.4960583087728447,
+            35,
+            27
+          ]
+        },
+        "time_pixel_distance": {
+          "depth": {
+            "n": 0,
+            "p": null
+          },
+          "frames": 0,
+          "possible_frames": 15,
+          "states": {},
+          "gate": false,
+          "worst_frame_P95_m_pair_n": null
+        }
+      },
+      "transfer_joint": {
+        "pixel": {
+          "depth": {
+            "n": 0,
+            "p": null
+          },
+          "frames": 0,
+          "possible_frames": 30,
+          "states": {},
+          "gate": false,
+          "worst_frame_P95_m_pair_n": null
+        },
+        "distance": {
+          "depth": {
+            "n": 1343,
+            "p": [
+              1.0679094261745803,
+              2.8606762172202975
+            ]
+          },
+          "frames": 22,
+          "possible_frames": 30,
+          "states": {
+            "no_pose": 67,
+            "ok": 1343,
+            "sparse": 2547,
+            "occlusion_candidate": 186,
+            "no_support": 1465
+          },
+          "gate": false,
+          "worst_frame_P95_m_pair_n": [
+            5.086220235522301,
+            12,
+            7
+          ]
+        },
+        "time": {
+          "depth": {
+            "n": 3446,
+            "p": [
+              0.2525256413509961,
+              0.816001484101496
+            ]
+          },
+          "frames": 15,
+          "possible_frames": 15,
+          "states": {
+            "ok": 3446,
+            "sparse": 4894,
+            "no_support": 1451,
+            "occlusion_candidate": 25
+          },
+          "gate": false,
+          "worst_frame_P95_m_pair_n": [
+            2.4097891530790614,
+            31,
+            26
+          ]
+        },
+        "time_pixel_distance": {
+          "depth": {
+            "n": 0,
+            "p": null
+          },
+          "frames": 0,
+          "possible_frames": 15,
+          "states": {},
+          "gate": false,
+          "worst_frame_P95_m_pair_n": null
+        }
+      },
+      "pooled_joint": {
+        "pixel": {
+          "depth": {
+            "n": 0,
+            "p": null
+          },
+          "frames": 0,
+          "possible_frames": 30,
+          "states": {},
+          "gate": false,
+          "worst_frame_P95_m_pair_n": null
+        },
+        "distance": {
+          "depth": {
+            "n": 1422,
+            "p": [
+              1.0767632539371776,
+              2.7473098221859025
+            ]
+          },
+          "frames": 21,
+          "possible_frames": 30,
+          "states": {
+            "no_pose": 67,
+            "sparse": 2643,
+            "no_support": 1304,
+            "ok": 1422,
+            "occlusion_candidate": 172
+          },
+          "gate": false,
+          "worst_frame_P95_m_pair_n": [
+            5.0482362861920524,
+            12,
+            10
+          ]
+        },
+        "time": {
+          "depth": {
+            "n": 3408,
+            "p": [
+              0.24428544902422145,
+              0.8116903318769069
+            ]
+          },
+          "frames": 15,
+          "possible_frames": 15,
+          "states": {
+            "sparse": 4857,
+            "no_support": 1528,
+            "ok": 3408,
+            "occlusion_candidate": 23
+          },
+          "gate": false,
+          "worst_frame_P95_m_pair_n": [
+            2.7020465061230596,
+            35,
+            17
+          ]
+        },
+        "time_pixel_distance": {
+          "depth": {
+            "n": 0,
+            "p": null
+          },
+          "frames": 0,
+          "possible_frames": 15,
+          "states": {},
+          "gate": false,
+          "worst_frame_P95_m_pair_n": null
+        }
+      }
+    }
+  },
+  "raw_and_fit": {
+    "high": {
+      "frames": 45,
+      "common_pose": 44,
+      "unique_and_paired_trigger_ids": 45,
+      "device_left_minus_right_ms": [
+        2.663,
+        2.777,
+        2.87
+      ],
+      "left_bag_minus_trigger_bag_ms": 307.065364,
+      "lens_baseline_m": 0.10037172007718062,
+      "optical_axes_angular_error_rel_deg": 120.18690890438505,
+      "raw_lidar_packets": 900,
+      "deskewed_echoes": 3502588,
+      "packet_timebase_minus_header_ns": [
+        -239.0,
+        0.5,
+        245.0
+      ],
+      "rms_cam0_mcu_device_exact_pairs": 45,
+      "bag_minus_device_s": [
+        49595057.76944026,
+        49595057.792675935,
+        49595057.82262205
+      ],
+      "fit_points": 103,
+      "fit_frames": 24,
+      "fit_joint": {
+        "active": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "start_dt_s": 0.0,
+        "x_scaled": [
+          2.4666972723167007,
+          2.9999999999720806,
+          -0.8979433599462371,
+          -1.5545998328600636,
+          -0.5701096538370607,
+          2.9999999999997136,
+          0.37382614343312065
+        ],
+        "rotvec_deg": [
+          2.4666972723167007,
+          2.9999999999720806,
+          -0.8979433599462371
+        ],
+        "camera_delta_m": [
+          -0.038864995821501595,
+          -0.014252741345926518,
+          0.07499999999999284
+        ],
+        "delta_time_s": 0.0037382614343312065,
+        "cost": 0.47300670159209185,
+        "fit_plane_abs_residual_m_P50_P95": [
+          0.06041048122639002,
+          0.7339449037255855
+        ],
+        "nfev": 9,
+        "converged": true,
+        "jac_singular_values": [
+          0.20627279297430517,
+          0.09301016747640718,
+          0.036453535441316284,
+          0.02424553866600778,
+          0.02109682424585033,
+          0.014214727909689187,
+          0.012625291854662435
+        ],
+        "axes_near_bound": [
+          1,
+          5
+        ]
+      },
+      "same_pixels": {
+        "local_joint__time": {
+          "common": 624,
+          "vendor": {
+            "n": 624,
+            "p": [
+              0.26676234684161815,
+              2.013961204165941
+            ]
+          },
+          "comparison": {
+            "n": 624,
+            "p": [
+              0.08043234290746176,
+              1.5074345020357776
+            ]
+          }
+        },
+        "local_joint__distance": {
+          "common": 1864,
+          "vendor": {
+            "n": 1864,
+            "p": [
+              0.8023645183388406,
+              2.0139304758663106
+            ]
+          },
+          "comparison": {
+            "n": 1864,
+            "p": [
+              0.41644994910794586,
+              2.836855314760632
+            ]
+          }
+        },
+        "vendor_scan_end__time": {
+          "common": 808,
+          "vendor": {
+            "n": 808,
+            "p": [
+              0.2472049661509449,
+              1.4963032574739705
+            ]
+          },
+          "comparison": {
+            "n": 808,
+            "p": [
+              0.2579365283130379,
+              1.5292089975069219
+            ]
+          }
+        },
+        "vendor_scan_end__distance": {
+          "common": 1498,
+          "vendor": {
+            "n": 1498,
+            "p": [
+              0.8467573536656221,
+              2.510619927943972
+            ]
+          },
+          "comparison": {
+            "n": 1498,
+            "p": [
+              0.8498614944458469,
+              2.5407293196582863
+            ]
+          }
+        }
+      }
+    },
+    "low": {
+      "frames": 45,
+      "common_pose": 44,
+      "unique_and_paired_trigger_ids": 45,
+      "device_left_minus_right_ms": [
+        1.207,
+        1.311,
+        1.407
+      ],
+      "left_bag_minus_trigger_bag_ms": 333.559992,
+      "lens_baseline_m": 0.10037172007718062,
+      "optical_axes_angular_error_rel_deg": 120.18690890438505,
+      "raw_lidar_packets": 900,
+      "deskewed_echoes": 3712573,
+      "packet_timebase_minus_header_ns": [
+        -236.0,
+        1.0,
+        241.0
+      ],
+      "rms_cam0_mcu_device_exact_pairs": 45,
+      "bag_minus_device_s": [
+        49595057.75496043,
+        49595057.77796138,
+        49595057.81350816
+      ],
+      "fit_points": 87,
+      "fit_frames": 20,
+      "fit_joint": {
+        "active": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "start_dt_s": -0.025,
+        "x_scaled": [
+          -0.9545209819148618,
+          0.06683758250261733,
+          -2.9999999781779576,
+          0.25661067662975073,
+          -2.9999999999999996,
+          2.9999999999999996,
+          -0.7384969483861883
+        ],
+        "rotvec_deg": [
+          -0.9545209819148618,
+          0.06683758250261733,
+          -2.9999999781779576
+        ],
+        "camera_delta_m": [
+          0.006415266915743768,
+          -0.075,
+          0.075
+        ],
+        "delta_time_s": -0.007384969483861883,
+        "cost": 0.7128896663376243,
+        "fit_plane_abs_residual_m_P50_P95": [
+          0.07241707925361188,
+          1.9704881989456098
+        ],
+        "nfev": 12,
+        "converged": true,
+        "jac_singular_values": [
+          0.11344111933483161,
+          0.08846809595643547,
+          0.03553646448645578,
+          0.019774633386873092,
+          0.018069401786613214,
+          0.01328958172816239,
+          0.008649949251066942
+        ],
+        "axes_near_bound": [
+          2,
+          4,
+          5
+        ]
+      },
+      "same_pixels": {
+        "local_joint__time": {
+          "common": 1913,
+          "vendor": {
+            "n": 1913,
+            "p": [
+              0.31058120717540794,
+              0.6443942018050317
+            ]
+          },
+          "comparison": {
+            "n": 1913,
+            "p": [
+              0.25471516129599614,
+              0.5773179914716868
+            ]
+          }
+        },
+        "local_joint__distance": {
+          "common": 691,
+          "vendor": {
+            "n": 691,
+            "p": [
+              1.009892089573789,
+              2.251611575342089
+            ]
+          },
+          "comparison": {
+            "n": 691,
+            "p": [
+              0.9668032973976346,
+              2.2354140663658875
+            ]
+          }
+        },
+        "vendor_scan_end__time": {
+          "common": 2229,
+          "vendor": {
+            "n": 2229,
+            "p": [
+              0.2994374822442043,
+              0.6365068151362765
+            ]
+          },
+          "comparison": {
+            "n": 2229,
+            "p": [
+              0.3038102993988865,
+              0.6554753709049342
+            ]
+          }
+        },
+        "vendor_scan_end__distance": {
+          "common": 778,
+          "vendor": {
+            "n": 778,
+            "p": [
+              1.0055785447626469,
+              2.167294982528545
+            ]
+          },
+          "comparison": {
+            "n": 778,
+            "p": [
+              1.0221750225406478,
+              2.1395626430346875
+            ]
+          }
+        }
+      }
+    }
+  },
+  "vendor_optical_support": [
+    {
+      "cam0_z_m": "0.5",
+      "cam0_px": "307200",
+      "center_px": "122880",
+      "outer_px": "184320",
+      "left_px": "155913",
+      "right_px": "163368",
+      "both_px": "12328",
+      "both_center_px": "12328",
+      "both_outer_px": "0",
+      "both_min_u": "269",
+      "both_max_u": "352"
+    },
+    {
+      "cam0_z_m": "0.75",
+      "cam0_px": "307200",
+      "center_px": "122880",
+      "outer_px": "184320",
+      "left_px": "164580",
+      "right_px": "171900",
+      "both_px": "29280",
+      "both_center_px": "29280",
+      "both_outer_px": "0",
+      "both_min_u": "250",
+      "both_max_u": "371"
+    },
+    {
+      "cam0_z_m": "1.0",
+      "cam0_px": "307200",
+      "center_px": "122880",
+      "outer_px": "184320",
+      "left_px": "168907",
+      "right_px": "176176",
+      "both_px": "37883",
+      "both_center_px": "37883",
+      "both_outer_px": "0",
+      "both_min_u": "241",
+      "both_max_u": "380"
+    },
+    {
+      "cam0_z_m": "1.5",
+      "cam0_px": "307200",
+      "center_px": "122880",
+      "outer_px": "184320",
+      "left_px": "173249",
+      "right_px": "180463",
+      "both_px": "46512",
+      "both_center_px": "46512",
+      "both_outer_px": "0",
+      "both_min_u": "231",
+      "both_max_u": "390"
+    },
+    {
+      "cam0_z_m": "2.0",
+      "cam0_px": "307200",
+      "center_px": "122880",
+      "outer_px": "184320",
+      "left_px": "175400",
+      "right_px": "182591",
+      "both_px": "50791",
+      "both_center_px": "50791",
+      "both_outer_px": "0",
+      "both_min_u": "226",
+      "both_max_u": "395"
+    },
+    {
+      "cam0_z_m": "3.0",
+      "cam0_px": "307200",
+      "center_px": "122880",
+      "outer_px": "184320",
+      "left_px": "177579",
+      "right_px": "184743",
+      "both_px": "55122",
+      "both_center_px": "55122",
+      "both_outer_px": "0",
+      "both_min_u": "222",
+      "both_max_u": "399"
+    },
+    {
+      "cam0_z_m": "4.5",
+      "cam0_px": "307200",
+      "center_px": "122880",
+      "outer_px": "184320",
+      "left_px": "179023",
+      "right_px": "186162",
+      "both_px": "57985",
+      "both_center_px": "57985",
+      "both_outer_px": "0",
+      "both_min_u": "219",
+      "both_max_u": "403"
+    },
+    {
+      "cam0_z_m": "6.0",
+      "cam0_px": "307200",
+      "center_px": "122880",
+      "outer_px": "184320",
+      "left_px": "179731",
+      "right_px": "186861",
+      "both_px": "59392",
+      "both_center_px": "59392",
+      "both_outer_px": "0",
+      "both_min_u": "217",
+      "both_max_u": "404"
+    },
+    {
+      "cam0_z_m": "20.0",
+      "cam0_px": "307200",
+      "center_px": "122880",
+      "outer_px": "184320",
+      "left_px": "181248",
+      "right_px": "188362",
+      "both_px": "62410",
+      "both_center_px": "62410",
+      "both_outer_px": "0",
+      "both_min_u": "214",
+      "both_max_u": "407"
+    },
+    {
+      "cam0_z_m": "1000.0",
+      "cam0_px": "307200",
+      "center_px": "122880",
+      "outer_px": "184320",
+      "left_px": "181903",
+      "right_px": "189006",
+      "both_px": "63709",
+      "both_center_px": "63709",
+      "both_outer_px": "0",
+      "both_min_u": "212",
+      "both_max_u": "409"
+    }
+  ]
+}

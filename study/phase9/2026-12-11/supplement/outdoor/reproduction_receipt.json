@@ -1,0 +1,28 @@
+{
+  "formal_run": "outdoor_cpu_002",
+  "replay_run": "outdoor_cpu_003",
+  "reproduced_numerical_and_manifest_files": {
+    "frame_clock_inventory.csv": "014f6e27272b6c3a5a8764a518bd26120387aa2f2967ac0cd9e2bb6fb6a71b9a",
+    "holdout_chords.csv": "6609f6ac5c15be6291445551cc69d2690d2e82fda268b1dc85aa3b06745f64d3",
+    "pnp_outcomes.csv": "25fbb1687fe32cbbf79232164db6103a171d7f36b7ad1607e6b02524983468db",
+    "surface_by_group.json": "1c13e1e93c6519f4671557e059c8480b8593b3bc297ccffd698497a04ac844d5",
+    "holdout_centres.csv": "db7579beb6abd76ef70d4fddbe522b9e3d2f5eba026b28811fa8f99ffba7ada6",
+    "pair_inventory.csv": "647544758a61fadc0a0cc0ad7509efa3b66c0c66d3fc67d8e8da480887b65ee5",
+    "surface_by_frame.csv": "d1d12333ecd6b4c4dc03c622228d7e5af7d0ce5425b279988e573aee5d700c30",
+    "surface_raw_scans.csv": "8b84ac230c4ed999d46d631e3ab9cf9fc213f1863f0aecebda5ab467e391b858",
+    "surface_support.json": "84ea46a571feac16374208f3303d4c4b52395ca8cbe42aa6ed4cb729df593331",
+    "track_poses.csv": "9733640077e934c47d7ae8c2f5f92758d96d46d70c84d87604dbcd6fba87a310",
+    "frozen_execution.json": "332d7d8e5a7130fcaf75729073042be18a2fabd6e435fe7ee5ebacda5a86c35c",
+    "results.json": "02021064a8fe871103a579441b89249b31b02f576168b098c417e059bc16a1f5"
+  },
+  "reproduced_per_point_npz_count": 88,
+  "source_commit": "e54cec6709fd2bfee943b0d38cca2d5447470768",
+  "gpu_seconds": 0,
+  "formal_cpu_wall_s": 13.78,
+  "replay_cpu_wall_s": 13.01,
+  "peak_RSS_KiB": 781832,
+  "first_attempt": {
+    "run": "outdoor_cpu_001",
+    "failure": "Receipt JSON failed on a NumPy scalar after scoring. Also omitted separate historical evaluation DB. Its partial tables are superseded."
+  }
+}

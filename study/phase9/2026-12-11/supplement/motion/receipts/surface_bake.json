@@ -1,0 +1,20 @@
+{
+  "source": "two full SH3 training-camera plates sampled on measured TSDF vertices",
+  "vertices": 345681,
+  "painted_unique": 19267,
+  "supported_by_shot": {
+    "275": 6161,
+    "94": 16829
+  },
+  "first_hit_tolerance_m": 0.05,
+  "alpha_min": 0.6,
+  "overlap_weight": "inverse optical depth squared",
+  "unobserved": "original TSDF vertex color",
+  "sha256": {
+    "../fly2twin_work/phase2_20261201/m6_public_rgbd_01/survey/registered_rgbd_tsdf.ply": "d458d60651ba3684fec98a2b730be7d0d0c3ab7833905f431fc682937401de9c",
+    "../fly2twin_work/phase9_completion_20261211/native_t0_package_002/survey_film.json": "73b3a52c325c1d931f61f1d320f939f4c54090dca60dd3a505f4f2a6a5f6f166",
+    "../fly2twin_work/phase9_completion_20261211/native_t3_plate_set_001/275.npz": "df7884b9b464b08e6071a76b64af786b4b5d8d9e6952d6cebdf20a29a24341e3",
+    "../fly2twin_work/phase9_completion_20261211/native_t3_plate_set_001/094.npz": "effa3afd0e6b1171708b720da62495af505b30e80baec88bd5466f7a18cb0c2a"
+  },
+  "surface_sha256": "73b2180fcd777dd693d819c903936164764a9137b2399f532ca140aa402ce05f"
+}

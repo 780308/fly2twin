@@ -1,0 +1,13 @@
+frame,matched_tracks,inlier_tracks,reason
+925,299,219,pose_available
+929,167,46,pose_available
+945,95,27,pose_available
+949,53,9,pnp_consensus_below_12
+953,29,10,pnp_consensus_below_12
+957,62,43,pose_available
+1060,,,guard_metadata_only
+1064,0,0,insufficient_train_track_matches
+1068,0,0,insufficient_train_track_matches
+1072,1,0,insufficient_train_track_matches
+1076,0,0,insufficient_train_track_matches
+1080,0,0,insufficient_train_track_matches

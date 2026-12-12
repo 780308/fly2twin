@@ -1,0 +1,17 @@
+{
+  "archive": "/data/jiangpeiyu/data/s20_realworld/\u5ba4\u59161\uff08\u539f\u59cb\u6570\u636e\uff09.tar",
+  "bag_member": "2026-07-30_14-30-39_3DGS/all_2026-07-30-14-31-05.bag",
+  "raw_header_record_same": {
+    "right": 181,
+    "left": 181
+  },
+  "selected_raw_JPEG_hash_matches": {
+    "left": 18,
+    "right": 18
+  },
+  "protected_1060_header_only": [
+    "left",
+    "right"
+  ],
+  "vendor_member_sha256": "df3fe30d55bb049fa23187d83591de28c056bee9e9645ecd4c813748230a27c4"
+}

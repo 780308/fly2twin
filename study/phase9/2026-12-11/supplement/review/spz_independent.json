@@ -1,0 +1,70 @@
+{
+  "source_SpZ_SHA256": "e76bf8fdfb551ea9487ccf94f904975b11bfcf1b7eec23c9747b8d63ea6ac9cd",
+  "source_PLY_SHA256": "2ce29a5d9d55c0195d02b203e5ce4464a6523e658864c12d2451ed0472ad405d",
+  "magic": "NGSP",
+  "version": 3,
+  "n": 977383,
+  "sh_degree": 3,
+  "fractional_bits": 12,
+  "flags": 0,
+  "reserved": 0,
+  "compressed_file_bytes": 17059708,
+  "uncompressed_full_file_bytes": 63529911,
+  "uncompressed_payload_bytes": 63529895,
+  "payload_bytes_by_field": {
+    "xyz": 8796447,
+    "alpha": 977383,
+    "dc": 2932149,
+    "scale": 2932149,
+    "quat": 3909532,
+    "sh_rest": 43982235
+  },
+  "XYZ_absolute_quantization_error_m_P50_P95_max": [
+    6.103515625e-05,
+    0.00011593103408813477,
+    0.0001220703125
+  ],
+  "alpha_error_P50_P95_max": [
+    0.0008874833583831787,
+    0.001851797103881836,
+    0.0019608139991760254
+  ],
+  "sign_invariant_quaternion_angle_error_deg_P50_P95_max": [
+    0.08678335849290696,
+    0.1321387098524018,
+    0.24200627804690034
+  ],
+  "sh_per_band": {
+    "1": {
+      "all_channel_scalar_count": 8796447,
+      "nonzero_encoded_coefficients": 709717,
+      "absolute_error_P50_P95_max": [
+        0.009027581661939621,
+        0.02732262648642063,
+        0.0351562425494194
+      ],
+      "endpoint_bin_coefficients": 0
+    },
+    "2": {
+      "all_channel_scalar_count": 14660745,
+      "nonzero_encoded_coefficients": 33234,
+      "absolute_error_P50_P95_max": [
+        0.00708572706207633,
+        0.02855914048850534,
+        0.06640620157122612
+      ],
+      "endpoint_bin_coefficients": 0
+    },
+    "3": {
+      "all_channel_scalar_count": 20525043,
+      "nonzero_encoded_coefficients": 349,
+      "absolute_error_P50_P95_max": [
+        0.004598368890583515,
+        0.01672057006508111,
+        0.06640604510903358
+      ],
+      "endpoint_bin_coefficients": 0
+    }
+  },
+  "complete": true
+}

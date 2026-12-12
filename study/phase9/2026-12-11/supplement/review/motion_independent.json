@@ -1,0 +1,699 @@
+{
+  "physical": {
+    "eng_t0_physx_001": {
+      "status": "PASS",
+      "states_n": 2408,
+      "ticks_contiguous": true,
+      "step_time_error_s": 3.552713678800501e-15,
+      "xy_length_m": 1.5171121611580691,
+      "xyz_length_m": 1.519418752896887,
+      "rolling_xy_length_m": 1.5089246462481953,
+      "tracking_samples_n": 2047,
+      "tracking_rmse_m": 0.006055398567245797,
+      "finish_xy_error_m": 0.01379981845050872,
+      "absolute_clearance_m": 0.14509195219299376,
+      "settled_support": [
+        2287,
+        2287
+      ],
+      "slip_abs_p95": 0.22503030658567616,
+      "slip_samples": 4044,
+      "terminal_speed_m_s": 0.0007778379486379003,
+      "terminal_yaw_rad_s": 0.007123490795493126,
+      "contact_rows_by_kind": {
+        "ground": 29747
+      },
+      "positive_nonsupport_contacts": 0,
+      "events_by_type": {
+        "waypoint_reached": 2,
+        "turn_completed": 1,
+        "final_stop": 1
+      },
+      "waypoints": [
+        2,
+        2
+      ],
+      "min_xy": [
+        -1.5749967098236084,
+        -1.024983286857605
+      ],
+      "max_xy": [
+        -0.4887489378452301,
+        -0.27618393301963806
+      ],
+      "path_unique_2m_tiles": 1,
+      "hashes": {
+        "trajectory_tum_patrol.csv": "0a2015359411246d2213b7877062574a4a1bdd24deb097934c81a07a8d20b59a",
+        "contacts_tum_patrol.csv": "9f289d93c5f5dbd9c036c090f0fa5630044c76f54e836c88360559390ee40bc5",
+        "rigid_link_poses.jsonl": "1e24fcd80edf7a179097250ec0de22ca85febe1665ea25cc4f611ca38babc1a7",
+        "events.json": "66d13e425ad6be9976451e8b594361faf0f0b79f12ec797129d0d6e4fe09bede",
+        "costmaps_before_after.npz": "c1f0975078aa26ac45b599474a73da34b5635bc5ed70f1af225896fd70f472ad"
+      }
+    },
+    "native_t0_film_001": {
+      "status": "PASS",
+      "states_n": 2408,
+      "ticks_contiguous": true,
+      "step_time_error_s": 3.552713678800501e-15,
+      "xy_length_m": 1.5171121611580691,
+      "xyz_length_m": 1.519418752896887,
+      "rolling_xy_length_m": 1.5089246462481953,
+      "tracking_samples_n": 2047,
+      "tracking_rmse_m": 0.006055398567245797,
+      "finish_xy_error_m": 0.01379981845050872,
+      "absolute_clearance_m": 0.14509195219299376,
+      "settled_support": [
+        2287,
+        2287
+      ],
+      "slip_abs_p95": 0.22503030658567616,
+      "slip_samples": 4044,
+      "terminal_speed_m_s": 0.0007778379486379003,
+      "terminal_yaw_rad_s": 0.007123490795493126,
+      "contact_rows_by_kind": {
+        "ground": 29747
+      },
+      "positive_nonsupport_contacts": 0,
+      "events_by_type": {
+        "waypoint_reached": 2,
+        "turn_completed": 1,
+        "final_stop": 1
+      },
+      "waypoints": [
+        2,
+        2
+      ],
+      "min_xy": [
+        -1.5749967098236084,
+        -1.024983286857605
+      ],
+      "max_xy": [
+        -0.4887489378452301,
+        -0.27618393301963806
+      ],
+      "path_unique_2m_tiles": 1,
+      "hashes": {
+        "trajectory_tum_patrol.csv": "0a2015359411246d2213b7877062574a4a1bdd24deb097934c81a07a8d20b59a",
+        "contacts_tum_patrol.csv": "9f289d93c5f5dbd9c036c090f0fa5630044c76f54e836c88360559390ee40bc5",
+        "rigid_link_poses.jsonl": "1e24fcd80edf7a179097250ec0de22ca85febe1665ea25cc4f611ca38babc1a7",
+        "events.json": "66d13e425ad6be9976451e8b594361faf0f0b79f12ec797129d0d6e4fe09bede",
+        "costmaps_before_after.npz": "c1f0975078aa26ac45b599474a73da34b5635bc5ed70f1af225896fd70f472ad"
+      }
+    },
+    "native_t3_physx_001": {
+      "status": "PASS",
+      "states_n": 2408,
+      "ticks_contiguous": true,
+      "step_time_error_s": 3.552713678800501e-15,
+      "xy_length_m": 1.5171121611580691,
+      "xyz_length_m": 1.519418752896887,
+      "rolling_xy_length_m": 1.5089246462481953,
+      "tracking_samples_n": 2047,
+      "tracking_rmse_m": 0.006055398567245797,
+      "finish_xy_error_m": 0.01379981845050872,
+      "absolute_clearance_m": 0.14509195219299376,
+      "settled_support": [
+        2287,
+        2287
+      ],
+      "slip_abs_p95": 0.22503030658567616,
+      "slip_samples": 4044,
+      "terminal_speed_m_s": 0.0007778379486379003,
+      "terminal_yaw_rad_s": 0.007123490795493126,
+      "contact_rows_by_kind": {
+        "ground": 29747
+      },
+      "positive_nonsupport_contacts": 0,
+      "events_by_type": {
+        "waypoint_reached": 2,
+        "turn_completed": 1,
+        "final_stop": 1
+      },
+      "waypoints": [
+        2,
+        2
+      ],
+      "min_xy": [
+        -1.5749967098236084,
+        -1.024983286857605
+      ],
+      "max_xy": [
+        -0.4887489378452301,
+        -0.27618393301963806
+      ],
+      "path_unique_2m_tiles": 1,
+      "hashes": {
+        "trajectory_tum_patrol.csv": "0a2015359411246d2213b7877062574a4a1bdd24deb097934c81a07a8d20b59a",
+        "contacts_tum_patrol.csv": "9f289d93c5f5dbd9c036c090f0fa5630044c76f54e836c88360559390ee40bc5",
+        "rigid_link_poses.jsonl": "1e24fcd80edf7a179097250ec0de22ca85febe1665ea25cc4f611ca38babc1a7",
+        "events.json": "66d13e425ad6be9976451e8b594361faf0f0b79f12ec797129d0d6e4fe09bede",
+        "costmaps_before_after.npz": "c1f0975078aa26ac45b599474a73da34b5635bc5ed70f1af225896fd70f472ad"
+      }
+    },
+    "native_t3_physx_002": {
+      "status": "PASS",
+      "states_n": 2408,
+      "ticks_contiguous": true,
+      "step_time_error_s": 3.552713678800501e-15,
+      "xy_length_m": 1.5171121611580691,
+      "xyz_length_m": 1.519418752896887,
+      "rolling_xy_length_m": 1.5089246462481953,
+      "tracking_samples_n": 2047,
+      "tracking_rmse_m": 0.006055398567245797,
+      "finish_xy_error_m": 0.01379981845050872,
+      "absolute_clearance_m": 0.14509195219299376,
+      "settled_support": [
+        2287,
+        2287
+      ],
+      "slip_abs_p95": 0.22503030658567616,
+      "slip_samples": 4044,
+      "terminal_speed_m_s": 0.0007778379486379003,
+      "terminal_yaw_rad_s": 0.007123490795493126,
+      "contact_rows_by_kind": {
+        "ground": 29747
+      },
+      "positive_nonsupport_contacts": 0,
+      "events_by_type": {
+        "waypoint_reached": 2,
+        "turn_completed": 1,
+        "final_stop": 1
+      },
+      "waypoints": [
+        2,
+        2
+      ],
+      "min_xy": [
+        -1.5749967098236084,
+        -1.024983286857605
+      ],
+      "max_xy": [
+        -0.4887489378452301,
+        -0.27618393301963806
+      ],
+      "path_unique_2m_tiles": 1,
+      "hashes": {
+        "trajectory_tum_patrol.csv": "0a2015359411246d2213b7877062574a4a1bdd24deb097934c81a07a8d20b59a",
+        "contacts_tum_patrol.csv": "9f289d93c5f5dbd9c036c090f0fa5630044c76f54e836c88360559390ee40bc5",
+        "rigid_link_poses.jsonl": "1e24fcd80edf7a179097250ec0de22ca85febe1665ea25cc4f611ca38babc1a7",
+        "events.json": "66d13e425ad6be9976451e8b594361faf0f0b79f12ec797129d0d6e4fe09bede",
+        "costmaps_before_after.npz": "c1f0975078aa26ac45b599474a73da34b5635bc5ed70f1af225896fd70f472ad"
+      }
+    },
+    "nav_castle_physx_formal_001": {
+      "status": "FAIL",
+      "states_n": 10455,
+      "ticks_contiguous": true,
+      "step_time_error_s": 1.4210854715202004e-14,
+      "xy_length_m": 11.42940888896835,
+      "xyz_length_m": 11.440559734960729,
+      "rolling_xy_length_m": 11.372314384010512,
+      "tracking_samples_n": 9254,
+      "tracking_rmse_m": 0.007204932993400952,
+      "finish_xy_error_m": 1.000926654245908,
+      "absolute_clearance_m": 0.1257433427424992,
+      "settled_support": [
+        9854,
+        9854
+      ],
+      "slip_abs_p95": 0.4277461047209127,
+      "slip_samples": 17844,
+      "terminal_speed_m_s": 0.0057569281915684865,
+      "terminal_yaw_rad_s": 0.014862840995192528,
+      "contact_rows_by_kind": {
+        "ground": 104412,
+        "collision": 2428
+      },
+      "positive_nonsupport_contacts": 0,
+      "events_by_type": {
+        "waypoint_reached": 10,
+        "turn_completed": 10,
+        "final_stop": 1
+      },
+      "waypoints": [
+        10,
+        13
+      ],
+      "min_xy": [
+        -3.5750880241394043,
+        -21.626012802124023
+      ],
+      "max_xy": [
+        2.6299641132354736,
+        -17.777137756347656
+      ],
+      "path_unique_2m_tiles": 8,
+      "hashes": {
+        "trajectory_castle_patrol.csv": "4cce5e256f044f2072eb8b90f715084c838ff3b0414ba2379cfa0774e1913798",
+        "contacts_castle_patrol.csv": "9a5abc136a4f26ff14ac5618bcc8ed001b3a42ebdc4de5ad510ffb566aee298d",
+        "rigid_link_poses.jsonl": "c538ae418630b8586ae9760f56dfeb68953a22f40045b56c481a4ded8736fb0a",
+        "events.json": "e1e4242fcbe753ac72db339d81b4cd636710dd4c3bef2591b1f37e06c9cee3ac",
+        "costmaps_before_after.npz": "8ad3e9eefedaebcc1a77590cc5fb79b31d9d1395d039b6f687324c05ff69a405"
+      }
+    },
+    "nav_castle_physx_formal_002": {
+      "status": "PASS",
+      "states_n": 12209,
+      "ticks_contiguous": true,
+      "step_time_error_s": 1.4210854715202004e-14,
+      "xy_length_m": 12.498648460011848,
+      "xyz_length_m": 12.510427035662781,
+      "rolling_xy_length_m": 12.438957815882187,
+      "tracking_samples_n": 11008,
+      "tracking_rmse_m": 0.0073675533680517555,
+      "finish_xy_error_m": 0.010640527232966017,
+      "absolute_clearance_m": 0.12481781755933263,
+      "settled_support": [
+        11608,
+        11608
+      ],
+      "slip_abs_p95": 0.44645527399633433,
+      "slip_samples": 21224,
+      "terminal_speed_m_s": 0.0012114663840757,
+      "terminal_yaw_rad_s": 0.01018594205379486,
+      "contact_rows_by_kind": {
+        "ground": 121656,
+        "collision": 2542
+      },
+      "positive_nonsupport_contacts": 0,
+      "events_by_type": {
+        "waypoint_reached": 13,
+        "turn_completed": 13,
+        "final_stop": 1
+      },
+      "waypoints": [
+        13,
+        13
+      ],
+      "min_xy": [
+        -3.5750880241394043,
+        -21.626012802124023
+      ],
+      "max_xy": [
+        2.6299641132354736,
+        -17.33562660217285
+      ],
+      "path_unique_2m_tiles": 8,
+      "hashes": {
+        "trajectory_castle_patrol.csv": "12bae126bb9ba1c72a61c4ac7aa7e4297aec4f34d3a3f786809179ef9db92a10",
+        "contacts_castle_patrol.csv": "ad0a2170d8555813aca6b36b1bcfb125b8ffa494ea9cc21abe045522b295d7e1",
+        "rigid_link_poses.jsonl": "948a4d6f617e9d3c636c1d29c640e7251a06cda13f4ac23e40e864281ae3967f",
+        "events.json": "8e2d0b7ac3eebb147ca192a0f8f676290174dab6fb05acb5019b9062a6bed1ca",
+        "costmaps_before_after.npz": "8ad3e9eefedaebcc1a77590cc5fb79b31d9d1395d039b6f687324c05ff69a405"
+      }
+    },
+    "nav_castle_physx_formal_003": {
+      "status": "PASS",
+      "states_n": 12209,
+      "ticks_contiguous": true,
+      "step_time_error_s": 1.4210854715202004e-14,
+      "xy_length_m": 12.498648460011848,
+      "xyz_length_m": 12.510427035662781,
+      "rolling_xy_length_m": 12.438957815882187,
+      "tracking_samples_n": 11008,
+      "tracking_rmse_m": 0.0073675533680517555,
+      "finish_xy_error_m": 0.010640527232966017,
+      "absolute_clearance_m": 0.12481781755933263,
+      "settled_support": [
+        11608,
+        11608
+      ],
+      "slip_abs_p95": 0.44645527399633433,
+      "slip_samples": 21224,
+      "terminal_speed_m_s": 0.0012114663840757,
+      "terminal_yaw_rad_s": 0.01018594205379486,
+      "contact_rows_by_kind": {
+        "ground": 121656,
+        "collision": 2542
+      },
+      "positive_nonsupport_contacts": 0,
+      "events_by_type": {
+        "waypoint_reached": 13,
+        "turn_completed": 13,
+        "final_stop": 1
+      },
+      "waypoints": [
+        13,
+        13
+      ],
+      "min_xy": [
+        -3.5750880241394043,
+        -21.626012802124023
+      ],
+      "max_xy": [
+        2.6299641132354736,
+        -17.33562660217285
+      ],
+      "path_unique_2m_tiles": 8,
+      "hashes": {
+        "trajectory_castle_patrol.csv": "12bae126bb9ba1c72a61c4ac7aa7e4297aec4f34d3a3f786809179ef9db92a10",
+        "contacts_castle_patrol.csv": "ad0a2170d8555813aca6b36b1bcfb125b8ffa494ea9cc21abe045522b295d7e1",
+        "rigid_link_poses.jsonl": "948a4d6f617e9d3c636c1d29c640e7251a06cda13f4ac23e40e864281ae3967f",
+        "events.json": "8e2d0b7ac3eebb147ca192a0f8f676290174dab6fb05acb5019b9062a6bed1ca",
+        "costmaps_before_after.npz": "8ad3e9eefedaebcc1a77590cc5fb79b31d9d1395d039b6f687324c05ff69a405"
+      }
+    },
+    "nav_castle_physx_formal_004": {
+      "status": "PASS",
+      "states_n": 12209,
+      "ticks_contiguous": true,
+      "step_time_error_s": 1.4210854715202004e-14,
+      "xy_length_m": 12.498648460011848,
+      "xyz_length_m": 12.510427035662781,
+      "rolling_xy_length_m": 12.438957815882187,
+      "tracking_samples_n": 11008,
+      "tracking_rmse_m": 0.0073675533680517555,
+      "finish_xy_error_m": 0.010640527232966017,
+      "absolute_clearance_m": 0.12481781755933263,
+      "settled_support": [
+        11608,
+        11608
+      ],
+      "slip_abs_p95": 0.44645527399633433,
+      "slip_samples": 21224,
+      "terminal_speed_m_s": 0.0012114663840757,
+      "terminal_yaw_rad_s": 0.01018594205379486,
+      "contact_rows_by_kind": {
+        "ground": 121656,
+        "collision": 2542
+      },
+      "positive_nonsupport_contacts": 0,
+      "events_by_type": {
+        "waypoint_reached": 13,
+        "turn_completed": 13,
+        "final_stop": 1
+      },
+      "waypoints": [
+        13,
+        13
+      ],
+      "min_xy": [
+        -3.5750880241394043,
+        -21.626012802124023
+      ],
+      "max_xy": [
+        2.6299641132354736,
+        -17.33562660217285
+      ],
+      "path_unique_2m_tiles": 8,
+      "hashes": {
+        "trajectory_castle_patrol.csv": "12bae126bb9ba1c72a61c4ac7aa7e4297aec4f34d3a3f786809179ef9db92a10",
+        "contacts_castle_patrol.csv": "ad0a2170d8555813aca6b36b1bcfb125b8ffa494ea9cc21abe045522b295d7e1",
+        "rigid_link_poses.jsonl": "948a4d6f617e9d3c636c1d29c640e7251a06cda13f4ac23e40e864281ae3967f",
+        "events.json": "8e2d0b7ac3eebb147ca192a0f8f676290174dab6fb05acb5019b9062a6bed1ca",
+        "costmaps_before_after.npz": "8ad3e9eefedaebcc1a77590cc5fb79b31d9d1395d039b6f687324c05ff69a405"
+      }
+    },
+    "nav_castle_record_005": {
+      "status": "PASS",
+      "states_n": 12209,
+      "ticks_contiguous": true,
+      "step_time_error_s": 1.4210854715202004e-14,
+      "xy_length_m": 12.498648460011848,
+      "xyz_length_m": 12.510427035662781,
+      "rolling_xy_length_m": 12.438957815882187,
+      "tracking_samples_n": 11008,
+      "tracking_rmse_m": 0.0073675533680517555,
+      "finish_xy_error_m": 0.010640527232966017,
+      "absolute_clearance_m": 0.12481781755933263,
+      "settled_support": [
+        11608,
+        11608
+      ],
+      "slip_abs_p95": 0.44645527399633433,
+      "slip_samples": 21224,
+      "terminal_speed_m_s": 0.0012114663840757,
+      "terminal_yaw_rad_s": 0.01018594205379486,
+      "contact_rows_by_kind": {
+        "ground": 121656,
+        "collision": 2542
+      },
+      "positive_nonsupport_contacts": 0,
+      "events_by_type": {
+        "waypoint_reached": 13,
+        "turn_completed": 13,
+        "final_stop": 1
+      },
+      "waypoints": [
+        13,
+        13
+      ],
+      "min_xy": [
+        -3.5750880241394043,
+        -21.626012802124023
+      ],
+      "max_xy": [
+        2.6299641132354736,
+        -17.33562660217285
+      ],
+      "path_unique_2m_tiles": 8,
+      "hashes": {
+        "trajectory_castle_patrol.csv": "12bae126bb9ba1c72a61c4ac7aa7e4297aec4f34d3a3f786809179ef9db92a10",
+        "contacts_castle_patrol.csv": "ad0a2170d8555813aca6b36b1bcfb125b8ffa494ea9cc21abe045522b295d7e1",
+        "rigid_link_poses.jsonl": "948a4d6f617e9d3c636c1d29c640e7251a06cda13f4ac23e40e864281ae3967f",
+        "events.json": "8e2d0b7ac3eebb147ca192a0f8f676290174dab6fb05acb5019b9062a6bed1ca",
+        "costmaps_before_after.npz": "8ad3e9eefedaebcc1a77590cc5fb79b31d9d1395d039b6f687324c05ff69a405"
+      }
+    }
+  },
+  "native_t0": {
+    "frames_n": 482,
+    "ticks_first_last": [
+      0,
+      2405
+    ],
+    "tick_stride_valid": true,
+    "camera_frames_and_shots": {
+      "survey_275": 90,
+      "survey_94": 392
+    },
+    "PNG_hash_matches": 482,
+    "unique_PNG_hashes": 482,
+    "strictly_increasing_hydra_index": true,
+    "max_csv_vs_frame_pose_error": 0.0,
+    "max_links_vs_frame_pose_error": 0.0,
+    "max_physx_vs_live_usd_translation_m": 6.500292569543384e-08,
+    "room_occlusions_n": 0,
+    "outside_screen_n": 0,
+    "max_camera_matrix_delta": 2.220446049250313e-16,
+    "media": {
+      "sha256": "6af2f3447fbc8edd27902d5b85540b9de74ad1739a2e29b2d5b9f6d934fc852d",
+      "width": 640,
+      "height": 480,
+      "codec": "h264",
+      "fps": 24.0,
+      "decoded_frames": 482,
+      "duration_s": 20.083333,
+      "max_cfr_time_delta_s": 3.333333342681044e-07,
+      "selected_frame_png_to_h264": [
+        {
+          "frame": 0,
+          "abs_rgb_mae": 1.3315993547439575,
+          "psnr_db": 43.62252792098455
+        },
+        {
+          "frame": 120,
+          "abs_rgb_mae": 1.395653247833252,
+          "psnr_db": 42.92606224992208
+        },
+        {
+          "frame": 241,
+          "abs_rgb_mae": 1.4275476932525635,
+          "psnr_db": 42.79100825765066
+        },
+        {
+          "frame": 361,
+          "abs_rgb_mae": 1.3546180725097656,
+          "psnr_db": 43.270602726721094
+        },
+        {
+          "frame": 481,
+          "abs_rgb_mae": 1.439766764640808,
+          "psnr_db": 42.699575924658106
+        }
+      ]
+    }
+  },
+  "native_castle": {
+    "frames_n": 3053,
+    "ticks_first_last": [
+      0,
+      12208
+    ],
+    "tick_stride_valid": true,
+    "camera_frames_and_shots": {
+      "overview": 150,
+      "follow": 1200,
+      "follow_wide": 1553,
+      "arrival": 150
+    },
+    "PNG_hash_matches": 3053,
+    "unique_PNG_hashes": 3053,
+    "strictly_increasing_hydra_index": true,
+    "max_csv_vs_frame_pose_error": 0.0,
+    "max_links_vs_frame_pose_error": 0.0,
+    "max_physx_vs_live_usd_translation_m": 2.649708445252469e-07,
+    "room_occlusions_n": 0,
+    "outside_screen_n": 0,
+    "max_camera_matrix_delta": 1.0658141036401503e-14,
+    "media": {
+      "sha256": "02c2e8b5f1645129ee9a069e1b06595922d267b0859d4cc3d5ab660080edc41c",
+      "width": 1920,
+      "height": 1080,
+      "codec": "h264",
+      "fps": 30.0,
+      "decoded_frames": 3053,
+      "duration_s": 101.766667,
+      "max_cfr_time_delta_s": 3.333333467026023e-07,
+      "selected_frame_png_to_h264": [
+        {
+          "frame": 0,
+          "abs_rgb_mae": 1.7830684185028076,
+          "psnr_db": 32.54308631398611
+        },
+        {
+          "frame": 763,
+          "abs_rgb_mae": 1.4646042585372925,
+          "psnr_db": 42.53656854607992
+        },
+        {
+          "frame": 1526,
+          "abs_rgb_mae": 1.469801902770996,
+          "psnr_db": 42.73949732758932
+        },
+        {
+          "frame": 2289,
+          "abs_rgb_mae": 1.4059818983078003,
+          "psnr_db": 42.90063073613577
+        },
+        {
+          "frame": 3052,
+          "abs_rgb_mae": 1.8654004335403442,
+          "psnr_db": 40.20697345712118
+        }
+      ]
+    }
+  },
+  "own-geometry": {
+    "frames_n": 482,
+    "ticks_first_last": [
+      0,
+      2405
+    ],
+    "max_solver_pose_abs_delta": 0.0,
+    "camera_frames": {
+      "275": 90,
+      "94": 392
+    },
+    "robot_visible_n": {
+      "t0": 482,
+      "t3": 482
+    },
+    "robot_pixels_min": {
+      "t0": 1179,
+      "t3": 15
+    },
+    "robot_missing_pixels_total": {
+      "t0": 0,
+      "t3": 194596
+    },
+    "media": {
+      "sha256": "1ab74feb1503256180d677e8d444bc357e86e583401c392a0f4d063e596b4d7f",
+      "width": 1280,
+      "height": 550,
+      "codec": "h264",
+      "fps": 24.0,
+      "decoded_frames": 482,
+      "duration_s": 20.083333,
+      "max_cfr_time_delta_s": 3.333333342681044e-07,
+      "selected_frame_png_to_h264": [
+        {
+          "frame": 0,
+          "abs_rgb_mae": 1.5053712129592896,
+          "psnr_db": 40.69088866689138
+        },
+        {
+          "frame": 120,
+          "abs_rgb_mae": 1.5670175552368164,
+          "psnr_db": 41.025095486425684
+        },
+        {
+          "frame": 241,
+          "abs_rgb_mae": 1.5761946439743042,
+          "psnr_db": 40.8945553539031
+        },
+        {
+          "frame": 361,
+          "abs_rgb_mae": 1.50098717212677,
+          "psnr_db": 41.07043793179922
+        },
+        {
+          "frame": 481,
+          "abs_rgb_mae": 1.4980876445770264,
+          "psnr_db": 41.11923744656973
+        }
+      ]
+    }
+  },
+  "shared-measured-surface": {
+    "frames_n": 482,
+    "ticks_first_last": [
+      0,
+      2405
+    ],
+    "max_solver_pose_abs_delta": 0.0,
+    "camera_frames": {
+      "275": 90,
+      "94": 392
+    },
+    "robot_visible_n": {
+      "t0": 482,
+      "t3": 482
+    },
+    "robot_pixels_min": {
+      "t0": 1179,
+      "t3": 1179
+    },
+    "robot_missing_pixels_total": {
+      "t0": 0,
+      "t3": 0
+    },
+    "media": {
+      "sha256": "6b72ddb094370c59a43729c95061c557f4aae9aba66fbd9d578dffb4e414f3c1",
+      "width": 1280,
+      "height": 550,
+      "codec": "h264",
+      "fps": 24.0,
+      "decoded_frames": 482,
+      "duration_s": 20.083333,
+      "max_cfr_time_delta_s": 3.333333342681044e-07,
+      "selected_frame_png_to_h264": [
+        {
+          "frame": 0,
+          "abs_rgb_mae": 1.5059905052185059,
+          "psnr_db": 40.69523861386709
+        },
+        {
+          "frame": 120,
+          "abs_rgb_mae": 1.5793555974960327,
+          "psnr_db": 40.79055478551321
+        },
+        {
+          "frame": 241,
+          "abs_rgb_mae": 1.5768725872039795,
+          "psnr_db": 40.85412671544485
+        },
+        {
+          "frame": 361,
+          "abs_rgb_mae": 1.5003423690795898,
+          "psnr_db": 41.08510663487844
+        },
+        {
+          "frame": 481,
+          "abs_rgb_mae": 1.4968205690383911,
+          "psnr_db": 41.139886283659266
+        }
+      ]
+    }
+  }
+}
