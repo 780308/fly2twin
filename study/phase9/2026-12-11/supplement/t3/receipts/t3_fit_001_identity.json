@@ -1,0 +1,21 @@
+{
+  "arm": "T3",
+  "mode": "formal",
+  "width": 320,
+  "height": 240,
+  "seed_count": 18768,
+  "actual_distinct_training_frames": 362,
+  "init_sha256": "86b3a3352a624012ea3d35330f96ba15673289102b24da7d94b0ffd896007b1f",
+  "export_sha256": {
+    "cameras.npz": "7a585ac3beb402c3fc5e3e195a380bde48ac53fcb5243543efedfcd4d52b7322",
+    "cloud.ply": "d9532d282b75f53183f0714dee32ec33a926c519034141aaa1141a12c6eec399",
+    "gaussians.ply": "2ce29a5d9d55c0195d02b203e5ce4464a6523e658864c12d2451ed0472ad405d",
+    "preview.splat": "f03a17cd8588ecbf20a49de18a5fb6c8cf494af1eac86ac083b1d6a114b0ebfa",
+    "scene.json": "e5615fb1bc1d1c98d77df74b04f1208eb29c60d8cb5c10962f957e3ca74633e1"
+  },
+  "t2_frame_sequence_identical": true,
+  "t2_frame_sequence_sha256": "eeba4c0db6e7ea6dc0fa7aa9dab3dc32b2a8caa7134004419d28f39ac807090b",
+  "t3_frame_sequence_sha256": "eeba4c0db6e7ea6dc0fa7aa9dab3dc32b2a8caa7134004419d28f39ac807090b",
+  "metric_protocol_sha256": "84c98246d11c81e8962f00a077c112381e367bf3df88543b47f0c070c0c0593b",
+  "original_training_config_sha256": "f9cda390d278242fcb514cb37f72883852d3b2758957fa031d2a78f9ac7432a3"
+}

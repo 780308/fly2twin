@@ -1,0 +1,38 @@
+{
+  "file_access": true,
+  "checked_images": [
+    {
+      "src": "file:///home/dongxianghong/projects/fly2twin_work/phase9_completion_20261211/floor9_003/score/overlays/high_32.jpg",
+      "width": 1280,
+      "height": 1012,
+      "evidence": "时间留出 ｜序号 755 ｜设备 ns 1735727324171425586 ｜中心 0.5–3 m 有效 0 / 19 ｜P50 / P95 无有效配对"
+    },
+    {
+      "src": "file:///home/dongxianghong/projects/fly2twin_work/phase9_completion_20261211/floor9_003/score/overlays/low_37.jpg",
+      "width": 1280,
+      "height": 1012,
+      "evidence": "时间留出 ｜序号 370 ｜设备 ns 1735726554162520913 ｜中心 0.5–3 m 有效 16 / 58 ｜P50 / P95 159.4 / 196.2 cm"
+    },
+    {
+      "src": "file:///home/dongxianghong/projects/fly2twin_work/phase9_completion_20261211/floor9_003/low/frames/37_stereo.jpg",
+      "width": 1280,
+      "height": 480,
+      "evidence": "时间留出 ｜序号 370 ｜设备 ns 1735726554162520913 ｜中心 0.5–3 m 有效 16 / 58 ｜P50 / P95 159.4 / 196.2 cm"
+    },
+    {
+      "src": "file:///home/dongxianghong/projects/fly2twin_work/phase9_completion_20261211/floor9_003/low/frames/00_stereo.jpg",
+      "width": 1280,
+      "height": 480,
+      "evidence": "前段 ｜序号 333 ｜设备 ns 1735726480161641974 ｜该时刻缺少完整 FAST-LIO 位姿括号"
+    }
+  ],
+  "evidence_links": 10,
+  "media": {
+    "width": 1280,
+    "height": 1012,
+    "seconds": 14.666667,
+    "advance": 0.319353,
+    "seek_seconds": 7
+  },
+  "page_errors": []
+}

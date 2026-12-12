@@ -1,0 +1,93 @@
+{
+  "video": "t3_progress.mp4",
+  "sha256": "8165c57f1080ccc67d44fd6e13f14bf884301a029ed2f2063530b7317c489fff",
+  "decoded": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "24/1",
+        "nb_read_frames": "672"
+      }
+    ],
+    "format": {
+      "duration": "28.000000"
+    }
+  },
+  "shots": [
+    {
+      "start_s": 0,
+      "duration_s": 4,
+      "frame": 9,
+      "layer": "rgb",
+      "plate_sha256": "34773a3f0ef20ada1b97f0a338a680e5375d27323624392c3f8c115aaa9179bb"
+    },
+    {
+      "start_s": 4,
+      "duration_s": 4,
+      "frame": 29,
+      "layer": "roi",
+      "plate_sha256": "75a0ebc6d56fbc6cd111c6054be1968e7f602bfc7551def1c1a5538775cc9cc6"
+    },
+    {
+      "start_s": 8,
+      "duration_s": 4,
+      "frame": 49,
+      "layer": "depth",
+      "plate_sha256": "4b847750379e259a57feae849f8a4681f1a385afed9ca495bbab735d94b21b84"
+    },
+    {
+      "start_s": 12,
+      "duration_s": 4,
+      "frame": 69,
+      "layer": "error",
+      "plate_sha256": "f90ffb83e62657e2d579f02c1687be8dae1cbae8bff49e67daee613ac3d3da28"
+    },
+    {
+      "start_s": 16,
+      "duration_s": 4,
+      "frame": 89,
+      "layer": "rgb",
+      "plate_sha256": "9e781378db322e101c0525fc5b96259e3a3d0e378579bed8123a15182e135c42"
+    },
+    {
+      "start_s": 20,
+      "duration_s": 4,
+      "frame": 70,
+      "layer": "rgb",
+      "plate_sha256": "4a31c2fd8ebb17822dcd42ce3bd9205c90716988498005e8b5ee6206f08128a5"
+    },
+    {
+      "start_s": 24,
+      "duration_s": 4,
+      "frame": 70,
+      "layer": "error",
+      "plate_sha256": "894d2c1e33fb60e0dbbf28d23b8b51422c36241ffa9dfc542469ca87a07e35be"
+    }
+  ],
+  "encode_argv": [
+    "/home/dongxianghong/projects/s20_work/vidmap_s20_pilot/environment/vidmap-py310/bin/ffmpeg",
+    "-v",
+    "error",
+    "-framerate",
+    "1/4",
+    "-i",
+    "/home/dongxianghong/projects/fly2twin_work/phase9_completion_20261211/t3_eval_001_viewer/video_shots/%02d.png",
+    "-vf",
+    "fps=24",
+    "-c:v",
+    "libx264",
+    "-threads",
+    "3",
+    "-crf",
+    "19",
+    "-pix_fmt",
+    "yuv420p",
+    "-movflags",
+    "+faststart",
+    "/home/dongxianghong/projects/fly2twin_work/phase9_completion_20261211/t3_eval_001_viewer/t3_progress.mp4"
+  ]
+}

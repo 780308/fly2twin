@@ -1,0 +1,22 @@
+[
+  {
+    "path": "high_32_raw_lidar.ply",
+    "points": 58977,
+    "sha256": "9bfb5d515ed7e42ac7fd634cb74343a77eef623f8509f7152827580757d6312d"
+  },
+  {
+    "path": "high_32_stereo.ply",
+    "points": 19,
+    "sha256": "beeb4a68881d7334ebae887d5c449496d47e33d9c7b05e8a138379697eb46964"
+  },
+  {
+    "path": "low_37_raw_lidar.ply",
+    "points": 88447,
+    "sha256": "42242530e003bf818863b7e16b71238cf5c823df0b62bd575bae882cb81d7163"
+  },
+  {
+    "path": "low_37_stereo.ply",
+    "points": 1590,
+    "sha256": "8c2f05df73e83d501b93c1f03449a2320b5be692ca31ed7f9179559bbed81e1f"
+  }
+]

@@ -1,0 +1,91 @@
+{
+  "window": "high",
+  "partition": "CAL_DEV",
+  "commit": "e54cec6709fd2bfee943b0d38cca2d5447470768",
+  "input_sha256": {
+    "/data/dongxianghong/datasets/s20/s20_core_v0.1/captures/s20_indoor_floor9_20260729/windows/cal_dev_high_excitation/raw.bag": "923789845c6b76b5055a72673f4f47b1d54497353753317f849642a487aaa566",
+    "/data/dongxianghong/datasets/s20/s20_core_v0.1/captures/s20_indoor_floor9_20260729/windows/cal_dev_high_excitation/window.json": "5f4167c14d56e5bf6ad5dc26c431f3c960f1c49f9639a77269967779673a1525",
+    "/data/dongxianghong/datasets/s20/s20_core_v0.1/captures/s20_indoor_floor9_20260729/metadata/info.bag": "fb3a255115c2fce3c1a9994d7a14460e2fa27e04cef7e99841380f2cb2de7ce6",
+    "/data/dongxianghong/datasets/s20/s20_core_v0.1/captures/s20_indoor_floor9_20260729/metadata/calibration.yaml": "4d38350f522cc8a708530f311308c0e3e4d1976aa618b305d4d0828260c3cb19",
+    "/home/dongxianghong/projects/fly2twin_work/phase9_20261211/s20_replay_001/high/transforms.json": "a46ad2f85bc2a7b37222d4e80d51c7e68aadf6e28effba1d3a2a8b457e8077a4",
+    "/home/dongxianghong/projects/fly2twin_work/phase9_20261211/s20_replay_001/high/measurements.npz": "975b1ca2ad9dd0199e803a386e22172d789710a7a72cc5b0f41adb0b3a580fb2",
+    "/home/dongxianghong/projects/s20_work/s20_gs_outdoor1/outdoor1_pgsr_readiness_20261002T075645Z/input_prepare_v2/source_snapshot/src/real2sim/geometry/polynomial_camera.py": "adb3ad3c61cfe9c519d5ed95895feeef6f794917f1e8bb24a24abb2b425a4d5a",
+    "/home/dongxianghong/projects/fly2twin/study/phase9/2026-12-11/supplement/floor9/protocol.md": "d740ff86f97e774eaec6e1754c5f1c05a55a742d7899eb02c7d0918d8c85d1b6"
+  },
+  "source_sha256": {
+    "/home/dongxianghong/projects/fly2twin/scripts/phase9/metric_supplement/floor9_capture.py": "bc8fac0b2011b2c792b594b957ebd78f1e53af1f9ba2a78963cfc97a9f8d2542",
+    "/home/dongxianghong/projects/fly2twin/scripts/phase9/metric_supplement/common.py": "6bbed3216af0522489974600bf72a7fdff27795af04d1753d961d60e1e7a717d",
+    "/home/dongxianghong/projects/fly2twin/study/phase2/2026-12-01/M6_navigation/read_recording.py": "f0e1e52c65b512b174b55307f66e664d37ef40f20d7a38eaa22748f022c8abe3",
+    "/home/dongxianghong/projects/fly2twin/study/phase3/2026-12-05/S20_calibration/pose_interpolation.py": "ce1362d54abf1c436388ab077187c46b5bfab61fc92eebce054d4f2b658fe13e",
+    "/home/dongxianghong/projects/fly2twin/study/phase3/2026-12-05/S20_calibration/audit_clock.py": "e50511179b508014d0ea2b754a57ce1a80f5da2aa93c52720ea101a741fdbf43",
+    "/home/dongxianghong/projects/fly2twin/study/phase3/2026-12-05/S20_calibration/audit_capture_metadata.py": "696ebb53413abd4cdfc0ae558b365a74f8290e33395eddce3e905c24f0f51f60"
+  },
+  "environment": {
+    "python": "3.10.21 | packaged by conda-forge | (main, Aug 21 2026, 22:42:31) [GCC 14.4.0]",
+    "numpy": "1.26.4",
+    "scipy": "1.15.3",
+    "opencv": "4.11.0",
+    "rosbags": "0.11.5"
+  },
+  "pair_and_trigger_sequences": 45,
+  "left_right_header_and_metadata_ms": {
+    "left_minus_right_header_ns": {
+      "min_p50_p95_max": [
+        2.663,
+        2.777,
+        2.8518,
+        2.87
+      ]
+    },
+    "left_record_minus_trigger_record_ns": {
+      "min_p50_p95_max": [
+        283.081112,
+        307.065364,
+        333.43970060000004,
+        337.343826
+      ]
+    },
+    "right_record_minus_trigger_record_ns": {
+      "min_p50_p95_max": [
+        290.30257,
+        310.588573,
+        351.2136936,
+        355.409203
+      ]
+    },
+    "cam0_minus_left_device_ns": {
+      "min_p50_p95_max": [
+        -9.248096,
+        -8.578681,
+        -3.3938382000000042,
+        96.334816
+      ]
+    },
+    "cam0_mcu_header_minus_cam0_header_ns": {
+      "min_p50_p95_max": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "paired_cam0_stream_total": 1799,
+  "common_pose_safe_pairs": 44,
+  "raw_packets": 900,
+  "temporal_packets": 267,
+  "raw_returns_all_packets": 17985792,
+  "first_returns_temporal_packets": 4236853,
+  "first_returns_within_capture_half_window": 3526923,
+  "first_returns_deskewed": 3502588,
+  "first_returns_single_pose_also_valid": 3502588,
+  "query_epoch": "device Header from left JPEG, nearest cam0 Header recorded separately",
+  "lidar_pose": "FAST-LIO fixed B IMU-anchored, T_world_from_body continuous",
+  "lidar_time": "packet device timebase + per-return offset_time ns",
+  "laser_half_window_ns": 250000000,
+  "fit_grid_border_ns": 40000000,
+  "stereo_min_angle_deg": 0.45,
+  "stereo_grid_px": 4,
+  "stereo_exposure_midpoint_known": false,
+  "lidar_used_in_stereo_triangulation": false
+}

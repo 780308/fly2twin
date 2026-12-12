@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>TUM Freiburg1 Room · T3 固定机位对照</title>
+  <link rel="icon" href="data:,">
+  <style>
+    :root { color-scheme: light; font-family: system-ui, sans-serif; color: #132923; background: #f1f5f2; }
+    main { max-width: 1250px; margin: auto; padding: clamp(16px, 4vw, 44px); }
+    h1 { font-size: clamp(28px, 4vw, 46px); letter-spacing: -.03em; margin: 0 0 .35rem; }
+    h2 { margin: 2rem 0 .5rem; font-size: 1.35rem; }
+    a { color: #08634d; } p, figcaption { line-height: 1.55; } header p, figcaption { color: #405850; }
+    .controls { display: flex; flex-wrap: wrap; gap: 12px; margin: 24px 0 12px; }
+    label { display: flex; align-items: center; gap: .55rem; }
+    select { background: white; color: inherit; border: 1px solid #8aa99e; font: inherit; padding: .44rem .6rem; border-radius: 4px; }
+    figure { margin: 0; } .overflow { overflow: auto; }
+    img { display: block; width: 100%; min-width: 820px; }
+    figcaption { margin: .65rem 0; }
+    table { border-collapse: collapse; background: white; text-align: right; width: 100%; font-variant-numeric: tabular-nums; }
+    th, td { padding: .72rem; border-bottom: 1px solid #dce8e0; white-space: nowrap; }
+    th:first-child, td:first-child { text-align: left; }
+    video { width: min(100%, 900px); background: #172822; display: block; }
+    .links { display: flex; flex-wrap: wrap; gap: .85rem; }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>TUM Freiburg1 Room</h1>
+    <p>固定动捕机位比较 Kinect、T0 彩色 TSDF、T2 RGB-D 高斯和 T3 米制深度监督高斯。</p>
+  </header>
+  <div class="controls">
+    <label>划分 <select id="split"><option value="extra">新增留出</option><option value="legacy">旧留出补充</option></select></label>
+    <label>机位 <select id="frame"></select></label>
+    <label>图层 <select id="display"><option value="rgb">RGB</option><option value="roi">中心 2 倍</option><option value="depth">光轴深度</option><option value="error">共同掩码深度误差</option></select></label>
+  </div>
+  <figure>
+    <div class="overflow"><img id="panel" src="frames/extra/${initial}_rgb.webp" alt="Kinect、T0、T2、T3 同机位对照"></div>
+    <figcaption id="frameDetail"></figcaption>
+  </figure>
+  <h2>91 帧汇总</h2>
+  <div class="overflow"><table>
+    <thead><tr><th>模型</th><th>PSNR (dB)</th><th>SSIM</th><th>LPIPS</th><th>深度 P50 (cm)</th><th>深度 P90 (cm)</th><th>本臂覆盖</th><th>法线 P50 (°)</th></tr></thead>
+    <tbody id="metrics"></tbody>
+  </table></div>
+  <p id="support"></p>
+  <p id="decision">$decision</p>
+  <p class="links"><a href="metrics.csv">汇总 CSV</a><a href="time_blocks.csv">五个时间块</a><a href="per_frame.csv">逐帧指标</a><a href="paired_deltas.csv">T3 对 T2 差值</a><a href="evaluation.json">冻结门回执</a></p>
+  $viewer
+  <h2>进度视频</h2>
+  <video controls preload="metadata" src="t3_progress.mp4"></video>
+  <p><a href="t3_progress.mp4" download>下载 MP4</a></p>
+  <p>原图和深度来自 J. Sturm 等人的 TUM RGB-D Benchmark Freiburg1 Room，按 CC BY 3.0 分发。<a href="https://cvg.cit.tum.de/data/datasets/rgbd-dataset">数据集</a></p>
+</main>
+<script>
+const data = $data;
+const split = document.querySelector('#split');
+const frame = document.querySelector('#frame');
+const display = document.querySelector('#display');
+const panel = document.querySelector('#panel');
+function showFrame() {
+  const selected = data[split.value].frames[frame.value];
+  panel.src = 'frames/' + split.value + '/' + frame.value + '_' + display.value + '.webp';
+  const layer = {rgb: '完整 sRGB 图像', roi: '固定中心区域，最近邻放大 2 倍', depth: '0.5–6 m 光轴深度，黑色为缺少支持', error: '共同有效像素绝对误差，0–30 cm 色标，超出颜色饱和'};
+  document.querySelector('#frameDetail').textContent = layer[display.value] + '。帧 ' + frame.value + ' · T2 / T3 PSNR ' + selected.psnr + ' dB · 共同深度像素 ' + selected.support + '。';
+}
+function showSplit() {
+  const selected = data[split.value];
+  frame.replaceChildren(...Object.entries(selected.frames).map(([id, view]) => new Option(id + ' · ' + view.label, id)));
+  frame.value = selected.initial;
+  document.querySelector('#metrics').innerHTML = selected.table;
+  document.querySelector('#support').textContent = selected.support;
+  showFrame();
+}
+split.addEventListener('change', showSplit);
+frame.addEventListener('change', showFrame);
+display.addEventListener('change', showFrame);
+showSplit();
+</script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+{
+  "full_sh": "viewer/?manifest=/T2/scene.json,/T3/scene.json&guided=1&quality=high",
+  "visible_depth": "viewer/?manifest=/T2/visible_scene.json,/T3/visible_scene.json&guided=1&quality=high",
+  "model_clouds": {
+    "T2": {
+      "render_cameras": 91,
+      "projected_points": 192779,
+      "voxel_points": 111166,
+      "voxel_m": 0.025,
+      "sampling_stride_px": 6,
+      "alpha_min": 0.6,
+      "z_range_m": [
+        0.5,
+        6.0
+      ],
+      "metric_world": true,
+      "source": "Model expected optical z and rendered RGB, unfiltered by Kinect measurements",
+      "sha256": "5995aeaa72b968fdd6355e766eab33edc9b07c6197f579567fbae82780645903",
+      "visible_scene_sha256": "93965729b0150826cf7b2176d24718a0d681149f83669e649ce258eb48e033b2"
+    },
+    "T3": {
+      "render_cameras": 91,
+      "projected_points": 193439,
+      "voxel_points": 106950,
+      "voxel_m": 0.025,
+      "sampling_stride_px": 6,
+      "alpha_min": 0.6,
+      "z_range_m": [
+        0.5,
+        6.0
+      ],
+      "metric_world": true,
+      "source": "Model expected optical z and rendered RGB, unfiltered by Kinect measurements",
+      "sha256": "b2a1020d245f66714417debb9cac3d47b880b4fae1598ae3b80e7ffcd38e1018",
+      "visible_scene_sha256": "062a630f6e480994d3d9ed84e5bf4f052cd8d4091b76852b50477b3baf7b621f"
+    }
+  }
+}

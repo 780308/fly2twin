@@ -1,0 +1,20 @@
+{
+  "programs": [],
+  "stream_groups": [],
+  "streams": [
+    {
+      "codec_name": "h264",
+      "width": 1280,
+      "height": 1012,
+      "pix_fmt": "yuv420p",
+      "duration": "14.666667",
+      "nb_read_frames": "352"
+    }
+  ],
+  "source_overlays": 88,
+  "frozen_stereo_pairs": 90,
+  "video_sha256": "1e4f7fbaa9a40db38542a239d937680ec35611e94f161b90f69bc8d7837c8dd5",
+  "gallery_sha256": "69a736bb37e191f6e7ce246bf8036ba3445396a404a363dcc7a3c599b77a25ef",
+  "diagnostics_source_sha256": "e26440f7823da9448276db9031f0067569a3e4d4d668a013e9a408617d9c6832",
+  "template_sha256": "2b68f56308d4e295e8381dc7a98ee94a54e059fca42126db505fc66442f3d917"
+}

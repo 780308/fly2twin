@@ -1,0 +1,64 @@
+{
+  "capture": "/home/dongxianghong/projects/fly2twin_work/phase9_completion_20261211/floor9_003",
+  "capture_receipts_sha256": {
+    "high": "ca7d58d5c56540e32137a30d992f9d1c4fa2ed6e6b5c3bdc59f3a2d8a80cc2d6",
+    "low": "c11931996678f43ab5963d62fd5242b9e18a45bdf0f6a985b2ed171c8e671f4b"
+  },
+  "evidence_inputs_sha256": {
+    "high/frame_binding.csv": "612a17e3600c1aeb5e9e9536eae1d09ed387fac35906ff6605d2af2b9a194229",
+    "high/calibration.json": "7440c57085b402a58b7f097f61466f98c10c7b58c2e9f7aa1cb6a5a1eb1348fb",
+    "high/deskewed.npz": "ac2652d47d60a61f05161b6bf62a4e7a2b7fe4800ae5de868baa0c80dae38b35",
+    "high/stereo_metrics.json": "d3c0bdb002307b635f098c7d27c4c4bb905c7a28b98ccba4927071fd3a24602f",
+    "low/frame_binding.csv": "4d8e74d638c9fa546181967e6235ba423b39f45c34ffc1fd3303a5e4b7d8abe8",
+    "low/calibration.json": "7440c57085b402a58b7f097f61466f98c10c7b58c2e9f7aa1cb6a5a1eb1348fb",
+    "low/deskewed.npz": "19469a1173b318b4ea0e454330461444f09a83af434d43de9b834f8daec4d031",
+    "low/stereo_metrics.json": "c596c751cc91da001092b539428cabc12b6db2e70cd45a3d99f3587776cd855b"
+  },
+  "source_sha256": "8e471be49329674f00eedc70bdf78817839c96ec1aed783a00c4893142f638d0",
+  "windows": [
+    "high",
+    "low"
+  ],
+  "score_camera": "cam0 intrinsics and axes at independent left stereo device Header",
+  "nearby_returns_radius_pixels": 3,
+  "minimum_unique_lidar_pixels": 3,
+  "max_neighborhood_lidar_depth_spread_m_exclusive": 0.25,
+  "distance_bands_camera_z_m": [
+    [
+      "0.5_to_1.5_m",
+      0.5,
+      1.5
+    ],
+    [
+      "1.5_to_3_m",
+      1.5,
+      3.0
+    ],
+    [
+      "3_to_6_m",
+      3.0,
+      6.0
+    ]
+  ],
+  "four_acceptance_groups": [
+    "pixel",
+    "distance",
+    "time",
+    "time_pixel_distance"
+  ],
+  "train_scope": "pair 0–29 and cam0 central horizontal 30–70% and stereo cam0 Z 0.5–3m",
+  "fit_pose_terms": "time added on device clock, local cam0 rotation and translation, scale fixed",
+  "fit_bounds": {
+    "time_ms": 40,
+    "rotation_deg_per_component": 3,
+    "translation_m_per_component": 0.075
+  },
+  "fit_objective": "point-to-local-LiDAR-plane; fixed vendor training correspondences; balanced by frame, soft L1",
+  "thresholds": {
+    "valid_depth_px": 30,
+    "independent_frames": 3,
+    "abs_z_p50_m": 0.1,
+    "abs_z_p95_m": 0.3
+  },
+  "scope": "factory-centered stereo proxy and raw LiDAR; optical exposure and cam0 RGB-to-LiDAR binding require independent reference"
+}

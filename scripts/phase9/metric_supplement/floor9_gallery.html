@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>九楼双目与 LiDAR 几何核验</title>
+<style>
+:root{color-scheme:dark;--muted:#aebbc0;--line:#405258;--link:#9de2d5}
+*{box-sizing:border-box}
+body{margin:0;background:#101b20;color:#eef2ef;font:16px/1.65 system-ui,"Noto Sans CJK SC",sans-serif}
+main{width:min(1360px,100%);margin:auto;padding:32px clamp(14px,3vw,36px) 60px}
+h1{font-size:clamp(28px,5vw,46px);line-height:1.2;margin:0}
+h2{font-size:22px;margin:0 0 9px}
+p{margin:8px 0}
+a{color:var(--link)}
+header p,.caption{color:var(--muted)}
+fieldset{border:1px solid var(--line);margin:20px 0 12px;padding:13px 16px;display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;border-radius:10px}
+label,output{white-space:nowrap}
+button,select{border:1px solid var(--line);background:#203439;border-radius:6px;color:inherit;font:inherit;padding:5px 9px}
+input[type=range]{min-width:120px;flex:1;accent-color:#85d7c9}
+:focus-visible{outline:2px solid #9de2d5;outline-offset:4px}
+figure{margin:14px 0}
+img,video{display:block;width:100%;height:auto;background:#080d11;border-radius:8px}
+figure a{display:block}
+.summary{padding:10px 15px;background:#1a2b30;border-radius:8px;font-variant-numeric:tabular-nums}
+.links{display:flex;gap:15px 26px;flex-wrap:wrap}
+aside{margin:24px 0}
+section{margin-top:24px}
+</style>
+</head>
+<body>
+<main>
+<header><h1>九楼双目与 LiDAR 几何核验</h1>
+<p>S20 CAL_DEV · 高、低激励各 45 对 · 厂商双目基线 100.37 mm</p></header>
+<fieldset aria-label="帧选择">
+<label>采集窗 <select id="window"><option value="high">高激励</option><option value="low">低激励</option></select></label>
+<button id="previous" type="button" aria-label="上一对">←</button>
+<label for="pair">左右目对</label><input id="pair" type="range" min="0" max="44" value="32">
+<output id="number" for="pair">32</output><button id="next" type="button" aria-label="下一对">→</button>
+<label><input id="rect" type="checkbox">显示矫正左右目</label>
+</fieldset>
+<div class="summary" id="status" role="status"></div>
+<figure>
+<a id="open"><img id="overlay" alt="九楼左右目和 LiDAR 几何对照"></a>
+<figcaption class="caption" id="caption"></figcaption>
+</figure>
+<aside>
+<h2>证据与下载</h2>
+<p class="links"><a href="../score/per_frame.csv">逐帧分母</a><a href="../score/geometry.json">分组指标</a><a href="../score/same_pixel_geometry.json">相同像素对照</a><a href="vendor_optical_support.png">厂商共同视场</a><a href="sparse_geometry.json">稀疏匹配复核</a><a href="example_clouds.json">点云清单</a></p>
+<p class="links"><a href="high_32_raw_lidar.ply">高窗 32 原始回波</a><a href="high_32_stereo.ply">高窗 32 双目点</a><a href="low_37_raw_lidar.ply">低窗 37 原始回波</a><a href="low_37_stereo.ply">低窗 37 双目点</a></p>
+</aside>
+<section><h2>进度视频</h2><video controls preload="metadata" src="progress.mp4"></video></section>
+</main>
+<script>
+const frames = __FRAME_JSON__;
+const windowSelect = document.querySelector("#window");
+const pair = document.querySelector("#pair");
+const number = document.querySelector("#number");
+const rect = document.querySelector("#rect");
+const status = document.querySelector("#status");
+const caption = document.querySelector("#caption");
+const img = document.querySelector("#overlay");
+const open = document.querySelector("#open");
+function show() {
+    const row = frames[windowSelect.value][Number(pair.value)];
+    number.textContent = String(row.i);
+    const split = row.i < 30 ? "前段" : "时间留出";
+    const desc = row.abs ? JSON.parse(row.abs).map(x => (x*100).toFixed(1)).join(" / ") + " cm" : "无有效配对";
+    status.textContent = split + " ｜序号 " + row.seq + " ｜设备 ns " + row.left +
+        (row.pose ? " ｜中心 0.5–3 m 有效 " + row.valid + " / " + row.total + " ｜P50 / P95 " + desc :
+                    " ｜该时刻缺少完整 FAST-LIO 位姿括号");
+    const onlyRect = rect.checked || !row.pose;
+    open.href = img.src = onlyRect ? row.rect : row.img;
+    caption.textContent = onlyRect ? "左、右原始鱼眼映射至厂商共同针孔。点击查看原图尺寸。" :
+        "左上为 cam0，右上为左右目三角点，左下为逐点去畸变的 LiDAR 回波，右下为深度差。绿点 ≤10 cm，红点 >10 cm，蓝点为局部深度跳变候选。点击放大。";
+}
+windowSelect.addEventListener("change", show);
+pair.addEventListener("input", show);
+rect.addEventListener("change", show);
+for (const [id, delta] of [["#previous", -1], ["#next", 1]]) {
+    document.querySelector(id).addEventListener("click", () => {
+        pair.value = Math.max(0, Math.min(44, Number(pair.value) + delta));
+        show();
+    });
+}
+show();
+</script>
+</body>
+</html>

@@ -1,0 +1,99 @@
+{
+  "passed": true,
+  "full": {
+    "decoded": {
+      "extra": 364,
+      "legacy": 364
+    },
+    "video": {
+      "width": 1280,
+      "height": 720,
+      "duration": 28,
+      "seeked": 27
+    }
+  },
+  "portable": {
+    "decoded": {
+      "extra": 40,
+      "legacy": 36
+    },
+    "video": {
+      "width": 1280,
+      "height": 720,
+      "duration": 28,
+      "seeked": 27
+    }
+  },
+  "viewer": {
+    "models": [
+      {
+        "arm": "T2",
+        "count": 906517,
+        "shDegree": 3,
+        "position": [
+          0.03095036745071411,
+          1.576096773147583,
+          0.21473047137260437
+        ],
+        "moved": [
+          0.11095036745071413,
+          1.576096773147583,
+          0.21473047137260437
+        ],
+        "startSha256": "94d4c5d91c630554a68ca6bece10b52669599338ea23027c47d89d30e6915a48",
+        "movedSha256": "8ba861817851e1f1e78f7d3e6adc27609b338f6524c93b2c2bc49465b92f10c7"
+      },
+      {
+        "arm": "T3",
+        "count": 977383,
+        "shDegree": 3,
+        "position": [
+          0.03095036745071411,
+          1.576096773147583,
+          0.21473047137260437
+        ],
+        "moved": [
+          0.11095036745071413,
+          1.576096773147583,
+          0.21473047137260437
+        ],
+        "startSha256": "f18c6526386a90668fac99e5b92aa1fd961702db736c8bd73450a1e8a496c009",
+        "movedSha256": "f5da7c844120aeba5a6df1c229c185f4b3ef7c4967a7181b8aaf51207030caae"
+      }
+    ],
+    "transfers": [
+      {
+        "path": "/T2/gaussians.ply",
+        "status": 200,
+        "bytes": 224817747
+      },
+      {
+        "path": "/T3/gaussians.ply",
+        "status": 200,
+        "bytes": 242392515
+      },
+      {
+        "path": "/T3/cloud.ply",
+        "status": 200,
+        "bytes": 281699
+      },
+      {
+        "path": "/T3/gaussians.ply",
+        "status": 200,
+        "bytes": 242392515
+      },
+      {
+        "path": "/T3/visible_depth.ply",
+        "status": 200,
+        "bytes": 1604430
+      }
+    ],
+    "visibleSha256": "b914aa83d7c20f2eacab069109b855dd38d960de360be961805fb895927ab8b6",
+    "renderer": {
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "software": true,
+      "quality": "high"
+    }
+  },
+  "errors": []
+}
