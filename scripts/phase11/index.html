@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Freiburg1 Room 机器人巡检 · Fly2Twin</title>
+  <style>
+    :root {
+      font-family: Inter, "Noto Sans CJK SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+      color: #182b27;
+      background: #f5f6f2;
+      font-synthesis: none;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    main { max-width: 1300px; margin: auto; padding: clamp(20px, 4vw, 58px); }
+    header { border-top: 3px solid #254c40; padding-top: 18px; }
+    .project { margin: 0 0 20px; color: #466158; font-weight: 650; letter-spacing: .04em; }
+    h1 { margin: 0; font-size: clamp(27px, 4.8vw, 60px); line-height: 1.15; letter-spacing: -.035em; }
+    .context { margin: 14px 0 38px; max-width: 760px; color: #40554e; line-height: 1.7; }
+    .screening { display: grid; grid-template-columns: minmax(0, 2.6fr) minmax(224px, 1fr); gap: clamp(16px, 3vw, 36px); align-items: start; }
+    video { width: 100%; display: block; background: #101713; border-radius: 3px; aspect-ratio: 16 / 9; }
+    .player-head { margin-top: 18px; display: flex; gap: 12px; align-items: baseline; justify-content: space-between; flex-wrap: wrap; }
+    h2 { margin: 0; font-size: clamp(19px, 2.2vw, 28px); line-height: 1.35; }
+    #active-description { margin: 8px 0; line-height: 1.65; color: #43564d; }
+    a { color: #205b44; text-underline-offset: 3px; }
+    a:focus-visible { outline: 3px solid #ad5a14; outline-offset: 3px; }
+    nav h2 { font-size: 15px; margin: 0 0 12px; color: #40554e; }
+    .clips { padding: 0; margin: 0; list-style: none; border-top: 1px solid #bbc8be; }
+    .clips a { display: block; padding: 16px; border-bottom: 1px solid #cdd6ce; text-decoration: none; color: #223b31; }
+    .clips a[aria-current="true"] { background: #dce9dd; box-shadow: inset 3px 0 #2b6049; }
+    .clips a:hover { background: #e7eee6; }
+    .clips strong, .clips small { display: block; }
+    .clips strong { font-size: 16px; line-height: 1.4; }
+    .clips small { margin-top: 3px; color: #486053; line-height: 1.5; }
+    @media (max-width: 750px) {
+      .screening { grid-template-columns: minmax(0,1fr); }
+      .context { margin-bottom: 22px; }
+      nav { margin-top: 12px; }
+      .clips a { padding: 13px 14px; }
+    }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <p class="project">Fly2Twin · Phase XI</p>
+    <h1>Freiburg1 Room 机器人巡检</h1>
+    <p class="context">用 TUM 实测 RGB-D 重建房间，在 Isaac Sim 中驱动双轮机器人。仿真行驶 1.517 米，原生基线从起步到停车共 602 帧，1080p、30 FPS。</p>
+  </header>
+  <div class="screening">
+    <section aria-labelledby="active-title">
+      <video id="screen" controls playsinline preload="metadata" src="media/rgb.mp4" aria-label="训练照片纹理机器人巡检">
+        <a href="media/rgb.mp4">打开训练照片纹理原生影片</a>
+      </video>
+      <div class="player-head">
+        <h2 id="active-title">训练照片纹理机器人巡检</h2>
+        <a id="open-file" href="media/rgb.mp4">打开 MP4</a>
+      </div>
+      <p id="active-description" aria-live="polite">Phase X 主片 M-RGB。训练照片投影到 TSDF 网格，场景、机器人与轮地运动均由 Isaac 原生录制。</p>
+    </section>
+    <nav aria-label="可选影片">
+      <h2>选择影片</h2>
+      <ul class="clips">
+        <li><a href="media/rgb.mp4" aria-current="true" data-title="训练照片纹理机器人巡检" data-description="Phase X 主片 M-RGB。训练照片投影到 TSDF 网格，场景、机器人与轮地运动均由 Isaac 原生录制。">
+          <strong>训练照片纹理机器人巡检</strong><small>M-RGB · 照片纹理基线</small>
+        </a></li>
+        <li><a href="media/gs.mp4" data-title="H2 高斯纹理机器人巡检" data-description="M-GS-new。把完整 H2 在训练机位渲染的颜色烘焙为 C0 网格纹理，使用与照片基线相同的路线和镜头。起步时有短暂亮度变化。">
+          <strong>H2 高斯纹理机器人巡检</strong><small>M-GS-new · H2 / C0</small>
+        </a></li>
+        <li><a href="media/pair.mp4" data-title="照片校色 同步对照" data-description="左侧是照片基线，右侧是本轮校色候选。20 个固定机位的感知误差下降 1.22%，起步出现闪变，仍有局部色块。可暂停检查柜子下缘、地板接缝以及运动中的车体遮挡。">
+          <strong>照片校色 同步对照</strong><small>同路线、同镜头的画面对照</small>
+        </a></li>
+        <li><a href="media/reconstruction.mp4" data-title="完整高斯重建对照" data-description="Phase X 的 R0 与 H2 直接高斯渲染。在固定光学机位及裁剪上查看重建细节。">
+          <strong>完整高斯重建对照</strong><small>Phase X · R0 与 H2</small>
+        </a></li>
+      </ul>
+    </nav>
+  </div>
+</main>
+<script>
+  const screen = document.getElementById('screen');
+  const clips = Array.from(document.querySelectorAll('.clips a'));
+  for (const clip of clips) {
+    clip.addEventListener('click', event => {
+      if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      if (clip.getAttribute('aria-current') !== 'true') {
+        for (const item of clips) item.removeAttribute('aria-current');
+        clip.setAttribute('aria-current', 'true');
+        screen.src = clip.getAttribute('href');
+        screen.setAttribute('aria-label', clip.dataset.title);
+        document.getElementById('active-title').textContent = clip.dataset.title;
+        document.getElementById('active-description').textContent = clip.dataset.description;
+        document.getElementById('open-file').href = clip.href;
+      }
+      screen.play().catch(() => { /* Native controls retain the user's playback choice. */ });
+    });
+  }
+</script>
+</body>
+</html>

@@ -143,7 +143,7 @@ class NativeFilm:
         self.camera.CreateHorizontalApertureAttr(36.)
         self.camera.CreateVerticalApertureAttr(36. * SIZE[1] / SIZE[0])
         self.transform = self.camera.AddTransformOp()
-        initial = SIZE if MODE == "pilot" and ISAAC_VERSION == "5.0.0" else tuple(get_json(CONFIG / "dev_plan.json")["resolution"])
+        initial = SIZE if MODE == "record-only" or (MODE == "pilot" and ISAAC_VERSION == "5.0.0") else tuple(get_json(CONFIG / "dev_plan.json")["resolution"])
         self.field = UsdGeom.Imageable.Get(stage, PARTICLE_FIELD)
         self.window = None
         if ISAAC_VERSION == "6.0.0":
@@ -406,7 +406,7 @@ async def execute(stage):
                                          "lighting_preset": LIGHT_PRESET, "lighting_rects": LIGHTS[LIGHT_PRESET],
                                          "arm": ARM, "mode": MODE})
     film = NativeFilm(stage, plan, OUTPUT)
-    if counts or not SHORT_TAKE:
+    if counts or (not SHORT_TAKE and MODE != "record-only"):
         try:
             if counts:
                 await film.field_dev_controls()

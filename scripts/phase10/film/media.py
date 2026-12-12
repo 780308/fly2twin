@@ -199,7 +199,7 @@ def diagnostic_marks(frame, dev_frames, tile_size):
     return [(region["label"], box.ravel().tolist())]
 
 
-def encode_pair(old, new, output, ffmpeg, ffprobe, label, dev_plan):
+def encode_pair(old, new, output, ffmpeg, ffprobe, label, dev_plan, old_label="旧版 · M-GS-old"):
     old_receipt, a, _ = source_data(old)
     new_receipt, b, _ = source_data(new)
     ticks = [r["tick"] for r in a]
@@ -227,7 +227,7 @@ def encode_pair(old, new, output, ffmpeg, ffprobe, label, dev_plan):
             viewport = Image.new("RGB", SIZE, "#0a1720")
             draw = ImageDraw.Draw(viewport)
             draw.text((32, 122), "Freiburg1 Room · 同机位原生巡检对照", font=font, fill="#e9f6f8")
-            draw.text((32, 200), "旧版 · M-GS-old", font=font, fill="#b8cce1")
+            draw.text((32, 200), old_label, font=font, fill="#b8cce1")
             draw.text((988, 200), label, font=font, fill="#78e6d5")
             origins = (8, 968)
             for (root,row), x in zip(((old,left),(new,right)), origins):
@@ -266,6 +266,7 @@ if __name__ == "__main__":
     for name in ("old", "new", "output", "ffmpeg", "ffprobe"):
         b.add_argument(name, type=Path)
     b.add_argument("--label", default="新版 · M-GS-new")
+    b.add_argument("--old-label", default="旧版 · M-GS-old")
     b.add_argument("--dev-plan", type=Path)
     args = vars(p.parse_args())
     mode = args.pop("mode")

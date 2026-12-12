@@ -8,12 +8,12 @@ work=${PHASE10_WORK_ROOT:-$(dirname "$repo")/fly2twin_work}
 image=${PHASE10_ISAAC_IMAGE:-isaac-sim-5.0.0-turbovnc:local}
 graphics=${PHASE10_NVIDIA_GRAPHICS:-$work/phase2_20261201/m6_public_rgbd_01/isaac_graphics_580142}
 stage=$(realpath "${1:?Provide scene.usda}")
-mode=${2:?Provide pilot, preview, record, or dev}
+mode=${2:?Provide pilot, preview, record, record-only, or dev}
 output=$(realpath -m "${3:?Provide a new output directory}")
 config=$(realpath "${4:?Provide camera_plan.json and dev_plan.json directory}")
 arm=${5:?Provide the arm label}
 cache=$(realpath -m "${PHASE10_ISAAC_CACHE:-$config/isaac5_cache}")
-case "$mode" in pilot|preview|record|dev) ;; *) exit 2 ;; esac
+case "$mode" in pilot|preview|record|record-only|dev) ;; *) exit 2 ;; esac
 test -f "$stage" && test -f "$config/camera_plan.json" && test -f "$config/dev_plan.json"
 test -f "$graphics/libGLX_nvidia.so.0" && test -f "$graphics/nvoptix.bin"
 mkdir "$output"
