@@ -76,6 +76,8 @@ def finish():
         media_and_assets={k:v for k,v in entries.items() if k.startswith(('model/','isaac/','takes/','media/','index.html'))})
     (root/'delivery.json').write_text(json.dumps(report,indent=2)+'\n')
     entries['delivery.json']=identify(root/'delivery.json')
+    copy(root/'delivery.json', root/study/'delivery.json')
+    entries[str(study/'delivery.json')] = identify(root/study/'delivery.json')
     (root/'SHA256SUMS').write_text(''.join(f"{v['sha256']}  {k}\n" for k,v in entries.items()))
     with zipfile.ZipFile(archive,'x',zipfile.ZIP_DEFLATED,compresslevel=2) as z:
         for path in sorted(root.rglob('*')):
