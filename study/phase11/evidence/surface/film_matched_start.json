@@ -1,0 +1,134 @@
+{
+  "history_M-RGB": {
+    "mode": "record",
+    "pairs": {
+      "0\u21924": {
+        "mae8": 0.24494619439724655,
+        "over12_frac": 0.0028672722519932034
+      },
+      "4\u21928": {
+        "mae8": 0.23922254171567986,
+        "over12_frac": 0.0030714939223630898
+      },
+      "8\u219212": {
+        "mae8": 0.20746198753975514,
+        "over12_frac": 0.002695726048882499
+      },
+      "0\u2192room_restored": {
+        "mae8": 0.19736526815666797,
+        "over12_frac": 0.0018134884328845902
+      }
+    },
+    "first_frame_identity": [
+      {
+        "tick": 0,
+        "sha256": "a2ddd56cb98178fed9c86b4133ae681a89b01ec3386228f333dab096b4d656fb",
+        "hydra_frame": 373
+      },
+      {
+        "tick": 4,
+        "sha256": "e5c4be963f86026c32870c05ddc80eb58323002166328516b4d7019a4f625550",
+        "hydra_frame": 460
+      },
+      {
+        "tick": 8,
+        "sha256": "c9475077f66c42dce94c1d3d915479c075750efc92428c61477980b8960554d8",
+        "hydra_frame": 468
+      },
+      {
+        "tick": 12,
+        "sha256": "3641777502d6c1da2d0af113f4e3b84ee5210c31188f88e569ca103541cd4b0d",
+        "hydra_frame": 476
+      }
+    ],
+    "pixels": 122416
+  },
+  "matched_M-RGB": {
+    "mode": "record-only",
+    "pairs": {
+      "0\u21924": {
+        "mae8": 7.571926872304274,
+        "over12_frac": 0.16635080381649459
+      },
+      "4\u21928": {
+        "mae8": 3.346123055809698,
+        "over12_frac": 0.13106946804339303
+      },
+      "8\u219212": {
+        "mae8": 1.4898678821940488,
+        "over12_frac": 0.059796105084302706
+      },
+      "0\u2192room_restored": {
+        "mae8": 17.778122685487737,
+        "over12_frac": 0.4082227813357731
+      }
+    },
+    "first_frame_identity": [
+      {
+        "tick": 0,
+        "sha256": "cd0ddc8548312487a293b66942f62e2dc29a5b680db8fe418f085c1b365f925d",
+        "hydra_frame": 40
+      },
+      {
+        "tick": 4,
+        "sha256": "6f1e5a8875672abee7f3d9af9c35b7b1d75baf5a1e029bda4289208977cd18cf",
+        "hydra_frame": 300
+      },
+      {
+        "tick": 8,
+        "sha256": "287af42a72be6d1e07bfe5950bb086277539b27740f33eefd1ba39bd266a51fe",
+        "hydra_frame": 329
+      },
+      {
+        "tick": 12,
+        "sha256": "86aab56734e7b615edd9e63e006b7bb71ac00b4bc0a651c1ef560b0d4af3c664",
+        "hydra_frame": 357
+      }
+    ],
+    "pixels": 122416
+  },
+  "RGB-color": {
+    "mode": "record-only",
+    "pairs": {
+      "0\u21924": {
+        "mae8": 3.9988182372674594,
+        "over12_frac": 0.08868938700823421
+      },
+      "4\u21928": {
+        "mae8": 1.6761098767045701,
+        "over12_frac": 0.07105280355509083
+      },
+      "8\u219212": {
+        "mae8": 0.7292538012460245,
+        "over12_frac": 0.027177819892824466
+      },
+      "0\u2192room_restored": {
+        "mae8": 15.669789896745524,
+        "over12_frac": 0.5271288066919357
+      }
+    },
+    "first_frame_identity": [
+      {
+        "tick": 0,
+        "sha256": "1a69adcea20d75b98bc6508c03af6497204dd9e31915f2211799babdeeec5b0e",
+        "hydra_frame": 40
+      },
+      {
+        "tick": 4,
+        "sha256": "8872aa5bfe7751c42d9b577dc7c39729fad5d1db2b86a602d18b75f4e5c40bad",
+        "hydra_frame": 298
+      },
+      {
+        "tick": 8,
+        "sha256": "18e9753a88c42f325d861a876b7ff0e47e1d9e0bf96d3be5edf3b579fd2292f7",
+        "hydra_frame": 332
+      },
+      {
+        "tick": 12,
+        "sha256": "c29a97fbda4735f28caf64733b95acd0c7047ad8d8aebae729b8e0be73d33955",
+        "hydra_frame": 361
+      }
+    ],
+    "pixels": 122416
+  }
+}

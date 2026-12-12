@@ -1,0 +1,385 @@
+{
+  "gray_17i": [
+    [
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      6.0,
+      6.0,
+      6.0
+    ],
+    [
+      21.0,
+      21.0,
+      21.0
+    ],
+    [
+      42.0,
+      42.0,
+      42.0
+    ],
+    [
+      67.0,
+      67.0,
+      67.0
+    ],
+    [
+      93.0,
+      93.0,
+      93.0
+    ],
+    [
+      119.0,
+      119.0,
+      119.0
+    ],
+    [
+      143.0,
+      143.0,
+      143.0
+    ],
+    [
+      163.0,
+      163.0,
+      163.0
+    ],
+    [
+      180.0,
+      180.0,
+      180.0
+    ],
+    [
+      195.0,
+      195.0,
+      195.0
+    ],
+    [
+      206.0,
+      206.0,
+      206.0
+    ],
+    [
+      215.0,
+      215.0,
+      215.0
+    ],
+    [
+      221.0,
+      221.0,
+      221.0
+    ],
+    [
+      227.0,
+      227.0,
+      227.0
+    ],
+    [
+      232.0,
+      232.0,
+      232.0
+    ]
+  ],
+  "colors_rgb_bits": [
+    [
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      231.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      232.0,
+      0.0
+    ],
+    [
+      232.0,
+      232.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      232.0
+    ],
+    [
+      232.0,
+      0.0,
+      232.0
+    ],
+    [
+      0.0,
+      232.0,
+      232.0
+    ],
+    [
+      232.0,
+      232.0,
+      232.0
+    ]
+  ],
+  "contrast": {
+    "checker_1": 0.0014393399810066565,
+    "lines_1": 0.12847169850846318,
+    "checker_2": 0.23109375872856258,
+    "lines_2": 0.4537379196692922,
+    "checker_4": 0.454391514440534,
+    "lines_4": 0.6101204192503212,
+    "checker_8": 0.6716012722752919,
+    "lines_8": 0.7750949667616335
+  },
+  "chart_mae": 43.806629774305556,
+  "photo_mae": 13.55712131076389,
+  "flipped_y": 98.40640733506945,
+  "flipped_x": 87.11130967881944,
+  "offsets_xy": {
+    "-1,-1": 16.00235849056604,
+    "0,-1": 15.017091899652943,
+    "1,-1": 15.62145675880415,
+    "-1,0": 14.541177791871466,
+    "0,0": 13.496224433169495,
+    "1,0": 14.51582456882124,
+    "-1,1": 15.54470231488822,
+    "0,1": 14.886204481792717,
+    "1,1": 15.825895609816254
+  },
+  "source": {
+    "scene": "tum",
+    "stage": "scene.usda",
+    "floor_triangles": 9736,
+    "obstacles_triangles": 39722,
+    "phase8_robot_package": "/source",
+    "waypoints": 3,
+    "map_summary_sha256": "72672b6311a49e6781df2c65c7ee3ed02ca8252f6a2bede6c24885cc99471e3e",
+    "sha256": {
+      "appearance.png": "6ab9d3f32a5e56e3e46fd4931ec1133028a8ec1ca4be58b6e3c1ab7415cd867b",
+      "burger_dynamics.usda": "929e0180f277ca0950b03cad22796fbb888065157166cf93825e5430b1f732bc",
+      "costmap.npz": "ec8f499d4dfacbe31ad7ad18a4d52e8dffa290ad3d7fa2e76d5e69a60a4517c0",
+      "dynamic_scene.usdc": "362a1f886080ad35988d22055e91bb0e89c1155599a03e2beda2f4b5f9cd1b50",
+      "measured_collision.usdc": "edfb4c02d5c652e891081c967cefa677c0a71995bf0b95c41bbee1de2ea2ad7d",
+      "model.json": "272d506117870acef1474aaa17054cf54b89bbd27d5ecc90a7e052cb3892105d",
+      "replay.json": "78ac5e45b45ca7684af074bcd51203a057e546e8a288ae370cede7ff95487a86",
+      "robot_geometry.json": "b72627a158b1bab0a8c1f3cad2c0e58ed961f3eb2bb0959e2ed78bb106010495",
+      "robot_visual.usdc": "43293991069e044b165997efc91b195f5e16eb621ddfea885ba9e4f4db4df6cc",
+      "route.json": "f1475d5a5a81242a6954f969ed4ada4b274a97f40a978e0e36f83483c916c3ba",
+      "route_overlay.usdc": "445ad07ac2f804ad8e370e06bce7629b342717dbb18924d7a5215542ebd4566f",
+      "scene.usda": "2cfbcda84d94fe236727c25f606668a036449a5ea67d5f47947ecb70ce3f91a4",
+      "survey_film.json": "73b3a52c325c1d931f61f1d320f939f4c54090dca60dd3a505f4f2a6a5f6f166",
+      "survey_visual.usdc": "6239148d4c88108b742bc9f21954a676c8155920ccf1621353c179613dc2331c",
+      "tum_patrol.usda": "2cfbcda84d94fe236727c25f606668a036449a5ea67d5f47947ecb70ce3f91a4"
+    },
+    "layout_sha256": null,
+    "representation": "D0",
+    "photo": "rgb/1305031920.165140.png",
+    "photo_sha256": "06bd143ea27e642817ec43774fff26425f91478c195d13cea7d918c32b85e19a"
+  },
+  "capture": {
+    "frames": [
+      {
+        "label": "chart",
+        "robot_hidden": true,
+        "file": "development/chart.png",
+        "sha256": "95d4639a4deeb2a0195d598643b86dda1e2013cc14b47dbab01c62a8ce41d8a2",
+        "camera_prim": "/World/PhaseXFilm/Camera",
+        "render_product": "/Render/OmniverseKit/HydraTextures/omni_kit_widget_viewport_ViewportTexture_1",
+        "hydra_frame_number": 21,
+        "hydra_view_matrix": [
+          [
+            0.12613907447979847,
+            -0.4897633366157552,
+            0.8626823331889798,
+            -0.0
+          ],
+          [
+            0.9881985684598439,
+            0.1382200778228234,
+            -0.06602120402240151,
+            0.0
+          ],
+          [
+            -0.08690525406035478,
+            0.8608293002643759,
+            0.5014183808189028,
+            0.0
+          ],
+          [
+            -0.39691006305784826,
+            -0.839307793285208,
+            -1.5828881993022024,
+            1.0
+          ]
+        ],
+        "hydra_projection_matrix": [
+          [
+            1.6406249348074224,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            2.187499913076563,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0005002501138754761,
+            -1.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.015007503416264284,
+            0.0
+          ]
+        ],
+        "view_matrix_max_abs_delta": 4.440892098500626e-16,
+        "discarded_stale_captures": 0,
+        "warmup_render_frames": 20
+      },
+      {
+        "label": "photo",
+        "robot_hidden": true,
+        "file": "development/photo.png",
+        "sha256": "5122f1a74c30f3fbbcd8cec0d4990629cd2bebac2fb70dcaa49ba71a3b410f39",
+        "camera_prim": "/World/PhaseXFilm/Camera",
+        "render_product": "/Render/OmniverseKit/HydraTextures/omni_kit_widget_viewport_ViewportTexture_1",
+        "hydra_frame_number": 33,
+        "hydra_view_matrix": [
+          [
+            0.12613907447979847,
+            -0.4897633366157552,
+            0.8626823331889798,
+            -0.0
+          ],
+          [
+            0.9881985684598439,
+            0.1382200778228234,
+            -0.06602120402240151,
+            0.0
+          ],
+          [
+            -0.08690525406035478,
+            0.8608293002643759,
+            0.5014183808189028,
+            0.0
+          ],
+          [
+            -2.3969100630578484,
+            -0.8393077932852079,
+            -1.5828881993022026,
+            1.0
+          ]
+        ],
+        "hydra_projection_matrix": [
+          [
+            1.6406249348074224,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            2.187499913076563,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0005002501138754761,
+            -1.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.015007503416264284,
+            0.0
+          ]
+        ],
+        "view_matrix_max_abs_delta": 6.661338147750939e-16,
+        "discarded_stale_captures": 0,
+        "warmup_render_frames": 8
+      }
+    ],
+    "render_configuration": {
+      "viewport_resolution": [
+        640,
+        480
+      ],
+      "output_buffer_resolution_verified_by_capture": [
+        640,
+        480
+      ],
+      "resolution_scale": 1.0,
+      "usd_product_resolution": [
+        640,
+        480
+      ],
+      "settings": {
+        "/rtx/post/aa/op": 4,
+        "/rtx-transient/dlssg/enabled": false,
+        "/rtx/pathtracing/dlss/enabled": false,
+        "/rtx/pathtracing/dynamicResolution/ratio": 1.0,
+        "/rtx/post/dlss/manualScaling": 1.0,
+        "/rtx/post/motionblur/enabled": false,
+        "/rtx/indirectDiffuse/enabled": false,
+        "/rtx/reflections/enabled": false,
+        "/rtx/translucency/enabled": false,
+        "/rtx/ambientOcclusion/enabled": false,
+        "/app/viewport/defaults/resolutionScale": 1.0,
+        "/rtx/post/histogram/enabled": false,
+        "/rtx/post/tonemap/op": 6
+      },
+      "renderer_mode": "RaytracedLighting",
+      "tonemap_operator": 6,
+      "exposure_and_sample_settings": {
+        "/rtx/post/tonemap/exposure": null,
+        "/rtx/post/tonemap/filmIso": 100.0,
+        "/rtx/post/tonemap/fNumber": 5.0,
+        "/rtx/post/tonemap/cameraExposure": null,
+        "/rtx/post/histogram/enabled": false,
+        "/rtx/directLighting/sampledLighting/samplesPerPixel": 2,
+        "/rtx/pathtracing/spp": 1,
+        "/rtx/pathtracing/totalSpp": 512
+      },
+      "lighting_preset": "tum_route",
+      "lighting_rects": {
+        "SoftKey": [
+          [
+            -1.64,
+            -1.31,
+            1.7
+          ],
+          [
+            -1.025,
+            -0.65,
+            0.075
+          ],
+          4200.0
+        ],
+        "SoftFill": [
+          [
+            -0.24,
+            0.02,
+            0.92
+          ],
+          [
+            -1.025,
+            -0.65,
+            0.075
+          ],
+          1300.0
+        ]
+      }
+    },
+    "dev_plan_sha256": "80ac7fa2542482c67c3573702cdbe049ddfac6974c9e23806ce13a07bdb911ff"
+  }
+}

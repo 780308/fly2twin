@@ -1,0 +1,1575 @@
+{
+  "candidates": [
+    {
+      "manifest": {
+        "path": "/home/dongxianghong/projects/fly2twin_work/phase11_tum_pipeline_quality_20261212/run_001/surface/M-RGB/repack/manifest.json",
+        "sha256": "e47046786d97c93d5e62269a2e5b18d581d13bc9f95af8d00f9dd451ac0177a6"
+      },
+      "arm": "M-RGB",
+      "operation": "repack",
+      "inputs": {
+        "protocol": {
+          "path": "/home/dongxianghong/projects/fly2twin_phase11_20261212/study/phase11/protocol.json",
+          "sha256": "b21d25c6c0a9b28b00c45459f92621de95653cfa1af367499507fd684236ba5c"
+        },
+        "layout_metadata": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase10_tum_quality_20261212/run_001/display/atlas_final/layout.json",
+          "sha256": "ca96a812fab7f07727cb1960361b7fdc7042b9589100c3bcf683c050082a4315"
+        },
+        "layout": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase10_tum_quality_20261212/run_001/display/atlas_final/layout.npz",
+          "sha256": "ce8eb8d3b0f7471ff388281f32bbf0efd397e3412e66d741476b34dc97f4165c"
+        },
+        "geometry": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase2_20261201/m6_public_rgbd_01/survey/registered_rgbd_tsdf.ply",
+          "sha256": "d458d60651ba3684fec98a2b730be7d0d0c3ab7833905f431fc682937401de9c"
+        },
+        "survey": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase2_20261201/m6_public_rgbd_01/survey/survey.npz",
+          "sha256": "a82582a9032de8676b5d3d8b97a7203ef5fb3150d88104f5000dab6ce08969ef"
+        },
+        "texture": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase10_tum_quality_20261212/run_001/display/M-RGB/appearance.png",
+          "sha256": "4d19337ccc64d401e40ca56f4fc91238daa305869a9dd345ef79e43e2dc79c85"
+        }
+      },
+      "texture": {
+        "path": "/home/dongxianghong/projects/fly2twin_work/phase11_tum_pipeline_quality_20261212/run_001/surface/M-RGB/repack/atlas.png",
+        "sha256": "8890f6b4d273cd3fba2dc055cd53f3ef81e56191b31c3d2ff59abd62c234b1c6"
+      },
+      "layout": {
+        "path": "/home/dongxianghong/projects/fly2twin_work/phase11_tum_pipeline_quality_20261212/run_001/surface/M-RGB/repack/layout.npz",
+        "sha256": "ee0a9723f5de77e2af639d0559fc20bbb1f079466600ccec52fa18f8deb098ca"
+      },
+      "package": {
+        "path": "/home/dongxianghong/projects/fly2twin_work/phase11_tum_pipeline_quality_20261212/run_001/surface/M-RGB/repack/repack-M-RGB/package_receipt.json",
+        "sha256": "b047e1f6beabb26867cafd34e98b0524a7c045c4184685b88563c2c79dd4b7cf"
+      },
+      "scene": {
+        "path": "/home/dongxianghong/projects/fly2twin_work/phase11_tum_pipeline_quality_20261212/run_001/surface/M-RGB/repack/repack-M-RGB/scene.usda",
+        "sha256": "2cfbcda84d94fe236727c25f606668a036449a5ea67d5f47947ecb70ce3f91a4"
+      },
+      "atlas_size": [
+        8192,
+        4608
+      ],
+      "fallback_faces": 140412,
+      "max_camera_projection_error_px": 0.000274658203125,
+      "max_uv_source_roundtrip_error_px": 0.00048828125,
+      "tolerance_px": 0.002,
+      "selected_unchanged": true,
+      "fallback_unchanged": true,
+      "source_axes": "camera integer pixel centers right/down, atlas Y down, USD V up; no warp or flips",
+      "gutter_px": 2,
+      "gs_mode": null,
+      "historical_full_slots_kept_byte_identical": false,
+      "representative_slots": [
+        {
+          "slot": 0,
+          "frame": 251,
+          "faces": 21947,
+          "old_rect": [
+            2,
+            2,
+            640,
+            480
+          ],
+          "new_rect": [
+            2,
+            2,
+            640,
+            480
+          ],
+          "source": null,
+          "triangles_source_max_error_px": 0.0001220703125,
+          "old_to_camera_projection_max_error_px": 0.0001373291015625,
+          "old_equivalent_rgb_exact_px": null,
+          "old_equivalent_rgb_max_channel_delta_u8": null,
+          "old_equivalent_rgb_mean_channel_delta_u8": null
+        },
+        {
+          "slot": 29,
+          "frame": 244,
+          "faces": 7388,
+          "old_rect": [
+            3222,
+            1938,
+            640,
+            480
+          ],
+          "new_rect": [
+            3222,
+            970,
+            640,
+            480
+          ],
+          "source": null,
+          "triangles_source_max_error_px": 0.0001220703125,
+          "old_to_camera_projection_max_error_px": 0.0001678466796875,
+          "old_equivalent_rgb_exact_px": null,
+          "old_equivalent_rgb_max_channel_delta_u8": null,
+          "old_equivalent_rgb_mean_channel_delta_u8": null
+        },
+        {
+          "slot": 30,
+          "frame": 428,
+          "faces": 5909,
+          "old_rect": [
+            2,
+            2422,
+            320,
+            240
+          ],
+          "new_rect": [
+            3866,
+            970,
+            320,
+            240
+          ],
+          "source": null,
+          "triangles_source_max_error_px": 0.00048828125,
+          "old_to_camera_projection_max_error_px": 0.000244140625,
+          "old_equivalent_rgb_exact_px": null,
+          "old_equivalent_rgb_max_channel_delta_u8": null,
+          "old_equivalent_rgb_mean_channel_delta_u8": null
+        },
+        {
+          "slot": 72,
+          "frame": 411,
+          "faces": 955,
+          "old_rect": [
+            1946,
+            3154,
+            320,
+            240
+          ],
+          "new_rect": [
+            2,
+            2906,
+            320,
+            240
+          ],
+          "source": null,
+          "triangles_source_max_error_px": 0.0001220703125,
+          "old_to_camera_projection_max_error_px": 0.00025177001953125,
+          "old_equivalent_rgb_exact_px": null,
+          "old_equivalent_rgb_max_channel_delta_u8": null,
+          "old_equivalent_rgb_mean_channel_delta_u8": null
+        },
+        {
+          "slot": 101,
+          "frame": 314,
+          "faces": 600,
+          "old_rect": [
+            3566,
+            3642,
+            320,
+            240
+          ],
+          "new_rect": [
+            3222,
+            3874,
+            320,
+            240
+          ],
+          "source": null,
+          "triangles_source_max_error_px": 6.103515625e-05,
+          "old_to_camera_projection_max_error_px": 0.000244140625,
+          "old_equivalent_rgb_exact_px": null,
+          "old_equivalent_rgb_max_channel_delta_u8": null,
+          "old_equivalent_rgb_mean_channel_delta_u8": null
+        }
+      ]
+    },
+    {
+      "manifest": {
+        "path": "/home/dongxianghong/projects/fly2twin_work/phase11_tum_pipeline_quality_20261212/run_001/surface/reverify/H2/repack/manifest.json",
+        "sha256": "20f0631baa4fdf8c4aa13ecec0c92e6b2a844f1ac9b602110fc430b8175cf4e8"
+      },
+      "arm": "H2",
+      "operation": "repack",
+      "inputs": {
+        "protocol": {
+          "path": "/home/dongxianghong/projects/fly2twin_phase11_20261212/study/phase11/protocol.json",
+          "sha256": "b21d25c6c0a9b28b00c45459f92621de95653cfa1af367499507fd684236ba5c"
+        },
+        "layout_metadata": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase10_tum_quality_20261212/run_001/display/atlas_final/layout.json",
+          "sha256": "ca96a812fab7f07727cb1960361b7fdc7042b9589100c3bcf683c050082a4315"
+        },
+        "layout": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase10_tum_quality_20261212/run_001/display/atlas_final/layout.npz",
+          "sha256": "ce8eb8d3b0f7471ff388281f32bbf0efd397e3412e66d741476b34dc97f4165c"
+        },
+        "geometry": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase2_20261201/m6_public_rgbd_01/survey/registered_rgbd_tsdf.ply",
+          "sha256": "d458d60651ba3684fec98a2b730be7d0d0c3ab7833905f431fc682937401de9c"
+        },
+        "survey": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase2_20261201/m6_public_rgbd_01/survey/survey.npz",
+          "sha256": "a82582a9032de8676b5d3d8b97a7203ef5fb3150d88104f5000dab6ce08969ef"
+        },
+        "texture": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase10_tum_quality_20261212/run_001/display/M-GS-new/appearance.png",
+          "sha256": "7b7692ae31b54455da25c42f14c51c8e142b2160f3902070acbe5f666840c152"
+        }
+      },
+      "texture": {
+        "path": "/home/dongxianghong/projects/fly2twin_work/phase11_tum_pipeline_quality_20261212/run_001/surface/reverify/H2/repack/atlas.png",
+        "sha256": "778cc1a546dea362b1ff28a91a0487c20fa098798900119fb49c8f6dbb597b7a"
+      },
+      "layout": {
+        "path": "/home/dongxianghong/projects/fly2twin_work/phase11_tum_pipeline_quality_20261212/run_001/surface/reverify/H2/repack/layout.npz",
+        "sha256": "ee0a9723f5de77e2af639d0559fc20bbb1f079466600ccec52fa18f8deb098ca"
+      },
+      "package": {
+        "path": "/home/dongxianghong/projects/fly2twin_work/phase11_tum_pipeline_quality_20261212/run_001/surface/reverify/H2/repack/repack-H2/package_receipt.json",
+        "sha256": "66d69fdf94a880f22f51ace2646b8e45098b4f3225339f2c3c7a897ff48809f9"
+      },
+      "scene": {
+        "path": "/home/dongxianghong/projects/fly2twin_work/phase11_tum_pipeline_quality_20261212/run_001/surface/reverify/H2/repack/repack-H2/scene.usda",
+        "sha256": "2cfbcda84d94fe236727c25f606668a036449a5ea67d5f47947ecb70ce3f91a4"
+      },
+      "atlas_size": [
+        8192,
+        4608
+      ],
+      "fallback_faces": 140412,
+      "max_camera_projection_error_px": 0.000274658203125,
+      "max_uv_source_roundtrip_error_px": 0.00048828125,
+      "tolerance_px": 0.002,
+      "selected_unchanged": true,
+      "fallback_unchanged": true,
+      "source_axes": "camera integer pixel centers right/down, atlas Y down, USD V up; no warp or flips",
+      "gutter_px": 2,
+      "gs_mode": "classic",
+      "historical_full_slots_kept_byte_identical": false,
+      "representative_slots": [
+        {
+          "slot": 0,
+          "frame": 251,
+          "faces": 21947,
+          "old_rect": [
+            2,
+            2,
+            640,
+            480
+          ],
+          "new_rect": [
+            2,
+            2,
+            640,
+            480
+          ],
+          "source": null,
+          "triangles_source_max_error_px": 0.0001220703125,
+          "old_to_camera_projection_max_error_px": 0.0001373291015625,
+          "old_equivalent_rgb_exact_px": null,
+          "old_equivalent_rgb_max_channel_delta_u8": null,
+          "old_equivalent_rgb_mean_channel_delta_u8": null
+        },
+        {
+          "slot": 29,
+          "frame": 244,
+          "faces": 7388,
+          "old_rect": [
+            3222,
+            1938,
+            640,
+            480
+          ],
+          "new_rect": [
+            3222,
+            970,
+            640,
+            480
+          ],
+          "source": null,
+          "triangles_source_max_error_px": 0.0001220703125,
+          "old_to_camera_projection_max_error_px": 0.0001678466796875,
+          "old_equivalent_rgb_exact_px": null,
+          "old_equivalent_rgb_max_channel_delta_u8": null,
+          "old_equivalent_rgb_mean_channel_delta_u8": null
+        },
+        {
+          "slot": 30,
+          "frame": 428,
+          "faces": 5909,
+          "old_rect": [
+            2,
+            2422,
+            320,
+            240
+          ],
+          "new_rect": [
+            3866,
+            970,
+            320,
+            240
+          ],
+          "source": null,
+          "triangles_source_max_error_px": 0.00048828125,
+          "old_to_camera_projection_max_error_px": 0.000244140625,
+          "old_equivalent_rgb_exact_px": null,
+          "old_equivalent_rgb_max_channel_delta_u8": null,
+          "old_equivalent_rgb_mean_channel_delta_u8": null
+        },
+        {
+          "slot": 72,
+          "frame": 411,
+          "faces": 955,
+          "old_rect": [
+            1946,
+            3154,
+            320,
+            240
+          ],
+          "new_rect": [
+            2,
+            2906,
+            320,
+            240
+          ],
+          "source": null,
+          "triangles_source_max_error_px": 0.0001220703125,
+          "old_to_camera_projection_max_error_px": 0.00025177001953125,
+          "old_equivalent_rgb_exact_px": null,
+          "old_equivalent_rgb_max_channel_delta_u8": null,
+          "old_equivalent_rgb_mean_channel_delta_u8": null
+        },
+        {
+          "slot": 101,
+          "frame": 314,
+          "faces": 600,
+          "old_rect": [
+            3566,
+            3642,
+            320,
+            240
+          ],
+          "new_rect": [
+            3222,
+            3874,
+            320,
+            240
+          ],
+          "source": null,
+          "triangles_source_max_error_px": 6.103515625e-05,
+          "old_to_camera_projection_max_error_px": 0.000244140625,
+          "old_equivalent_rgb_exact_px": null,
+          "old_equivalent_rgb_max_channel_delta_u8": null,
+          "old_equivalent_rgb_mean_channel_delta_u8": null
+        }
+      ]
+    },
+    {
+      "manifest": {
+        "path": "/home/dongxianghong/projects/fly2twin_work/phase11_tum_pipeline_quality_20261212/run_001/surface/R0/repack/manifest.json",
+        "sha256": "e02832f32391b38bc5e93dde577f96ee78b42f328a885643e76759f0162e39f5"
+      },
+      "arm": "R0",
+      "operation": "repack",
+      "inputs": {
+        "protocol": {
+          "path": "/home/dongxianghong/projects/fly2twin_phase11_20261212/study/phase11/protocol.json",
+          "sha256": "b21d25c6c0a9b28b00c45459f92621de95653cfa1af367499507fd684236ba5c"
+        },
+        "layout_metadata": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase10_tum_quality_20261212/run_001/display/atlas_final/layout.json",
+          "sha256": "ca96a812fab7f07727cb1960361b7fdc7042b9589100c3bcf683c050082a4315"
+        },
+        "layout": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase10_tum_quality_20261212/run_001/display/atlas_final/layout.npz",
+          "sha256": "ce8eb8d3b0f7471ff388281f32bbf0efd397e3412e66d741476b34dc97f4165c"
+        },
+        "geometry": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase2_20261201/m6_public_rgbd_01/survey/registered_rgbd_tsdf.ply",
+          "sha256": "d458d60651ba3684fec98a2b730be7d0d0c3ab7833905f431fc682937401de9c"
+        },
+        "survey": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase2_20261201/m6_public_rgbd_01/survey/survey.npz",
+          "sha256": "a82582a9032de8676b5d3d8b97a7203ef5fb3150d88104f5000dab6ce08969ef"
+        },
+        "texture": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase10_tum_quality_20261212/run_001/display/M-GS-old/appearance.png",
+          "sha256": "a59fdceb663d2d907d8ce6a7440e62341b177ff0380e8656a465f5575aae2df6"
+        }
+      },
+      "texture": {
+        "path": "/home/dongxianghong/projects/fly2twin_work/phase11_tum_pipeline_quality_20261212/run_001/surface/R0/repack/atlas.png",
+        "sha256": "cc17496852809ded02c88312b9758738986a8834c0b8ca2beaed5569808412ac"
+      },
+      "layout": {
+        "path": "/home/dongxianghong/projects/fly2twin_work/phase11_tum_pipeline_quality_20261212/run_001/surface/R0/repack/layout.npz",
+        "sha256": "ee0a9723f5de77e2af639d0559fc20bbb1f079466600ccec52fa18f8deb098ca"
+      },
+      "package": {
+        "path": "/home/dongxianghong/projects/fly2twin_work/phase11_tum_pipeline_quality_20261212/run_001/surface/R0/repack/repack-R0/package_receipt.json",
+        "sha256": "4a4a313d1cc24d5203e0935d9da9a6340388f0003a01a2a6c0f9f4f0d0ef8948"
+      },
+      "scene": {
+        "path": "/home/dongxianghong/projects/fly2twin_work/phase11_tum_pipeline_quality_20261212/run_001/surface/R0/repack/repack-R0/scene.usda",
+        "sha256": "2cfbcda84d94fe236727c25f606668a036449a5ea67d5f47947ecb70ce3f91a4"
+      },
+      "atlas_size": [
+        8192,
+        4608
+      ],
+      "fallback_faces": 140412,
+      "max_camera_projection_error_px": 0.000274658203125,
+      "max_uv_source_roundtrip_error_px": 0.00048828125,
+      "tolerance_px": 0.002,
+      "selected_unchanged": true,
+      "fallback_unchanged": true,
+      "source_axes": "camera integer pixel centers right/down, atlas Y down, USD V up; no warp or flips",
+      "gutter_px": 2,
+      "gs_mode": "classic",
+      "historical_full_slots_kept_byte_identical": false,
+      "representative_slots": [
+        {
+          "slot": 0,
+          "frame": 251,
+          "faces": 21947,
+          "old_rect": [
+            2,
+            2,
+            640,
+            480
+          ],
+          "new_rect": [
+            2,
+            2,
+            640,
+            480
+          ],
+          "source": null,
+          "triangles_source_max_error_px": 0.0001220703125,
+          "old_to_camera_projection_max_error_px": 0.0001373291015625,
+          "old_equivalent_rgb_exact_px": null,
+          "old_equivalent_rgb_max_channel_delta_u8": null,
+          "old_equivalent_rgb_mean_channel_delta_u8": null
+        },
+        {
+          "slot": 29,
+          "frame": 244,
+          "faces": 7388,
+          "old_rect": [
+            3222,
+            1938,
+            640,
+            480
+          ],
+          "new_rect": [
+            3222,
+            970,
+            640,
+            480
+          ],
+          "source": null,
+          "triangles_source_max_error_px": 0.0001220703125,
+          "old_to_camera_projection_max_error_px": 0.0001678466796875,
+          "old_equivalent_rgb_exact_px": null,
+          "old_equivalent_rgb_max_channel_delta_u8": null,
+          "old_equivalent_rgb_mean_channel_delta_u8": null
+        },
+        {
+          "slot": 30,
+          "frame": 428,
+          "faces": 5909,
+          "old_rect": [
+            2,
+            2422,
+            320,
+            240
+          ],
+          "new_rect": [
+            3866,
+            970,
+            320,
+            240
+          ],
+          "source": null,
+          "triangles_source_max_error_px": 0.00048828125,
+          "old_to_camera_projection_max_error_px": 0.000244140625,
+          "old_equivalent_rgb_exact_px": null,
+          "old_equivalent_rgb_max_channel_delta_u8": null,
+          "old_equivalent_rgb_mean_channel_delta_u8": null
+        },
+        {
+          "slot": 72,
+          "frame": 411,
+          "faces": 955,
+          "old_rect": [
+            1946,
+            3154,
+            320,
+            240
+          ],
+          "new_rect": [
+            2,
+            2906,
+            320,
+            240
+          ],
+          "source": null,
+          "triangles_source_max_error_px": 0.0001220703125,
+          "old_to_camera_projection_max_error_px": 0.00025177001953125,
+          "old_equivalent_rgb_exact_px": null,
+          "old_equivalent_rgb_max_channel_delta_u8": null,
+          "old_equivalent_rgb_mean_channel_delta_u8": null
+        },
+        {
+          "slot": 101,
+          "frame": 314,
+          "faces": 600,
+          "old_rect": [
+            3566,
+            3642,
+            320,
+            240
+          ],
+          "new_rect": [
+            3222,
+            3874,
+            320,
+            240
+          ],
+          "source": null,
+          "triangles_source_max_error_px": 6.103515625e-05,
+          "old_to_camera_projection_max_error_px": 0.000244140625,
+          "old_equivalent_rgb_exact_px": null,
+          "old_equivalent_rgb_max_channel_delta_u8": null,
+          "old_equivalent_rgb_mean_channel_delta_u8": null
+        }
+      ]
+    },
+    {
+      "manifest": {
+        "path": "/home/dongxianghong/projects/fly2twin_work/phase11_tum_pipeline_quality_20261212/run_001/surface/M-RGB/C-res/manifest.json",
+        "sha256": "fd5cd0e28a9811a28ffb3322c1e93799d0c39d6c5c25b0b748a58143cf252d48"
+      },
+      "arm": "M-RGB",
+      "operation": "C-res",
+      "inputs": {
+        "protocol": {
+          "path": "/home/dongxianghong/projects/fly2twin_phase11_20261212/study/phase11/protocol.json",
+          "sha256": "b21d25c6c0a9b28b00c45459f92621de95653cfa1af367499507fd684236ba5c"
+        },
+        "layout_metadata": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase10_tum_quality_20261212/run_001/display/atlas_final/layout.json",
+          "sha256": "ca96a812fab7f07727cb1960361b7fdc7042b9589100c3bcf683c050082a4315"
+        },
+        "layout": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase10_tum_quality_20261212/run_001/display/atlas_final/layout.npz",
+          "sha256": "ce8eb8d3b0f7471ff388281f32bbf0efd397e3412e66d741476b34dc97f4165c"
+        },
+        "geometry": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase2_20261201/m6_public_rgbd_01/survey/registered_rgbd_tsdf.ply",
+          "sha256": "d458d60651ba3684fec98a2b730be7d0d0c3ab7833905f431fc682937401de9c"
+        },
+        "survey": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase2_20261201/m6_public_rgbd_01/survey/survey.npz",
+          "sha256": "a82582a9032de8676b5d3d8b97a7203ef5fb3150d88104f5000dab6ce08969ef"
+        },
+        "texture": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase10_tum_quality_20261212/run_001/display/M-RGB/appearance.png",
+          "sha256": "4d19337ccc64d401e40ca56f4fc91238daa305869a9dd345ef79e43e2dc79c85"
+        }
+      },
+      "texture": {
+        "path": "/home/dongxianghong/projects/fly2twin_work/phase11_tum_pipeline_quality_20261212/run_001/surface/M-RGB/C-res/atlas.png",
+        "sha256": "6b4c43c521806ba93c20509cde8ee9d5bac728359bf573a81a3cfc4a7e1f4f39"
+      },
+      "layout": {
+        "path": "/home/dongxianghong/projects/fly2twin_work/phase11_tum_pipeline_quality_20261212/run_001/surface/M-RGB/C-res/layout.npz",
+        "sha256": "1e6061b82d6ed5ccb76da955dad14a1d0b05eb3af47e61b4741d8906af480220"
+      },
+      "package": {
+        "path": "/home/dongxianghong/projects/fly2twin_work/phase11_tum_pipeline_quality_20261212/run_001/surface/M-RGB/C-res/C-res-M-RGB/package_receipt.json",
+        "sha256": "945cdf11f4ce94ccb9178d53fbaa614a9265790cc6f89f49e93ab67cb4ba738f"
+      },
+      "scene": {
+        "path": "/home/dongxianghong/projects/fly2twin_work/phase11_tum_pipeline_quality_20261212/run_001/surface/M-RGB/C-res/C-res-M-RGB/scene.usda",
+        "sha256": "2cfbcda84d94fe236727c25f606668a036449a5ea67d5f47947ecb70ce3f91a4"
+      },
+      "atlas_size": [
+        8192,
+        4608
+      ],
+      "fallback_faces": 140412,
+      "max_camera_projection_error_px": 0.000274658203125,
+      "max_uv_source_roundtrip_error_px": 0.000244140625,
+      "tolerance_px": 0.002,
+      "selected_unchanged": true,
+      "fallback_unchanged": true,
+      "source_axes": "camera integer pixel centers right/down, atlas Y down, USD V up; no warp or flips",
+      "gutter_px": 2,
+      "gs_mode": null,
+      "historical_full_slots_kept_byte_identical": true,
+      "representative_slots": [
+        {
+          "slot": 0,
+          "frame": 251,
+          "faces": 21947,
+          "old_rect": [
+            2,
+            2,
+            640,
+            480
+          ],
+          "new_rect": [
+            2,
+            2,
+            640,
+            480
+          ],
+          "source": {
+            "path": "/home/dongxianghong/projects/fly2twin_work/phase2_20261201/m6_public_rgbd_01/input/rgbd_dataset_freiburg1_room/rgb/1305031935.969109.png",
+            "sha256": "74e5179e4e0e9a83c0aaf8e3eea170109deb71a0f587951ef13be7ff69ce440e"
+          },
+          "triangles_source_max_error_px": 0.0001220703125,
+          "old_to_camera_projection_max_error_px": 0.0001373291015625,
+          "old_equivalent_rgb_exact_px": 307200,
+          "old_equivalent_rgb_max_channel_delta_u8": 0,
+          "old_equivalent_rgb_mean_channel_delta_u8": 0.0
+        },
+        {
+          "slot": 29,
+          "frame": 244,
+          "faces": 7388,
+          "old_rect": [
+            3222,
+            1938,
+            640,
+            480
+          ],
+          "new_rect": [
+            3222,
+            970,
+            640,
+            480
+          ],
+          "source": {
+            "path": "/home/dongxianghong/projects/fly2twin_work/phase2_20261201/m6_public_rgbd_01/input/rgbd_dataset_freiburg1_room/rgb/1305031935.268965.png",
+            "sha256": "f39b9cf1abd3c5f663fbbf0729c503ee672fb4300a68f8c8cd119c6246114f78"
+          },
+          "triangles_source_max_error_px": 0.0001220703125,
+          "old_to_camera_projection_max_error_px": 0.0001678466796875,
+          "old_equivalent_rgb_exact_px": 307200,
+          "old_equivalent_rgb_max_channel_delta_u8": 0,
+          "old_equivalent_rgb_mean_channel_delta_u8": 0.0
+        },
+        {
+          "slot": 30,
+          "frame": 428,
+          "faces": 5909,
+          "old_rect": [
+            2,
+            2422,
+            320,
+            240
+          ],
+          "new_rect": [
+            3866,
+            970,
+            640,
+            480
+          ],
+          "source": {
+            "path": "/home/dongxianghong/projects/fly2twin_work/phase2_20261201/m6_public_rgbd_01/input/rgbd_dataset_freiburg1_room/rgb/1305031953.673021.png",
+            "sha256": "85d8c10fb9f5f7f152e9081291745a3367bed3ab9e0cf0ea95d18571e2c8c680"
+          },
+          "triangles_source_max_error_px": 0.000244140625,
+          "old_to_camera_projection_max_error_px": 0.000244140625,
+          "old_equivalent_rgb_exact_px": 76800,
+          "old_equivalent_rgb_max_channel_delta_u8": 0,
+          "old_equivalent_rgb_mean_channel_delta_u8": 0.0
+        },
+        {
+          "slot": 72,
+          "frame": 411,
+          "faces": 955,
+          "old_rect": [
+            1946,
+            3154,
+            320,
+            240
+          ],
+          "new_rect": [
+            2,
+            2906,
+            640,
+            480
+          ],
+          "source": {
+            "path": "/home/dongxianghong/projects/fly2twin_work/phase2_20261201/m6_public_rgbd_01/input/rgbd_dataset_freiburg1_room/rgb/1305031951.968839.png",
+            "sha256": "70476a8b1532511992606330492ca48877e889558add9e0546ea47b70168bb01"
+          },
+          "triangles_source_max_error_px": 6.103515625e-05,
+          "old_to_camera_projection_max_error_px": 0.00025177001953125,
+          "old_equivalent_rgb_exact_px": 76800,
+          "old_equivalent_rgb_max_channel_delta_u8": 0,
+          "old_equivalent_rgb_mean_channel_delta_u8": 0.0
+        },
+        {
+          "slot": 101,
+          "frame": 314,
+          "faces": 600,
+          "old_rect": [
+            3566,
+            3642,
+            320,
+            240
+          ],
+          "new_rect": [
+            3222,
+            3874,
+            640,
+            480
+          ],
+          "source": {
+            "path": "/home/dongxianghong/projects/fly2twin_work/phase2_20261201/m6_public_rgbd_01/input/rgbd_dataset_freiburg1_room/rgb/1305031942.271105.png",
+            "sha256": "123465a5b2fc2398cba5a1228ca4880fcfc55bb4d3b9862a9a21fe392f472267"
+          },
+          "triangles_source_max_error_px": 3.0517578125e-05,
+          "old_to_camera_projection_max_error_px": 0.000244140625,
+          "old_equivalent_rgb_exact_px": 76800,
+          "old_equivalent_rgb_max_channel_delta_u8": 0,
+          "old_equivalent_rgb_mean_channel_delta_u8": 0.0
+        }
+      ],
+      "old_equivalent_exact_pixels_total": 14745600,
+      "old_equivalent_max_channel_delta_u8": 0
+    },
+    {
+      "manifest": {
+        "path": "/home/dongxianghong/projects/fly2twin_work/phase11_tum_pipeline_quality_20261212/run_001/surface/reverify/H2/C-res/manifest.json",
+        "sha256": "d2e384373907df406ee2a3dc81624bb10f03920dd35a60a248e6f06253c8cfa3"
+      },
+      "arm": "H2",
+      "operation": "C-res",
+      "inputs": {
+        "protocol": {
+          "path": "/home/dongxianghong/projects/fly2twin_phase11_20261212/study/phase11/protocol.json",
+          "sha256": "b21d25c6c0a9b28b00c45459f92621de95653cfa1af367499507fd684236ba5c"
+        },
+        "layout_metadata": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase10_tum_quality_20261212/run_001/display/atlas_final/layout.json",
+          "sha256": "ca96a812fab7f07727cb1960361b7fdc7042b9589100c3bcf683c050082a4315"
+        },
+        "layout": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase10_tum_quality_20261212/run_001/display/atlas_final/layout.npz",
+          "sha256": "ce8eb8d3b0f7471ff388281f32bbf0efd397e3412e66d741476b34dc97f4165c"
+        },
+        "geometry": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase2_20261201/m6_public_rgbd_01/survey/registered_rgbd_tsdf.ply",
+          "sha256": "d458d60651ba3684fec98a2b730be7d0d0c3ab7833905f431fc682937401de9c"
+        },
+        "survey": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase2_20261201/m6_public_rgbd_01/survey/survey.npz",
+          "sha256": "a82582a9032de8676b5d3d8b97a7203ef5fb3150d88104f5000dab6ce08969ef"
+        },
+        "texture": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase10_tum_quality_20261212/run_001/display/M-GS-new/appearance.png",
+          "sha256": "7b7692ae31b54455da25c42f14c51c8e142b2160f3902070acbe5f666840c152"
+        },
+        "gs_source_render": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase11_tum_pipeline_quality_20261212/run_001/model/C-res_H2_classic/render_receipt.json",
+          "sha256": "46f99c39be6df1ad7008aea6dab04c84cc4c7eaa34504c09f68ae948aa34db12"
+        }
+      },
+      "texture": {
+        "path": "/home/dongxianghong/projects/fly2twin_work/phase11_tum_pipeline_quality_20261212/run_001/surface/reverify/H2/C-res/atlas.png",
+        "sha256": "4aa2a2eceb34cb0d9457135abd048411cef71b121c22e56a89812ac4d6067499"
+      },
+      "layout": {
+        "path": "/home/dongxianghong/projects/fly2twin_work/phase11_tum_pipeline_quality_20261212/run_001/surface/reverify/H2/C-res/layout.npz",
+        "sha256": "1e6061b82d6ed5ccb76da955dad14a1d0b05eb3af47e61b4741d8906af480220"
+      },
+      "package": {
+        "path": "/home/dongxianghong/projects/fly2twin_work/phase11_tum_pipeline_quality_20261212/run_001/surface/reverify/H2/C-res/C-res-H2/package_receipt.json",
+        "sha256": "bc74a513a52d9189cab0eda9919b170c93d240311d7fbc54832b31314cded920"
+      },
+      "scene": {
+        "path": "/home/dongxianghong/projects/fly2twin_work/phase11_tum_pipeline_quality_20261212/run_001/surface/reverify/H2/C-res/C-res-H2/scene.usda",
+        "sha256": "2cfbcda84d94fe236727c25f606668a036449a5ea67d5f47947ecb70ce3f91a4"
+      },
+      "atlas_size": [
+        8192,
+        4608
+      ],
+      "fallback_faces": 140412,
+      "max_camera_projection_error_px": 0.000274658203125,
+      "max_uv_source_roundtrip_error_px": 0.000244140625,
+      "tolerance_px": 0.002,
+      "selected_unchanged": true,
+      "fallback_unchanged": true,
+      "source_axes": "camera integer pixel centers right/down, atlas Y down, USD V up; no warp or flips",
+      "gutter_px": 2,
+      "gs_mode": "classic",
+      "historical_full_slots_kept_byte_identical": true,
+      "representative_slots": [
+        {
+          "slot": 0,
+          "frame": 251,
+          "faces": 21947,
+          "old_rect": [
+            2,
+            2,
+            640,
+            480
+          ],
+          "new_rect": [
+            2,
+            2,
+            640,
+            480
+          ],
+          "source": {
+            "path": "/home/dongxianghong/projects/fly2twin_work/phase11_tum_pipeline_quality_20261212/run_001/model/C-res_H2_classic/train/251_rgb.png",
+            "sha256": "d453c24f081d04bd5507993191dd3f6d3d7284860f39e3dd0ee75b44fefc54dc"
+          },
+          "triangles_source_max_error_px": 0.0001220703125,
+          "old_to_camera_projection_max_error_px": 0.0001373291015625,
+          "old_equivalent_rgb_exact_px": 307200,
+          "old_equivalent_rgb_max_channel_delta_u8": 0,
+          "old_equivalent_rgb_mean_channel_delta_u8": 0.0
+        },
+        {
+          "slot": 29,
+          "frame": 244,
+          "faces": 7388,
+          "old_rect": [
+            3222,
+            1938,
+            640,
+            480
+          ],
+          "new_rect": [
+            3222,
+            970,
+            640,
+            480
+          ],
+          "source": {
+            "path": "/home/dongxianghong/projects/fly2twin_work/phase11_tum_pipeline_quality_20261212/run_001/model/C-res_H2_classic/train/244_rgb.png",
+            "sha256": "6b153f9242923409521da91810ca81f3fc50d1c914425d55d48f79eeaddf16f0"
+          },
+          "triangles_source_max_error_px": 0.0001220703125,
+          "old_to_camera_projection_max_error_px": 0.0001678466796875,
+          "old_equivalent_rgb_exact_px": 307200,
+          "old_equivalent_rgb_max_channel_delta_u8": 0,
+          "old_equivalent_rgb_mean_channel_delta_u8": 0.0
+        },
+        {
+          "slot": 30,
+          "frame": 428,
+          "faces": 5909,
+          "old_rect": [
+            2,
+            2422,
+            320,
+            240
+          ],
+          "new_rect": [
+            3866,
+            970,
+            640,
+            480
+          ],
+          "source": {
+            "path": "/home/dongxianghong/projects/fly2twin_work/phase11_tum_pipeline_quality_20261212/run_001/model/C-res_H2_classic/train/428_rgb.png",
+            "sha256": "250e2e5c04355cc213e6a9883b7518511c65c55aab9653945192644d25ea58a9"
+          },
+          "triangles_source_max_error_px": 0.000244140625,
+          "old_to_camera_projection_max_error_px": 0.000244140625,
+          "old_equivalent_rgb_exact_px": 76800,
+          "old_equivalent_rgb_max_channel_delta_u8": 0,
+          "old_equivalent_rgb_mean_channel_delta_u8": 0.0
+        },
+        {
+          "slot": 72,
+          "frame": 411,
+          "faces": 955,
+          "old_rect": [
+            1946,
+            3154,
+            320,
+            240
+          ],
+          "new_rect": [
+            2,
+            2906,
+            640,
+            480
+          ],
+          "source": {
+            "path": "/home/dongxianghong/projects/fly2twin_work/phase11_tum_pipeline_quality_20261212/run_001/model/C-res_H2_classic/train/411_rgb.png",
+            "sha256": "7ab4b4fe9e401c09ce959dae53c19ae34b3b8d66fe3aef91c0fcdc3686188390"
+          },
+          "triangles_source_max_error_px": 6.103515625e-05,
+          "old_to_camera_projection_max_error_px": 0.00025177001953125,
+          "old_equivalent_rgb_exact_px": 76800,
+          "old_equivalent_rgb_max_channel_delta_u8": 0,
+          "old_equivalent_rgb_mean_channel_delta_u8": 0.0
+        },
+        {
+          "slot": 101,
+          "frame": 314,
+          "faces": 600,
+          "old_rect": [
+            3566,
+            3642,
+            320,
+            240
+          ],
+          "new_rect": [
+            3222,
+            3874,
+            640,
+            480
+          ],
+          "source": {
+            "path": "/home/dongxianghong/projects/fly2twin_work/phase11_tum_pipeline_quality_20261212/run_001/model/C-res_H2_classic/train/314_rgb.png",
+            "sha256": "b54b0bc0a499d19cc5d178cdf6daac61a9e8d7b18ee845bd95127d4ceda86d96"
+          },
+          "triangles_source_max_error_px": 3.0517578125e-05,
+          "old_to_camera_projection_max_error_px": 0.000244140625,
+          "old_equivalent_rgb_exact_px": 76800,
+          "old_equivalent_rgb_max_channel_delta_u8": 0,
+          "old_equivalent_rgb_mean_channel_delta_u8": 0.0
+        }
+      ],
+      "old_equivalent_exact_pixels_total": 14745600,
+      "old_equivalent_max_channel_delta_u8": 0
+    },
+    {
+      "manifest": {
+        "path": "/home/dongxianghong/projects/fly2twin_work/phase11_tum_pipeline_quality_20261212/run_001/surface/R0/C-res/manifest.json",
+        "sha256": "e6584f15e1dd2684e5591a846a326f907653c9f16940369d11a9f95b0259f96c"
+      },
+      "arm": "R0",
+      "operation": "C-res",
+      "inputs": {
+        "protocol": {
+          "path": "/home/dongxianghong/projects/fly2twin_phase11_20261212/study/phase11/protocol.json",
+          "sha256": "b21d25c6c0a9b28b00c45459f92621de95653cfa1af367499507fd684236ba5c"
+        },
+        "layout_metadata": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase10_tum_quality_20261212/run_001/display/atlas_final/layout.json",
+          "sha256": "ca96a812fab7f07727cb1960361b7fdc7042b9589100c3bcf683c050082a4315"
+        },
+        "layout": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase10_tum_quality_20261212/run_001/display/atlas_final/layout.npz",
+          "sha256": "ce8eb8d3b0f7471ff388281f32bbf0efd397e3412e66d741476b34dc97f4165c"
+        },
+        "geometry": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase2_20261201/m6_public_rgbd_01/survey/registered_rgbd_tsdf.ply",
+          "sha256": "d458d60651ba3684fec98a2b730be7d0d0c3ab7833905f431fc682937401de9c"
+        },
+        "survey": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase2_20261201/m6_public_rgbd_01/survey/survey.npz",
+          "sha256": "a82582a9032de8676b5d3d8b97a7203ef5fb3150d88104f5000dab6ce08969ef"
+        },
+        "texture": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase10_tum_quality_20261212/run_001/display/M-GS-old/appearance.png",
+          "sha256": "a59fdceb663d2d907d8ce6a7440e62341b177ff0380e8656a465f5575aae2df6"
+        },
+        "gs_source_render": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase11_tum_pipeline_quality_20261212/run_001/model/C-res_R0_classic/render_receipt.json",
+          "sha256": "64e70e5ebbc2b9b6368bc08cfa0ee8fd81eeae7fcaa65a4b8aac74457a5d9cff"
+        }
+      },
+      "texture": {
+        "path": "/home/dongxianghong/projects/fly2twin_work/phase11_tum_pipeline_quality_20261212/run_001/surface/R0/C-res/atlas.png",
+        "sha256": "e37c4a5382592201a94b3d445e1717a31eb3f948352eb19d74c44bff05ab855b"
+      },
+      "layout": {
+        "path": "/home/dongxianghong/projects/fly2twin_work/phase11_tum_pipeline_quality_20261212/run_001/surface/R0/C-res/layout.npz",
+        "sha256": "1e6061b82d6ed5ccb76da955dad14a1d0b05eb3af47e61b4741d8906af480220"
+      },
+      "package": {
+        "path": "/home/dongxianghong/projects/fly2twin_work/phase11_tum_pipeline_quality_20261212/run_001/surface/R0/C-res/C-res-R0/package_receipt.json",
+        "sha256": "6f806dedccc0832459527ee458b81c6e53dc25f2dc816d9ace8424783ecf1275"
+      },
+      "scene": {
+        "path": "/home/dongxianghong/projects/fly2twin_work/phase11_tum_pipeline_quality_20261212/run_001/surface/R0/C-res/C-res-R0/scene.usda",
+        "sha256": "2cfbcda84d94fe236727c25f606668a036449a5ea67d5f47947ecb70ce3f91a4"
+      },
+      "atlas_size": [
+        8192,
+        4608
+      ],
+      "fallback_faces": 140412,
+      "max_camera_projection_error_px": 0.000274658203125,
+      "max_uv_source_roundtrip_error_px": 0.000244140625,
+      "tolerance_px": 0.002,
+      "selected_unchanged": true,
+      "fallback_unchanged": true,
+      "source_axes": "camera integer pixel centers right/down, atlas Y down, USD V up; no warp or flips",
+      "gutter_px": 2,
+      "gs_mode": "classic",
+      "historical_full_slots_kept_byte_identical": true,
+      "representative_slots": [
+        {
+          "slot": 0,
+          "frame": 251,
+          "faces": 21947,
+          "old_rect": [
+            2,
+            2,
+            640,
+            480
+          ],
+          "new_rect": [
+            2,
+            2,
+            640,
+            480
+          ],
+          "source": {
+            "path": "/home/dongxianghong/projects/fly2twin_work/phase11_tum_pipeline_quality_20261212/run_001/model/C-res_R0_classic/train/251_rgb.png",
+            "sha256": "20bfd61497171010cd8960cf01393468d8a97e7f0181ca795be69f0ac24764eb"
+          },
+          "triangles_source_max_error_px": 0.0001220703125,
+          "old_to_camera_projection_max_error_px": 0.0001373291015625,
+          "old_equivalent_rgb_exact_px": 307200,
+          "old_equivalent_rgb_max_channel_delta_u8": 0,
+          "old_equivalent_rgb_mean_channel_delta_u8": 0.0
+        },
+        {
+          "slot": 29,
+          "frame": 244,
+          "faces": 7388,
+          "old_rect": [
+            3222,
+            1938,
+            640,
+            480
+          ],
+          "new_rect": [
+            3222,
+            970,
+            640,
+            480
+          ],
+          "source": {
+            "path": "/home/dongxianghong/projects/fly2twin_work/phase11_tum_pipeline_quality_20261212/run_001/model/C-res_R0_classic/train/244_rgb.png",
+            "sha256": "101cbb2c95b7157c88ca49e8251c5916b0e85cf5528911fd34af289fb0f52aea"
+          },
+          "triangles_source_max_error_px": 0.0001220703125,
+          "old_to_camera_projection_max_error_px": 0.0001678466796875,
+          "old_equivalent_rgb_exact_px": 307200,
+          "old_equivalent_rgb_max_channel_delta_u8": 0,
+          "old_equivalent_rgb_mean_channel_delta_u8": 0.0
+        },
+        {
+          "slot": 30,
+          "frame": 428,
+          "faces": 5909,
+          "old_rect": [
+            2,
+            2422,
+            320,
+            240
+          ],
+          "new_rect": [
+            3866,
+            970,
+            640,
+            480
+          ],
+          "source": {
+            "path": "/home/dongxianghong/projects/fly2twin_work/phase11_tum_pipeline_quality_20261212/run_001/model/C-res_R0_classic/train/428_rgb.png",
+            "sha256": "8e18431b6def5ba3cba625d16ea21d7f3920deda4827e59e5fd4dca8c24bb57f"
+          },
+          "triangles_source_max_error_px": 0.000244140625,
+          "old_to_camera_projection_max_error_px": 0.000244140625,
+          "old_equivalent_rgb_exact_px": 76800,
+          "old_equivalent_rgb_max_channel_delta_u8": 0,
+          "old_equivalent_rgb_mean_channel_delta_u8": 0.0
+        },
+        {
+          "slot": 72,
+          "frame": 411,
+          "faces": 955,
+          "old_rect": [
+            1946,
+            3154,
+            320,
+            240
+          ],
+          "new_rect": [
+            2,
+            2906,
+            640,
+            480
+          ],
+          "source": {
+            "path": "/home/dongxianghong/projects/fly2twin_work/phase11_tum_pipeline_quality_20261212/run_001/model/C-res_R0_classic/train/411_rgb.png",
+            "sha256": "2d9c1c2a251b99bae53605520865204bc81b623251b65699bfc3feff7147a608"
+          },
+          "triangles_source_max_error_px": 6.103515625e-05,
+          "old_to_camera_projection_max_error_px": 0.00025177001953125,
+          "old_equivalent_rgb_exact_px": 76800,
+          "old_equivalent_rgb_max_channel_delta_u8": 0,
+          "old_equivalent_rgb_mean_channel_delta_u8": 0.0
+        },
+        {
+          "slot": 101,
+          "frame": 314,
+          "faces": 600,
+          "old_rect": [
+            3566,
+            3642,
+            320,
+            240
+          ],
+          "new_rect": [
+            3222,
+            3874,
+            640,
+            480
+          ],
+          "source": {
+            "path": "/home/dongxianghong/projects/fly2twin_work/phase11_tum_pipeline_quality_20261212/run_001/model/C-res_R0_classic/train/314_rgb.png",
+            "sha256": "8c88f9c02de9a1042f1c583fc1f8168fc7db72140370391c38347e2837aa530c"
+          },
+          "triangles_source_max_error_px": 3.0517578125e-05,
+          "old_to_camera_projection_max_error_px": 0.000244140625,
+          "old_equivalent_rgb_exact_px": 76800,
+          "old_equivalent_rgb_max_channel_delta_u8": 0,
+          "old_equivalent_rgb_mean_channel_delta_u8": 0.0
+        }
+      ],
+      "old_equivalent_exact_pixels_total": 14745600,
+      "old_equivalent_max_channel_delta_u8": 0
+    },
+    {
+      "manifest": {
+        "path": "/home/dongxianghong/projects/fly2twin_work/phase11_tum_pipeline_quality_20261212/run_001/surface/M-RGB/C-color/manifest.json",
+        "sha256": "99cf239120ffa0ec0cbe6056eddf33c17b376974dd239ab7cc352d61a75b840b"
+      },
+      "operation": "C-color",
+      "arm": "M-RGB",
+      "inputs": {
+        "layout": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase10_tum_quality_20261212/run_001/display/atlas_final/layout.npz",
+          "sha256": "ce8eb8d3b0f7471ff388281f32bbf0efd397e3412e66d741476b34dc97f4165c"
+        },
+        "geometry": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase2_20261201/m6_public_rgbd_01/survey/registered_rgbd_tsdf.ply",
+          "sha256": "d458d60651ba3684fec98a2b730be7d0d0c3ab7833905f431fc682937401de9c"
+        },
+        "survey": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase2_20261201/m6_public_rgbd_01/survey/survey.npz",
+          "sha256": "a82582a9032de8676b5d3d8b97a7203ef5fb3150d88104f5000dab6ce08969ef"
+        },
+        "texture": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase10_tum_quality_20261212/run_001/display/M-RGB/appearance.png",
+          "sha256": "4d19337ccc64d401e40ca56f4fc91238daa305869a9dd345ef79e43e2dc79c85"
+        }
+      },
+      "texture": {
+        "path": "/home/dongxianghong/projects/fly2twin_work/phase11_tum_pipeline_quality_20261212/run_001/surface/M-RGB/C-color/atlas.png",
+        "sha256": "fd4fe0efa687e7aa5f20c5804ea928c1b938e33ee5aa98b61aa1713361a516a1"
+      },
+      "layout": {
+        "path": "/home/dongxianghong/projects/fly2twin_work/phase10_tum_quality_20261212/run_001/display/atlas_final/layout.npz",
+        "sha256": "ce8eb8d3b0f7471ff388281f32bbf0efd397e3412e66d741476b34dc97f4165c"
+      },
+      "scene": {
+        "path": "/home/dongxianghong/projects/fly2twin_work/phase11_tum_pipeline_quality_20261212/run_001/surface/M-RGB/C-color/C-color-M-RGB/scene.usda",
+        "sha256": "2cfbcda84d94fe236727c25f606668a036449a5ea67d5f47947ecb70ce3f91a4"
+      },
+      "package": {
+        "path": "/home/dongxianghong/projects/fly2twin_work/phase11_tum_pipeline_quality_20261212/run_001/surface/M-RGB/C-color/C-color-M-RGB/package_receipt.json",
+        "sha256": "a520ef2ade0bff25f92b311ee57a770f96b80388746f933a7ff3bd63df2dff3c"
+      },
+      "atlas_size": [
+        4096,
+        4096
+      ],
+      "fit": {
+        "pair_count": 225,
+        "validation_pair_count": 222,
+        "fit_observations_pair_total": 35550,
+        "held_training_point_log_mae_before": 0.4629138708114624,
+        "held_training_point_log_mae_after": 0.37614557917921
+      },
+      "seam": {
+        "edges": 47669,
+        "length_m": 1161.1259746167414,
+        "before": {
+          "length_weighted_mae_u8": 25.88231035388597,
+          "median_u8": 14.370755891005198,
+          "p90_u8": 63.00664733648301
+        },
+        "after": {
+          "length_weighted_mae_u8": 24.308073665248475,
+          "median_u8": 12.536844209457437,
+          "p90_u8": 61.30073937177662
+        }
+      },
+      "seconds_since_start": 6.982050367631018,
+      "method": "Fixed 18k assigned area-weighted TSDF face centers, visibility checked against registered training depth and TSDF first hit. Pairwise median log RGB ratios, weighted bounded least squares and identity prior; per-source linear gain in [1/1.15,1.15]. Held point subsets stay within training cameras. Each appearance source uses the same fit rule on its own stored 4096 level-0 source tiles.",
+      "representative_slots": [
+        {
+          "frame": 251,
+          "slot": 0,
+          "visible_samples": 543,
+          "linear_RGB_gain": [
+            0.8695652173913044,
+            0.8695652173913044,
+            0.8695652173913044
+          ],
+          "gain_clipped_source_px": 0
+        },
+        {
+          "frame": 244,
+          "slot": 29,
+          "visible_samples": 234,
+          "linear_RGB_gain": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "gain_clipped_source_px": 0
+        },
+        {
+          "frame": 428,
+          "slot": 30,
+          "visible_samples": 317,
+          "linear_RGB_gain": [
+            1.0670187683306027,
+            1.079962282503667,
+            1.0102783424389727
+          ],
+          "gain_clipped_source_px": 11515
+        },
+        {
+          "frame": 411,
+          "slot": 72,
+          "visible_samples": 142,
+          "linear_RGB_gain": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "gain_clipped_source_px": 0
+        },
+        {
+          "frame": 314,
+          "slot": 101,
+          "visible_samples": 356,
+          "linear_RGB_gain": [
+            0.9462769406120816,
+            0.9408106287952895,
+            0.8911124093329555
+          ],
+          "gain_clipped_source_px": 0
+        }
+      ]
+    },
+    {
+      "manifest": {
+        "path": "/home/dongxianghong/projects/fly2twin_work/phase11_tum_pipeline_quality_20261212/run_001/surface/H2/C-color/manifest.json",
+        "sha256": "667cef3af5aa499606cc18a0666332eeddcf1ee7c410b730a964f3bfd6fe804c"
+      },
+      "operation": "C-color",
+      "arm": "H2",
+      "inputs": {
+        "layout": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase10_tum_quality_20261212/run_001/display/atlas_final/layout.npz",
+          "sha256": "ce8eb8d3b0f7471ff388281f32bbf0efd397e3412e66d741476b34dc97f4165c"
+        },
+        "geometry": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase2_20261201/m6_public_rgbd_01/survey/registered_rgbd_tsdf.ply",
+          "sha256": "d458d60651ba3684fec98a2b730be7d0d0c3ab7833905f431fc682937401de9c"
+        },
+        "survey": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase2_20261201/m6_public_rgbd_01/survey/survey.npz",
+          "sha256": "a82582a9032de8676b5d3d8b97a7203ef5fb3150d88104f5000dab6ce08969ef"
+        },
+        "texture": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase10_tum_quality_20261212/run_001/display/M-GS-new/appearance.png",
+          "sha256": "7b7692ae31b54455da25c42f14c51c8e142b2160f3902070acbe5f666840c152"
+        }
+      },
+      "texture": {
+        "path": "/home/dongxianghong/projects/fly2twin_work/phase11_tum_pipeline_quality_20261212/run_001/surface/H2/C-color/atlas.png",
+        "sha256": "560b79272309e68185e115a9087e33cb003092bea1eebd7ae05329f2302448d5"
+      },
+      "layout": {
+        "path": "/home/dongxianghong/projects/fly2twin_work/phase10_tum_quality_20261212/run_001/display/atlas_final/layout.npz",
+        "sha256": "ce8eb8d3b0f7471ff388281f32bbf0efd397e3412e66d741476b34dc97f4165c"
+      },
+      "scene": {
+        "path": "/home/dongxianghong/projects/fly2twin_work/phase11_tum_pipeline_quality_20261212/run_001/surface/H2/C-color/C-color-H2/scene.usda",
+        "sha256": "2cfbcda84d94fe236727c25f606668a036449a5ea67d5f47947ecb70ce3f91a4"
+      },
+      "package": {
+        "path": "/home/dongxianghong/projects/fly2twin_work/phase11_tum_pipeline_quality_20261212/run_001/surface/H2/C-color/C-color-H2/package_receipt.json",
+        "sha256": "4618820001676302a608cf98d0aa3231388c9df02cfb1468f88b5a3167bf466e"
+      },
+      "atlas_size": [
+        4096,
+        4096
+      ],
+      "fit": {
+        "pair_count": 243,
+        "validation_pair_count": 240,
+        "fit_observations_pair_total": 38284,
+        "held_training_point_log_mae_before": 0.3713138997554779,
+        "held_training_point_log_mae_after": 0.2975466918815651
+      },
+      "seam": {
+        "edges": 47669,
+        "length_m": 1161.1259746167414,
+        "before": {
+          "length_weighted_mae_u8": 19.354290918841222,
+          "median_u8": 8.617711861928305,
+          "p90_u8": 52.060100409388596
+        },
+        "after": {
+          "length_weighted_mae_u8": 18.279017696389094,
+          "median_u8": 7.80552206436793,
+          "p90_u8": 49.93521071275077
+        }
+      },
+      "seconds_since_start": 8.389032769016922,
+      "method": "Fixed 18k assigned area-weighted TSDF face centers, visibility checked against registered training depth and TSDF first hit. Pairwise median log RGB ratios, weighted bounded least squares and identity prior; per-source linear gain in [1/1.15,1.15]. Held point subsets stay within training cameras. Each appearance source uses the same fit rule on its own stored 4096 level-0 source tiles.",
+      "representative_slots": [
+        {
+          "frame": 251,
+          "slot": 0,
+          "visible_samples": 543,
+          "linear_RGB_gain": [
+            0.9736869705591459,
+            0.9320973920772423,
+            0.9065169590413417
+          ],
+          "gain_clipped_source_px": 0
+        },
+        {
+          "frame": 244,
+          "slot": 29,
+          "visible_samples": 234,
+          "linear_RGB_gain": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "gain_clipped_source_px": 0
+        },
+        {
+          "frame": 428,
+          "slot": 30,
+          "visible_samples": 317,
+          "linear_RGB_gain": [
+            1.0289466313433664,
+            1.0411755073476625,
+            1.0356115488183182
+          ],
+          "gain_clipped_source_px": 6813
+        },
+        {
+          "frame": 411,
+          "slot": 72,
+          "visible_samples": 142,
+          "linear_RGB_gain": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "gain_clipped_source_px": 0
+        },
+        {
+          "frame": 314,
+          "slot": 101,
+          "visible_samples": 356,
+          "linear_RGB_gain": [
+            0.9544257792248978,
+            0.9243707814971392,
+            0.8800659703932865
+          ],
+          "gain_clipped_source_px": 0
+        }
+      ]
+    },
+    {
+      "manifest": {
+        "path": "/home/dongxianghong/projects/fly2twin_work/phase11_tum_pipeline_quality_20261212/run_001/surface/M-RGB/C-source/manifest.json",
+        "sha256": "90b182966082407d5ab6244abb8300f68c2f0a48eeeda1494b2a4863499fec50"
+      },
+      "operation": "C-source",
+      "arm": "M-RGB",
+      "inputs": {
+        "layout": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase10_tum_quality_20261212/run_001/display/atlas_final/layout.npz",
+          "sha256": "ce8eb8d3b0f7471ff388281f32bbf0efd397e3412e66d741476b34dc97f4165c"
+        },
+        "geometry": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase2_20261201/m6_public_rgbd_01/survey/registered_rgbd_tsdf.ply",
+          "sha256": "d458d60651ba3684fec98a2b730be7d0d0c3ab7833905f431fc682937401de9c"
+        },
+        "survey": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase2_20261201/m6_public_rgbd_01/survey/survey.npz",
+          "sha256": "a82582a9032de8676b5d3d8b97a7203ef5fb3150d88104f5000dab6ce08969ef"
+        },
+        "protocol": {
+          "path": "/home/dongxianghong/projects/fly2twin_phase11_20261212/study/phase11/protocol.json",
+          "sha256": "b21d25c6c0a9b28b00c45459f92621de95653cfa1af367499507fd684236ba5c"
+        },
+        "texture": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase10_tum_quality_20261212/run_001/display/M-RGB/appearance.png",
+          "sha256": "4d19337ccc64d401e40ca56f4fc91238daa305869a9dd345ef79e43e2dc79c85"
+        }
+      },
+      "layout": {
+        "path": "/home/dongxianghong/projects/fly2twin_work/phase11_tum_pipeline_quality_20261212/run_001/surface/C-source_layout/layout.npz",
+        "sha256": "042f89f1e3971fc62d5b709cbcdf8974b0cd965860b0e300d536101055367e19"
+      },
+      "texture": {
+        "path": "/home/dongxianghong/projects/fly2twin_work/phase11_tum_pipeline_quality_20261212/run_001/surface/M-RGB/C-source/C-source-M-RGB/appearance.png",
+        "sha256": "4d19337ccc64d401e40ca56f4fc91238daa305869a9dd345ef79e43e2dc79c85"
+      },
+      "scene": {
+        "path": "/home/dongxianghong/projects/fly2twin_work/phase11_tum_pipeline_quality_20261212/run_001/surface/M-RGB/C-source/C-source-M-RGB/scene.usda",
+        "sha256": "2cfbcda84d94fe236727c25f606668a036449a5ea67d5f47947ecb70ce3f91a4"
+      },
+      "package": {
+        "path": "/home/dongxianghong/projects/fly2twin_work/phase11_tum_pipeline_quality_20261212/run_001/surface/M-RGB/C-source/C-source-M-RGB/package_receipt.json",
+        "sha256": "c45450e26f5e6a9323a727f8f1303efc3fbb30881aca59fd35d1098fc791fcaf"
+      },
+      "changes": {
+        "reproduced_C0_labels": 601282,
+        "active_consensus_faces": 210871,
+        "changed_faces": 70476,
+        "changed_area_m2": 16.59445507652716,
+        "assigned_faces": 460870,
+        "assigned_area_m2": 102.01957459006495,
+        "changed_faces_old_full_to_half": 11284,
+        "changed_faces_old_half_to_full": 17955
+      },
+      "seconds_since_start": 10.3811323819682,
+      "method": "Reproduce original 102-camera Phase X assignment and center/depth gates exactly. Keep existing 12 cm / 70% patch smoothing and fixed atlas slots. Multiply valid face/view quality by max(0.30,exp(-mean_abs_RGB_difference/32)) where at least three depth-continuous visible training photos vote on a per-face RGB median. A single source still supplies each triangle. Shared RGB-selected mapping for RGB, H2 and R0."
+    },
+    {
+      "manifest": {
+        "path": "/home/dongxianghong/projects/fly2twin_work/phase11_tum_pipeline_quality_20261212/run_001/surface/H2/C-source/manifest.json",
+        "sha256": "d75eca53db66bc50be6fca9bd51fc17277060b975e6d11d3b9ad5a685c0c868c"
+      },
+      "operation": "C-source",
+      "arm": "H2",
+      "inputs": {
+        "layout": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase10_tum_quality_20261212/run_001/display/atlas_final/layout.npz",
+          "sha256": "ce8eb8d3b0f7471ff388281f32bbf0efd397e3412e66d741476b34dc97f4165c"
+        },
+        "geometry": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase2_20261201/m6_public_rgbd_01/survey/registered_rgbd_tsdf.ply",
+          "sha256": "d458d60651ba3684fec98a2b730be7d0d0c3ab7833905f431fc682937401de9c"
+        },
+        "survey": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase2_20261201/m6_public_rgbd_01/survey/survey.npz",
+          "sha256": "a82582a9032de8676b5d3d8b97a7203ef5fb3150d88104f5000dab6ce08969ef"
+        },
+        "protocol": {
+          "path": "/home/dongxianghong/projects/fly2twin_phase11_20261212/study/phase11/protocol.json",
+          "sha256": "b21d25c6c0a9b28b00c45459f92621de95653cfa1af367499507fd684236ba5c"
+        },
+        "texture": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase10_tum_quality_20261212/run_001/display/M-GS-new/appearance.png",
+          "sha256": "7b7692ae31b54455da25c42f14c51c8e142b2160f3902070acbe5f666840c152"
+        }
+      },
+      "layout": {
+        "path": "/home/dongxianghong/projects/fly2twin_work/phase11_tum_pipeline_quality_20261212/run_001/surface/C-source_layout/layout.npz",
+        "sha256": "042f89f1e3971fc62d5b709cbcdf8974b0cd965860b0e300d536101055367e19"
+      },
+      "texture": {
+        "path": "/home/dongxianghong/projects/fly2twin_work/phase11_tum_pipeline_quality_20261212/run_001/surface/H2/C-source/C-source-H2/appearance.png",
+        "sha256": "7b7692ae31b54455da25c42f14c51c8e142b2160f3902070acbe5f666840c152"
+      },
+      "scene": {
+        "path": "/home/dongxianghong/projects/fly2twin_work/phase11_tum_pipeline_quality_20261212/run_001/surface/H2/C-source/C-source-H2/scene.usda",
+        "sha256": "2cfbcda84d94fe236727c25f606668a036449a5ea67d5f47947ecb70ce3f91a4"
+      },
+      "package": {
+        "path": "/home/dongxianghong/projects/fly2twin_work/phase11_tum_pipeline_quality_20261212/run_001/surface/H2/C-source/C-source-H2/package_receipt.json",
+        "sha256": "92a6bccb97c0c5e925c7e7e7fae88001d0bda48592088743f44fca883eced43a"
+      },
+      "changes": {
+        "reproduced_C0_labels": 601282,
+        "active_consensus_faces": 210871,
+        "changed_faces": 70476,
+        "changed_area_m2": 16.59445507652716,
+        "assigned_faces": 460870,
+        "assigned_area_m2": 102.01957459006495,
+        "changed_faces_old_full_to_half": 11284,
+        "changed_faces_old_half_to_full": 17955
+      },
+      "seconds_since_start": 10.591855213977396,
+      "method": "Reproduce original 102-camera Phase X assignment and center/depth gates exactly. Keep existing 12 cm / 70% patch smoothing and fixed atlas slots. Multiply valid face/view quality by max(0.30,exp(-mean_abs_RGB_difference/32)) where at least three depth-continuous visible training photos vote on a per-face RGB median. A single source still supplies each triangle. Shared RGB-selected mapping for RGB, H2 and R0."
+    },
+    {
+      "manifest": {
+        "path": "/home/dongxianghong/projects/fly2twin_work/phase11_tum_pipeline_quality_20261212/run_001/surface/R0/C-source/manifest.json",
+        "sha256": "db4f7c79942e25f4c41801bd52fc676d043423edcdf6784906ce772f31ecd6e7"
+      },
+      "operation": "C-source",
+      "arm": "R0",
+      "inputs": {
+        "layout": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase10_tum_quality_20261212/run_001/display/atlas_final/layout.npz",
+          "sha256": "ce8eb8d3b0f7471ff388281f32bbf0efd397e3412e66d741476b34dc97f4165c"
+        },
+        "geometry": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase2_20261201/m6_public_rgbd_01/survey/registered_rgbd_tsdf.ply",
+          "sha256": "d458d60651ba3684fec98a2b730be7d0d0c3ab7833905f431fc682937401de9c"
+        },
+        "survey": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase2_20261201/m6_public_rgbd_01/survey/survey.npz",
+          "sha256": "a82582a9032de8676b5d3d8b97a7203ef5fb3150d88104f5000dab6ce08969ef"
+        },
+        "protocol": {
+          "path": "/home/dongxianghong/projects/fly2twin_phase11_20261212/study/phase11/protocol.json",
+          "sha256": "b21d25c6c0a9b28b00c45459f92621de95653cfa1af367499507fd684236ba5c"
+        },
+        "texture": {
+          "path": "/home/dongxianghong/projects/fly2twin_work/phase10_tum_quality_20261212/run_001/display/M-GS-old/appearance.png",
+          "sha256": "a59fdceb663d2d907d8ce6a7440e62341b177ff0380e8656a465f5575aae2df6"
+        }
+      },
+      "layout": {
+        "path": "/home/dongxianghong/projects/fly2twin_work/phase11_tum_pipeline_quality_20261212/run_001/surface/C-source_layout/layout.npz",
+        "sha256": "042f89f1e3971fc62d5b709cbcdf8974b0cd965860b0e300d536101055367e19"
+      },
+      "texture": {
+        "path": "/home/dongxianghong/projects/fly2twin_work/phase11_tum_pipeline_quality_20261212/run_001/surface/R0/C-source/C-source-R0/appearance.png",
+        "sha256": "a59fdceb663d2d907d8ce6a7440e62341b177ff0380e8656a465f5575aae2df6"
+      },
+      "scene": {
+        "path": "/home/dongxianghong/projects/fly2twin_work/phase11_tum_pipeline_quality_20261212/run_001/surface/R0/C-source/C-source-R0/scene.usda",
+        "sha256": "2cfbcda84d94fe236727c25f606668a036449a5ea67d5f47947ecb70ce3f91a4"
+      },
+      "package": {
+        "path": "/home/dongxianghong/projects/fly2twin_work/phase11_tum_pipeline_quality_20261212/run_001/surface/R0/C-source/C-source-R0/package_receipt.json",
+        "sha256": "abdd7e50b92bfc6bae96028de254a54b23608ecfa64ca75ed2b2a9320e13d378"
+      },
+      "changes": {
+        "reproduced_C0_labels": 601282,
+        "active_consensus_faces": 210871,
+        "changed_faces": 70476,
+        "changed_area_m2": 16.59445507652716,
+        "assigned_faces": 460870,
+        "assigned_area_m2": 102.01957459006495,
+        "changed_faces_old_full_to_half": 11284,
+        "changed_faces_old_half_to_full": 17955
+      },
+      "seconds_since_start": 10.79578979825601,
+      "method": "Reproduce original 102-camera Phase X assignment and center/depth gates exactly. Keep existing 12 cm / 70% patch smoothing and fixed atlas slots. Multiply valid face/view quality by max(0.30,exp(-mean_abs_RGB_difference/32)) where at least three depth-continuous visible training photos vote on a per-face RGB median. A single source still supplies each triangle. Shared RGB-selected mapping for RGB, H2 and R0."
+    }
+  ]
+}

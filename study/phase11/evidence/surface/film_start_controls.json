@@ -1,0 +1,165 @@
+{
+  "M-RGB": {
+    "sample_pixels": 122416,
+    "native_hydra_frame_ids": [
+      373,
+      460,
+      468,
+      476
+    ],
+    "warmup_frames": [
+      20,
+      1,
+      1,
+      1
+    ],
+    "comparisons": {
+      "0\u21924": {
+        "MAE8": 0.24494619439724655,
+        "over12_fraction": 0.0028672722519932034
+      },
+      "4\u21928": {
+        "MAE8": 0.23922254171567986,
+        "over12_fraction": 0.0030714939223630898
+      },
+      "8\u219212": {
+        "MAE8": 0.20746198753975514,
+        "over12_fraction": 0.002695726048882499
+      },
+      "0\u21928": {
+        "MAE8": 0.2219535572692023,
+        "over12_fraction": 0.0031368448568814536
+      },
+      "0\u2192visible_robot_control": {
+        "MAE8": 0.20396298958741776,
+        "over12_fraction": 0.0024669977780682265
+      },
+      "0\u2192route_lighting_control": {
+        "MAE8": 0.18640809480242235,
+        "over12_fraction": 0.001846163900143772
+      },
+      "0\u2192visible_room_control": {
+        "MAE8": 0.19736526815666797,
+        "over12_fraction": 0.0018134884328845902
+      },
+      "visible_room_control\u21924": {
+        "MAE8": 0.2148684267851697,
+        "over12_fraction": 0.0028591033851784083
+      },
+      "visible_room_control\u21928": {
+        "MAE8": 0.19600379035420207,
+        "over12_fraction": 0.0026467128479937263
+      }
+    }
+  },
+  "RGB-color": {
+    "sample_pixels": 122416,
+    "native_hydra_frame_ids": [
+      40,
+      298,
+      332,
+      361
+    ],
+    "warmup_frames": [
+      20,
+      1,
+      1,
+      1
+    ],
+    "comparisons": {
+      "0\u21924": {
+        "MAE8": 3.9988182372674594,
+        "over12_fraction": 0.08868938700823421
+      },
+      "4\u21928": {
+        "MAE8": 1.6761098767045701,
+        "over12_fraction": 0.07105280355509083
+      },
+      "8\u219212": {
+        "MAE8": 0.7292538012460245,
+        "over12_fraction": 0.027177819892824466
+      },
+      "0\u21928": {
+        "MAE8": 2.355939310765477,
+        "over12_fraction": 0.04247810743693635
+      },
+      "0\u2192visible_robot_control": {
+        "MAE8": 0.06301736156493705,
+        "over12_fraction": 1.6337733629590904e-05
+      },
+      "0\u2192route_lighting_control": {
+        "MAE8": 0.06789689800897486,
+        "over12_fraction": 2.4506600444386356e-05
+      },
+      "0\u2192visible_room_control": {
+        "MAE8": 15.669789896745524,
+        "over12_fraction": 0.5271288066919357
+      },
+      "visible_room_control\u21924": {
+        "MAE8": 11.697820001742691,
+        "over12_fraction": 0.5024588289112535
+      },
+      "visible_room_control\u21928": {
+        "MAE8": 13.352505663747658,
+        "over12_fraction": 0.5157332374852961
+      }
+    }
+  },
+  "historical_H2": {
+    "sample_pixels": 122416,
+    "native_hydra_frame_ids": [
+      368,
+      600,
+      626,
+      651
+    ],
+    "warmup_frames": [
+      20,
+      1,
+      1,
+      1
+    ],
+    "comparisons": {
+      "0\u21924": {
+        "MAE8": 4.630677362436283,
+        "over12_fraction": 0.11844856881453404
+      },
+      "4\u21928": {
+        "MAE8": 2.6756170217400777,
+        "over12_fraction": 0.10329532087308849
+      },
+      "8\u219212": {
+        "MAE8": 0.7659265673332462,
+        "over12_fraction": 0.026369102078159717
+      },
+      "0\u21928": {
+        "MAE8": 1.972247636474535,
+        "over12_fraction": 0.03759312508168867
+      },
+      "0\u2192visible_robot_control": {
+        "MAE8": 0.03032827952773058,
+        "over12_fraction": 0.0
+      },
+      "0\u2192route_lighting_control": {
+        "MAE8": 0.0489696335990938,
+        "over12_fraction": 0.0
+      },
+      "0\u2192visible_room_control": {
+        "MAE8": 18.035687056158235,
+        "over12_fraction": 0.4416171088746569
+      },
+      "visible_room_control\u21924": {
+        "MAE8": 13.411092776543372,
+        "over12_fraction": 0.4285632597046138
+      },
+      "visible_room_control\u21928": {
+        "MAE8": 16.077190345488606,
+        "over12_fraction": 0.4384475885505163
+      }
+    }
+  },
+  "limited_control": {
+    "RGB-res_full_capture_available": false,
+    "comparison_mode": "Same early camera and training-supported, assigned TSDF rays outside all four expanding CAD boxes. Control frames are actual time-separated captures after variations to visibility or lighting."
+  }
+}

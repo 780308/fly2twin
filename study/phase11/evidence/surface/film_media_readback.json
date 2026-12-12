@@ -1,0 +1,98 @@
+{
+  "M-RGB": {
+    "path": "/home/dongxianghong/projects/fly2twin_work/phase10_tum_quality_20261212/run_001/phase10_delivery/media/tum_patrol_best_native.mp4",
+    "sha256": "32ff4719111a8895d5a6ee00fd5e91e3c80be199fb357c7ee0e5b9f31d28631a",
+    "bytes": 5211959,
+    "stream": {
+      "codec_name": "h264",
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "30/1",
+      "avg_frame_rate": "30/1",
+      "time_base": "1/15360",
+      "duration": "20.066667",
+      "nb_frames": "602",
+      "disposition": {
+        "default": 1,
+        "dub": 0,
+        "original": 0,
+        "comment": 0,
+        "lyrics": 0,
+        "karaoke": 0,
+        "forced": 0,
+        "hearing_impaired": 0,
+        "visual_impaired": 0,
+        "clean_effects": 0,
+        "attached_pic": 0,
+        "timed_thumbnails": 0,
+        "non_diegetic": 0,
+        "captions": 0,
+        "descriptions": 0,
+        "metadata": 0,
+        "dependent": 0,
+        "still_image": 0,
+        "multilayer": 0
+      },
+      "tags": {
+        "language": "und",
+        "handler_name": "VideoHandler",
+        "encoder": "Lavc61.3.100 libx264"
+      }
+    },
+    "decoded_frames": 602,
+    "pts_first_s": 0.0,
+    "pts_last_s": 20.033333,
+    "max_abs_frame_grid_error_s": 3.3333333604446125e-07,
+    "full_decode_exit": 0,
+    "seconds": 1.896583816036582
+  },
+  "RGB-color": {
+    "path": "/home/dongxianghong/projects/fly2twin_work/phase11_tum_pipeline_quality_20261212/run_001/verified/media/native_clean.mp4",
+    "sha256": "811e4261c5378609a44f2ccfc0df68a9a6e04f9421d737edca218c5e9eac2ce8",
+    "bytes": 5143281,
+    "stream": {
+      "codec_name": "h264",
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "30/1",
+      "avg_frame_rate": "30/1",
+      "time_base": "1/15360",
+      "duration": "20.066667",
+      "nb_frames": "602",
+      "disposition": {
+        "default": 1,
+        "dub": 0,
+        "original": 0,
+        "comment": 0,
+        "lyrics": 0,
+        "karaoke": 0,
+        "forced": 0,
+        "hearing_impaired": 0,
+        "visual_impaired": 0,
+        "clean_effects": 0,
+        "attached_pic": 0,
+        "timed_thumbnails": 0,
+        "non_diegetic": 0,
+        "captions": 0,
+        "descriptions": 0,
+        "metadata": 0,
+        "dependent": 0,
+        "still_image": 0,
+        "multilayer": 0
+      },
+      "tags": {
+        "language": "und",
+        "handler_name": "VideoHandler",
+        "encoder": "Lavc61.3.100 libx264"
+      }
+    },
+    "decoded_frames": 602,
+    "pts_first_s": 0.0,
+    "pts_last_s": 20.033333,
+    "max_abs_frame_grid_error_s": 3.3333333604446125e-07,
+    "full_decode_exit": 0,
+    "seconds": 1.785506937187165
+  }
+}

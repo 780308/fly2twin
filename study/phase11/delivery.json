@@ -1,0 +1,376 @@
+{
+  "local_runtime_only": false,
+  "public": {
+    "rgb": {
+      "url": "https://780308.github.io/fly2twin/assets/midterm/tum.mp4",
+      "bytes": 5211959,
+      "sha256": "32ff4719111a8895d5a6ee00fd5e91e3c80be199fb357c7ee0e5b9f31d28631a",
+      "range_status": "206",
+      "decoded": true,
+      "original_sha256": "32ff4719111a8895d5a6ee00fd5e91e3c80be199fb357c7ee0e5b9f31d28631a"
+    },
+    "reconstruction": {
+      "url": "https://780308.github.io/fly2twin/assets/midterm/reconstruction.mp4",
+      "bytes": 2397126,
+      "sha256": "5b27b3a3d64b48aef8b7cec1da8d459e881ebc877176f11485993971978ed606",
+      "range_status": "206",
+      "decoded": true,
+      "original_sha256": "5b27b3a3d64b48aef8b7cec1da8d459e881ebc877176f11485993971978ed606"
+    },
+    "gs": {
+      "url": "https://780308.github.io/fly2twin/showcase/phase11/media/gs.mp4",
+      "bytes": 1120954,
+      "sha256": "565de593aad088eaf9696b1a343f849e5f38bd74f84c406915afb618adaa7995",
+      "range_status": "206",
+      "decoded": true,
+      "original_sha256": "ce3132f90b636609aa52032707b12b2a5c975513b30d6f6a5133116809353753"
+    },
+    "pair": {
+      "url": "https://780308.github.io/fly2twin/showcase/phase11/media/pair.mp4",
+      "bytes": 1132616,
+      "sha256": "e7ad217e5cc72ec8cc796db4a334da9ffa4e7fc692406a922d847fbe44f36f84",
+      "range_status": "206",
+      "decoded": true,
+      "original_sha256": "eb6c66d25be51aa58c5dae5058d3a849ec34bc78b479b4e215f8f76922cf79db"
+    },
+    "page": {
+      "url": "https://780308.github.io/fly2twin/showcase/phase11/index.html",
+      "bytes": 6095,
+      "sha256": "af85cdc2c7666d8b95363ce0486e3ee45d6f3011a06794ec0ae559d64d9eb4ea"
+    }
+  },
+  "local_root": "/home/dongxianghong/projects/fly2twin_work/phase11_tum_pipeline_quality_20261212/run_001/phase11_delivery",
+  "implementation": "db54525f7f67afe5fd1df5eb0004dbdb9d3a1efd",
+  "provenance": {
+    "rgb": "Phase X M-RGB C0",
+    "gs": "Phase X M-GS-new H2 C0",
+    "pair": "M-RGB C0 vs RGB-color, ticks 0:4:2404",
+    "RGB-color-native": "Phase XI C-color, RGB, Isaac Sim 5",
+    "reconstruction": "Phase X R0 vs H2 direct GS"
+  },
+  "offline_only": [
+    "original resolution pair and RGB-color-native",
+    "USD",
+    "PLY",
+    "take ledgers"
+  ],
+  "media_and_assets": {
+    "index.html": {
+      "bytes": 6020,
+      "sha256": "4e8f1fda92d65155ebad78afaa61066ec80038ebebba3e74c4c76ce4c91be976"
+    },
+    "isaac/M-GS-new/appearance.png": {
+      "bytes": 22692604,
+      "sha256": "7b7692ae31b54455da25c42f14c51c8e142b2160f3902070acbe5f666840c152"
+    },
+    "isaac/M-GS-new/burger_dynamics.usda": {
+      "bytes": 10889,
+      "sha256": "929e0180f277ca0950b03cad22796fbb888065157166cf93825e5430b1f732bc"
+    },
+    "isaac/M-GS-new/costmap.npz": {
+      "bytes": 7310,
+      "sha256": "ec8f499d4dfacbe31ad7ad18a4d52e8dffa290ad3d7fa2e76d5e69a60a4517c0"
+    },
+    "isaac/M-GS-new/dynamic_scene.usdc": {
+      "bytes": 2434006,
+      "sha256": "362a1f886080ad35988d22055e91bb0e89c1155599a03e2beda2f4b5f9cd1b50"
+    },
+    "isaac/M-GS-new/measured_collision.usdc": {
+      "bytes": 496447,
+      "sha256": "edfb4c02d5c652e891081c967cefa677c0a71995bf0b95c41bbee1de2ea2ad7d"
+    },
+    "isaac/M-GS-new/model.json": {
+      "bytes": 2956,
+      "sha256": "272d506117870acef1474aaa17054cf54b89bbd27d5ecc90a7e052cb3892105d"
+    },
+    "isaac/M-GS-new/package_receipt.json": {
+      "bytes": 1759,
+      "sha256": "7a398d0e6c3027e6d851090ce2cd9b547a5e8f381e7422ca12a7b28c8406a683"
+    },
+    "isaac/M-GS-new/replay.json": {
+      "bytes": 402,
+      "sha256": "78ac5e45b45ca7684af074bcd51203a057e546e8a288ae370cede7ff95487a86"
+    },
+    "isaac/M-GS-new/robot_geometry.json": {
+      "bytes": 2613,
+      "sha256": "b72627a158b1bab0a8c1f3cad2c0e58ed961f3eb2bb0959e2ed78bb106010495"
+    },
+    "isaac/M-GS-new/robot_visual.usdc": {
+      "bytes": 3499973,
+      "sha256": "43293991069e044b165997efc91b195f5e16eb621ddfea885ba9e4f4db4df6cc"
+    },
+    "isaac/M-GS-new/route.json": {
+      "bytes": 4987,
+      "sha256": "f1475d5a5a81242a6954f969ed4ada4b274a97f40a978e0e36f83483c916c3ba"
+    },
+    "isaac/M-GS-new/route_overlay.usdc": {
+      "bytes": 1136,
+      "sha256": "445ad07ac2f804ad8e370e06bce7629b342717dbb18924d7a5215542ebd4566f"
+    },
+    "isaac/M-GS-new/scene.usda": {
+      "bytes": 401,
+      "sha256": "2cfbcda84d94fe236727c25f606668a036449a5ea67d5f47947ecb70ce3f91a4"
+    },
+    "isaac/M-GS-new/survey_film.json": {
+      "bytes": 3676,
+      "sha256": "73b3a52c325c1d931f61f1d320f939f4c54090dca60dd3a505f4f2a6a5f6f166"
+    },
+    "isaac/M-GS-new/survey_visual.usdc": {
+      "bytes": 28828917,
+      "sha256": "a5b9fc59fc6621c0f71cc3efc67798542f20c35007a8fb7c7f9e8bccc3c97c6f"
+    },
+    "isaac/M-GS-new/tum_patrol.usda": {
+      "bytes": 401,
+      "sha256": "2cfbcda84d94fe236727c25f606668a036449a5ea67d5f47947ecb70ce3f91a4"
+    },
+    "isaac/M-RGB/appearance.png": {
+      "bytes": 25551622,
+      "sha256": "4d19337ccc64d401e40ca56f4fc91238daa305869a9dd345ef79e43e2dc79c85"
+    },
+    "isaac/M-RGB/burger_dynamics.usda": {
+      "bytes": 10889,
+      "sha256": "929e0180f277ca0950b03cad22796fbb888065157166cf93825e5430b1f732bc"
+    },
+    "isaac/M-RGB/costmap.npz": {
+      "bytes": 7310,
+      "sha256": "ec8f499d4dfacbe31ad7ad18a4d52e8dffa290ad3d7fa2e76d5e69a60a4517c0"
+    },
+    "isaac/M-RGB/dynamic_scene.usdc": {
+      "bytes": 2434006,
+      "sha256": "362a1f886080ad35988d22055e91bb0e89c1155599a03e2beda2f4b5f9cd1b50"
+    },
+    "isaac/M-RGB/measured_collision.usdc": {
+      "bytes": 496447,
+      "sha256": "edfb4c02d5c652e891081c967cefa677c0a71995bf0b95c41bbee1de2ea2ad7d"
+    },
+    "isaac/M-RGB/model.json": {
+      "bytes": 2956,
+      "sha256": "272d506117870acef1474aaa17054cf54b89bbd27d5ecc90a7e052cb3892105d"
+    },
+    "isaac/M-RGB/package_receipt.json": {
+      "bytes": 1756,
+      "sha256": "d9bc28ef256a09e5724dadd1c03e76728bf8f47b567a42e87760def534f8d9c7"
+    },
+    "isaac/M-RGB/replay.json": {
+      "bytes": 402,
+      "sha256": "78ac5e45b45ca7684af074bcd51203a057e546e8a288ae370cede7ff95487a86"
+    },
+    "isaac/M-RGB/robot_geometry.json": {
+      "bytes": 2613,
+      "sha256": "b72627a158b1bab0a8c1f3cad2c0e58ed961f3eb2bb0959e2ed78bb106010495"
+    },
+    "isaac/M-RGB/robot_visual.usdc": {
+      "bytes": 3499973,
+      "sha256": "43293991069e044b165997efc91b195f5e16eb621ddfea885ba9e4f4db4df6cc"
+    },
+    "isaac/M-RGB/route.json": {
+      "bytes": 4987,
+      "sha256": "f1475d5a5a81242a6954f969ed4ada4b274a97f40a978e0e36f83483c916c3ba"
+    },
+    "isaac/M-RGB/route_overlay.usdc": {
+      "bytes": 1136,
+      "sha256": "445ad07ac2f804ad8e370e06bce7629b342717dbb18924d7a5215542ebd4566f"
+    },
+    "isaac/M-RGB/scene.usda": {
+      "bytes": 401,
+      "sha256": "2cfbcda84d94fe236727c25f606668a036449a5ea67d5f47947ecb70ce3f91a4"
+    },
+    "isaac/M-RGB/survey_film.json": {
+      "bytes": 3676,
+      "sha256": "73b3a52c325c1d931f61f1d320f939f4c54090dca60dd3a505f4f2a6a5f6f166"
+    },
+    "isaac/M-RGB/survey_visual.usdc": {
+      "bytes": 28828917,
+      "sha256": "a5b9fc59fc6621c0f71cc3efc67798542f20c35007a8fb7c7f9e8bccc3c97c6f"
+    },
+    "isaac/M-RGB/tum_patrol.usda": {
+      "bytes": 401,
+      "sha256": "2cfbcda84d94fe236727c25f606668a036449a5ea67d5f47947ecb70ce3f91a4"
+    },
+    "isaac/RGB-color/appearance.png": {
+      "bytes": 25405316,
+      "sha256": "fd4fe0efa687e7aa5f20c5804ea928c1b938e33ee5aa98b61aa1713361a516a1"
+    },
+    "isaac/RGB-color/burger_dynamics.usda": {
+      "bytes": 10889,
+      "sha256": "929e0180f277ca0950b03cad22796fbb888065157166cf93825e5430b1f732bc"
+    },
+    "isaac/RGB-color/costmap.npz": {
+      "bytes": 7310,
+      "sha256": "ec8f499d4dfacbe31ad7ad18a4d52e8dffa290ad3d7fa2e76d5e69a60a4517c0"
+    },
+    "isaac/RGB-color/dynamic_scene.usdc": {
+      "bytes": 2434006,
+      "sha256": "362a1f886080ad35988d22055e91bb0e89c1155599a03e2beda2f4b5f9cd1b50"
+    },
+    "isaac/RGB-color/measured_collision.usdc": {
+      "bytes": 496447,
+      "sha256": "edfb4c02d5c652e891081c967cefa677c0a71995bf0b95c41bbee1de2ea2ad7d"
+    },
+    "isaac/RGB-color/model.json": {
+      "bytes": 2956,
+      "sha256": "272d506117870acef1474aaa17054cf54b89bbd27d5ecc90a7e052cb3892105d"
+    },
+    "isaac/RGB-color/package_receipt.json": {
+      "bytes": 1764,
+      "sha256": "a520ef2ade0bff25f92b311ee57a770f96b80388746f933a7ff3bd63df2dff3c"
+    },
+    "isaac/RGB-color/replay.json": {
+      "bytes": 402,
+      "sha256": "78ac5e45b45ca7684af074bcd51203a057e546e8a288ae370cede7ff95487a86"
+    },
+    "isaac/RGB-color/robot_geometry.json": {
+      "bytes": 2613,
+      "sha256": "b72627a158b1bab0a8c1f3cad2c0e58ed961f3eb2bb0959e2ed78bb106010495"
+    },
+    "isaac/RGB-color/robot_visual.usdc": {
+      "bytes": 3499973,
+      "sha256": "43293991069e044b165997efc91b195f5e16eb621ddfea885ba9e4f4db4df6cc"
+    },
+    "isaac/RGB-color/route.json": {
+      "bytes": 4987,
+      "sha256": "f1475d5a5a81242a6954f969ed4ada4b274a97f40a978e0e36f83483c916c3ba"
+    },
+    "isaac/RGB-color/route_overlay.usdc": {
+      "bytes": 1136,
+      "sha256": "445ad07ac2f804ad8e370e06bce7629b342717dbb18924d7a5215542ebd4566f"
+    },
+    "isaac/RGB-color/scene.usda": {
+      "bytes": 401,
+      "sha256": "2cfbcda84d94fe236727c25f606668a036449a5ea67d5f47947ecb70ce3f91a4"
+    },
+    "isaac/RGB-color/survey_film.json": {
+      "bytes": 3676,
+      "sha256": "73b3a52c325c1d931f61f1d320f939f4c54090dca60dd3a505f4f2a6a5f6f166"
+    },
+    "isaac/RGB-color/survey_visual.usdc": {
+      "bytes": 28829240,
+      "sha256": "c6cb519da023059ce775e53619d7e40d773f7a81707eb7e415a8365363fb35b9"
+    },
+    "isaac/RGB-color/tum_patrol.usda": {
+      "bytes": 401,
+      "sha256": "2cfbcda84d94fe236727c25f606668a036449a5ea67d5f47947ecb70ce3f91a4"
+    },
+    "media/RGB-color-native.mp4": {
+      "bytes": 5143281,
+      "sha256": "811e4261c5378609a44f2ccfc0df68a9a6e04f9421d737edca218c5e9eac2ce8"
+    },
+    "media/gs.mp4": {
+      "bytes": 4273973,
+      "sha256": "ce3132f90b636609aa52032707b12b2a5c975513b30d6f6a5133116809353753"
+    },
+    "media/pair.mp4": {
+      "bytes": 3805117,
+      "sha256": "eb6c66d25be51aa58c5dae5058d3a849ec34bc78b479b4e215f8f76922cf79db"
+    },
+    "media/reconstruction.mp4": {
+      "bytes": 2397126,
+      "sha256": "5b27b3a3d64b48aef8b7cec1da8d459e881ebc877176f11485993971978ed606"
+    },
+    "media/rgb.mp4": {
+      "bytes": 5211959,
+      "sha256": "32ff4719111a8895d5a6ee00fd5e91e3c80be199fb357c7ee0e5b9f31d28631a"
+    },
+    "model/best_full_gaussians.ply": {
+      "bytes": 371428156,
+      "sha256": "ce39c5c9d67ab4309da75e58ce6b666365b6b9037594cd288aebc4e1ed23d287"
+    },
+    "model/camera_and_scale.json": {
+      "bytes": 145361,
+      "sha256": "bbd2565a58c32a8d08ed2e2d6043462cd2496ce2f3daf49d1f79e286b3cce3b2"
+    },
+    "model/cameras.npz": {
+      "bytes": 70124,
+      "sha256": "7a585ac3beb402c3fc5e3e195a380bde48ac53fcb5243543efedfcd4d52b7322"
+    },
+    "takes/M-GS-new/capture_receipt.json": {
+      "bytes": 789,
+      "sha256": "c04f1f69d5d89d201ac04eed294eba5d74bdfaee8864dbb6c2509646562a9837"
+    },
+    "takes/M-GS-new/contacts_tum_patrol.csv": {
+      "bytes": 6980681,
+      "sha256": "9f289d93c5f5dbd9c036c090f0fa5630044c76f54e836c88360559390ee40bc5"
+    },
+    "takes/M-GS-new/film_config.json": {
+      "bytes": 146039,
+      "sha256": "962dd74dbbda940883bad66ca088ab9be3e517eb784305133c929bd0099484e7"
+    },
+    "takes/M-GS-new/native_frames.jsonl": {
+      "bytes": 2488639,
+      "sha256": "39166e11d25910c599c3ac3323d1b4a9f5b9f08f935fccab678a8f07c145781d"
+    },
+    "takes/M-GS-new/physics_validation.json": {
+      "bytes": 7814,
+      "sha256": "465fe17f1f7f48d59a0e4353fcdd5767425d852a08dc3532427b29ec8a510e16"
+    },
+    "takes/M-GS-new/rigid_link_poses.jsonl": {
+      "bytes": 1600879,
+      "sha256": "1e24fcd80edf7a179097250ec0de22ca85febe1665ea25cc4f611ca38babc1a7"
+    },
+    "takes/M-GS-new/trajectory_tum_patrol.csv": {
+      "bytes": 2130362,
+      "sha256": "0a2015359411246d2213b7877062574a4a1bdd24deb097934c81a07a8d20b59a"
+    },
+    "takes/M-RGB/capture_receipt.json": {
+      "bytes": 786,
+      "sha256": "75efe359abfb3554ae4aee8fa753822dad160026e10fc092f7600e7c31c5f789"
+    },
+    "takes/M-RGB/contacts_tum_patrol.csv": {
+      "bytes": 6980681,
+      "sha256": "9f289d93c5f5dbd9c036c090f0fa5630044c76f54e836c88360559390ee40bc5"
+    },
+    "takes/M-RGB/film_config.json": {
+      "bytes": 146036,
+      "sha256": "5b66090eb349c02e4a14418bb66dd16ddaff868d2323fd2ab0dd070b562affa8"
+    },
+    "takes/M-RGB/native_frames.jsonl": {
+      "bytes": 2488663,
+      "sha256": "09ab88a2fbb8e0c42f471521d12adec7e9ebc3e730a0dab17c5f38135aa83652"
+    },
+    "takes/M-RGB/physics_validation.json": {
+      "bytes": 7814,
+      "sha256": "a7e1e63305395bbb078c836bf498a34658a70b80fab04d4a3b20c9791f220fc4"
+    },
+    "takes/M-RGB/rigid_link_poses.jsonl": {
+      "bytes": 1600879,
+      "sha256": "1e24fcd80edf7a179097250ec0de22ca85febe1665ea25cc4f611ca38babc1a7"
+    },
+    "takes/M-RGB/trajectory_tum_patrol.csv": {
+      "bytes": 2130362,
+      "sha256": "0a2015359411246d2213b7877062574a4a1bdd24deb097934c81a07a8d20b59a"
+    },
+    "takes/RGB-color/capture_receipt.json": {
+      "bytes": 795,
+      "sha256": "6e1f9e4d80ba143bea4e45c690f24083eef5d29c66a6c61be8d81e3ed13d3f4e"
+    },
+    "takes/RGB-color/contacts_tum_patrol.csv": {
+      "bytes": 6980681,
+      "sha256": "9f289d93c5f5dbd9c036c090f0fa5630044c76f54e836c88360559390ee40bc5"
+    },
+    "takes/RGB-color/film_config.json": {
+      "bytes": 146045,
+      "sha256": "acc48a8436b5e4a7d11c873f9bb2c5aa8dea755f32e727d27e5f5d811a03343c"
+    },
+    "takes/RGB-color/native_frames.jsonl": {
+      "bytes": 2488667,
+      "sha256": "47b11797ef7fa40f6711883ffe193e9bc0baf41d3c28c7234a87082c837ce22a"
+    },
+    "takes/RGB-color/physics_validation.json": {
+      "bytes": 7819,
+      "sha256": "86d73eafe403a03072f8285e48e9fa3a8db9368354003287a194454e8659e19c"
+    },
+    "takes/RGB-color/rigid_link_poses.jsonl": {
+      "bytes": 1600879,
+      "sha256": "1e24fcd80edf7a179097250ec0de22ca85febe1665ea25cc4f611ca38babc1a7"
+    },
+    "takes/RGB-color/trajectory_tum_patrol.csv": {
+      "bytes": 2130362,
+      "sha256": "0a2015359411246d2213b7877062574a4a1bdd24deb097934c81a07a8d20b59a"
+    }
+  },
+  "offline_zip": {
+    "path": "/home/dongxianghong/projects/fly2twin_work/phase11_tum_pipeline_quality_20261212/run_001/fly2twin_phase11_offline.zip",
+    "bytes": 506260717,
+    "sha256": "3c33060a75ae105d68fe35595e148ba1406b1455aeb474db0e1a043a5a4f0513"
+  }
+}

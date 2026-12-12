@@ -1,0 +1,17 @@
+flowchart TB
+    subgraph public["Fly2Twin 公开实现"]
+        direction TB
+        A["视频、清单或 ROS 采集"] --> B["位姿与深度后端"]
+        B --> C["融合、训练、评价、导出"]
+        C --> V["浏览器轨迹巡航<br/>相机与场景展示"]
+        C --> S["点云深度与 DiffDrone<br/>CPU 四旋翼闭环"]
+    end
+    subgraph tum["Freiburg1 Room 后端"]
+        direction TB
+        D["实测 RGB-D、动捕与重力"] --> E["固定光学相机与米制深度"]
+        E --> F["SH3 训练、PLY 重开<br/>复用投影与导出工具"]
+        E --> T["RGB-D 表面、观测地图"]
+        T --> H["新增 USD 材质、碰撞<br/>与轮式机器人"]
+        F -->|训练机位渲染| H
+        H --> I["Isaac 真实轮驱<br/>原生取帧与逐 tick 验收"]
+    end

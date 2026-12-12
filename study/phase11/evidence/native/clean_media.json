@@ -1,0 +1,56 @@
+{
+  "arm": "RGB-color",
+  "renderer": "Isaac Sim 5.0.0 native Hydra RTX viewport LdrColor",
+  "native_clean": {
+    "file": "native_clean.mp4",
+    "sha256": "811e4261c5378609a44f2ccfc0df68a9a6e04f9421d737edca218c5e9eac2ce8",
+    "decoded_frames": 602,
+    "full_decode": "PASS",
+    "pts_equal_solver_ticks_divided_by_120": true,
+    "codec_name": "h264",
+    "width": 1920,
+    "height": 1080,
+    "pix_fmt": "yuv420p",
+    "avg_frame_rate": "30/1",
+    "time_base": "1/15360",
+    "duration": "20.066667"
+  },
+  "capture_receipt_sha256": "6e1f9e4d80ba143bea4e45c690f24083eef5d29c66a6c61be8d81e3ed13d3f4e",
+  "audit_sha256": "920fe21c0db8d9ccf8f5731e3395261fed09a7761cc12e74332e18d28f8b2711",
+  "motion_m": 1.5171121611580691,
+  "source_images": "/home/dongxianghong/projects/fly2twin_work/phase11_tum_pipeline_quality_20261212/run_001/native/RGB-color-film/frames",
+  "frame_manifest": "/home/dongxianghong/projects/fly2twin_work/phase11_tum_pipeline_quality_20261212/run_001/native/RGB-color-film/native_frames.jsonl",
+  "lighting_ab": {
+    "file": "native_lighting_ab.webp",
+    "sha256": "19713923317fd70a9a429f5b3ddd55cd41706fc878438c955123fffaf000f45f",
+    "source_scene": "/home/dongxianghong/projects/fly2twin_work/phase11_tum_pipeline_quality_20261212/run_001/native/RGB-color-film",
+    "same_tick_camera_rgb_controls": [
+      0,
+      312,
+      1600
+    ]
+  },
+  "framing_ab": {
+    "file": "native_framing_ab.webp",
+    "sha256": "d46a18e05c34710f44998fe393ac65fcb46c9a2915aed7c395e9693d8b63c575",
+    "tick": 312,
+    "wide_file": "controls/000078_original_wide_diagnostic.png",
+    "presentation_file": "frames/000078.png",
+    "wide_supported_screen_fraction": 0.8194490518420875,
+    "presentation_supported_screen_fraction": 0.9956510491733003
+  },
+  "technical": {
+    "file": "native_technical.mp4",
+    "sha256": "d108bd214ef70d4481710ad9cef701ec9f40268ab565a7af4bccaa640171d44b",
+    "decoded_frames": 602,
+    "full_decode": "PASS",
+    "pts_equal_solver_ticks_divided_by_120": true,
+    "codec_name": "h264",
+    "width": 1920,
+    "height": 1080,
+    "pix_fmt": "yuv420p",
+    "avg_frame_rate": "30/1",
+    "time_base": "1/15360",
+    "duration": "20.066667"
+  }
+}

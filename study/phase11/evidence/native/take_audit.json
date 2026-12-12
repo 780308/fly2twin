@@ -1,0 +1,257 @@
+{
+  "status": "PASS",
+  "arm": "RGB-color",
+  "source": "/home/dongxianghong/projects/fly2twin_work/phase11_tum_pipeline_quality_20261212/run_001/native/RGB-color-film",
+  "frames": 602,
+  "first_tick": 0,
+  "last_tick": 2404,
+  "original_rigid_contact_trajectory_hash_matches": {
+    "trajectory_tum_patrol.csv": true,
+    "contacts_tum_patrol.csv": true,
+    "rigid_link_poses.jsonl": true
+  },
+  "path_length_m": 1.5171121611580691,
+  "paired_native_optics_and_solve_exact": true,
+  "tests": {
+    "decoded_native_images": true,
+    "valid_native_pixels": true,
+    "unique_image_hashes": true,
+    "cad_visibility_p05": true,
+    "cad_visibility_minimum": true,
+    "atlas_assigned_supported_env_fraction": true,
+    "robot_native_visibility_controls": true,
+    "room_native_visibility_control": true,
+    "cad_never_clipped": true,
+    "cad_height_at_least_80px": true,
+    "original_diagnostic_camera": true
+  },
+  "distributions": {
+    "cad_visible_px": {
+      "min": 10843.0,
+      "p05": 10984.1,
+      "p50": 15422.5,
+      "p95": 42071.25,
+      "max": 48113.0
+    },
+    "cad_visible_fraction": {
+      "min": 1.0,
+      "p05": 1.0,
+      "p50": 1.0,
+      "p95": 1.0,
+      "max": 1.0
+    },
+    "cad_clipped_px": {
+      "min": 0.0,
+      "p05": 0.0,
+      "p50": 0.0,
+      "p95": 0.0,
+      "max": 0.0
+    },
+    "cad_visible_height_px": {
+      "min": 129.0,
+      "p05": 132.0,
+      "p50": 152.0,
+      "p95": 277.94999999999993,
+      "max": 298.0
+    },
+    "cad_edge_clearance_px": {
+      "min": 10.0,
+      "p05": 10.0,
+      "p50": 168.0,
+      "p95": 346.0,
+      "max": 357.0
+    },
+    "supported_screen_fraction": {
+      "min": 0.9258754082086877,
+      "p05": 0.9762317096279804,
+      "p50": 0.9784841832325033,
+      "p95": 0.9963626889697513,
+      "max": 0.9965671693159414
+    },
+    "supported_screen_with_robot_fraction": {
+      "min": 0.9067756558641975,
+      "p05": 0.9606700183256173,
+      "p50": 0.9727457079475308,
+      "p95": 0.9793985821759259,
+      "max": 0.9796532600308642
+    },
+    "atlas_screen_fraction": {
+      "min": 0.9073238252059262,
+      "p05": 0.9620057808043082,
+      "p50": 0.9730023716390277,
+      "p95": 0.9930608530902039,
+      "max": 0.9930618115229434
+    },
+    "rgb_std": {
+      "min": 75.67896270751953,
+      "p05": 77.61959648132324,
+      "p50": 86.95399856567383,
+      "p95": 87.04692611694335,
+      "max": 87.05216979980469
+    }
+  },
+  "cad_clipped_frames": 0,
+  "coverage_totals": {
+    "environment_px": 1236549940,
+    "supported_px": 1211815340,
+    "atlas_assigned_px": 1204288325,
+    "assigned_over_supported_fraction": 0.9937886452237846,
+    "minimum_per_frame_assigned_over_supported_fraction": 0.9790064930460591,
+    "supported_over_non_cad_output_fraction": 0.9799970877035504
+  },
+  "controls": [
+    {
+      "tick": 0,
+      "visible_cad_px": 35337,
+      "source_cad_p10_p50_p90_luma_8bit": [
+        4.8595999999999995,
+        30.3662,
+        179.0136
+      ],
+      "in_silhouette_original_changed12_fraction": 0.997113507088887,
+      "in_silhouette_restored_changed12_fraction": 0.997707785041175,
+      "restored_to_original_inside_cad_mae8": 4.701842261652093,
+      "robot_visible": "frames/000000.png",
+      "robot_hidden": "controls/000000_robot_hidden.png",
+      "robot_restored": "controls/000000_robot_restored.png",
+      "lighting_control": {
+        "historical_cad_p10_p50_p90_luma_8bit": [
+          3.0722,
+          8.8596,
+          49.6344
+        ],
+        "route_cad_p10_p50_p90_luma_8bit": [
+          3.8596,
+          25.0298,
+          173.4388
+        ],
+        "outside_cad_changed12_fraction": 6.770470739055755e-05,
+        "historical": "controls/000000_historical_lights.png",
+        "route": "controls/000000_route_lights.png"
+      },
+      "room_hidden": "controls/000000_room_hidden.png",
+      "room_restored": "controls/000000_room_restored.png",
+      "room_changed12_fraction": 0.6149932484567902
+    },
+    {
+      "tick": 312,
+      "visible_cad_px": 44145,
+      "source_cad_p10_p50_p90_luma_8bit": [
+        5.8596,
+        32.574799999999996,
+        183.5964
+      ],
+      "in_silhouette_original_changed12_fraction": 0.9929097293011666,
+      "in_silhouette_restored_changed12_fraction": 0.9895344886170574,
+      "restored_to_original_inside_cad_mae8": 5.159225280326198,
+      "robot_visible": "frames/000078.png",
+      "robot_hidden": "controls/000078_robot_hidden.png",
+      "robot_restored": "controls/000078_robot_restored.png",
+      "lighting_control": {
+        "historical_cad_p10_p50_p90_luma_8bit": [
+          3.7874,
+          10.7192,
+          51.843
+        ],
+        "route_cad_p10_p50_p90_luma_8bit": [
+          3.8596,
+          24.5748,
+          174.3786
+        ],
+        "outside_cad_changed12_fraction": 7.785341384756006e-05,
+        "historical": "controls/000078_historical_lights.png",
+        "route": "controls/000078_route_lights.png"
+      },
+      "wide_diagnostic": {
+        "wide_file": "controls/000078_original_wide_diagnostic.png",
+        "presentation_file": "frames/000078.png",
+        "wide_supported_screen_fraction": 0.8194490518420875,
+        "presentation_supported_screen_fraction": 0.9956510491733003
+      }
+    },
+    {
+      "tick": 440,
+      "visible_cad_px": 37910,
+      "source_cad_p10_p50_p90_luma_8bit": [
+        4.7874,
+        19.647,
+        159.4296
+      ],
+      "in_silhouette_original_changed12_fraction": 0.9875494592455817,
+      "in_silhouette_restored_changed12_fraction": 0.9849116328145608,
+      "restored_to_original_inside_cad_mae8": 3.3813241888683723,
+      "robot_visible": "frames/000110.png",
+      "robot_hidden": "controls/000110_robot_hidden.png",
+      "robot_restored": "controls/000110_robot_restored.png"
+    },
+    {
+      "tick": 660,
+      "visible_cad_px": 10885,
+      "source_cad_p10_p50_p90_luma_8bit": [
+        3.8596,
+        17.5066,
+        120.44204000000005
+      ],
+      "in_silhouette_original_changed12_fraction": 0.9856683509416628,
+      "in_silhouette_restored_changed12_fraction": 0.9855764813964171,
+      "restored_to_original_inside_cad_mae8": 5.137620578778135,
+      "robot_visible": "frames/000165.png",
+      "robot_hidden": "controls/000165_robot_hidden.png",
+      "robot_restored": "controls/000165_robot_restored.png"
+    },
+    {
+      "tick": 1600,
+      "visible_cad_px": 13820,
+      "source_cad_p10_p50_p90_luma_8bit": [
+        4.8595999999999995,
+        17.927799999999998,
+        136.9342
+      ],
+      "in_silhouette_original_changed12_fraction": 0.9712011577424023,
+      "in_silhouette_restored_changed12_fraction": 0.9793053545586107,
+      "restored_to_original_inside_cad_mae8": 10.258321273516643,
+      "robot_visible": "frames/000400.png",
+      "robot_hidden": "controls/000400_robot_hidden.png",
+      "robot_restored": "controls/000400_robot_restored.png",
+      "lighting_control": {
+        "historical_cad_p10_p50_p90_luma_8bit": [
+          4.8595999999999995,
+          15.719199999999999,
+          77.96662000000003
+        ],
+        "route_cad_p10_p50_p90_luma_8bit": [
+          4.8595999999999995,
+          17.5788,
+          123.09998000000002
+        ],
+        "outside_cad_changed12_fraction": 2.039052714367554e-05,
+        "historical": "controls/000400_historical_lights.png",
+        "route": "controls/000400_route_lights.png"
+      }
+    }
+  ],
+  "unique_image_hashes": 602,
+  "input_sha256": {
+    "mesh": "d458d60651ba3684fec98a2b730be7d0d0c3ab7833905f431fc682937401de9c",
+    "layout": "ce8eb8d3b0f7471ff388281f32bbf0efd397e3412e66d741476b34dc97f4165c",
+    "cad": "b7341f8e1e78e85977b6db514eed91ecb56b8e0fa1d4447ed731a6196e858e70"
+  },
+  "geometry_method": "First ray hit of each 1920x1080 pixel through actual Hydra matrices. Room uses the measured TSDF faces in atlas order. Burger uses rigid-link CAD and world solver poses. Support sphere tessellated at resolution 16.",
+  "coverage_denominator": "Every non-CAD output pixel. Out-of-survey and unhit pixels remain in the denominator. Assigned and all training-supported face counts are recorded separately.",
+  "visibility_denominator": "Rendered CAD-only silhouette on the full camera pixel grid expanded to its projected bounds. Reported separately for cropping and measured environment depth occlusion.",
+  "static_environment_temporal": {
+    "paired_adjacent_frames": 491,
+    "sampled_pixels_total": 60510353,
+    "mean_pair_mae_rgb_8bit": 0.043375124675234675,
+    "p95_pair_mae_rgb_8bit": 0.03805000670389544,
+    "worst": {
+      "first_tick": 0,
+      "last_tick": 4,
+      "shot": "survey_275",
+      "sampled_px": 122416,
+      "mean_abs_rgb_delta_8bit": 3.9988182372674594,
+      "rgb_any_channel_changed12_fraction": 0.08868938700823421
+    },
+    "mask": "Adjacent identical Hydra cameras. A 4x4 native-pixel grid sampled on training-supported atlas faces, excluding both CAD bounds and a 32-pixel guard. Moving camera pairs excluded."
+  }
+}

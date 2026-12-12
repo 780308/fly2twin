@@ -1,0 +1,220 @@
+{
+  "frames_each": 602,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "start_tick": 0,
+  "last_recorded_tick": 2404,
+  "recorded_seconds": 20.066666666666666,
+  "recording_modes": [
+    "record",
+    "record-only"
+  ],
+  "motion": {
+    "path_length_m": 1.5171121611580691,
+    "tracking_rmse_m": 0.006055398567245797,
+    "min_map_swept_clearance_m": 0.14509195219299376,
+    "end_error_m": 0.01379981845050872,
+    "contact_rows": 29747,
+    "physics_ticks": 2408,
+    "guard_stops": 0,
+    "collision_events": 0,
+    "final_phase": "brake",
+    "final_half_second_peak_speed_m_s": 0.0007778379486379003,
+    "identical_raw_physics_file_sha256": {
+      "trajectory_tum_patrol.csv": "0a2015359411246d2213b7877062574a4a1bdd24deb097934c81a07a8d20b59a",
+      "contacts_tum_patrol.csv": "9f289d93c5f5dbd9c036c090f0fa5630044c76f54e836c88360559390ee40bc5",
+      "rigid_link_poses.jsonl": "1e24fcd80edf7a179097250ec0de22ca85febe1665ea25cc4f611ca38babc1a7"
+    },
+    "motion_source": "Phase VI force drives and measured rigid-body state; authored pose only during setup"
+  },
+  "stage": {
+    "same_surface_vertices_faces_uv": true,
+    "sRGB_emissive_network": true,
+    "matching_recorded_assets": {
+      "appearance.png": "fd4fe0efa687e7aa5f20c5804ea928c1b938e33ee5aa98b61aa1713361a516a1",
+      "burger_dynamics.usda": "929e0180f277ca0950b03cad22796fbb888065157166cf93825e5430b1f732bc",
+      "costmap.npz": "ec8f499d4dfacbe31ad7ad18a4d52e8dffa290ad3d7fa2e76d5e69a60a4517c0",
+      "dynamic_scene.usdc": "362a1f886080ad35988d22055e91bb0e89c1155599a03e2beda2f4b5f9cd1b50",
+      "measured_collision.usdc": "edfb4c02d5c652e891081c967cefa677c0a71995bf0b95c41bbee1de2ea2ad7d",
+      "model.json": "272d506117870acef1474aaa17054cf54b89bbd27d5ecc90a7e052cb3892105d",
+      "replay.json": "78ac5e45b45ca7684af074bcd51203a057e546e8a288ae370cede7ff95487a86",
+      "robot_geometry.json": "b72627a158b1bab0a8c1f3cad2c0e58ed961f3eb2bb0959e2ed78bb106010495",
+      "robot_visual.usdc": "43293991069e044b165997efc91b195f5e16eb621ddfea885ba9e4f4db4df6cc",
+      "route.json": "f1475d5a5a81242a6954f969ed4ada4b274a97f40a978e0e36f83483c916c3ba",
+      "route_overlay.usdc": "445ad07ac2f804ad8e370e06bce7629b342717dbb18924d7a5215542ebd4566f",
+      "scene.usda": "2cfbcda84d94fe236727c25f606668a036449a5ea67d5f47947ecb70ce3f91a4",
+      "survey_film.json": "73b3a52c325c1d931f61f1d320f939f4c54090dca60dd3a505f4f2a6a5f6f166",
+      "survey_visual.usdc": "c6cb519da023059ce775e53619d7e40d773f7a81707eb7e415a8365363fb35b9",
+      "tum_patrol.usda": "2cfbcda84d94fe236727c25f606668a036449a5ea67d5f47947ecb70ce3f91a4"
+    },
+    "changed_files": [
+      "appearance.png",
+      "survey_visual.usdc"
+    ],
+    "history_assets": {
+      "appearance.png": "4d19337ccc64d401e40ca56f4fc91238daa305869a9dd345ef79e43e2dc79c85",
+      "burger_dynamics.usda": "929e0180f277ca0950b03cad22796fbb888065157166cf93825e5430b1f732bc",
+      "costmap.npz": "ec8f499d4dfacbe31ad7ad18a4d52e8dffa290ad3d7fa2e76d5e69a60a4517c0",
+      "dynamic_scene.usdc": "362a1f886080ad35988d22055e91bb0e89c1155599a03e2beda2f4b5f9cd1b50",
+      "measured_collision.usdc": "edfb4c02d5c652e891081c967cefa677c0a71995bf0b95c41bbee1de2ea2ad7d",
+      "model.json": "272d506117870acef1474aaa17054cf54b89bbd27d5ecc90a7e052cb3892105d",
+      "replay.json": "78ac5e45b45ca7684af074bcd51203a057e546e8a288ae370cede7ff95487a86",
+      "robot_geometry.json": "b72627a158b1bab0a8c1f3cad2c0e58ed961f3eb2bb0959e2ed78bb106010495",
+      "robot_visual.usdc": "43293991069e044b165997efc91b195f5e16eb621ddfea885ba9e4f4db4df6cc",
+      "route.json": "f1475d5a5a81242a6954f969ed4ada4b274a97f40a978e0e36f83483c916c3ba",
+      "route_overlay.usdc": "445ad07ac2f804ad8e370e06bce7629b342717dbb18924d7a5215542ebd4566f",
+      "scene.usda": "2cfbcda84d94fe236727c25f606668a036449a5ea67d5f47947ecb70ce3f91a4",
+      "survey_film.json": "73b3a52c325c1d931f61f1d320f939f4c54090dca60dd3a505f4f2a6a5f6f166",
+      "survey_visual.usdc": "a5b9fc59fc6621c0f71cc3efc67798542f20c35007a8fb7c7f9e8bccc3c97c6f",
+      "tum_patrol.usda": "2cfbcda84d94fe236727c25f606668a036449a5ea67d5f47947ecb70ce3f91a4"
+    }
+  },
+  "render_pair_optical_pose_and_settings_identical": true,
+  "frame_ledgers": [
+    {
+      "path": "/home/dongxianghong/projects/fly2twin_work/phase10_tum_quality_20261212/run_001/film/formal/attempts/20261212T044819984248030-record-M-RGB/native_frames.jsonl",
+      "sha256": "09ab88a2fbb8e0c42f471521d12adec7e9ebc3e730a0dab17c5f38135aa83652"
+    },
+    {
+      "path": "/home/dongxianghong/projects/fly2twin_work/phase11_tum_pipeline_quality_20261212/run_001/native/RGB-color-film/native_frames.jsonl",
+      "sha256": "47b11797ef7fa40f6711883ffe193e9bc0baf41d3c28c7234a87082c837ce22a"
+    }
+  ],
+  "candidate_capture": {
+    "path": "/home/dongxianghong/projects/fly2twin_work/phase11_tum_pipeline_quality_20261212/run_001/native/RGB-color-film/capture_receipt.json",
+    "sha256": "6e1f9e4d80ba143bea4e45c690f24083eef5d29c66a6c61be8d81e3ed13d3f4e"
+  },
+  "historical_visibility_bounds": {
+    "path": "/home/dongxianghong/projects/fly2twin_work/phase10_tum_quality_20261212/run_001/film/formal/attempts/20261212T045222533796777-verify-M-RGB/audit/frame_visibility.csv",
+    "sha256": "d6a14f0158f633d1e156e6f877545bf5f673d576cf6a754b9aeca1ca031a42ad"
+  },
+  "tsdf": {
+    "path": "/home/dongxianghong/projects/fly2twin_work/phase2_20261201/m6_public_rgbd_01/survey/registered_rgbd_tsdf.ply",
+    "sha256": "d458d60651ba3684fec98a2b730be7d0d0c3ab7833905f431fc682937401de9c"
+  },
+  "layout": {
+    "path": "/home/dongxianghong/projects/fly2twin_work/phase10_tum_quality_20261212/run_001/display/atlas_final/layout.npz",
+    "sha256": "ce8eb8d3b0f7471ff388281f32bbf0efd397e3412e66d741476b34dc97f4165c"
+  },
+  "same_tick_frame_mean_MAE8": 3.117243478207928,
+  "max_same_tick_frame_MAE8": {
+    "index": 1,
+    "tick": 4,
+    "time_s": 0.03333333333333333,
+    "phase": "settle",
+    "shot": "survey_275",
+    "focal_mm": 29.53125,
+    "same_tick_rgb_mae8": 9.115858410493827,
+    "same_tick_fraction_any_channel_over12": 0.17118344907407407,
+    "baseline_sha256": "e5c4be963f86026c32870c05ddc80eb58323002166328516b4d7019a4f625550",
+    "candidate_sha256": "8872aa5bfe7751c42d9b577dc7c39729fad5d1db2b86a602d18b75f4e5c40bad"
+  },
+  "witness_ticks": [
+    {
+      "index": 0,
+      "tick": 0,
+      "time_s": 0.0,
+      "phase": "settle",
+      "shot": "survey_275",
+      "focal_mm": 29.53125,
+      "same_tick_rgb_mae8": 5.961465245627572,
+      "same_tick_fraction_any_channel_over12": 0.10052806712962963,
+      "baseline_sha256": "a2ddd56cb98178fed9c86b4133ae681a89b01ec3386228f333dab096b4d656fb",
+      "candidate_sha256": "1a69adcea20d75b98bc6508c03af6497204dd9e31915f2211799babdeeec5b0e"
+    },
+    {
+      "index": 1,
+      "tick": 4,
+      "time_s": 0.03333333333333333,
+      "phase": "settle",
+      "shot": "survey_275",
+      "focal_mm": 29.53125,
+      "same_tick_rgb_mae8": 9.115858410493827,
+      "same_tick_fraction_any_channel_over12": 0.17118344907407407,
+      "baseline_sha256": "e5c4be963f86026c32870c05ddc80eb58323002166328516b4d7019a4f625550",
+      "candidate_sha256": "8872aa5bfe7751c42d9b577dc7c39729fad5d1db2b86a602d18b75f4e5c40bad"
+    },
+    {
+      "index": 103,
+      "tick": 412,
+      "time_s": 3.433333333333333,
+      "phase": "drive",
+      "shot": "survey_transition",
+      "focal_mm": 42.86188014917127,
+      "same_tick_rgb_mae8": 5.262437146347737,
+      "same_tick_fraction_any_channel_over12": 0.09122154706790124,
+      "baseline_sha256": "e31516053a60eddbb09c6363a1d2531f9bfcf421292e23e39cb5f3c4b50db4e1",
+      "candidate_sha256": "90ae41f79c97f0cda0c9e55ace67a0271a9667e8fa2035faa721d8ec1029f5a6"
+    },
+    {
+      "index": 104,
+      "tick": 416,
+      "time_s": 3.466666666666667,
+      "phase": "drive",
+      "shot": "survey_transition",
+      "focal_mm": 43.037340138258855,
+      "same_tick_rgb_mae8": 5.184879918981482,
+      "same_tick_fraction_any_channel_over12": 0.0875612461419753,
+      "baseline_sha256": "9dbf3e0201be13112b4ad0f309ed61d8da20114a8027c47fc99d161d36c1d904",
+      "candidate_sha256": "abdee1790451ec242fc4d324eb68d3a3b27fa49ecc24e043af3cd717e696c9fc"
+    },
+    {
+      "index": 105,
+      "tick": 420,
+      "time_s": 3.5,
+      "phase": "drive",
+      "shot": "survey_transition",
+      "focal_mm": 43.18700331586098,
+      "same_tick_rgb_mae8": 5.1167327353395065,
+      "same_tick_fraction_any_channel_over12": 0.08922887731481481,
+      "baseline_sha256": "a4a26a80deb0f77b679346b6abc96f8d29d59e0dc5944b245d6d16484a6818aa",
+      "candidate_sha256": "21932ad160ebbcb620e9d445271f8e8373ebf630b2c621fcc5e9675440dd248e"
+    },
+    {
+      "index": 601,
+      "tick": 2404,
+      "time_s": 20.03333333333333,
+      "phase": "brake",
+      "shot": "survey_094",
+      "focal_mm": 29.53125,
+      "same_tick_rgb_mae8": 2.4388927469135804,
+      "same_tick_fraction_any_channel_over12": 0.034579957561728394,
+      "baseline_sha256": "c1c748a2c8cfcf012686f5a6869c2dfba2c4ebef5613cc6b6927a9b8eb1f0a11",
+      "candidate_sha256": "f2d4f253e0695ad129256e2640f5ad9df1077e4e7b5bd846fcb17fa01c20d0ad"
+    }
+  ],
+  "fixed_camera_temporal": {
+    "pairs": 491,
+    "moving_camera_pairs": 110,
+    "pixels": 60510353,
+    "first": {
+      "first_tick": 0,
+      "last_tick": 4,
+      "shot": "survey_275",
+      "sample_px": 122416,
+      "baseline_mae8": 0.24494619439724655,
+      "candidate_mae8": 3.9988182372674594,
+      "baseline_fraction_over12": 0.0028672722519932034,
+      "candidate_fraction_over12": 0.08868938700823421
+    },
+    "baseline_mean": 0.03631830756423206,
+    "candidate_mean": 0.043375124675234675,
+    "baseline_p95": 0.08671504624419517,
+    "candidate_p95": 0.03805000670389544,
+    "largest_candidate": {
+      "first_tick": 0,
+      "last_tick": 4,
+      "shot": "survey_275",
+      "sample_px": 122416,
+      "baseline_mae8": 0.24494619439724655,
+      "candidate_mae8": 3.9988182372674594,
+      "baseline_fraction_over12": 0.0028672722519932034,
+      "candidate_fraction_over12": 0.08868938700823421
+    }
+  },
+  "sampling": "All-frame same-tick metrics use 2,073,600 pixels. Within-film adjacent-pair temporal stats use only identical Hydra matrices, fixed measured/assigned TSDF rays every fourth pixel per axis, and omit the archived CAD boxes at both ticks plus 32px margins. Animation/moving camera pairs enter only the same-tick rows.",
+  "seconds": 68.44371993187815
+}

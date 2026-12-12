@@ -1,0 +1,3 @@
+2026-12-12T15:44:58Z [18,539ms] [Error] [carb.graphics-vulkan.plugin] Out of GPU memory allocating resource 'Tonemapping Output' [size: unknown]
+2026-12-12T15:44:58Z [18,539ms] [Error] [carb.graphics-vulkan.plugin] VkResult: ERROR_OUT_OF_DEVICE_MEMORY
+2026-12-12T15:44:58Z [18,546ms] [Error] [carb.graphics-vulkan.plugin] Out of GPU memory allocating resource 'Tonemapping Output' [size: unknown]

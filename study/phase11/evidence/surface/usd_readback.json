@@ -1,0 +1,103 @@
+{
+  "checks": {
+    "M-RGB/repack": {
+      "stage_sha256": "2cfbcda84d94fe236727c25f606668a036449a5ea67d5f47947ecb70ce3f91a4",
+      "visual_layer_sha256": "fce148a6f76173efd5418793b5983f51bcd9ac63d844b9a59fdd04da781faf99",
+      "texture_sha256": "8890f6b4d273cd3fba2dc055cd53f3ef81e56191b31c3d2ff59abd62c234b1c6",
+      "uv_length": 1803846,
+      "geometry_matches_C0": true,
+      "phys_material_route_layers_match_C0": true,
+      "texture_color_space": "sRGB"
+    },
+    "M-RGB/C-res": {
+      "stage_sha256": "2cfbcda84d94fe236727c25f606668a036449a5ea67d5f47947ecb70ce3f91a4",
+      "visual_layer_sha256": "612d2a2e6e58242deafee29ad2fdafdb6ed00267817ffb8fe04a2505b77a9f19",
+      "texture_sha256": "6b4c43c521806ba93c20509cde8ee9d5bac728359bf573a81a3cfc4a7e1f4f39",
+      "uv_length": 1803846,
+      "geometry_matches_C0": true,
+      "phys_material_route_layers_match_C0": true,
+      "texture_color_space": "sRGB"
+    },
+    "M-RGB/C-color": {
+      "stage_sha256": "2cfbcda84d94fe236727c25f606668a036449a5ea67d5f47947ecb70ce3f91a4",
+      "visual_layer_sha256": "c6cb519da023059ce775e53619d7e40d773f7a81707eb7e415a8365363fb35b9",
+      "texture_sha256": "fd4fe0efa687e7aa5f20c5804ea928c1b938e33ee5aa98b61aa1713361a516a1",
+      "uv_length": 1803846,
+      "geometry_matches_C0": true,
+      "phys_material_route_layers_match_C0": true,
+      "texture_color_space": "sRGB"
+    },
+    "M-RGB/C-source": {
+      "stage_sha256": "2cfbcda84d94fe236727c25f606668a036449a5ea67d5f47947ecb70ce3f91a4",
+      "visual_layer_sha256": "2c38beb8cac86e5fbe957cb5b4ae461ae212e72f9f6344232a982d095682699b",
+      "texture_sha256": "4d19337ccc64d401e40ca56f4fc91238daa305869a9dd345ef79e43e2dc79c85",
+      "uv_length": 1803846,
+      "geometry_matches_C0": true,
+      "phys_material_route_layers_match_C0": true,
+      "texture_color_space": "sRGB"
+    },
+    "H2/repack": {
+      "stage_sha256": "2cfbcda84d94fe236727c25f606668a036449a5ea67d5f47947ecb70ce3f91a4",
+      "visual_layer_sha256": "fce148a6f76173efd5418793b5983f51bcd9ac63d844b9a59fdd04da781faf99",
+      "texture_sha256": "778cc1a546dea362b1ff28a91a0487c20fa098798900119fb49c8f6dbb597b7a",
+      "uv_length": 1803846,
+      "geometry_matches_C0": true,
+      "phys_material_route_layers_match_C0": true,
+      "texture_color_space": "sRGB"
+    },
+    "H2/C-res": {
+      "stage_sha256": "2cfbcda84d94fe236727c25f606668a036449a5ea67d5f47947ecb70ce3f91a4",
+      "visual_layer_sha256": "612d2a2e6e58242deafee29ad2fdafdb6ed00267817ffb8fe04a2505b77a9f19",
+      "texture_sha256": "4aa2a2eceb34cb0d9457135abd048411cef71b121c22e56a89812ac4d6067499",
+      "uv_length": 1803846,
+      "geometry_matches_C0": true,
+      "phys_material_route_layers_match_C0": true,
+      "texture_color_space": "sRGB"
+    },
+    "H2/C-color": {
+      "stage_sha256": "2cfbcda84d94fe236727c25f606668a036449a5ea67d5f47947ecb70ce3f91a4",
+      "visual_layer_sha256": "c6cb519da023059ce775e53619d7e40d773f7a81707eb7e415a8365363fb35b9",
+      "texture_sha256": "560b79272309e68185e115a9087e33cb003092bea1eebd7ae05329f2302448d5",
+      "uv_length": 1803846,
+      "geometry_matches_C0": true,
+      "phys_material_route_layers_match_C0": true,
+      "texture_color_space": "sRGB"
+    },
+    "H2/C-source": {
+      "stage_sha256": "2cfbcda84d94fe236727c25f606668a036449a5ea67d5f47947ecb70ce3f91a4",
+      "visual_layer_sha256": "2c38beb8cac86e5fbe957cb5b4ae461ae212e72f9f6344232a982d095682699b",
+      "texture_sha256": "7b7692ae31b54455da25c42f14c51c8e142b2160f3902070acbe5f666840c152",
+      "uv_length": 1803846,
+      "geometry_matches_C0": true,
+      "phys_material_route_layers_match_C0": true,
+      "texture_color_space": "sRGB"
+    },
+    "R0/repack": {
+      "stage_sha256": "2cfbcda84d94fe236727c25f606668a036449a5ea67d5f47947ecb70ce3f91a4",
+      "visual_layer_sha256": "fce148a6f76173efd5418793b5983f51bcd9ac63d844b9a59fdd04da781faf99",
+      "texture_sha256": "cc17496852809ded02c88312b9758738986a8834c0b8ca2beaed5569808412ac",
+      "uv_length": 1803846,
+      "geometry_matches_C0": true,
+      "phys_material_route_layers_match_C0": true,
+      "texture_color_space": "sRGB"
+    },
+    "R0/C-res": {
+      "stage_sha256": "2cfbcda84d94fe236727c25f606668a036449a5ea67d5f47947ecb70ce3f91a4",
+      "visual_layer_sha256": "612d2a2e6e58242deafee29ad2fdafdb6ed00267817ffb8fe04a2505b77a9f19",
+      "texture_sha256": "e37c4a5382592201a94b3d445e1717a31eb3f948352eb19d74c44bff05ab855b",
+      "uv_length": 1803846,
+      "geometry_matches_C0": true,
+      "phys_material_route_layers_match_C0": true,
+      "texture_color_space": "sRGB"
+    },
+    "R0/C-source": {
+      "stage_sha256": "2cfbcda84d94fe236727c25f606668a036449a5ea67d5f47947ecb70ce3f91a4",
+      "visual_layer_sha256": "2c38beb8cac86e5fbe957cb5b4ae461ae212e72f9f6344232a982d095682699b",
+      "texture_sha256": "a59fdceb663d2d907d8ce6a7440e62341b177ff0380e8656a465f5575aae2df6",
+      "uv_length": 1803846,
+      "geometry_matches_C0": true,
+      "phys_material_route_layers_match_C0": true,
+      "texture_color_space": "sRGB"
+    }
+  }
+}

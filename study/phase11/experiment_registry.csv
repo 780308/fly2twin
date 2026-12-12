@@ -1,0 +1,20 @@
+id,hypothesis,variable,baseline,status,Beijing_time_or_duration,resource,evidence,decision
+P0,身份一致,重开,82b6dcb,完成,12-12 23:27,CPU,baseline.json,固定机位与门槛
+D0,成像链误差,图样与照片,同材质,完成,23:38,Isaac 2帧,evidence/d0.json,细节衰减
+D1a,分段诊断,读取与插值,C0,失败,23:40前,CPU,evidence/native/execution_notes.json,修正字段和维度后重跑
+D1+D3,分段与区域,表示,C0,完成,23:40–23:49,CPU 20机位,diagnostics.md,表面投影损失明显
+D2,布局等价,图集位置,C0,完成,23:40,CPU 3来源,evidence/surface/conversion_receipts.json,通过回读
+P2-res,分辨率,72槽恢复真实源,C0,完成,23:41–23:44,Isaac 3×23帧,evidence/native/scores_appearance.json,固定映射交叉控制
+P2-color,训练侧色差,每源通道增益,C0,完成,23:46,Isaac 2×23帧,evidence/native/color-scores_appearance.json,进入运动对照
+P2-source,错投,单源排序,C0,完成,23:53,Isaac 2×23帧,evidence/native/source-scores_appearance.json,局部有改善
+M1a,真实源复现,工具链,历史H2,失败,23:38前,GPU,evidence/model/run_manifest.json,修正CUDA环境后重跑
+M1,投影采样,抗锯齿,H2 classic,完成,7.59s,622MiB,evidence/model/summary.json,退化
+M2-control,追加训练,2000步,H2,完成,21.71s,1870MiB,evidence/model/m2_control_vs_50k/summary.json,未晋级
+M2,难例覆盖,40次替换,原配方52k,完成,21.62s,1870MiB,evidence/model/m2_candidate_vs_control/summary.json,未晋级
+M2-seed,复验,种子,候选,按协议跳过,未运行,0,model.md,未过主门
+P4,收益传递,固定映射交叉,R0和H2和照片,完成,23:54,CPU,evidence/native/pairs.json,部分传递
+F-res,全清录制,全分辨率纹理,M-RGB,失败,23:44,4455MiB空闲,evidence/native/oom.txt,显存不足停止
+F-color,校色进入影片,源增益,M-RGB,完成,248s,Isaac 602帧,film_review.md,保留作对照
+F-control,起步闪变,独立进程原纹理,M-RGB,完成,246s,Isaac 602帧,film_review.md,复现闪变
+GS-native,完整高斯显示,未选,历史H1,按协议跳过,未运行,0,results.md,缺新假设
+Delivery,可播放,线上及离线,媒体原件,完成,12-13 00:00,CPU Chromium,delivery.json,四片验证

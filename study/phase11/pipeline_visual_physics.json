@@ -1,0 +1,791 @@
+{
+  "scope": "Phase XI CPU diagnostic of the unchanged Phase X TSDF and collision on the M-RGB route. Positive normal-impulse contacts of the two wheels only.",
+  "ray": "World -Z at recorded contact XY, starting 0.10 m above survey floor. First visual TSDF hit within +/- 0.05 m of survey floor is local. Collision query intersects the actual /World/Collision/Floor mesh at the same XY. All misses and out-of-band first hits remain in denominator.",
+  "sha256": {
+    "contact_log": "9f289d93c5f5dbd9c036c090f0fa5630044c76f54e836c88360559390ee40bc5",
+    "visual_mesh": "d458d60651ba3684fec98a2b730be7d0d0c3ab7833905f431fc682937401de9c",
+    "costmap": "ec8f499d4dfacbe31ad7ad18a4d52e8dffa290ad3d7fa2e76d5e69a60a4517c0",
+    "collision_layer": "edfb4c02d5c652e891081c967cefa677c0a71995bf0b95c41bbee1de2ea2ad7d"
+  },
+  "positive_impulse_rows": 7486,
+  "positive_impulse_ticks": 2406,
+  "physical_floor_hits": 7486,
+  "visual_no_hit": 0,
+  "visual_first_hit_outside_local_band": 0,
+  "paired_local_visual_and_floor_hits": 7486,
+  "local_visual_higher_than_physical_sign": "positive",
+  "signed_p10_p50_p90_mm": [
+    -24.25259780883789,
+    -13.834338665008545,
+    -2.919402003288269
+  ],
+  "absolute_offset_mm": {
+    "p50": 13.834338665008545,
+    "p90": 24.25259780883789,
+    "p99": 30.216761970520007,
+    "max": 39.568626403808594
+  },
+  "wheel": {
+    "LeftWheel": {
+      "contact_rows": 3813,
+      "positive_impulse_ticks": 2406,
+      "ticks_with_any_local_visual_and_floor_hit": 2406,
+      "visible_support_rows": 3813
+    },
+    "RightWheel": {
+      "contact_rows": 3673,
+      "positive_impulse_ticks": 2406,
+      "ticks_with_any_local_visual_and_floor_hit": 2406,
+      "visible_support_rows": 3673
+    }
+  },
+  "cell_width_m": 0.05,
+  "visited_positive_impulse_cells": 106,
+  "cells_with_no_local_visual_and_floor_hit": 0,
+  "cells_with_partial_local_support": 0,
+  "cell_rows": [
+    {
+      "ix": 107,
+      "iy": 119,
+      "contacts": 121,
+      "local_visual_and_floor_hits": 121,
+      "median_signed_mm_if_supported": -1.155063509941101
+    },
+    {
+      "ix": 108,
+      "iy": 119,
+      "contacts": 232,
+      "local_visual_and_floor_hits": 232,
+      "median_signed_mm_if_supported": -3.5614818334579468
+    },
+    {
+      "ix": 108,
+      "iy": 120,
+      "contacts": 87,
+      "local_visual_and_floor_hits": 87,
+      "median_signed_mm_if_supported": -0.42538344860076904
+    },
+    {
+      "ix": 108,
+      "iy": 121,
+      "contacts": 19,
+      "local_visual_and_floor_hits": 19,
+      "median_signed_mm_if_supported": 0.6037279963493347
+    },
+    {
+      "ix": 109,
+      "iy": 120,
+      "contacts": 6,
+      "local_visual_and_floor_hits": 6,
+      "median_signed_mm_if_supported": -0.07736682891845703
+    },
+    {
+      "ix": 109,
+      "iy": 121,
+      "contacts": 62,
+      "local_visual_and_floor_hits": 62,
+      "median_signed_mm_if_supported": -0.1625455915927887
+    },
+    {
+      "ix": 109,
+      "iy": 122,
+      "contacts": 95,
+      "local_visual_and_floor_hits": 95,
+      "median_signed_mm_if_supported": -5.404062569141388
+    },
+    {
+      "ix": 109,
+      "iy": 123,
+      "contacts": 14,
+      "local_visual_and_floor_hits": 14,
+      "median_signed_mm_if_supported": -10.851852595806122
+    },
+    {
+      "ix": 110,
+      "iy": 117,
+      "contacts": 261,
+      "local_visual_and_floor_hits": 261,
+      "median_signed_mm_if_supported": -2.629287540912628
+    },
+    {
+      "ix": 110,
+      "iy": 118,
+      "contacts": 14,
+      "local_visual_and_floor_hits": 14,
+      "median_signed_mm_if_supported": -5.256820470094681
+    },
+    {
+      "ix": 110,
+      "iy": 122,
+      "contacts": 10,
+      "local_visual_and_floor_hits": 10,
+      "median_signed_mm_if_supported": -8.853346109390259
+    },
+    {
+      "ix": 110,
+      "iy": 123,
+      "contacts": 58,
+      "local_visual_and_floor_hits": 58,
+      "median_signed_mm_if_supported": -11.420536786317825
+    },
+    {
+      "ix": 110,
+      "iy": 124,
+      "contacts": 96,
+      "local_visual_and_floor_hits": 96,
+      "median_signed_mm_if_supported": -13.489242643117905
+    },
+    {
+      "ix": 110,
+      "iy": 125,
+      "contacts": 18,
+      "local_visual_and_floor_hits": 18,
+      "median_signed_mm_if_supported": -12.542080134153366
+    },
+    {
+      "ix": 111,
+      "iy": 117,
+      "contacts": 128,
+      "local_visual_and_floor_hits": 128,
+      "median_signed_mm_if_supported": -0.6697438657283783
+    },
+    {
+      "ix": 111,
+      "iy": 118,
+      "contacts": 81,
+      "local_visual_and_floor_hits": 81,
+      "median_signed_mm_if_supported": -7.474534213542938
+    },
+    {
+      "ix": 111,
+      "iy": 119,
+      "contacts": 72,
+      "local_visual_and_floor_hits": 72,
+      "median_signed_mm_if_supported": -7.380619645118713
+    },
+    {
+      "ix": 111,
+      "iy": 120,
+      "contacts": 12,
+      "local_visual_and_floor_hits": 12,
+      "median_signed_mm_if_supported": -5.28673455119133
+    },
+    {
+      "ix": 111,
+      "iy": 124,
+      "contacts": 8,
+      "local_visual_and_floor_hits": 8,
+      "median_signed_mm_if_supported": -13.290408998727798
+    },
+    {
+      "ix": 111,
+      "iy": 125,
+      "contacts": 60,
+      "local_visual_and_floor_hits": 60,
+      "median_signed_mm_if_supported": -10.533556342124939
+    },
+    {
+      "ix": 111,
+      "iy": 126,
+      "contacts": 87,
+      "local_visual_and_floor_hits": 87,
+      "median_signed_mm_if_supported": -13.35836946964264
+    },
+    {
+      "ix": 111,
+      "iy": 127,
+      "contacts": 12,
+      "local_visual_and_floor_hits": 12,
+      "median_signed_mm_if_supported": -11.24013215303421
+    },
+    {
+      "ix": 112,
+      "iy": 119,
+      "contacts": 11,
+      "local_visual_and_floor_hits": 11,
+      "median_signed_mm_if_supported": -8.303053677082062
+    },
+    {
+      "ix": 112,
+      "iy": 120,
+      "contacts": 85,
+      "local_visual_and_floor_hits": 85,
+      "median_signed_mm_if_supported": -4.621297121047974
+    },
+    {
+      "ix": 112,
+      "iy": 121,
+      "contacts": 72,
+      "local_visual_and_floor_hits": 72,
+      "median_signed_mm_if_supported": -3.8952715694904327
+    },
+    {
+      "ix": 112,
+      "iy": 122,
+      "contacts": 11,
+      "local_visual_and_floor_hits": 11,
+      "median_signed_mm_if_supported": -2.675957977771759
+    },
+    {
+      "ix": 112,
+      "iy": 126,
+      "contacts": 9,
+      "local_visual_and_floor_hits": 9,
+      "median_signed_mm_if_supported": -14.680743217468262
+    },
+    {
+      "ix": 112,
+      "iy": 127,
+      "contacts": 65,
+      "local_visual_and_floor_hits": 65,
+      "median_signed_mm_if_supported": -12.312375009059906
+    },
+    {
+      "ix": 112,
+      "iy": 128,
+      "contacts": 86,
+      "local_visual_and_floor_hits": 86,
+      "median_signed_mm_if_supported": -13.299133628606796
+    },
+    {
+      "ix": 112,
+      "iy": 129,
+      "contacts": 17,
+      "local_visual_and_floor_hits": 17,
+      "median_signed_mm_if_supported": -14.833725988864899
+    },
+    {
+      "ix": 113,
+      "iy": 121,
+      "contacts": 9,
+      "local_visual_and_floor_hits": 9,
+      "median_signed_mm_if_supported": -2.874903380870819
+    },
+    {
+      "ix": 113,
+      "iy": 122,
+      "contacts": 77,
+      "local_visual_and_floor_hits": 77,
+      "median_signed_mm_if_supported": -5.446605384349823
+    },
+    {
+      "ix": 113,
+      "iy": 123,
+      "contacts": 73,
+      "local_visual_and_floor_hits": 73,
+      "median_signed_mm_if_supported": -9.828269481658936
+    },
+    {
+      "ix": 113,
+      "iy": 124,
+      "contacts": 7,
+      "local_visual_and_floor_hits": 7,
+      "median_signed_mm_if_supported": -14.950267970561981
+    },
+    {
+      "ix": 113,
+      "iy": 128,
+      "contacts": 10,
+      "local_visual_and_floor_hits": 10,
+      "median_signed_mm_if_supported": -16.138460487127304
+    },
+    {
+      "ix": 113,
+      "iy": 129,
+      "contacts": 60,
+      "local_visual_and_floor_hits": 60,
+      "median_signed_mm_if_supported": -18.441881984472275
+    },
+    {
+      "ix": 113,
+      "iy": 130,
+      "contacts": 91,
+      "local_visual_and_floor_hits": 91,
+      "median_signed_mm_if_supported": -24.092450737953186
+    },
+    {
+      "ix": 113,
+      "iy": 131,
+      "contacts": 22,
+      "local_visual_and_floor_hits": 22,
+      "median_signed_mm_if_supported": -24.42004159092903
+    },
+    {
+      "ix": 114,
+      "iy": 123,
+      "contacts": 10,
+      "local_visual_and_floor_hits": 10,
+      "median_signed_mm_if_supported": -14.155957847833633
+    },
+    {
+      "ix": 114,
+      "iy": 124,
+      "contacts": 78,
+      "local_visual_and_floor_hits": 78,
+      "median_signed_mm_if_supported": -16.092795878648758
+    },
+    {
+      "ix": 114,
+      "iy": 125,
+      "contacts": 67,
+      "local_visual_and_floor_hits": 67,
+      "median_signed_mm_if_supported": -22.48901128768921
+    },
+    {
+      "ix": 114,
+      "iy": 126,
+      "contacts": 14,
+      "local_visual_and_floor_hits": 14,
+      "median_signed_mm_if_supported": -28.93757075071335
+    },
+    {
+      "ix": 114,
+      "iy": 130,
+      "contacts": 6,
+      "local_visual_and_floor_hits": 6,
+      "median_signed_mm_if_supported": -26.36539191007614
+    },
+    {
+      "ix": 114,
+      "iy": 131,
+      "contacts": 60,
+      "local_visual_and_floor_hits": 60,
+      "median_signed_mm_if_supported": -23.934006690979004
+    },
+    {
+      "ix": 114,
+      "iy": 132,
+      "contacts": 128,
+      "local_visual_and_floor_hits": 128,
+      "median_signed_mm_if_supported": -12.906685471534729
+    },
+    {
+      "ix": 114,
+      "iy": 133,
+      "contacts": 34,
+      "local_visual_and_floor_hits": 34,
+      "median_signed_mm_if_supported": -13.296123594045639
+    },
+    {
+      "ix": 115,
+      "iy": 125,
+      "contacts": 8,
+      "local_visual_and_floor_hits": 8,
+      "median_signed_mm_if_supported": -32.30230510234833
+    },
+    {
+      "ix": 115,
+      "iy": 126,
+      "contacts": 79,
+      "local_visual_and_floor_hits": 79,
+      "median_signed_mm_if_supported": -25.48782527446747
+    },
+    {
+      "ix": 115,
+      "iy": 127,
+      "contacts": 75,
+      "local_visual_and_floor_hits": 75,
+      "median_signed_mm_if_supported": -28.740279376506805
+    },
+    {
+      "ix": 115,
+      "iy": 128,
+      "contacts": 15,
+      "local_visual_and_floor_hits": 15,
+      "median_signed_mm_if_supported": -23.03643524646759
+    },
+    {
+      "ix": 115,
+      "iy": 132,
+      "contacts": 51,
+      "local_visual_and_floor_hits": 51,
+      "median_signed_mm_if_supported": -9.797468781471252
+    },
+    {
+      "ix": 115,
+      "iy": 133,
+      "contacts": 114,
+      "local_visual_and_floor_hits": 114,
+      "median_signed_mm_if_supported": -11.267505586147308
+    },
+    {
+      "ix": 115,
+      "iy": 134,
+      "contacts": 2,
+      "local_visual_and_floor_hits": 2,
+      "median_signed_mm_if_supported": -10.65337285399437
+    },
+    {
+      "ix": 116,
+      "iy": 127,
+      "contacts": 4,
+      "local_visual_and_floor_hits": 4,
+      "median_signed_mm_if_supported": -27.195528149604797
+    },
+    {
+      "ix": 116,
+      "iy": 128,
+      "contacts": 71,
+      "local_visual_and_floor_hits": 71,
+      "median_signed_mm_if_supported": -24.997927248477936
+    },
+    {
+      "ix": 116,
+      "iy": 129,
+      "contacts": 73,
+      "local_visual_and_floor_hits": 73,
+      "median_signed_mm_if_supported": -24.646401405334473
+    },
+    {
+      "ix": 116,
+      "iy": 130,
+      "contacts": 184,
+      "local_visual_and_floor_hits": 184,
+      "median_signed_mm_if_supported": -24.731528013944626
+    },
+    {
+      "ix": 116,
+      "iy": 133,
+      "contacts": 100,
+      "local_visual_and_floor_hits": 100,
+      "median_signed_mm_if_supported": -14.031533151865005
+    },
+    {
+      "ix": 116,
+      "iy": 134,
+      "contacts": 60,
+      "local_visual_and_floor_hits": 60,
+      "median_signed_mm_if_supported": -11.756382882595062
+    },
+    {
+      "ix": 117,
+      "iy": 129,
+      "contacts": 10,
+      "local_visual_and_floor_hits": 10,
+      "median_signed_mm_if_supported": -24.54964444041252
+    },
+    {
+      "ix": 117,
+      "iy": 130,
+      "contacts": 192,
+      "local_visual_and_floor_hits": 192,
+      "median_signed_mm_if_supported": -23.929081857204437
+    },
+    {
+      "ix": 117,
+      "iy": 131,
+      "contacts": 233,
+      "local_visual_and_floor_hits": 233,
+      "median_signed_mm_if_supported": -24.436727166175842
+    },
+    {
+      "ix": 117,
+      "iy": 133,
+      "contacts": 38,
+      "local_visual_and_floor_hits": 38,
+      "median_signed_mm_if_supported": -11.84196025133133
+    },
+    {
+      "ix": 117,
+      "iy": 134,
+      "contacts": 36,
+      "local_visual_and_floor_hits": 36,
+      "median_signed_mm_if_supported": -11.36435940861702
+    },
+    {
+      "ix": 118,
+      "iy": 130,
+      "contacts": 67,
+      "local_visual_and_floor_hits": 67,
+      "median_signed_mm_if_supported": -22.28248119354248
+    },
+    {
+      "ix": 118,
+      "iy": 131,
+      "contacts": 14,
+      "local_visual_and_floor_hits": 14,
+      "median_signed_mm_if_supported": -21.895725280046463
+    },
+    {
+      "ix": 118,
+      "iy": 133,
+      "contacts": 37,
+      "local_visual_and_floor_hits": 37,
+      "median_signed_mm_if_supported": -15.147432684898376
+    },
+    {
+      "ix": 118,
+      "iy": 134,
+      "contacts": 51,
+      "local_visual_and_floor_hits": 51,
+      "median_signed_mm_if_supported": -14.425531029701233
+    },
+    {
+      "ix": 119,
+      "iy": 130,
+      "contacts": 47,
+      "local_visual_and_floor_hits": 47,
+      "median_signed_mm_if_supported": -17.41006225347519
+    },
+    {
+      "ix": 119,
+      "iy": 131,
+      "contacts": 28,
+      "local_visual_and_floor_hits": 28,
+      "median_signed_mm_if_supported": -20.70048823952675
+    },
+    {
+      "ix": 119,
+      "iy": 133,
+      "contacts": 31,
+      "local_visual_and_floor_hits": 31,
+      "median_signed_mm_if_supported": -13.268239796161652
+    },
+    {
+      "ix": 119,
+      "iy": 134,
+      "contacts": 45,
+      "local_visual_and_floor_hits": 45,
+      "median_signed_mm_if_supported": -11.332564055919647
+    },
+    {
+      "ix": 120,
+      "iy": 130,
+      "contacts": 50,
+      "local_visual_and_floor_hits": 50,
+      "median_signed_mm_if_supported": -20.194891840219498
+    },
+    {
+      "ix": 120,
+      "iy": 131,
+      "contacts": 30,
+      "local_visual_and_floor_hits": 30,
+      "median_signed_mm_if_supported": -20.84694430232048
+    },
+    {
+      "ix": 120,
+      "iy": 133,
+      "contacts": 7,
+      "local_visual_and_floor_hits": 7,
+      "median_signed_mm_if_supported": -16.00407063961029
+    },
+    {
+      "ix": 120,
+      "iy": 134,
+      "contacts": 73,
+      "local_visual_and_floor_hits": 73,
+      "median_signed_mm_if_supported": -15.475757420063019
+    },
+    {
+      "ix": 121,
+      "iy": 130,
+      "contacts": 48,
+      "local_visual_and_floor_hits": 48,
+      "median_signed_mm_if_supported": -18.16803589463234
+    },
+    {
+      "ix": 121,
+      "iy": 131,
+      "contacts": 36,
+      "local_visual_and_floor_hits": 36,
+      "median_signed_mm_if_supported": -18.734734505414963
+    },
+    {
+      "ix": 121,
+      "iy": 134,
+      "contacts": 85,
+      "local_visual_and_floor_hits": 85,
+      "median_signed_mm_if_supported": -16.23471826314926
+    },
+    {
+      "ix": 122,
+      "iy": 130,
+      "contacts": 33,
+      "local_visual_and_floor_hits": 33,
+      "median_signed_mm_if_supported": -18.37848126888275
+    },
+    {
+      "ix": 122,
+      "iy": 131,
+      "contacts": 47,
+      "local_visual_and_floor_hits": 47,
+      "median_signed_mm_if_supported": -19.50102299451828
+    },
+    {
+      "ix": 122,
+      "iy": 134,
+      "contacts": 79,
+      "local_visual_and_floor_hits": 79,
+      "median_signed_mm_if_supported": -14.348536729812622
+    },
+    {
+      "ix": 123,
+      "iy": 131,
+      "contacts": 89,
+      "local_visual_and_floor_hits": 89,
+      "median_signed_mm_if_supported": -18.343403935432434
+    },
+    {
+      "ix": 123,
+      "iy": 134,
+      "contacts": 91,
+      "local_visual_and_floor_hits": 91,
+      "median_signed_mm_if_supported": -14.837197959423065
+    },
+    {
+      "ix": 124,
+      "iy": 131,
+      "contacts": 84,
+      "local_visual_and_floor_hits": 84,
+      "median_signed_mm_if_supported": -19.249502569437027
+    },
+    {
+      "ix": 124,
+      "iy": 134,
+      "contacts": 85,
+      "local_visual_and_floor_hits": 85,
+      "median_signed_mm_if_supported": -13.403363525867462
+    },
+    {
+      "ix": 125,
+      "iy": 131,
+      "contacts": 84,
+      "local_visual_and_floor_hits": 84,
+      "median_signed_mm_if_supported": -20.51546797156334
+    },
+    {
+      "ix": 125,
+      "iy": 134,
+      "contacts": 84,
+      "local_visual_and_floor_hits": 84,
+      "median_signed_mm_if_supported": -14.557592570781708
+    },
+    {
+      "ix": 126,
+      "iy": 131,
+      "contacts": 87,
+      "local_visual_and_floor_hits": 87,
+      "median_signed_mm_if_supported": -16.497619450092316
+    },
+    {
+      "ix": 126,
+      "iy": 134,
+      "contacts": 88,
+      "local_visual_and_floor_hits": 88,
+      "median_signed_mm_if_supported": -12.761887162923813
+    },
+    {
+      "ix": 127,
+      "iy": 131,
+      "contacts": 85,
+      "local_visual_and_floor_hits": 85,
+      "median_signed_mm_if_supported": -16.78416132926941
+    },
+    {
+      "ix": 127,
+      "iy": 134,
+      "contacts": 102,
+      "local_visual_and_floor_hits": 102,
+      "median_signed_mm_if_supported": -12.186974287033081
+    },
+    {
+      "ix": 128,
+      "iy": 131,
+      "contacts": 86,
+      "local_visual_and_floor_hits": 86,
+      "median_signed_mm_if_supported": -15.556629747152328
+    },
+    {
+      "ix": 128,
+      "iy": 134,
+      "contacts": 50,
+      "local_visual_and_floor_hits": 50,
+      "median_signed_mm_if_supported": -13.108428567647934
+    },
+    {
+      "ix": 128,
+      "iy": 135,
+      "contacts": 25,
+      "local_visual_and_floor_hits": 25,
+      "median_signed_mm_if_supported": -13.258501887321472
+    },
+    {
+      "ix": 129,
+      "iy": 131,
+      "contacts": 71,
+      "local_visual_and_floor_hits": 71,
+      "median_signed_mm_if_supported": -15.8892422914505
+    },
+    {
+      "ix": 129,
+      "iy": 134,
+      "contacts": 51,
+      "local_visual_and_floor_hits": 51,
+      "median_signed_mm_if_supported": -13.918891549110413
+    },
+    {
+      "ix": 129,
+      "iy": 135,
+      "contacts": 33,
+      "local_visual_and_floor_hits": 33,
+      "median_signed_mm_if_supported": -13.888418674468994
+    },
+    {
+      "ix": 130,
+      "iy": 131,
+      "contacts": 78,
+      "local_visual_and_floor_hits": 78,
+      "median_signed_mm_if_supported": -12.494757771492004
+    },
+    {
+      "ix": 130,
+      "iy": 132,
+      "contacts": 13,
+      "local_visual_and_floor_hits": 13,
+      "median_signed_mm_if_supported": -14.62295651435852
+    },
+    {
+      "ix": 130,
+      "iy": 134,
+      "contacts": 66,
+      "local_visual_and_floor_hits": 66,
+      "median_signed_mm_if_supported": -13.984769582748413
+    },
+    {
+      "ix": 130,
+      "iy": 135,
+      "contacts": 108,
+      "local_visual_and_floor_hits": 108,
+      "median_signed_mm_if_supported": -12.293785810470581
+    },
+    {
+      "ix": 131,
+      "iy": 131,
+      "contacts": 217,
+      "local_visual_and_floor_hits": 217,
+      "median_signed_mm_if_supported": -14.127001166343689
+    },
+    {
+      "ix": 131,
+      "iy": 132,
+      "contacts": 353,
+      "local_visual_and_floor_hits": 353,
+      "median_signed_mm_if_supported": -14.548830687999725
+    },
+    {
+      "ix": 131,
+      "iy": 134,
+      "contacts": 56,
+      "local_visual_and_floor_hits": 56,
+      "median_signed_mm_if_supported": -13.498850166797638
+    },
+    {
+      "ix": 131,
+      "iy": 135,
+      "contacts": 592,
+      "local_visual_and_floor_hits": 592,
+      "median_signed_mm_if_supported": -12.26065307855606
+    }
+  ],
+  "limitations": "Contact samples and neighboring ticks are correlated. Vertical local agreement here is not a global surface error. The TSDF ray can hit any nearby visual surface, and a missing ray does not itself indicate collision failure."
+}

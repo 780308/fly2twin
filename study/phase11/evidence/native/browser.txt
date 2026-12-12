@@ -1,0 +1,40 @@
+375 [
+  'https://780308.github.io/fly2twin/assets/midterm/tum.mp4',
+  1920,
+  20.066667
+]
+375 [
+  'https://780308.github.io/fly2twin/showcase/phase11/media/gs.mp4',
+  1280,
+  20.066667
+]
+375 [
+  'https://780308.github.io/fly2twin/showcase/phase11/media/pair.mp4',
+  1280,
+  20.066667
+]
+375 [
+  'https://780308.github.io/fly2twin/assets/midterm/reconstruction.mp4',
+  1920,
+  24
+]
+1280 [
+  'https://780308.github.io/fly2twin/assets/midterm/tum.mp4',
+  1920,
+  20.066667
+]
+1280 [
+  'https://780308.github.io/fly2twin/showcase/phase11/media/gs.mp4',
+  1280,
+  20.066667
+]
+1280 [
+  'https://780308.github.io/fly2twin/showcase/phase11/media/pair.mp4',
+  1280,
+  20.066667
+]
+1280 [
+  'https://780308.github.io/fly2twin/assets/midterm/reconstruction.mp4',
+  1920,
+  24
+]

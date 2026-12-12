@@ -1,0 +1,22 @@
+{
+  "arm": "RGB-color",
+  "mode": "record-only",
+  "renderer": "Isaac Sim 5.0.0 native Hydra RTX viewport LdrColor",
+  "capture_resolution": [
+    1920,
+    1080
+  ],
+  "native_capture_fps": 30,
+  "frame_ledger_file": "native_frames.jsonl",
+  "frame_ledger_sha256": "47b11797ef7fa40f6711883ffe193e9bc0baf41d3c28c7234a87082c837ce22a",
+  "frame_count": 602,
+  "start_tick": 0,
+  "end_tick": 2404,
+  "frame_tick_stride": 4,
+  "max_frame_to_solver_pose_delta": 0.0,
+  "max_camera_matrix_delta": 8.881784197001252e-16,
+  "trajectory_file": "trajectory_tum_patrol.csv",
+  "trajectory_sha256": "0a2015359411246d2213b7877062574a4a1bdd24deb097934c81a07a8d20b59a",
+  "physics_validation_sha256": "86d73eafe403a03072f8285e48e9fa3a8db9368354003287a194454e8659e19c",
+  "elapsed_wall_s": 223.50360613223165
+}

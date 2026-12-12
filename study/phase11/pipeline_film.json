@@ -1,0 +1,225 @@
+{
+  "method": "CPU retrace every full-resolution Hydra view through TSDF and live CAD; common identity across all three arms. Check lossless PNG hashes and read all 1806 native pictures. Static: exact adjacent optics, assigned+supported every fourth pixel each axis, both robot bounding boxes plus 32px guard excluded. Moving: same-tick inter-arm differences on all every-fourth non-robot rays including holes; no moving-camera flicker measurement.",
+  "inputs": {
+    "mesh": "d458d60651ba3684fec98a2b730be7d0d0c3ab7833905f431fc682937401de9c",
+    "layout": "ce8eb8d3b0f7471ff388281f32bbf0efd397e3412e66d741476b34dc97f4165c",
+    "cad": "b7341f8e1e78e85977b6db514eed91ecb56b8e0fa1d4447ed731a6196e858e70",
+    "frame_ledgers": {
+      "M-GS-old": "0e8356cc9bf331bc3328e26121e7f418486a918206130d204e3a4bcb56bb800d",
+      "M-GS-new": "39166e11d25910c599c3ac3323d1b4a9f5b9f08f935fccab678a8f07c145781d",
+      "M-RGB": "09ab88a2fbb8e0c42f471521d12adec7e9ebc3e730a0dab17c5f38135aa83652"
+    }
+  },
+  "movie_frames": 602,
+  "native_resolution": [
+    1920,
+    1080
+  ],
+  "non_CAD_geometry_totals_per_arm": {
+    "environment_px": 1236549940,
+    "no_TSDF_hit_px": 20806529,
+    "hit_without_training_support_px": 3928071,
+    "supported_without_atlas_px": 7527015,
+    "assigned_px": 1204288325,
+    "visible_cad_px": 11757260
+  },
+  "fractions_over_whole_environment": {
+    "no_TSDF_hit_px": 0.01682627472368807,
+    "hit_without_training_support_px": 0.0031766375727615174,
+    "supported_without_atlas_px": 0.006087109591384558,
+    "assigned_px": 0.9739099781121658
+  },
+  "worst_no_hit_tick": {
+    "tick": 412,
+    "shot": "survey_transition",
+    "fixed_camera_from_prev": false,
+    "focal_mm": 42.86188014917127,
+    "isolated_cad_px": 43482,
+    "visible_cad_px": 43482,
+    "environment_px": 2030118,
+    "no_TSDF_hit_px": 123881,
+    "hit_without_training_support_px": 24311,
+    "supported_without_atlas_px": 36754,
+    "assigned_px": 1845172,
+    "paired_grid_environment_n": 126875,
+    "old_new_same_tick_mae8": 14.526828243021347,
+    "old_new_same_tick_fraction_over12": 0.651215763546798,
+    "new_rgb_same_tick_mae8": 5.245435796387521,
+    "new_rgb_same_tick_fraction_over12": 0.23746995073891625
+  },
+  "fraction_covered_over_supported": 0.9937886452237846,
+  "static_pairs": 491,
+  "moving_pairs": 110,
+  "static_sample_pixels": 60510353,
+  "static": {
+    "M-GS-old": {
+      "mean_pair_mae8": 0.03017444907151588,
+      "p95_pair_mae8": 0.039305579814134295,
+      "worst": {
+        "first": 0,
+        "last": 4,
+        "n": 122416,
+        "M-GS-old_mae8": 1.8927972378338345,
+        "M-GS-old_fraction_over12": 0.035264998039471966,
+        "M-GS-new_mae8": 4.630677362436283,
+        "M-GS-new_fraction_over12": 0.11844856881453404,
+        "M-RGB_mae8": 0.24494619439724655,
+        "M-RGB_fraction_over12": 0.0028672722519932034
+      },
+      "mean_pair_mae8_without_start_for_diagnosis": 0.026373178074041756,
+      "comparison_to_archived_implementation": {
+        "max_pair_sample_count_delta": 0,
+        "max_pair_mae8_delta": 0.0
+      }
+    },
+    "M-GS-new": {
+      "mean_pair_mae8": 0.041365688876162265,
+      "p95_pair_mae8": 0.034272795353795585,
+      "worst": {
+        "first": 0,
+        "last": 4,
+        "n": 122416,
+        "M-GS-old_mae8": 1.8927972378338345,
+        "M-GS-old_fraction_over12": 0.035264998039471966,
+        "M-GS-new_mae8": 4.630677362436283,
+        "M-GS-new_fraction_over12": 0.11844856881453404,
+        "M-RGB_mae8": 0.24494619439724655,
+        "M-RGB_fraction_over12": 0.0028672722519932034
+      },
+      "mean_pair_mae8_without_start_for_diagnosis": 0.031999746685223235,
+      "comparison_to_archived_implementation": {
+        "max_pair_sample_count_delta": 0,
+        "max_pair_mae8_delta": 0.0
+      }
+    },
+    "M-RGB": {
+      "mean_pair_mae8": 0.03631830756423206,
+      "p95_pair_mae8": 0.08671504624419517,
+      "worst": {
+        "first": 0,
+        "last": 4,
+        "n": 122416,
+        "M-GS-old_mae8": 1.8927972378338345,
+        "M-GS-old_fraction_over12": 0.035264998039471966,
+        "M-GS-new_mae8": 4.630677362436283,
+        "M-GS-new_fraction_over12": 0.11844856881453404,
+        "M-RGB_mae8": 0.24494619439724655,
+        "M-RGB_fraction_over12": 0.0028672722519932034
+      },
+      "mean_pair_mae8_without_start_for_diagnosis": 0.03589253636661365,
+      "comparison_to_archived_implementation": {
+        "max_pair_sample_count_delta": 0,
+        "max_pair_mae8_delta": 0.0
+      }
+    }
+  },
+  "focused_same_tick": [
+    {
+      "tick": 0,
+      "shot": "survey_275",
+      "fixed_camera_from_prev": false,
+      "focal_mm": 29.53125,
+      "isolated_cad_px": 35337,
+      "visible_cad_px": 35337,
+      "environment_px": 2038263,
+      "no_TSDF_hit_px": 5848,
+      "hit_without_training_support_px": 1566,
+      "supported_without_atlas_px": 6730,
+      "assigned_px": 2024119,
+      "paired_grid_environment_n": 127392,
+      "old_new_same_tick_mae8": 15.770555974210835,
+      "old_new_same_tick_fraction_over12": 0.7089063677467973,
+      "new_rgb_same_tick_mae8": 6.055280813028553,
+      "new_rgb_same_tick_fraction_over12": 0.29559940969605625
+    },
+    {
+      "tick": 4,
+      "shot": "survey_275",
+      "fixed_camera_from_prev": true,
+      "focal_mm": 29.53125,
+      "isolated_cad_px": 35250,
+      "visible_cad_px": 35250,
+      "environment_px": 2038350,
+      "no_TSDF_hit_px": 5848,
+      "hit_without_training_support_px": 1566,
+      "supported_without_atlas_px": 6730,
+      "assigned_px": 2024206,
+      "paired_grid_environment_n": 127399,
+      "old_new_same_tick_mae8": 17.992006739979644,
+      "old_new_same_tick_fraction_over12": 0.7046601621676779,
+      "new_rgb_same_tick_mae8": 10.673254892110613,
+      "new_rgb_same_tick_fraction_over12": 0.3744299405803813
+    },
+    {
+      "tick": 412,
+      "shot": "survey_transition",
+      "fixed_camera_from_prev": false,
+      "focal_mm": 42.86188014917127,
+      "isolated_cad_px": 43482,
+      "visible_cad_px": 43482,
+      "environment_px": 2030118,
+      "no_TSDF_hit_px": 123881,
+      "hit_without_training_support_px": 24311,
+      "supported_without_atlas_px": 36754,
+      "assigned_px": 1845172,
+      "paired_grid_environment_n": 126875,
+      "old_new_same_tick_mae8": 14.526828243021347,
+      "old_new_same_tick_fraction_over12": 0.651215763546798,
+      "new_rgb_same_tick_mae8": 5.245435796387521,
+      "new_rgb_same_tick_fraction_over12": 0.23746995073891625
+    },
+    {
+      "tick": 416,
+      "shot": "survey_transition",
+      "fixed_camera_from_prev": false,
+      "focal_mm": 43.037340138258855,
+      "isolated_cad_px": 42776,
+      "visible_cad_px": 42776,
+      "environment_px": 2030824,
+      "no_TSDF_hit_px": 122638,
+      "hit_without_training_support_px": 27896,
+      "supported_without_atlas_px": 37675,
+      "assigned_px": 1842615,
+      "paired_grid_environment_n": 126922,
+      "old_new_same_tick_mae8": 14.234787244659449,
+      "old_new_same_tick_fraction_over12": 0.6380138982997432,
+      "new_rgb_same_tick_mae8": 5.177250594853532,
+      "new_rgb_same_tick_fraction_over12": 0.23170135989032634
+    },
+    {
+      "tick": 420,
+      "shot": "survey_transition",
+      "fixed_camera_from_prev": false,
+      "focal_mm": 43.18700331586098,
+      "isolated_cad_px": 42038,
+      "visible_cad_px": 42038,
+      "environment_px": 2031562,
+      "no_TSDF_hit_px": 120405,
+      "hit_without_training_support_px": 27797,
+      "supported_without_atlas_px": 38246,
+      "assigned_px": 1845114,
+      "paired_grid_environment_n": 126971,
+      "old_new_same_tick_mae8": 13.951458732046426,
+      "old_new_same_tick_fraction_over12": 0.6238983704940498,
+      "new_rgb_same_tick_mae8": 5.125910641012514,
+      "new_rgb_same_tick_fraction_over12": 0.2266423041481913
+    }
+  ],
+  "first_static_pair": {
+    "first": 0,
+    "last": 4,
+    "n": 122416,
+    "M-GS-old_mae8": 1.8927972378338345,
+    "M-GS-old_fraction_over12": 0.035264998039471966,
+    "M-GS-new_mae8": 4.630677362436283,
+    "M-GS-new_fraction_over12": 0.11844856881453404,
+    "M-RGB_mae8": 0.24494619439724655,
+    "M-RGB_fraction_over12": 0.0028672722519932034
+  },
+  "geometry_check_to_archived_independent_review": {
+    "max_environment_px_delta": 0,
+    "max_no_hit_px_delta": 2,
+    "max_assigned_px_delta": 2
+  },
+  "caveat": "No-hit includes out-of-survey rays and geometric holes; pixel color alone does not separate them. Supported/no assignment and hit/no training support are distinct visible surface cases. Same-tick arm differences measure an appearance difference under identical motion, not absolute quality or temporal flicker."
+}

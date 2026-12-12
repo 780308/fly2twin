@@ -1,0 +1,781 @@
+{
+  "arms": {
+    "M-GS-old": {
+      "train": {
+        "n": 3,
+        "psnr_db": 15.373924538049641,
+        "lpips_alex": 0.4948924779891968,
+        "rmse_8bit": 44.3551236986436
+      },
+      "extra": {
+        "n": 12,
+        "psnr_db": 14.38843776035277,
+        "lpips_alex": 0.4771455451846123,
+        "rmse_8bit": 49.59386495520332
+      },
+      "legacy": {
+        "n": 8,
+        "psnr_db": 14.721488977193118,
+        "lpips_alex": 0.46901630982756615,
+        "rmse_8bit": 47.127824182577
+      },
+      "known_dev_full": {
+        "n": 20,
+        "psnr_db": 14.521658247088912,
+        "lpips_alex": 0.4738938510417938,
+        "rmse_8bit": 48.60744864615278
+      },
+      "known_dev_center": {
+        "n": 20,
+        "psnr_db": 15.444767038604827,
+        "lpips_alex": 0.4171034678816795,
+        "rmse_8bit": 44.51032389450496
+      },
+      "known_dev_named_roi": {
+        "n": 8,
+        "psnr_db": 13.82085920488963,
+        "lpips_alex": 0.49523769691586494,
+        "rmse_8bit": 55.18066281386079
+      },
+      "train_named_roi": {
+        "n": 9,
+        "psnr_db": 15.959134711300642,
+        "lpips_alex": 0.46106236841943526,
+        "rmse_8bit": 41.76070853241236
+      }
+    },
+    "M-GS-new": {
+      "train": {
+        "n": 3,
+        "psnr_db": 14.562947621955544,
+        "lpips_alex": 0.4948032895723979,
+        "rmse_8bit": 48.697471604228184
+      },
+      "extra": {
+        "n": 12,
+        "psnr_db": 13.952943704395944,
+        "lpips_alex": 0.47626543045043945,
+        "rmse_8bit": 52.01935125411529
+      },
+      "legacy": {
+        "n": 8,
+        "psnr_db": 14.343193508659546,
+        "lpips_alex": 0.4579903557896614,
+        "rmse_8bit": 49.236127348397645
+      },
+      "known_dev_full": {
+        "n": 20,
+        "psnr_db": 14.109043626101386,
+        "lpips_alex": 0.4689554005861282,
+        "rmse_8bit": 50.90606169182824
+      },
+      "known_dev_center": {
+        "n": 20,
+        "psnr_db": 14.886105574733216,
+        "lpips_alex": 0.4097039595246315,
+        "rmse_8bit": 47.25541890554632
+      },
+      "known_dev_named_roi": {
+        "n": 8,
+        "psnr_db": 13.307526143312716,
+        "lpips_alex": 0.5053775459527969,
+        "rmse_8bit": 57.38722837354561
+      },
+      "train_named_roi": {
+        "n": 9,
+        "psnr_db": 15.258650472597196,
+        "lpips_alex": 0.46325315369500053,
+        "rmse_8bit": 44.98968510240206
+      }
+    },
+    "M-RGB": {
+      "train": {
+        "n": 3,
+        "psnr_db": 14.441559307762986,
+        "lpips_alex": 0.47195043166478473,
+        "rmse_8bit": 49.41374253776481
+      },
+      "extra": {
+        "n": 12,
+        "psnr_db": 13.757216002475603,
+        "lpips_alex": 0.46225277086098987,
+        "rmse_8bit": 53.09521659994824
+      },
+      "legacy": {
+        "n": 8,
+        "psnr_db": 14.14474903458994,
+        "lpips_alex": 0.43331390246748924,
+        "rmse_8bit": 50.2582939805811
+      },
+      "known_dev_full": {
+        "n": 20,
+        "psnr_db": 13.912229215321338,
+        "lpips_alex": 0.45067722350358963,
+        "rmse_8bit": 51.96044755220139
+      },
+      "known_dev_center": {
+        "n": 20,
+        "psnr_db": 14.720566719667014,
+        "lpips_alex": 0.39649213254451754,
+        "rmse_8bit": 48.040804658747575
+      },
+      "known_dev_named_roi": {
+        "n": 8,
+        "psnr_db": 13.08125149158388,
+        "lpips_alex": 0.5116298086941242,
+        "rmse_8bit": 58.74443766510585
+      },
+      "train_named_roi": {
+        "n": 9,
+        "psnr_db": 15.00756498286115,
+        "lpips_alex": 0.4424902167585161,
+        "rmse_8bit": 46.436191480435596
+      }
+    },
+    "H2-res": {
+      "train": {
+        "n": 3,
+        "psnr_db": 14.549570038705482,
+        "lpips_alex": 0.491320679585139,
+        "rmse_8bit": 48.803249916692586
+      },
+      "extra": {
+        "n": 12,
+        "psnr_db": 13.935592477892472,
+        "lpips_alex": 0.470634326338768,
+        "rmse_8bit": 52.11948162857485
+      },
+      "legacy": {
+        "n": 8,
+        "psnr_db": 14.319279938258056,
+        "lpips_alex": 0.449973676353693,
+        "rmse_8bit": 49.36956998282591
+      },
+      "known_dev_full": {
+        "n": 20,
+        "psnr_db": 14.089067462038708,
+        "lpips_alex": 0.462370066344738,
+        "rmse_8bit": 51.019516970275276
+      },
+      "known_dev_center": {
+        "n": 20,
+        "psnr_db": 14.849220932074505,
+        "lpips_alex": 0.402523635327816,
+        "rmse_8bit": 47.4466967927565
+      },
+      "known_dev_named_roi": {
+        "n": 8,
+        "psnr_db": 13.274034365525049,
+        "lpips_alex": 0.5044609531760216,
+        "rmse_8bit": 57.589108778428496
+      },
+      "train_named_roi": {
+        "n": 9,
+        "psnr_db": 15.2316024918847,
+        "lpips_alex": 0.4564903842078315,
+        "rmse_8bit": 45.1485743428572
+      }
+    },
+    "RGB-res": {
+      "train": {
+        "n": 3,
+        "psnr_db": 14.393811439688468,
+        "lpips_alex": 0.45817681153615314,
+        "rmse_8bit": 49.69808334784932
+      },
+      "extra": {
+        "n": 12,
+        "psnr_db": 13.692210812991581,
+        "lpips_alex": 0.4521455218394597,
+        "rmse_8bit": 53.482849954473096
+      },
+      "legacy": {
+        "n": 8,
+        "psnr_db": 14.071124613376394,
+        "lpips_alex": 0.4210079312324524,
+        "rmse_8bit": 50.68044677021879
+      },
+      "known_dev_full": {
+        "n": 20,
+        "psnr_db": 13.843776333145504,
+        "lpips_alex": 0.4396904855966568,
+        "rmse_8bit": 52.36188868077138
+      },
+      "known_dev_center": {
+        "n": 20,
+        "psnr_db": 14.60641146787125,
+        "lpips_alex": 0.3895487628877163,
+        "rmse_8bit": 48.65663664237773
+      },
+      "known_dev_named_roi": {
+        "n": 8,
+        "psnr_db": 12.994193769922036,
+        "lpips_alex": 0.5069697126746178,
+        "rmse_8bit": 59.28684766624326
+      },
+      "train_named_roi": {
+        "n": 9,
+        "psnr_db": 14.934131189452248,
+        "lpips_alex": 0.42872245444191825,
+        "rmse_8bit": 46.82905751786567
+      }
+    },
+    "R0-res": {
+      "train": {
+        "n": 3,
+        "psnr_db": 15.377522769196284,
+        "lpips_alex": 0.5008017222086588,
+        "rmse_8bit": 44.35321033453707
+      },
+      "extra": {
+        "n": 12,
+        "psnr_db": 14.37321273695075,
+        "lpips_alex": 0.4782647540171941,
+        "rmse_8bit": 49.67273935575483
+      },
+      "legacy": {
+        "n": 8,
+        "psnr_db": 14.702710844621613,
+        "lpips_alex": 0.46674206852912903,
+        "rmse_8bit": 47.22470499014089
+      },
+      "known_dev_full": {
+        "n": 20,
+        "psnr_db": 14.505011980019095,
+        "lpips_alex": 0.4736556798219681,
+        "rmse_8bit": 48.69352560950926
+      },
+      "known_dev_center": {
+        "n": 20,
+        "psnr_db": 15.42139302262317,
+        "lpips_alex": 0.4141475737094879,
+        "rmse_8bit": 44.63237664039846
+      },
+      "known_dev_named_roi": {
+        "n": 8,
+        "psnr_db": 13.805206523046468,
+        "lpips_alex": 0.49882326275110245,
+        "rmse_8bit": 55.287095854922114
+      },
+      "train_named_roi": {
+        "n": 9,
+        "psnr_db": 15.952085718645053,
+        "lpips_alex": 0.4641939136717055,
+        "rmse_8bit": 41.79359128301098
+      }
+    }
+  },
+  "native_appearance_pairs_vs_M_GS_old": {
+    "M-GS-new": {
+      "known_dev_full": {
+        "psnr_gain_db": -0.4126146209875259,
+        "lpips_change": -0.0049384504556655995,
+        "lpips_relative_improvement": 0.010421005558120368,
+        "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+        "pass": false
+      },
+      "known_dev_center": {
+        "psnr_gain_db": -0.5586614638716103,
+        "lpips_change": -0.007399508357048001,
+        "lpips_relative_improvement": 0.017740222575054285,
+        "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+        "pass": false
+      },
+      "known_dev_named_roi": {
+        "psnr_gain_db": -0.5133330615769136,
+        "lpips_change": 0.010139849036931992,
+        "lpips_relative_improvement": -0.02047471163863084,
+        "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+        "pass": false
+      },
+      "full_psnr_worst_delta": {
+        "label": "extra_056",
+        "region": "full",
+        "psnr_gain_db": -1.279196252605285,
+        "lpips_change": 0.1007077693939209,
+        "lpips_relative_improvement": -0.2059207724777266,
+        "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+        "pass": false
+      },
+      "full_lpips_worst_delta": {
+        "label": "extra_056",
+        "region": "full",
+        "psnr_gain_db": -1.279196252605285,
+        "lpips_change": 0.1007077693939209,
+        "lpips_relative_improvement": -0.2059207724777266,
+        "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+        "pass": false
+      },
+      "named_roi_psnr_worst_delta": {
+        "label": "extra_056",
+        "region": "\u6696\u6c14\u7247\u6d45\u8272\u7eb5\u5411\u7eb9\u7406",
+        "psnr_gain_db": -2.796715328041536,
+        "lpips_change": 0.1709815263748169,
+        "lpips_relative_improvement": -0.5263479575350108,
+        "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+        "pass": false
+      },
+      "named_roi_lpips_worst_delta": {
+        "label": "extra_056",
+        "region": "\u6696\u6c14\u7247\u6d45\u8272\u7eb5\u5411\u7eb9\u7406",
+        "psnr_gain_db": -2.796715328041536,
+        "lpips_change": 0.1709815263748169,
+        "lpips_relative_improvement": -0.5263479575350108,
+        "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+        "pass": false
+      },
+      "full_frames_passing_paired_threshold": 2,
+      "full_frames_n": 20,
+      "worst_lpips_fifth": {
+        "old_labels": [
+          "extra_070",
+          "legacy_142",
+          "extra_028",
+          "legacy_312"
+        ],
+        "candidate_labels": [
+          "extra_070",
+          "extra_056",
+          "legacy_142",
+          "extra_029"
+        ],
+        "old": {
+          "n": 4,
+          "psnr_db": 13.527689805815916,
+          "lpips_alex": 0.5376181751489639,
+          "rmse_8bit": 55.389700424035375
+        },
+        "candidate_same_old_views": {
+          "n": 4,
+          "psnr_db": 13.276985120643875,
+          "lpips_alex": 0.5298963338136673,
+          "rmse_8bit": 56.87258902118618
+        },
+        "candidate_own": {
+          "n": 4,
+          "psnr_db": 13.346816802678523,
+          "lpips_alex": 0.5556684881448746,
+          "rmse_8bit": 56.35862145796453
+        },
+        "paired_change": {
+          "psnr_gain_db": -0.2507046851720407,
+          "lpips_change": -0.007721841335296631,
+          "lpips_relative_improvement": 0.014363058565043961,
+          "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+          "pass": false
+        }
+      }
+    },
+    "M-RGB": {
+      "known_dev_full": {
+        "psnr_gain_db": -0.6094290317675739,
+        "lpips_change": -0.023216627538204193,
+        "lpips_relative_improvement": 0.04899119810726699,
+        "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+        "pass": false
+      },
+      "known_dev_center": {
+        "psnr_gain_db": -0.7242003189378128,
+        "lpips_change": -0.020611335337161973,
+        "lpips_relative_improvement": 0.04941540151137949,
+        "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+        "pass": false
+      },
+      "known_dev_named_roi": {
+        "psnr_gain_db": -0.7396077133057499,
+        "lpips_change": 0.016392111778259277,
+        "lpips_relative_improvement": -0.03309948309739455,
+        "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+        "pass": false
+      },
+      "full_psnr_worst_delta": {
+        "label": "extra_056",
+        "region": "full",
+        "psnr_gain_db": -1.2940744286121255,
+        "lpips_change": 0.08615851402282715,
+        "lpips_relative_improvement": -0.17617139044869531,
+        "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+        "pass": false
+      },
+      "full_lpips_worst_delta": {
+        "label": "extra_056",
+        "region": "full",
+        "psnr_gain_db": -1.2940744286121255,
+        "lpips_change": 0.08615851402282715,
+        "lpips_relative_improvement": -0.17617139044869531,
+        "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+        "pass": false
+      },
+      "named_roi_psnr_worst_delta": {
+        "label": "extra_056",
+        "region": "\u6696\u6c14\u7247\u6d45\u8272\u7eb5\u5411\u7eb9\u7406",
+        "psnr_gain_db": -2.9467795032803856,
+        "lpips_change": 0.1723608374595642,
+        "lpips_relative_improvement": -0.5305940160868022,
+        "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+        "pass": false
+      },
+      "named_roi_lpips_worst_delta": {
+        "label": "extra_056",
+        "region": "\u6696\u6c14\u7247\u6d45\u8272\u7eb5\u5411\u7eb9\u7406",
+        "psnr_gain_db": -2.9467795032803856,
+        "lpips_change": 0.1723608374595642,
+        "lpips_relative_improvement": -0.5305940160868022,
+        "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+        "pass": false
+      },
+      "full_frames_passing_paired_threshold": 1,
+      "full_frames_n": 20,
+      "worst_lpips_fifth": {
+        "old_labels": [
+          "extra_070",
+          "legacy_142",
+          "extra_028",
+          "legacy_312"
+        ],
+        "candidate_labels": [
+          "extra_070",
+          "extra_056",
+          "extra_078",
+          "extra_029"
+        ],
+        "old": {
+          "n": 4,
+          "psnr_db": 13.527689805815916,
+          "lpips_alex": 0.5376181751489639,
+          "rmse_8bit": 55.389700424035375
+        },
+        "candidate_same_old_views": {
+          "n": 4,
+          "psnr_db": 13.056641445691337,
+          "lpips_alex": 0.4978986904025078,
+          "rmse_8bit": 58.07630122669378
+        },
+        "candidate_own": {
+          "n": 4,
+          "psnr_db": 12.582818985308233,
+          "lpips_alex": 0.540646530687809,
+          "rmse_8bit": 61.03573703469621
+        },
+        "paired_change": {
+          "psnr_gain_db": -0.47104836012457874,
+          "lpips_change": -0.039719484746456146,
+          "lpips_relative_improvement": 0.0738804723918618,
+          "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+          "pass": false
+        }
+      }
+    },
+    "H2-res": {
+      "known_dev_full": {
+        "psnr_gain_db": -0.43259078505020376,
+        "lpips_change": -0.011523784697055839,
+        "lpips_relative_improvement": 0.024317227733008775,
+        "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+        "pass": false
+      },
+      "known_dev_center": {
+        "psnr_gain_db": -0.5955461065303211,
+        "lpips_change": -0.014579832553863525,
+        "lpips_relative_improvement": 0.03495495404991313,
+        "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+        "pass": false
+      },
+      "known_dev_named_roi": {
+        "psnr_gain_db": -0.5468248393645805,
+        "lpips_change": 0.009223256260156631,
+        "lpips_relative_improvement": -0.018623897812293465,
+        "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+        "pass": false
+      },
+      "full_psnr_worst_delta": {
+        "label": "extra_056",
+        "region": "full",
+        "psnr_gain_db": -1.2809523000268221,
+        "lpips_change": 0.10422587394714355,
+        "lpips_relative_improvement": -0.21311436649353,
+        "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+        "pass": false
+      },
+      "full_lpips_worst_delta": {
+        "label": "extra_056",
+        "region": "full",
+        "psnr_gain_db": -1.2809523000268221,
+        "lpips_change": 0.10422587394714355,
+        "lpips_relative_improvement": -0.21311436649353,
+        "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+        "pass": false
+      },
+      "named_roi_psnr_worst_delta": {
+        "label": "extra_056",
+        "region": "\u6696\u6c14\u7247\u6d45\u8272\u7eb5\u5411\u7eb9\u7406",
+        "psnr_gain_db": -2.763801573204521,
+        "lpips_change": 0.1802830994129181,
+        "lpips_relative_improvement": -0.5549818343886705,
+        "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+        "pass": false
+      },
+      "named_roi_lpips_worst_delta": {
+        "label": "extra_056",
+        "region": "\u6696\u6c14\u7247\u6d45\u8272\u7eb5\u5411\u7eb9\u7406",
+        "psnr_gain_db": -2.763801573204521,
+        "lpips_change": 0.1802830994129181,
+        "lpips_relative_improvement": -0.5549818343886705,
+        "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+        "pass": false
+      },
+      "full_frames_passing_paired_threshold": 3,
+      "full_frames_n": 20,
+      "worst_lpips_fifth": {
+        "old_labels": [
+          "extra_070",
+          "legacy_142",
+          "extra_028",
+          "legacy_312"
+        ],
+        "candidate_labels": [
+          "extra_070",
+          "extra_056",
+          "extra_029",
+          "legacy_312"
+        ],
+        "old": {
+          "n": 4,
+          "psnr_db": 13.527689805815916,
+          "lpips_alex": 0.5376181751489639,
+          "rmse_8bit": 55.389700424035375
+        },
+        "candidate_same_old_views": {
+          "n": 4,
+          "psnr_db": 13.270446008907262,
+          "lpips_alex": 0.5203768014907837,
+          "rmse_8bit": 56.903867402260516
+        },
+        "candidate_own": {
+          "n": 4,
+          "psnr_db": 12.935838607290972,
+          "lpips_alex": 0.5517567917704582,
+          "rmse_8bit": 58.74984456052174
+        },
+        "paired_change": {
+          "psnr_gain_db": -0.2572437969086536,
+          "lpips_change": -0.017241373658180237,
+          "lpips_relative_improvement": 0.03206992333062954,
+          "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+          "pass": false
+        }
+      }
+    },
+    "RGB-res": {
+      "known_dev_full": {
+        "psnr_gain_db": -0.6778819139434074,
+        "lpips_change": -0.034203365445137024,
+        "lpips_relative_improvement": 0.0721751619480721,
+        "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+        "pass": false
+      },
+      "known_dev_center": {
+        "psnr_gain_db": -0.8383555707335759,
+        "lpips_change": -0.02755470499396323,
+        "lpips_relative_improvement": 0.06606203763757659,
+        "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+        "pass": false
+      },
+      "known_dev_named_roi": {
+        "psnr_gain_db": -0.8266654349675928,
+        "lpips_change": 0.011732015758752823,
+        "lpips_relative_improvement": -0.02368966625887923,
+        "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+        "pass": false
+      },
+      "full_psnr_worst_delta": {
+        "label": "legacy_027",
+        "region": "full",
+        "psnr_gain_db": -1.4343727341721912,
+        "lpips_change": -0.01415860652923584,
+        "lpips_relative_improvement": 0.03271232674483553,
+        "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+        "pass": false
+      },
+      "full_lpips_worst_delta": {
+        "label": "extra_056",
+        "region": "full",
+        "psnr_gain_db": -1.3005960971632842,
+        "lpips_change": 0.06425726413726807,
+        "lpips_relative_improvement": -0.13138912268719444,
+        "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+        "pass": false
+      },
+      "named_roi_psnr_worst_delta": {
+        "label": "extra_056",
+        "region": "\u6696\u6c14\u7247\u6d45\u8272\u7eb5\u5411\u7eb9\u7406",
+        "psnr_gain_db": -2.908485118103112,
+        "lpips_change": 0.1445927917957306,
+        "lpips_relative_improvement": -0.4451131198181723,
+        "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+        "pass": false
+      },
+      "named_roi_lpips_worst_delta": {
+        "label": "extra_056",
+        "region": "\u6696\u6c14\u7247\u6d45\u8272\u7eb5\u5411\u7eb9\u7406",
+        "psnr_gain_db": -2.908485118103112,
+        "lpips_change": 0.1445927917957306,
+        "lpips_relative_improvement": -0.4451131198181723,
+        "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+        "pass": false
+      },
+      "full_frames_passing_paired_threshold": 0,
+      "full_frames_n": 20,
+      "worst_lpips_fifth": {
+        "old_labels": [
+          "extra_070",
+          "legacy_142",
+          "extra_028",
+          "legacy_312"
+        ],
+        "candidate_labels": [
+          "extra_070",
+          "extra_056",
+          "extra_078",
+          "legacy_197"
+        ],
+        "old": {
+          "n": 4,
+          "psnr_db": 13.527689805815916,
+          "lpips_alex": 0.5376181751489639,
+          "rmse_8bit": 55.389700424035375
+        },
+        "candidate_same_old_views": {
+          "n": 4,
+          "psnr_db": 13.01380526984893,
+          "lpips_alex": 0.4773796945810318,
+          "rmse_8bit": 58.327080123778615
+        },
+        "candidate_own": {
+          "n": 4,
+          "psnr_db": 12.43787428927281,
+          "lpips_alex": 0.5373946651816368,
+          "rmse_8bit": 61.9295598541854
+        },
+        "paired_change": {
+          "psnr_gain_db": -0.5138845359669855,
+          "lpips_change": -0.06023848056793213,
+          "lpips_relative_improvement": 0.11204695702715255,
+          "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+          "pass": false
+        }
+      }
+    },
+    "R0-res": {
+      "known_dev_full": {
+        "psnr_gain_db": -0.016646267069816645,
+        "lpips_change": -0.00023817121982572242,
+        "lpips_relative_improvement": 0.0005025834779289371,
+        "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+        "pass": false
+      },
+      "known_dev_center": {
+        "psnr_gain_db": -0.023374015981657337,
+        "lpips_change": -0.0029558941721916088,
+        "lpips_relative_improvement": 0.007086716845591206,
+        "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+        "pass": false
+      },
+      "known_dev_named_roi": {
+        "psnr_gain_db": -0.01565268184316082,
+        "lpips_change": 0.003585565835237503,
+        "lpips_relative_improvement": -0.00724009068285173,
+        "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+        "pass": false
+      },
+      "full_psnr_worst_delta": {
+        "label": "extra_062",
+        "region": "full",
+        "psnr_gain_db": -0.05159960099340388,
+        "lpips_change": 0.0015797913074493408,
+        "lpips_relative_improvement": -0.003231415338460414,
+        "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+        "pass": false
+      },
+      "full_lpips_worst_delta": {
+        "label": "extra_029",
+        "region": "full",
+        "psnr_gain_db": -0.033488191834678105,
+        "lpips_change": 0.012632012367248535,
+        "lpips_relative_improvement": -0.024766935690927153,
+        "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+        "pass": false
+      },
+      "named_roi_psnr_worst_delta": {
+        "label": "extra_029",
+        "region": "\u7a97\u6846\u3001\u684c\u4e0a\u7ebf\u7f06\u4e0e\u7ec6\u6746",
+        "psnr_gain_db": -0.0630145595103464,
+        "lpips_change": 0.0026577115058898926,
+        "lpips_relative_improvement": -0.005301069831956241,
+        "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+        "pass": false
+      },
+      "named_roi_lpips_worst_delta": {
+        "label": "extra_029",
+        "region": "\u6bdb\u7ed2\u73a9\u5177\u4e0e\u6905\u80cc\u8f6e\u5ed3",
+        "psnr_gain_db": -0.02519734841062693,
+        "lpips_change": 0.008159756660461426,
+        "lpips_relative_improvement": -0.017822266832784598,
+        "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+        "pass": false
+      },
+      "full_frames_passing_paired_threshold": 0,
+      "full_frames_n": 20,
+      "worst_lpips_fifth": {
+        "old_labels": [
+          "extra_070",
+          "legacy_142",
+          "extra_028",
+          "legacy_312"
+        ],
+        "candidate_labels": [
+          "extra_070",
+          "legacy_142",
+          "extra_029",
+          "extra_028"
+        ],
+        "old": {
+          "n": 4,
+          "psnr_db": 13.527689805815916,
+          "lpips_alex": 0.5376181751489639,
+          "rmse_8bit": 55.389700424035375
+        },
+        "candidate_same_old_views": {
+          "n": 4,
+          "psnr_db": 13.517173760573964,
+          "lpips_alex": 0.5391693115234375,
+          "rmse_8bit": 55.43943479908033
+        },
+        "candidate_own": {
+          "n": 4,
+          "psnr_db": 13.850246660637172,
+          "lpips_alex": 0.5426831841468811,
+          "rmse_8bit": 53.5158917001554
+        },
+        "paired_change": {
+          "psnr_gain_db": -0.010516045241951488,
+          "lpips_change": 0.0015511363744735718,
+          "lpips_relative_improvement": -0.0028852007729161704,
+          "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+          "pass": false
+        }
+      }
+    }
+  },
+  "acceptance_metric": "Known development full image means. Training, center and named ROI metrics are diagnostic.",
+  "protocol_sha256": "db5fc748ae3186be3d3e2df2c594d8274f077f1dfe565082846f36771d129fe6",
+  "alexnet_sha256": "7be5be791159472b1fbf3c69796f7cb30dca7ad8466c2df70058c37116cdee02",
+  "lpips_calibration_sha256": "df73285e35b22355a2df87cdb6b70b343713b667eddbda73e1977e0c860835c0",
+  "torchmetrics_version": "1.7.4",
+  "resolution": [
+    640,
+    480
+  ],
+  "robot": "hidden in every scored native render",
+  "means": "equal-weight per image or named ROI"
+}

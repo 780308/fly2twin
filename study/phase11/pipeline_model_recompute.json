@@ -1,0 +1,126 @@
+{
+  "method": "Independent CPU evaluation directly from 364 checked render NPZs, 182 original PNGs and frozen registered sensor cache. SSIM and AlexNet LPIPS use the same declared network. Two PLY modes checked against 12 readback NPZs.",
+  "mode_receipt_sha256": {
+    "classic": "2afe3d240a340eaa09e788c00fd1f69b32b7f3958ee92b50c6b4c508cb076dee",
+    "antialiased": "b75f30c4cea237eefce168cac8fb27f524d6618eb6b37dded6c013298c98f386"
+  },
+  "pixels_per_frame": 307200,
+  "cameras": 182,
+  "named_crops_per_mode": 8,
+  "model_receipt_population": 364,
+  "joint": {
+    "classic": {
+      "psnr": 22.03110755840785,
+      "ssim": 0.7516738228745513,
+      "lpips": 0.23791463943300667,
+      "named_roi_lpips": 0.22735624015331268,
+      "tail_lpips": 0.3055943642791949,
+      "coverage": 0.9935683986682046,
+      "common_depth_p50_p90_m": [
+        0.02056625485420227,
+        0.09525597095489502
+      ]
+    },
+    "antialiased": {
+      "psnr": 21.99027680765335,
+      "ssim": 0.751726107282953,
+      "lpips": 0.2480015551650917,
+      "named_roi_lpips": 0.23217050917446613,
+      "tail_lpips": 0.315775979506342,
+      "coverage": 0.9933206184136674,
+      "common_depth_p50_p90_m": [
+        0.020046889781951904,
+        0.09350272417068495
+      ]
+    }
+  },
+  "paired_lpips_increase_count": 180,
+  "lpips_rel_delta": 0.04239720496445276,
+  "psnr_delta_db": -0.04083075075450182,
+  "roi_lpips_rel_delta": 0.02117500279696327,
+  "common_depth_rel_delta": [
+    -0.02525326443400777,
+    -0.01840563658776051
+  ],
+  "coverage_delta_pp": -0.024778025453719987,
+  "max_abs_per_view_vs_primary": {
+    "psnr": 2.4951404498096963e-06,
+    "ssim": 0.0,
+    "lpips": 8.940696716308594e-08,
+    "roi_lpips": 8.940696716308594e-08
+  },
+  "positive_primary_gate": false,
+  "named_roi_constraint": false,
+  "depth_constraints": [
+    true,
+    true
+  ],
+  "coverage_constraint": true,
+  "matched_ply_reopen": {
+    "classic": [
+      {
+        "label": "legacy_087",
+        "rgb_mae": 7.574857388842955e-08,
+        "max_depth_abs_m": 0.0002715587615966797
+      },
+      {
+        "label": "extra_005",
+        "rgb_mae": 8.460323430073105e-08,
+        "max_depth_abs_m": 0.00037300586700439453
+      },
+      {
+        "label": "extra_029",
+        "rgb_mae": 7.721994229036177e-08,
+        "max_depth_abs_m": 0.0016598701477050781
+      },
+      {
+        "label": "extra_056",
+        "rgb_mae": 7.421998658527527e-08,
+        "max_depth_abs_m": 0.0004851818084716797
+      },
+      {
+        "label": "extra_070",
+        "rgb_mae": 7.45986087243485e-08,
+        "max_depth_abs_m": 0.00047516822814941406
+      },
+      {
+        "label": "extra_078",
+        "rgb_mae": 8.514784688884447e-08,
+        "max_depth_abs_m": 0.0011401176452636719
+      }
+    ],
+    "antialiased": [
+      {
+        "label": "legacy_087",
+        "rgb_mae": 9.344658034630508e-08,
+        "max_depth_abs_m": 0.0002837181091308594
+      },
+      {
+        "label": "extra_005",
+        "rgb_mae": 9.288299679610645e-08,
+        "max_depth_abs_m": 0.000838160514831543
+      },
+      {
+        "label": "extra_029",
+        "rgb_mae": 1.0600015255274937e-07,
+        "max_depth_abs_m": 0.0010921359062194824
+      },
+      {
+        "label": "extra_056",
+        "rgb_mae": 7.589552334745046e-08,
+        "max_depth_abs_m": 0.0002931356430053711
+      },
+      {
+        "label": "extra_070",
+        "rgb_mae": 7.879631059242658e-08,
+        "max_depth_abs_m": 0.004568576812744141
+      },
+      {
+        "label": "extra_078",
+        "rgb_mae": 8.970875127387344e-08,
+        "max_depth_abs_m": 0.0019894838333129883
+      }
+    ]
+  },
+  "source_protocol_sha256": "b21d25c6c0a9b28b00c45459f92621de95653cfa1af367499507fd684236ba5c"
+}

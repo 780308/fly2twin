@@ -1,0 +1,30 @@
+{
+  "old_arm": "M-RGB",
+  "new_arm": "RGB-color",
+  "old_source": "/home/dongxianghong/projects/fly2twin_work/phase10_tum_quality_20261212/run_001/film/formal/attempts/20261212T044819984248030-record-M-RGB",
+  "new_source": "/home/dongxianghong/projects/fly2twin_work/phase11_tum_pipeline_quality_20261212/run_001/native/RGB-color-film",
+  "native_source_size": [
+    1920,
+    1080
+  ],
+  "comparison_tile_size": [
+    944,
+    531
+  ],
+  "marked_anchor_frames": 493,
+  "roi_protocol_sha256": "db5fc748ae3186be3d3e2df2c594d8274f077f1dfe565082846f36771d129fe6",
+  "video": {
+    "file": "native_old_new.mp4",
+    "sha256": "eb6c66d25be51aa58c5dae5058d3a849ec34bc78b479b4e215f8f76922cf79db",
+    "decoded_frames": 602,
+    "full_decode": "PASS",
+    "pts_equal_solver_ticks_divided_by_120": true,
+    "codec_name": "h264",
+    "width": 1920,
+    "height": 1080,
+    "pix_fmt": "yuv420p",
+    "avg_frame_rate": "30/1",
+    "time_base": "1/15360",
+    "duration": "20.066667"
+  }
+}

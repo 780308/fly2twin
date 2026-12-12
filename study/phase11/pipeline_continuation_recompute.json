@@ -1,0 +1,173 @@
+{
+  "method": "CPU reopens original 50k and both 52k saved checkpoints; checks history, optimizer configuration, topology, schedule, RNG and actual sampled IDs, then reads 546 render NPZ files and 182 photos. Appearance evaluated once per arm and camera. Geometry pooled separately on the sensor-valid intersection of each pair; legacy and extra receive equal weight.",
+  "score_protocol_sha256": "b21d25c6c0a9b28b00c45459f92621de95653cfa1af367499507fd684236ba5c",
+  "checkpoints": {
+    "start_sha256": "53308461bcaf6362d7f313e122bc8b5aa6b164b56ef6903d2633e431512e0ac5",
+    "plan_sha256": "80c93672607259ca664a1f0e7ef420d8ecda099665d461a4f2bfab11865288f5",
+    "changed_draws": 40,
+    "control": {
+      "checkpoint_sha256": "7e3269609a7c2ecc3a98162ce21e632f8ea0262dfeda52d85387d79fd7f4e33d",
+      "effective_updates": 2000,
+      "distinct_train_ids": 362,
+      "bytes": 1072617295,
+      "peak_reserved_mib": 1870.0,
+      "gpu_start": {
+        "nvidia_smi_before": "4455, 92794",
+        "cuda_free_mib_after_context": 3898,
+        "torch_allocator_ceiling_mib": 3348,
+        "capacity_mib": 97247,
+        "allocator_config": "expandable_segments:True"
+      },
+      "lr_means": 2.3599998760201817e-06,
+      "seconds_active": 21.709248379338533
+    },
+    "candidate": {
+      "checkpoint_sha256": "1f837f332da07781a0ce02b1497a1cbf54075cfcba0955a27f8da061ccc25607",
+      "effective_updates": 2000,
+      "distinct_train_ids": 362,
+      "bytes": 1072617295,
+      "peak_reserved_mib": 1870.0,
+      "gpu_start": {
+        "nvidia_smi_before": "4455, 92794",
+        "cuda_free_mib_after_context": 3898,
+        "torch_allocator_ceiling_mib": 3348,
+        "capacity_mib": 97247,
+        "allocator_config": "expandable_segments:True"
+      },
+      "lr_means": 2.3599998760201817e-06,
+      "seconds_active": 21.618907570373267
+    },
+    "verified_initial_prefix_updates": 50000,
+    "final_rng_equal": true,
+    "topology_config_scheduler_equal_to_start": true
+  },
+  "metrics": {
+    "H2": {
+      "psnr": 22.03110755840785,
+      "ssim": 0.7516738228745513,
+      "lpips": 0.23791463943300667,
+      "named_roi_lpips": 0.22735624015331268,
+      "tail_lpips": 0.3055943642791949,
+      "coverage": 0.9935683986682046
+    },
+    "control": {
+      "psnr": 21.972899873384378,
+      "ssim": 0.7503352525470021,
+      "lpips": 0.23923106851813558,
+      "named_roi_lpips": 0.23370827827602625,
+      "tail_lpips": 0.3042890170687123,
+      "coverage": 0.9937467680238685
+    },
+    "candidate": {
+      "psnr": 21.965719057306,
+      "ssim": 0.7500640124410063,
+      "lpips": 0.2393766258444105,
+      "named_roi_lpips": 0.23435812816023827,
+      "tail_lpips": 0.30362572638612045,
+      "coverage": 0.9936865100536352
+    }
+  },
+  "paired": {
+    "control_vs_H2": {
+      "psnr_delta_db": -0.05820768502347207,
+      "lpips_relative_delta": 0.005533199168685776,
+      "named_roi_relative_delta": 0.02793870147760269,
+      "coverage_delta_pp": 0.01783693556639543,
+      "common_pixels_by_split": {
+        "legacy": 20963170,
+        "extra": 20902023
+      },
+      "common_m": {
+        "H2": [
+          0.02056354284286499,
+          0.09521627426147461
+        ],
+        "control": [
+          0.020621836185455322,
+          0.09542668759822859
+        ]
+      },
+      "common_relative_delta": [
+        0.0028347908254806597,
+        0.0022098463564763637
+      ],
+      "appearance": false,
+      "local_constraint": false,
+      "depth_constraints": [
+        true,
+        true
+      ],
+      "coverage_constraint": true,
+      "lpips_lower_views": 84
+    },
+    "candidate_vs_H2": {
+      "psnr_delta_db": -0.06538850110185024,
+      "lpips_relative_delta": 0.0061450040018049545,
+      "named_roi_relative_delta": 0.030796990670693747,
+      "coverage_delta_pp": 0.011811138543060817,
+      "common_pixels_by_split": {
+        "legacy": 20962293,
+        "extra": 20901233
+      },
+      "common_m": {
+        "H2": [
+          0.020563215017318726,
+          0.09520893096923833
+        ],
+        "candidate": [
+          0.020626962184906006,
+          0.09540603160858163
+        ]
+      },
+      "common_relative_delta": [
+        0.0031000584068974213,
+        0.002070190656872084
+      ],
+      "appearance": false,
+      "local_constraint": false,
+      "depth_constraints": [
+        true,
+        true
+      ],
+      "coverage_constraint": true,
+      "lpips_lower_views": 84
+    },
+    "candidate_vs_control": {
+      "psnr_delta_db": -0.007180816078378172,
+      "lpips_relative_delta": 0.0006084382232480756,
+      "named_roi_relative_delta": 0.0027806027625794094,
+      "coverage_delta_pp": -0.006025797023334611,
+      "common_pixels_by_split": {
+        "legacy": 20972545,
+        "extra": 20911137
+      },
+      "common_m": {
+        "control": [
+          0.020626544952392578,
+          0.09546266794204716
+        ],
+        "candidate": [
+          0.02063167095184326,
+          0.0954471230506897
+        ]
+      },
+      "common_relative_delta": [
+        0.00024851469126385695,
+        -0.00016283738651534652
+      ],
+      "appearance": false,
+      "local_constraint": true,
+      "depth_constraints": [
+        true,
+        true
+      ],
+      "coverage_constraint": true,
+      "lpips_lower_views": 71
+    }
+  },
+  "render_receipt_sha256": {
+    "H2": "2afe3d240a340eaa09e788c00fd1f69b32b7f3958ee92b50c6b4c508cb076dee",
+    "control": "a4fb2f6677bab03f3c701b8a651525635c87f44b82633fc0a2fd577a45e63686",
+    "candidate": "593196fcc7e95ac9e58e9cc968552622e418af35cece51b50c071ce66b917da3"
+  }
+}

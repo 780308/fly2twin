@@ -1,0 +1,42 @@
+{
+  "attempts": [
+    {
+      "stage": "D1 setup",
+      "attempt": "diagnostic",
+      "error": "KeyError: 'sha256'",
+      "cause": "Baseline full_gaussian record uses uppercase SHA256.",
+      "resolution": "Updated reader and reran in a new output directory."
+    },
+    {
+      "stage": "D1 setup",
+      "attempt": "diagnostic_002",
+      "error": "ValueError: operands could not be broadcast together with shapes (1,305035) (305035,3)",
+      "cause": "Bilinear interpolation broadcast texel weights on the wrong axis.",
+      "resolution": "Adjusted weight shape to per-pixel singleton RGB column; diagnostic_003 completed D1/D3 for 20 views."
+    },
+    {
+      "stage": "R0 C-res input verification",
+      "error": "ValueError: Gaussian source render is from a different model, mode, layout or survey",
+      "cause": "Compared a Gaussian receipt layout JSON digest to the distinct frozen NPZ digest.",
+      "resolution": "Checked the declared metadata digest, plus every model, camera, SH3 and plate identity; R0 C-res package completed."
+    },
+    {
+      "stage": "RGB-color film header review",
+      "error": "ValueError: Native capture configuration differs from M-RGB C0",
+      "cause": "Candidate used record-only while old reference used record; both use the live PhysX patrol entry after capture setup.",
+      "resolution": "Recorded setup mode differences separately, matched all common settings and continued cross-checking motion and per-frame camera."
+    },
+    {
+      "stage": "RGB-color film ledger review",
+      "error": "KeyError: 'render_configuration'",
+      "cause": "The frame ledger stores this field at shot/config transitions and omits it on ordinary frames.",
+      "resolution": "Compared optional per-frame values with equal presence and required run-level settings to match."
+    },
+    {
+      "stage": "Encoded film verification startup",
+      "error": "AttributeError: module 'hashlib' has no attribute 'file_digest'",
+      "cause": "System Python was 3.10 rather than the 3.11 isolated review environment.",
+      "resolution": "Read both encoded streams and their 602 presentation timestamps with the isolated review interpreter and fully decoded both with FFmpeg -xerror."
+    }
+  ]
+}

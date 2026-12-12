@@ -1,0 +1,500 @@
+{
+  "resolution": [
+    640,
+    480
+  ],
+  "convention": "optical camera, with gsplat half-pixel principal point offset",
+  "display": "8-bit PNG from rounded, clipped encoded RGB",
+  "model_shas": {
+    "R0": "2ce29a5d9d55c0195d02b203e5ce4464a6523e658864c12d2451ed0472ad405d",
+    "H2-50k": "ce39c5c9d67ab4309da75e58ce6b666365b6b9037594cd288aebc4e1ed23d287"
+  },
+  "views": {
+    "extra_029": {
+      "K_opencv": [
+        [
+          525.0,
+          0.0,
+          319.5
+        ],
+        [
+          0.0,
+          525.0,
+          239.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "c2w": [
+        [
+          0.7946559718137794,
+          -0.12634065414012247,
+          0.5937675686429362,
+          0.8027898640960094
+        ],
+        [
+          -0.5946819991488602,
+          -0.35852074437173975,
+          0.7195944661706685,
+          0.22245806370792387
+        ],
+        [
+          0.12196395512204912,
+          -0.9249329245770096,
+          -0.3600331633119471,
+          1.4818527452783052
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "observed_rgb": {
+        "path": "phase2_20261201/m6_public_rgbd_01/input/rgbd_dataset_freiburg1_room/rgb/1305031925.501267.png",
+        "sha256": "cfe6d6b1b8f8b131ea1b166fd11c81d91f4339b3c24987a5af15d3eabf87e115"
+      },
+      "direct_float_renders": {
+        "R0": {
+          "path": "phase10_tum_quality_20261212/run_001/training/references/R0/extra/029.npz",
+          "sha256": "ac03b2a7cff7963e408107d72394c5874ebafe032bb7bf3f71036500a8c8a28e"
+        },
+        "H2_classic": {
+          "path": "phase11_tum_pipeline_quality_20261212/run_001/model/M1_ply/classic/extra/029.npz",
+          "sha256": "99abfcd38ac5e370faeb9ee94b8661b109a7f030791d000a684aeba15bd7158d"
+        },
+        "H2_antialiased": {
+          "path": "phase11_tum_pipeline_quality_20261212/run_001/model/M1_ply/antialiased/extra/029.npz",
+          "sha256": "903d4c324378d0b0d9cb3e6eae8ccb9263180cb5f20d8de18fc75fd8034e3568"
+        }
+      },
+      "png_rgb": {
+        "TUM": {
+          "file": "extra_029_TUM.png",
+          "sha256": "878ec6aae02f6f423ced510f1065377b3662c942c0fcf702ff447530270fc5dc"
+        },
+        "R0": {
+          "file": "extra_029_R0.png",
+          "sha256": "5c83b39e6b6884d2cfa0a0497e2146265907429de5fe23972fb03e01416f90bc"
+        },
+        "H2_classic": {
+          "file": "extra_029_H2_classic.png",
+          "sha256": "ab22db6102aaaf5d560316ed8f3c22644e71f752d57c66e86ca614984399153a"
+        },
+        "H2_antialiased": {
+          "file": "extra_029_H2_antialiased.png",
+          "sha256": "ad7888c9372dbcbf13cb52137e100f609bee927afdf184f46092433829da3794"
+        }
+      }
+    },
+    "extra_056": {
+      "K_opencv": [
+        [
+          525.0,
+          0.0,
+          319.5
+        ],
+        [
+          0.0,
+          525.0,
+          239.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "c2w": [
+        [
+          0.04550140339634226,
+          0.4547684969641402,
+          -0.8894465899973648,
+          -0.980465786322628
+        ],
+        [
+          0.9946536309576641,
+          0.06200042359771023,
+          0.0825839082172764,
+          -0.21054204112332847
+        ],
+        [
+          0.0927026251607708,
+          -0.8884489640056324,
+          -0.4495160304656779,
+          1.3680898842302454
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "observed_rgb": {
+        "path": "phase2_20261201/m6_public_rgbd_01/input/rgbd_dataset_freiburg1_room/rgb/1305031938.936828.png",
+        "sha256": "b92336e8705cdf59fbdea669bee6759d5a574c782549d770d6ce6eac73c3c96f"
+      },
+      "direct_float_renders": {
+        "R0": {
+          "path": "phase10_tum_quality_20261212/run_001/training/references/R0/extra/056.npz",
+          "sha256": "f81cca84065c9ae0062a353d651d6862ef64d8bd155e7fff09cc1cda3a06c389"
+        },
+        "H2_classic": {
+          "path": "phase11_tum_pipeline_quality_20261212/run_001/model/M1_ply/classic/extra/056.npz",
+          "sha256": "c0f78792367ece82a41e16650a5482250926ee64ed3529d78943764215725537"
+        },
+        "H2_antialiased": {
+          "path": "phase11_tum_pipeline_quality_20261212/run_001/model/M1_ply/antialiased/extra/056.npz",
+          "sha256": "ff001806d915e9ef1a641563054c4e812e6f7e7843420a97b252bb376e6af21a"
+        }
+      },
+      "png_rgb": {
+        "TUM": {
+          "file": "extra_056_TUM.png",
+          "sha256": "3dd1777f507de2ef4fe9afd45dc3003975a52012d7f55fa8f8b6da558ff55f24"
+        },
+        "R0": {
+          "file": "extra_056_R0.png",
+          "sha256": "23a20bf744ad07f75ba7baa2929fbaf427d29ec63f5bb7aa47702a4aa3fb3a94"
+        },
+        "H2_classic": {
+          "file": "extra_056_H2_classic.png",
+          "sha256": "2f7c03b4e49dd85fe5c44c8239376b0a855e5aca81a631542d472b6c9e23e3b5"
+        },
+        "H2_antialiased": {
+          "file": "extra_056_H2_antialiased.png",
+          "sha256": "a39600b6fdfd69c981ab712090cf2ca59a1d08ec7db97d49d49874821dd60bff"
+        }
+      }
+    },
+    "extra_070": {
+      "K_opencv": [
+        [
+          525.0,
+          0.0,
+          319.5
+        ],
+        [
+          0.0,
+          525.0,
+          239.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "c2w": [
+        [
+          0.7723007973045689,
+          -0.16965613435847174,
+          0.6121832034262845,
+          -1.0721989139199941
+        ],
+        [
+          -0.6345156966155975,
+          -0.15947291727011592,
+          0.7562791940849504,
+          0.6485949041754135
+        ],
+        [
+          -0.03068076321003858,
+          -0.9725148763550607,
+          -0.23081054143377108,
+          1.4591689889688488
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "observed_rgb": {
+        "path": "phase2_20261201/m6_public_rgbd_01/input/rgbd_dataset_freiburg1_room/rgb/1305031945.909177.png",
+        "sha256": "d3d669ca7ca65ac0adda5f954cb26ec8119509e04ae5bda607f38fda723c46f7"
+      },
+      "direct_float_renders": {
+        "R0": {
+          "path": "phase10_tum_quality_20261212/run_001/training/references/R0/extra/070.npz",
+          "sha256": "48c1ff2e1a780cedf3a42f11b497c4ba0addcc136225414b93bda8dc2be141ea"
+        },
+        "H2_classic": {
+          "path": "phase11_tum_pipeline_quality_20261212/run_001/model/M1_ply/classic/extra/070.npz",
+          "sha256": "7fae74250af2c972b7eeb5972a2cab7c732c672fa1ea848c8fa1afc802cf64be"
+        },
+        "H2_antialiased": {
+          "path": "phase11_tum_pipeline_quality_20261212/run_001/model/M1_ply/antialiased/extra/070.npz",
+          "sha256": "58e714b149039d62dd1a302c46e204eb762da237239b6ef53c8922e2e6312c98"
+        }
+      },
+      "png_rgb": {
+        "TUM": {
+          "file": "extra_070_TUM.png",
+          "sha256": "107cf033a1bda61842e239500fd5f395c7099fedb29dffa45e4a3d6c92d24f67"
+        },
+        "R0": {
+          "file": "extra_070_R0.png",
+          "sha256": "ed06b6e55d8dd28173c1ae78997c26c854df17af08705bf4ea44236813efa4d6"
+        },
+        "H2_classic": {
+          "file": "extra_070_H2_classic.png",
+          "sha256": "23867ed319445bd1ad46f728f46b9b3da617ce8fc0d21b7e1f25c4f1232159e1"
+        },
+        "H2_antialiased": {
+          "file": "extra_070_H2_antialiased.png",
+          "sha256": "f0230b61403b75d706d3c288eb283f161b353197d215587d669a613b519b039e"
+        }
+      }
+    },
+    "extra_078": {
+      "K_opencv": [
+        [
+          525.0,
+          0.0,
+          319.5
+        ],
+        [
+          0.0,
+          525.0,
+          239.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "c2w": [
+        [
+          0.9752207559572368,
+          0.174408226892522,
+          -0.13611115877253618,
+          -0.10257399996622835
+        ],
+        [
+          0.21456810117196848,
+          -0.5957568385135116,
+          0.7739730740302546,
+          -0.05075351289312857
+        ],
+        [
+          0.05389811786743456,
+          -0.7839997192324706,
+          -0.6184168764949384,
+          1.3925494830377763
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "observed_rgb": {
+        "path": "phase2_20261201/m6_public_rgbd_01/input/rgbd_dataset_freiburg1_room/rgb/1305031949.904851.png",
+        "sha256": "d069080b17f81cce758542728c2b0c8d1ac300c47aa239cb33a5011c6186a558"
+      },
+      "direct_float_renders": {
+        "R0": {
+          "path": "phase10_tum_quality_20261212/run_001/training/references/R0/extra/078.npz",
+          "sha256": "61c7f9f4f1b078f9b32397e4f63410049e1cbf1c0702a3f6bc4a747681237b57"
+        },
+        "H2_classic": {
+          "path": "phase11_tum_pipeline_quality_20261212/run_001/model/M1_ply/classic/extra/078.npz",
+          "sha256": "cb0f34a7104ab435d03673ddb1f2f60aad36e50bed6c91af2c4322e27decb024"
+        },
+        "H2_antialiased": {
+          "path": "phase11_tum_pipeline_quality_20261212/run_001/model/M1_ply/antialiased/extra/078.npz",
+          "sha256": "4f12ab50358b0594a3aa5425a20148138cb432b1db35e4f02b327ad445f53378"
+        }
+      },
+      "png_rgb": {
+        "TUM": {
+          "file": "extra_078_TUM.png",
+          "sha256": "8fbd4c0de251fd767179ddb54a962f3619d82252dfb5b317f5cdccabb74ac357"
+        },
+        "R0": {
+          "file": "extra_078_R0.png",
+          "sha256": "4d625546ccfafcfbd685e219bbc30294aeb7e400125d34e4a986c899ec6a44f6"
+        },
+        "H2_classic": {
+          "file": "extra_078_H2_classic.png",
+          "sha256": "d2042bb95e87c4fb4de142400866961037f9402b736826173c7cf3012595f65f"
+        },
+        "H2_antialiased": {
+          "file": "extra_078_H2_antialiased.png",
+          "sha256": "29fa4c04af1b68fec77610f7102b98b01477372cf4b8c6eee2678688ae04c5e9"
+        }
+      }
+    },
+    "extra_005": {
+      "K_opencv": [
+        [
+          525.0,
+          0.0,
+          319.5
+        ],
+        [
+          0.0,
+          525.0,
+          239.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "c2w": [
+        [
+          0.9611948336709839,
+          -0.22784940973969736,
+          0.15552857681301474,
+          -1.1675063720711814
+        ],
+        [
+          -0.2515448253895096,
+          -0.4923993263658643,
+          0.8332275224776272,
+          1.0783569007462945
+        ],
+        [
+          -0.11326823272202771,
+          -0.8400163985754774,
+          -0.5306060285940163,
+          1.474362968601887
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "observed_rgb": {
+        "path": "phase2_20261201/m6_public_rgbd_01/input/rgbd_dataset_freiburg1_room/rgb/1305031913.533297.png",
+        "sha256": "4c48fca0d4fd484080390381af10209b95d3b4d5736132f3e2ab2bf7d02ea1fa"
+      },
+      "direct_float_renders": {
+        "R0": {
+          "path": "phase10_tum_quality_20261212/run_001/training/references/R0/extra/005.npz",
+          "sha256": "ec5e81666b61472806b4299e7b8291a9c463d71c52ef125e70624a947917df26"
+        },
+        "H2_classic": {
+          "path": "phase11_tum_pipeline_quality_20261212/run_001/model/M1_ply/classic/extra/005.npz",
+          "sha256": "8a01c676086d2b97253aeda718a530a26d23d4abb82cd3ecec66d4c984b6a93c"
+        },
+        "H2_antialiased": {
+          "path": "phase11_tum_pipeline_quality_20261212/run_001/model/M1_ply/antialiased/extra/005.npz",
+          "sha256": "140303da54149651dc7347a54c144e48419f1cffa780df71d5a56f8aec8ac841"
+        }
+      },
+      "png_rgb": {
+        "TUM": {
+          "file": "extra_005_TUM.png",
+          "sha256": "1a242d0632faa2e09966fa8b92106294a4e0f4283aded619e24b0595d869ab6a"
+        },
+        "R0": {
+          "file": "extra_005_R0.png",
+          "sha256": "e38f2fc7453ea35a76b794c88a3e781d6fef7108114343f733bfaa0c5a7aba54"
+        },
+        "H2_classic": {
+          "file": "extra_005_H2_classic.png",
+          "sha256": "6f81bf9f650a95d87b8d58abbb2866e8234a1e727fe8faf1b2dfed34ce90812f"
+        },
+        "H2_antialiased": {
+          "file": "extra_005_H2_antialiased.png",
+          "sha256": "c1c8524ec97d7f4fd87b280b54c13c88510c498ae5363ef6e3b5fe03209cbbdd"
+        }
+      }
+    },
+    "legacy_087": {
+      "K_opencv": [
+        [
+          525.0,
+          0.0,
+          319.5
+        ],
+        [
+          0.0,
+          525.0,
+          239.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "c2w": [
+        [
+          0.36722563450873685,
+          0.6742885241316308,
+          -0.6406873805406529,
+          0.8668919270649973
+        ],
+        [
+          0.9200551585121259,
+          -0.16221481109553182,
+          0.3566298646446594,
+          0.127888313446402
+        ],
+        [
+          0.13654244268681753,
+          -0.7204313577889491,
+          -0.6799520718841064,
+          1.4202418890340605
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "observed_rgb": {
+        "path": "phase2_20261201/m6_public_rgbd_01/input/rgbd_dataset_freiburg1_room/rgb/1305031919.465070.png",
+        "sha256": "af1fe30c6bd03b3e4cd7d86d3cfc0f2945378e99006a79f4ae89b9e8794ec3e1"
+      },
+      "direct_float_renders": {
+        "R0": {
+          "path": "phase10_tum_quality_20261212/run_001/training/references/R0/legacy/087.npz",
+          "sha256": "c82e8ee4f1e90c39b70271db779ba3842e1bc8b5c9bd771eccfecd3ee57c35bc"
+        },
+        "H2_classic": {
+          "path": "phase11_tum_pipeline_quality_20261212/run_001/model/M1_ply/classic/legacy/087.npz",
+          "sha256": "6ecf3efe0fe2a257b5de5e7cb3e953ed07271ce0e4d8fe97da65763039e2946c"
+        },
+        "H2_antialiased": {
+          "path": "phase11_tum_pipeline_quality_20261212/run_001/model/M1_ply/antialiased/legacy/087.npz",
+          "sha256": "04c370d559af99873b7518a9426ab46ce33b87c47f52c3f01b56e0a38759c6da"
+        }
+      },
+      "png_rgb": {
+        "TUM": {
+          "file": "legacy_087_TUM.png",
+          "sha256": "6283b292f47530a9bbc872071145e5b6ec28fb3828148671756a52fb3f813001"
+        },
+        "R0": {
+          "file": "legacy_087_R0.png",
+          "sha256": "97360631a0d75bd20bee562a5e43724062d60dbbdab5f04434ed65e5e451e306"
+        },
+        "H2_classic": {
+          "file": "legacy_087_H2_classic.png",
+          "sha256": "43f94967561ac53167bea921d9218d56f800ba082a9fdb4c737dacac9cd76c71"
+        },
+        "H2_antialiased": {
+          "file": "legacy_087_H2_antialiased.png",
+          "sha256": "7a4b476d3b5c6ea0497428b174ff62160ef55e832cc7b7a43d5c1ff5cd94c138"
+        }
+      }
+    }
+  }
+}

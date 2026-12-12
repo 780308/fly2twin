@@ -1,0 +1,15 @@
+{
+  "arm": "H2",
+  "iteration": 52000,
+  "active_sh_degree": 3,
+  "checkpoint": "/home/dongxianghong/projects/fly2twin_work/phase11_tum_pipeline_quality_20261212/run_001/model/M2_pair/candidate/restart.pt",
+  "checkpoint_sha256": "1f837f332da07781a0ce02b1497a1cbf54075cfcba0955a27f8da061ccc25607",
+  "full_coefficient_count": 16,
+  "export_sha256": {
+    "cameras.npz": "7a585ac3beb402c3fc5e3e195a380bde48ac53fcb5243543efedfcd4d52b7322",
+    "cloud.ply": "c97c4501545930c0a10879663c3d632afa60dbc7e95d405db361cf2ed6248eb2",
+    "gaussians.ply": "6d794e9f5e023a980b4e31253380c1ab7b561453838d966657b8313596c18b23",
+    "preview.splat": "f9b243dfe4384cb7b04302e1a7ebf2d9cf6746a89d2f45ebad5a9ddbe192d9a0",
+    "scene.json": "f4b0eb596aa518de3ceff5b046a169a61227e867d2424638477a083641deaa0b"
+  }
+}

@@ -1,0 +1,277 @@
+{
+  "trained_candidate_started": false,
+  "checkpoints": {
+    "checkpoint_014000.pt": {
+      "iteration": 14000,
+      "gaussians": 1498346,
+      "refine_stop_iter": 15000,
+      "max_axis_sigma_m": {
+        "p00": 0.000759677030146122,
+        "p05": 0.00502906902693212,
+        "p50": 0.010536048095673323,
+        "p90": 0.025959848426282406,
+        "p95": 0.038826665841042995,
+        "p99": 0.0774657502770425,
+        "p100": 0.23162142932415009
+      },
+      "min_axis_sigma_m": {
+        "p00": 4.970465283804515e-08,
+        "p05": 0.00039385016134474427,
+        "p50": 0.003143621957860887,
+        "p90": 0.010102673433721066,
+        "p95": 0.015364805236458778,
+        "p99": 0.032581753283739134,
+        "p100": 0.1312568634748459
+      },
+      "opacity": {
+        "p00": 0.00255835079587996,
+        "p05": 0.01112055266276002,
+        "p50": 0.07707969844341278,
+        "p90": 0.5986001789569855,
+        "p95": 0.8327613770961761,
+        "p99": 0.9700213909149171,
+        "p100": 1.0
+      },
+      "raster_projection_count": {
+        "p00": 0.0,
+        "p05": 0.0,
+        "p50": 5.0,
+        "p90": 24.0,
+        "p95": 30.0,
+        "p99": 38.0,
+        "p100": 56.0
+      },
+      "gaussians_with_projection_samples": 1402223,
+      "gaussians_above_classic_grow_grad2d_threshold_0p0002": 80264,
+      "mean_projected_gradient_among_sampled": {
+        "p00": 0.0,
+        "p05": 2.4406267584708985e-07,
+        "p50": 1.6687048628227785e-05,
+        "p90": 0.000135023958864622,
+        "p95": 0.00021722373348893596,
+        "p99": 0.00046967563859652887,
+        "p100": 0.005203736014664173
+      },
+      "image_update_visits": {
+        "p00": 38.0,
+        "p05": 38.0,
+        "p50": 39.0,
+        "p90": 39.0,
+        "p95": 39.0,
+        "p99": 39.0,
+        "p100": 39.0
+      },
+      "sha256": "160d44416ce1ba712e2cf04c78a81b0072662be1303f6f0a67027e26d26c0c1d"
+    },
+    "checkpoint_050000.pt": {
+      "iteration": 50000,
+      "gaussians": 1497688,
+      "refine_stop_iter": 15000,
+      "max_axis_sigma_m": {
+        "p00": 2.1451696738949977e-06,
+        "p05": 0.0034599376842379577,
+        "p50": 0.009956392459571362,
+        "p90": 0.03118370324373245,
+        "p95": 0.046867679245769976,
+        "p99": 0.09971450179815261,
+        "p100": 1.5919990539550781
+      },
+      "min_axis_sigma_m": {
+        "p00": 3.984603758055982e-09,
+        "p05": 2.3470533233194146e-05,
+        "p50": 0.0016185934655368328,
+        "p90": 0.006894836388528348,
+        "p95": 0.010501729138195512,
+        "p99": 0.023750808946788177,
+        "p100": 0.23021963238716125
+      },
+      "opacity": {
+        "p00": 0.0007093826425261796,
+        "p05": 0.0035814049188047647,
+        "p50": 0.038506634533405304,
+        "p90": 0.9999942779541016,
+        "p95": 0.9999996423721313,
+        "p99": 1.0,
+        "p100": 1.0
+      },
+      "raster_projection_count": {
+        "p00": 0.0,
+        "p05": 1.0,
+        "p50": 4.0,
+        "p90": 26.0,
+        "p95": 33.0,
+        "p99": 38.0,
+        "p100": 57.0
+      },
+      "gaussians_with_projection_samples": 1466564,
+      "gaussians_above_classic_grow_grad2d_threshold_0p0002": 90596,
+      "mean_projected_gradient_among_sampled": {
+        "p00": 0.0,
+        "p05": 1.8085969983872026e-07,
+        "p50": 1.532159967609914e-05,
+        "p90": 0.0001402107358444482,
+        "p95": 0.00022917352325748595,
+        "p99": 0.0004997148067923257,
+        "p100": 0.008979563601315022
+      },
+      "image_update_visits": {
+        "p00": 138.0,
+        "p05": 138.0,
+        "p50": 138.0,
+        "p90": 139.0,
+        "p95": 139.0,
+        "p99": 139.0,
+        "p100": 139.0
+      },
+      "sha256": "53308461bcaf6362d7f313e122bc8b5aa6b164b56ef6903d2633e431512e0ac5"
+    }
+  },
+  "historical_topology": {
+    "sha256": "ac9f9ddb5a7240c12599d3869c1f88b92d3a658bb4b710028e2b2c57bde67968",
+    "events": 144,
+    "events_with_skipped_growth": 110,
+    "first_skipped_growth_iteration": 2901,
+    "last_refinement_event": 14901,
+    "growth_candidate_events_skipped_sum": 7221415,
+    "growth_candidate_events_sum": 9692553,
+    "note": "Candidate-events can count the same Gaussian more than once."
+  },
+  "source_camera_diagnostic": {
+    "frames": 102,
+    "full_resolution": [
+      640,
+      480
+    ],
+    "render_receipt_sha256": "46f99c39be6df1ad7008aea6dab04c84cc4c7eaa34504c09f68ae948aa34db12",
+    "layout_sha256": "ca96a812fab7f07727cb1960361b7fdc7042b9589100c3bcf683c050082a4315",
+    "historical_atlas_sha256": "7b7692ae31b54455da25c42f14c51c8e142b2160f3902070acbe5f666840c152",
+    "slot_roundtrip_max_abs_u8": 0,
+    "slot_roundtrip_pixels": 14745600,
+    "slot_roundtrip_changed_pixels": 0,
+    "worst_high_gradient_mae_frames": [
+      {
+        "frame": 113,
+        "slot": 60,
+        "historical_width": 320,
+        "gsplat_projected_gaussians": 27749,
+        "low_alpha_fraction": 0.020166015625,
+        "rgb_mae": 0.13030627369880676,
+        "high_gradient_rgb_mae": 0.23428310453891754,
+        "high_gradient_threshold": 0.29948558807373227,
+        "new_to_historical_slot_max_abs_u8": 0,
+        "new_to_historical_slot_changed_pixels": 0,
+        "new_to_historical_slot_pixels": 76800
+      },
+      {
+        "frame": 393,
+        "slot": 48,
+        "historical_width": 320,
+        "gsplat_projected_gaussians": 127087,
+        "low_alpha_fraction": 0.01326171875,
+        "rgb_mae": 0.14040492475032806,
+        "high_gradient_rgb_mae": 0.18259672820568085,
+        "high_gradient_threshold": 0.39340975880622864,
+        "new_to_historical_slot_max_abs_u8": 0,
+        "new_to_historical_slot_changed_pixels": 0,
+        "new_to_historical_slot_pixels": 76800
+      },
+      {
+        "frame": 314,
+        "slot": 101,
+        "historical_width": 320,
+        "gsplat_projected_gaussians": 55340,
+        "low_alpha_fraction": 0.04018229166666667,
+        "rgb_mae": 0.053771521896123886,
+        "high_gradient_rgb_mae": 0.16076549887657166,
+        "high_gradient_threshold": 0.46334296464920044,
+        "new_to_historical_slot_max_abs_u8": 0,
+        "new_to_historical_slot_changed_pixels": 0,
+        "new_to_historical_slot_pixels": 76800
+      },
+      {
+        "frame": 58,
+        "slot": 58,
+        "historical_width": 320,
+        "gsplat_projected_gaussians": 144156,
+        "low_alpha_fraction": 0.014404296875,
+        "rgb_mae": 0.07845305651426315,
+        "high_gradient_rgb_mae": 0.1532159447669983,
+        "high_gradient_threshold": 0.499411404132843,
+        "new_to_historical_slot_max_abs_u8": 0,
+        "new_to_historical_slot_changed_pixels": 0,
+        "new_to_historical_slot_pixels": 76800
+      },
+      {
+        "frame": 146,
+        "slot": 8,
+        "historical_width": 640,
+        "gsplat_projected_gaussians": 78299,
+        "low_alpha_fraction": 0.006702473958333333,
+        "rgb_mae": 0.04480013996362686,
+        "high_gradient_rgb_mae": 0.14494337141513824,
+        "high_gradient_threshold": 0.49417999386787415,
+        "new_to_historical_slot_max_abs_u8": 0,
+        "new_to_historical_slot_changed_pixels": 0,
+        "new_to_historical_slot_pixels": 307200
+      }
+    ],
+    "distributions": {
+      "gsplat_projected_gaussians": {
+        "p00": 27749.0,
+        "p05": 36898.1,
+        "p50": 77869.5,
+        "p90": 143931.7,
+        "p95": 183409.29999999996,
+        "p99": 208039.57999999993,
+        "p100": 238344.0
+      },
+      "low_alpha_fraction": {
+        "p00": 0.0,
+        "p05": 0.0,
+        "p50": 0.005271809895833333,
+        "p90": 0.014290039062500006,
+        "p95": 0.026887858072916607,
+        "p99": 0.040833268229166664,
+        "p100": 0.0467578125
+      },
+      "rgb_mae": {
+        "p00": 0.019595641642808914,
+        "p05": 0.025593802332878113,
+        "p50": 0.035961223766207695,
+        "p90": 0.05523727536201478,
+        "p95": 0.06758105233311652,
+        "p99": 0.12978774152696107,
+        "p100": 0.14040492475032806
+      },
+      "high_gradient_rgb_mae": {
+        "p00": 0.042195625603199005,
+        "p05": 0.057753520831465725,
+        "p50": 0.09449458122253418,
+        "p90": 0.13302663266658785,
+        "p95": 0.1418922960758209,
+        "p99": 0.18237841591238965,
+        "p100": 0.23428310453891754
+      }
+    },
+    "descriptive_spearman": {
+      "gsplat_projected_gaussians": 0.15957500947124983,
+      "low_alpha_fraction": 0.275512557813288
+    }
+  },
+  "r0_source_roundtrip": {
+    "frames": 102,
+    "full_resolution": [
+      640,
+      480
+    ],
+    "render_receipt_sha256": "64e70e5ebbc2b9b6368bc08cfa0ee8fd81eeae7fcaa65a4b8aac74457a5d9cff",
+    "layout_sha256": "ca96a812fab7f07727cb1960361b7fdc7042b9589100c3bcf683c050082a4315",
+    "historical_atlas_sha256": "a59fdceb663d2d907d8ce6a7440e62341b177ff0380e8656a465f5575aae2df6",
+    "slot_roundtrip_max_abs_u8": 0,
+    "slot_roundtrip_pixels": 14745600,
+    "slot_roundtrip_changed_pixels": 0
+  },
+  "historical_torch_peak_reserved_mib": 2830.0,
+  "historical_metric_smooth_l1_weight": 0.2,
+  "measurement_scope": "Strategy accumulators are updated only before refine_stop_iter; the state saved at 50000 retains earlier accumulators while its fitted 3D scales and opacities are current. Projection counts precede occlusion. The 102 atlas sources are a selected training subset."
+}
