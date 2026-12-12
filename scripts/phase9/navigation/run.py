@@ -23,6 +23,7 @@ from simulation import APPEARANCE, OBSTACLES, ROOM, RealRoomPatrol, motion_metri
 
 PACKAGE = Path("/package")
 MODE = os.environ["PHASE9_MODE"]
+ISAAC_VERSION = os.environ.get("PHASE9_ENGINE_VERSION", "5.0.0")
 STAGE = PACKAGE / os.environ["PHASE9_STAGE"]
 
 
@@ -72,8 +73,12 @@ class LongPatrol(RealRoomPatrol):
 
     async def capture_state(self, frame):
         if self.mode == "record" and self.film is None:
-            from film_camera import LongCamera
-            self.film = LongCamera(self.stage, self.config, self.output, self.evidence.rows)
+            if "survey_shots" in self.config:
+                from survey_film import SurveyFilm
+                self.film = SurveyFilm(self.stage, self.config, self.output, self.config["survey_shots"])
+            else:
+                from film_camera import LongCamera
+                self.film = LongCamera(self.stage, self.config, self.output, self.evidence.rows)
         await super().capture_state(frame)
 
 
@@ -89,6 +94,12 @@ async def execute(stage):
     points = np.array(route_record["waypoints_xy_m"])
     long_route = replay["scene"] == "castle"
     config = config_for_route(points)
+    if MODE == "record" and not long_route and (PACKAGE / "survey_film.json").is_file():
+        survey_film = get_json(PACKAGE / "survey_film.json")
+        config.update(survey_shots=survey_film["shots"], capture_size_px=survey_film["shots"][0]["capture_resolution"],
+                      capture_rate_hz=survey_film["shots"][0]["film_rate_hz"])
+        # Match the low-speed engineering pair exactly for same-tick comparison.
+        model["controller"]["max_speed_m_s"] = .10
     maximum = 240 if MODE == "dry" and long_route else 125 if long_route else 45
     case = {"id": f"{replay['scene']}_patrol", "kind": "route", "waypoints_xy_m": points.tolist(),
             "start_hold_s": 5. if long_route else 1., "stop_hold_s": 5. if long_route else 2.,
@@ -98,7 +109,7 @@ async def execute(stage):
     case["terminal_yaw_rad"] = math.atan2(yaw_delta[1], yaw_delta[0])
     guard = MapGuard(PACKAGE / "costmap.npz", model)
     plan_length, plan_net = audit_plan(guard, points)
-    put_json(OUTPUT / "case_spec.json", {"mode": MODE, "case": case, "engine": "Isaac Sim 5.0.0, PhysX CPU",
+    put_json(OUTPUT / "case_spec.json", {"mode": MODE, "case": case, "engine": f"Isaac Sim {ISAAC_VERSION}, PhysX CPU",
                                        "initial_pose": load_case_pose(case, replay, model),
                                        "assets": asset_record["sha256"], "controller": model["controller"]})
     put_json(OUTPUT / "film_config.json", config)
@@ -152,7 +163,7 @@ async def execute(stage):
                 f"Native frame ledger lost solver alignment: {max_error}")
         put_json(OUTPUT / "capture_receipt.json", {
             "capture_resolution": config["capture_size_px"], "native_capture_fps": config["capture_rate_hz"],
-            "renderer": "Isaac Sim 5.0.0 native Hydra RTX viewport LdrColor",
+            "renderer": f"Isaac Sim {ISAAC_VERSION} native Hydra RTX viewport LdrColor",
             "frame_ledger_file": ledger.name, "frame_ledger_sha256": sha256(ledger),
             "frame_count": len(native), "start_tick": native[0]["tick"], "end_tick": native[-1]["tick"],
             "frame_tick_stride": patrol.frame_stride, "max_frame_to_solver_pose_delta": max_error,

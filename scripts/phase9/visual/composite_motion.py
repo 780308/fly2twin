@@ -120,14 +120,14 @@ def read_shots(camera_file, plate, tsdf, occlusion):
     return shots
 
 
-def run(camera_file, cad, tsdf, plate, motion, output, ffmpeg, ffprobe, font, occlusion, matching_t0):
+def run(camera_file, cad, tsdf, plate, motion, output, ffmpeg, ffprobe, font, occlusion, matching_t0, arm="T2"):
     cv2.setNumThreads(2)
     shots = read_shots(camera_file, plate, tsdf, occlusion)
     width, height = shots[0]["capture_resolution"]
     if occlusion == "shared-measured-surface":
         method = "两臂均使用冻结实测 TSDF 首命中遮挡"
     else:
-        method = "各自深度遮挡 · T2 同相机期望光轴深度"
+        method = f"各自深度遮挡 · {arm} 同相机期望光轴深度"
     parts = cad_parts(cad)
     states = [json.loads(line) for line in (motion / "rigid_link_poses.jsonl").open()]
     data = json.loads((motion / "physics_validation.json").read_text())
@@ -154,7 +154,7 @@ def run(camera_file, cad, tsdf, plate, motion, output, ffmpeg, ffprobe, font, oc
     idle_canvas = Image.new("RGB", (width*2, height+70), "#181c21")
     draw = ImageDraw.Draw(idle_canvas)
     draw.text((18, 8), "T0 · 彩色 TSDF + 实测求解 TurtleBot3", font=title, fill="#eff3f4")
-    draw.text((width+18, 8), "T2 · RGB-D Gaussian + 实测求解 TurtleBot3", font=title, fill="#eff3f4")
+    draw.text((width+18, 8), f"{arm} · RGB-D Gaussian + 实测求解 TurtleBot3", font=title, fill="#eff3f4")
     draw.text((18, height+49), f"离线合成 · {method}", font=foot, fill="#c7cdd1")
     rate = int(shots[0]["film_rate_hz"])
     step = 120 // rate
@@ -186,10 +186,10 @@ def run(camera_file, cad, tsdf, plate, motion, output, ffmpeg, ffprobe, font, oc
         frame.save(file)
         ledger.append({"index": index, "tick": tick, "time_s": frozen["t_s"],
                        "camera_frame": selected["survey_frame"], "actual_base_xyzw": frozen["links_xyzw"]["Base"], "robot_silhouette_pixels": int(silhouette.sum()),
-                       "visible_robot_pixels_t0": masks[0], "visible_robot_pixels_t2": masks[1], "sha256": digest(file)})
+                       "visible_robot_pixels_t0": masks[0], f"visible_robot_pixels_{arm.lower()}": masks[1], "sha256": digest(file)})
     manifest = output / "composite_frames.jsonl"
     manifest.write_text("".join(json.dumps(row) + "\n" for row in ledger))
-    mp4 = output / "tum_t0_t2_physx_composite.mp4"
+    mp4 = output / f"tum_t0_{arm.lower()}_physx_composite.mp4"
     subprocess.run([str(ffmpeg), "-v", "error", "-framerate", str(rate), "-i", str(frames / "%06d.png"),
                     "-c:v", "libx264", "-threads", "3", "-crf", "19", "-pix_fmt", "yuv420p",
                     "-movflags", "+faststart", str(mp4)], check=True)
@@ -204,13 +204,13 @@ def run(camera_file, cad, tsdf, plate, motion, output, ffmpeg, ffprobe, font, oc
         "first_and_last_tick": [ledger[0]["tick"], ledger[-1]["tick"]], "frame_ledger_sha256": digest(manifest),
         "input_sha256": {str(path): digest(path) for path in
                          (camera_file, cad, tsdf, trajectory, motion/"rigid_link_poses.jsonl", *(shot["plate_path"] for shot in shots))},
-        "paired_t0_t2_same_solver_files_sha256": same_solver_files,
+        f"paired_t0_{arm.lower()}_same_solver_files_sha256": same_solver_files,
         "role": "Offline CAD composites from unchanged measured collision and live-solver link states, not a native Isaac Sim render",
         "occlusion": ("Both arms use the same measured TSDF first optical-z hit; Gaussian is the appearance plate only"
                       if occlusion == "shared-measured-surface" else
-                      "T0 mesh first optical-z hit; T2 alpha >=0.6 expected optical z, approximate at semi-transparent boundaries"),
-        "robot_visible_pixels_min_t0_t2": [min(row[f"visible_robot_pixels_{arm}"] for row in ledger) for arm in ("t0", "t2")],
-        "robot_visible_frames_t0_t2": [sum(row[f"visible_robot_pixels_{arm}"] > 0 for row in ledger) for arm in ("t0", "t2")],
+                      f"T0 mesh first optical-z hit; {arm} alpha >=0.6 expected optical z, approximate at semi-transparent boundaries"),
+        f"robot_visible_pixels_min_t0_{arm.lower()}": [min(row[f"visible_robot_pixels_{key}"] for row in ledger) for key in ("t0", arm.lower())],
+        f"robot_visible_frames_t0_{arm.lower()}": [sum(row[f"visible_robot_pixels_{key}"] > 0 for row in ledger) for key in ("t0", arm.lower())],
     })
 
 
@@ -220,6 +220,7 @@ if __name__ == "__main__":
         parser.add_argument(path, type=Path)
     parser.add_argument("--occlusion", choices=("own-geometry", "shared-measured-surface"), default="own-geometry")
     parser.add_argument("--matching-t0", type=Path)
+    parser.add_argument("--arm", choices=("T2", "T3"), default="T2")
     args = parser.parse_args()
     run(args.camera, args.cad, args.tsdf, args.plate, args.motion, args.output, args.ffmpeg, args.ffprobe, args.font,
-        args.occlusion, args.matching_t0)
+        args.occlusion, args.matching_t0, args.arm)

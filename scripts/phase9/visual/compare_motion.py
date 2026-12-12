@@ -37,7 +37,7 @@ def case_result(path, cfg):
     return receipt, dict(scored_values=values, gates=tests)
 
 
-def compare(t0, t2, gates, output):
+def compare(t0, t2, gates, output, arm="T2"):
     cfg = json.loads(gates.read_text())
     baseline, original = case_result(t0, cfg)
     candidate, newer = case_result(t2, cfg)
@@ -69,16 +69,16 @@ def compare(t0, t2, gates, output):
     for name in ("trajectory_tum_patrol.csv", "contacts_tum_patrol.csv", "rigid_link_poses.jsonl",
                  "costmaps_before_after.npz", "events.json"):
         one, two = digest(t0 / name), digest(t2 / name)
-        raw_hash_matches[name] = dict(same=one == two, T0_sha256=one, T2_sha256=two)
+        raw_hash_matches[name] = {"same": one == two, "T0_sha256": one, f"{arm}_sha256": two}
     passed = all([*original["gates"].values(), *newer["gates"].values(), *tests.values(), *identity.values()])
     output.mkdir(parents=True)
     (output / "motion_pair.json").write_text(json.dumps({
-        "status": "PASS" if passed else "FAIL", "T0": original, "T2": newer,
+        "status": "PASS" if passed else "FAIL", "T0": original, arm: newer,
         "deltas": deltas, "paired_gates": tests, "same_physics_inputs": identity, "raw_hash_matches": raw_hash_matches,
         "gates_sha256": digest(gates), "input_runs": [t0.name, t2.name],
     }, indent=2) + "\n")
     if not passed:
-        raise RuntimeError("T2 PhysX failed at least one frozen absolute or paired gate")
+        raise RuntimeError(f"{arm} PhysX failed at least one frozen absolute or paired gate")
 
 
 if __name__ == "__main__":
@@ -87,5 +87,6 @@ if __name__ == "__main__":
     parser.add_argument("t2", type=Path)
     parser.add_argument("gates", type=Path)
     parser.add_argument("output", type=Path)
+    parser.add_argument("--arm", choices=("T2", "T3"), default="T2")
     args = parser.parse_args()
-    compare(args.t0, args.t2, args.gates, args.output)
+    compare(args.t0, args.t2, args.gates, args.output, args.arm)

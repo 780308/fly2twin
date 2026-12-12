@@ -5,6 +5,7 @@ import hashlib
 import json
 from pathlib import Path
 import traceback
+import time
 
 from isaacsim import SimulationApp
 
@@ -16,11 +17,13 @@ def digest(path):
 
 def probe(args):
     app = SimulationApp({
-        "headless": True, "width": 320, "height": 240, "window_width": 320, "window_height": 240,
+        "headless": not args.windowed, "width": 320, "height": 240, "window_width": 320, "window_height": 240,
         "renderer": "RealTimePathTracing", "multi_gpu": False, "active_gpu": 0,
-        "limit_cpu_threads": 6, "hide_ui": True, "disable_viewport_updates": False,
-        "fast_shutdown": False,
-        "enable_crashreporter": False, "extra_args": ["--/app/exts/registryEnabled=false"],
+        "limit_cpu_threads": 6, "hide_ui": not args.windowed, "disable_viewport_updates": False,
+        "fast_shutdown": True,
+        "enable_crashreporter": False, "extra_args": ["--/app/exts/registryEnabled=false", "--/app/renderer/skipWhileMinimized=false",
+            "--/renderer/asyncInit=false", "--/renderer/gpuEnumeration/glInterop/enabled=false",
+            "--/rtx/hydra/supportMultiTickRate=false", "--/log/file=/results/engine.log"],
     })
     try:
         import carb
@@ -28,34 +31,70 @@ def probe(args):
         import omni.replicator.core as rep
         import omni.usd
         from PIL import Image
-        from pxr import Gf, Sdf, UsdGeom, UsdShade
+        from pxr import Gf, Sdf, UsdGeom, UsdShade, UsdLux
 
         context = omni.usd.get_context()
         settings = carb.settings.get_settings()
         settings.set("/rtx/sceneDb/textureStreaming/memoryBudget", .05)
         settings.set("/rtx/post/dlss/execMode", 2)
+        print("Hydra engines before attach", context.get_attached_hydra_engine_names(), flush=True)
+        if "rtx" not in context.get_attached_hydra_engine_names():
+            omni.usd.create_hydra_engine("rtx", context)
+        print("Hydra engines after attach", context.get_attached_hydra_engine_names(), flush=True)
         rep.orchestrator.set_capture_on_play(False)
         report = {"renderer": settings.get("/rtx/rendermode"),
-                  "api": "Isaac Sim 6 SimulationApp with explicit Replicator RenderProduct and RGB annotation",
+                  "api": "native swapchain" if args.swapchain else "Isaac Sim 6 Replicator RenderProduct RGB",
                   "resolution": [320, 240]}
 
         def initialize_capture(camera, name):
             product = rep.create.render_product(str(camera.GetPath()), (320, 240), name=name)
             rgb = rep.AnnotatorRegistry.get_annotator("rgb")
-            rgb.attach(product)
-            for _ in range(12):
+            rgb.attach([product])
+            if args.swapchain:
+                from omni.kit.viewport.utility import get_active_viewport
+                viewport = get_active_viewport()
+                viewport.camera_path = camera.GetPath()
+                viewport.resolution = (320, 240)
+            for _ in range(200):
                 app.update()
+                time.sleep(.02)
             return product, rgb
 
         def take(annotator, name):
             print(f"Capture requested: {name}", flush=True)
-            rep.orchestrator.step(delta_time=0.0, pause_timeline=True, rt_subframes=4, wait_for_render=True)
-            payload = annotator.get_data()
-            if isinstance(payload, dict):
-                payload = payload.get("data")
-            image = np.asarray(payload)
-            if image.shape[:2] != (240, 320) or image.ndim != 3 or image.shape[-1] < 3:
-                raise RuntimeError(f"Invalid native RGB result {name}: {image.shape}")
+            if args.swapchain:
+                import omni.renderer_capture
+                png = args.output / f"{name}.png"
+                capture = omni.renderer_capture.acquire_renderer_capture_interface()
+                capture.capture_next_frame_swapchain(str(png))
+                for _ in range(400):
+                    app.update()
+                    time.sleep(.025)
+                    if png.is_file():
+                        try:
+                            with Image.open(png) as opened:
+                                image = np.asarray(opened.convert("RGB")).copy()
+                            break
+                        except OSError:
+                            pass
+                else:
+                    raise RuntimeError(f"Swapchain did not produce {name}")
+                report[name] = {"sha256": digest(png), "rgb_std": float(image.std()), "shape": list(image.shape)}
+                return image
+            shapes = []
+            for attempt in range(12):
+                rep.orchestrator.step(rt_subframes=4, wait_for_render=True)
+                payload = annotator.get_data()
+                image = np.asarray(payload.get("data") if isinstance(payload, dict) else payload)
+                shapes.append(list(image.shape))
+                (args.output / f"{name}_shapes.json").write_text(json.dumps(shapes))
+                if image.ndim == 3 and image.shape[:2] == (240, 320) and image.shape[2] >= 3:
+                    break
+                for _ in range(20):
+                    app.update()
+                    time.sleep(.05)
+            else:
+                raise RuntimeError(f"No valid native RGB for {name} after {len(shapes)} samples: {shapes}")
             image = image[..., :3].copy()
             png = args.output / f"{name}.png"
             Image.fromarray(image).save(png)
@@ -70,6 +109,7 @@ def probe(args):
                 app.update()
 
         stage = context.get_stage()
+        UsdLux.DomeLight.Define(stage, "/World/ControlLight").CreateIntensityAttr(450.)
         cube = UsdGeom.Cube.Define(stage, "/World/PositiveControl")
         cube.CreateSizeAttr(1.4)
         move = cube.AddTranslateOp()
@@ -101,7 +141,7 @@ def probe(args):
         prim = stage.GetPrimAtPath("/World/Visual/PhaseIXGaussian")
         centers = prim.GetAttribute("positions").Get()
         if (prim.GetTypeName(), len(centers), prim.GetAttribute("radiance:sphericalHarmonicsDegree").Get()) != (
-                "ParticleField3DGaussianSplat", 906517, 3):
+                "ParticleField3DGaussianSplat", args.count, 3):
             raise RuntimeError("Native full-count SH3 payload missing")
         if UsdGeom.Imageable.Get(stage, "/World/RealRoom/Surface").ComputeVisibility() != UsdGeom.Tokens.invisible:
             raise RuntimeError("Measured TSDF should remain hidden for particle A/B control")
@@ -126,6 +166,15 @@ def probe(args):
                        "stage_sha256": digest(source), "gaussian_layer_sha256": digest(args.package / "gaussian_visual.usdc")})
         (args.output / "probe_receipt.json").write_text(json.dumps(report, indent=2) + "\n")
         close_capture(product, rgb)
+        if args.film and delta >= .15:
+            import runpy
+            import sys
+            sys.path.insert(0, "/scripts/phase6/dynamics")
+            runpy.run_path("/scripts/phase9/navigation/run.py")
+            while app.is_running() and not (args.output / "capture_receipt.json").is_file():
+                app.update()
+                if (args.output / "phase9_exception.txt").exists():
+                    raise RuntimeError((args.output / "phase9_exception.txt").read_text())
         if delta < .15:
             raise RuntimeError(f"Gaussian visibility control did not change enough native pixels ({delta:.4f})")
     except BaseException:
@@ -142,4 +191,8 @@ if __name__ == "__main__":
     parser.add_argument("package", type=Path)
     parser.add_argument("camera", type=Path)
     parser.add_argument("--control-only", action="store_true")
+    parser.add_argument("--windowed", action="store_true")
+    parser.add_argument("--swapchain", action="store_true")
+    parser.add_argument("--film", action="store_true")
+    parser.add_argument("--count", type=int, default=906517)
     probe(parser.parse_args())
