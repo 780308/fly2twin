@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fly2Twin · Freiburg1 Room</title>
+<style>
+:root{color-scheme:light;--ink:#162d32;--sub:#4f656a;--line:#bfc9c7;--paper:#f4f3ed;--teal:#006e68}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 system-ui,"Noto Sans CJK SC",sans-serif}main{max-width:1180px;margin:auto;padding:28px clamp(16px,4vw,66px) 50px}nav{display:flex;align-items:center;gap:20px;flex-wrap:wrap;padding-bottom:14px;border-bottom:1px solid var(--line)}nav b{margin-right:auto}a{color:var(--teal);text-underline-offset:.2em}header{padding:32px 0 18px}h1{font:600 clamp(32px,5vw,60px)/1.08 Georgia,serif;margin:0}h2{font-size:24px;margin:34px 0 12px}h3{font-size:16px;margin:16px 0 8px}p{max-width:86ch;margin:.65em 0}.sub,figcaption{color:var(--sub)}video{width:100%;aspect-ratio:16/9;background:#102224;border-radius:4px;display:block}button,select{border:1px solid var(--line);background:transparent;color:var(--ink);padding:8px 14px;border-radius:3px;font:inherit;cursor:pointer}button[aria-pressed=true]{color:white;border-color:var(--teal);background:var(--teal)}.tools{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:12px 0}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}figure{margin:0}img{display:block;width:100%;height:auto}.curve{margin:12px 0;border:1px solid var(--line)}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}table{width:100%}td,th{white-space:nowrap;text-align:left;padding:8px;border-bottom:1px solid var(--line)}.scroll{overflow-x:auto}#native-img{margin-top:18px}#native,#fixed,#model{border-top:1px solid var(--line);margin-top:34px}footer{margin-top:44px;border-top:1px solid var(--line);padding-top:12px}button:focus-visible,a:focus-visible,select:focus-visible{outline:3px solid #d06c28}@media(max-width:650px){nav{gap:10px}.tools{gap:4px}button{padding:6px}header{padding:22px 0 10px}}
+</style>
+<main><nav><b>Fly2Twin / Phase X</b><a href="#film">原生实跑</a><a href="#fixed">固定机位</a><a href="#native">原生画面对照</a><a href="#model">模型</a><a href="README.md">交付说明</a></nav>
+<header><h1>Freiburg1 Room</h1><p>轮式机器人在 TUM 米制场景中的实跑与重建对照</p></header>
+<section id="film"><video controls playsinline preload="metadata" id="movie" poster="evidence/native_poster.webp" src="media/tum_patrol_best_native.mp4"></video>
+<div class="tools" id="videos"><button data-file="tum_patrol_best_native" aria-pressed="true">原生主片</button><button data-file="tum_patrol_before_after">旧 / 新外观</button><button data-file="tum_patrol_technical">轮驱与遥测</button><button data-file="tum_reconstruction_comparison">固定裁剪对照</button></div><p id="caption" class="sub"></p></section>
+<section id="summary"><div class="scroll"><table><thead><tr><th>评价对象</th><th>视角数</th><th>PSNR ↑</th><th>LPIPS ↓</th><th>深度 P50 ↓</th></tr></thead><tbody id="stats"></tbody></table></div><p class="sub">每一行只与相同渲染流程的对照比较。深度使用有效 Kinect 像素和两套高斯共同支持的区域。原生画面评分时隐藏了机器人。</p></section>
+<section id="fixed"><h2>同机位重建</h2><div class="tools"><label for="frame">开发帧</label><select id="frame"><option>029</option><option>056</option><option>070</option><option>078</option></select><label for="arm">对照模型</label><select id="arm"><option value="new">本轮最佳</option></select><span class="sub" id="frame-note"></span></div>
+<div class="grid"><figure><img id="photo" alt="TUM 相机原图"><figcaption>原图</figcaption></figure><figure><img id="old" alt="阶段 IX 完整 T3"><figcaption>阶段 IX · T3</figcaption></figure><figure><img id="new" alt="本轮完整高斯"><figcaption id="model-name">本轮完整模型</figcaption></figure></div>
+<p class="sub" id="method-detail"></p><details><summary>放大最佳模型与旧 T3 的固定细节</summary><a id="detail"><img id="detail-img" alt="框选区与等倍裁剪"></a></details>
+<img src="evidence/convergence.png" class="curve" alt="各训练臂在两组开发相机上的 PSNR 与 LPIPS">
+</section><section id="native">
+<h2>模型细节能否保留到 Isaac 画面</h2>
+<p>同一显示网格上，旧高斯、新高斯与训练照片使用相同的纹理坐标、来源机位和可见性规则。点击图片查看原尺寸。</p>
+<div class="tools"><label for="native-frame">开发机位</label><select id="native-frame"><option>029</option><option>056</option><option>070</option><option>078</option></select></div>
+<figure><a id="native-link"><img id="native-img" alt="固定相机原图与三种 Isaac 纹理表示及细节"></a><figcaption>原图与三组原生成像。M-GS-old 使用旧 T3，M-GS-new 使用本轮完整高斯烘焙，M-RGB 直接使用训练照片。</figcaption></figure>
+<p>将直接渲染也限定在这 20 个机位，H2 的 LPIPS 在 20 个机位上都优于旧模型，平均下降 36.0%。烘焙后仅 12 个机位改善，平均下降 1.04%。<a href="evidence/matched_cameras.csv">逐机位数据</a></p>
+<details><summary>运动至 3.47 秒时的接缝与缺面</summary><a href="evidence/transition_detail.webp"><img src="evidence/transition_detail.webp" alt="同一 tick 的两张实跑画面"></a><p>右图地板纹理更清晰，柜子下缘和机器人前方保留了明显的色块。两臂右下方都有缺面。</p></details>
+<p>原尺寸连续实跑　<a href="media/tum_patrol_gs_old.mp4">旧高斯纹理</a>　<a href="media/tum_patrol_gs_new.mp4">新高斯纹理</a></p>
+</section><section id="model"><h2>交互模型与场景</h2>
+<p><a href="viewer/?manifest=../model/scene.json&amp;guided=0&amp;allowSoftware=1" id="viewer">打开完整 SH3 高斯查看器</a>　<a href="isaac/scene.usda">Isaac 主片场景</a>　<a href="isaac/M-GS-new/scene.usda">新高斯纹理场景</a>　<a href="isaac/M-GS-old/scene.usda">旧高斯纹理场景</a></p><p class="sub" id="usage">在查看器中拖动旋转，WASD 移动，V 切换高斯与点云。三维查看器需要本机 HTTP 服务。</p>
+<div id="results"></div></section><footer><a href="evidence/visual_metrics.csv">逐帧视觉指标</a>　<a href="evidence/film_metrics.json">原生画面</a>　<a href="evidence/physics_metrics.json">物理验收</a>　<a href="evidence/frame_manifest.csv">帧记录</a>　<a href="reproduce/README.md">复现</a></footer></main>
+<script>
+const report=/* SUMMARY */{};
+const captions=[report.film||'原生轮驱实跑。','同一路线、同机位的旧与新高斯衍生外观。','读取与画面同 tick 的 PhysX 状态。','原图、旧 T3 与本轮完整高斯，比较 4 个固定困难机位。'];
+const player=document.querySelector('#movie'), buttons=[...document.querySelectorAll('#videos button')];
+const cap=document.querySelector('#caption');cap.textContent=captions[0];
+buttons.forEach((button,i)=>button.onclick=()=>{const time=player.currentTime,playing=!player.paused;buttons.forEach(b=>b.setAttribute('aria-pressed',String(b===button)));player.src='media/'+button.dataset.file+'.mp4';cap.textContent=captions[i];player.addEventListener('loadedmetadata',()=>{player.currentTime=i===3?0:Math.min(time,Math.max(0,player.duration-.1));if(playing)player.play().catch(()=>{})},{once:true})});
+const notes={'029':'椅背、窗框与细杆','056':'暖气片与地板交界','070':'窗面反光、桌沿与显示器','078':'线缆、书刊与桌面边缘'};
+const arms=report.arms||[];for(const arm of arms){const option=document.createElement('option');option.value=arm.id;option.textContent=arm.name;document.querySelector('#arm').append(option)}
+function frame(){const chosen=document.querySelector('#arm').value;const arm=arms.find(x=>x.id===chosen);document.querySelector('#model-name').textContent=arm?arm.name:'本轮最佳完整模型';document.querySelector('#method-detail').textContent=arm?arm.detail:'';const f=document.querySelector('#frame').value;for(const k of ['old','new','photo'])document.getElementById(k).src='evidence/'+f+'_'+(k==='new'?chosen:k)+'.webp';document.querySelector('#frame-note').textContent=notes[f];const d='evidence/detail_'+f+'.webp';document.querySelector('#detail').href=d;document.querySelector('#detail-img').src=d}
+document.querySelector('#frame').onchange=frame;document.querySelector('#arm').onchange=frame;frame();
+if(location.protocol==='file:'){document.querySelector('#usage').textContent='从交付目录运行 python3 -m http.server 8100 --bind 127.0.0.1，再打开 http://127.0.0.1:8100/ 使用三维查看器。视频和固定裁剪可直接查看。'}
+const nf=document.getElementById("native-frame");
+function showNative(){const path="evidence/extra_"+nf.value+"_comparison.webp";document.getElementById("native-img").src=path;document.getElementById("native-link").href=path}
+nf.onchange=showNative;showNative();
+for(const row of report.rows||[]){const tr=document.createElement("tr");for(const v of row){const td=document.createElement("td");td.textContent=v;tr.appendChild(td)}document.getElementById('stats').appendChild(tr)}
+if(report.outcome){document.querySelector('#results').textContent=report.outcome}
+</script></html>
