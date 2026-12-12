@@ -12,10 +12,12 @@ from viewer.tools.prepare_web import encode
 from scripts.phase9.visual.input_data import digest
 
 
-def run(output, exports):
+def run(output, exports, arms=("T1", "T2")):
+    if len(arms) != len(exports) or len(set(arms)) != len(arms):
+        raise ValueError("Provide one distinct experiment name per export")
     output.mkdir(parents=True)
     receipt = {}
-    for arm, export in zip(("T1", "T2"), exports):
+    for arm, export in zip(arms, exports):
         scene = json.loads((export / "scene.json").read_text())
         model = export / scene["preferred_model"]["path"]
         if scene["preferred_model"]["sh_degree"] != 3:
@@ -39,6 +41,7 @@ def run(output, exports):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("output", type=Path)
-    parser.add_argument("exports", type=Path, nargs=2)
+    parser.add_argument("exports", type=Path, nargs="+")
+    parser.add_argument("--arms", nargs="+", choices=("T1", "T2", "T3"), default=("T1", "T2"))
     args = parser.parse_args()
-    run(args.output, args.exports)
+    run(args.output, args.exports, args.arms)

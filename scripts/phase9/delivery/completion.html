@@ -1,0 +1,24 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fly2Twin 第九阶段 · 重建与动态巡航</title>
+<style>
+:root{color-scheme:dark;--line:#455252;--mint:#a6e9cb;color:#eff4f1;background:#142323;font-family:"Source Sans 3","Noto Sans CJK SC",sans-serif}
+*{box-sizing:border-box}body{margin:0}main{max-width:1120px;margin:auto;padding:clamp(18px,5vw,66px)}h1{font-size:clamp(30px,5vw,56px);line-height:1.16;letter-spacing:-.04em;margin:.3em 0}h2{font-size:24px;margin:1.5em 0 .5em}p{line-height:1.65;margin:.6em 0;color:#cbd6d3}button{font:inherit;color:#e3ece8;background:#213433;border:1px solid var(--line);border-radius:5px;padding:7px 12px;cursor:pointer}button[aria-pressed=true],button:hover{border-color:var(--mint);color:var(--mint)}button:focus-visible,a:focus-visible{outline:2px solid white;outline-offset:4px}nav,.switch{display:flex;flex-wrap:wrap;gap:8px 12px;margin:15px 0}a{color:var(--mint)}video{width:100%;max-height:64vh;background:#080e0d;border-radius:5px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px}.grid section{border-top:1px solid var(--line);padding:12px 0}h3{margin:.25em 0}small{color:#b7c3bf}figure{margin:0}
+</style><main><header><small>Fly2Twin　/　第九阶段</small><h1>重建与动态巡航</h1><p>TUM 的同机位几何、轮驱机器人实走与两组 S20 跨传感器检验。</p></header>
+<h2>运动录像</h2><div class="switch" aria-label="选择影片">{{BUTTONS}}</div>
+<figure><video id="film" controls preload="metadata" src="first/kings_hall_long_range_robot_patrol.mp4"></video>
+<figcaption><p><span id="caption"></span>　<a id="direct" href="first/kings_hall_long_range_robot_patrol.mp4">打开影片文件</a></p></figcaption></figure>
+<div class="grid">
+<section><h3>TUM · 固定机位</h3><p>新增 91 帧。同像素深度误差中位数从 8.71 cm 降至 3.66 cm。</p><a href="t3/index.html">逐帧比较 T0、T2、T3 与三维重开</a></section>
+<section><h3>严格地图与工程补通</h3><p>33 个自由格有原始深度支持。工程图实走 1.517 m，长程回退场景实走 12.499 m。</p><a href="first/index.html">打开地图、俯视片与技术叠加</a></section>
+<section><h3>S20 · 九楼</h3><p>在两个采集窗逐帧查看左右目与去畸变 LiDAR。外围留出没有双目共同覆盖。</p><a href="floor9/review/index.html">选择窗口和帧</a></section>
+<section><h3>S20 · outdoor1</h3><p>对照 941→962 的运动断点、分段尺度和独立表面残差。</p><a href="outdoor/index.html">查看桥段轨迹和 12 个留出编号</a></section>
+</div><h2>场景与测量资产</h2><nav><a href="assets/T3_full_sh3.spz" download>T3 完整 SPZ</a><a href="assets/tum_usd/tum_gaussian_patrol.usda">T3 轮驱场景 USD</a><a href="assets/physx/trajectory_tum_patrol.csv">实走轨迹</a><a href="assets/tum_map/conservative_navigation_map.npz">TUM 工程地图</a><a href="assets/outdoor_lidar/occupancy_map.npz">outdoor1 三态地图</a><a href="assets/outdoor_lidar/traversability_map.npz">通行分量</a><a href="assets/outdoor_lidar/collision_mesh.ply">LiDAR 碰撞网格</a></nav><p>重开 USD 时保留整个 assets/tum_usd 目录。outdoor1 地图采用 LiDAR 局部重力坐标系。</p>
+<nav><a href="使用说明.txt">本地打开方式</a><a href="artifacts.sha256">全包 SHA-256</a></nav></main>
+<script>
+const films={{FILMS}}, player=document.querySelector('#film'), caption=document.querySelector('#caption'), direct=document.querySelector('#direct');
+caption.textContent=films[0].caption;
+document.querySelectorAll('button[data-i]').forEach(button=>button.addEventListener('click',()=>{
+  const f=films[Number(button.dataset.i)];player.pause();player.src=f.path;player.load();caption.textContent=f.caption;direct.href=f.path;
+  document.querySelectorAll('button[data-i]').forEach(b=>b.setAttribute('aria-pressed',String(b===button)));
+}));
+</script></html>

@@ -18,7 +18,7 @@ def digest(path):
 def probe(args):
     app = SimulationApp({
         "headless": not args.windowed, "width": 320, "height": 240, "window_width": 320, "window_height": 240,
-        "renderer": "RealTimePathTracing", "multi_gpu": False, "active_gpu": 0,
+        "renderer": args.renderer, "multi_gpu": False, "active_gpu": 0,
         "limit_cpu_threads": 6, "hide_ui": not args.windowed, "disable_viewport_updates": False,
         "fast_shutdown": True,
         "enable_crashreporter": False, "extra_args": ["--/app/exts/registryEnabled=false", "--/app/renderer/skipWhileMinimized=false",
@@ -35,6 +35,8 @@ def probe(args):
 
         context = omni.usd.get_context()
         settings = carb.settings.get_settings()
+        settings.set("/rtx/pathtracing/spp", 1)
+        settings.set("/rtx/pathtracing/totalSpp", 8)
         settings.set("/rtx/sceneDb/textureStreaming/memoryBudget", .05)
         settings.set("/rtx/post/dlss/execMode", 2)
         print("Hydra engines before attach", context.get_attached_hydra_engine_names(), flush=True)
@@ -43,14 +45,14 @@ def probe(args):
         print("Hydra engines after attach", context.get_attached_hydra_engine_names(), flush=True)
         rep.orchestrator.set_capture_on_play(False)
         report = {"renderer": settings.get("/rtx/rendermode"),
-                  "api": "native swapchain" if args.swapchain else "Isaac Sim 6 Replicator RenderProduct RGB",
+                  "api": "native active viewport" if args.viewport else "native swapchain" if args.swapchain else "Isaac Sim 6 Replicator RenderProduct RGB",
                   "resolution": [320, 240]}
 
         def initialize_capture(camera, name):
             product = rep.create.render_product(str(camera.GetPath()), (320, 240), name=name)
             rgb = rep.AnnotatorRegistry.get_annotator("rgb")
             rgb.attach([product])
-            if args.swapchain:
+            if args.swapchain or args.viewport:
                 from omni.kit.viewport.utility import get_active_viewport
                 viewport = get_active_viewport()
                 viewport.camera_path = camera.GetPath()
@@ -62,6 +64,30 @@ def probe(args):
 
         def take(annotator, name):
             print(f"Capture requested: {name}", flush=True)
+            for _ in range(48):
+                app.update()
+                time.sleep(.025)
+            if args.viewport:
+                import asyncio
+                from omni.kit.viewport.utility import get_active_viewport, capture_viewport_to_file
+                png = args.output / f"{name}.png"
+                viewport = get_active_viewport()
+                cap = capture_viewport_to_file(viewport, str(png))
+                task = asyncio.ensure_future(cap.wait_for_result())
+                deadline = time.monotonic() + 120
+                while time.monotonic() < deadline:
+                    app.update()
+                    time.sleep(.02)
+                    if task.done() and png.exists():
+                        task.result()
+                        with Image.open(png) as opened:
+                            image = np.asarray(opened.convert("RGB")).copy()
+                        break
+                else:
+                    raise RuntimeError(f"Viewport did not deliver {name}")
+                report[name] = {"sha256": digest(png), "rgb_std": float(image.std()), "shape": list(image.shape),
+                                "viewport_camera": str(viewport.camera_path), "viewport_product": str(viewport.render_product_path)}
+                return image
             if args.swapchain:
                 import omni.renderer_capture
                 png = args.output / f"{name}.png"
@@ -137,6 +163,7 @@ def probe(args):
         source = args.package / "tum_gaussian_patrol.usda"
         if not context.open_stage(str(source)):
             raise RuntimeError("Could not open native T2 package")
+        app.reset_render_settings()
         stage = context.get_stage()
         prim = stage.GetPrimAtPath("/World/Visual/PhaseIXGaussian")
         centers = prim.GetAttribute("positions").Get()
@@ -148,6 +175,16 @@ def probe(args):
         selected = json.loads(args.camera.read_text())
         pose = np.array(selected["pose_camera_to_world_optical"]) @ np.diag([1., -1., -1., 1.])
         stage.SetEditTarget(stage.GetSessionLayer())
+        if args.explicit_material:
+            material = UsdShade.Material.Define(stage, "/World/Looks/ProbeParticleField")
+            shader = UsdShade.Shader.Define(stage, "/World/Looks/ProbeParticleField/Shader")
+            shader.SetSourceAsset(Sdf.AssetPath("ParticleFieldEmissive.mdl"), "mdl")
+            shader.SetSourceAssetSubIdentifier("ParticleFieldEmissive", "mdl")
+            shader.CreateInput("emission_intensity", Sdf.ValueTypeNames.Float).Set(1.)
+            material.CreateSurfaceOutput("mdl").ConnectToSource(shader.CreateOutput("out", Sdf.ValueTypeNames.Token))
+            UsdShade.MaterialBindingAPI.Apply(prim).Bind(material)
+            report["explicit_material"] = "ParticleFieldEmissive, emission_intensity=1"
+        UsdLux.DomeLight.Define(stage, "/World/ProbeFill").CreateIntensityAttr(375.)
         camera = UsdGeom.Camera.Define(stage, "/World/TUMSurveyCamera")
         camera.CreateHorizontalApertureAttr(36.)
         camera.CreateVerticalApertureAttr(27.)
@@ -157,6 +194,10 @@ def probe(args):
         product, rgb = initialize_capture(camera, "native_gaussian_control")
         imageable = UsdGeom.Imageable(prim)
         imageable.MakeInvisible()
+        original_surface = UsdGeom.Imageable.Get(stage, "/World/RealRoom/Surface")
+        original_surface.MakeVisible()
+        take(rgb, "same_camera_measured_surface")
+        original_surface.MakeInvisible()
         off = take(rgb, "gaussian_hidden")
         imageable.MakeVisible()
         on = take(rgb, "gaussian_visible")
@@ -193,6 +234,9 @@ if __name__ == "__main__":
     parser.add_argument("--control-only", action="store_true")
     parser.add_argument("--windowed", action="store_true")
     parser.add_argument("--swapchain", action="store_true")
+    parser.add_argument("--viewport", action="store_true")
+    parser.add_argument("--renderer", choices=("RealTimePathTracing", "PathTracing"), default="RealTimePathTracing")
+    parser.add_argument("--explicit-material", action="store_true")
     parser.add_argument("--film", action="store_true")
     parser.add_argument("--count", type=int, default=906517)
     probe(parser.parse_args())
