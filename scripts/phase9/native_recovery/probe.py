@@ -160,6 +160,12 @@ def probe(args):
 
         if args.control_only:
             return
+        if args.calibrated_field:
+            import sys
+            sys.path.insert(0, "/scripts/phase10/display")
+            from field_views import check
+            check(args, app, context, initialize_capture, take, close_capture, report)
+            return
         source = args.package / "tum_gaussian_patrol.usda"
         if not context.open_stage(str(source)):
             raise RuntimeError("Could not open native T2 package")
@@ -231,6 +237,8 @@ if __name__ == "__main__":
     parser.add_argument("output", type=Path)
     parser.add_argument("package", type=Path)
     parser.add_argument("camera", type=Path)
+    parser.add_argument("--resident-sequence", action="store_true")
+    parser.add_argument("--calibrated-field", action="store_true")
     parser.add_argument("--control-only", action="store_true")
     parser.add_argument("--windowed", action="store_true")
     parser.add_argument("--swapchain", action="store_true")

@@ -4,7 +4,7 @@ repo=$(cd "$(dirname "${BASH_SOURCE[0]}")/../../.." && pwd)
 work=$(realpath "$repo/../fly2twin_work")
 output=$(realpath -m "${1:?fresh probe directory}")
 package=$(realpath "${FLY2TWIN_PROBE_PACKAGE:-$work/phase9_20261211/visual_t2_tum_usd_002/package}")
-camera="$work/phase9_20261211/visual_t2_camera_001/selected_camera.json"
+camera="${FLY2TWIN_PROBE_CAMERA:-$work/phase9_20261211/visual_t2_camera_001/selected_camera.json}"
 graphics="$work/phase2_20261201/m6_public_rgbd_01/isaac_graphics_580142"
 image=nvcr.io/nvidia/isaac-sim:6.0.0
 mkdir "$output"
@@ -14,7 +14,11 @@ free_mib=$(nvidia-smi -i 0 --query-gpu=memory.free --format=csv,noheader,nounits
 docker image inspect "$image" --format '{{.Id}}' > "$output/image_id.txt"
 git -C "$repo" rev-parse HEAD > "$output/git_sha.txt"
 (cd "$repo" && sha256sum scripts/phase9/native_recovery/{probe.py,run_probe.sh}) > "$output/code.sha256"
-sha256sum "$package"/tum_gaussian_patrol.usda "$package"/gaussian_visual.usdc "$camera" > "$output/inputs.sha256"
+if [[ " $* " == *" --calibrated-field "* ]]; then
+    sha256sum "$package"/scene.usda "$package"/Room*.usdc "$package"/package_receipt.json "$camera" > "$output/inputs.sha256"
+else
+    sha256sum "$package"/tum_gaussian_patrol.usda "$package"/gaussian_visual.usdc "$camera" > "$output/inputs.sha256"
+fi
 container="fly2twin_native_probe_$$"
 x_server="${container}_display"
 cleanup() {

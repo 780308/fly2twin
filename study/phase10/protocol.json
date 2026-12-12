@@ -1,0 +1,28 @@
+{
+  "source": "Phase X user thresholds, frozen before selection",
+  "baseline_commit": "32ac9c1d00e38e29b34181b1b08841bde21ad731",
+  "run": "phase10_tum_quality_20261212/run_001",
+  "model_selection": {
+    "resolution": [640, 480], "fit_camera_or_exposure": false,
+    "reference": "R0 original full T3 SH3 PLY reopened",
+    "primary_dev": ["legacy91", "extra91"], "weights": [0.5,0.5],
+    "appearance_any": [{"relative_lpips_reduction_min":0.10,"psnr_db_change_min":-0.2},{"psnr_db_change_min":1.0,"relative_lpips_increase_max":0.02}],
+    "constraints": {"relative_worst20_lpips_increase_max":0.05,"depth_coverage_drop_pp_max":1.0,"relative_common_p50_increase_max":0.10,"relative_common_p90_increase_max":0.10},
+    "fixed_details": "scripts/phase10/audit/diagnostics.json",
+    "tail": "paired R0 worst LPIPS fifth plus each arm's own worst fifth",
+    "priority": "among geometry-eligible candidates prioritize LPIPS and fixed details, use PSNR/SSIM, time blocks and cost as checks; if target missed report chosen asset and failing gates",
+    "plateau": "two successive 5000-step intervals after last density reset/topology change each gain <0.10 dB and <0.003 LPIPS, no material ROI or tail improvement",
+    "extension": "beyond 30k if last 10k gains >=0.2 dB or reduces LPIPS >=0.005, geometry and coverage stable; retain optimizer and RNG, freeze topology and hold endpoint LR"
+  },
+  "film": {
+    "motion": "Phase IX CPU PhysX 120 Hz engineering route, ground truth controller",
+    "capture": [1920,1080,30], "ticks_per_frame":4,
+    "native_gaussian_control": "official flowers_1, ordinary geometry control, visible versus hidden max channel difference >12 on >=15% of frame, three structurally correct cameras and robot occlusion for PASS",
+    "shared_uv": "freeze calibrated cameras, geometry, view assignment and atlas before changing RGB to either GS",
+    "appearance": "native fixed dev environment vs reference photo, +1 dB PSNR or >=10% relative LPIPS reduction; other metric and fixed ROIs support result",
+    "visibility": {"p05_min":0.8,"minimum":0.5,"denominator":"same-camera isolated CAD silhouette"},
+    "area_targets": {"supported_surface_covered_min":0.90,"supported_environment_film_covered_min":0.95}
+  },
+  "blind": "48 metadata-selected views, no pixel reads until model, representation and evaluation code locked; visual interpolation, historical physical map uses their depth",
+  "budget": {"gpu_hours_max":24,"artifacts_gib_max":150,"disk_free_gib_floor":50,"native_gaussian_debug_minutes_max":90,"native_gaussian_hypotheses_max":3}
+}

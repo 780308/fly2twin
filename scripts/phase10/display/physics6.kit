@@ -1,0 +1,22 @@
+[package]
+title = "Fly2Twin Phase X Isaac 6 T0 control"
+version = "1.0.0"
+
+[dependencies]
+"omni.kit.converter.gsplat" = {}
+"omni.kit.pip_archive" = {}
+"omni.usd" = {}
+"omni.timeline" = {}
+"omni.physx" = {}
+"omni.physx.tensors" = {}
+
+[settings.app]
+fastShutdown = true
+name = "Fly2TwinDynamics"
+window.enabled = false
+
+[settings.app.exts]
+registryEnabled = false
+
+[settings.app.exts.folders]
+'++' = ["/isaac-sim/exts", "/isaac-sim/extscache", "/isaac-sim/extsDeprecated"]

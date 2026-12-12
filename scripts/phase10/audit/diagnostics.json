@@ -1,0 +1,63 @@
+{
+  "reference_resolution": [320, 240],
+  "crop_convention": "xyxy, zero-based half-open, on the frozen optical RGB grid. Scale all bounds by 2 for native 640x480.",
+  "common_center_crop_xyxy": [80, 60, 240, 180],
+  "known_views": {
+    "train": {
+      "094": {
+        "purpose": "Engineering route second fixed survey camera, compare desk detail",
+        "crops": [
+          {"label": "桌面线缆与浅色接线盒", "xyxy": [146, 78, 236, 153]},
+          {"label": "书刊封面、文字与桌沿", "xyxy": [92, 87, 168, 166]},
+          {"label": "显示器顶沿与支架", "xyxy": [212, 11, 318, 132]}
+        ]
+      },
+      "095": {
+        "purpose": "Strict route and Phase IX native visibility camera, compare desk detail",
+        "crops": [
+          {"label": "桌面线缆与浅色接线盒", "xyxy": [147, 76, 236, 151]},
+          {"label": "书刊封面、文字与桌沿", "xyxy": [91, 87, 167, 165]},
+          {"label": "显示器顶沿与支架", "xyxy": [209, 10, 319, 131]}
+        ]
+      },
+      "275": {
+        "purpose": "Engineering route first fixed survey camera, inspect lower obstacle and floor",
+        "crops": [
+          {"label": "近处浅色柜面与下沿", "xyxy": [157, 42, 319, 154]},
+          {"label": "木地板条纹与接缝", "xyxy": [153, 149, 316, 234]},
+          {"label": "地板方框胶带与椅腿边缘", "xyxy": [13, 94, 132, 189]}
+        ]
+      }
+    },
+    "extra": {
+      "029": {
+        "purpose": "Phase IX witness for teddy bear silhouette and fine window edges",
+        "crops": [
+          {"label": "毛绒玩具与椅背轮廓", "xyxy": [10, 104, 161, 239]},
+          {"label": "窗框、桌上线缆与细杆", "xyxy": [0, 0, 182, 111]}
+        ]
+      },
+      "056": {
+        "purpose": "Phase IX largest T3 PSNR decrease relative to T2",
+        "crops": [
+          {"label": "暖气片浅色纵向纹理", "xyxy": [67, 57, 242, 185]},
+          {"label": "暖气片斜边与后方地板", "xyxy": [235, 101, 318, 235]}
+        ]
+      },
+      "070": {
+        "purpose": "Phase IX lowest T3 PSNR and highest T3 common optical-depth P90",
+        "crops": [
+          {"label": "窗框、反光窗面与悬垂细线", "xyxy": [0, 18, 298, 146]},
+          {"label": "桌沿和显示器遮挡边界", "xyxy": [102, 116, 318, 237]}
+        ]
+      },
+      "078": {
+        "purpose": "Phase IX only extra frame with both common optical-depth P50 and P90 degradation",
+        "crops": [
+          {"label": "桌面线缆和显示器侧沿", "xyxy": [81, 12, 231, 153]},
+          {"label": "两册蓝色书刊封面、细字与桌面边缘", "xyxy": [46, 147, 306, 239]}
+        ]
+      }
+    }
+  }
+}
