@@ -1,0 +1,151 @@
+{
+  "status": "BLOCKED",
+  "criterion": "Every pose, >12/255 max-channel delta at >=15% of pixels, structure corroborated by PLY and motion occlusion.",
+  "positive_control": {
+    "official_flower_visibility": {
+      "count_gt12": 13847,
+      "pixels": 76800,
+      "count_gt0": 43056,
+      "std_first": 41.60021089548919
+    },
+    "cube_motion_positive": {
+      "count_gt12": 68869,
+      "pixels": 76800,
+      "count_gt0": 76800,
+      "std_first": 57.29005225847177
+    },
+    "measured_vs_hidden": {
+      "count_gt12": 2924,
+      "pixels": 76800,
+      "count_gt0": 4409,
+      "std_first": 17.244271999165456
+    },
+    "silhouette_against_cpu_reference": {
+      "reference_nonblack_px": 14412,
+      "changed12_px": 13847,
+      "intersection_px": 13608,
+      "iou": 0.9288103201146679,
+      "changed_px_precision": 0.9827399436701091,
+      "cpu_nonblack_px_recall": 0.9442131557035803
+    }
+  },
+  "source": "https://docs.omniverse.nvidia.com/materials-and-rendering/latest/particle-fields.html",
+  "runtime": "Isaac Sim 6.0.0, active viewport, RealTimePathTracing, calibrated cameras",
+  "asset": "H1 5k, SH3, same complete PLY across all tests. No test of final H2 particle visibility.",
+  "hypotheses": [
+    "one field",
+    "split across four prims without pruning",
+    "four prims kept visible, 18s at each pose"
+  ],
+  "interruption": "tum_resident_001 stopped after negative controls; identical repeat tum_resident_002",
+  "runs": {
+    "tum_single_001": {
+      "path": "/home/dongxianghong/projects/fly2twin_work/phase10_tum_quality_20261212/run_001/display/tum_single_001",
+      "count": 1496078,
+      "model": "01f8254fbec2993fe756d32879e84268c0addb4bdbe9e43636996c055c583853",
+      "image_id": "sha256:68735a60b6c15c85e0dd0098570c6d2cc79e928f2d068ce2790aa43284ac165d",
+      "cameras": {
+        "extra_029": {
+          "changed_pixels": 0,
+          "pixels": 76800,
+          "active_fraction": 0.0,
+          "pct_pass": false,
+          "reference_psnr_on": 9.873563308609176,
+          "reference_psnr_off": 9.873242586314893,
+          "correlation": null
+        },
+        "extra_070": {
+          "changed_pixels": 0,
+          "pixels": 76800,
+          "active_fraction": 0.0,
+          "pct_pass": false,
+          "reference_psnr_on": 8.047988082383258,
+          "reference_psnr_off": 8.045230209932111,
+          "correlation": null
+        },
+        "extra_078": {
+          "changed_pixels": 0,
+          "pixels": 76800,
+          "active_fraction": 0.0,
+          "pct_pass": false,
+          "reference_psnr_on": 9.329984894501012,
+          "reference_psnr_off": 9.332041347512154,
+          "correlation": null
+        }
+      },
+      "all_views_clear_numeric_gate": false
+    },
+    "tum_four_001": {
+      "path": "/home/dongxianghong/projects/fly2twin_work/phase10_tum_quality_20261212/run_001/display/tum_four_001",
+      "count": 1496078,
+      "model": "01f8254fbec2993fe756d32879e84268c0addb4bdbe9e43636996c055c583853",
+      "image_id": "sha256:68735a60b6c15c85e0dd0098570c6d2cc79e928f2d068ce2790aa43284ac165d",
+      "cameras": {
+        "extra_029": {
+          "changed_pixels": 65828,
+          "pixels": 76800,
+          "active_fraction": 0.8571354166666667,
+          "pct_pass": true,
+          "reference_psnr_on": 14.420864966320295,
+          "reference_psnr_off": 9.870508062985193,
+          "correlation": 0.8075155085307945
+        },
+        "extra_070": {
+          "changed_pixels": 0,
+          "pixels": 76800,
+          "active_fraction": 0.0,
+          "pct_pass": false,
+          "reference_psnr_on": 8.047268372948057,
+          "reference_psnr_off": 8.046703735117031,
+          "correlation": null
+        },
+        "extra_078": {
+          "changed_pixels": 531,
+          "pixels": 76800,
+          "active_fraction": 0.0069140625,
+          "pct_pass": false,
+          "reference_psnr_on": 9.32635148468929,
+          "reference_psnr_off": 9.335046473811062,
+          "correlation": -0.03247634530145664
+        }
+      },
+      "all_views_clear_numeric_gate": false
+    },
+    "tum_resident_002": {
+      "path": "/home/dongxianghong/projects/fly2twin_work/phase10_tum_quality_20261212/run_001/display/tum_resident_002",
+      "count": 1496078,
+      "model": "01f8254fbec2993fe756d32879e84268c0addb4bdbe9e43636996c055c583853",
+      "image_id": "sha256:68735a60b6c15c85e0dd0098570c6d2cc79e928f2d068ce2790aa43284ac165d",
+      "cameras": {
+        "extra_029": {
+          "changed_pixels": 473,
+          "pixels": 76800,
+          "active_fraction": 0.006158854166666667,
+          "pct_pass": false,
+          "reference_psnr_on": 9.876391728902213,
+          "reference_psnr_off": 9.871125849510534,
+          "correlation": 0.24924800270513708
+        },
+        "extra_070": {
+          "changed_pixels": 559,
+          "pixels": 76800,
+          "active_fraction": 0.007278645833333333,
+          "pct_pass": false,
+          "reference_psnr_on": 8.043430388092276,
+          "reference_psnr_off": 8.052950431227659,
+          "correlation": -0.25814518773250406
+        },
+        "extra_078": {
+          "changed_pixels": 1,
+          "pixels": 76800,
+          "active_fraction": 1.3020833333333334e-05,
+          "pct_pass": false,
+          "reference_psnr_on": 9.329589504558848,
+          "reference_psnr_off": 9.330096047144407,
+          "correlation": null
+        }
+      },
+      "all_views_clear_numeric_gate": false
+    }
+  }
+}

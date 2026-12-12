@@ -1,0 +1,27 @@
+{
+  "manifold_edges": 859308,
+  "assigned_nearly_coplanar": 420798,
+  "source_switch_edges": 47669,
+  "total_length_m": 1161.1259746167414,
+  "arms": {
+    "M-GS-old": {
+      "length_weighted_mae": 11.47699777186255,
+      "midpoint_median": 2.9431151946385703,
+      "midpoint_p90": 31.27605564196906,
+      "sha256": "a59fdceb663d2d907d8ce6a7440e62341b177ff0380e8656a465f5575aae2df6"
+    },
+    "M-GS-new": {
+      "length_weighted_mae": 19.354290918841222,
+      "midpoint_median": 8.617711861928305,
+      "midpoint_p90": 52.060100409388596,
+      "sha256": "7b7692ae31b54455da25c42f14c51c8e142b2160f3902070acbe5f666840c152"
+    },
+    "M-RGB": {
+      "length_weighted_mae": 25.88231035388597,
+      "midpoint_median": 14.370755891005198,
+      "midpoint_p90": 63.00664733648301,
+      "sha256": "4d19337ccc64d401e40ca56f4fc91238daa305869a9dd345ef79e43e2dc79c85"
+    }
+  },
+  "method": "After selection. Midpoint of each common manifold edge with both faces assigned, sources different and angle between normals <=20 degrees. Bilinear level-0 texture. Mean absolute RGB channel difference in encoded 8-bit values. No visibility or tone map. This is a seam diagnostic and is not used for ranking."
+}

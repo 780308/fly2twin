@@ -1,0 +1,68 @@
+{
+  "tum_patrol_before_after.mp4": {
+    "media_path": "../fly2twin_work/phase10_tum_quality_20261212/run_001/phase10_delivery/media/tum_patrol_before_after.mp4",
+    "sha256": "a208eef5aa2334663b6b10e6077d929e764182f1891d0d0390e99ce2c1192c4c",
+    "width": 1920,
+    "height": 1080,
+    "codec": "h264",
+    "fps": 30.0,
+    "decoded_frames": 602,
+    "elapsed_s": 20.066667,
+    "max_pts_error_s": 3.3333333604446125e-07
+  },
+  "tum_patrol_best_native.mp4": {
+    "media_path": "../fly2twin_work/phase10_tum_quality_20261212/run_001/phase10_delivery/media/tum_patrol_best_native.mp4",
+    "sha256": "32ff4719111a8895d5a6ee00fd5e91e3c80be199fb357c7ee0e5b9f31d28631a",
+    "width": 1920,
+    "height": 1080,
+    "codec": "h264",
+    "fps": 30.0,
+    "decoded_frames": 602,
+    "elapsed_s": 20.066667,
+    "max_pts_error_s": 3.3333333604446125e-07
+  },
+  "tum_patrol_gs_new.mp4": {
+    "media_path": "../fly2twin_work/phase10_tum_quality_20261212/run_001/phase10_delivery/media/tum_patrol_gs_new.mp4",
+    "sha256": "ce3132f90b636609aa52032707b12b2a5c975513b30d6f6a5133116809353753",
+    "width": 1920,
+    "height": 1080,
+    "codec": "h264",
+    "fps": 30.0,
+    "decoded_frames": 602,
+    "elapsed_s": 20.066667,
+    "max_pts_error_s": 3.3333333604446125e-07
+  },
+  "tum_patrol_gs_old.mp4": {
+    "media_path": "../fly2twin_work/phase10_tum_quality_20261212/run_001/phase10_delivery/media/tum_patrol_gs_old.mp4",
+    "sha256": "a9495fff3f2c3980abd040ab3968f3d73b891a25b5134ebe899902b92767cb81",
+    "width": 1920,
+    "height": 1080,
+    "codec": "h264",
+    "fps": 30.0,
+    "decoded_frames": 602,
+    "elapsed_s": 20.066667,
+    "max_pts_error_s": 3.3333333604446125e-07
+  },
+  "tum_patrol_technical.mp4": {
+    "media_path": "../fly2twin_work/phase10_tum_quality_20261212/run_001/phase10_delivery/media/tum_patrol_technical.mp4",
+    "sha256": "efd770408c97e8d19dd3869a208eda909e9fdbbdb78aad5f83300bc5b4196d83",
+    "width": 1920,
+    "height": 1080,
+    "codec": "h264",
+    "fps": 30.0,
+    "decoded_frames": 602,
+    "elapsed_s": 20.066667,
+    "max_pts_error_s": 3.3333333604446125e-07
+  },
+  "tum_reconstruction_comparison.mp4": {
+    "media_path": "../fly2twin_work/phase10_tum_quality_20261212/run_001/phase10_delivery/media/tum_reconstruction_comparison.mp4",
+    "sha256": "5b27b3a3d64b48aef8b7cec1da8d459e881ebc877176f11485993971978ed606",
+    "width": 1920,
+    "height": 1080,
+    "codec": "h264",
+    "fps": 30.0,
+    "decoded_frames": 720,
+    "elapsed_s": 24.0,
+    "max_pts_error_s": 3.3333333604446125e-07
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "server_directory": "/home/dongxianghong/projects/fly2twin_work/phase10_tum_quality_20261212/run_001/phase10_delivery",
+  "archive": "/home/dongxianghong/projects/fly2twin_work/phase10_tum_quality_20261212/run_001/fly2twin_phase10_offline.zip",
+  "archive_bytes": 552280758,
+  "archive_sha256": "bd08f61a2386cdae961e569638fdd4e13862da8a47ea3f97efd916826c492b57",
+  "artifact_manifest_sha256": "1415a24db74cdbcec64386bac22550db9d1f1c0db5a4f9b18db8c3fd95fa71b7",
+  "artifacts": [
+    {
+      "path": "README.md",
+      "size": 18239,
+      "sha256": "2dc9b8d9c46582133f497a59ae02d4d1a7ea0c0c25d3efc350f576ea48f44c8f"
+    },
+    {
+      "path": "index.html",
+      "size": 10436,
+      "sha256": "50aef6dd94836d6b82300b25d3ffab522278a505510d96aa825d207bc4284e93"
+    },
+    {
+      "path": "model/best_full_gaussians.ply",
+      "size": 371428156,
+      "sha256": "ce39c5c9d67ab4309da75e58ce6b666365b6b9037594cd288aebc4e1ed23d287"
+    },
+    {
+      "path": "model/cloud.ply",
+      "size": 8849430,
+      "sha256": "1700f3bc8e4d81b567558ef8158cf66f291fffbb0a4438f67b1da9176f8e05a0"
+    },
+    {
+      "path": "model/scene.json",
+      "size": 457448,
+      "sha256": "f226e4a35bc95ae0f6c58764cfe1b345eef419f40e844ea02824b822ac762f10"
+    },
+    {
+      "path": "isaac/scene.usda",
+      "size": 401,
+      "sha256": "2cfbcda84d94fe236727c25f606668a036449a5ea67d5f47947ecb70ce3f91a4"
+    },
+    {
+      "path": "isaac/appearance.png",
+      "size": 25551622,
+      "sha256": "4d19337ccc64d401e40ca56f4fc91238daa305869a9dd345ef79e43e2dc79c85"
+    },
+    {
+      "path": "isaac/M-GS-new/appearance.png",
+      "size": 22692604,
+      "sha256": "7b7692ae31b54455da25c42f14c51c8e142b2160f3902070acbe5f666840c152"
+    },
+    {
+      "path": "isaac/M-GS-old/appearance.png",
+      "size": 22015325,
+      "sha256": "a59fdceb663d2d907d8ce6a7440e62341b177ff0380e8656a465f5575aae2df6"
+    },
+    {
+      "path": "evidence/selected_config.json",
+      "size": 29614,
+      "sha256": "41408d20f3e8028f32dd28538d46c42b98afa06d1ee47ce4a54388b1703e89bf"
+    },
+    {
+      "path": "evidence/frame_manifest.csv",
+      "size": 531876,
+      "sha256": "2e2fa2e7d71b57b24b8bb2d303f64f60235173112730f2ea4231d613a9cd90e5"
+    },
+    {
+      "path": "media/tum_patrol_before_after.mp4",
+      "size": 3088426,
+      "sha256": "a208eef5aa2334663b6b10e6077d929e764182f1891d0d0390e99ce2c1192c4c"
+    },
+    {
+      "path": "media/tum_patrol_best_native.mp4",
+      "size": 5211959,
+      "sha256": "32ff4719111a8895d5a6ee00fd5e91e3c80be199fb357c7ee0e5b9f31d28631a"
+    },
+    {
+      "path": "media/tum_patrol_gs_new.mp4",
+      "size": 4273973,
+      "sha256": "ce3132f90b636609aa52032707b12b2a5c975513b30d6f6a5133116809353753"
+    },
+    {
+      "path": "media/tum_patrol_gs_old.mp4",
+      "size": 4028612,
+      "sha256": "a9495fff3f2c3980abd040ab3968f3d73b891a25b5134ebe899902b92767cb81"
+    },
+    {
+      "path": "media/tum_patrol_technical.mp4",
+      "size": 5388577,
+      "sha256": "efd770408c97e8d19dd3869a208eda909e9fdbbdb78aad5f83300bc5b4196d83"
+    },
+    {
+      "path": "media/tum_reconstruction_comparison.mp4",
+      "size": 2397126,
+      "sha256": "5b27b3a3d64b48aef8b7cec1da8d459e881ebc877176f11485993971978ed606"
+    }
+  ],
+  "training_checkpoints": [
+    {
+      "path": "/home/dongxianghong/projects/fly2twin_work/phase10_tum_quality_20261212/run_001/training/H2-seed42/checkpoint_050000.pt",
+      "size": 1072609103,
+      "sha256": "53308461bcaf6362d7f313e122bc8b5aa6b164b56ef6903d2633e431512e0ac5"
+    },
+    {
+      "path": "/home/dongxianghong/projects/fly2twin_work/phase10_tum_quality_20261212/run_001/training/H2-seed43/checkpoint_050000.pt",
+      "size": 1073026063,
+      "sha256": "e48c6c2af063b4e032e35f5353384479cbe4b17f848457f3fe408f7e1a25656e"
+    }
+  ]
+}

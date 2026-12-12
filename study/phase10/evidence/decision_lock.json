@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "locked_at_utc": "2026-12-12T04:41:59.394142+00:00",
+  "selected_model": "H2-50k",
+  "representation": "H2 full SH3 model; Isaac 5 emissive shared UV mesh, M-GS-new vs M-GS-old, M-RGB as a separate RGB control. Film ranking uses only native development and motion.",
+  "models": {
+    "R0": {
+      "asset": "/home/dongxianghong/projects/fly2twin_work/phase9_completion_20261211/t3_fit_001/export/gaussians.ply",
+      "sha256": "2ce29a5d9d55c0195d02b203e5ce4464a6523e658864c12d2451ed0472ad405d",
+      "kind": "gaussian_ply",
+      "backend": "cuda",
+      "identity_sha256": "c581f5179e3b8250192d7f3d1f6b2f8762f7c08dc1b0e00366353f69ea78db9e"
+    },
+    "H2-50k": {
+      "asset": "/home/dongxianghong/projects/fly2twin_work/phase10_tum_quality_20261212/run_001/training/H2-seed42/model_050000/export/gaussians.ply",
+      "sha256": "ce39c5c9d67ab4309da75e58ce6b666365b6b9037594cd288aebc4e1ed23d287",
+      "kind": "gaussian_ply",
+      "backend": "cuda",
+      "identity_sha256": "a6b1522aa226c69200b17986f17869b98ffa502a5224714207394f9dfa7edf03"
+    }
+  },
+  "split_sha256": "e3af86df3ddf9005adf6e3bc9427f60e0e86c6306e80f26ab9fe3baec8d32ffb",
+  "decision_evidence_sha256": {
+    "/home/dongxianghong/projects/fly2twin_work/phase10_tum_quality_20261212/run_001/training/H2-seed42/score_050000/evaluation.json": "06ea8462aaeabc7d57d68bbb98ddb54763652b8a67502af2146f20b4909ac91d",
+    "/home/dongxianghong/projects/fly2twin_work/phase10_tum_quality_20261212/run_001/display/M-GS-new.json": "9245151fa7fea96bb15c92a0f42abf7bca2110f897d57fcc67db45fea8b49516",
+    "/home/dongxianghong/projects/fly2twin_work/phase10_tum_quality_20261212/run_001/display/M-GS-new/package_receipt.json": "7a398d0e6c3027e6d851090ce2cd9b547a5e8f381e7422ca12a7b28c8406a683",
+    "/home/dongxianghong/projects/fly2twin_work/phase10_tum_quality_20261212/run_001/display/M-GS-old/package_receipt.json": "9fcff0040b9cd6a8245c822f6f579008cde1c7296953aed5288077af7b667a0f",
+    "/home/dongxianghong/projects/fly2twin_work/phase10_tum_quality_20261212/run_001/display/M-RGB/package_receipt.json": "d9bc28ef256a09e5724dadd1c03e76728bf8f47b567a42e87760def534f8d9c7",
+    "/home/dongxianghong/projects/fly2twin_work/phase10_tum_quality_20261212/run_001/display/atlas_final/layout.json": "ca96a812fab7f07727cb1960361b7fdc7042b9589100c3bcf683c050082a4315",
+    "/home/dongxianghong/projects/fly2twin_work/phase10_tum_quality_20261212/run_001/evidence/particle_fields.json": "bc67b591c5f73a9e986383c08a317d3aea218f65401676c238e805917c3164c1",
+    "/home/dongxianghong/projects/fly2twin_work/phase10_tum_quality_20261212/run_001/film/formal/dev_plan.json": "db5fc748ae3186be3d3e2df2c594d8274f077f1dfe565082846f36771d129fe6",
+    "/home/dongxianghong/projects/fly2twin_work/phase10_tum_quality_20261212/run_001/film/formal/camera_plan.json": "02b6b2b8d12d9155bdb32edbf04f54d6387dffd9516b3fe53b637b48427763c8"
+  },
+  "implementation_sha256": {
+    "scripts/phase10/audit/decision_lock.py": "4b657a5ca520b3a61e567a63049098c957b690c327cfdeaf2c90dd48a37677a2",
+    "scripts/phase10/audit/recompute_views.py": "b46e23b7f0ffa7bc1041a027eefcb13d3f38f2334153e6ba5d1e71bf8e593848",
+    "scripts/phase10/audit/render_blind.py": "d29d0f99ae684e2db908ddc463029799fa9437e031e9379448a133410ecc7eb0",
+    "scripts/phase9/visual/render_views.py": "2c32f5dc1ea9955e0f8be001df4b50498c154c82cebb00375191a738842af6dc",
+    "scripts/phase9/visual/input_data.py": "6d09f1a8edc849a3743328d90815e5f0f1e0e5673d9a3e0bc77c78170527bfda",
+    "scripts/phase9/visual/cpu_gaussian_plate.py": "51ec9988a925bfb66307b9ee583005fa2b9a083c7b8e7e8374cc4c7a620369bf",
+    "recon/gaussian/render.py": "8c3ff0021f25cf55afb27a91fdbd31c8d6ff2764ef7c2d3c63a13b69a6a53f64",
+    "recon/io/ply.py": "665aa81b5d0286078c7a0e230afb9f1830806ba5f665ab15aed2124b024010f4",
+    "study/phase9/2026-12-11/P0_tum_3dgs/configs/protocol.json": "dfe084ce166ce272d0620d4d9e4a3a3dd8a8fff5d04e72101f4995434519a0bc",
+    "study/phase10/protocol.json": "d9174fc1f63bfce7a5c7de87a3bb3cc99af50264ff983bd138ffc2c6a2dc9e59"
+  },
+  "lpips_weight_sha256": {
+    "alexnet-owt-7be5be79.pth": "7be5be791159472b1fbf3c69796f7cb30dca7ad8466c2df70058c37116cdee02",
+    "alex.pth": "df73285e35b22355a2df87cdb6b70b343713b667eddbda73e1977e0c860835c0"
+  }
+}

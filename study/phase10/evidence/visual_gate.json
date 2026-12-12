@@ -1,0 +1,125 @@
+{
+  "arm": "H2",
+  "baseline": "R0",
+  "full_development_evaluation": true,
+  "passes_numeric_development_gate": true,
+  "passes_all_splits_individually": true,
+  "deltas": [
+    {
+      "split": "legacy",
+      "block": 0,
+      "base": "R0",
+      "candidate": "H2",
+      "frames": 91,
+      "psnr_delta_db": 3.0098766704182047,
+      "lpips_rel_delta": -0.3342187129026327,
+      "lpips_abs_delta": -0.12307387115536159,
+      "coverage_delta": 0.01046923317820303,
+      "common_p50_rel_delta": -0.42104945798550164,
+      "common_p90_rel_delta": -0.3030011831231276,
+      "baseline_tail_lpips": 0.44779735960458456,
+      "paired_tail_lpips": 0.3056582471257762,
+      "worst_baseline_fifth_lpips_rel_delta": -0.31741838005547973,
+      "worst_baseline_fifth_n": 19,
+      "worst_baseline_fifth_frames": "272 322 327 282 267 317 277 147 397 132 247 162 222 347 182 312 142 102 177",
+      "max_paired_lpips_increase": -0.0414600670337677,
+      "max_paired_lpips_increase_frame": 342,
+      "color_pass": true,
+      "tail_pass": true,
+      "coverage_pass": true,
+      "common_depth_pass": true
+    },
+    {
+      "split": "extra",
+      "block": 0,
+      "base": "R0",
+      "candidate": "H2",
+      "frames": 91,
+      "psnr_delta_db": 3.355614599290785,
+      "lpips_rel_delta": -0.36761227316362266,
+      "lpips_abs_delta": -0.1340843838649792,
+      "coverage_delta": 0.010935536161567838,
+      "common_p50_rel_delta": -0.43271663714692843,
+      "common_p90_rel_delta": -0.3089230042719533,
+      "baseline_tail_lpips": 0.4376242270595149,
+      "paired_tail_lpips": 0.27351122937704386,
+      "worst_baseline_fifth_lpips_rel_delta": -0.375008940398888,
+      "worst_baseline_fifth_n": 19,
+      "worst_baseline_fifth_frames": "55 54 65 64 63 57 35 36 29 70 26 32 20 27 50 56 28 61 78",
+      "max_paired_lpips_increase": -0.04624617099761963,
+      "max_paired_lpips_increase_frame": 66,
+      "color_pass": true,
+      "tail_pass": true,
+      "coverage_pass": true,
+      "common_depth_pass": true
+    }
+  ],
+  "equal_weight_joint": {
+    "weights": {
+      "legacy": 0.5,
+      "extra": 0.5
+    },
+    "metrics": {
+      "R0": {
+        "psnr_db": 18.84836192183442,
+        "ssim": 0.6712146794402992,
+        "lpips_alex": 0.3664937713644007,
+        "center_psnr_db": 19.70602145037808,
+        "center_ssim": 0.6776026764086315,
+        "center_lpips_alex": 0.3188460239997277,
+        "coverage": 0.9828660139983192,
+        "common_coverage": 0.9797665171754184,
+        "common_z_p50_m": 0.03569602966308594,
+        "common_z_p90_m": 0.1357669234275818,
+        "own_worst_fifth_lpips": 0.44271079333204977
+      },
+      "H2": {
+        "psnr_db": 22.031107556688916,
+        "ssim": 0.7516738228745513,
+        "lpips_alex": 0.2379146438542303,
+        "center_psnr_db": 22.80213148515303,
+        "center_ssim": 0.7645717610369671,
+        "center_lpips_alex": 0.20179941136758406,
+        "coverage": 0.9935683986682046,
+        "common_coverage": 0.9797665171754184,
+        "common_z_p50_m": 0.020457357168197632,
+        "common_z_p90_m": 0.09422576427459717,
+        "own_worst_fifth_lpips": 0.3055943736904546
+      }
+    },
+    "comparison": {
+      "psnr_delta_db": 3.182745634854495,
+      "lpips_rel_delta": -0.3508357782766398,
+      "lpips_abs_delta": -0.1285791275101704,
+      "coverage_delta": 0.010702384669885379,
+      "common_p50_rel_delta": -0.4269010486240983,
+      "common_p90_rel_delta": -0.30597407751633054,
+      "worst_baseline_fifth_lpips_rel_delta": -0.3458828142140853,
+      "worst_baseline_fifth_n": 38,
+      "color_pass": true,
+      "tail_pass": true,
+      "coverage_pass": true,
+      "common_depth_pass": true
+    },
+    "frames": 182,
+    "gates_pass": true
+  },
+  "resolution": [
+    640,
+    480
+  ],
+  "split_sha256": "e3af86df3ddf9005adf6e3bc9427f60e0e86c6306e80f26ab9fe3baec8d32ffb",
+  "diagnostics_sha256": "76eec9050e060e0f637c1eca9d17012727741440deaee7439b964ad100873ccf",
+  "model_selection_protocol_sha256": "d9174fc1f63bfce7a5c7de87a3bb3cc99af50264ff983bd138ffc2c6a2dc9e59",
+  "render_receipts_sha256": [
+    "05296ad826f81f9f61fe55fde0c210225ec7f05444a1b36945bc385b43eafc62",
+    "416362350d77ba637874e434d68407dc24b27a638dc73a1165dd8ca635438061"
+  ],
+  "lpips_alex_weights_sha256": "7be5be791159472b1fbf3c69796f7cb30dca7ad8466c2df70058c37116cdee02",
+  "lpips_alex_learned_sha256": "df73285e35b22355a2df87cdb6b70b343713b667eddbda73e1977e0c860835c0",
+  "rgb": "Native sRGB without pose, alignment, crops or exposure correction except labeled crop metrics.",
+  "common_depth": "Per comparison, sensor registration mask and both positive z with alpha >= 0.6. Pixels pooled by group.",
+  "tail": "Mean candidate LPIPS on the baseline's highest LPIPS ceil(n*0.20) cameras in each group; output records the denominator and IDs.",
+  "device": "cpu",
+  "seconds": 50.287975986953825
+}

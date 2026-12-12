@@ -1,0 +1,23 @@
+{
+  "method": "mean of per-view quantiles; oriented optical normals via centered cross product; all 5 samples valid in both arms, measured neighboring z jumps <=5cm; point distance in XYZ on both-valid centers",
+  "arms": {
+    "R0": {
+      "frames": 182,
+      "common_normals": 39042828,
+      "common_points": 41300258,
+      "normal_median_deg": 54.87485185560289,
+      "normal_p90_deg": 103.54318301022711,
+      "surface_p50_cm": 4.233772267720529,
+      "surface_p90_cm": 14.710491981029838
+    },
+    "best": {
+      "frames": 182,
+      "common_normals": 39042828,
+      "common_points": 41300258,
+      "normal_median_deg": 45.2695126585908,
+      "normal_p90_deg": 93.50791428115342,
+      "surface_p50_cm": 2.5247924050295745,
+      "surface_p90_cm": 10.453513360142217
+    }
+  }
+}

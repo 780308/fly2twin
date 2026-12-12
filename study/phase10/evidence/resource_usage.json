@@ -1,0 +1,135 @@
+{
+  "gpu": "NVIDIA RTX PRO 6000 Blackwell",
+  "gpu_limit_hours": 24,
+  "single_device": true,
+  "start_utc": "2026-12-12T03:13:39.034993+00:00",
+  "accounting_cutoff_utc": "2026-12-12T06:08:28.787831+00:00",
+  "single_gpu_upper_bound_hours": 2.913820232777778,
+  "process_seconds": {
+    "training_profiles_evaluations": 2007.0593779995106,
+    "display_isaac6": 475.88,
+    "film_isaac5": 998.27,
+    "final_atlas_cloud_and_package": 9.0,
+    "lock_and_blind_renders": 27.0
+  },
+  "process_subtotal_seconds": 3517.2093779995107,
+  "attempts": [
+    {
+      "name": "display/flowers_view_0",
+      "start": "2026-12-12T03:23:39+00:00",
+      "seconds": 61.0,
+      "through": "finish_utc.txt"
+    },
+    {
+      "name": "display/isaac6_t0_physics",
+      "start": "2026-12-12T03:34:36+00:00",
+      "seconds": 1.58,
+      "through": "last kit.log write (incomplete)"
+    },
+    {
+      "name": "display/isaac6_t0_physics_002",
+      "start": "2026-12-12T03:35:03+00:00",
+      "seconds": 1.34,
+      "through": "last kit.log write (incomplete)"
+    },
+    {
+      "name": "display/isaac6_t0_physics_003",
+      "start": "2026-12-12T03:35:42+00:00",
+      "seconds": 12.0,
+      "through": "end_utc.txt"
+    },
+    {
+      "name": "display/isaac6_t0_physics_004",
+      "start": "2026-12-12T03:36:43+00:00",
+      "seconds": 17.0,
+      "through": "end_utc.txt"
+    },
+    {
+      "name": "display/tum_four_001",
+      "start": "2026-12-12T03:39:35+00:00",
+      "seconds": 85.0,
+      "through": "finish_utc.txt"
+    },
+    {
+      "name": "display/tum_resident_001",
+      "start": "2026-12-12T04:25:19+00:00",
+      "seconds": 85.96,
+      "through": "last kit.log write (incomplete)"
+    },
+    {
+      "name": "display/tum_resident_002",
+      "start": "2026-12-12T04:29:29+00:00",
+      "seconds": 114.0,
+      "through": "finish_utc.txt"
+    },
+    {
+      "name": "display/tum_single_001",
+      "start": "2026-12-12T03:37:30+00:00",
+      "seconds": 98.0,
+      "through": "finish_utc.txt"
+    },
+    {
+      "name": "film/pilot/H1-005000_002",
+      "start": "2026-12-12T03:25:16+00:00",
+      "seconds": 4.59,
+      "through": "last kit.log write (incomplete)"
+    },
+    {
+      "name": "film/pilot/H1-005000_003",
+      "start": "2026-12-12T03:25:38+00:00",
+      "seconds": 82.01,
+      "through": "last kit.log write (incomplete)"
+    },
+    {
+      "name": "film/pilot/H1-005000_004",
+      "start": "2026-12-12T03:27:52+00:00",
+      "seconds": 78.67,
+      "through": "last kit.log write (incomplete)"
+    },
+    {
+      "name": "film/pilot/H1-005000_005",
+      "start": "2026-12-12T03:29:36+00:00",
+      "seconds": 95.0,
+      "through": "end_utc.txt"
+    },
+    {
+      "name": "film/formal/attempts/20261212T043638374929544-preview-M-GS-old",
+      "start": "2026-12-12T04:36:38+00:00",
+      "seconds": 82.0,
+      "through": "end_utc.txt"
+    },
+    {
+      "name": "film/formal/attempts/20261212T043826661959020-record-M-GS-old",
+      "start": "2026-12-12T04:38:26+00:00",
+      "seconds": 199.0,
+      "through": "end_utc.txt"
+    },
+    {
+      "name": "film/formal/attempts/20261212T044441509810917-record-M-GS-new",
+      "start": "2026-12-12T04:44:41+00:00",
+      "seconds": 218.0,
+      "through": "end_utc.txt"
+    },
+    {
+      "name": "film/formal/attempts/20261212T044819984248030-record-M-RGB",
+      "start": "2026-12-12T04:48:20+00:00",
+      "seconds": 239.0,
+      "through": "end_utc.txt"
+    }
+  ],
+  "training_stage_cpu_scores_s": 3001.5240922723897,
+  "t0_cpu_s": 31.78437733091414,
+  "scope": "Process durations include I/O and startup. Aborted runs use the last log. Smaller preprocessing runs without receipts are outside this subtotal. The full elapsed bound includes shared-device waits, work on CPU and pauses.",
+  "disk": {
+    "phase10_tree_gib": 110.82964324951172,
+    "initial_free_gib": 375.0565376281738,
+    "free_gib": 274.7364158630371,
+    "net_filesystem_free_loss_gib": 100.32012176513672,
+    "measurement": "du of run and handover directories before final archive; free space uses the entire volume.",
+    "cache_bytes_added_from_read_only_recount": 170463232,
+    "host_warnings": [
+      "du: cannot read directory '/home/dongxianghong/projects/fly2twin_work/phase10_tum_quality_20261212/run_001/film/isaac5_cache/cache/nv_shadercache/GLCache': Permission denied",
+      "du: cannot access '/home/dongxianghong/projects/fly2twin_work/phase10_tum_quality_20261212/run_001/film/isaac5_cache/cache/DerivedDataCache/app_instance_lock0/isaac_cache': Permission denied"
+    ]
+  }
+}

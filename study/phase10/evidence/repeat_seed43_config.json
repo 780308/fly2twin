@@ -1,0 +1,35 @@
+{
+  "arm": "H2",
+  "seed": 43,
+  "sh_interval": 1000,
+  "sh_degree": 3,
+  "planned_iterations": 30000,
+  "optimizer": "Adam fused",
+  "lr_means_exp_factor": 0.01,
+  "resolution": [
+    640,
+    480
+  ],
+  "source_commit": "600b16c9a15e6dd0c3e91ad5b15177299b6b2920",
+  "fit_sha256": "a09e52099afaf1fd6e834eafe49061343b807fc8d79197d5bc6a11f4365ea25e",
+  "init": "/home/dongxianghong/projects/fly2twin_work/phase10_tum_quality_20261212/run_001/training/independent_init/H2.npz",
+  "init_sha256": "c0a24d418d81c4ca160d0c4cf95dd787e5311eaab3c7614d3a7e1fd5b9d9cf1a",
+  "cache_receipt_sha256": "f1649c8f33ffb59c5b35e4bfc1856ef0c7a06b0ad8b61138d48486ae65a72d07",
+  "source_cameras": "/home/dongxianghong/projects/fly2twin_work/phase2_20261201/m6_public_rgbd_01/survey/survey.npz",
+  "metric_smooth_l1_weight": 0.2,
+  "pearson_weight": 0.1,
+  "metric_smooth_l1_beta_m": 0.05,
+  "strategy": {
+    "refine_start_iter": 500,
+    "refine_stop_iter": 15000,
+    "reset_every": 3000,
+    "refine_every": 100
+  },
+  "max_gaussians": 1500000,
+  "opacity_reset_indexing": "0-based positive multiples, before refine stop",
+  "torch_version": "2.7.0+cu128",
+  "gsplat_version": "1.5.3",
+  "fixed_pose": true,
+  "fixed_exposure": true,
+  "fixed_intrinsics": true
+}

@@ -1,0 +1,30 @@
+{
+  "cameras": 20,
+  "scope": "All native development cameras, 640x480. Compare arms within each renderer.",
+  "direct": {
+    "R0": {
+      "psnr_db": 18.229606676101685,
+      "lpips_alex": 0.37276204079389574
+    },
+    "H2": {
+      "psnr_db": 21.467293357849123,
+      "lpips_alex": 0.2386094219982624
+    },
+    "gain_db": 3.2376866817474372,
+    "lpips_reduction_fraction": 0.35988808975806585,
+    "lower_lpips_views": 20
+  },
+  "native": {
+    "M-GS-old": {
+      "psnr_db": 14.52165824708891,
+      "lpips_alex": 0.4738938510417938
+    },
+    "M-GS-new": {
+      "psnr_db": 14.109043626101384,
+      "lpips_alex": 0.4689554005861282
+    },
+    "gain_db": -0.4126146209875259,
+    "lpips_reduction_fraction": 0.010421005558120422,
+    "lower_lpips_views": 12
+  }
+}

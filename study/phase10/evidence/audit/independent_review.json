@@ -1,0 +1,170 @@
+{
+  "audit_scope": "CPU artifact recomputation and SwiftShader browser replay of the packaged deliverables",
+  "selected_film": "M-RGB",
+  "statuses": {
+    "native_tum_patrol": "PASS",
+    "frozen_physics_and_visibility": "PASS",
+    "model_gain_in_native_video": "PARTIAL",
+    "release_readback": "PASS"
+  },
+  "matched_takes": {
+    "M-GS-old": {
+      "independent_start_utc": "2026-12-12T04:38:26+00:00",
+      "physics_gates": "PASS",
+      "physics": {
+        "distance_m": 1.5171121611580691,
+        "tracking_rmse_m": 0.006055398567245797,
+        "terminal_error_m": 0.01379981845050872,
+        "min_logged_clearance_m": 0.14509195219299376,
+        "min_exact_clearance_m": 0.14552095406897708,
+        "non_floor_positive_rows": 0
+      },
+      "captures": 602,
+      "minimum_robot_control_overlap": 0.9613229214515389,
+      "visibility": {
+        "clipped_frames": 0,
+        "visibility_min": 1.0,
+        "visibility_p05": 1.0,
+        "minimum_visible_robot_height_px": 129,
+        "fraction_supported_area_assigned": 0.960511823052457,
+        "fraction_supported_environment_assigned": 0.993788651625617,
+        "fraction_of_screen_environment_with_support": 0.9799974467670913
+      },
+      "development_mean": {
+        "frames": 20,
+        "psnr_db": 14.521658150230133,
+        "lpips_alex": 0.4738938510417938,
+        "ssim": 0.5557603314518929
+      },
+      "comparison_against_old": null,
+      "worst_static_pair": {
+        "first_tick": 0,
+        "last_tick": 4,
+        "shot": "survey_275",
+        "sampled_px": 122416,
+        "mean_abs_rgb_delta_8bit": 1.8927972378338345,
+        "rgb_any_channel_changed12_fraction": 0.035264998039471966
+      },
+      "evidence": [
+        "M-GS-old-motion-media.json",
+        "M-GS-old-visibility.json"
+      ]
+    },
+    "M-GS-new": {
+      "independent_start_utc": "2026-12-12T04:44:41+00:00",
+      "physics_gates": "PASS",
+      "physics": {
+        "distance_m": 1.5171121611580691,
+        "tracking_rmse_m": 0.006055398567245797,
+        "terminal_error_m": 0.01379981845050872,
+        "min_logged_clearance_m": 0.14509195219299376,
+        "min_exact_clearance_m": 0.14552095406897708,
+        "non_floor_positive_rows": 0
+      },
+      "captures": 602,
+      "minimum_robot_control_overlap": 0.9287523080981271,
+      "visibility": {
+        "clipped_frames": 0,
+        "visibility_min": 1.0,
+        "visibility_p05": 1.0,
+        "minimum_visible_robot_height_px": 129,
+        "fraction_supported_area_assigned": 0.960511823052457,
+        "fraction_supported_environment_assigned": 0.993788651625617,
+        "fraction_of_screen_environment_with_support": 0.9799974467670913
+      },
+      "development_mean": {
+        "frames": 20,
+        "psnr_db": 14.109043541607402,
+        "lpips_alex": 0.4689554005861282,
+        "ssim": 0.5408624455332756
+      },
+      "comparison_against_old": {
+        "psnr_gain_db": -0.4126146209875259,
+        "lpips_change": -0.0049384504556655995,
+        "lpips_relative_improvement": 0.010421005558120368,
+        "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+        "pass": false
+      },
+      "worst_static_pair": {
+        "first_tick": 0,
+        "last_tick": 4,
+        "shot": "survey_275",
+        "sampled_px": 122416,
+        "mean_abs_rgb_delta_8bit": 4.630677362436283,
+        "rgb_any_channel_changed12_fraction": 0.11844856881453404
+      },
+      "evidence": [
+        "M-GS-new-motion-media.json",
+        "M-GS-new-visibility.json"
+      ]
+    },
+    "M-RGB": {
+      "independent_start_utc": "2026-12-12T04:48:20+00:00",
+      "physics_gates": "PASS",
+      "physics": {
+        "distance_m": 1.5171121611580691,
+        "tracking_rmse_m": 0.006055398567245797,
+        "terminal_error_m": 0.01379981845050872,
+        "min_logged_clearance_m": 0.14509195219299376,
+        "min_exact_clearance_m": 0.14552095406897708,
+        "non_floor_positive_rows": 0
+      },
+      "captures": 602,
+      "minimum_robot_control_overlap": 0.9561065681878133,
+      "visibility": {
+        "clipped_frames": 0,
+        "visibility_min": 1.0,
+        "visibility_p05": 1.0,
+        "minimum_visible_robot_height_px": 129,
+        "fraction_supported_area_assigned": 0.960511823052457,
+        "fraction_supported_environment_assigned": 0.993788651625617,
+        "fraction_of_screen_environment_with_support": 0.9799974467670913
+      },
+      "development_mean": {
+        "frames": 20,
+        "psnr_db": 13.91222912955232,
+        "lpips_alex": 0.45067722350358963,
+        "ssim": 0.5131920158863068
+      },
+      "comparison_against_old": {
+        "psnr_gain_db": -0.6094290317675739,
+        "lpips_change": -0.023216627538204193,
+        "lpips_relative_improvement": 0.04899119810726699,
+        "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+        "pass": false
+      },
+      "worst_static_pair": {
+        "first_tick": 0,
+        "last_tick": 4,
+        "shot": "survey_275",
+        "sampled_px": 122416,
+        "mean_abs_rgb_delta_8bit": 0.24494619439724655,
+        "rgb_any_channel_changed12_fraction": 0.0028672722519932034
+      },
+      "evidence": [
+        "M-RGB-motion-media.json",
+        "M-RGB-visibility.json"
+      ]
+    }
+  },
+  "delivery": {
+    "decoded_mp4": 6,
+    "landing_page_videos_short_playback": 4,
+    "usd_stages": 3,
+    "gaussians": 1497688,
+    "surface_points": 589950,
+    "browser_renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "local_runtime_only": true
+  },
+  "evidence": [
+    "fixed_native_scores.json",
+    "capture_and_delivery_lineage.json",
+    "delivery_media_full_decode.json",
+    "delivery_ply.json",
+    "delivery_usd.json",
+    "browser_verified/receipt.json",
+    "browser_verified/view_0_full_ply.png",
+    "browser_verified/view_0_pointcloud.png"
+  ],
+  "reproduce": "reproduce_checks.sh"
+}

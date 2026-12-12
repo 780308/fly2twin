@@ -103,8 +103,15 @@ def create_config(step, film_arm, caption, text):
     repeated = other / ("score_" + label) / "evaluation.json"
     if repeated.is_file():
         files["repeat_seed43.json"] = repeated
+        files["repeat_seed43_convergence.json"] = TRAINING/"summary/h2_seed43_convergence.json"
         files["repeat_seed43_config.json"] = other / "config.json"
         files["repeat_seed43_frames.csv"] = repeated.with_name("per_frame.csv")
+        recheck = RUN/"coordinator/seed_pair_recheck/verified.json"
+        if recheck.is_file():
+            files["repeat/verified.json"] = recheck
+        comparison = TRAINING/"paired"/("H2-seed43-vs-seed42-" + label)
+        for item in ("evaluation.json", "paired.csv", "per_frame.csv", "roi.csv", "summary.csv"):
+            files["repeat/" + item] = comparison/item
     for photo in sorted((F/"native_metrics").glob("*_comparison.webp")):
         files[photo.name] = photo
     for arm, step_num in (("H1",30000), ("H2",30000), ("H2",10000), ("D1",10000), ("R1",2000)):
