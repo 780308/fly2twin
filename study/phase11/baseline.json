@@ -1,0 +1,748 @@
+{
+  "schema": 1,
+  "baseline_commit": "82b6dcb19218682f646354706a77020aa35ca80d",
+  "work_root": "/home/dongxianghong/projects/fly2twin_work",
+  "run": "phase11_tum_pipeline_quality_20261212/run_001",
+  "readback_script": "scripts/phase11/baseline.py",
+  "protocol_sha256": "b21d25c6c0a9b28b00c45459f92621de95653cfa1af367499507fd684236ba5c",
+  "input": {
+    "frames.csv": {
+      "path": "phase2_20261201/m6_public_rgbd_01/survey/frames.csv",
+      "bytes": 56603,
+      "sha256": "0fe12993a31a40a589849024e4ad4d244c8e206a9c1602f4921517657ceea701"
+    },
+    "survey.npz": {
+      "path": "phase2_20261201/m6_public_rgbd_01/survey/survey.npz",
+      "bytes": 3599940,
+      "sha256": "a82582a9032de8676b5d3d8b97a7203ef5fb3150d88104f5000dab6ce08969ef"
+    },
+    "survey.json": {
+      "path": "phase2_20261201/m6_public_rgbd_01/survey/survey.json",
+      "bytes": 3999,
+      "sha256": "d46cea78d96afb1bb997f4c80906d2e35361fcfe5ef06150c623f613cac7848b"
+    },
+    "registered_rgbd_tsdf.ply": {
+      "path": "phase2_20261201/m6_public_rgbd_01/survey/registered_rgbd_tsdf.ply",
+      "bytes": 25446723,
+      "sha256": "d458d60651ba3684fec98a2b730be7d0d0c3ab7833905f431fc682937401de9c"
+    },
+    "archive": {
+      "path": "phase2_20261201/m6_public_rgbd_01/room_from_validated_ranges.tgz",
+      "bytes": 782381450,
+      "sha256": "5ace47a1d2e53696bc939a84999293a04a7226958e848a609666691fd3cc38da"
+    },
+    "legacy.csv": {
+      "path": "phase10_tum_quality_20261212/run_001/audit/legacy.csv",
+      "bytes": 11407,
+      "sha256": "f33d3e14e6cdd7286cda587c8d73bb69bbf449f5f10bb2a64d4f2b0a3bb70d1a"
+    },
+    "extra.csv": {
+      "path": "phase10_tum_quality_20261212/run_001/audit/extra.csv",
+      "bytes": 11321,
+      "sha256": "caefef409039aa971df4cf088d7cca304482677c8cac8ad4b3d3d169f90efdb9"
+    },
+    "train.csv": {
+      "path": "phase10_tum_quality_20261212/run_001/audit/train.csv",
+      "bytes": 44805,
+      "sha256": "9bf3aee7c94839b736c9629871e3869fa81d315705e49b795a99bc98cfc68076"
+    },
+    "all_544_rgbd": {
+      "path": "phase11_tum_pipeline_quality_20261212/run_001/baseline/input_files.csv",
+      "bytes": 106006,
+      "sha256": "c4010631b29c8b781a3ec6bd906a7d22166775a638ccc41e2b6068ada0ff079f"
+    },
+    "train_cache_receipt": {
+      "path": "phase10_tum_quality_20261212/run_001/training/input_cache/receipt.json",
+      "bytes": 69983,
+      "sha256": "f1649c8f33ffb59c5b35e4bfc1856ef0c7a06b0ad8b61138d48486ae65a72d07"
+    },
+    "K": [
+      [
+        525.0,
+        0.0,
+        319.5
+      ],
+      [
+        0.0,
+        525.0,
+        239.5
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "world_from_mocap": [
+      [
+        0.9999971681891143,
+        -7.735427660060822e-06,
+        0.002379822244539166,
+        -0.37256861725493223
+      ],
+      [
+        -7.735427660060822e-06,
+        0.9999788697609068,
+        0.00650076702111557,
+        0.25118195747941396
+      ],
+      [
+        -0.002379822244539166,
+        -0.00650076702111557,
+        0.999976037950021,
+        -0.02501155728725473
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "gravity_registration": "PASS"
+  },
+  "models": {
+    "R0": {
+      "model": {
+        "path": "phase9_completion_20261211/t3_fit_001/export/gaussians.ply",
+        "bytes": 242392515,
+        "sha256": "2ce29a5d9d55c0195d02b203e5ce4464a6523e658864c12d2451ed0472ad405d"
+      },
+      "full_gaussian": {
+        "n": 977383,
+        "properties": 62,
+        "SHA256": "2ce29a5d9d55c0195d02b203e5ce4464a6523e658864c12d2451ed0472ad405d",
+        "file_bytes": 242392515,
+        "trailing_bytes": 0,
+        "has_all_finite_positions": true
+      },
+      "camera_n": 453,
+      "scene": {
+        "path": "phase9_completion_20261211/t3_fit_001/export/scene.json",
+        "bytes": 457149,
+        "sha256": "e5615fb1bc1d1c98d77df74b04f1208eb29c60d8cb5c10962f957e3ca74633e1"
+      },
+      "current_reopen": {
+        "path": "phase11_tum_pipeline_quality_20261212/run_001/baseline/R0_ply.json",
+        "bytes": 1072,
+        "sha256": "8f57a0c76c8950076c78bd7523308ccdc8d7471f8b1c0b3b19e13dc63b09913c"
+      }
+    },
+    "H2-50k": {
+      "model": {
+        "path": "phase10_tum_quality_20261212/run_001/training/H2-seed42/model_050000/export/gaussians.ply",
+        "bytes": 371428156,
+        "sha256": "ce39c5c9d67ab4309da75e58ce6b666365b6b9037594cd288aebc4e1ed23d287"
+      },
+      "full_gaussian": {
+        "n": 1497688,
+        "properties": 62,
+        "SHA256": "ce39c5c9d67ab4309da75e58ce6b666365b6b9037594cd288aebc4e1ed23d287",
+        "file_bytes": 371428156,
+        "trailing_bytes": 0,
+        "has_all_finite_positions": true
+      },
+      "camera_n": 453,
+      "scene": {
+        "path": "phase10_tum_quality_20261212/run_001/training/H2-seed42/model_050000/export/scene.json",
+        "bytes": 457163,
+        "sha256": "44e9d344592ad3d8fc9dcf6325ea48e2ea303238e47c876cfe2484568dfbf698"
+      },
+      "current_reopen": {
+        "path": "phase11_tum_pipeline_quality_20261212/run_001/baseline/H2-50k_ply.json",
+        "bytes": 1104,
+        "sha256": "8f6f0e6506a86860e24404d38ab58439909312ef493a6d695c5365319827a4fb"
+      },
+      "checkpoint": {
+        "path": "phase10_tum_quality_20261212/run_001/training/H2-seed42/checkpoint_050000.pt",
+        "bytes": 1072609103,
+        "sha256": "53308461bcaf6362d7f313e122bc8b5aa6b164b56ef6903d2633e431512e0ac5"
+      }
+    }
+  },
+  "surface": {
+    "layout": {
+      "path": "phase10_tum_quality_20261212/run_001/display/atlas_final/layout.npz",
+      "bytes": 9582329,
+      "sha256": "ce8eb8d3b0f7471ff388281f32bbf0efd397e3412e66d741476b34dc97f4165c"
+    },
+    "faces": 601282,
+    "source_frame_ids": [
+      251,
+      64,
+      190,
+      255,
+      303,
+      94,
+      198,
+      269,
+      146,
+      166,
+      259,
+      70,
+      206,
+      348,
+      293,
+      250,
+      444,
+      156,
+      181,
+      123,
+      193,
+      65,
+      254,
+      374,
+      263,
+      101,
+      249,
+      288,
+      313,
+      244,
+      428,
+      260,
+      188,
+      226,
+      88,
+      129,
+      398,
+      175,
+      340,
+      278,
+      196,
+      108,
+      163,
+      81,
+      253,
+      74,
+      266,
+      191,
+      393,
+      256,
+      45,
+      66,
+      435,
+      230,
+      264,
+      139,
+      386,
+      184,
+      58,
+      261,
+      113,
+      321,
+      248,
+      149,
+      285,
+      10,
+      98,
+      214,
+      199,
+      85,
+      343,
+      69,
+      411,
+      258,
+      33,
+      295,
+      194,
+      239,
+      121,
+      161,
+      364,
+      273,
+      265,
+      228,
+      106,
+      280,
+      291,
+      186,
+      153,
+      29,
+      99,
+      243,
+      396,
+      21,
+      379,
+      268,
+      221,
+      419,
+      71,
+      346,
+      171,
+      314
+    ],
+    "mesh": {
+      "path": "phase2_20261201/m6_public_rgbd_01/survey/registered_rgbd_tsdf.ply",
+      "bytes": 25446723,
+      "sha256": "d458d60651ba3684fec98a2b730be7d0d0c3ab7833905f431fc682937401de9c"
+    },
+    "usd_comparison": {
+      "path": "phase11_tum_pipeline_quality_20261212/run_001/baseline/composed_usd.json",
+      "bytes": 5750,
+      "sha256": "c5e7e422a80686dd0f8b87daec80d4da817ff15c301f850d36ad3de361658271"
+    }
+  },
+  "native_arms": {
+    "M-GS-old": {
+      "stage": {
+        "path": "phase10_tum_quality_20261212/run_001/display/M-GS-old/scene.usda",
+        "bytes": 401,
+        "sha256": "2cfbcda84d94fe236727c25f606668a036449a5ea67d5f47947ecb70ce3f91a4"
+      },
+      "texture": {
+        "path": "phase10_tum_quality_20261212/run_001/display/M-GS-old/appearance.png",
+        "bytes": 22015325,
+        "sha256": "a59fdceb663d2d907d8ce6a7440e62341b177ff0380e8656a465f5575aae2df6"
+      },
+      "source": "R0",
+      "composed_physics_prims": 20,
+      "package": {
+        "path": "phase10_tum_quality_20261212/run_001/display/M-GS-old/package_receipt.json",
+        "bytes": 1759,
+        "sha256": "9fcff0040b9cd6a8245c822f6f579008cde1c7296953aed5288077af7b667a0f"
+      },
+      "native_dev": {
+        "path": "phase10_tum_quality_20261212/run_001/film/formal/takes/M-GS-old/development_capture.json",
+        "bytes": 36134,
+        "sha256": "fdc99112b838229e3c0b4ed710261c009f1d3658580e8fef6739307e52f17858"
+      },
+      "capture_settings": {
+        "path": "phase10_tum_quality_20261212/run_001/film/formal/takes/M-GS-old/film_config.json",
+        "bytes": 146039,
+        "sha256": "9ef7c138c8c0db57fd93df080b6f880db4320a131c1e1f431c55837122a97be0"
+      },
+      "frame_ledger": {
+        "path": "phase10_tum_quality_20261212/run_001/film/formal/takes/M-GS-old/native_frames.jsonl",
+        "bytes": 2488613,
+        "sha256": "0e8356cc9bf331bc3328e26121e7f418486a918206130d204e3a4bcb56bb800d"
+      },
+      "capture": {
+        "path": "phase10_tum_quality_20261212/run_001/film/formal/takes/M-GS-old/capture_receipt.json",
+        "bytes": 789,
+        "sha256": "a82defb1e09becf6d4e1d9f99a5c30c6c5026af2343dfd38e49542ff5a8b1ace"
+      },
+      "physics": {
+        "path": "phase10_tum_quality_20261212/run_001/film/formal/takes/M-GS-old/physics_validation.json",
+        "bytes": 7814,
+        "sha256": "d8e0bafc606bffee23f81ee8712edfd6f6d7caab2c9c2dd5ed634c320c80b879"
+      },
+      "trajectory": {
+        "path": "phase10_tum_quality_20261212/run_001/film/formal/takes/M-GS-old/trajectory_tum_patrol.csv",
+        "bytes": 2130362,
+        "sha256": "0a2015359411246d2213b7877062574a4a1bdd24deb097934c81a07a8d20b59a"
+      },
+      "relative_asset_sha256": {
+        "appearance.png": "a59fdceb663d2d907d8ce6a7440e62341b177ff0380e8656a465f5575aae2df6",
+        "burger_dynamics.usda": "929e0180f277ca0950b03cad22796fbb888065157166cf93825e5430b1f732bc",
+        "costmap.npz": "ec8f499d4dfacbe31ad7ad18a4d52e8dffa290ad3d7fa2e76d5e69a60a4517c0",
+        "dynamic_scene.usdc": "362a1f886080ad35988d22055e91bb0e89c1155599a03e2beda2f4b5f9cd1b50",
+        "measured_collision.usdc": "edfb4c02d5c652e891081c967cefa677c0a71995bf0b95c41bbee1de2ea2ad7d",
+        "model.json": "272d506117870acef1474aaa17054cf54b89bbd27d5ecc90a7e052cb3892105d",
+        "replay.json": "78ac5e45b45ca7684af074bcd51203a057e546e8a288ae370cede7ff95487a86",
+        "robot_geometry.json": "b72627a158b1bab0a8c1f3cad2c0e58ed961f3eb2bb0959e2ed78bb106010495",
+        "robot_visual.usdc": "43293991069e044b165997efc91b195f5e16eb621ddfea885ba9e4f4db4df6cc",
+        "route.json": "f1475d5a5a81242a6954f969ed4ada4b274a97f40a978e0e36f83483c916c3ba",
+        "route_overlay.usdc": "445ad07ac2f804ad8e370e06bce7629b342717dbb18924d7a5215542ebd4566f",
+        "scene.usda": "2cfbcda84d94fe236727c25f606668a036449a5ea67d5f47947ecb70ce3f91a4",
+        "survey_film.json": "73b3a52c325c1d931f61f1d320f939f4c54090dca60dd3a505f4f2a6a5f6f166",
+        "survey_visual.usdc": "a5b9fc59fc6621c0f71cc3efc67798542f20c35007a8fb7c7f9e8bccc3c97c6f",
+        "tum_patrol.usda": "2cfbcda84d94fe236727c25f606668a036449a5ea67d5f47947ecb70ce3f91a4"
+      },
+      "recording_renderer": "Isaac Sim 5.0.0 native Hydra RTX viewport LdrColor",
+      "isaac_image_id": "sha256:09619306e2f2ac8ab7f8ee9ebd2e4182e7cbf122148f706e9e8aa5caa3980da9",
+      "measured_motion": {
+        "path_length_m": 1.5171121611580691,
+        "tracking_rmse_m": 0.006055398567245797,
+        "end_error_m": 0.01379981845050872,
+        "guard_stops_n": 0,
+        "collision_events_n": 0,
+        "min_map_swept_clearance_m": 0.14509195219299376
+      },
+      "native_full_image_history": {
+        "n": 20,
+        "psnr_db": 14.521658247088912,
+        "lpips_alex": 0.4738938510417938,
+        "rmse_8bit": 48.60744864615278
+      },
+      "all_frame_hashes_verified": 602,
+      "same_tick_hydra_matrix_max_abs_difference": 0.0,
+      "encoding_receipt": {
+        "path": "phase10_tum_quality_20261212/run_001/film/formal/verified/M-GS-old/media/media_receipt.json",
+        "bytes": 2287,
+        "sha256": "e6e41a954818068c213820981b41f804c4748a2bbb2733cbd093270b40d4393e"
+      },
+      "full_decode_pts_verified": 602,
+      "movie": {
+        "path": "phase10_tum_quality_20261212/run_001/phase10_delivery/media/tum_patrol_gs_old.mp4",
+        "bytes": 4028612,
+        "sha256": "a9495fff3f2c3980abd040ab3968f3d73b891a25b5134ebe899902b92767cb81",
+        "stream": {
+          "codec_name": "h264",
+          "width": 1920,
+          "height": 1080,
+          "pix_fmt": "yuv420p",
+          "avg_frame_rate": "30/1",
+          "time_base": "1/15360",
+          "duration": "20.066667"
+        }
+      }
+    },
+    "M-GS-new": {
+      "stage": {
+        "path": "phase10_tum_quality_20261212/run_001/display/M-GS-new/scene.usda",
+        "bytes": 401,
+        "sha256": "2cfbcda84d94fe236727c25f606668a036449a5ea67d5f47947ecb70ce3f91a4"
+      },
+      "texture": {
+        "path": "phase10_tum_quality_20261212/run_001/display/M-GS-new/appearance.png",
+        "bytes": 22692604,
+        "sha256": "7b7692ae31b54455da25c42f14c51c8e142b2160f3902070acbe5f666840c152"
+      },
+      "source": "H2-50k",
+      "composed_physics_prims": 20,
+      "package": {
+        "path": "phase10_tum_quality_20261212/run_001/display/M-GS-new/package_receipt.json",
+        "bytes": 1759,
+        "sha256": "7a398d0e6c3027e6d851090ce2cd9b547a5e8f381e7422ca12a7b28c8406a683"
+      },
+      "native_dev": {
+        "path": "phase10_tum_quality_20261212/run_001/film/formal/takes/M-GS-new/development_capture.json",
+        "bytes": 36135,
+        "sha256": "d017ad0d512d9b4b85cda8a2441ade48466c08b3419945a1fbfbec365093b197"
+      },
+      "capture_settings": {
+        "path": "phase10_tum_quality_20261212/run_001/film/formal/takes/M-GS-new/film_config.json",
+        "bytes": 146039,
+        "sha256": "962dd74dbbda940883bad66ca088ab9be3e517eb784305133c929bd0099484e7"
+      },
+      "frame_ledger": {
+        "path": "phase10_tum_quality_20261212/run_001/film/formal/takes/M-GS-new/native_frames.jsonl",
+        "bytes": 2488639,
+        "sha256": "39166e11d25910c599c3ac3323d1b4a9f5b9f08f935fccab678a8f07c145781d"
+      },
+      "capture": {
+        "path": "phase10_tum_quality_20261212/run_001/film/formal/takes/M-GS-new/capture_receipt.json",
+        "bytes": 789,
+        "sha256": "c04f1f69d5d89d201ac04eed294eba5d74bdfaee8864dbb6c2509646562a9837"
+      },
+      "physics": {
+        "path": "phase10_tum_quality_20261212/run_001/film/formal/takes/M-GS-new/physics_validation.json",
+        "bytes": 7814,
+        "sha256": "465fe17f1f7f48d59a0e4353fcdd5767425d852a08dc3532427b29ec8a510e16"
+      },
+      "trajectory": {
+        "path": "phase10_tum_quality_20261212/run_001/film/formal/takes/M-GS-new/trajectory_tum_patrol.csv",
+        "bytes": 2130362,
+        "sha256": "0a2015359411246d2213b7877062574a4a1bdd24deb097934c81a07a8d20b59a"
+      },
+      "relative_asset_sha256": {
+        "appearance.png": "7b7692ae31b54455da25c42f14c51c8e142b2160f3902070acbe5f666840c152",
+        "burger_dynamics.usda": "929e0180f277ca0950b03cad22796fbb888065157166cf93825e5430b1f732bc",
+        "costmap.npz": "ec8f499d4dfacbe31ad7ad18a4d52e8dffa290ad3d7fa2e76d5e69a60a4517c0",
+        "dynamic_scene.usdc": "362a1f886080ad35988d22055e91bb0e89c1155599a03e2beda2f4b5f9cd1b50",
+        "measured_collision.usdc": "edfb4c02d5c652e891081c967cefa677c0a71995bf0b95c41bbee1de2ea2ad7d",
+        "model.json": "272d506117870acef1474aaa17054cf54b89bbd27d5ecc90a7e052cb3892105d",
+        "replay.json": "78ac5e45b45ca7684af074bcd51203a057e546e8a288ae370cede7ff95487a86",
+        "robot_geometry.json": "b72627a158b1bab0a8c1f3cad2c0e58ed961f3eb2bb0959e2ed78bb106010495",
+        "robot_visual.usdc": "43293991069e044b165997efc91b195f5e16eb621ddfea885ba9e4f4db4df6cc",
+        "route.json": "f1475d5a5a81242a6954f969ed4ada4b274a97f40a978e0e36f83483c916c3ba",
+        "route_overlay.usdc": "445ad07ac2f804ad8e370e06bce7629b342717dbb18924d7a5215542ebd4566f",
+        "scene.usda": "2cfbcda84d94fe236727c25f606668a036449a5ea67d5f47947ecb70ce3f91a4",
+        "survey_film.json": "73b3a52c325c1d931f61f1d320f939f4c54090dca60dd3a505f4f2a6a5f6f166",
+        "survey_visual.usdc": "a5b9fc59fc6621c0f71cc3efc67798542f20c35007a8fb7c7f9e8bccc3c97c6f",
+        "tum_patrol.usda": "2cfbcda84d94fe236727c25f606668a036449a5ea67d5f47947ecb70ce3f91a4"
+      },
+      "recording_renderer": "Isaac Sim 5.0.0 native Hydra RTX viewport LdrColor",
+      "isaac_image_id": "sha256:09619306e2f2ac8ab7f8ee9ebd2e4182e7cbf122148f706e9e8aa5caa3980da9",
+      "measured_motion": {
+        "path_length_m": 1.5171121611580691,
+        "tracking_rmse_m": 0.006055398567245797,
+        "end_error_m": 0.01379981845050872,
+        "guard_stops_n": 0,
+        "collision_events_n": 0,
+        "min_map_swept_clearance_m": 0.14509195219299376
+      },
+      "native_full_image_history": {
+        "n": 20,
+        "psnr_db": 14.109043626101386,
+        "lpips_alex": 0.4689554005861282,
+        "rmse_8bit": 50.90606169182824
+      },
+      "all_frame_hashes_verified": 602,
+      "same_tick_hydra_matrix_max_abs_difference": 0.0,
+      "encoding_receipt": {
+        "path": "phase10_tum_quality_20261212/run_001/film/formal/verified/M-GS-new/media/media_receipt.json",
+        "bytes": 2287,
+        "sha256": "71ec7394b3ad557e47bb20ac6ed6f825ff0cdc727ff224b491cda86322794f3e"
+      },
+      "full_decode_pts_verified": 602,
+      "movie": {
+        "path": "phase10_tum_quality_20261212/run_001/phase10_delivery/media/tum_patrol_gs_new.mp4",
+        "bytes": 4273973,
+        "sha256": "ce3132f90b636609aa52032707b12b2a5c975513b30d6f6a5133116809353753",
+        "stream": {
+          "codec_name": "h264",
+          "width": 1920,
+          "height": 1080,
+          "pix_fmt": "yuv420p",
+          "avg_frame_rate": "30/1",
+          "time_base": "1/15360",
+          "duration": "20.066667"
+        }
+      }
+    },
+    "M-RGB": {
+      "stage": {
+        "path": "phase10_tum_quality_20261212/run_001/display/M-RGB/scene.usda",
+        "bytes": 401,
+        "sha256": "2cfbcda84d94fe236727c25f606668a036449a5ea67d5f47947ecb70ce3f91a4"
+      },
+      "texture": {
+        "path": "phase10_tum_quality_20261212/run_001/display/M-RGB/appearance.png",
+        "bytes": 25551622,
+        "sha256": "4d19337ccc64d401e40ca56f4fc91238daa305869a9dd345ef79e43e2dc79c85"
+      },
+      "source": "registered training photographs",
+      "composed_physics_prims": 20,
+      "package": {
+        "path": "phase10_tum_quality_20261212/run_001/display/M-RGB/package_receipt.json",
+        "bytes": 1756,
+        "sha256": "d9bc28ef256a09e5724dadd1c03e76728bf8f47b567a42e87760def534f8d9c7"
+      },
+      "native_dev": {
+        "path": "phase10_tum_quality_20261212/run_001/film/formal/takes/M-RGB/development_capture.json",
+        "bytes": 36135,
+        "sha256": "86ecf2c397be49a4c70ee6388cbe9ebacfb731bac80d7d0ae2421a08089eec69"
+      },
+      "capture_settings": {
+        "path": "phase10_tum_quality_20261212/run_001/film/formal/takes/M-RGB/film_config.json",
+        "bytes": 146036,
+        "sha256": "5b66090eb349c02e4a14418bb66dd16ddaff868d2323fd2ab0dd070b562affa8"
+      },
+      "frame_ledger": {
+        "path": "phase10_tum_quality_20261212/run_001/film/formal/takes/M-RGB/native_frames.jsonl",
+        "bytes": 2488663,
+        "sha256": "09ab88a2fbb8e0c42f471521d12adec7e9ebc3e730a0dab17c5f38135aa83652"
+      },
+      "capture": {
+        "path": "phase10_tum_quality_20261212/run_001/film/formal/takes/M-RGB/capture_receipt.json",
+        "bytes": 786,
+        "sha256": "75efe359abfb3554ae4aee8fa753822dad160026e10fc092f7600e7c31c5f789"
+      },
+      "physics": {
+        "path": "phase10_tum_quality_20261212/run_001/film/formal/takes/M-RGB/physics_validation.json",
+        "bytes": 7814,
+        "sha256": "a7e1e63305395bbb078c836bf498a34658a70b80fab04d4a3b20c9791f220fc4"
+      },
+      "trajectory": {
+        "path": "phase10_tum_quality_20261212/run_001/film/formal/takes/M-RGB/trajectory_tum_patrol.csv",
+        "bytes": 2130362,
+        "sha256": "0a2015359411246d2213b7877062574a4a1bdd24deb097934c81a07a8d20b59a"
+      },
+      "relative_asset_sha256": {
+        "appearance.png": "4d19337ccc64d401e40ca56f4fc91238daa305869a9dd345ef79e43e2dc79c85",
+        "burger_dynamics.usda": "929e0180f277ca0950b03cad22796fbb888065157166cf93825e5430b1f732bc",
+        "costmap.npz": "ec8f499d4dfacbe31ad7ad18a4d52e8dffa290ad3d7fa2e76d5e69a60a4517c0",
+        "dynamic_scene.usdc": "362a1f886080ad35988d22055e91bb0e89c1155599a03e2beda2f4b5f9cd1b50",
+        "measured_collision.usdc": "edfb4c02d5c652e891081c967cefa677c0a71995bf0b95c41bbee1de2ea2ad7d",
+        "model.json": "272d506117870acef1474aaa17054cf54b89bbd27d5ecc90a7e052cb3892105d",
+        "replay.json": "78ac5e45b45ca7684af074bcd51203a057e546e8a288ae370cede7ff95487a86",
+        "robot_geometry.json": "b72627a158b1bab0a8c1f3cad2c0e58ed961f3eb2bb0959e2ed78bb106010495",
+        "robot_visual.usdc": "43293991069e044b165997efc91b195f5e16eb621ddfea885ba9e4f4db4df6cc",
+        "route.json": "f1475d5a5a81242a6954f969ed4ada4b274a97f40a978e0e36f83483c916c3ba",
+        "route_overlay.usdc": "445ad07ac2f804ad8e370e06bce7629b342717dbb18924d7a5215542ebd4566f",
+        "scene.usda": "2cfbcda84d94fe236727c25f606668a036449a5ea67d5f47947ecb70ce3f91a4",
+        "survey_film.json": "73b3a52c325c1d931f61f1d320f939f4c54090dca60dd3a505f4f2a6a5f6f166",
+        "survey_visual.usdc": "a5b9fc59fc6621c0f71cc3efc67798542f20c35007a8fb7c7f9e8bccc3c97c6f",
+        "tum_patrol.usda": "2cfbcda84d94fe236727c25f606668a036449a5ea67d5f47947ecb70ce3f91a4"
+      },
+      "recording_renderer": "Isaac Sim 5.0.0 native Hydra RTX viewport LdrColor",
+      "isaac_image_id": "sha256:09619306e2f2ac8ab7f8ee9ebd2e4182e7cbf122148f706e9e8aa5caa3980da9",
+      "measured_motion": {
+        "path_length_m": 1.5171121611580691,
+        "tracking_rmse_m": 0.006055398567245797,
+        "end_error_m": 0.01379981845050872,
+        "guard_stops_n": 0,
+        "collision_events_n": 0,
+        "min_map_swept_clearance_m": 0.14509195219299376
+      },
+      "native_full_image_history": {
+        "n": 20,
+        "psnr_db": 13.912229215321338,
+        "lpips_alex": 0.45067722350358963,
+        "rmse_8bit": 51.96044755220139
+      },
+      "all_frame_hashes_verified": 602,
+      "same_tick_hydra_matrix_max_abs_difference": 0.0,
+      "encoding_receipt": {
+        "path": "phase10_tum_quality_20261212/run_001/film/formal/verified/M-RGB/media/media_receipt.json",
+        "bytes": 2275,
+        "sha256": "917f80dcf44e6bf794ae61f46908c67d460796311a4e357fa758c670f249eefb"
+      },
+      "full_decode_pts_verified": 602,
+      "movie": {
+        "path": "phase10_tum_quality_20261212/run_001/phase10_delivery/media/tum_patrol_best_native.mp4",
+        "bytes": 5211959,
+        "sha256": "32ff4719111a8895d5a6ee00fd5e91e3c80be199fb357c7ee0e5b9f31d28631a",
+        "stream": {
+          "codec_name": "h264",
+          "width": 1920,
+          "height": 1080,
+          "pix_fmt": "yuv420p",
+          "avg_frame_rate": "30/1",
+          "time_base": "1/15360",
+          "duration": "20.066667"
+        }
+      }
+    }
+  },
+  "dev_camera_plan": {
+    "path": "phase10_tum_quality_20261212/run_001/film/formal/dev_plan.json",
+    "bytes": 32687,
+    "sha256": "db5fc748ae3186be3d3e2df2c594d8274f077f1dfe565082846f36771d129fe6"
+  },
+  "film_camera_plan": {
+    "path": "phase10_tum_quality_20261212/run_001/film/formal/camera_plan.json",
+    "bytes": 133686,
+    "sha256": "02b6b2b8d12d9155bdb32edbf04f54d6387dffd9516b3fe53b637b48427763c8"
+  },
+  "native_dev_render_settings": {
+    "viewport_resolution": [
+      640,
+      480
+    ],
+    "output_buffer_resolution_verified_by_capture": [
+      640,
+      480
+    ],
+    "resolution_scale": 1.0,
+    "usd_product_resolution": [
+      640,
+      480
+    ],
+    "settings": {
+      "/rtx/post/aa/op": 4,
+      "/rtx-transient/dlssg/enabled": false,
+      "/rtx/pathtracing/dlss/enabled": false,
+      "/rtx/pathtracing/dynamicResolution/ratio": 1.0,
+      "/rtx/post/dlss/manualScaling": 1.0,
+      "/rtx/post/motionblur/enabled": false,
+      "/rtx/indirectDiffuse/enabled": false,
+      "/rtx/reflections/enabled": false,
+      "/rtx/translucency/enabled": false,
+      "/rtx/ambientOcclusion/enabled": false,
+      "/app/viewport/defaults/resolutionScale": 1.0,
+      "/rtx/post/histogram/enabled": false,
+      "/rtx/post/tonemap/op": 6
+    },
+    "renderer_mode": "RaytracedLighting",
+    "tonemap_operator": 6,
+    "exposure_and_sample_settings": {
+      "/rtx/post/tonemap/exposure": null,
+      "/rtx/post/tonemap/filmIso": 100.0,
+      "/rtx/post/tonemap/fNumber": 5.0,
+      "/rtx/post/tonemap/cameraExposure": null,
+      "/rtx/post/histogram/enabled": false,
+      "/rtx/directLighting/sampledLighting/samplesPerPixel": 2,
+      "/rtx/pathtracing/spp": 1,
+      "/rtx/pathtracing/totalSpp": 512
+    },
+    "lighting_preset": "tum_route",
+    "lighting_rects": {
+      "SoftKey": [
+        [
+          -1.64,
+          -1.31,
+          1.7
+        ],
+        [
+          -1.025,
+          -0.65,
+          0.075
+        ],
+        4200.0
+      ],
+      "SoftFill": [
+        [
+          -0.24,
+          0.02,
+          0.92
+        ],
+        [
+          -1.025,
+          -0.65,
+          0.075
+        ],
+        1300.0
+      ]
+    }
+  },
+  "historical_model_182": {
+    "weights": {
+      "legacy": 0.5,
+      "extra": 0.5
+    },
+    "metrics": {
+      "R0": {
+        "psnr_db": 18.84836192183442,
+        "ssim": 0.6712146794402992,
+        "lpips_alex": 0.3664937713644007,
+        "center_psnr_db": 19.70602145037808,
+        "center_ssim": 0.6776026764086315,
+        "center_lpips_alex": 0.3188460239997277,
+        "coverage": 0.9828660139983192,
+        "common_coverage": 0.9797665171754184,
+        "common_z_p50_m": 0.03569602966308594,
+        "common_z_p90_m": 0.1357669234275818,
+        "own_worst_fifth_lpips": 0.44271079333204977
+      },
+      "H2": {
+        "psnr_db": 22.031107556688916,
+        "ssim": 0.7516738228745513,
+        "lpips_alex": 0.2379146438542303,
+        "center_psnr_db": 22.80213148515303,
+        "center_ssim": 0.7645717610369671,
+        "center_lpips_alex": 0.20179941136758406,
+        "coverage": 0.9935683986682046,
+        "common_coverage": 0.9797665171754184,
+        "common_z_p50_m": 0.020457357168197632,
+        "common_z_p90_m": 0.09422576427459717,
+        "own_worst_fifth_lpips": 0.3055943736904546
+      }
+    },
+    "comparison": {
+      "psnr_delta_db": 3.182745634854495,
+      "lpips_rel_delta": -0.3508357782766398,
+      "lpips_abs_delta": -0.1285791275101704,
+      "coverage_delta": 0.010702384669885379,
+      "common_p50_rel_delta": -0.4269010486240983,
+      "common_p90_rel_delta": -0.30597407751633054,
+      "worst_baseline_fifth_lpips_rel_delta": -0.3458828142140853,
+      "worst_baseline_fifth_n": 38,
+      "color_pass": true,
+      "tail_pass": true,
+      "coverage_pass": true,
+      "common_depth_pass": true
+    },
+    "frames": 182,
+    "gates_pass": true
+  },
+  "model_training_config": {
+    "path": "study/phase10/evidence/training_config.json",
+    "bytes": 1244,
+    "sha256": "455fda01951d14c7d8927c68d8541d203c7fb650d697005280e353ff53de61d6"
+  },
+  "native_hydra_pose_to_tum_max_abs": 6.661338147750939e-16,
+  "native_hydra_intrinsics_max_abs_px": 2.0861624875578855e-05,
+  "development_readback": {
+    "path": "phase11_tum_pipeline_quality_20261212/run_001/baseline/native_development.json",
+    "bytes": 24303,
+    "sha256": "6863a314869614dde59cdac480dd5b0ef371ea9d85da44cf27efb56c37fdc23b"
+  },
+  "direct_readback": {
+    "path": "phase11_tum_pipeline_quality_20261212/run_001/baseline/representative_direct.json",
+    "bytes": 3573,
+    "sha256": "ab54a43cbdabd47b725ba29ae441a5d58bfb47ae4d2be2e2ee70bf6bcc7bf0e6"
+  },
+  "findings": "Reopened originals, complete SH3 PLY fields and all three USD stages. Recomputed six direct-view PSNR pairs and native whole-image PSNR at all 3 training + 20 development cameras. Verified 602 lossless-frame hashes and all MP4 PTS for each arm. Historical LPIPS, motion scalars and population-wide model metrics are linked or transcribed, not rerendered in this baseline restoration."
+}
