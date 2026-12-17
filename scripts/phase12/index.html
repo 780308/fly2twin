@@ -111,13 +111,16 @@
     @media (max-width: 950px) { .stage-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
     @media (max-width: 760px) {
       .screening, .quality-grid, .bench { grid-template-columns: minmax(0, 1fr); }
-      .clips { display: flex; overflow: auto; gap: 8px; padding: 2px 2px 7px; margin: 0 -2px; }
-      .clips li { flex: 0 0 min(182px, 57vw); }
-      .clips button { height: 100%; grid-template-columns: 1fr; }
+      .clips { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 7px; }
+      .clips:has(li:nth-child(4)) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .clips button { height: 100%; grid-template-columns: 1fr; align-content: start; padding: 5px; }
+      .clips strong { font-size: 13px; }
       .clips small { min-height: 1.35em; }
     }
     @media (max-width: 480px) {
       .topbar { padding-block: 15px; flex-wrap: wrap; }
+      .clips strong { font-size: 12px; line-height: 1.5; }
+      .clips small { display: none; }
       .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
       .stat:nth-child(-n+2) { border-bottom: 1px solid var(--line); }
       .stat:nth-child(2) { border-right: 0; }
@@ -141,7 +144,7 @@
     <main id="start">
       <header>
         <h1>Freiburg1 Room<span>从实测 RGB-D 到原生轮驱</span></h1>
-        <p class="intro">在固定的米制房间里，用本轮重新生成的网格、纹理和碰撞资产驱动 TurtleBot3 Burger。影片从起步录到停车。</p>
+        <p class="intro">TurtleBot3 Burger 在重建的房间里实走约 1.52 米。相同路线、相同镜头，切换照片与高斯纹理，观察地板、桌沿和车轮接地。</p>
       </header>
       <noscript><p>启用 JavaScript 以切换影片、放大证据图和查看运行数据。</p></noscript>
       <div class="screening">
@@ -211,7 +214,9 @@
         </div>
       </section>
     </main>
-    <footer>Fly2Twin · TUM RGB-D Freiburg1 Room · Isaac Sim 5</footer>
+    <footer>Fly2Twin · TUM RGB-D Freiburg1 Room · Isaac Sim 5　实测深度与动捕建图，仿真真值定位。
+      <a id="report" hidden href="https://github.com/780308/fly2twin/tree/research/phase9-tum-3dgs-long-patrol-s20-metric-2026-12-11/study/phase12">研究记录与复跑命令 ↗</a>
+    </footer>
   </div>
   <dialog id="viewer">
     <form method="dialog"><strong id="image-title"></strong><button value="close" aria-label="关闭证据图">关闭</button></form>
@@ -241,6 +246,7 @@
       };
       for (const link of document.querySelectorAll("[data-link]")) link.href = url(link.dataset.link);
       for (const item of document.querySelectorAll("[data-offline]")) item.hidden = !cfg.offline;
+      $("report").hidden = cfg.offline;
 
       const figures = (target, item) => {
         const trigger = create("button", null, "zoom");
@@ -283,7 +289,9 @@
         const button = create("button");
         button.type = "button";
         const text = create("span");
-        text.append(create("strong", filmName(clip, i)),
+        const shortName = clip.arm === "pair" ? "同帧并排对照" :
+          (i === 0 ? "主片 · " : "") + (clip.arm.endsWith("H2") ? "高斯纹理" : "照片纹理");
+        text.append(create("strong", shortName),
                     create("small", clip.arm === "pair" ? "同步画面" : clip.duration_s.toFixed(2) + " 秒 · 原生录制"));
         const cover = imageFor(clip.poster, "");
         cover.loading = "lazy";
