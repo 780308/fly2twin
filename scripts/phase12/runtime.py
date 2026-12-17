@@ -174,7 +174,7 @@ def probe(cfg, run, raw):
                     ("robot", "robot_visual.usdc"), ("robot", "cad_parts.npz"),
                     ("extensions", "gsplat_cuda/gsplat_cuda.so"),
                     ("torch_home", "hub/checkpoints/alexnet-owt-7be5be79.pth")):
-        deps[name] = sha(Path(cfg[k]) / name)
+        deps[Path(name).name] = sha(Path(cfg[k]) / name)
     versions = {}
     env = environment(cfg, run)
     for exe, modules in (("cpu_python", "open3d torchmetrics"), ("native_python", "gsplat fused_ssim numba torchmetrics")):
