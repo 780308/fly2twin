@@ -11,7 +11,7 @@ from pxr import Sdf, Usd, UsdGeom, UsdUtils
 
 from scripts.phase9.visual.input_data import digest
 from .delivery_witness import build_witness
-from .runtime import read, write
+from .runtime import REPO, read, write
 
 ARM_NAMES = {
     "C0_RGB": "照片纹理 · C0",
@@ -150,8 +150,19 @@ def attach_scores(run, output, variant):
     source = run / f"score_{variant}"
     payload = read(source / "appearance.json")
     decision = read(source / "decision.json")
-    for name in ("appearance.json", "decision.json"):
+    for name in ("appearance.json", "decision.json", "per_view_roi.csv"):
         publish_file(source / name, output / "evidence" / f"score_{variant}" / name, run)
+    # Retain the native 640x480 frames alongside the montage and paired ledger.
+    # Do not send these additional inspection files to the public showcase.
+    plan = run / "cameras/dev_plan.json"
+    publish_file(plan, output / "evidence/native/dev_plan.json", run)
+    for arm in payload["arms"]:
+        folder = run / f"dev_{arm}"
+        ledger = folder / "development_capture.json"
+        dest = output / "evidence/native" / arm
+        publish_file(ledger, dest / ledger.name, run)
+        for stamp in read(ledger)["frames"]:
+            publish_file(folder / stamp["file"], dest / stamp["file"], folder, stamp["sha256"])
     evidence = []
     for pose, label in (("extra_056", "暖气片竖纹"), ("extra_029", "椅背与细杆"),
                         ("extra_070", "桌沿遮挡"), ("extra_078", "书刊与显示器")):
@@ -167,10 +178,14 @@ def attach_scores(run, output, variant):
     }
 
 
-def attach_evidence(run, output):
+def attach_evidence(run, output, variant):
     files = {
         "checks/summary.json": "evidence/checks.json",
         "survey/survey.json": "evidence/survey.json",
+        "survey/ransac.json": "evidence/ransac.json",
+        "seed/H2.npz": "geometry/H2.npz",
+        "train/fit/config.json": "evidence/training_config.json",
+        "cameras/camera_plan.json": "evidence/camera_plan.json",
         "survey/protocol.json": "evidence/survey_protocol.json",
         "survey/raw_inputs.sha256": "evidence/raw_inputs.sha256",
         "survey/frames.csv": "evidence/survey_frames.csv",
@@ -193,6 +208,16 @@ def attach_evidence(run, output):
     }
     for path, name in files.items():
         publish_file(run / path, output / name, run)
+    for source, destination in (
+            (REPO / "study/phase6/2026-12-08/P0_robot_model/robot_description/LICENSE-TurtleBot3",
+             "licenses/LICENSE-TurtleBot3"),
+            (REPO / "LICENSE", "licenses/LICENSE-Fly2Twin"),
+            (HERE / "fixed/robot/assets.json", "licenses/robot_sources.json"),
+            (HERE / "offline.md", "README.md")):
+        publish_file(source, output / destination, REPO)
+    if variant == "C1":
+        for name in ("fusion.json", "readback.json"):
+            publish_file(run / "C1" / name, output / "evidence" / ("C1_" + name), run)
     dest = output / "images/fixed_camera.webp"
     dest.parent.mkdir(parents=True, exist_ok=True)
     with Image.open(run / "evaluate/key_views/extra_056.png") as panel:
@@ -218,7 +243,7 @@ def build(run, raw, variant):
     output.mkdir()
     attach_scene(run, arm, output)
     count = attach_model(run, output)
-    attach_evidence(run, output)
+    attach_evidence(run, output, variant)
     clips = [
         attach_take(run, output, arm, "main"),
         attach_take(run, output, "C0_H2", "h2"),
