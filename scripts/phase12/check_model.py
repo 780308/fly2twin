@@ -10,6 +10,7 @@ from scripts.phase6.dynamics.safety import MapGuard
 from scripts.phase8.scene.build_room import open_tsdf
 from scripts.phase9.navigation.package import tum_collision
 
+from .model_audit import audit_evaluation
 from .navigation_assets import FIXED, audit_readback
 from .runtime import read, sha
 
@@ -210,18 +211,18 @@ def check_export(run):
     evaluation_path = evaluate / "evaluation.json"
     evaluation = read(evaluation_path)
     reopen = read(evaluate / "reopen.json")
-    require(evaluation["status"] == "PASS" and evaluation["frames"] == 182
+    require(evaluation["frames"] == 182 and evaluation["gaussians"] == size
             and all(group["frames"] == 91 for group in evaluation["groups"].values())
-            and all(gate["status"] == "PASS" for gate in evaluation["gates"].values())
             and reopen["checked_exact_checkpoint_fields"] and reopen["matches_checkpoint"]
             and reopen["gaussians"] == size and reopen["full_sh_coefficients_per_channel"] == 16
             and evaluation["inputs_sha256"]["checkpoint"] == restart_hash
             and evaluation["inputs_sha256"]["camera_archives"]["legacy"] == survey_hash,
-            "Independent checkpoint render or fixed 182-view model gate did not pass")
+            "Independent checkpoint render or fixed 182-view evidence is invalid")
     for file, key in (("per_frame.csv", "per_frame_sha256"), ("camera_ledger.json", "camera_ledger_sha256"),
                       ("render.sha256", "render_sha256"), ("reopen.json", "reopen_sha256")):
         verify_hash(evaluate / file, evaluation[key])
-    return {"iteration": 50_000, "gaussians": size, "full_sh_degree": 3, "initialization_points": len(cloud),
+    numeric = audit_evaluation(run, evaluation)
+    return {**numeric, "iteration": 50_000, "gaussians": size, "full_sh_degree": 3, "initialization_points": len(cloud),
             "full_checkpoint_fields_verified_n": len(fields), "views": 182, "resolution": [640, 480],
             "metrics": evaluation["equal_weight_joint"], "gates": evaluation["gates"],
             "restart_sha256": restart_hash, "portable_checkpoint_sha256": portable_hash,

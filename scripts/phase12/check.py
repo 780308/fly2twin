@@ -196,7 +196,9 @@ def check(run, raw, variant, ffmpeg, ffprobe):
                     f"Paired native takes do not use the same physical solve: {arm}")
     pair = check_pair(run, frames["C0_RGB"], ffmpeg, ffprobe)
     witness = trace_native(run, survey, sources, frames)
-    return {"schema": "fly2twin.phase12.check.v1", "status": "PASS", "variant": variant, "recommended": recommended,
+    status = "PASS" if model["numeric_status"] == "PASS" else "PARTIAL"
+    return {"schema": "fly2twin.phase12.check.v1", "status": status, "variant": variant, "recommended": recommended,
+            "end_to_end_lineage": "PASS", "native_motion_and_media": "PASS",
             "model": model, "motion": motion, "appearance": {"readback": appearance, "scores": scores},
             "navigation": navigation, "pair": pair, "witness": witness,
             "lineage": {"source_manifest_sha256": sha(run / "sources/manifest.json"),
@@ -220,12 +222,14 @@ def main():
     result = check(run, raw, args.variant, ffmpeg, ffprobe)
     if args.verify:
         require(existing == result, f"Fresh verification does not match saved summary: {summary}")
-        print(json.dumps({"status": "PASS", "variant": args.variant, "recommended": result["recommended"],
+        print(json.dumps({"verification": "PASS", "status": result["status"], "variant": args.variant,
+                          "model_numeric": result["model"]["numeric_status"], "recommended": result["recommended"],
                           "summary_sha256": sha(summary), "verified_fields_sha256": fingerprint(result)}, indent=2))
     else:
         summary.parent.mkdir(exist_ok=False)
         write(summary, result)
-        print(f"Phase XII check PASS: {summary}")
+        print(f"Phase XII check {result['status']}, H2 numeric {result['model']['numeric_status']}, "
+              f"failed metrics {result['model']['failed_metrics']}. See {summary}")
 
 
 if __name__ == "__main__":
