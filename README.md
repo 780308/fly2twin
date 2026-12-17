@@ -12,6 +12,12 @@ Incremental drone reconstruction · Interactive digital twin · Differentiable v
 
 </div>
 
+## TUM RGB-D → Isaac Sim 5
+
+**[Run the complete pipeline on the configured server](study/phase12/reproduce.md)** · [Watch the patrol and paired replay](https://780308.github.io/fly2twin/showcase/phase12/) · [Results and limits](study/phase12/README.md)
+
+Rebuild Freiburg1 Room from RGB-D and motion capture, train a full SH3 model, and generate a textured scene with measured collision geometry. The wheel-driven simulation uses ground-truth pose feedback. The paired video compares photographs and newly rendered Gaussian views baked onto the same surface.
+
 **Research and teaching**　[Phase VI robot dynamics and cross-scene results](study/phase6/2026-12-08/final_report.md) · [Research reports, tutorials and reproduction guide](study/README.md)
 
 **Research update · 2026-11-29**　[Film, interactive reconstructions and flight replay](https://780308.github.io/fly2twin/weekly/2026-11-29/) · [Weekly report in Chinese](reports/weekly/2026-11-29/README.md)

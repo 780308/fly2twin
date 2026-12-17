@@ -1,0 +1,78 @@
+{
+  "schema": "fly2twin.phase12.release.v1",
+  "phase": "XII",
+  "task_sha256": "9ff841b2f59cede29bb74567061f0c4f179cadfd86c98c83b801cf4efb5e5421",
+  "baseline_git": "90dca6b0c90a36a6b319d96b71cdd58b6d258c01",
+  "research_branch": "research/phase9-tum-3dgs-long-patrol-s20-metric-2026-12-11",
+  "engineering_commit": "631ec7ca96a153910b141595bd48a19fa6d0481d",
+  "primary_run": "/home/dongxianghong/projects/fly2twin_work/phase12_tum_real2sim_20261217/run_003",
+  "fresh_replay": "/home/dongxianghong/projects/fly2twin_work/phase12_tum_real2sim_20261217/run_004",
+  "default": {
+    "source": "training photos",
+    "conversion": "C0",
+    "arm": "C0_RGB",
+    "model": "H2 classic 50k SH3",
+    "physics": "Isaac Sim 5, true pose feedback and wheel joints",
+    "profile": "scripts/phase12/server.json"
+  },
+  "production_status": "PARTIAL",
+  "production_model": "FAILED",
+  "failed_model_metrics": [
+    "coverage"
+  ],
+  "source_chain": "PASS",
+  "native_motion_and_media": "PASS",
+  "comparison": "Single C1 experiment completed. No qualifying new motion candidate.",
+  "proofs": {
+    "source": "trace.json",
+    "scores": "comparison.json",
+    "trajectory": "checks.json",
+    "runtime": "run.json",
+    "fallback": "interruption.json",
+    "recovery": "recovery.json",
+    "replay": "replay/run.json",
+    "checks_sha256": "404c5e219895947514f8bd7b4d6e5b03d069266b4d46eb07d4340236275c39d8",
+    "reopen": "verification.json",
+    "replay_reopen": "replay/verification.json",
+    "replay_comparison": "replay/comparison.json"
+  },
+  "server": {
+    "archive": "/home/dongxianghong/projects/fly2twin_work/phase12_tum_real2sim_20261217/fly2twin_phase12_offline.zip",
+    "bytes": 884445399,
+    "sha256": "addb81895c959f882bf5c4f1a1ae2cc043b31a734a83ee38e48c114d4bebb603",
+    "relocated_copy": "/home/dongxianghong/projects/fly2twin_work/phase12_tum_real2sim_20261217/relocated_001/Fly2Twin-Phase12",
+    "relative_entries": {
+      "entry": "index.html",
+      "model": "model/export/scene.json",
+      "scene": "scene/scene.usda",
+      "main_movie": "media/main.mp4",
+      "h2_movie": "media/h2.mp4",
+      "paired_movie": "media/pair.mp4",
+      "pipeline": "images/pipeline.webp",
+      "trace": "evidence/witness/trace.json",
+      "inspector": "viewer/index.html?manifest=../model/export/scene.json&quality=high&allowSoftware=1&benchmark=1"
+    },
+    "sha256_file": "/home/dongxianghong/projects/fly2twin_work/phase12_tum_real2sim_20261217/fly2twin_phase12_offline.zip.sha256"
+  },
+  "public": {
+    "url": "https://780308.github.io/fly2twin/showcase/phase12/",
+    "commit": "6b1c0835aee176c3b57e8a7efd7b9ab7e8870ca5",
+    "files": 18,
+    "total_bytes": 14617938,
+    "film_links": {
+      "media/main.mp4": "https://780308.github.io/fly2twin/showcase/phase12/media/main.mp4",
+      "media/h2.mp4": "https://780308.github.io/fly2twin/showcase/phase12/media/h2.mp4",
+      "media/pair.mp4": "https://780308.github.io/fly2twin/showcase/phase12/media/pair.mp4"
+    },
+    "hashes": "online_assets.json",
+    "browser": "online_playback.json",
+    "verified_online": "PASS",
+    "browser_verified": "PASS",
+    "bytes_same": true
+  },
+  "evidence_limits": [
+    "TUM Freiburg1 Room with measured RGB-D and mocap. Known development cameras only.",
+    "The ground robot uses simulation truth feedback. H2 enters Isaac through a texture.",
+    "No real robot, direct native 3DGS or cross-scene test in this phase."
+  ]
+}

@@ -1,0 +1,278 @@
+{
+  "C0_RGB": {
+    "status": "PASS",
+    "frames": 602,
+    "tests": {
+      "decoded_native_images": true,
+      "valid_native_pixels": true,
+      "unique_image_hashes": true,
+      "cad_visibility_p05": true,
+      "cad_visibility_minimum": true,
+      "atlas_assigned_supported_env_fraction": true,
+      "robot_native_visibility_controls": true,
+      "room_native_visibility_control": true,
+      "cad_never_clipped": true,
+      "cad_height_at_least_80px": true,
+      "original_diagnostic_camera": true
+    },
+    "first_tick": 0,
+    "last_tick": 2404,
+    "coverage_totals": {
+      "environment_px": 1236549940,
+      "supported_px": 1211815340,
+      "atlas_assigned_px": 1204288325,
+      "assigned_over_supported_fraction": 0.9937886452237846,
+      "minimum_per_frame_assigned_over_supported_fraction": 0.9790064930460591,
+      "supported_over_non_cad_output_fraction": 0.9799970877035504
+    },
+    "static_environment_temporal": {
+      "paired_adjacent_frames": 491,
+      "sampled_pixels_total": 60510353,
+      "mean_pair_mae_rgb_8bit": 0.031889969944164466,
+      "p95_pair_mae_rgb_8bit": 0.043135789994086876,
+      "worst": {
+        "first_tick": 0,
+        "last_tick": 4,
+        "shot": "survey_275",
+        "sampled_px": 122416,
+        "mean_abs_rgb_delta_8bit": 1.4028585587940574,
+        "rgb_any_channel_changed12_fraction": 0.03220984185073847
+      },
+      "mask": "Adjacent identical Hydra cameras. A 4x4 native-pixel grid sampled on training-supported atlas faces, excluding both CAD bounds and a 32-pixel guard. Moving camera pairs excluded."
+    },
+    "unique_image_hashes": 602,
+    "cad_clipped_frames": 0,
+    "distributions": {
+      "cad_visible_px": {
+        "min": 10843.0,
+        "p05": 10984.1,
+        "p50": 15422.5,
+        "p95": 42071.25,
+        "max": 48113.0
+      },
+      "cad_visible_fraction": {
+        "min": 1.0,
+        "p05": 1.0,
+        "p50": 1.0,
+        "p95": 1.0,
+        "max": 1.0
+      },
+      "cad_clipped_px": {
+        "min": 0.0,
+        "p05": 0.0,
+        "p50": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "cad_visible_height_px": {
+        "min": 129.0,
+        "p05": 132.0,
+        "p50": 152.0,
+        "p95": 277.94999999999993,
+        "max": 298.0
+      },
+      "cad_edge_clearance_px": {
+        "min": 10.0,
+        "p05": 10.0,
+        "p50": 168.0,
+        "p95": 346.0,
+        "max": 357.0
+      },
+      "supported_screen_fraction": {
+        "min": 0.9258754082086877,
+        "p05": 0.9762317096279804,
+        "p50": 0.9784841832325033,
+        "p95": 0.9963626889697513,
+        "max": 0.9965671693159414
+      },
+      "supported_screen_with_robot_fraction": {
+        "min": 0.9067756558641975,
+        "p05": 0.9606700183256173,
+        "p50": 0.9727457079475308,
+        "p95": 0.9793985821759259,
+        "max": 0.9796532600308642
+      },
+      "atlas_screen_fraction": {
+        "min": 0.9073238252059262,
+        "p05": 0.9620057808043082,
+        "p50": 0.9730023716390277,
+        "p95": 0.9930608530902039,
+        "max": 0.9930618115229434
+      },
+      "rgb_std": {
+        "min": 77.2203140258789,
+        "p05": 78.91623458862304,
+        "p50": 87.34195327758789,
+        "p95": 87.41826210021972,
+        "max": 87.42964935302734
+      }
+    },
+    "movie": {
+      "file": "native_clean.mp4",
+      "sha256": "7a0a8aa9448622972bb47a7586d4df5c260c7ba36c53418caeb3efac4949efd6",
+      "decoded_frames": 602,
+      "full_decode": "PASS",
+      "pts_equal_solver_ticks_divided_by_120": true,
+      "codec_name": "h264",
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "avg_frame_rate": "30/1",
+      "time_base": "1/15360",
+      "duration": "20.066667"
+    }
+  },
+  "C0_H2": {
+    "status": "PASS",
+    "frames": 602,
+    "tests": {
+      "decoded_native_images": true,
+      "valid_native_pixels": true,
+      "unique_image_hashes": true,
+      "cad_visibility_p05": true,
+      "cad_visibility_minimum": true,
+      "atlas_assigned_supported_env_fraction": true,
+      "robot_native_visibility_controls": true,
+      "room_native_visibility_control": true,
+      "cad_never_clipped": true,
+      "cad_height_at_least_80px": true,
+      "original_diagnostic_camera": true
+    },
+    "first_tick": 0,
+    "last_tick": 2404,
+    "coverage_totals": {
+      "environment_px": 1236549940,
+      "supported_px": 1211815340,
+      "atlas_assigned_px": 1204288325,
+      "assigned_over_supported_fraction": 0.9937886452237846,
+      "minimum_per_frame_assigned_over_supported_fraction": 0.9790064930460591,
+      "supported_over_non_cad_output_fraction": 0.9799970877035504
+    },
+    "static_environment_temporal": {
+      "paired_adjacent_frames": 491,
+      "sampled_pixels_total": 60510353,
+      "mean_pair_mae_rgb_8bit": 0.026178843193184604,
+      "p95_pair_mae_rgb_8bit": 0.036326835850498285,
+      "worst": {
+        "first_tick": 0,
+        "last_tick": 4,
+        "shot": "survey_275",
+        "sampled_px": 122416,
+        "mean_abs_rgb_delta_8bit": 0.857548577527992,
+        "rgb_any_channel_changed12_fraction": 0.017930662658476017
+      },
+      "mask": "Adjacent identical Hydra cameras. A 4x4 native-pixel grid sampled on training-supported atlas faces, excluding both CAD bounds and a 32-pixel guard. Moving camera pairs excluded."
+    },
+    "unique_image_hashes": 602,
+    "cad_clipped_frames": 0,
+    "distributions": {
+      "cad_visible_px": {
+        "min": 10843.0,
+        "p05": 10984.1,
+        "p50": 15422.5,
+        "p95": 42071.25,
+        "max": 48113.0
+      },
+      "cad_visible_fraction": {
+        "min": 1.0,
+        "p05": 1.0,
+        "p50": 1.0,
+        "p95": 1.0,
+        "max": 1.0
+      },
+      "cad_clipped_px": {
+        "min": 0.0,
+        "p05": 0.0,
+        "p50": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "cad_visible_height_px": {
+        "min": 129.0,
+        "p05": 132.0,
+        "p50": 152.0,
+        "p95": 277.94999999999993,
+        "max": 298.0
+      },
+      "cad_edge_clearance_px": {
+        "min": 10.0,
+        "p05": 10.0,
+        "p50": 168.0,
+        "p95": 346.0,
+        "max": 357.0
+      },
+      "supported_screen_fraction": {
+        "min": 0.9258754082086877,
+        "p05": 0.9762317096279804,
+        "p50": 0.9784841832325033,
+        "p95": 0.9963626889697513,
+        "max": 0.9965671693159414
+      },
+      "supported_screen_with_robot_fraction": {
+        "min": 0.9067756558641975,
+        "p05": 0.9606700183256173,
+        "p50": 0.9727457079475308,
+        "p95": 0.9793985821759259,
+        "max": 0.9796532600308642
+      },
+      "atlas_screen_fraction": {
+        "min": 0.9073238252059262,
+        "p05": 0.9620057808043082,
+        "p50": 0.9730023716390277,
+        "p95": 0.9930608530902039,
+        "max": 0.9930618115229434
+      },
+      "rgb_std": {
+        "min": 75.61382293701172,
+        "p05": 77.20281105041504,
+        "p50": 87.0390396118164,
+        "p95": 87.1211929321289,
+        "max": 87.13624572753906
+      }
+    },
+    "movie": {
+      "file": "native_clean.mp4",
+      "sha256": "f18eae6a04096b6141d064bfae58a6e9c2993c4a86fc43ec35f22eca21099c65",
+      "decoded_frames": 602,
+      "full_decode": "PASS",
+      "pts_equal_solver_ticks_divided_by_120": true,
+      "codec_name": "h264",
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "avg_frame_rate": "30/1",
+      "time_base": "1/15360",
+      "duration": "20.066667"
+    }
+  },
+  "paired": {
+    "old_arm": "C0_RGB",
+    "new_arm": "C0_H2",
+    "old_source": "/home/dongxianghong/projects/fly2twin_work/phase12_tum_real2sim_20261217/run_003/film_C0_RGB",
+    "new_source": "/home/dongxianghong/projects/fly2twin_work/phase12_tum_real2sim_20261217/run_003/film_C0_H2",
+    "native_source_size": [
+      1920,
+      1080
+    ],
+    "comparison_tile_size": [
+      944,
+      531
+    ],
+    "marked_anchor_frames": 493,
+    "roi_protocol_sha256": "ab93654c750249fec088186cf9b1a17b409aa4259e500ff8b33e58d4fca48aef",
+    "video": {
+      "file": "native_old_new.mp4",
+      "sha256": "07dadf67a091350d7ad47e33f45ae8322536b32513d2b1a30d1deae73b78bc8a",
+      "decoded_frames": 602,
+      "full_decode": "PASS",
+      "pts_equal_solver_ticks_divided_by_120": true,
+      "codec_name": "h264",
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "avg_frame_rate": "30/1",
+      "time_base": "1/15360",
+      "duration": "20.066667"
+    }
+  }
+}

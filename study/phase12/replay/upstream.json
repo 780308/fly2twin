@@ -1,0 +1,511 @@
+{
+  "run": "run_004",
+  "commit": "631ec7ca96a153910b141595bd48a19fa6d0481d",
+  "role": "独立复核 / gpt-6.2-astra / xhigh",
+  "inspection": "CPU only",
+  "scope": "单入口工程回归已签收的前六阶段；回归继续运行时取得的上游快照。正式画质比较和交付归属 run_003。",
+  "status": "UPSTREAM_LINEAGE_AND_EXPORT_PASS__MODEL_NUMERIC_FAILED",
+  "method": "从 TUM 原始索引和动捕重建 legacy / extra 关联与米制相机。逐项检验上游签收、文件、实际读取和源码。CPU 逐一重读 182 个 640×480 浮点预测，用原始 RGB、AlexNet LPIPS 和运动补偿的原始 Kinect 深度重新计量。PSNR 和 LPIPS 全图逐帧等权，光轴深度正值且 alpha ≥0.6 的实测像素参与误差。组内按像素汇聚，再对两个 91 机位组等权。",
+  "findings": [
+    "工程入口 argv、cwd、PID 经正在运行的 /proc 与外层启动记录双核对，未指定 resume、through 或 compare。上游六项从同一次干净提交和同一 run 尝试生成，缓存复用数零。训练从 0 到 30,000，再恢复本次的优化器到 50,000。",
+    "训练、姿态缓存、初始化、相机、工程深度清单、实物模型来源均可追溯。两组评价图像与外观训练图像完全互斥。工程地图 1,268 个深度观测保留额外开发集的 91 项，排除 legacy 的 91 项；训练仅见训练缓存。",
+    "比较 003 与 004 上游六阶段实际脚本和绑定依赖的哈希、训练种子、5 万次相机访问次序及原始原料哈希均相同。两套解释器和库版本、扩展、权重、GPU 型号与驱动相同；启动时刻、可用资源及源码提交身份有别。两次记录的第 100 步 loss 和第 601 步增密数量已有细微差异，现有证据不能定位其底层原因。",
+    "004 的 1,497,615 个高斯共 59 个学习字段与 50k 重启及便携权重逐项相符；完整 SH3、固定 453 台导出相机和 60,000 个种子点均可读。",
+    "004 的 182 帧复算中，两个分组分母为 21,106,990 和 21,046,156，分子为 20,820,792 和 20,763,760。正 z 且 alpha<0.6 解释了所有 568,594 个漏覆盖像素，非正 z 漏覆盖为 0。独立逐帧分母、分子、P50 与 P90 都与归档相符。",
+    "003 覆盖 98.8168013%，004 覆盖 98.6511334%，各自低于冻结的 99%。对同一实测像素，253,446 个仅 003 覆盖，183,606 个仅 004 覆盖，004 净少 69,840 个。两者各自 PSNR、LPIPS、光轴误差 P50 与 P90 均通过。"
+  ],
+  "cpu_rescore_004": {
+    "scores": {
+      "psnr_db": 22.005534868011946,
+      "lpips_alex": 0.23872353996221835,
+      "coverage": 0.9865113342358849,
+      "own_z_p50_m": 0.020513147115707397,
+      "own_z_p90_m": 0.09709125757217407
+    },
+    "groups": {
+      "legacy": {
+        "values": {
+          "psnr_db": 21.86835412806272,
+          "lpips_alex": 0.24581087749082964,
+          "coverage": 0.9864406056950802,
+          "own_z_p50_m": 0.02073085308074951,
+          "own_z_p90_m": 0.09768331050872803
+        },
+        "measured": 21106990,
+        "covered": 20820792,
+        "positive_z_alpha_below_point6": 286198,
+        "nonpositive_z": 0,
+        "only_003": 129228,
+        "only_004": 92262,
+        "worst_coverage": {
+          "82": 0.9108375248567084,
+          "412": 0.8991931847065865,
+          "417": 0.8687534931286938,
+          "437": 0.899003815175922
+        },
+        "max_per_frame_error": {
+          "psnr_db": 0.000002113710905859989,
+          "lpips_alex": 5.960464477539063e-8,
+          "coverage": 0,
+          "own_z_p50_m": 0,
+          "own_z_p90_m": 0
+        }
+      },
+      "extra": {
+        "values": {
+          "psnr_db": 22.142715607961172,
+          "lpips_alex": 0.23163620243360708,
+          "coverage": 0.9865820627766895,
+          "own_z_p50_m": 0.020295441150665283,
+          "own_z_p90_m": 0.09649920463562012
+        },
+        "measured": 21046156,
+        "covered": 20763760,
+        "positive_z_alpha_below_point6": 282396,
+        "nonpositive_z": 0,
+        "only_003": 124218,
+        "only_004": 91344,
+        "worst_coverage": {
+          "82": 0.9197405823559324,
+          "83": 0.8996129812537795,
+          "87": 0.9155017423020081,
+          "88": 0.9135796236805874
+        },
+        "max_per_frame_error": {
+          "psnr_db": 0.0000022587641552718196,
+          "lpips_alex": 2.9802322387695312e-8,
+          "coverage": 0,
+          "own_z_p50_m": 0,
+          "own_z_p90_m": 0
+        }
+      }
+    }
+  },
+  "verified_model": {
+    "gaussians": 1497615,
+    "learned_fields_exact": 59,
+    "normalized_quaternions": true,
+    "zero_padding_normals": 3,
+    "full_vs_portable_checkpoint_exact": true,
+    "all_finite": true,
+    "iterations_proven_in_order": [
+      0,
+      30000,
+      50000
+    ],
+    "train_split_ids_seen": 362,
+    "visits": [
+      138,
+      139
+    ],
+    "ordered_camera_sequence_equals_003": true,
+    "sequence_sha256": "c99172f7cdb3d806923562de9747a06f4593b352450c69e30b520cc1c7f2fb37",
+    "export_cameras": 453,
+    "export_max_c2w_delta": 5.9518665995739184e-8,
+    "sh_coefficients_per_channel": 16,
+    "heldout_visits": 0,
+    "config_vs_003": {
+      "source_commit": [
+        "db0eeda77f104e207650358ae4dbac7d000b94da",
+        "631ec7ca96a153910b141595bd48a19fa6d0481d"
+      ],
+      "cache_receipt_sha256": [
+        "b80a9c385fcd599576442fd7904fb97e711b53a5d450e8a7deb3cc35575c32ba",
+        "203266bcb7296fa83b367e5501f2d681822b5e0f3b7268d790ad5955b9b45f12"
+      ]
+    },
+    "cache_receipt_delta_keys": [
+      "seconds"
+    ],
+    "iteration100_loss_003_004": [
+      0.27102774381637573,
+      0.2710268795490265
+    ],
+    "first_topology_outcome_003_004": [
+      {
+        "iteration": 601,
+        "strategy_index": 600,
+        "gaussians": 76220,
+        "duplicated": 0,
+        "split": 16367,
+        "pruned": 147,
+        "refined": true,
+        "opacity_reset": false,
+        "growth_candidates": 16367,
+        "growth_skipped_at_cap": 0
+      },
+      {
+        "iteration": 601,
+        "strategy_index": 600,
+        "gaussians": 76217,
+        "duplicated": 0,
+        "split": 16363,
+        "pruned": 146,
+        "refined": true,
+        "opacity_reset": false,
+        "growth_candidates": 16363,
+        "growth_skipped_at_cap": 0
+      }
+    ],
+    "gaussians_003_004": [
+      1497712,
+      1497615
+    ],
+    "seed_sha256": "c0a24d418d81c4ca160d0c4cf95dd787e5311eaab3c7614d3a7e1fd5b9d9cf1a",
+    "ply_sha256": "c7a1e8d831519b8733a8c3d5e9c4457fae607d4fec54e6a91d6f1400b32016f5",
+    "portable_checkpoint_sha256": "9908158fc63f7143aceeb8709905bff7e7dcec515b668eebe3d1da73931598bc",
+    "restart_sha256": "8c42df43d8b5e24f0a04625eaaa84170be2a308e12f88ad0850d1eeb7807ce84",
+    "fit_implementation_sha256": "159566bf83e277fbe81fc436a1cd269c78b4e570244168e7be4d3931faa91fc2",
+    "rng": [
+      7331,
+      42
+    ],
+    "torch_and_gsplat": [
+      "2.7.0+cu128",
+      "1.5.3"
+    ],
+    "reopen": {
+      "rgb_mae": 8.79224728578265e-8,
+      "rgb_max": 0.002947937697172165,
+      "depth_mae": 2.0702835001884523e-7,
+      "depth_max": 0.0033942461013793945,
+      "alpha_mae": 1.3682292632211102e-8,
+      "alpha_max": 0.0004869699478149414
+    }
+  },
+  "execution_source_and_observations": {
+    "entry": {
+      "cmd": [
+        "python3",
+        "-m",
+        "scripts.phase12",
+        "run",
+        "--config",
+        "scripts/phase12/server.json",
+        "--raw",
+        "/home/dongxianghong/projects/fly2twin_work/phase2_20261201/m6_public_rgbd_01/input/rgbd_dataset_freiburg1_room",
+        "--root",
+        "/home/dongxianghong/projects/fly2twin_work/phase12_tum_real2sim_20261217"
+      ],
+      "id": 1909031,
+      "child": 1909032,
+      "start": "2026-12-17T01:39:28.873121+00:00",
+      "cwd": "/home/dongxianghong/projects/fly2twin_phase12_20261217"
+    },
+    "attempt": "1797471568896958427-run",
+    "operation": "run",
+    "observed_at": "2026-12-17T01:55:39+00:00",
+    "completed_at_snapshot": [
+      "survey",
+      "seed",
+      "train",
+      "evaluate",
+      "navigation",
+      "dry",
+      "layout",
+      "sources",
+      "cameras",
+      "C0",
+      "pilot_C0_RGB",
+      "pilot_C0_H2",
+      "pilot_check_C0",
+      "dev_C0_RGB",
+      "dev_C0_H2",
+      "score_C0"
+    ],
+    "reused_at_snapshot": [],
+    "raw_manifest_entries": 2726,
+    "git_hashed_sources": 103,
+    "stage": {
+      "survey": {
+        "stage_receipt": "7e1165fdb79b58b2960379465df318aee6400d1ef0cfa3f7dbd1761981794481",
+        "inputs_and_source_equal_to_003": true,
+        "product": "f273a58e3dbb7ef55f5a8bc234ed5ab42addc0a7f6ae9da7444f47356d484a6a",
+        "product_files": 14,
+        "seconds": 12.816,
+        "trace_sha256": "71bd1d4643dbdeef3a141d9c4955d1617f1924bd8e9e76bb7cea2d797f972226",
+        "unique_work_volume_read_paths": 1102,
+        "unexpected_reads": 0,
+        "raw_image_reads": 1088
+      },
+      "seed": {
+        "stage_receipt": "d15ebd167ca2770d17edc1092f52959bfca782a4bfa704a10884bba463ab0b5e",
+        "inputs_and_source_equal_to_003": true,
+        "product": "a2b9b9f786a50592c890c6cdcb75baa6cd303dfe1b8c89389e6779cebeb4646f",
+        "product_files": 7,
+        "seconds": 17.718,
+        "trace_sha256": "b7b9c058ce21b91ad8ac3bed3084d83d409512717f9308b1d32442a904e243c2",
+        "unique_work_volume_read_paths": 742,
+        "unexpected_reads": 0,
+        "raw_image_reads": 724
+      },
+      "train": {
+        "stage_receipt": "db9809c95cfb56e8c2e6953d5ea9b30cb1415beae34f185d468f308d3895d0fe",
+        "inputs_and_source_equal_to_003": true,
+        "product": "bd895ad6a3a71b47a198de7c8849c80b7cf307f77b58d14423f7c660936ae487",
+        "product_files": 18,
+        "seconds": 662.816,
+        "trace_sha256": "587e31b1d8f43ab1cd838c54b96eb52a344f407801caa6529d13c822d3697e56",
+        "unique_work_volume_read_paths": 214,
+        "unexpected_reads": 0,
+        "raw_image_reads": 0
+      },
+      "evaluate": {
+        "stage_receipt": "0bdaf31e84859781d6ce70fac03510bbae6261c163d2663fa9de8a34b2f68acf",
+        "inputs_and_source_equal_to_003": true,
+        "product": "c3a93d669187d67cefcde7b6ef850d58edd7d29d127f70d948aa1cec6e184321",
+        "product_files": 198,
+        "seconds": 43.468,
+        "trace_sha256": "97d3566a86f13c63ab2645a977789ed80b5de98646b7f46e05b7ecbceef2c70e",
+        "unique_work_volume_read_paths": 1764,
+        "unexpected_reads": 0,
+        "raw_image_reads": 1088
+      },
+      "navigation": {
+        "stage_receipt": "54ab95d28f86416cc1059740a56f899f7277cc5758e4c819a0df9b1493b0611f",
+        "inputs_and_source_equal_to_003": true,
+        "product": "a732dfede44f4fc8611b9b5ad118e8cf265f7d9d741b7a5dc6fea798ed6c43a2",
+        "product_files": 26,
+        "seconds": 15.819,
+        "trace_sha256": "6e3a57f7e027bc2d627a5f96dde6b51b1560b88bbcf7b11609b4962684c9dc5c",
+        "unique_work_volume_read_paths": 1668,
+        "unexpected_reads": 0,
+        "raw_image_reads": 1268
+      },
+      "dry": {
+        "stage_receipt": "00d708b304121a9ab8a258a7c84e9ed8173d0616ad4bea638e15d18e4bfdead5",
+        "inputs_and_source_equal_to_003": true,
+        "product": "a8feffff0cfa4c0267c32f78a6a99b87e41cd6bec6d03c45c3951c14bf9732f4",
+        "product_files": 18,
+        "seconds": 9.767,
+        "case_assets_verified": 12,
+        "isaac_image_id": "sha256:09619306e2f2ac8ab7f8ee9ebd2e4182e7cbf122148f706e9e8aa5caa3980da9"
+      }
+    },
+    "confirmed_identical_bytes_separate_inodes": {
+      "raw.json": "a2b6ff75c3d87b85b10c4c529d1bd39d3c1d40dec177542656c33b395430a761",
+      "survey/frames.csv": "0fe12993a31a40a589849024e4ad4d244c8e206a9c1602f4921517657ceea701",
+      "survey/survey.npz": "a82582a9032de8676b5d3d8b97a7203ef5fb3150d88104f5000dab6ce08969ef",
+      "survey/extra/frames.csv": "caefef409039aa971df4cf088d7cca304482677c8cac8ad4b3d3d169f90efdb9",
+      "survey/extra/survey.npz": "9ef77fe14d7496a395f353329e4cf38edce3523be1fc98376ad378c91779531a",
+      "survey/ransac.json": "9db79fa6e6d9f758c826b26a5ccbfe7167c351c3e8afba21bfd92b8157521de8",
+      "survey/registered_rgbd_tsdf.ply": "d458d60651ba3684fec98a2b730be7d0d0c3ab7833905f431fc682937401de9c",
+      "seed/H2.npz": "c0a24d418d81c4ca160d0c4cf95dd787e5311eaab3c7614d3a7e1fd5b9d9cf1a",
+      "seed/cache/rgb.npy": "6f28429b9a8943e0aac9162525dc2076ae3e334d3a91434a565831661b476744",
+      "seed/cache/depth.npy": "0b4bbc593bc94dd76f6c4dc69ada60645fce31eaf058730371e84d159fd5e6f4",
+      "seed/cache/mask.npy": "fb35ff47143be98256685892bbe39166b2ad0d01b2193e468771ae106a57fbaa",
+      "evaluate/camera_ledger.json": "644da1acd7ee2d02f47a3c1ba6d3b98aa4dd03def81e2d8c0e25b0cae0564c2e",
+      "navigation/strict/input_depth_manifest.csv": "b7a8ecaf462cd0cfea4a8aee3a3b2cfdea56ddddfe7da5287642fa1ad012bcde",
+      "dry/trajectory_tum_patrol.csv": "0a2015359411246d2213b7877062574a4a1bdd24deb097934c81a07a8d20b59a",
+      "dry/contacts_tum_patrol.csv": "9f289d93c5f5dbd9c036c090f0fa5630044c76f54e836c88360559390ee40bc5"
+    },
+    "registered_frames": [
+      362,
+      91,
+      91
+    ],
+    "clean_appearance_split": true,
+    "mocap_queries": 1088,
+    "max_pose_error": 0,
+    "max_rgb_depth_skew_s": 0.018445968627929688,
+    "K": [
+      [
+        525,
+        0,
+        319.5
+      ],
+      [
+        0,
+        525,
+        239.5
+      ],
+      [
+        0,
+        0,
+        1
+      ]
+    ],
+    "world_transform": [
+      [
+        0.9999971681891143,
+        -0.000007735427660060822,
+        0.002379822244539166,
+        -0.37256861725493223
+      ],
+      [
+        -0.000007735427660060822,
+        0.9999788697609068,
+        0.00650076702111557,
+        0.25118195747941396
+      ],
+      [
+        -0.002379822244539166,
+        -0.00650076702111557,
+        0.999976037950021,
+        -0.02501155728725473
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "depth_scale_per_m": 5000,
+    "engineering_depths": 1268,
+    "engineering_overlaps_development": [
+      0,
+      91
+    ],
+    "fit_reads_raw_images": 0,
+    "seed_reads_exact_train_images": 724,
+    "native_ext_sha256": "6ceeea962cb4a572a2b8d6a66c2cc24e4ccd9231a07ef3794d861993b844df5a",
+    "dry_walk": {
+      "ticks": 2408,
+      "xy_length_m": 1.5171121611580691,
+      "both_contact_and_trajectory_hashes_equal": true,
+      "contacts": 0,
+      "events": [
+        "waypoint_reached",
+        "turn_completed",
+        "waypoint_reached",
+        "final_stop"
+      ]
+    }
+  },
+  "preflight_and_numeric_gates": {
+    "check_time": "2026-12-17T01:57:19.441465+00:00",
+    "live_parent_pid": 1909032,
+    "live_proc_cmdline": [
+      "python3",
+      "-m",
+      "scripts.phase12",
+      "run",
+      "--config",
+      "scripts/phase12/server.json",
+      "--raw",
+      "/home/dongxianghong/projects/fly2twin_work/phase2_20261201/m6_public_rgbd_01/input/rgbd_dataset_freiburg1_room",
+      "--root",
+      "/home/dongxianghong/projects/fly2twin_work/phase12_tum_real2sim_20261217"
+    ],
+    "live_proc_cwd": "/home/dongxianghong/projects/fly2twin_phase12_20261217",
+    "reconstructed_legacy_rgb_depth_train_roster": 453,
+    "separated_native_rgbd_protocol_gate": {
+      "psnr_db": {
+        "status": "PASS",
+        "threshold": 21.93,
+        "operator": ">=",
+        "value": 22.00553487421392
+      },
+      "lpips_alex": {
+        "status": "PASS",
+        "threshold": 0.243,
+        "operator": "<=",
+        "value": 0.23872354053533995
+      },
+      "coverage": {
+        "status": "FAILED",
+        "threshold": 0.99,
+        "operator": ">=",
+        "value": 0.9865113342358849
+      },
+      "own_z_p50_m": {
+        "status": "PASS",
+        "threshold": 0.0217,
+        "operator": "<=",
+        "value": 0.020513147115707397
+      },
+      "own_z_p90_m": {
+        "status": "PASS",
+        "threshold": 0.1002,
+        "operator": "<=",
+        "value": 0.09709125757217407
+      }
+    },
+    "model_003": {
+      "weights": {
+        "legacy": 0.5,
+        "extra": 0.5
+      },
+      "psnr_db": 22.012560760581888,
+      "ssim": 0.7516902026894328,
+      "lpips_alex": 0.23838761915544887,
+      "coverage": 0.9881680134315318,
+      "own_z_p50_m": 0.020526915788650513,
+      "own_z_p90_m": 0.09566460251808162
+    },
+    "model_004": {
+      "weights": {
+        "legacy": 0.5,
+        "extra": 0.5
+      },
+      "psnr_db": 22.00553487421392,
+      "ssim": 0.7515615676785563,
+      "lpips_alex": 0.23872354053533995,
+      "coverage": 0.9865113342358849,
+      "own_z_p50_m": 0.020513147115707397,
+      "own_z_p90_m": 0.09709125757217407
+    },
+    "versions_inventory_equal": true,
+    "critical_binaries_and_backbone_digests_equal": {
+      "libGLX_nvidia.so.0": "2ba9ad8d938b41a8c238e131968ed88f2ec9afd17b04f4c6bef9ef10c78298e0",
+      "nvoptix.bin": "d5eacd24c18bda32f0b40d82c6fb2597c6b8fc72294b16a71c22ce164b9c26a2",
+      "robot_visual.usdc": "43293991069e044b165997efc91b195f5e16eb621ddfea885ba9e4f4db4df6cc",
+      "cad_parts.npz": "b7341f8e1e78e85977b6db514eed91ecb56b8e0fa1d4447ed731a6196e858e70",
+      "gsplat_cuda.so": "6ceeea962cb4a572a2b8d6a66c2cc24e4ccd9231a07ef3794d861993b844df5a",
+      "alexnet-owt-7be5be79.pth": "7be5be791159472b1fbf3c69796f7cb30dca7ad8466c2df70058c37116cdee02"
+    },
+    "isaac_image_digest": "sha256:09619306e2f2ac8ab7f8ee9ebd2e4182e7cbf122148f706e9e8aa5caa3980da9",
+    "preflight_gpu_and_driver": "NVIDIA RTX PRO 6000 Blackwell Workstation Edition, 580.142",
+    "train_gpu_before_003_004": [
+      {
+        "free_mib": 4451,
+        "total_mib": 97887,
+        "utilization_pct": 0
+      },
+      {
+        "free_mib": 4451,
+        "total_mib": 97887,
+        "utilization_pct": 0
+      }
+    ],
+    "preflight_free_mib_003_004": [
+      1033,
+      4451
+    ],
+    "train_stage_sample_min_mib_003_004": [
+      1577,
+      1537
+    ],
+    "train_disk_free_gib_003_004": [
+      247.481,
+      224.088
+    ],
+    "measured_source_points": 60000,
+    "occupied_voxels": 1305385,
+    "registered_training_depth_pixels": 83927596,
+    "seed_voxel_size_m": 0.02,
+    "measured_total_raw_frames": [
+      1362,
+      1360
+    ],
+    "formal_003_comparator": "77d982f1215d6a602b433bcddf3ead2769775a453a28d37ed555775f94c5725f",
+    "signed_engineering_start": "6885cc955c88a48ea30f5a7c67b287e4150f1c26f76c61dca407ac39819dfe44"
+  },
+  "evidence_relative_to_base": [
+    "operations/engineering_004.start.json",
+    "operations/preflight_004.log",
+    "operations/preflight_final.json",
+    "operations/review_003_upstream.json",
+    "run_004/raw.json",
+    "run_004/logs/1797471568896958427-run",
+    "run_004/state",
+    "run_004/survey",
+    "run_004/seed",
+    "run_004/train",
+    "run_004/evaluate",
+    "run_004/navigation/strict/input_depth_manifest.csv",
+    "run_004/dry/trajectory_tum_patrol.csv",
+    "run_003/evaluate"
+  ]
+}

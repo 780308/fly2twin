@@ -1,0 +1,367 @@
+{
+  "run": "run_004",
+  "role": "独立复核 / gpt-6.2-astra / xhigh",
+  "device": "CPU",
+  "status": "ENGINEERING_GATE_PASS__MODEL_NUMERIC_FAILED__OVERALL_PARTIAL",
+  "scope": "冻结 C0 工程回归。正式模型、C1 候选选择、推荐与公开/离线交付归属 run_003。两次覆盖率各自与 99% 门槛比较。",
+  "findings": [
+    "run_004 的单一默认入口以固定干净提交一次执行完成 25 项、复用 0 项，耗时 1599.674 s；外部 verify 耗时 32.219 s，复用同一批 25 项。run、verify、身份审计外层均退出 0。两次 CLI 形成单独尝试，所有生产阶段只有一个真实 run 尝试。",
+    "逐文件验证 2,117 个有效阶段产物，将 172 个实际源码/驱动/配置文件与 Git 内容对齐。18 份实际打开记录中，屏蔽工作卷内的所有路径均有授权来源；核对 7 份容器 case 与 96 个绑定引用。",
+    "逐个核对 102 个训练相机的原照片和对应 H2 源图，图集含边界的实际像素与源图相符。H2 本轮使用 1,497,615 个高斯，102 个机位的 H2 源图全部与 003 的对应像素文件有别。两套 USD 重开后原生视觉网格、面角 UV 与本轮源资产逐项相同，表面使用各自 sRGB 贴图。",
+    "两条原生实走每条均核验 602 个原始 PNG 和 602 个相应编码帧。每次 2408 个物理 tick，行程 1.517112161 m，末端误差 13.800 mm，最小遥测净距 145.092 mm。29,747 条接触均为地面，保护停车 0，到达两目标。全片机器人最小可见率、P05 均 100%，最低 129 px，无裁切。",
+    "逐帧解码同机位对照影片的左右画格，核对两路的物理姿态、Hydra 视图/投影矩阵、对应原生图像和播放 PTS。重新计量每臂 20 个开发机位、3 个训练机位及命名 ROI，共 126 个图像/区域样本。此回归只生成 C0。",
+    "004 本地交付目录的 175 项产品及两份清单逐项匹配。改挂在隔离临时目录后成功打开物理场景，USD 7 个图层与纹理全部在包内，便携模型路径有效。追溯示例关联 H2 训练机位 273、三角形 434789、原生取帧 103 / tick 412。三条复制影片均与已复核的原始编码字节一致。",
+    "工程层通过。004 模型覆盖 98.6511334%，003 正式模型覆盖 98.8168013%，各自有且仅有该指标低于 99%。模型数值 FAILED、整体 PARTIAL。"
+  ],
+  "engineering_evidence_allocation": {
+    "cold_default_command": "run_004",
+    "direct_media_decode_and_isolated_rebinding": "run_004",
+    "incremental_C1_and_fault_injection_recovery": "run_003 / recovery_001",
+    "formal_offline_interactive_browser": "run_003 / relocated_001",
+    "browser_code_comparison": "004 的首页与 003 逐字节相同，viewer 与 online 中 26 个文件有 25 个相同，有差异的文件是工程回归数据配置 online/config.js。",
+    "formal_delivery_audit_sha": "95a06b1a7ea5727d5f390f7fd3fa5b74f993c0c99ebd4207af41354d12ee4ce0",
+    "upstream_independent_audit_sha": "bb555a97e9a28e2f0faada40d967f60fe70da1bd7c054a15a0eef25a82527eea"
+  },
+  "source_assets": {
+    "usd": {
+      "RGB": {
+        "layers": 7,
+        "local_assets": [
+          "/home/dongxianghong/projects/fly2twin_work/phase12_tum_real2sim_20261217/run_004/C0/RGB/appearance.png"
+        ],
+        "face_count": 601282,
+        "visual_vertices": 345681,
+        "face_corner_uvs": 1803846,
+        "measured_collider_triangle_counts": [
+          9736,
+          39722
+        ],
+        "meters_per_unit": 1,
+        "up_axis": "Z",
+        "material": "/World/Looks/SurveyTexture",
+        "atlas_sha": "4d19337ccc64d401e40ca56f4fc91238daa305869a9dd345ef79e43e2dc79c85"
+      },
+      "H2": {
+        "layers": 7,
+        "local_assets": [
+          "/home/dongxianghong/projects/fly2twin_work/phase12_tum_real2sim_20261217/run_004/C0/H2/appearance.png"
+        ],
+        "face_count": 601282,
+        "visual_vertices": 345681,
+        "face_corner_uvs": 1803846,
+        "measured_collider_triangle_counts": [
+          9736,
+          39722
+        ],
+        "meters_per_unit": 1,
+        "up_axis": "Z",
+        "material": "/World/Looks/SurveyTexture",
+        "atlas_sha": "fbbd35e9e4b01d8cfdec865fc7f365735d5bbf5e26d610086454f7737e5a164a"
+      }
+    },
+    "first_source": "4019da63a76db5bb5a554816e765228f5d237b8b2cdf97d81259a142cf5507eb",
+    "actual_source_model": "c7a1e8d831519b8733a8c3d5e9c4457fae607d4fec54e6a91d6f1400b32016f5",
+    "raw_photo_pairs_verified": 102,
+    "atlas_source_pixels_checked_per_arm": 14745600,
+    "raw_vs_h2_pair_mean_absolute_rgb8_range": [
+      5.013255208333334,
+      35.226703559027776
+    ],
+    "h2_cameras_with_distinct_004_vs_003_pixels": 102,
+    "layout_sha": "ce8eb8d3b0f7471ff388281f32bbf0efd397e3412e66d741476b34dc97f4165c",
+    "measured_tsdf_sha": "d458d60651ba3684fec98a2b730be7d0d0c3ab7833905f431fc682937401de9c",
+    "supported_area_fraction": 0.960511823052457
+  },
+  "native_movies": {
+    "RGB": {
+      "arm": "RGB",
+      "tick_count": 2408,
+      "xy_path_m": 1.5171121611580691,
+      "goal_error_m": 0.01379981845050872,
+      "minimum_telemetry_clearance_m": 0.14509195219299376,
+      "postsettle_ticks_supported": 2288,
+      "postsettle_ticks": 2288,
+      "events": [
+        "waypoint_reached",
+        "turn_completed",
+        "waypoint_reached",
+        "final_stop"
+      ],
+      "contact_rows": 29747,
+      "non_ground_contacts": 0,
+      "clips": 602,
+      "unique_native_frames": 602,
+      "first_last_tick": [
+        0,
+        2404
+      ],
+      "pts_max_error_s": 3.3333333604446125e-7,
+      "all_encode_source_pair_count": 602,
+      "source_encode_240x135_mae_8bit_mean_max": [
+        1.8292096304499403,
+        1.879485596707819
+      ],
+      "source_frame_min_max_mean_luma": [
+        131.58064814814816,
+        149.43043209876544
+      ],
+      "cad_visible_min_p05": [
+        1,
+        1
+      ],
+      "minimum_robot_height_px": 129,
+      "edge_px": 10,
+      "atlas_assigned_fraction": 0.9937886452237846,
+      "matched_geometric_visibility_vs_independent_003_trace": true,
+      "max_recorded_v_projected_hydra_focal_delta_px": 0.00019155056088493438,
+      "max_recorded_v_survey_c2w_delta": 8.881784197001252e-16,
+      "max_movie_vs_solver_pose_delta": 0,
+      "lighting_preset": "tum_route",
+      "light_configs": 4,
+      "hashed_visibility_controls": 12,
+      "trajectory_sha": "0a2015359411246d2213b7877062574a4a1bdd24deb097934c81a07a8d20b59a",
+      "mp4_sha": "fff3512429f35256a816c112904b8353dd91d1f923b199968a550c57b67abb35",
+      "cap_sha": "d32b1577d3ae2b90e55e95bb49ad2294cb574634c46e316b5f5bd3b54320a932",
+      "case_spec_sha": "e4b76b731a20e725be9cf6189804e43a0c70a62331005278e16200a36656e827",
+      "outer_sha": "5ece96c19fb1a6226a6bdf6c5498edc63b1768aff2fe7d534ab36cf34f83834d"
+    },
+    "H2": {
+      "arm": "H2",
+      "tick_count": 2408,
+      "xy_path_m": 1.5171121611580691,
+      "goal_error_m": 0.01379981845050872,
+      "minimum_telemetry_clearance_m": 0.14509195219299376,
+      "postsettle_ticks_supported": 2288,
+      "postsettle_ticks": 2288,
+      "events": [
+        "waypoint_reached",
+        "turn_completed",
+        "waypoint_reached",
+        "final_stop"
+      ],
+      "contact_rows": 29747,
+      "non_ground_contacts": 0,
+      "clips": 602,
+      "unique_native_frames": 602,
+      "first_last_tick": [
+        0,
+        2404
+      ],
+      "pts_max_error_s": 3.3333333604446125e-7,
+      "all_encode_source_pair_count": 602,
+      "source_encode_240x135_mae_8bit_mean_max": [
+        1.5600058618049573,
+        1.6211728395061729
+      ],
+      "source_frame_min_max_mean_luma": [
+        132.14817901234568,
+        151.14058641975308
+      ],
+      "cad_visible_min_p05": [
+        1,
+        1
+      ],
+      "minimum_robot_height_px": 129,
+      "edge_px": 10,
+      "atlas_assigned_fraction": 0.9937886452237846,
+      "matched_geometric_visibility_vs_independent_003_trace": true,
+      "max_recorded_v_projected_hydra_focal_delta_px": 0.00019155056088493438,
+      "max_recorded_v_survey_c2w_delta": 8.881784197001252e-16,
+      "max_movie_vs_solver_pose_delta": 0,
+      "lighting_preset": "tum_route",
+      "light_configs": 4,
+      "hashed_visibility_controls": 12,
+      "trajectory_sha": "0a2015359411246d2213b7877062574a4a1bdd24deb097934c81a07a8d20b59a",
+      "mp4_sha": "4bfa00e7c85dbbfa2d7abb9525c35b3ba6471c27467a2e737e3d8e159246696d",
+      "cap_sha": "6112f98cfa85680e288de82dcafbbef4f5792bf53251d9fc0bfde53c8e46e86a",
+      "case_spec_sha": "5e18b2a90717fade39c8b4294e719841ac0d6c9e9cd5cd91ff58612b2b57b3d4",
+      "outer_sha": "454adfa0b51d944cb50c8c793ce3e31482864ff0d18968406446fa13a6ab6739"
+    }
+  },
+  "native_known_view_rescore": {
+    "C0_RGB": {
+      "rgb_lpips_fully_recomputed_rows": 63,
+      "training_full": 3,
+      "dev_full": 20,
+      "named_dev_roi": 8,
+      "dev_psnr": 13.913321630138412,
+      "dev_lpips": 0.45055010318756106,
+      "max_camera_pose_delta": 6.661338147750939e-16,
+      "max_focal_delta_px": 0.000020861624875578855
+    },
+    "C0_H2": {
+      "rgb_lpips_fully_recomputed_rows": 63,
+      "training_full": 3,
+      "dev_full": 20,
+      "named_dev_roi": 8,
+      "dev_psnr": 14.102350158061535,
+      "dev_lpips": 0.46725836098194123,
+      "max_camera_pose_delta": 6.661338147750939e-16,
+      "max_focal_delta_px": 0.000020861624875578855
+    }
+  },
+  "matched_pair": {
+    "frames": 602,
+    "codec": {
+      "codec_name": "h264",
+      "width": 1920,
+      "height": 1080,
+      "r_frame_rate": "30/1"
+    },
+    "fully_decoded_pair_sha": "90f41ed1decf664cc7e2462ebc1e2bda74a33cfda09a71d3bd0cb6516b2e90ae",
+    "source_frames_verified_both_sides": 602,
+    "video_tile_downsample_mae_rgb_h2_mean_max": [
+      [
+        6.439695301246009,
+        7.141865253448486
+      ],
+      [
+        5.72835971192268,
+        6.342377662658691
+      ]
+    ],
+    "pose_and_hydra_matrices_match_both_sides_all_frames": true,
+    "max_pts_delta_seconds": 3.3333333604446125e-7
+  },
+  "delivered_data": {
+    "files": 177,
+    "products": 175,
+    "total_bytes": 978250626,
+    "manifest_sha": "af4c181da30f3e4175954a906c1ed2d317fece2dc81cd4a4c7fa9beee4e37c57",
+    "sums_sha": "d4a48c10995c1768f57e929a26558a496fbffa359bff6202e3644cdffcb4dbfb",
+    "model_numeric": "FAILED",
+    "overall": "PARTIAL",
+    "recommended": "C0_RGB",
+    "end_to_end_provenance": "PASS",
+    "native_motion_media": "PASS",
+    "correct_engineering_inputs": true,
+    "all_three_original_media_sha_equal": true,
+    "h2_witness": {
+      "source_slot": 81,
+      "training_camera": 273,
+      "triangle": 434789,
+      "native_frame": 103,
+      "tick": 412,
+      "pixel": [
+        967,
+        533
+      ],
+      "raw_pixel_projection_err": 0.000020931597305207106,
+      "linked_model": "c7a1e8d831519b8733a8c3d5e9c4457fae607d4fec54e6a91d6f1400b32016f5",
+      "trace_sha": "e611b1f9d1cc9047d7afceab782a36e2f31963fbdc87b4fc539a4444bb726444"
+    },
+    "roster": [
+      "README.md",
+      "config.js",
+      "evidence/C0_H2/capture_receipt.json",
+      "evidence/C0_H2/case_spec.json",
+      "evidence/C0_H2/contacts.csv"
+    ]
+  },
+  "isolated_readback": {
+    "tmpfs_project_volume_hidden": true,
+    "relative_readback_root": "/tmp/Fly2Twin-Engineering",
+    "resolved_layers": [
+      "scene.usda",
+      "burger_dynamics.usda",
+      "dynamic_scene.usdc",
+      "measured_collision.usdc",
+      "robot_visual.usdc",
+      "route_overlay.usdc",
+      "survey_visual.usdc"
+    ],
+    "resolved_textures": [
+      "appearance.png"
+    ],
+    "resolved_relative_html_links": 4,
+    "portable_checkpoint": "model/train/final.pt",
+    "portable_gaussians": 1497615,
+    "actual_fully_opened_scene_sha": "12948010caaaa175e7033a11d35d3c15c64a138e224bdb8a74ee359e7ad4d2cd"
+  },
+  "engineering_cli_and_sources": {
+    "run_attempt": "1797471568896958427-run",
+    "verify_attempt": "1797473182220820417-verify",
+    "run_s": 1599.674,
+    "verify_s": 32.219,
+    "cold_completed": 25,
+    "cold_reused": 0,
+    "verify_completed": 0,
+    "verify_reused": 25,
+    "source_commit": "631ec7ca96a153910b141595bd48a19fa6d0481d",
+    "completed_stage_calls": 25,
+    "hashed_product_files": 2117,
+    "active_stage_receipts": 25,
+    "hashed_code_plus_driver": 172,
+    "code_manifest_sha256": "84279613965fdd8ca6136a11a7e137c26e6db52f3e953c7f4a74df8bdd605108",
+    "signed_bwrap_traces": 18,
+    "sum_unique_work_paths_per_trace": 16077,
+    "unexpected_work_paths": 0,
+    "isaac_cases": 7,
+    "case_asset_bindings_independently_hashed": 96,
+    "isaac_image": "sha256:09619306e2f2ac8ab7f8ee9ebd2e4182e7cbf122148f706e9e8aa5caa3980da9",
+    "outer_exits": {
+      "engineering_004": {
+        "sha": "38c4c45c314b270a80e2e4d29060a1a28addd36629aae4a9ed8b08e63c8fe892",
+        "exit": 0,
+        "command": [
+          "python3",
+          "-m",
+          "scripts.phase12",
+          "run",
+          "--config",
+          "scripts/phase12/server.json",
+          "--raw",
+          "/home/dongxianghong/projects/fly2twin_work/phase2_20261201/m6_public_rgbd_01/input/rgbd_dataset_freiburg1_room",
+          "--root",
+          "/home/dongxianghong/projects/fly2twin_work/phase12_tum_real2sim_20261217"
+        ]
+      },
+      "verify_004": {
+        "sha": "41d20eb4d48e8a9c7c751cfdf27110a2572a231d7119f7a49e193303f8ac6ada",
+        "exit": 0,
+        "command": [
+          "python3",
+          "-m",
+          "scripts.phase12",
+          "verify",
+          "/home/dongxianghong/projects/fly2twin_work/phase12_tum_real2sim_20261217/run_004"
+        ]
+      },
+      "identity_004_stage": {
+        "sha": "5b51df10904ee3da8d1c4ae62ef74e05694d0d8b113c7e8fa30771e3e3bc59dd",
+        "exit": 0,
+        "command": [
+          "python3",
+          "-m",
+          "scripts.phase12.audit_run",
+          "/home/dongxianghong/projects/fly2twin_work/phase12_tum_real2sim_20261217/run_004",
+          "/home/dongxianghong/projects/fly2twin_work/phase12_tum_real2sim_20261217/operations/identity_004"
+        ]
+      }
+    },
+    "independent_proof": "9ee3657c2ab7dba435e06503191ef2df3ed84adcb33a66d4e6eda64859247ec9",
+    "independent_stage_csv": "043892fcb2830c27d7c74464af40832d093cc8dc05bfe24f6f8c546492376fb8",
+    "same_stages_and_products_as_cli_and_audit": true
+  },
+  "evidence_relative_to_base": [
+    "operations/engineering_004.exit.json",
+    "operations/verify_004.exit.json",
+    "operations/identity_004_stage.exit.json",
+    "operations/identity_004/run.json",
+    "operations/identity_004/stages.csv",
+    "operations/review_004_upstream.json",
+    "operations/review_003_delivery.json",
+    "operations/paper/replay/comparison.json",
+    "run_004/logs/1797471568896958427-run",
+    "run_004/logs/1797473182220820417-verify",
+    "run_004/state",
+    "run_004/C0",
+    "run_004/film_C0_RGB",
+    "run_004/film_C0_H2",
+    "run_004/score_C0",
+    "run_004/pair",
+    "run_004/checks/summary.json",
+    "run_004/delivery/manifest.json",
+    "run_004/delivery/evidence/witness/trace.json"
+  ]
+}

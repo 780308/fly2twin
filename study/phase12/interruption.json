@@ -1,0 +1,89 @@
+{
+  "checked_utc": "2026-12-17T01:28:11+00:00",
+  "outer_command_session": "14013",
+  "observed_exit_code": 143,
+  "last_known_running_utc": "2026-12-17T01:26:37+00:00",
+  "first_observed_exited_utc": "2026-12-17T01:27:27+00:00",
+  "live_wrapper": false,
+  "stage_time_file_bytes": 0,
+  "attempt_at_exit": {
+    "id": "1797469519914729022-run",
+    "operation": "run",
+    "compare": false,
+    "through": null,
+    "code": {
+      "head": "db0eeda77f104e207650358ae4dbac7d000b94da",
+      "branch": "research/phase12-tum-real2sim-2026-12-17",
+      "changes": []
+    },
+    "started": "2026-12-17T01:05:19+00:00",
+    "run": "/home/dongxianghong/projects/fly2twin_work/phase12_tum_real2sim_20261217/run_003",
+    "raw": "/home/dongxianghong/projects/fly2twin_work/phase2_20261201/m6_public_rgbd_01/input/rgbd_dataset_freiburg1_room",
+    "completed": [
+      "survey",
+      "seed",
+      "train",
+      "evaluate",
+      "navigation",
+      "dry",
+      "layout",
+      "sources",
+      "cameras",
+      "C0",
+      "pilot_C0_RGB",
+      "pilot_C0_H2",
+      "pilot_check_C0",
+      "dev_C0_RGB",
+      "dev_C0_H2",
+      "score_C0",
+      "film_C0_RGB",
+      "audit_C0_RGB",
+      "media_C0_RGB"
+    ],
+    "reused": [],
+    "wait_gpu_seconds": 0.0,
+    "stage": "film_C0_H2",
+    "pid": 1894020,
+    "process_start": "419820553",
+    "command": [
+      "bash",
+      "/home/dongxianghong/projects/fly2twin_phase12_20261217/scripts/phase10/film/run.sh",
+      "/home/dongxianghong/projects/fly2twin_work/phase12_tum_real2sim_20261217/run_003/C0/H2/scene.usda",
+      "production",
+      "/home/dongxianghong/projects/fly2twin_work/phase12_tum_real2sim_20261217/run_003/film_C0_H2",
+      "/home/dongxianghong/projects/fly2twin_work/phase12_tum_real2sim_20261217/run_003/cameras",
+      "C0_H2"
+    ],
+    "log": "logs/1797469519914729022-run/film_C0_H2.log",
+    "updated": "2026-12-17T01:24:37+00:00",
+    "status": "running",
+    "elapsed_seconds": 1157.542,
+    "next": "python3 -m scripts.phase12 resume /home/dongxianghong/projects/fly2twin_work/phase12_tum_real2sim_20261217/run_003"
+  },
+  "attempt_sha256": "f941d14887c9b316d5404cd58d6d3a846c856d10fe8ab9c056d43164b88b5fe8",
+  "state_at_exit": {
+    "stage": "film_C0_H2",
+    "attempt": "1797469519914729022-run",
+    "identity": "986b7786a2a072c79c5639b84fd816ace25ef3e0fdc98ebe82e0304aa0ed3f38",
+    "parents": {
+      "C0": "1949b3caf250b968eabcf056527a373c6821c8021b7dda7e1c3aed64dcabf4a8",
+      "cameras": "a82ac44f7464f4e6ce081083508d6bb0bf701dbcc493d1a584d2590a95394712"
+    },
+    "inputs": {
+      "raw_sha256": "2c303e95d2d6f3de476af4bcb360addc5c526eb1ba683d84148fb37b8c4a74d5",
+      "image": "sha256:09619306e2f2ac8ab7f8ee9ebd2e4182e7cbf122148f706e9e8aa5caa3980da9",
+      "libGLX_nvidia.so.0": "2ba9ad8d938b41a8c238e131968ed88f2ec9afd17b04f4c6bef9ef10c78298e0",
+      "nvoptix.bin": "d5eacd24c18bda32f0b40d82c6fb2597c6b8fc72294b16a71c22ce164b9c26a2"
+    },
+    "reason": "incomplete",
+    "resume_checkpoint": false,
+    "status": "running"
+  },
+  "container": "c82d3956da92",
+  "observed_after_exit": true,
+  "container_stopped": true,
+  "abandoned_capture_frames": 602,
+  "abandoned_capture_receipt": "850dc73bf843b5cb9cb256233670a1df67b3885f89b5f9026451800c7df63a4c",
+  "abandoned_final_tick": 2404,
+  "recovery": "Do not sign the abandoned capture. Archive it on resume, re-record the entire H2 route, keep other verified products."
+}

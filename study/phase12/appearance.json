@@ -1,0 +1,192 @@
+{
+  "arms": {
+    "C0_RGB": {
+      "train": {
+        "n": 3,
+        "psnr_db": 14.44276848624468,
+        "lpips_alex": 0.4718165894349416,
+        "rmse_8bit": 49.40580597049017
+      },
+      "extra": {
+        "n": 12,
+        "psnr_db": 13.756630715088711,
+        "lpips_alex": 0.4625308911005656,
+        "rmse_8bit": 53.097852047793616
+      },
+      "legacy": {
+        "n": 8,
+        "psnr_db": 14.144802530127926,
+        "lpips_alex": 0.43308713287115097,
+        "rmse_8bit": 50.25805211118637
+      },
+      "known_dev_full": {
+        "n": 20,
+        "psnr_db": 13.911899441104396,
+        "lpips_alex": 0.45075338780879975,
+        "rmse_8bit": 51.96193207315072
+      },
+      "known_dev_center": {
+        "n": 20,
+        "psnr_db": 14.71851464220527,
+        "lpips_alex": 0.39693395495414735,
+        "rmse_8bit": 48.04819719531771
+      },
+      "known_dev_named_roi": {
+        "n": 8,
+        "psnr_db": 13.084528704106745,
+        "lpips_alex": 0.5108351483941078,
+        "rmse_8bit": 58.72392992798164
+      },
+      "train_named_roi": {
+        "n": 9,
+        "psnr_db": 15.009003094431003,
+        "lpips_alex": 0.44251659512519836,
+        "rmse_8bit": 46.427329767992866
+      }
+    },
+    "C0_H2": {
+      "train": {
+        "n": 3,
+        "psnr_db": 14.588704798251603,
+        "lpips_alex": 0.4931102693080902,
+        "rmse_8bit": 48.56339840996301
+      },
+      "extra": {
+        "n": 12,
+        "psnr_db": 13.94994317994935,
+        "lpips_alex": 0.47573629518349964,
+        "rmse_8bit": 52.03858665697231
+      },
+      "legacy": {
+        "n": 8,
+        "psnr_db": 14.345355803386289,
+        "lpips_alex": 0.4572298415005207,
+        "rmse_8bit": 49.21902870765783
+      },
+      "known_dev_full": {
+        "n": 20,
+        "psnr_db": 14.108108229324127,
+        "lpips_alex": 0.4683337137103081,
+        "rmse_8bit": 50.91076347724651
+      },
+      "known_dev_center": {
+        "n": 20,
+        "psnr_db": 14.877980867616447,
+        "lpips_alex": 0.4085335463285446,
+        "rmse_8bit": 47.278344993387485
+      },
+      "known_dev_named_roi": {
+        "n": 8,
+        "psnr_db": 13.310780429119024,
+        "lpips_alex": 0.5054610669612885,
+        "rmse_8bit": 57.36981500244312
+      },
+      "train_named_roi": {
+        "n": 9,
+        "psnr_db": 15.327822311650673,
+        "lpips_alex": 0.46081909868452287,
+        "rmse_8bit": 44.71731367724615
+      }
+    },
+    "C1_RGB": {
+      "train": {
+        "n": 3,
+        "psnr_db": 15.198464793504497,
+        "lpips_alex": 0.44710421562194824,
+        "rmse_8bit": 44.970926428028626
+      },
+      "extra": {
+        "n": 12,
+        "psnr_db": 14.569902095350033,
+        "lpips_alex": 0.45697766294082004,
+        "rmse_8bit": 48.511165195496964
+      },
+      "legacy": {
+        "n": 8,
+        "psnr_db": 14.871103779142098,
+        "lpips_alex": 0.4457423835992813,
+        "rmse_8bit": 46.316636439486395
+      },
+      "known_dev_full": {
+        "n": 20,
+        "psnr_db": 14.69038276886686,
+        "lpips_alex": 0.4524835512042046,
+        "rmse_8bit": 47.633353693092744
+      },
+      "known_dev_center": {
+        "n": 20,
+        "psnr_db": 15.868064024602841,
+        "lpips_alex": 0.39334622770547867,
+        "rmse_8bit": 42.41025751825724
+      },
+      "known_dev_named_roi": {
+        "n": 8,
+        "psnr_db": 14.342190955926363,
+        "lpips_alex": 0.4939613901078701,
+        "rmse_8bit": 52.45788089051152
+      },
+      "train_named_roi": {
+        "n": 9,
+        "psnr_db": 15.695223875156678,
+        "lpips_alex": 0.43089520931243896,
+        "rmse_8bit": 42.59839838243964
+      }
+    },
+    "C1_H2": {
+      "train": {
+        "n": 3,
+        "psnr_db": 15.309199285543393,
+        "lpips_alex": 0.4692575732866923,
+        "rmse_8bit": 44.42695563228778
+      },
+      "extra": {
+        "n": 12,
+        "psnr_db": 14.630019994257887,
+        "lpips_alex": 0.46510280420382816,
+        "rmse_8bit": 48.15401614996342
+      },
+      "legacy": {
+        "n": 8,
+        "psnr_db": 14.904515427183531,
+        "lpips_alex": 0.45545701310038567,
+        "rmse_8bit": 46.21339433737343
+      },
+      "known_dev_full": {
+        "n": 20,
+        "psnr_db": 14.739818167428146,
+        "lpips_alex": 0.4612444877624512,
+        "rmse_8bit": 47.37776742492743
+      },
+      "known_dev_center": {
+        "n": 20,
+        "psnr_db": 15.860569452269951,
+        "lpips_alex": 0.3999586090445518,
+        "rmse_8bit": 42.33621663799114
+      },
+      "known_dev_named_roi": {
+        "n": 8,
+        "psnr_db": 14.299342132106736,
+        "lpips_alex": 0.49244754016399384,
+        "rmse_8bit": 52.26722568437354
+      },
+      "train_named_roi": {
+        "n": 9,
+        "psnr_db": 15.886266129524765,
+        "lpips_alex": 0.44378260771433514,
+        "rmse_8bit": 41.570631382156755
+      }
+    }
+  },
+  "native_appearance_pairs_vs_M_GS_old": {},
+  "acceptance_metric": "Known development full image means. Training, center and named ROI metrics are diagnostic.",
+  "protocol_sha256": "ab93654c750249fec088186cf9b1a17b409aa4259e500ff8b33e58d4fca48aef",
+  "alexnet_sha256": "7be5be791159472b1fbf3c69796f7cb30dca7ad8466c2df70058c37116cdee02",
+  "lpips_calibration_sha256": "df73285e35b22355a2df87cdb6b70b343713b667eddbda73e1977e0c860835c0",
+  "torchmetrics_version": "1.7.4",
+  "resolution": [
+    640,
+    480
+  ],
+  "robot": "hidden in every scored native render",
+  "means": "equal-weight per image or named ROI"
+}

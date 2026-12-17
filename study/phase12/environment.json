@@ -1,0 +1,120 @@
+{
+  "profile": "scripts/phase12/server.json",
+  "profile_sha256": "c8abec52ae223bbbb8cf49bb23ac244dd7e1b93b811a4fad64826849e8738492",
+  "run_root": "/home/dongxianghong/projects/fly2twin_work/phase12_tum_real2sim_20261217",
+  "source_data_root": "/home/dongxianghong/projects/fly2twin_work/phase2_20261201/m6_public_rgbd_01/input/rgbd_dataset_freiburg1_room",
+  "source_files": 2726,
+  "raw_inventory_sha256": "2c303e95d2d6f3de476af4bcb360addc5c526eb1ba683d84148fb37b8c4a74d5",
+  "resolved_config": {
+    "work": "/home/dongxianghong/projects/fly2twin_work",
+    "native_python": "/home/dongxianghong/projects/fly2twin_work/environment/native/bin/python",
+    "cpu_python": "/home/dongxianghong/projects/s20_work/method_baselines/environments/pgsr_r0/bin/python",
+    "cuda": "/home/dongxianghong/projects/s20_work/method_baselines/environments/p1_3dgs",
+    "extensions": "/home/dongxianghong/projects/fly2twin_work/phase12_tum_real2sim_20261217/fixed/software/extensions",
+    "metrics": "/home/dongxianghong/projects/fly2twin_work/environment/truck/metrics",
+    "torch_home": "/home/dongxianghong/projects/fly2twin_work/models/torch",
+    "usd": "/home/dongxianghong/projects/fly2twin_work/phase12_tum_real2sim_20261217/fixed/software/usd_python",
+    "graphics": "/home/dongxianghong/projects/fly2twin_work/phase12_tum_real2sim_20261217/fixed/software/graphics",
+    "robot": "/home/dongxianghong/projects/fly2twin_work/phase12_tum_real2sim_20261217/fixed/robot",
+    "ffmpeg": "/home/dongxianghong/projects/s20_work/method_baselines/tools/ffmpeg_imageio_0_6_0/ffmpeg-linux-x86_64-v7.0.2",
+    "ffprobe": "/home/dongxianghong/projects/s20_work/calibration_environment/li_init_ros1/bin/ffprobe",
+    "image": "isaac-sim-5.0.0-turbovnc:local",
+    "image_id": "sha256:09619306e2f2ac8ab7f8ee9ebd2e4182e7cbf122148f706e9e8aa5caa3980da9",
+    "min_gpu_free_mib": 4100,
+    "min_disk_free_gib": 50
+  },
+  "preflight": {
+    "utc": "2026-12-17T01:05:25+00:00",
+    "software": {
+      "cpu_python": {
+        "python": "3.11.16",
+        "usd": [
+          0,
+          25,
+          11
+        ],
+        "versions": {
+          "cv2": "4.11.0",
+          "numpy": "1.26.4",
+          "scipy": "1.15.3",
+          "torch": "2.7.0+cu128",
+          "open3d": "0.19.0",
+          "torchmetrics": "1.7.4",
+          "scripts.phase12.cameras": "loaded",
+          "scripts.phase12.native_scores": "loaded",
+          "scripts.phase12.check": "loaded",
+          "scripts.phase12.delivery": "loaded"
+        }
+      },
+      "native_python": {
+        "python": "3.11.16",
+        "usd": [
+          0,
+          25,
+          11
+        ],
+        "versions": {
+          "cv2": "4.11.0",
+          "numpy": "1.26.4",
+          "scipy": "1.15.3",
+          "torch": "2.7.0+cu128",
+          "gsplat": "1.5.3",
+          "fused_ssim": "loaded",
+          "numba": "0.68.1",
+          "torchmetrics": "1.7.4",
+          "scripts.phase12.navigation": "loaded",
+          "scripts.phase12.model_evaluate": "loaded",
+          "scripts.phase10.display.layout": "loaded",
+          "scripts.phase12.appearance_sources": "loaded"
+        }
+      },
+      "ffmpeg": "ffmpeg version 7.0.2-static https://johnvansickle.com/ffmpeg/  Copyright (c) 2000-2024 the FFmpeg developers",
+      "ffprobe": "ffprobe version 8.1.2 Copyright (c) 2007-2026 the FFmpeg developers"
+    },
+    "image": "sha256:09619306e2f2ac8ab7f8ee9ebd2e4182e7cbf122148f706e9e8aa5caa3980da9",
+    "dependencies": {
+      "libGLX_nvidia.so.0": "2ba9ad8d938b41a8c238e131968ed88f2ec9afd17b04f4c6bef9ef10c78298e0",
+      "nvoptix.bin": "d5eacd24c18bda32f0b40d82c6fb2597c6b8fc72294b16a71c22ce164b9c26a2",
+      "robot_visual.usdc": "43293991069e044b165997efc91b195f5e16eb621ddfea885ba9e4f4db4df6cc",
+      "cad_parts.npz": "b7341f8e1e78e85977b6db514eed91ecb56b8e0fa1d4447ed731a6196e858e70",
+      "gsplat_cuda.so": "6ceeea962cb4a572a2b8d6a66c2cc24e4ccd9231a07ef3794d861993b844df5a",
+      "alexnet-owt-7be5be79.pth": "7be5be791159472b1fbf3c69796f7cb30dca7ad8466c2df70058c37116cdee02"
+    },
+    "gpu": {
+      "free_mib": 4451,
+      "total_mib": 97887,
+      "utilization_pct": 0
+    },
+    "gpu_name_driver": "NVIDIA RTX PRO 6000 Blackwell Workstation Edition, 580.142",
+    "disk_free_gib": 248.389,
+    "cpu_count": 32,
+    "memory": [
+      "MemTotal:       131656564 kB",
+      "MemFree:        14903644 kB",
+      "MemAvailable:   91709952 kB"
+    ]
+  },
+  "fixed_directories": {
+    "fixed/robot": {
+      "files": 2,
+      "inventory_sha256": "2a0a61d227acea537877241b5597b45c5943382eb49b8986ae6e9a4741f06698",
+      "bytes": 8130191
+    },
+    "fixed/software/extensions": {
+      "files": 33,
+      "inventory_sha256": "1367b71e018783ad255d29efdc8588494859ea7c9f37c8d381e08f1c92936687",
+      "bytes": 42312222
+    },
+    "fixed/software/graphics": {
+      "files": 17,
+      "inventory_sha256": "41bbc606d5a232f91558e2569e2b407b0c043a2e0179361340b1bd4326643423",
+      "bytes": 516291860
+    },
+    "fixed/software/usd_python": {
+      "files": 186,
+      "inventory_sha256": "ec2c760f3ef8646739e655fdd85a8b633b9d85d05a18b21c4d66d9bac1d79852",
+      "bytes": 201875324
+    }
+  },
+  "lightweight_git_only": true
+}

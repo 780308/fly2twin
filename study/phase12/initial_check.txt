@@ -1,0 +1,8 @@
+Read-only check_export of run_003 as frozen at db0eeda
+Traceback (most recent call last):
+  File "<string>", line 6, in <module>
+  File "/home/dongxianghong/projects/fly2twin_phase12_20261217/scripts/phase12/check_model.py", line 213, in check_export
+    require(evaluation["status"] == "PASS" and evaluation["frames"] == 182
+  File "/home/dongxianghong/projects/fly2twin_phase12_20261217/scripts/phase12/check_model.py", line 19, in require
+    raise ValueError(message)
+ValueError: Independent checkpoint render or fixed 182-view model gate did not pass

@@ -1,0 +1,107 @@
+{
+  "utc": "2026-12-17T02:07:44.539Z",
+  "status": "PASS",
+  "browser": "131.0.6778.33",
+  "url": "https://780308.github.io/fly2twin/showcase/phase12/",
+  "network_disabled": false,
+  "results": [
+    {
+      "width": 390,
+      "run": "run_003",
+      "recommended": "C0_RGB",
+      "clips": [
+        {
+          "arm": "C0_RGB",
+          "width": 1920,
+          "height": 1080,
+          "duration": 20.066667,
+          "played": 0.186,
+          "file": "main.mp4",
+          "decoded": 10,
+          "midpoint_seek": true,
+          "ended_after_seek": true
+        },
+        {
+          "arm": "C0_H2",
+          "width": 1920,
+          "height": 1080,
+          "duration": 20.066667,
+          "played": 0.189,
+          "file": "h2.mp4",
+          "decoded": 10,
+          "midpoint_seek": true,
+          "ended_after_seek": true
+        },
+        {
+          "arm": "pair",
+          "width": 1920,
+          "height": 1080,
+          "duration": 20.066667,
+          "played": 0.197,
+          "file": "pair.mp4",
+          "decoded": 11,
+          "midpoint_seek": true,
+          "ended_after_seek": true
+        }
+      ],
+      "gallery": [
+        "暖气片竖纹",
+        "椅背与细杆",
+        "桌沿遮挡",
+        "书刊与显示器"
+      ],
+      "zoom": true,
+      "horizontal_overflow": false,
+      "errors": []
+    },
+    {
+      "width": 1440,
+      "run": "run_003",
+      "recommended": "C0_RGB",
+      "clips": [
+        {
+          "arm": "C0_RGB",
+          "width": 1920,
+          "height": 1080,
+          "duration": 20.066667,
+          "played": 0.193,
+          "file": "main.mp4",
+          "decoded": 10,
+          "midpoint_seek": true,
+          "ended_after_seek": true
+        },
+        {
+          "arm": "C0_H2",
+          "width": 1920,
+          "height": 1080,
+          "duration": 20.066667,
+          "played": 0.195,
+          "file": "h2.mp4",
+          "decoded": 11,
+          "midpoint_seek": true,
+          "ended_after_seek": true
+        },
+        {
+          "arm": "pair",
+          "width": 1920,
+          "height": 1080,
+          "duration": 20.066667,
+          "played": 0.194,
+          "file": "pair.mp4",
+          "decoded": 10,
+          "midpoint_seek": true,
+          "ended_after_seek": true
+        }
+      ],
+      "gallery": [
+        "暖气片竖纹",
+        "椅背与细杆",
+        "桌沿遮挡",
+        "书刊与显示器"
+      ],
+      "zoom": true,
+      "horizontal_overflow": false,
+      "errors": []
+    }
+  ]
+}

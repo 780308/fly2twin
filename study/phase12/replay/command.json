@@ -1,0 +1,20 @@
+{
+  "cmd": [
+    "python3",
+    "-m",
+    "scripts.phase12",
+    "run",
+    "--config",
+    "scripts/phase12/server.json",
+    "--raw",
+    "/home/dongxianghong/projects/fly2twin_work/phase2_20261201/m6_public_rgbd_01/input/rgbd_dataset_freiburg1_room",
+    "--root",
+    "/home/dongxianghong/projects/fly2twin_work/phase12_tum_real2sim_20261217"
+  ],
+  "id": 1909031,
+  "child": 1909032,
+  "start": "2026-12-17T01:39:28.873121+00:00",
+  "cwd": "/home/dongxianghong/projects/fly2twin_phase12_20261217",
+  "exit_code": 0,
+  "ended": "2026-12-17T02:06:08.574839+00:00"
+}

@@ -1,9 +1,13 @@
 # Fly2Twin 研究与教学
 
-最新成果见 [Phase VIII 真实重建房间巡航](phase8/experiment_report.md)，含原生 Isaac Sim 影片、逐帧物理记录和[复现步骤](phase8/reproduce.md)。早期机器人控制与场景迁移验证见 [Phase VI 实验报告](phase6/2026-12-08/final_report.md)。
+**[从 TUM 原始数据复跑到 Isaac Sim 轮驱](phase12/reproduce.md)** · [播放原生实走与同帧对照](https://780308.github.io/fly2twin/showcase/phase12/) · [阅读 Phase XII 结题报告](phase12/README.md)
+
+Phase XII 将重建、通行图、纹理、仿真和交付合为一个服务器入口。上一阶段的 [Phase XI 记录](phase11/README.md)保留了转换和真实轮驱的历史对照。
 
 | 阶段 | 查什么 | 实验记录 |
 |---|---|---|
+| Phase XII · 12 月 17 日 | 原始 RGB-D、完整高斯、可重开 USD、实走和恢复 | [运行指南](phase12/reproduce.md) · [流程图](../docs/pipeline/phase12_pipeline.md) · [独立复核](phase12/independent_review.md) |
+| Phase XI · 12 月 12 日 | 模型复现、纹理传递、原生影片与视觉碰撞边界 | [结果](phase11/results.md) · [独立复核](phase11/independent_review.md) |
 | Phase VIII · 12 月 10 日 | TUM 彩色 RGB-D 重建中的真实轮驱闭环、原生多机位影片、独立重开 | [实验报告](phase8/experiment_report.md) · [场景配准](phase8/scene_alignment_report.md) · [独立验收](phase8/independent_review.md) |
 | Phase VI · 12 月 8 日 | 机器人动力学、S20 九楼与公开 TUM 的跨场景验证、outdoor1 就绪条件 | [报告](phase6/2026-12-08/final_report.md) · [实验登记](phase6/2026-12-08/experiment_registry.csv) · [独立复核](phase6/2026-12-08/independent_review.md) |
 | Phase V · 12 月 8 日 | 九楼运动学巡航、outdoor1 训练图增密、Windsor 公开展示 | [报告](phase5/2026-12-08/final_report.md) |

@@ -1,0 +1,72 @@
+{
+  "archive": "fly2twin_phase12_offline.zip",
+  "bytes": 884445399,
+  "sha256": "addb81895c959f882bf5c4f1a1ae2cc043b31a734a83ee38e48c114d4bebb603",
+  "restore": "/home/dongxianghong/projects/fly2twin_work/phase12_tum_real2sim_20261217/relocated_001/Fly2Twin-Phase12",
+  "source_delivery_digest": "f3b78dce07f41f274cb838f91e91b5c9d204b98134843b06c61176adba0c4c4a",
+  "original_volume_masked": true,
+  "pack_s": 17.627,
+  "unpack_and_compare_s": 3.888,
+  "reopen_s": 18.702,
+  "status": "PASS",
+  "files": 227,
+  "manifest_sha256": "332a04d9ee7e03a2ed4adb2d3e566ea633d50e78eb2079ae37033b9425b00d77",
+  "dependencies": {
+    "survey_visual.usdc": "a5b9fc59fc6621c0f71cc3efc67798542f20c35007a8fb7c7f9e8bccc3c97c6f",
+    "route_overlay.usdc": "5b00caabb653bef123a59fb3ad06cb5af8c29e82b178a59d31472373675f4099",
+    "measured_collision.usdc": "7f8a048ee312b830bfbd2cf8ef3be7cb3a06ae957155a3cf85ecfe89b94124ce",
+    "dynamic_scene.usdc": "d6adae6d5de5c9b04aa313536c5b1756449d39d281961afcd8132005b7bb3187",
+    "burger_dynamics.usda": "929e0180f277ca0950b03cad22796fbb888065157166cf93825e5430b1f732bc",
+    "appearance.png": "4d19337ccc64d401e40ca56f4fc91238daa305869a9dd345ef79e43e2dc79c85",
+    "robot_visual.usdc": "43293991069e044b165997efc91b195f5e16eb621ddfea885ba9e4f4db4df6cc",
+    "scene.usda": "12948010caaaa175e7033a11d35d3c15c64a138e224bdb8a74ee359e7ad4d2cd"
+  },
+  "triangles": 601282,
+  "gaussians": 1497712,
+  "fields": 59,
+  "media": {
+    "h2.mp4": {
+      "file": "h2.mp4",
+      "sha256": "f18eae6a04096b6141d064bfae58a6e9c2993c4a86fc43ec35f22eca21099c65",
+      "decoded_frames": 602,
+      "full_decode": "PASS",
+      "pts_equal_solver_ticks_divided_by_120": true,
+      "codec_name": "h264",
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "avg_frame_rate": "30/1",
+      "time_base": "1/15360",
+      "duration": "20.066667"
+    },
+    "main.mp4": {
+      "file": "main.mp4",
+      "sha256": "7a0a8aa9448622972bb47a7586d4df5c260c7ba36c53418caeb3efac4949efd6",
+      "decoded_frames": 602,
+      "full_decode": "PASS",
+      "pts_equal_solver_ticks_divided_by_120": true,
+      "codec_name": "h264",
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "avg_frame_rate": "30/1",
+      "time_base": "1/15360",
+      "duration": "20.066667"
+    },
+    "pair.mp4": {
+      "file": "pair.mp4",
+      "sha256": "07dadf67a091350d7ad47e33f45ae8322536b32513d2b1a30d1deae73b78bc8a",
+      "decoded_frames": 602,
+      "full_decode": "PASS",
+      "pts_equal_solver_ticks_divided_by_120": true,
+      "codec_name": "h264",
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "avg_frame_rate": "30/1",
+      "time_base": "1/15360",
+      "duration": "20.066667"
+    }
+  },
+  "witness_tick": 412
+}

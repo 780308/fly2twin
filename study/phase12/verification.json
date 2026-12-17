@@ -1,0 +1,9 @@
+{
+  "verification": "PASS",
+  "status": "PARTIAL",
+  "variant": "C1",
+  "model_numeric": "FAILED",
+  "recommended": "C0_RGB",
+  "summary_sha256": "404c5e219895947514f8bd7b4d6e5b03d069266b4d46eb07d4340236275c39d8",
+  "verified_fields_sha256": "9647e6ccfcaf4b351cc10bc1baed84e96cb13f949d84f560983b1bbbd5eadf08"
+}

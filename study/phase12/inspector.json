@@ -1,0 +1,93 @@
+{
+  "utc": "2026-12-17T01:41:58.407Z",
+  "status": "PASS",
+  "browser": "131.0.6778.33",
+  "device": {
+    "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "software": true,
+    "quality": "high"
+  },
+  "gaussians": 1497712,
+  "points": 60000,
+  "same_pose": true,
+  "loading_overlay_hidden": true,
+  "views": [
+    {
+      "representation": "splat",
+      "file": "gaussians.ply",
+      "shot": "0-splat.png",
+      "pose": [
+        0.03095036745071411,
+        1.576096773147583,
+        0.21473047137260437,
+        -0.07443727306470521,
+        0.1742174878624126,
+        -0.018301366451906803,
+        0.9817191142519299
+      ],
+      "bytes": 376033
+    },
+    {
+      "representation": "points",
+      "file": "cloud.ply",
+      "shot": "1-points.png",
+      "pose": [
+        0.03095036745071411,
+        1.576096773147583,
+        0.21473047137260437,
+        -0.07443727306470521,
+        0.17421748786241262,
+        -0.018301366451906796,
+        0.9817191142519299
+      ],
+      "bytes": 575990
+    },
+    {
+      "representation": "splat",
+      "file": "gaussians.ply",
+      "shot": "2-splat.png",
+      "pose": [
+        0.03095036745071411,
+        1.576096773147583,
+        0.21473047137260437,
+        -0.07443727306470521,
+        0.17421748786241267,
+        -0.018301366451906793,
+        0.9817191142519299
+      ],
+      "bytes": 376033
+    }
+  ],
+  "requests": [
+    "/",
+    "/config.js",
+    "/images/extra_056_comparison.webp",
+    "/images/fixed_camera.webp",
+    "/images/h2.webp",
+    "/images/main.webp",
+    "/images/pair.webp",
+    "/images/trace_h2.webp",
+    "/images/trace_isaac.webp",
+    "/images/trace_mesh.webp",
+    "/images/trace_rgb.webp",
+    "/media/main.mp4",
+    "/model/export/cloud.ply",
+    "/model/export/gaussians.ply",
+    "/model/export/scene.json",
+    "/viewer/index.html",
+    "/viewer/src/capture-rail.js",
+    "/viewer/src/drone-model.js",
+    "/viewer/src/main.js",
+    "/viewer/src/navigation.js",
+    "/viewer/src/point-pass.js",
+    "/viewer/src/point-worker.js",
+    "/viewer/src/scene-contract.js",
+    "/viewer/src/style.css",
+    "/viewer/vendor/spark/dist/spark.module.js",
+    "/viewer/vendor/three/build/three.core.js",
+    "/viewer/vendor/three/build/three.module.js",
+    "/viewer/vendor/three/examples/jsm/loaders/GLTFLoader.js",
+    "/viewer/vendor/three/examples/jsm/utils/BufferGeometryUtils.js"
+  ],
+  "errors": []
+}

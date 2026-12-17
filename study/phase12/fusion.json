@@ -1,0 +1,155 @@
+{
+  "max_sources": 6,
+  "registered_depth_tolerance_m": 0.065,
+  "first_hit_tolerance_m": 0.05,
+  "minimum_cosine": 0.12,
+  "huber_delta_linear_rgb_rms": 0.08,
+  "rank": "centroid cosine / optical z² × max(.05, 1 − registered-z residual / .065m); ties by source slot",
+  "registered_depth_sampling": "nearest pixel of the raw depth registered to the RGB timestamp",
+  "first_hit": "exact optical subpixel ray into the new TSDF, in the owning tile and each candidate camera",
+  "color": "bilinear in linear RGB; componentwise median; Huber weights from RMS residual, then weighted mean",
+  "fallback": "copy C0 where fewer than two sources qualify; preserve every gutter, unassigned face and unused texel",
+  "face_candidates_sha256": "0d1674ae7f7881ff983381f3e695db382a017245c9e4be85333c744ef9278d13",
+  "atlas_sha256": {
+    "RGB": "1ec81a986a1b4c50b3bad1214c2ff449d23b62ac9b5b3aadf56ad182821ef70b",
+    "H2": "89ac284440884336bb402f2df9877e352f528a0cb645e56e62b07d3b4719b2c2"
+  },
+  "totals": {
+    "interior_texels": 14745600,
+    "first_hit_texels": 13903952,
+    "owned_texels": 2367353,
+    "fallback_owned_texels": 394297,
+    "fused_texels": 1973056,
+    "changed_RGB": 1944965,
+    "changed_H2": 1924277
+  },
+  "witness": {
+    "atlas_xy": [
+      51,
+      275
+    ],
+    "face": 97941,
+    "world_xyz_m": [
+      -2.523475170135498,
+      -5.74785041809082,
+      0.8727189302444458
+    ],
+    "contributions": [
+      {
+        "slot": 0,
+        "frame": 251,
+        "source_xy_opencv": [
+          48.999969482421875,
+          273.0
+        ],
+        "projected_z_m": 5.1345415115356445,
+        "registered_z_m": 5.14314603805542,
+        "tsdf_first_hit_z_m": 5.134541034698486,
+        "incidence_cosine": 0.8071651458740234,
+        "geometric_weight": 0.02656378597021103,
+        "linear_rgb": {
+          "RGB": [
+            0.034339968115091324,
+            0.00856840144842863,
+            0.01370220072567463
+          ],
+          "H2": [
+            0.04817216843366623,
+            0.0159965418279171,
+            0.015208818949759007
+          ]
+        },
+        "RGB": {
+          "file": "RGB/251.png",
+          "sha256": "74e5179e4e0e9a83c0aaf8e3eea170109deb71a0f587951ef13be7ff69ce440e"
+        },
+        "H2": {
+          "file": "H2/251.png",
+          "sha256": "9413b0e2d6f6e5003a9afcc68f433b7a116e2f41c76fb36fc9a3bdcc581b371b"
+        },
+        "raw_inputs": {
+          "rgb": {
+            "file": "rgb/1305031935.969109.png",
+            "sha256": "74e5179e4e0e9a83c0aaf8e3eea170109deb71a0f587951ef13be7ff69ce440e"
+          },
+          "depth": {
+            "file": "depth/1305031935.963243.png",
+            "sha256": "51a111dc25d3528ddc0203c8292df3301e398dc7904e25b60e79249cc9f38eca"
+          }
+        }
+      },
+      {
+        "slot": 15,
+        "frame": 250,
+        "source_xy_opencv": [
+          86.87686157226562,
+          241.047119140625
+        ],
+        "projected_z_m": 5.289497375488281,
+        "registered_z_m": 5.301279544830322,
+        "tsdf_first_hit_z_m": 5.289498329162598,
+        "incidence_cosine": 0.8069143891334534,
+        "geometric_weight": 0.023612525314092636,
+        "linear_rgb": {
+          "RGB": [
+            0.05234019085764885,
+            0.019990727305412292,
+            0.011882895603775978
+          ],
+          "H2": [
+            0.06967376172542572,
+            0.03062167577445507,
+            0.02771434374153614
+          ]
+        },
+        "RGB": {
+          "file": "RGB/250.png",
+          "sha256": "eb3d3bc45cae41d15d519158686b17383617d45f4253ab38631b48bcc7fcc682"
+        },
+        "H2": {
+          "file": "H2/250.png",
+          "sha256": "98cef5e386abefa21c4945db8c6ee9c31c63b768b7a6e915398a4c1d5f342d79"
+        },
+        "raw_inputs": {
+          "rgb": {
+            "file": "rgb/1305031935.869025.png",
+            "sha256": "eb3d3bc45cae41d15d519158686b17383617d45f4253ab38631b48bcc7fcc682"
+          },
+          "depth": {
+            "file": "depth/1305031935.863651.png",
+            "sha256": "2b6c0cfa311f5f6066006d22a83decf8b7277af4a071365f6cc4da7d21bcec84"
+          }
+        }
+      }
+    ],
+    "results": {
+      "RGB": {
+        "output_rgb8": [
+          58,
+          31,
+          30
+        ],
+        "weights_after_huber": [
+          0.02656378597021103,
+          0.023612525314092636
+        ]
+      },
+      "H2": {
+        "output_rgb8": [
+          68,
+          42,
+          40
+        ],
+        "weights_after_huber": [
+          0.02656378597021103,
+          0.023612525314092636
+        ]
+      }
+    }
+  },
+  "seconds": 14.870870067737997,
+  "slots_n": 102,
+  "source_sha256": "914c4687d8f0586ebd35ee3aa239c034d56310e983fae4b3f0779ef50314093f",
+  "C0_readback_sha256": "8d626b6ef446bac691690704ad0368bd0b39961de560f0dfe25ee3444368bed4",
+  "C1_readback_sha256": "9644032e4168e9f47fcb5b8151d5b6a6b82af51e0bb95868e1442b1c4b89f938"
+}

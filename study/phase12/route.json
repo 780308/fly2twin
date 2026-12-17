@@ -1,0 +1,55 @@
+{
+  "status": "PASS",
+  "checks": {
+    "connected_center_component_with_reserve": true,
+    "all_segment_margins_pass": true,
+    "all_swept_cells_measured_floor": true,
+    "all_swept_cells_observed_free": true
+  },
+  "map": "costmap.npz",
+  "frozen_route_sha256": "b18ccd3bddc820e1718c188c57cdd8ff8519ebc025f8f6f24e2236657b676fb5",
+  "waypoints_xy_m": [
+    [
+      -1.5749999999999993,
+      -1.0249999999999995
+    ],
+    [
+      -1.2249999999999996,
+      -0.3250000000000002
+    ],
+    [
+      -0.47499999999999964,
+      -0.27499999999999947
+    ]
+  ],
+  "route_length_m": 1.534288611043571,
+  "segments_m": [
+    0.7826237921249256,
+    0.7516648189186454
+  ],
+  "waypoint_component_labels": [
+    1,
+    1,
+    1
+  ],
+  "turn_angles_deg": [
+    -59.62087398863161
+  ],
+  "turns_over_25_deg": 1,
+  "spatial_tiles_2m": 1,
+  "start_goal_separation_m": 1.3313526955694346,
+  "center_clearance_after_radius_lower_m": 0.14240284721872382,
+  "segment_clearance_m": [
+    0.14240284721872382,
+    0.15890783702801603
+  ],
+  "minimum_margin_m": 0.12071067811865475,
+  "radius_m": 0.134,
+  "swept_floor_cells": 240,
+  "minimum_swept_floor_frames": 3,
+  "swept_unknown_cells": 0,
+  "swept_occupied_cells": 0,
+  "required_floor_frames": 3,
+  "reference_traveled_m": 1.517112,
+  "reference_traveled_relative_tolerance": 0.01
+}

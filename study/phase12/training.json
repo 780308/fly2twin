@@ -1,0 +1,46 @@
+{
+  "arm": "H2",
+  "seed": 42,
+  "sh_interval": 1000,
+  "sh_degree": 3,
+  "planned_iterations": 30000,
+  "optimizer": "Adam fused",
+  "lr_means_exp_factor": 0.01,
+  "resolution": [
+    640,
+    480
+  ],
+  "source_commit": "db0eeda77f104e207650358ae4dbac7d000b94da",
+  "fit_sha256": "159566bf83e277fbe81fc436a1cd269c78b4e570244168e7be4d3931faa91fc2",
+  "init": "seed/H2.npz",
+  "init_sha256": "c0a24d418d81c4ca160d0c4cf95dd787e5311eaab3c7614d3a7e1fd5b9d9cf1a",
+  "cache_receipt_sha256": "b80a9c385fcd599576442fd7904fb97e711b53a5d450e8a7deb3cc35575c32ba",
+  "source_cameras": "survey/survey.npz",
+  "metric_smooth_l1_weight": 0.2,
+  "pearson_weight": 0.1,
+  "metric_smooth_l1_beta_m": 0.05,
+  "strategy": {
+    "refine_start_iter": 500,
+    "refine_stop_iter": 15000,
+    "reset_every": 3000,
+    "refine_every": 100
+  },
+  "max_gaussians": 1500000,
+  "opacity_reset_indexing": "0-based positive multiples, before refine stop",
+  "torch_version": "2.7.0+cu128",
+  "gsplat_version": "1.5.3",
+  "fixed_pose": true,
+  "fixed_exposure": true,
+  "fixed_intrinsics": true,
+  "source_cameras_sha256": "a82582a9032de8676b5d3d8b97a7203ef5fb3150d88104f5000dab6ce08969ef",
+  "rasterize_mode": "classic",
+  "geometry_source_sha256": {
+    "recon/gaussian/__init__.py": "6c6ec57de9f82ef42d82760f144a4571cb16b3cd6de33aaa7aa9fd65e8ab1fa1",
+    "recon/gaussian/camera.py": "241c49f8325ebf108b5bcf0eafc2252abcbecd054f9eaee53f0e4995cc0bd98a",
+    "recon/gaussian/losses.py": "bbfb8ed0befd6486f2ce83e2a63da9cb8692ccb0f031499fb57d980ec0c4af65",
+    "recon/gaussian/render.py": "8c3ff0021f25cf55afb27a91fdbd31c8d6ff2764ef7c2d3c63a13b69a6a53f64",
+    "recon/gaussian/schedule.py": "085faa78b6c030f736abd4e372c71735a144d43a429e15bde2531290694c3952",
+    "recon/gaussian/strategy.py": "e111f8297975d9e94868876ee14c7c1ba6e6c4b4033e3ab8af0580c3e3756f65",
+    "recon/gaussian/train.py": "7f8e54d9934749b448d116d56ec8a86fb209b9fa87cf480d66bb5c2dc9dc48a7"
+  }
+}

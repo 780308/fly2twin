@@ -61,6 +61,11 @@ async function test() {
       if (views.length) await page.keyboard.press('v');
       await page.waitForFunction(t => window.viewerReady && window.viewer.state.representation === t &&
         window.viewer.state.ready && window.viewer.state.idleSettled, type);
+      await page.waitForFunction(() => {
+        const overlay = document.querySelector('#loading');
+        return overlay.classList.contains('done') && Number(getComputedStyle(overlay).opacity) === 0;
+      });
+      await page.evaluate(() => new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve))));
       const state = await page.evaluate(() => window.viewer.state);
       assert.equal(state.quality,'high');
       assert.equal(state.droneVisible, false);
@@ -76,10 +81,11 @@ async function test() {
       console.log(type, file, png.length);
     }
     assert.ok(hits.has('/model/export/gaussians.ply') && hits.has('/model/export/cloud.ply'));
+    assert.ok(views[1].bytes !== views[0].bytes);
     assert.deepEqual(errors, []);
     const result = {utc:new Date().toISOString(),status:'PASS',browser:browser.version(),
       device:await page.evaluate(() => window.viewerDevice), gaussians:manifest.gaussian_count,
-      points:vertices, same_pose:true, views, requests:[...hits].sort(), errors};
+      points:vertices, same_pose:true, loading_overlay_hidden:true, views, requests:[...hits].sort(), errors};
     fs.writeFileSync(path.join(output,'inspector.json'),JSON.stringify(result,null,2)+'\n');
   } catch (e) {
     console.error(e, errors.slice(0,4), Array.from(hits).slice(-7));

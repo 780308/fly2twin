@@ -1,0 +1,120 @@
+{
+  "status": "PASS",
+  "utc": "2026-12-17T02:07:05.618451+00:00",
+  "commit": "6b1c0835aee176c3b57e8a7efd7b9ab7e8870ca5",
+  "url": "https://780308.github.io/fly2twin/showcase/phase12/",
+  "bytes": 14617938,
+  "files": {
+    "index.html": {
+      "url": "https://780308.github.io/fly2twin/showcase/phase12/",
+      "request": "200 text/html; charset=utf-8",
+      "bytes": 23750,
+      "sha256": "795fe8918a153f6f3176c5a362fd6793e4588df51007575d7c83de3124f9ed67"
+    },
+    "config.js": {
+      "url": "https://780308.github.io/fly2twin/showcase/phase12/config.js",
+      "request": "200 application/javascript; charset=utf-8",
+      "bytes": 32237,
+      "sha256": "c2e795b0fd94e0bdd9b93b865037a38b3b09a87d496801ecc4f9a4a4287dd4e1"
+    },
+    "images/fixed_camera.webp": {
+      "url": "https://780308.github.io/fly2twin/showcase/phase12/images/fixed_camera.webp",
+      "request": "200 image/webp",
+      "bytes": 174720,
+      "sha256": "d177a587777ee496312b7ff75cc71af972897ade4367bab7358148681d72bdf2"
+    },
+    "images/pipeline.webp": {
+      "url": "https://780308.github.io/fly2twin/showcase/phase12/images/pipeline.webp",
+      "request": "200 image/webp",
+      "bytes": 230354,
+      "sha256": "06534a227f20af5691c983fdcdfc245081f7040b1f395691f2c8c502229f8f65"
+    },
+    "media/main.mp4": {
+      "url": "https://780308.github.io/fly2twin/showcase/phase12/media/main.mp4",
+      "request": "200 video/mp4",
+      "bytes": 5046700,
+      "sha256": "7a0a8aa9448622972bb47a7586d4df5c260c7ba36c53418caeb3efac4949efd6",
+      "range_1024_2047": "206 video/mp4"
+    },
+    "images/main.webp": {
+      "url": "https://780308.github.io/fly2twin/showcase/phase12/images/main.webp",
+      "request": "200 image/webp",
+      "bytes": 206104,
+      "sha256": "1e21ca78ec3afaf1c7a97b468b5d4e69a775de6df9059a28d3bb01538a48bb44"
+    },
+    "media/h2.mp4": {
+      "url": "https://780308.github.io/fly2twin/showcase/phase12/media/h2.mp4",
+      "request": "200 video/mp4",
+      "bytes": 4236636,
+      "sha256": "f18eae6a04096b6141d064bfae58a6e9c2993c4a86fc43ec35f22eca21099c65",
+      "range_1024_2047": "206 video/mp4"
+    },
+    "images/h2.webp": {
+      "url": "https://780308.github.io/fly2twin/showcase/phase12/images/h2.webp",
+      "request": "200 image/webp",
+      "bytes": 164834,
+      "sha256": "c61b0710d18d4effe1b0387d4005b41d392d52b175474e1420701c1847dbca4b"
+    },
+    "media/pair.mp4": {
+      "url": "https://780308.github.io/fly2twin/showcase/phase12/media/pair.mp4",
+      "request": "200 video/mp4",
+      "bytes": 3476255,
+      "sha256": "07dadf67a091350d7ad47e33f45ae8322536b32513d2b1a30d1deae73b78bc8a",
+      "range_1024_2047": "206 video/mp4"
+    },
+    "images/pair.webp": {
+      "url": "https://780308.github.io/fly2twin/showcase/phase12/images/pair.webp",
+      "request": "200 image/webp",
+      "bytes": 219072,
+      "sha256": "25846928d7a6bad57085dd67924236a7c2f5e21a85e8087344884f6c2af0a1da"
+    },
+    "images/trace_rgb.webp": {
+      "url": "https://780308.github.io/fly2twin/showcase/phase12/images/trace_rgb.webp",
+      "request": "200 image/webp",
+      "bytes": 56376,
+      "sha256": "ff83f18e7794272ea36e192cdbf8c242efa584e9f1cc66cd0597c0f586b558c0"
+    },
+    "images/trace_mesh.webp": {
+      "url": "https://780308.github.io/fly2twin/showcase/phase12/images/trace_mesh.webp",
+      "request": "200 image/webp",
+      "bytes": 48824,
+      "sha256": "febb69b956219b4be8365175894013052fe25ddebb6ae7ffdcb6058bac6b3db8"
+    },
+    "images/trace_h2.webp": {
+      "url": "https://780308.github.io/fly2twin/showcase/phase12/images/trace_h2.webp",
+      "request": "200 image/webp",
+      "bytes": 28390,
+      "sha256": "b1b082630e5d92d8282f23bec1324bd0ef3569b6c2483ee4ad89b4fbfb1c9da4"
+    },
+    "images/trace_isaac.webp": {
+      "url": "https://780308.github.io/fly2twin/showcase/phase12/images/trace_isaac.webp",
+      "request": "200 image/webp",
+      "bytes": 46440,
+      "sha256": "e93b69bbf89a47b1b472a6829aa0bf366b29ad122dbcd655c1ed4fdb975357a3"
+    },
+    "images/extra_056_comparison.webp": {
+      "url": "https://780308.github.io/fly2twin/showcase/phase12/images/extra_056_comparison.webp",
+      "request": "200 image/webp",
+      "bytes": 80886,
+      "sha256": "c0885006e075065d62fdf8239c31b0074018b730cb9de278f5c670e387b92f7d"
+    },
+    "images/extra_029_comparison.webp": {
+      "url": "https://780308.github.io/fly2twin/showcase/phase12/images/extra_029_comparison.webp",
+      "request": "200 image/webp",
+      "bytes": 176080,
+      "sha256": "0c8b9a21a295bbe600ec8f2e3933d6f69c7b8bbb9de44965a30a6ace64ebdb9a"
+    },
+    "images/extra_070_comparison.webp": {
+      "url": "https://780308.github.io/fly2twin/showcase/phase12/images/extra_070_comparison.webp",
+      "request": "200 image/webp",
+      "bytes": 180032,
+      "sha256": "c90ce43fb00303242b22418a1df9c866dbef45bca18703bd9779ba58cb238d47"
+    },
+    "images/extra_078_comparison.webp": {
+      "url": "https://780308.github.io/fly2twin/showcase/phase12/images/extra_078_comparison.webp",
+      "request": "200 image/webp",
+      "bytes": 190248,
+      "sha256": "de8f7d013e13d66a57b9df0a2fa038a3f7d41f00d1eb49b2033ebc7503dc25c0"
+    }
+  }
+}

@@ -1,0 +1,203 @@
+{
+  "status": "FAILED",
+  "arm": "H2",
+  "iteration": 50000,
+  "frames": 182,
+  "groups": {
+    "legacy": {
+      "frames": 91,
+      "rgb_pixels": 27955200,
+      "measured_pixels": 21106990,
+      "coverage": 0.9864406056950802,
+      "psnr_db": 21.868354189526904,
+      "ssim": 0.7448685326419033,
+      "lpips_alex": 0.2458108786370728,
+      "center_psnr_db": 22.863717163002097,
+      "center_ssim": 0.7616272870000902,
+      "center_lpips_alex": 0.20678847577873166,
+      "own_z_p50_m": 0.02073085308074951,
+      "own_z_p90_m": 0.09768331050872803,
+      "own_z_mae_m": 0.051637835800647736,
+      "own_z_pixels": 20820792,
+      "worst_psnr_frame": 392,
+      "worst_lpips_frame": 397,
+      "worst_depth_p90_frame": 72,
+      "worst_fifth_lpips": 0.3204296184213538,
+      "worst_fifth_frames": [
+        397,
+        277,
+        272,
+        222,
+        427,
+        327,
+        347,
+        182,
+        312,
+        322,
+        307,
+        392,
+        317,
+        267,
+        102,
+        342,
+        202,
+        162,
+        147
+      ]
+    },
+    "extra": {
+      "frames": 91,
+      "rgb_pixels": 27955200,
+      "measured_pixels": 21046156,
+      "coverage": 0.9865820627766895,
+      "psnr_db": 22.14271555890094,
+      "ssim": 0.7582546027152093,
+      "lpips_alex": 0.23163620243360708,
+      "center_psnr_db": 22.721120687631462,
+      "center_ssim": 0.766928595500988,
+      "center_lpips_alex": 0.19744413190490598,
+      "own_z_p50_m": 0.020295441150665283,
+      "own_z_p90_m": 0.09649920463562012,
+      "own_z_mae_m": 0.05105633661150932,
+      "own_z_pixels": 20763760,
+      "worst_psnr_frame": 70,
+      "worst_lpips_frame": 54,
+      "worst_depth_p90_frame": 70,
+      "worst_fifth_lpips": 0.29086050077488546,
+      "worst_fifth_frames": [
+        54,
+        65,
+        55,
+        70,
+        44,
+        56,
+        63,
+        36,
+        64,
+        20,
+        61,
+        75,
+        66,
+        14,
+        62,
+        19,
+        29,
+        35,
+        32
+      ]
+    }
+  },
+  "equal_weight_joint": {
+    "weights": {
+      "legacy": 0.5,
+      "extra": 0.5
+    },
+    "psnr_db": 22.00553487421392,
+    "ssim": 0.7515615676785563,
+    "lpips_alex": 0.23872354053533995,
+    "coverage": 0.9865113342358849,
+    "own_z_p50_m": 0.020513147115707397,
+    "own_z_p90_m": 0.09709125757217407
+  },
+  "gates": {
+    "psnr_db": {
+      "status": "PASS",
+      "threshold": 21.93,
+      "operator": ">=",
+      "value": 22.00553487421392
+    },
+    "lpips_alex": {
+      "status": "PASS",
+      "threshold": 0.243,
+      "operator": "<=",
+      "value": 0.23872354053533995
+    },
+    "coverage": {
+      "status": "FAILED",
+      "threshold": 0.99,
+      "operator": ">=",
+      "value": 0.9865113342358849
+    },
+    "own_z_p50_m": {
+      "status": "PASS",
+      "threshold": 0.0217,
+      "operator": "<=",
+      "value": 0.020513147115707397
+    },
+    "own_z_p90_m": {
+      "status": "PASS",
+      "threshold": 0.1002,
+      "operator": "<=",
+      "value": 0.09709125757217407
+    }
+  },
+  "projection": "640×480 fixed original RGB cameras, no image alignment; black background",
+  "depth": "Absolute optical z in metres, measured with predicted z > 0 and alpha >= 0.6. Pixels pooled per group; groups equally weighted.",
+  "resolution": [
+    640,
+    480
+  ],
+  "K_opencv": [
+    [
+      525.0,
+      0.0,
+      319.5
+    ],
+    [
+      0.0,
+      525.0,
+      239.5
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "rasterize_mode": "classic",
+  "gsplat": "1.5.3",
+  "torch": "2.7.0+cu128",
+  "torchmetrics": "1.7.4",
+  "weights_sha256": {
+    "alexnet": "7be5be791159472b1fbf3c69796f7cb30dca7ad8466c2df70058c37116cdee02",
+    "lpips_alex": "df73285e35b22355a2df87cdb6b70b343713b667eddbda73e1977e0c860835c0"
+  },
+  "inputs_sha256": {
+    "checkpoint": "8c42df43d8b5e24f0a04625eaaa84170be2a308e12f88ad0850d1eeb7807ce84",
+    "camera_archives": {
+      "legacy": "a82582a9032de8676b5d3d8b97a7203ef5fb3150d88104f5000dab6ce08969ef",
+      "extra": "9ef77fe14d7496a395f353329e4cf38edce3523be1fc98376ad378c91779531a"
+    },
+    "survey_protocol": "0d42171e32276d57e41b3c08424c546db6c9f676e4fba1a57db8b20e20fc2d80",
+    "tsdf": "d458d60651ba3684fec98a2b730be7d0d0c3ab7833905f431fc682937401de9c"
+  },
+  "render_sha256": "68d4f65d6a3a0c99ae75349bf9fd637b9ae6ca66a7be69474c4282f4bba6ced3",
+  "per_frame_sha256": "157623296090d4b2af830026e9718f2befa9f6aa32196c56453dfd1d2cdada8b",
+  "camera_ledger_sha256": "644da1acd7ee2d02f47a3c1ba6d3b98aa4dd03def81e2d8c0e25b0cae0564c2e",
+  "reopen_sha256": "b6e9112a097b567a0b37a831b50b93ce0e15d30d8742f7dd513891416088ad38",
+  "key_views": [
+    "extra_005",
+    "extra_029",
+    "extra_054",
+    "extra_056",
+    "extra_070",
+    "extra_078",
+    "legacy_072",
+    "legacy_087",
+    "legacy_392",
+    "legacy_397"
+  ],
+  "peak_allocated_gpu_mib": 835.56787109375,
+  "peak_reserved_gpu_mib": 882.0,
+  "seconds": 41.243938406929374,
+  "gaussians": 1497615,
+  "sh_degree": 3,
+  "renderer": "gsplat expected optical-z (RGB+ED), full INRIA PLY SH3",
+  "reopened_sha256": {
+    "cameras.npz": "7a585ac3beb402c3fc5e3e195a380bde48ac53fcb5243543efedfcd4d52b7322",
+    "cloud.ply": "c97c4501545930c0a10879663c3d632afa60dbc7e95d405db361cf2ed6248eb2",
+    "gaussians.ply": "c7a1e8d831519b8733a8c3d5e9c4457fae607d4fec54e6a91d6f1400b32016f5",
+    "preview.splat": "33d0cc1aba55367d5ab51accc19112b61a8d429cbb6b33ff789a87e2790553b4",
+    "scene.json": "6e97e4537e4e767df379e06d51aecbe314dc189a03eb6106f402adf3639db147"
+  }
+}

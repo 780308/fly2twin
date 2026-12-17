@@ -1,0 +1,1186 @@
+{
+  "schema": "fly2twin.phase12.check.v1",
+  "status": "PARTIAL",
+  "variant": "C1",
+  "recommended": "C0_RGB",
+  "end_to_end_lineage": "PASS",
+  "native_motion_and_media": "PASS",
+  "model": {
+    "numeric_status": "FAILED",
+    "failed_metrics": [
+      "coverage"
+    ],
+    "evidence_status": "PASS",
+    "recounted_depth_pixels": {
+      "legacy": {
+        "supported": 20857758,
+        "measured": 21106990
+      },
+      "extra": {
+        "supported": 20796634,
+        "measured": 21046156
+      }
+    },
+    "iteration": 50000,
+    "gaussians": 1497712,
+    "full_sh_degree": 3,
+    "initialization_points": 60000,
+    "full_checkpoint_fields_verified_n": 59,
+    "views": 182,
+    "resolution": [
+      640,
+      480
+    ],
+    "metrics": {
+      "weights": {
+        "legacy": 0.5,
+        "extra": 0.5
+      },
+      "psnr_db": 22.012560760581888,
+      "ssim": 0.7516902026894328,
+      "lpips_alex": 0.23838761915544887,
+      "coverage": 0.9881680134315318,
+      "own_z_p50_m": 0.020526915788650513,
+      "own_z_p90_m": 0.09566460251808162
+    },
+    "gates": {
+      "psnr_db": {
+        "status": "PASS",
+        "threshold": 21.93,
+        "operator": ">=",
+        "value": 22.012560760581888
+      },
+      "lpips_alex": {
+        "status": "PASS",
+        "threshold": 0.243,
+        "operator": "<=",
+        "value": 0.23838761915544887
+      },
+      "coverage": {
+        "status": "FAILED",
+        "threshold": 0.99,
+        "operator": ">=",
+        "value": 0.9881680134315318
+      },
+      "own_z_p50_m": {
+        "status": "PASS",
+        "threshold": 0.0217,
+        "operator": "<=",
+        "value": 0.020526915788650513
+      },
+      "own_z_p90_m": {
+        "status": "PASS",
+        "threshold": 0.1002,
+        "operator": "<=",
+        "value": 0.09566460251808162
+      }
+    },
+    "restart_sha256": "a8b750e73e8eebb216f8045431778f5eac4e492483655925c3614597883d6272",
+    "portable_checkpoint_sha256": "18f076e050db0d7f96fa05aa551a41cad6100799c92eac3e72c69c7a58e01710",
+    "identity_sha256": "6605fba5d7e5b815b7d38d65a4e5694d524fe83ae91921d9e5533b1ed19e7b03",
+    "scene_sha256": "a645c1c4e99b55198eb470a8f0f3602466e62a5e47d1b3d6610312228b1a300f",
+    "ply_sha256": "7f9201a7516b4310b021f26ec7b60a2b5eb51fdfc79ae809ac88034a9ca4fa86",
+    "cameras_sha256": "7a585ac3beb402c3fc5e3e195a380bde48ac53fcb5243543efedfcd4d52b7322",
+    "evaluation_sha256": "eb2203eeebe7dd2c62928255c7d7b7c36999e6b10dec89756ec99ace6c4d1ed7"
+  },
+  "motion": {
+    "dry": {
+      "states": 2408,
+      "solver_hz": 120,
+      "duration_s": 20.058333333333334,
+      "distance_m": 1.5171121611580691,
+      "distance_relative_delta": 1.0622687662831254e-07,
+      "clearance_m": 0.14509195219299376,
+      "recorded_clearance_m": 0.14509195219299376,
+      "terminal_error_m": 0.01379981845050872,
+      "terminal_peak_speed_m_s": 0.0007778379486379003,
+      "terminal_peak_yaw_rate_rad_s": 0.007123490795493126,
+      "non_support_positive_contacts": 0,
+      "guard_stops": 0,
+      "settled_support_fraction": 1.0,
+      "waypoints_reached": 2,
+      "trajectory_sha256": "0a2015359411246d2213b7877062574a4a1bdd24deb097934c81a07a8d20b59a",
+      "links_sha256": "1e24fcd80edf7a179097250ec0de22ca85febe1665ea25cc4f611ca38babc1a7",
+      "contacts_sha256": "9f289d93c5f5dbd9c036c090f0fa5630044c76f54e836c88360559390ee40bc5",
+      "physics_validation_sha256": "73eef3c8fb7ad8aaea534f725c7f6335f3eceb05ff58aaa6f1874a303ae1a1d2"
+    },
+    "C0_RGB": {
+      "states": 2408,
+      "solver_hz": 120,
+      "duration_s": 20.058333333333334,
+      "distance_m": 1.5171121611580691,
+      "distance_relative_delta": 1.0622687662831254e-07,
+      "clearance_m": 0.14509195219299376,
+      "recorded_clearance_m": 0.14509195219299376,
+      "terminal_error_m": 0.01379981845050872,
+      "terminal_peak_speed_m_s": 0.0007778379486379003,
+      "terminal_peak_yaw_rate_rad_s": 0.007123490795493126,
+      "non_support_positive_contacts": 0,
+      "guard_stops": 0,
+      "settled_support_fraction": 1.0,
+      "waypoints_reached": 2,
+      "trajectory_sha256": "0a2015359411246d2213b7877062574a4a1bdd24deb097934c81a07a8d20b59a",
+      "links_sha256": "1e24fcd80edf7a179097250ec0de22ca85febe1665ea25cc4f611ca38babc1a7",
+      "contacts_sha256": "9f289d93c5f5dbd9c036c090f0fa5630044c76f54e836c88360559390ee40bc5",
+      "physics_validation_sha256": "6ed2b4902ef5cee23fd4e64c42046f9a9364ed643506f3911bac1a031ea96511",
+      "native_frames": 602,
+      "ticks": [
+        0,
+        2404
+      ],
+      "fps": 30,
+      "movie": "media_C0_RGB/native_clean.mp4",
+      "movie_sha256": "7a0a8aa9448622972bb47a7586d4df5c260c7ba36c53418caeb3efac4949efd6",
+      "decoded_against_native_png": [
+        {
+          "index": 0,
+          "tick": 0,
+          "mean_absolute_8bit_error": 1.5846854102366255
+        },
+        {
+          "index": 301,
+          "tick": 1204,
+          "mean_absolute_8bit_error": 1.5559122620884773
+        },
+        {
+          "index": 601,
+          "tick": 2404,
+          "mean_absolute_8bit_error": 1.5600471000514404
+        }
+      ],
+      "native_frame_ledger_sha256": "a17e6d046313902f556f16f6f091c4814978316d167c41f1ab4b6c65f0e6a226",
+      "camera_plan_sha256": "a21465aec72fff8c23c29aeadc1e1165bc97f78796ec53d4d816ba827db48438",
+      "capture_receipt_sha256": "9f88adcdf9d2021558047da4063fb507179bfd8a80aca6fc4fb5903a3cd4c422",
+      "take_audit_sha256": "2093624d188e9486bbb48f2853513981453c0ae3d7fe431d352d6345e561559a",
+      "media_receipt_sha256": "0d9fa2bd8f49c70b68bc6509e98d61cb2aaea05d58a73ba0d9f89ef54a993a14",
+      "native_visible_cad_fraction_p05": 1.0,
+      "native_visible_cad_fraction_min": 1.0,
+      "shot_frames": {
+        "survey_275": 56,
+        "survey_transition": 109,
+        "survey_094": 437
+      }
+    },
+    "C0_H2": {
+      "states": 2408,
+      "solver_hz": 120,
+      "duration_s": 20.058333333333334,
+      "distance_m": 1.5171121611580691,
+      "distance_relative_delta": 1.0622687662831254e-07,
+      "clearance_m": 0.14509195219299376,
+      "recorded_clearance_m": 0.14509195219299376,
+      "terminal_error_m": 0.01379981845050872,
+      "terminal_peak_speed_m_s": 0.0007778379486379003,
+      "terminal_peak_yaw_rate_rad_s": 0.007123490795493126,
+      "non_support_positive_contacts": 0,
+      "guard_stops": 0,
+      "settled_support_fraction": 1.0,
+      "waypoints_reached": 2,
+      "trajectory_sha256": "0a2015359411246d2213b7877062574a4a1bdd24deb097934c81a07a8d20b59a",
+      "links_sha256": "1e24fcd80edf7a179097250ec0de22ca85febe1665ea25cc4f611ca38babc1a7",
+      "contacts_sha256": "9f289d93c5f5dbd9c036c090f0fa5630044c76f54e836c88360559390ee40bc5",
+      "physics_validation_sha256": "40cb6869040c2e64bc8fd11b7a0cf0239e89e94658b17c5503139af36757d1c7",
+      "native_frames": 602,
+      "ticks": [
+        0,
+        2404
+      ],
+      "fps": 30,
+      "movie": "media_C0_H2/native_clean.mp4",
+      "movie_sha256": "f18eae6a04096b6141d064bfae58a6e9c2993c4a86fc43ec35f22eca21099c65",
+      "decoded_against_native_png": [
+        {
+          "index": 0,
+          "tick": 0,
+          "mean_absolute_8bit_error": 1.4589938593106997
+        },
+        {
+          "index": 301,
+          "tick": 1204,
+          "mean_absolute_8bit_error": 1.40541891718107
+        },
+        {
+          "index": 601,
+          "tick": 2404,
+          "mean_absolute_8bit_error": 1.4062006494341563
+        }
+      ],
+      "native_frame_ledger_sha256": "54d5bf3c80ac99179caf3d2d782863407b2ebb279dd86378bf18c8631728b3f4",
+      "camera_plan_sha256": "a21465aec72fff8c23c29aeadc1e1165bc97f78796ec53d4d816ba827db48438",
+      "capture_receipt_sha256": "fc3971850aee7fcae035688c091419e924fd85cc0a7a4d0e8bfb61d467f75301",
+      "take_audit_sha256": "367d0046581996ae9175505e59dfdc9e2431dcc026d7286968c76dfef41cbada",
+      "media_receipt_sha256": "fbec8e95ca7f622c96b8a3883fbdd78697f25153a9ecf1aac1d7bdc20b0a64a9",
+      "native_visible_cad_fraction_p05": 1.0,
+      "native_visible_cad_fraction_min": 1.0,
+      "shot_frames": {
+        "survey_275": 56,
+        "survey_transition": 109,
+        "survey_094": 437
+      }
+    }
+  },
+  "appearance": {
+    "readback": {
+      "C0": {
+        "arms": {
+          "RGB": {
+            "scene": "C0/RGB/scene.usda",
+            "scene_sha256": "12948010caaaa175e7033a11d35d3c15c64a138e224bdb8a74ee359e7ad4d2cd",
+            "material": "/World/Looks/SurveyTexture",
+            "atlas_sha256": "4d19337ccc64d401e40ca56f4fc91238daa305869a9dd345ef79e43e2dc79c85",
+            "triangles": 601282,
+            "physics_prims": 20
+          },
+          "H2": {
+            "scene": "C0/H2/scene.usda",
+            "scene_sha256": "12948010caaaa175e7033a11d35d3c15c64a138e224bdb8a74ee359e7ad4d2cd",
+            "material": "/World/Looks/SurveyTexture",
+            "atlas_sha256": "e2b41fe398fb6f072a641b3af61ce90f89fa17519178f11713df8a80d611447a",
+            "triangles": 601282,
+            "physics_prims": 20
+          }
+        },
+        "source_cameras": 102,
+        "fusion_texels": null,
+        "geometry_sha256": "d458d60651ba3684fec98a2b730be7d0d0c3ab7833905f431fc682937401de9c",
+        "collision_sha256": "7f8a048ee312b830bfbd2cf8ef3be7cb3a06ae957155a3cf85ecfe89b94124ce",
+        "layout_sha256": "ce8eb8d3b0f7471ff388281f32bbf0efd397e3412e66d741476b34dc97f4165c",
+        "manifest_sha256": "1ab38e97fe4b5c74bbf628a019a974b41365ad7f6e9cad83356fa3ee1a2d8527"
+      },
+      "C1": {
+        "arms": {
+          "RGB": {
+            "scene": "C1/RGB/scene.usda",
+            "scene_sha256": "12948010caaaa175e7033a11d35d3c15c64a138e224bdb8a74ee359e7ad4d2cd",
+            "material": "/World/Looks/SurveyTexture",
+            "atlas_sha256": "1ec81a986a1b4c50b3bad1214c2ff449d23b62ac9b5b3aadf56ad182821ef70b",
+            "triangles": 601282,
+            "physics_prims": 20
+          },
+          "H2": {
+            "scene": "C1/H2/scene.usda",
+            "scene_sha256": "12948010caaaa175e7033a11d35d3c15c64a138e224bdb8a74ee359e7ad4d2cd",
+            "material": "/World/Looks/SurveyTexture",
+            "atlas_sha256": "89ac284440884336bb402f2df9877e352f528a0cb645e56e62b07d3b4719b2c2",
+            "triangles": 601282,
+            "physics_prims": 20
+          }
+        },
+        "source_cameras": 102,
+        "fusion_texels": {
+          "interior_texels": 14745600,
+          "first_hit_texels": 13903952,
+          "owned_texels": 2367353,
+          "fallback_owned_texels": 394297,
+          "fused_texels": 1973056,
+          "changed_RGB": 1944965,
+          "changed_H2": 1924277
+        },
+        "geometry_sha256": "d458d60651ba3684fec98a2b730be7d0d0c3ab7833905f431fc682937401de9c",
+        "collision_sha256": "7f8a048ee312b830bfbd2cf8ef3be7cb3a06ae957155a3cf85ecfe89b94124ce",
+        "layout_sha256": "ce8eb8d3b0f7471ff388281f32bbf0efd397e3412e66d741476b34dc97f4165c",
+        "manifest_sha256": "298a20606f645e97ccd14cabf2ceef6ce298fdf089c34c66b99d69d18cb9775c"
+      }
+    },
+    "scores": {
+      "C0": {
+        "fixed_views": 20,
+        "metrics": {
+          "C0_H2": {
+            "n": 20,
+            "psnr_db": 14.108108229324127,
+            "lpips_alex": 0.4683337137103081
+          },
+          "C0_RGB": {
+            "n": 20,
+            "psnr_db": 13.911899441104396,
+            "lpips_alex": 0.45075338780879975
+          }
+        },
+        "pairs": {
+          "C0_H2_vs_C0_RGB": {
+            "psnr_gain_db": 0.19620878821973164,
+            "lpips_change": 0.01758032590150832,
+            "lpips_relative_improvement": -0.039002093776753885,
+            "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+            "pass": false,
+            "n": 20,
+            "lower_lpips": 4,
+            "higher_psnr": 17,
+            "worst_lpips_change": {
+              "view": "legacy_312",
+              "region": "full",
+              "psnr_gain_db": 0.2073735116992541,
+              "lpips_change": 0.04854622483253479,
+              "lpips_relative_improvement": -0.10850455392588558,
+              "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+              "pass": false
+            },
+            "best_lpips_change": {
+              "view": "extra_078",
+              "region": "full",
+              "psnr_gain_db": 0.2446496384498129,
+              "lpips_change": -0.025688529014587402,
+              "lpips_relative_improvement": 0.05315514884618292,
+              "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+              "pass": false
+            },
+            "worst_psnr_change": {
+              "view": "extra_039",
+              "region": "full",
+              "psnr_gain_db": -0.7167064192484442,
+              "lpips_change": -0.016208648681640625,
+              "lpips_relative_improvement": 0.037330842560477154,
+              "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+              "pass": false
+            },
+            "roi": {
+              "psnr_gain_db": 0.22625172501227908,
+              "lpips_change": -0.0053740814328193665,
+              "lpips_relative_improvement": 0.010520187284907181,
+              "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+              "pass": false,
+              "n": 8,
+              "lower_lpips": 5,
+              "higher_psnr": 5,
+              "worst_lpips_change": {
+                "view": "extra_029",
+                "region": "毛绒玩具与椅背轮廓",
+                "psnr_gain_db": 0.1338266738016216,
+                "lpips_change": 0.026969939470291138,
+                "lpips_relative_improvement": -0.07646823866791151,
+                "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+                "pass": false
+              },
+              "best_lpips_change": {
+                "view": "extra_078",
+                "region": "两册蓝色书刊封面、细字与桌面边缘",
+                "psnr_gain_db": 0.626315561581718,
+                "lpips_change": -0.04352003335952759,
+                "lpips_relative_improvement": 0.11046969041343771,
+                "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+                "pass": true
+              },
+              "worst_psnr_change": {
+                "view": "extra_070",
+                "region": "桌沿和显示器遮挡边界",
+                "psnr_gain_db": -0.05553098887781083,
+                "lpips_change": -0.01739281415939331,
+                "lpips_relative_improvement": 0.024752477767108552,
+                "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+                "pass": false
+              }
+            },
+            "tail": {
+              "views": [
+                "extra_070",
+                "extra_056",
+                "extra_078",
+                "extra_029"
+              ],
+              "psnr_gain_db": 0.16196800703026604,
+              "lpips_change": 0.0027820318937301636,
+              "lpips_relative_improvement": -0.005150902668110141,
+              "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+              "pass": false,
+              "n": 4,
+              "lower_lpips": 2,
+              "higher_psnr": 3,
+              "worst_lpips_change": {
+                "view": "extra_029",
+                "region": "full",
+                "psnr_gain_db": 0.4051708916314727,
+                "lpips_change": 0.03379005193710327,
+                "lpips_relative_improvement": -0.0723014109860067,
+                "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+                "pass": false
+              },
+              "best_lpips_change": {
+                "view": "extra_078",
+                "region": "full",
+                "psnr_gain_db": 0.2446496384498129,
+                "lpips_change": -0.025688529014587402,
+                "lpips_relative_improvement": 0.05315514884618292,
+                "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+                "pass": false
+              },
+              "worst_psnr_change": {
+                "view": "extra_070",
+                "region": "full",
+                "psnr_gain_db": -0.04427030606777471,
+                "lpips_change": -0.008723556995391846,
+                "lpips_relative_improvement": 0.013731247446916983,
+                "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+                "pass": false
+              }
+            },
+            "center": {
+              "psnr_gain_db": 0.15946622541117783,
+              "lpips_change": 0.011599591374397256,
+              "lpips_relative_improvement": -0.02922297583671623,
+              "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+              "pass": false
+            }
+          }
+        },
+        "score_sha256": "64a45384eff22f05762db38a1c519e72fa1d00a7e293481162ea26db2257d4d2",
+        "decision_sha256": "8d80c6b06b545a75cc1f10235cb81bc8a7e8969a333a35ba4ae2c2faa99aea23"
+      },
+      "C1": {
+        "fixed_views": 20,
+        "metrics": {
+          "C0_H2": {
+            "n": 20,
+            "psnr_db": 14.108108229324127,
+            "lpips_alex": 0.4683337137103081
+          },
+          "C0_RGB": {
+            "n": 20,
+            "psnr_db": 13.911899441104396,
+            "lpips_alex": 0.45075338780879975
+          },
+          "C1_H2": {
+            "n": 20,
+            "psnr_db": 14.739818167428146,
+            "lpips_alex": 0.4612444877624512
+          },
+          "C1_RGB": {
+            "n": 20,
+            "psnr_db": 14.69038276886686,
+            "lpips_alex": 0.4524835512042046
+          }
+        },
+        "pairs": {
+          "C0_H2_vs_C0_RGB": {
+            "psnr_gain_db": 0.19620878821973164,
+            "lpips_change": 0.01758032590150832,
+            "lpips_relative_improvement": -0.039002093776753885,
+            "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+            "pass": false,
+            "n": 20,
+            "lower_lpips": 4,
+            "higher_psnr": 17,
+            "worst_lpips_change": {
+              "view": "legacy_312",
+              "region": "full",
+              "psnr_gain_db": 0.2073735116992541,
+              "lpips_change": 0.04854622483253479,
+              "lpips_relative_improvement": -0.10850455392588558,
+              "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+              "pass": false
+            },
+            "best_lpips_change": {
+              "view": "extra_078",
+              "region": "full",
+              "psnr_gain_db": 0.2446496384498129,
+              "lpips_change": -0.025688529014587402,
+              "lpips_relative_improvement": 0.05315514884618292,
+              "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+              "pass": false
+            },
+            "worst_psnr_change": {
+              "view": "extra_039",
+              "region": "full",
+              "psnr_gain_db": -0.7167064192484442,
+              "lpips_change": -0.016208648681640625,
+              "lpips_relative_improvement": 0.037330842560477154,
+              "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+              "pass": false
+            },
+            "roi": {
+              "psnr_gain_db": 0.22625172501227908,
+              "lpips_change": -0.0053740814328193665,
+              "lpips_relative_improvement": 0.010520187284907181,
+              "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+              "pass": false,
+              "n": 8,
+              "lower_lpips": 5,
+              "higher_psnr": 5,
+              "worst_lpips_change": {
+                "view": "extra_029",
+                "region": "毛绒玩具与椅背轮廓",
+                "psnr_gain_db": 0.1338266738016216,
+                "lpips_change": 0.026969939470291138,
+                "lpips_relative_improvement": -0.07646823866791151,
+                "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+                "pass": false
+              },
+              "best_lpips_change": {
+                "view": "extra_078",
+                "region": "两册蓝色书刊封面、细字与桌面边缘",
+                "psnr_gain_db": 0.626315561581718,
+                "lpips_change": -0.04352003335952759,
+                "lpips_relative_improvement": 0.11046969041343771,
+                "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+                "pass": true
+              },
+              "worst_psnr_change": {
+                "view": "extra_070",
+                "region": "桌沿和显示器遮挡边界",
+                "psnr_gain_db": -0.05553098887781083,
+                "lpips_change": -0.01739281415939331,
+                "lpips_relative_improvement": 0.024752477767108552,
+                "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+                "pass": false
+              }
+            },
+            "tail": {
+              "views": [
+                "extra_070",
+                "extra_056",
+                "extra_078",
+                "extra_029"
+              ],
+              "psnr_gain_db": 0.16196800703026604,
+              "lpips_change": 0.0027820318937301636,
+              "lpips_relative_improvement": -0.005150902668110141,
+              "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+              "pass": false,
+              "n": 4,
+              "lower_lpips": 2,
+              "higher_psnr": 3,
+              "worst_lpips_change": {
+                "view": "extra_029",
+                "region": "full",
+                "psnr_gain_db": 0.4051708916314727,
+                "lpips_change": 0.03379005193710327,
+                "lpips_relative_improvement": -0.0723014109860067,
+                "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+                "pass": false
+              },
+              "best_lpips_change": {
+                "view": "extra_078",
+                "region": "full",
+                "psnr_gain_db": 0.2446496384498129,
+                "lpips_change": -0.025688529014587402,
+                "lpips_relative_improvement": 0.05315514884618292,
+                "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+                "pass": false
+              },
+              "worst_psnr_change": {
+                "view": "extra_070",
+                "region": "full",
+                "psnr_gain_db": -0.04427030606777471,
+                "lpips_change": -0.008723556995391846,
+                "lpips_relative_improvement": 0.013731247446916983,
+                "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+                "pass": false
+              }
+            },
+            "center": {
+              "psnr_gain_db": 0.15946622541117783,
+              "lpips_change": 0.011599591374397256,
+              "lpips_relative_improvement": -0.02922297583671623,
+              "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+              "pass": false
+            }
+          },
+          "C1_RGB_vs_C0_RGB": {
+            "psnr_gain_db": 0.7784833277624639,
+            "lpips_change": 0.0017301633954048268,
+            "lpips_relative_improvement": -0.0038383813459849717,
+            "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+            "pass": false,
+            "n": 20,
+            "lower_lpips": 8,
+            "higher_psnr": 20,
+            "worst_lpips_change": {
+              "view": "legacy_257",
+              "region": "full",
+              "psnr_gain_db": 0.19208923936062483,
+              "lpips_change": 0.05215960741043091,
+              "lpips_relative_improvement": -0.13784109288336702,
+              "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+              "pass": false
+            },
+            "best_lpips_change": {
+              "view": "extra_039",
+              "region": "full",
+              "psnr_gain_db": 0.9600796635027269,
+              "lpips_change": -0.06618428230285645,
+              "lpips_relative_improvement": 0.15243189430249438,
+              "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+              "pass": true
+            },
+            "worst_psnr_change": {
+              "view": "legacy_257",
+              "region": "full",
+              "psnr_gain_db": 0.19208923936062483,
+              "lpips_change": 0.05215960741043091,
+              "lpips_relative_improvement": -0.13784109288336702,
+              "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+              "pass": false
+            },
+            "roi": {
+              "psnr_gain_db": 1.2576622518196174,
+              "lpips_change": -0.016873758286237717,
+              "lpips_relative_improvement": 0.033031709621554196,
+              "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+              "pass": true,
+              "n": 8,
+              "lower_lpips": 5,
+              "higher_psnr": 8,
+              "worst_lpips_change": {
+                "view": "extra_029",
+                "region": "毛绒玩具与椅背轮廓",
+                "psnr_gain_db": 0.4154548471868651,
+                "lpips_change": 0.023805350065231323,
+                "lpips_relative_improvement": -0.06749563499638218,
+                "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+                "pass": false
+              },
+              "best_lpips_change": {
+                "view": "extra_056",
+                "region": "暖气片浅色纵向纹理",
+                "psnr_gain_db": 4.732952850389907,
+                "lpips_change": -0.08254444599151611,
+                "lpips_relative_improvement": 0.16643164684906897,
+                "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+                "pass": true
+              },
+              "worst_psnr_change": {
+                "view": "extra_070",
+                "region": "桌沿和显示器遮挡边界",
+                "psnr_gain_db": 0.20423597353900114,
+                "lpips_change": 0.0005279779434204102,
+                "lpips_relative_improvement": -0.0007513886014230408,
+                "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+                "pass": false
+              }
+            },
+            "tail": {
+              "views": [
+                "extra_070",
+                "extra_056",
+                "extra_078",
+                "extra_029"
+              ],
+              "psnr_gain_db": 0.9547112061169951,
+              "lpips_change": -0.02807939052581787,
+              "lpips_relative_improvement": 0.05198869499098932,
+              "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+              "pass": false,
+              "n": 4,
+              "lower_lpips": 4,
+              "higher_psnr": 4,
+              "worst_lpips_change": {
+                "view": "extra_070",
+                "region": "full",
+                "psnr_gain_db": 0.4848699244338839,
+                "lpips_change": -0.004159986972808838,
+                "lpips_relative_improvement": 0.0065479953337570255,
+                "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+                "pass": false
+              },
+              "best_lpips_change": {
+                "view": "extra_056",
+                "region": "full",
+                "psnr_gain_db": 1.7168209790042432,
+                "lpips_change": -0.05565375089645386,
+                "lpips_relative_improvement": 0.09687480287119148,
+                "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+                "pass": true
+              },
+              "worst_psnr_change": {
+                "view": "extra_070",
+                "region": "full",
+                "psnr_gain_db": 0.4848699244338839,
+                "lpips_change": -0.004159986972808838,
+                "lpips_relative_improvement": 0.0065479953337570255,
+                "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+                "pass": false
+              }
+            },
+            "center": {
+              "psnr_gain_db": 1.1495493823975718,
+              "lpips_change": -0.0035877272486686818,
+              "lpips_relative_improvement": 0.009038600008616358,
+              "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+              "pass": true
+            }
+          },
+          "C1_H2_vs_C0_H2": {
+            "psnr_gain_db": 0.6317099381040183,
+            "lpips_change": -0.007089225947856881,
+            "lpips_relative_improvement": 0.015137124960946083,
+            "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+            "pass": false,
+            "n": 20,
+            "lower_lpips": 11,
+            "higher_psnr": 19,
+            "worst_lpips_change": {
+              "view": "extra_073",
+              "region": "full",
+              "psnr_gain_db": 0.29279574529256713,
+              "lpips_change": 0.025233328342437744,
+              "lpips_relative_improvement": -0.059165957684694896,
+              "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+              "pass": false
+            },
+            "best_lpips_change": {
+              "view": "legacy_197",
+              "region": "full",
+              "psnr_gain_db": 0.8273335053597215,
+              "lpips_change": -0.05375674366950989,
+              "lpips_relative_improvement": 0.11815224252710943,
+              "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+              "pass": true
+            },
+            "worst_psnr_change": {
+              "view": "legacy_257",
+              "region": "full",
+              "psnr_gain_db": -0.03099827488017226,
+              "lpips_change": 0.024939119815826416,
+              "lpips_relative_improvement": -0.06062443564269213,
+              "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+              "pass": false
+            },
+            "roi": {
+              "psnr_gain_db": 0.9885617029877114,
+              "lpips_change": -0.013013526797294617,
+              "lpips_relative_improvement": 0.025745853930014512,
+              "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+              "pass": false,
+              "n": 8,
+              "lower_lpips": 5,
+              "higher_psnr": 8,
+              "worst_lpips_change": {
+                "view": "extra_078",
+                "region": "两册蓝色书刊封面、细字与桌面边缘",
+                "psnr_gain_db": 0.6246240135286705,
+                "lpips_change": 0.02934807538986206,
+                "lpips_relative_improvement": -0.08374768149010557,
+                "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+                "pass": false
+              },
+              "best_lpips_change": {
+                "view": "extra_056",
+                "region": "暖气片浅色纵向纹理",
+                "psnr_gain_db": 3.952681268554638,
+                "lpips_change": -0.07527470588684082,
+                "lpips_relative_improvement": 0.15388638362002577,
+                "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+                "pass": true
+              },
+              "worst_psnr_change": {
+                "view": "extra_029",
+                "region": "毛绒玩具与椅背轮廓",
+                "psnr_gain_db": 0.247565703860813,
+                "lpips_change": 0.00945308804512024,
+                "lpips_relative_improvement": -0.024898523717309173,
+                "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+                "pass": false
+              }
+            },
+            "tail": {
+              "views": [
+                "extra_070",
+                "extra_056",
+                "legacy_142",
+                "extra_029"
+              ],
+              "psnr_gain_db": 0.8104137114979508,
+              "lpips_change": -0.031139470636844635,
+              "lpips_relative_improvement": 0.05618843845101436,
+              "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+              "pass": false,
+              "n": 4,
+              "lower_lpips": 4,
+              "higher_psnr": 4,
+              "worst_lpips_change": {
+                "view": "extra_070",
+                "region": "full",
+                "psnr_gain_db": 0.6785505780962602,
+                "lpips_change": -0.005629122257232666,
+                "lpips_relative_improvement": 0.00898383564054574,
+                "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+                "pass": false
+              },
+              "best_lpips_change": {
+                "view": "extra_056",
+                "region": "full",
+                "psnr_gain_db": 1.3625658684786828,
+                "lpips_change": -0.04794079065322876,
+                "lpips_relative_improvement": 0.08177649887351973,
+                "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+                "pass": true
+              },
+              "worst_psnr_change": {
+                "view": "extra_029",
+                "region": "full",
+                "psnr_gain_db": 0.5950351599210766,
+                "lpips_change": -0.04105579853057861,
+                "lpips_relative_improvement": 0.081924828241433,
+                "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+                "pass": false
+              }
+            },
+            "center": {
+              "psnr_gain_db": 0.9825885846535041,
+              "lpips_change": -0.008574937283992778,
+              "lpips_relative_improvement": 0.02098955486288701,
+              "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+              "pass": false
+            }
+          },
+          "C1_H2_vs_C1_RGB": {
+            "psnr_gain_db": 0.04943539856128609,
+            "lpips_change": 0.008760936558246613,
+            "lpips_relative_improvement": -0.019361889586772683,
+            "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+            "pass": false,
+            "n": 20,
+            "lower_lpips": 5,
+            "higher_psnr": 16,
+            "worst_lpips_change": {
+              "view": "legacy_427",
+              "region": "full",
+              "psnr_gain_db": 0.031803829603376244,
+              "lpips_change": 0.025309115648269653,
+              "lpips_relative_improvement": -0.054482964758936686,
+              "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+              "pass": false
+            },
+            "best_lpips_change": {
+              "view": "extra_070",
+              "region": "full",
+              "psnr_gain_db": 0.1494103475946016,
+              "lpips_change": -0.010192692279815674,
+              "lpips_relative_improvement": 0.01614947517156899,
+              "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+              "pass": false
+            },
+            "worst_psnr_change": {
+              "view": "extra_039",
+              "region": "full",
+              "psnr_gain_db": -0.8241881776324949,
+              "lpips_change": -0.0023356080055236816,
+              "lpips_relative_improvement": 0.006346676065070557,
+              "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+              "pass": false
+            },
+            "roi": {
+              "psnr_gain_db": -0.04284882381962696,
+              "lpips_change": -0.0015138499438762665,
+              "lpips_relative_improvement": 0.0030647131014544995,
+              "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+              "pass": false,
+              "n": 8,
+              "lower_lpips": 4,
+              "higher_psnr": 3,
+              "worst_lpips_change": {
+                "view": "extra_056",
+                "region": "暖气片斜边与后方地板",
+                "psnr_gain_db": -0.17622140055750357,
+                "lpips_change": 0.021301448345184326,
+                "lpips_relative_improvement": -0.04575894400486758,
+                "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+                "pass": false
+              },
+              "best_lpips_change": {
+                "view": "extra_070",
+                "region": "桌沿和显示器遮挡边界",
+                "psnr_gain_db": -0.0033786334566450194,
+                "lpips_change": -0.01481616497039795,
+                "lpips_relative_improvement": 0.021069703598108717,
+                "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+                "pass": false
+              },
+              "worst_psnr_change": {
+                "view": "extra_056",
+                "region": "暖气片浅色纵向纹理",
+                "psnr_gain_db": -0.65441508292297,
+                "lpips_change": 0.00046136975288391113,
+                "lpips_relative_improvement": -0.0011159788257417193,
+                "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+                "pass": false
+              }
+            },
+            "tail": {
+              "views": [
+                "extra_070",
+                "extra_056",
+                "legacy_312",
+                "extra_085"
+              ],
+              "psnr_gain_db": -0.029627581946071402,
+              "lpips_change": 0.012042947113513947,
+              "lpips_relative_improvement": -0.023056918447785707,
+              "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+              "pass": false,
+              "n": 4,
+              "lower_lpips": 1,
+              "higher_psnr": 2,
+              "worst_lpips_change": {
+                "view": "legacy_312",
+                "region": "full",
+                "psnr_gain_db": -0.030305559538145843,
+                "lpips_change": 0.023627817630767822,
+                "lpips_relative_improvement": -0.05016999382318124,
+                "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+                "pass": false
+              },
+              "best_lpips_change": {
+                "view": "extra_070",
+                "region": "full",
+                "psnr_gain_db": 0.1494103475946016,
+                "lpips_change": -0.010192692279815674,
+                "lpips_relative_improvement": 0.01614947517156899,
+                "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+                "pass": false
+              },
+              "worst_psnr_change": {
+                "view": "extra_056",
+                "region": "full",
+                "psnr_gain_db": -0.31193330641800543,
+                "lpips_change": 0.01946312189102173,
+                "lpips_relative_improvement": -0.03751292555831921,
+                "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+                "pass": false
+              }
+            },
+            "center": {
+              "psnr_gain_db": -0.0074945723328898595,
+              "lpips_change": 0.006612381339073159,
+              "lpips_relative_improvement": -0.01681058790787295,
+              "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+              "pass": false
+            }
+          },
+          "C1_H2_vs_C0_RGB": {
+            "psnr_gain_db": 0.82791872632375,
+            "lpips_change": 0.01049109995365144,
+            "lpips_relative_improvement": -0.023274589248570544,
+            "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+            "pass": false,
+            "n": 20,
+            "lower_lpips": 6,
+            "higher_psnr": 20,
+            "worst_lpips_change": {
+              "view": "legacy_257",
+              "region": "full",
+              "psnr_gain_db": 0.2221564232424562,
+              "lpips_change": 0.05790597200393677,
+              "lpips_relative_improvement": -0.15302688923038343,
+              "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+              "pass": false
+            },
+            "best_lpips_change": {
+              "view": "extra_039",
+              "region": "full",
+              "psnr_gain_db": 0.13589148587023203,
+              "lpips_change": -0.06851989030838013,
+              "lpips_relative_improvement": 0.15781113451244191,
+              "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+              "pass": true
+            },
+            "worst_psnr_change": {
+              "view": "extra_039",
+              "region": "full",
+              "psnr_gain_db": 0.13589148587023203,
+              "lpips_change": -0.06851989030838013,
+              "lpips_relative_improvement": 0.15781113451244191,
+              "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+              "pass": true
+            },
+            "roi": {
+              "psnr_gain_db": 1.2148134279999905,
+              "lpips_change": -0.018387608230113983,
+              "lpips_relative_improvement": 0.03599519000976808,
+              "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+              "pass": true,
+              "n": 8,
+              "lower_lpips": 7,
+              "higher_psnr": 8,
+              "worst_lpips_change": {
+                "view": "extra_029",
+                "region": "毛绒玩具与椅背轮廓",
+                "psnr_gain_db": 0.3813923776624346,
+                "lpips_change": 0.03642302751541138,
+                "lpips_relative_improvement": -0.10327070863931453,
+                "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+                "pass": false
+              },
+              "best_lpips_change": {
+                "view": "extra_056",
+                "region": "暖气片浅色纵向纹理",
+                "psnr_gain_db": 4.078537767466937,
+                "lpips_change": -0.0820830762386322,
+                "lpips_relative_improvement": 0.16550140221714413,
+                "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+                "pass": true
+              },
+              "worst_psnr_change": {
+                "view": "extra_070",
+                "region": "桌沿和显示器遮挡边界",
+                "psnr_gain_db": 0.20085734008235612,
+                "lpips_change": -0.014288187026977539,
+                "lpips_relative_improvement": 0.020334146531804657,
+                "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+                "pass": false
+              }
+            },
+            "tail": {
+              "views": [
+                "extra_070",
+                "extra_056",
+                "extra_078",
+                "extra_029"
+              ],
+              "psnr_gain_db": 0.9736645445358771,
+              "lpips_change": -0.022083938121795654,
+              "lpips_relative_improvement": 0.04088817818742434,
+              "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+              "pass": false,
+              "n": 4,
+              "lower_lpips": 4,
+              "higher_psnr": 4,
+              "worst_lpips_change": {
+                "view": "extra_029",
+                "region": "full",
+                "psnr_gain_db": 1.0002060515525493,
+                "lpips_change": -0.007265746593475342,
+                "lpips_relative_improvement": 0.015546697932068152,
+                "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+                "pass": true
+              },
+              "best_lpips_change": {
+                "view": "extra_056",
+                "region": "full",
+                "psnr_gain_db": 1.4048876725862378,
+                "lpips_change": -0.03619062900543213,
+                "lpips_relative_improvement": 0.06299593458145611,
+                "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+                "pass": true
+              },
+              "worst_psnr_change": {
+                "view": "extra_070",
+                "region": "full",
+                "psnr_gain_db": 0.6342802720284855,
+                "lpips_change": -0.014352679252624512,
+                "lpips_relative_improvement": 0.02259172381725996,
+                "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+                "pass": false
+              }
+            },
+            "center": {
+              "psnr_gain_db": 1.142054810064682,
+              "lpips_change": 0.003024654090404477,
+              "lpips_relative_improvement": -0.007620043719247642,
+              "threshold": "LPIPS reduction >=10% with PSNR decline <=0.2 dB, or PSNR +1 dB with LPIPS increase <=2% relative.",
+              "pass": true
+            }
+          }
+        },
+        "score_sha256": "28a48b589f15301ea2dc78c9282b9abc2e6c02f46e09b5c867ee25e843dbd8df",
+        "decision_sha256": "113938e36033480ee772318637d7d7e96f254a3c6d03ba8665112284f2dafb85"
+      }
+    }
+  },
+  "navigation": {
+    "depth_frames": 1268,
+    "withheld_legacy_depth": 91,
+    "extra_development_depth": 91,
+    "raw_manifest_sha256": "92d57c2113c7e761b1b622722584e653a946b4a27dc34684ad2c21bb3e88b572",
+    "engineering_depth_manifest_sha256": "b7a8ecaf462cd0cfea4a8aee3a3b2cfdea56ddddfe7da5287642fa1ad012bcde",
+    "survey_surface_sha256": "d458d60651ba3684fec98a2b730be7d0d0c3ab7833905f431fc682937401de9c",
+    "costmap_sha256": "ec8f499d4dfacbe31ad7ad18a4d52e8dffa290ad3d7fa2e76d5e69a60a4517c0",
+    "map_summary_sha256": "9e93ce4d5b4121550a55d017f9b3af8edf015982020b9b8b1029bda7820f7dee",
+    "observed_map_sha256": "003300260eec5ac739ccef4555dc52ef8fe0cdd502120260e96b173183a09536",
+    "state_counts": {
+      "unknown": 49464,
+      "free": 2688,
+      "occupied": 2358
+    },
+    "route_sha256": "6818cc239fdd5c96a5ff823016f3ba2f327edab9e63a47375c6542fbf9eb3f77",
+    "planned_clearance_m": 0.14240284721872382,
+    "package_receipt_sha256": "53556d2b94b8faa44acedddc3e48c5feb28be20c5802167166f29c541601c285",
+    "usd_readback_sha256": "798889e4b41f729fcc3f27bea37fcf4796c210a90de06710ca5231110f25102e"
+  },
+  "pair": {
+    "file": "pair/native_old_new.mp4",
+    "sha256": "07dadf67a091350d7ad47e33f45ae8322536b32513d2b1a30d1deae73b78bc8a",
+    "frames": 602,
+    "same_solved_ticks_and_live_cameras": true
+  },
+  "witness": {
+    "face": 434789,
+    "slot": 81,
+    "frame_id": 273,
+    "barycentric": [
+      0.19631138443946838,
+      0.43982794880867004,
+      0.36386069655418396
+    ],
+    "world_xyz_m": [
+      -1.9575923195412048,
+      -0.4465965555334262,
+      0.0036253730172584042
+    ],
+    "source_pixel_xy": [
+      458.0775828452338,
+      308.16966012784656
+    ],
+    "source_optical_z_m": 1.5813493738034776,
+    "atlas_uv": [
+      0.29377344250679016,
+      0.1327287256717682
+    ],
+    "atlas_pixel_xy": [
+      1203,
+      3552
+    ],
+    "atlas_slot_pixel_xy": [
+      229,
+      154
+    ],
+    "native_pixel_xy": [
+      967,
+      533
+    ],
+    "native_optical_z_m": 2.239854574203491,
+    "arm": "C0_H2",
+    "native_tick": 412,
+    "native_index": 103,
+    "native_file": "film_C0_H2/frames/000103.png",
+    "native_sha256": "b1f89815e96487f97d7ca67d056a0de4e41ec5108b981f43d5effa738064a666",
+    "raw_inputs": {
+      "rgb": {
+        "file": "rgb/1305031938.168914.png",
+        "sha256": "5c50c4f189865d28cae61358ba5080d879603a827f44b5a83fbf19190290aecc"
+      },
+      "depth": {
+        "file": "depth/1305031938.168307.png",
+        "sha256": "bd0dcce5c3c701ad24d9bd736b4544f6ed12a0f91bf2f90a812733ae79e3d95c"
+      }
+    },
+    "h2_source": {
+      "file": "H2/273.png",
+      "sha256": "868fb376488cb1f0a19054de89e6eb7494841f783ee5082d75d8b8b504f41155"
+    },
+    "atlas_rgb8": [
+      202,
+      158,
+      101
+    ],
+    "native_h2_rgb8": [
+      213,
+      181,
+      116
+    ],
+    "native_photo_rgb8": [
+      215,
+      178,
+      131
+    ],
+    "same_tick_frame_fraction_pixels_changed": 0.9051441936728395,
+    "model_sha256": "7f9201a7516b4310b021f26ec7b60a2b5eb51fdfc79ae809ac88034a9ca4fa86"
+  },
+  "lineage": {
+    "source_manifest_sha256": "7d1434afcb2ea37b8bacb37543b23353f1535182cb259e06ef63d852b65605f3",
+    "camera_plan_sha256": "a21465aec72fff8c23c29aeadc1e1165bc97f78796ec53d4d816ba827db48438",
+    "recommended_scene_sha256": "12948010caaaa175e7033a11d35d3c15c64a138e224bdb8a74ee359e7ad4d2cd",
+    "recommended_native_ledger_sha256": "a17e6d046313902f556f16f6f091c4814978316d167c41f1ab4b6c65f0e6a226",
+    "recommended_movie_sha256": "7a0a8aa9448622972bb47a7586d4df5c260c7ba36c53418caeb3efac4949efd6"
+  }
+}

@@ -12,6 +12,12 @@
 
 </div>
 
+## TUM 实测 RGB-D → Isaac Sim 5
+
+**[在已配置服务器上一条命令复跑](study/phase12/reproduce.md)** · [观看原生轮驱和同帧对照](https://780308.github.io/fly2twin/showcase/phase12/) · [结题报告与适用范围](study/phase12/README.md)
+
+从 Freiburg1 Room 的实测 RGB-D 和动捕位姿重新训练完整 SH3 高斯，构建视觉网格与碰撞层。仿真使用真值定位和轮关节驱动。影片对比原始训练照片与本轮高斯渲染图烘焙到同一表面后的效果。
+
 **研究与教学**　[Phase VI 机器人动力学与跨场景验证](study/phase6/2026-12-08/final_report.md) · [各阶段报告、教程与复现入口](study/README.md)
 
 **2026-11-29 研究周报**　[视频、交互三维场景与仿真回放](https://780308.github.io/fly2twin/weekly/2026-11-29/) · [实验结果与下一步](reports/weekly/2026-11-29/README.md)
