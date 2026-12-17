@@ -12,7 +12,11 @@
 | 静态对照 | `evidence/native` 含开发相机和隐车原图。查 `evidence/score_C*` 中的逐机位表。3 个训练机位单列，20 个开发机位整图等权。 |
 | 完整性 | [manifest.json](manifest.json) 记录入口与摘要。在解压后的本目录用 `sha256sum -c SHA256SUMS` 检查全部文件。 |
 
-离线打开只需本地文件。审计记录中的原服务器路径用于追查来源。重建及重新启动轮驱请使用研究分支中的 [服务器指南](https://github.com/780308/fly2twin/blob/research/phase9-tum-3dgs-long-patrol-s20-metric-2026-12-11/study/phase12/reproduce.md)。需要原始数据、已配置的 Python 和 Isaac 环境及 GPU。
+## 交互查看
+
+影片、阶段对照和证据图可直接在本地打开。要查看三维内容，在当前解压目录中运行 `python3 -m http.server 8090 --bind 127.0.0.1`。点页面下方的“进入 3D 查看器”，或打开 [本机查看器](http://127.0.0.1:8090/viewer/index.html?manifest=../model/export/scene.json&quality=high&allowSoftware=1&benchmark=1)。按 V 切换 50k 高斯与 60,000 个初始化点，按 H 隐藏界面。首次加载约 354 MB，需 WebGL 2。软件渲染可能需要几分钟。结束时在终端按 Ctrl+C。此处仅查看重建内容，物理结论请查实走记录。
+
+模型页给出五项复现门各自的结果，`manifest.json` 的 `model_numeric` 为数值结论。正确记录的一项未达标会保留在包中。审计记录中的原服务器路径用于追查来源。重建及重新启动轮驱请使用研究分支中的 [服务器指南](https://github.com/780308/fly2twin/blob/research/phase9-tum-3dgs-long-patrol-s20-metric-2026-12-11/study/phase12/reproduce.md)。需要原始数据、已配置的 Python 和 Isaac 环境及 GPU。
 
 本轮以 TUM RGB-D Freiburg1 Room 的实测深度和动捕位姿建图。仿真读真值定位，轮关节和接触决定车体运动。照片和高斯两路分别把训练照片、H2 渲染图烘焙到同一网格。完整 3DGS 直接在 Isaac 中显示、无动捕建图和实车导航都未在此验证。
 

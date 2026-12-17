@@ -102,6 +102,9 @@
     .offline-links a:nth-child(odd) { padding-right: 15px; border-right: 1px solid var(--line); }
     .offline-links a:nth-child(even) { padding-left: 15px; }
     .offline-links a:nth-last-child(-n+2) { border-bottom: 0; }
+    .inspect { margin: 18px 0 2px; font-size: 14px; line-height: 1.8; overflow-wrap: anywhere; }
+    .inspect a { color: var(--forest); font-weight: 650; }
+    .inspect code { white-space: normal; }
     footer { padding: 22px 0 35px; margin-top: 62px; border-top: 1px solid var(--line); color: var(--muted); font-size: 12px; }
     dialog { color: var(--white); background: var(--forest); padding: 14px; border: 0; border-radius: 9px; width: min(96vw, 1260px); }
     dialog::backdrop { background: rgba(14, 24, 19, .78); }
@@ -212,6 +215,11 @@
           <a data-link="manifest.json">交付文件清单 <span>↗</span></a>
           <a data-link="SHA256SUMS">SHA-256 校验 <span>↗</span></a>
         </div>
+        <p class="inspect">
+          <a id="inspect">进入 3D 查看器 ↗</a>　按 V 在完整高斯和 60,000 个初始化点之间切换，按 H 隐藏界面。
+          需要 WebGL 2，首次加载约 354 MB。<span id="serve">
+          请先在解压目录运行 <code>python3 -m http.server 8090 --bind 127.0.0.1</code>，再点此链接。影片可直接离线播放。</span>
+        </p>
       </section>
     </main>
     <footer>Fly2Twin · TUM RGB-D Freiburg1 Room · Isaac Sim 5　实测深度与动捕建图，仿真真值定位。
@@ -247,6 +255,12 @@
       for (const link of document.querySelectorAll("[data-link]")) link.href = url(link.dataset.link);
       for (const item of document.querySelectorAll("[data-offline]")) item.hidden = !cfg.offline;
       $("report").hidden = cfg.offline;
+      if (cfg.offline) {
+        const local = location.protocol === "file:";
+        $("serve").hidden = !local;
+        $("inspect").href = (local ? "http://127.0.0.1:8090/" : "") +
+          "viewer/index.html?manifest=../model/export/scene.json&quality=high&allowSoftware=1&benchmark=1";
+      }
 
       const figures = (target, item) => {
         const trigger = create("button", null, "zoom");
@@ -332,18 +346,23 @@
 
       figures($("fixed"), {label: "固定机位 extra 056 · 暖气片", file: "images/fixed_camera.webp",
                            detail: "实拍、直接高斯、实测光轴深度、模型深度、覆盖与绝对误差"});
-      $("model-gate").textContent = "高斯复现门 " + (cfg.modelGate === "PASS" ? "通过" : "未通过") +
-        " · 训练 " + cfg.trainFrames + " 帧 · 评价 " + cfg.devFrames + " 机位";
+      const gates = Object.values(cfg.gates);
+      const passed = gates.filter(g => g.status === "PASS").length;
+      $("model-gate").textContent = "训练 " + cfg.trainFrames + " 帧 · 评价 " + cfg.devFrames +
+        " 机位 · 高斯复现 " + passed + "/" + gates.length + " 项达标";
       const metrics = [
         ["整图 PSNR", cfg.model.psnr_db.toFixed(2) + " dB"],
         ["整图 LPIPS", cfg.model.lpips_alex.toFixed(4)],
-        ["实测深度有预测覆盖", (cfg.model.coverage * 100).toFixed(2) + "%"],
+        ["实测深度覆盖率（要求 ≥99%）", (cfg.model.coverage * 100).toFixed(2) + "%"],
         ["绝对光轴深度误差 P50", (cfg.model.own_z_p50_m * 1000).toFixed(1) + " mm"],
         ["绝对光轴深度误差 P90", (cfg.model.own_z_p90_m * 1000).toFixed(1) + " mm"],
       ];
-      for (const [label, value] of metrics) {
+      for (const [index, [label, value]] of metrics.entries()) {
+        const key = ["psnr_db", "lpips_alex", "coverage", "own_z_p50_m", "own_z_p90_m"][index];
+        const failed = cfg.gates[key].status !== "PASS";
         const row = create("div", null, "kpi");
-        row.append(create("span", label), create("strong", value));
+        if (failed) row.style.color = "#91401c";
+        row.append(create("span", label), create("strong", value + (failed ? " 未达标" : "")));
         $("model-metrics").append(row);
       }
 

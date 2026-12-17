@@ -87,6 +87,17 @@ def attach_model(run, output):
     return model["gaussian_count"]
 
 
+def attach_inspector(output):
+    # Only code and bundled libraries. Both representations are opened from
+    # the newly generated scene manifest, without duplicating the heavy PLYs.
+    viewer = REPO / "viewer"
+    publish_file(viewer / "index.html", output / "viewer/index.html", viewer)
+    for folder in ("src", "vendor"):
+        for source in sorted((viewer / folder).rglob("*")):
+            if source.is_file() and source.suffix not in {".map", ".ts"}:
+                publish_file(source, output / source.relative_to(REPO), viewer)
+
+
 def attach_take(run, output, arm, name):
     take = run / f"film_{arm}"
     audit = run / f"audit_{arm}"
@@ -243,6 +254,7 @@ def build(run, raw, variant):
     output.mkdir()
     attach_scene(run, arm, output)
     count = attach_model(run, output)
+    attach_inspector(output)
     attach_evidence(run, output, variant)
     clips = [
         attach_take(run, output, arm, "main"),
@@ -255,8 +267,11 @@ def build(run, raw, variant):
     trace, stages = build_witness(run, raw, output / "images", output / "evidence/witness")
     evaluation = read(run / "evaluate/evaluation.json")
     survey = read(run / "survey/survey.json")
+    if checks["model"]["numeric_status"] != evaluation["status"]:
+        raise ValueError("Model audit and original numerical report disagree")
     delivery = {
         "run": run.name, "recommended": arm, "comparison": comparison,
+        "acceptance": checks["status"], "gates": evaluation["gates"],
         "clips": clips, "stages": stages, "fullGaussians": count, "modelGate": evaluation["status"],
         "model": evaluation["equal_weight_joint"], "devFrames": evaluation["frames"],
         "trainFrames": survey["train_frames"], "triangles": survey["training_surface"]["triangles"],
@@ -269,7 +284,9 @@ def build(run, raw, variant):
     manifest = output / "manifest.json"
     write(manifest, {
         "schema": "fly2twin.phase12.delivery.v1", "run": run.name, "recommended": arm,
+        "acceptance": checks["status"], "model_numeric": evaluation["status"],
         "entry": "index.html", "online_entry": "online/index.html", "scene": "scene/scene.usda",
+        "inspector": "viewer/index.html?manifest=../model/export/scene.json&quality=high&allowSoftware=1&benchmark=1",
         "model": "model/export/scene.json", "main_movie": "media/main.mp4", "h2_movie": "media/h2.mp4",
         "paired_movie": "media/pair.mp4", "pipeline": "images/pipeline.webp",
         "trace": "evidence/witness/trace.json", "products": products, "seconds": perf_counter() - start,
