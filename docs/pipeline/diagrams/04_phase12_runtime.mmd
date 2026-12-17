@@ -1,0 +1,35 @@
+flowchart TB
+    R["TUM Freiburg1 Room<br/>RGB-D · 动捕 · 加速度"] --> A["按时间插值和配对<br/>训练侧定地面，米制 Z 向上"]
+    A --> T["外观训练<br/>362 对 RGB-D"]
+    A --> X["工程地图<br/>1,268 帧实测深度"]
+    T --> G["60,000 点初始化<br/>H2 classic · 50k · SH3"]
+    G -.-> Z["完整高斯原生显示<br/>本轮未验证"]
+    T --> S["视觉 TSDF<br/>601,282 个三角面"]
+    G --> E["182 个开发机位<br/>重开完整模型并评分"]
+    G -->|训练视角| GS["H2 渲染图"]
+    T --> RGB["原始训练照片"]
+    S --> L["选 102 个来源<br/>面片分配 · 4K UV 图集"]
+    RGB --> B["C0 单源纹理<br/>C1 可见性约束多视角融合"]
+    GS --> B
+    L --> B
+    X --> M["自由 · 占据 · 未知<br/>复验固定航点和净距"]
+    M --> C["支撑面与低位障碍"]
+    S -->|低位障碍| C
+    B --> U["组合并重开 USD<br/>几何 · 变换 · 材质 · 碰撞"]
+    C --> U
+    U --> D["Isaac 5 隐车采集<br/>20 个开发机位 × 4 种纹理"]
+    U --> P["真值反馈 · 轮关节驱动<br/>120 Hz PhysX 接触"]
+    P --> F["两段原生实走<br/>1080p30 · 每 4 tick 取帧"]
+    E --> Q["模型 · 场景 · 影片<br/>校验、离线包与恢复演练"]
+    F --> Q
+    D --> Q
+    classDef provided fill:#eef4f8,stroke:#587584,color:#152d3d
+    classDef reused fill:#ddf2ef,stroke:#168172,color:#083f36
+    classDef local fill:#fff0d6,stroke:#c69242,color:#573605
+    classDef final fill:#17354b,stroke:#17354b,color:#fff
+    classDef open fill:#fafafa,stroke:#8a969d,stroke-dasharray:4 3,color:#58626b
+    class R,T,X,GS,RGB provided
+    class G,E,S reused
+    class A,L,B,M,C,U,P local
+    class D,F,Q final
+    class Z open
