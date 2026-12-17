@@ -5,7 +5,6 @@ from pathlib import Path
 
 import cv2
 import numpy as np
-import open3d as o3d
 
 from scripts.phase9.visual.input_data import Survey, digest
 
@@ -25,6 +24,9 @@ def project(xyz, pose, K):
 
 
 def run(survey_dir, config, out, *, raw=None):
+    # Tile coordinates are also used in the separate CUDA rendering environment.
+    import open3d as o3d
+
     out.mkdir(parents=True, exist_ok=True)
     survey = Survey(survey_dir, json.loads(config.read_text()))
     if raw is not None:
