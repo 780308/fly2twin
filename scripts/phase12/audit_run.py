@@ -5,10 +5,12 @@ GPU. The compact CSV and JSON can be checked into study/phase12.
 """
 import argparse
 import csv
+import hashlib
 from pathlib import Path
 import re
+import subprocess
 
-from .runtime import fingerprint, read, sha, write
+from .runtime import REPO, fingerprint, read, sha, write
 from .runner import validate_stage
 
 
@@ -53,6 +55,27 @@ def audit_open(path, work, allow):
     return len(resolved)
 
 
+def code_equivalence(digests, commits):
+    """Prove which source bytes the actual stages used, even across packaging fixes."""
+    def git(*args):
+        return subprocess.check_output(["git", *args], cwd=REPO)
+
+    target = git("rev-parse", "HEAD").decode().strip()
+    # The driver and binding policy run above stage tracing.
+    for name in ("__main__.py", "runner.py", "runtime.py", "stages.py", "server.json"):
+        rel = "scripts/phase12/" + name
+        actual = git("show", target + ":" + rel)
+        for commit in commits - {target}:
+            ensure(actual == git("show", commit + ":" + rel), "Driver or server recipe changed: " + rel)
+        digests.setdefault(rel, hashlib.sha256(actual).hexdigest())
+    for rel, digest in sorted(digests.items()):
+        ensure(sha(REPO/rel) == digest == hashlib.sha256(git("show", target + ":" + rel)).hexdigest(),
+               "Source bytes differ from the current Git tree: " + rel)
+    return {"verified_against": target, "stage_heads": sorted(commits),
+            "files": len(digests), "sha256_of_code_manifest": fingerprint(digests),
+            "different_files": [], "scope": "Recorded stage source bytes plus runner, binding and server profile"}
+
+
 def evidence(run, output):
     manifest = read(run / "run.json")
     cfg = manifest["config"]
@@ -61,15 +84,21 @@ def evidence(run, output):
              str(Path(cfg["cpu_python"]).parents[1])}
     allow.update(cfg[k] for k in ("metrics", "torch_home", "usd", "robot", "cuda"))
     train, dev1, dev2, depth, selected = ledger(run)
-    attempts, rows, checks = [], [], {}
+    attempts, rows, checks, code, changes, commits = [], [], {}, {}, {}, set()
     for file in sorted((run / "logs").glob("*/attempt.json")):
         job = read(file)
+        commits.add(job["code"]["head"])
         attempts.append({key: job.get(key) for key in ("id", "operation", "status", "compare", "through",
                                                        "started", "updated", "elapsed_seconds", "wait_gpu_seconds",
                                                        "completed", "reused", "error")})
         for name in job["completed"]:
             stage = read(file.parent / (name+".json"))
             stamp = stage["code_at_launch"]
+            commits.add(stamp["head"])
+            for rel, digest in stage["code"].items():
+                ensure(code.setdefault(rel, digest) == digest, "Inconsistent source for " + rel)
+            if stamp["changes"]:
+                changes[job["id"] + "/" + name] = stamp["changes"]
             before = stage.get("gpu_before", {}).get("free_mib", "")
             floor = stage.get("min_free_mib_sampled", "")
             row = {"job": job["id"], "stage": name, "started_utc": stage["started"], "seconds": stage["seconds"],
@@ -109,6 +138,9 @@ def evidence(run, output):
             ensure(read(run / "state" / (parent+".json"))["product"] == digest, f"Stale input for {receipt.stem}")
         checks[receipt.stem] = item["product"]
 
+    ensure(attempts and attempts[-1]["status"] == "complete" and attempts[-1]["operation"] == "verify",
+           "First use the main CLI to verify the completed run")
+    equivalent = code_equivalence(code, commits)
     output.mkdir(parents=True, exist_ok=True)
     with (output / "stages.csv").open("x", newline="") as stream:
         writer = csv.DictWriter(stream, fieldnames=list(rows[0]), lineterminator="\n")
@@ -121,6 +153,7 @@ def evidence(run, output):
         "engineering_depth": len(depth), "engineering_legacy_dev_depth": len(depth & dev1),
         "engineering_extra_dev_depth": len(depth & dev2), "atlas_sources": len(selected)//2,
         "unexpected_work_volume_opens": 0,
+        "code_comparison": equivalent, "local_edits_at_stage_launch": changes,
         "scope": "Full successful host opens on the masked work volume. Containers use run-specific read-only mounts and in-engine asset hashes.",
         "isaac_image": cfg["image_id"], "attempts": attempts, "stage_products": checks,
         "stages_csv_sha256": sha(output/"stages.csv"), "completed_stage_calls": len(rows),
