@@ -177,7 +177,13 @@ def probe(cfg, run, raw):
         deps[Path(name).name] = sha(Path(cfg[k]) / name)
     versions = {}
     env = environment(cfg, run)
-    for exe, modules in (("cpu_python", "open3d torchmetrics"), ("native_python", "gsplat fused_ssim numba torchmetrics")):
+    # Exercise real imports on both sides of the CPU/CUDA boundary. In particular
+    # the CUDA source renderer uses the atlas tile coordinates but not Open3D.
+    for exe, modules in (("cpu_python", "open3d torchmetrics scripts.phase12.cameras scripts.phase12.native_scores "
+                                        "scripts.phase12.check scripts.phase12.delivery"),
+                         ("native_python", "gsplat fused_ssim numba torchmetrics scripts.phase12.navigation "
+                                           "scripts.phase12.model_evaluate scripts.phase10.display.layout "
+                                           "scripts.phase12.appearance_sources")):
         check = ("import sys, json, importlib, cv2, numpy, scipy, torch; from pxr import Usd; "
                  "modules=[importlib.import_module(m) for m in sys.argv[1:]]; "
                  "print(json.dumps(dict(python=sys.version.split()[0], usd=Usd.GetVersion(), "
