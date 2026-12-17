@@ -1,0 +1,424 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f2eb">
+  <title>Freiburg1 Room · Fly2Twin 实测重建</title>
+  <style>
+    :root {
+      color-scheme: light;
+      color: #202821;
+      background: #f4f2eb;
+      font-family: "Inter", "Noto Sans CJK SC", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+      --paper: #f4f2eb;
+      --white: #fffcf4;
+      --ink: #202821;
+      --muted: #526052;
+      --line: #d6d9cb;
+      --forest: #182a21;
+      --accent: #3e614d;
+      --gold: #ffcf64;
+    }
+    * { box-sizing: border-box; }
+    [hidden] { display: none !important; }
+    html { scroll-behavior: smooth; }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+    body { margin: 0; }
+    a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: .22em; }
+    img, video { display: block; max-width: 100%; }
+    button { color: inherit; font: inherit; }
+    :focus-visible { outline: 3px solid #995b13; outline-offset: 4px; }
+    .shell { width: min(100% - 2 * clamp(18px, 4.8vw, 70px), 1360px); margin-inline: auto; }
+    .topbar, .section-head, .player-caption, .figure-caption, .kpi { display: flex; align-items: baseline; }
+    .topbar { justify-content: space-between; gap: 16px; padding: 20px 0; border-bottom: 1px solid var(--line); }
+    .topbar a { text-decoration: none; }
+    .identity { display: inline-flex; gap: 9px; align-items: center; font-size: 15px; font-weight: 730; }
+    .identity span { color: var(--accent); font-weight: 600; }
+    .topbar nav { display: flex; gap: clamp(12px, 2.6vw, 28px); color: var(--muted); font-size: 13px; }
+    .topbar nav a:hover { text-decoration: underline; }
+    header { padding: clamp(27px, 5.5vw, 68px) 0 clamp(20px, 3vw, 36px); }
+    h1, h2, p { margin: 0; }
+    h1 { font-family: "Noto Serif CJK SC", "Songti SC", Georgia, serif; font-size: clamp(39px, 7vw, 91px); font-weight: 650; letter-spacing: -.047em; line-height: 1.02; }
+    h1 span { display: block; margin-top: 10px; font-family: inherit; font-size: .49em; font-weight: 500; letter-spacing: -.025em; line-height: 1.24; }
+    .intro { margin-top: 16px; max-width: 650px; color: var(--muted); line-height: 1.7; font-size: clamp(14px, 1.7vw, 17px); }
+    .screening { display: grid; grid-template-columns: minmax(0, 3.25fr) minmax(240px, 1fr); gap: clamp(12px, 2vw, 28px); }
+    .screen { width: 100%; aspect-ratio: 16 / 9; background: var(--forest); border-radius: 10px; }
+    .player-caption { justify-content: space-between; gap: 10px; margin: 11px 2px 0; }
+    .player-caption strong { font-size: 16px; }
+    .player-caption a { font-size: 13px; white-space: nowrap; color: var(--accent); }
+    .film-note { color: var(--muted); line-height: 1.64; margin: 5px 2px 0; font-size: 14px; }
+    .clips { display: grid; align-content: start; gap: 8px; list-style: none; padding: 0; margin: 0; }
+    .clips button {
+      display: grid; grid-template-columns: minmax(60px, .75fr) minmax(100px, 1.25fr); gap: 9px; align-items: center;
+      width: 100%; padding: 8px; text-align: left; border: 1px solid var(--line); border-radius: 8px;
+      background: transparent; cursor: pointer;
+    }
+    .clips button:hover { background: #e7eae0; }
+    .clips button[aria-pressed="true"] { background: var(--forest); color: var(--white); border-color: var(--forest); }
+    .clips img { width: 100%; aspect-ratio: 16 / 9; border-radius: 4px; object-fit: cover; background: var(--forest); }
+    .clips strong, .clips small { display: block; }
+    .clips strong { line-height: 1.3; font-size: 14px; }
+    .clips small { margin-top: 5px; color: var(--muted); line-height: 1.35; font-size: 12px; }
+    .clips button[aria-pressed="true"] small { color: #ccd9cc; }
+    .stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border-block: 1px solid var(--line); margin-top: clamp(23px, 4vw, 46px); }
+    .stat { min-width: 0; padding: 16px 11px 17px clamp(8px, 2vw, 26px); border-right: 1px solid var(--line); }
+    .stat:first-child { padding-left: 2px; }
+    .stat:last-child { border-right: 0; }
+    .stat strong { display: block; color: var(--forest); font-size: clamp(21px, 3.0vw, 45px); font-weight: 650; letter-spacing: -.055em; font-variant-numeric: tabular-nums; }
+    .stat small { color: var(--muted); line-height: 1.3; font-size: 13px; }
+    section.panel { margin-top: clamp(50px, 7.8vw, 110px); }
+    .section-head { justify-content: space-between; flex-wrap: wrap; gap: 9px 24px; margin-bottom: 13px; }
+    h2 { font-size: clamp(25px, 4vw, 47px); font-family: "Noto Serif CJK SC", "Songti SC", Georgia, serif; font-weight: 650; letter-spacing: -.04em; line-height: 1.2; }
+    .section-head p, .explainer, figcaption { font-size: 14px; color: var(--muted); line-height: 1.6; }
+    .explainer { max-width: 795px; margin-bottom: 18px; }
+    .stage-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(9px, 1.5vw, 20px); }
+    figure { margin: 0; }
+    .zoom { display: block; width: 100%; border: 0; padding: 0; background: var(--forest); cursor: zoom-in; border-radius: 7px; overflow: hidden; }
+    .zoom img { width: 100%; height: auto; margin-inline: auto; }
+    .stage-grid .zoom img { aspect-ratio: 4 / 3; object-fit: contain; }
+    .figure-caption { flex-direction: column; margin-top: 8px; }
+    figcaption strong { color: var(--ink); font-weight: 670; font-size: 14px; }
+    figcaption span { font-size: 12px; }
+    .quality-grid { display: grid; grid-template-columns: minmax(0, 1.48fr) minmax(0, 1fr); gap: clamp(18px, 4vw, 50px); align-items: start; }
+    .quality-grid .zoom { background: #18251f; }
+    .quality-grid figcaption { margin-top: 8px; }
+    .kpi { padding: 10px 0; border-bottom: 1px solid var(--line); justify-content: space-between; gap: 15px; }
+    .kpi:first-child { padding-top: 0; }
+    .kpi span { font-size: 13px; color: var(--muted); }
+    .kpi strong { color: var(--forest); font-size: 20px; font-variant-numeric: tabular-nums; font-weight: 650; white-space: nowrap; }
+    .bench { display: grid; grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr); gap: clamp(15px, 4vw, 50px); align-items: start; }
+    table { border-collapse: collapse; text-align: right; width: 100%; font-size: 13px; font-variant-numeric: tabular-nums; }
+    th, td { padding: 10px 5px; border-bottom: 1px solid var(--line); }
+    th:first-child, td:first-child { text-align: left; }
+    th { color: var(--muted); font-weight: 620; }
+    .bench .zoom { background: transparent; }
+    .gallery-buttons { display: flex; gap: 7px; flex-wrap: wrap; margin-top: 11px; }
+    .gallery-buttons button { cursor: pointer; border: 1px solid var(--line); border-radius: 5px; background: transparent; padding: 5px 9px; font-size: 12px; }
+    .gallery-buttons button[aria-pressed="true"] { background: var(--forest); border-color: var(--forest); color: var(--white); }
+    .offline-links { display: grid; grid-template-columns: repeat(2, 1fr); border-block: 1px solid var(--line); }
+    .offline-links a { display: flex; justify-content: space-between; padding: 12px 4px; border-bottom: 1px solid var(--line); color: var(--forest); font-size: 14px; text-decoration: none; }
+    .offline-links a:hover { text-decoration: underline; }
+    .offline-links a:nth-child(odd) { padding-right: 15px; border-right: 1px solid var(--line); }
+    .offline-links a:nth-child(even) { padding-left: 15px; }
+    .offline-links a:nth-last-child(-n+2) { border-bottom: 0; }
+    .inspect { margin: 18px 0 2px; font-size: 14px; line-height: 1.8; overflow-wrap: anywhere; }
+    .inspect a { color: var(--forest); font-weight: 650; }
+    .inspect code { white-space: normal; }
+    footer { padding: 22px 0 35px; margin-top: 62px; border-top: 1px solid var(--line); color: var(--muted); font-size: 12px; }
+    dialog { color: var(--white); background: var(--forest); padding: 14px; border: 0; border-radius: 9px; width: min(96vw, 1260px); }
+    dialog::backdrop { background: rgba(14, 24, 19, .78); }
+    dialog form { display: flex; justify-content: space-between; align-items: center; gap: 8px; padding-bottom: 8px; }
+    dialog button { border: 1px solid #748478; border-radius: 5px; background: transparent; cursor: pointer; color: inherit; padding: 5px 10px; }
+    dialog img { width: 100%; max-height: 82vh; object-fit: contain; }
+    @media (max-width: 950px) { .stage-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 760px) {
+      .screening, .quality-grid, .bench { grid-template-columns: minmax(0, 1fr); }
+      .clips { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 7px; }
+      .clips:has(li:nth-child(4)) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .clips button { height: 100%; grid-template-columns: 1fr; align-content: start; padding: 5px; }
+      .clips strong { font-size: 13px; }
+      .clips small { min-height: 1.35em; }
+    }
+    @media (max-width: 480px) {
+      .topbar { padding-block: 15px; flex-wrap: wrap; }
+      .clips strong { font-size: 12px; line-height: 1.5; }
+      .clips small { display: none; }
+      .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .stat:nth-child(-n+2) { border-bottom: 1px solid var(--line); }
+      .stat:nth-child(2) { border-right: 0; }
+      .stat:nth-child(3) { padding-left: 2px; }
+      .offline-links { grid-template-columns: minmax(0, 1fr); }
+      .offline-links a:nth-child(n) { padding-inline: 2px; border-right: 0; }
+      .offline-links a:nth-last-child(2) { border-bottom: 1px solid var(--line); }
+    }
+  </style>
+</head>
+<body>
+  <div class="shell">
+    <div class="topbar">
+      <a class="identity" href="#start">Fly2Twin <span>Phase XII</span></a>
+      <nav aria-label="页面章节">
+        <a href="#trace">来源追踪</a>
+        <a href="#quality">质量</a>
+        <a href="#assets" data-offline hidden>离线资产</a>
+      </nav>
+    </div>
+    <main id="start">
+      <header>
+        <h1>Freiburg1 Room<span>从实测 RGB-D 到原生轮驱</span></h1>
+        <p class="intro">TurtleBot3 Burger 在重建的房间里实走约 1.52 米。相同路线、相同镜头，切换照片与高斯纹理，观察地板、桌沿和车轮接地。</p>
+      </header>
+      <noscript><p>启用 JavaScript 以切换影片、放大证据图和查看运行数据。</p></noscript>
+      <div class="screening">
+        <section aria-label="Isaac 原生影片">
+          <video class="screen" id="screen" controls playsinline preload="metadata" aria-label="推荐影片"></video>
+          <div class="player-caption">
+            <strong id="film-title" aria-live="polite">推荐影片</strong>
+            <a id="film-file">打开 MP4 ↗</a>
+          </div>
+          <p class="film-note" id="film-note"></p>
+        </section>
+        <section aria-label="选择原生影片">
+          <ul id="clips" class="clips"></ul>
+        </section>
+      </div>
+      <div class="stats" id="stats" aria-label="本轮关键数据"></div>
+
+      <section class="panel" id="trace">
+        <div class="section-head">
+          <h2>从原图追到影片像素</h2>
+          <a data-link="images/pipeline.webp">打开阶段对照图 ↗</a>
+        </div>
+        <p class="explainer" id="trace-caption"></p>
+        <div id="stages" class="stage-grid"></div>
+      </section>
+
+      <section class="panel" id="quality">
+        <div class="section-head">
+          <h2>固定机位的重建质量</h2>
+          <p id="model-gate"></p>
+        </div>
+        <div class="quality-grid">
+          <figure id="fixed"></figure>
+          <div id="model-metrics"></div>
+        </div>
+      </section>
+
+      <section class="panel" id="comparison">
+        <div class="section-head">
+          <h2>Isaac 外观对照</h2>
+          <p id="compare-size"></p>
+        </div>
+        <p class="explainer" id="compare-caption"></p>
+        <div class="bench">
+          <div id="native-metrics"></div>
+          <div id="compare-images" hidden>
+            <figure id="compare-board"></figure>
+            <div class="gallery-buttons" id="gallery" aria-label="选择固定观察机位"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel" data-offline hidden id="assets">
+        <div class="section-head">
+          <h2>离线场景与验收证据</h2>
+          <p>打开 Isaac Sim 5 加载 USD。保留包内相对目录。</p>
+        </div>
+        <div class="offline-links">
+          <a data-link="scene/scene.usda">推荐场景 USD <span>↗</span></a>
+          <a data-link="model/export/scene.json">完整 SH3 模型入口 <span>↗</span></a>
+          <a data-link="model/export/gaussians.ply">完整高斯 PLY <span>↗</span></a>
+          <a data-link="geometry/tsdf_points.ply">实测点云 PLY <span>↗</span></a>
+          <a data-link="evidence/witness/trace.json">同一表面点来源链 <span>↗</span></a>
+          <a data-link="evidence/checks.json">独立验收记录 <span>↗</span></a>
+          <a data-link="manifest.json">交付文件清单 <span>↗</span></a>
+          <a data-link="SHA256SUMS">SHA-256 校验 <span>↗</span></a>
+        </div>
+        <p class="inspect">
+          <a id="inspect">进入 3D 查看器 ↗</a>　按 V 在完整高斯和 60,000 个初始化点之间切换，按 H 隐藏界面。
+          需要 WebGL 2，首次加载约 354 MB。<span id="serve">
+          请先在解压目录运行 <code>python3 -m http.server 8090 --bind 127.0.0.1</code>，再点此链接。影片可直接离线播放。</span>
+        </p>
+      </section>
+    </main>
+    <footer>Fly2Twin · TUM RGB-D Freiburg1 Room · Isaac Sim 5　实测深度与动捕建图，仿真真值定位。
+      <a id="report" hidden href="https://github.com/780308/fly2twin/tree/research/phase9-tum-3dgs-long-patrol-s20-metric-2026-12-11/study/phase12">研究记录与复跑命令 ↗</a>
+    </footer>
+  </div>
+  <dialog id="viewer">
+    <form method="dialog"><strong id="image-title"></strong><button value="close" aria-label="关闭证据图">关闭</button></form>
+    <img id="full-image" alt="">
+  </dialog>
+  <script src="config.js"></script>
+  <script>
+    (() => {
+      const cfg = window.FLY2TWIN;
+      if (!cfg) return;
+      const $ = (id) => document.getElementById(id);
+      const labels = { C0_RGB: "照片纹理 C0", C0_H2: "高斯纹理 C0", C1_RGB: "照片纹理 C1", C1_H2: "高斯纹理 C1" };
+      const number = new Intl.NumberFormat("zh-CN");
+      const url = (path) => cfg.assets[path] ?? (cfg.assetPrefix + path);
+      const create = (tag, text, className) => {
+        const item = document.createElement(tag);
+        if (text != null) item.textContent = text;
+        if (className) item.className = className;
+        return item;
+      };
+      const imageFor = (file, label) => {
+        const image = create("img");
+        image.src = url(file);
+        image.alt = label;
+        image.decoding = "async";
+        return image;
+      };
+      for (const link of document.querySelectorAll("[data-link]")) link.href = url(link.dataset.link);
+      for (const item of document.querySelectorAll("[data-offline]")) item.hidden = !cfg.offline;
+      $("report").hidden = cfg.offline;
+      if (cfg.offline) {
+        const local = location.protocol === "file:";
+        $("serve").hidden = !local;
+        $("inspect").href = (local ? "http://127.0.0.1:8090/" : "") +
+          "viewer/index.html?manifest=../model/export/scene.json&quality=high&allowSoftware=1&benchmark=1";
+      }
+
+      const figures = (target, item) => {
+        const trigger = create("button", null, "zoom");
+        trigger.type = "button";
+        trigger.setAttribute("aria-label", "放大 " + item.label);
+        const image = imageFor(item.file, item.label);
+        trigger.append(image);
+        trigger.addEventListener("click", () => {
+          $("full-image").src = image.src;
+          $("full-image").alt = item.label;
+          $("image-title").textContent = item.label;
+          $("viewer").showModal();
+        });
+        const caption = create("figcaption", null, "figure-caption");
+        caption.append(create("strong", item.label), create("span", item.detail));
+        target.replaceChildren(trigger, caption);
+      };
+
+      const screen = $("screen");
+      const clipButtons = [];
+      const filmName = (clip, index) => index === 0 ? "推荐 · " + clip.label : clip.label;
+      const selection = (clip, index, play = false) => {
+        for (const [i, button] of clipButtons.entries()) button.setAttribute("aria-pressed", String(i === index));
+        screen.src = url(clip.file);
+        screen.poster = url(clip.poster);
+        screen.setAttribute("aria-label", filmName(clip, index));
+        $("film-title").textContent = filmName(clip, index);
+        $("film-file").href = url(clip.file);
+        const format = clip.size.join("×") + " · " + clip.fps + " FPS · " + clip.frames + " 帧";
+        const context = clip.arm === "pair"
+          ? "两种纹理来源共用路线、求解 tick 和相机。"
+          : clip.arm.endsWith("H2")
+            ? "完整 H2 的训练视角渲染经图集进入网格材质。"
+            : "原始训练照片经图集进入网格材质。";
+        $("film-note").textContent = format + "。 " + context;
+        if (play) screen.play().catch(() => {});
+      };
+      cfg.clips.forEach((clip, i) => {
+        const item = create("li");
+        const button = create("button");
+        button.type = "button";
+        const text = create("span");
+        const shortName = clip.arm === "pair" ? "同帧并排对照" :
+          (i === 0 ? "主片 · " : "") + (clip.arm.endsWith("H2") ? "高斯纹理" : "照片纹理");
+        text.append(create("strong", shortName),
+                    create("small", clip.arm === "pair" ? "同步画面" : clip.duration_s.toFixed(2) + " 秒 · 原生录制"));
+        const cover = imageFor(clip.poster, "");
+        cover.loading = "lazy";
+        button.append(cover, text);
+        button.addEventListener("click", () => {
+          if (button.getAttribute("aria-pressed") === "true") screen.play().catch(() => {});
+          else selection(clip, i, true);
+        });
+        item.append(button);
+        $("clips").append(item);
+        clipButtons.push(button);
+      });
+      selection(cfg.clips[0], 0);
+
+      const primary = cfg.clips[0];
+      const stats = [
+        [primary.distance_m.toFixed(4) + " m", "物理实走距离"],
+        [number.format(primary.frames), "原生帧 · 120 Hz PhysX"],
+        [number.format(cfg.triangles), "视觉 TSDF 三角面"],
+        [number.format(cfg.fullGaussians), "H2 完整 SH3 高斯"],
+      ];
+      for (const [value, label] of stats) {
+        const item = create("div", null, "stat");
+        item.append(create("strong", value), create("small", label));
+        $("stats").append(item);
+      }
+
+      const trace = cfg.trace;
+      $("trace-caption").textContent =
+        "黄圈跟踪同一实测表面点。训练帧 " + String(trace.frame_id).padStart(3, "0") +
+        " 的照片与直接高斯渲染固定机位，TSDF 面 " + number.format(trace.face) +
+        " 使用图集槽 " + String(trace.slot).padStart(3, "0") + "。末图取自高斯纹理实走的 tick " + trace.native_tick + "。";
+      for (const stage of cfg.stages) {
+        const figure = create("figure");
+        figures(figure, stage);
+        $("stages").append(figure);
+      }
+
+      figures($("fixed"), {label: "固定机位 extra 056 · 暖气片", file: "images/fixed_camera.webp",
+                           detail: "实拍、直接高斯、实测光轴深度、模型深度、覆盖与绝对误差"});
+      const gates = Object.values(cfg.gates);
+      const passed = gates.filter(g => g.status === "PASS").length;
+      $("model-gate").textContent = "训练 " + cfg.trainFrames + " 帧 · 评价 " + cfg.devFrames +
+        " 机位 · 高斯复现 " + passed + "/" + gates.length + " 项达标";
+      const metrics = [
+        ["整图 PSNR", cfg.model.psnr_db.toFixed(2) + " dB"],
+        ["整图 LPIPS", cfg.model.lpips_alex.toFixed(4)],
+        ["实测深度覆盖率（要求 ≥99%）", (cfg.model.coverage * 100).toFixed(2) + "%"],
+        ["绝对光轴深度误差 P50", (cfg.model.own_z_p50_m * 1000).toFixed(1) + " mm"],
+        ["绝对光轴深度误差 P90", (cfg.model.own_z_p90_m * 1000).toFixed(1) + " mm"],
+      ];
+      for (const [index, [label, value]] of metrics.entries()) {
+        const key = ["psnr_db", "lpips_alex", "coverage", "own_z_p50_m", "own_z_p90_m"][index];
+        const failed = cfg.gates[key].status !== "PASS";
+        const row = create("div", null, "kpi");
+        if (failed) row.style.color = "#91401c";
+        row.append(create("span", label), create("strong", value + (failed ? " 未达标" : "")));
+        $("model-metrics").append(row);
+      }
+
+      const comparison = cfg.comparison;
+      const table = create("table");
+      const head = table.createTHead().insertRow();
+      for (const label of ["素材与转换", "PSNR ↑", "LPIPS ↓"]) {
+        const col = create("th", label);
+        col.scope = "col";
+        head.append(col);
+      }
+      const body = table.createTBody();
+      for (const [arm, metric] of Object.entries(comparison.arms)) {
+        const row = body.insertRow();
+        const tag = create("th", labels[arm] ?? arm);
+        tag.scope = "row";
+        row.append(tag);
+        row.insertCell().textContent = metric.psnr_db.toFixed(2) + " dB";
+        row.insertCell().textContent = metric.lpips_alex.toFixed(4);
+      }
+      $("native-metrics").append(table);
+      $("compare-size").textContent = (Object.values(comparison.arms)[0]?.n ?? "—") + " 个隐藏机器人的固定开发机位";
+      if (comparison.variant === "C1") {
+        $("compare-caption").textContent = "四种纹理共享实测网格、相机、碰撞与布光。推荐 " + labels[cfg.recommended] + "。";
+        for (const [source, label] of [["RGB", "照片"], ["H2", "高斯"]]) {
+          const pair = comparison.pairs["C1_" + source + "_vs_C0_" + source];
+          if (!pair) continue;
+          const row = create("div", null, "kpi");
+          const gain = (pair.lpips_relative_improvement * 100);
+          const psnr = new Intl.NumberFormat("zh-CN", {signDisplay: "always", minimumFractionDigits: 2,
+                                                       maximumFractionDigits: 2}).format(pair.psnr_gain_db);
+          row.append(create("span", label + " C1 相对 C0"),
+                     create("span", "PSNR " + psnr + " dB · LPIPS " +
+                                    (gain >= 0 ? "下降 " : "上升 ") + Math.abs(gain).toFixed(2) + "%"));
+          $("native-metrics").append(row);
+        }
+      } else {
+        $("compare-caption").textContent = "固定同一网格、相机和布光，比较训练照片和本轮 H2 两种来源。";
+      }
+      if (comparison.images.length) {
+        $("compare-images").hidden = false;
+        const choices = [];
+        const choose = (i) => {
+          figures($("compare-board"), {...comparison.images[i], detail: comparison.images[i].view});
+          choices.forEach((button, j) => button.setAttribute("aria-pressed", String(i === j)));
+        };
+        comparison.images.forEach((item, i) => {
+          const button = create("button", item.label);
+          button.type = "button";
+          button.addEventListener("click", () => choose(i));
+          $("gallery").append(button);
+          choices.push(button);
+        });
+        choose(0);
+      }
+    })();
+  </script>
+</body>
+</html>
