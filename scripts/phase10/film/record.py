@@ -28,6 +28,7 @@ from viewport import capture_file, set_camera
 PACKAGE = Path("/package")
 CONFIG = Path("/film")
 MODE = os.environ["PHASE10_FILM_MODE"]
+FILM_ONLY = MODE in ("record-only", "production")
 STAGE = PACKAGE / os.environ["PHASE10_STAGE"]
 ARM = os.environ["PHASE10_ARM"]
 ISAAC_VERSION = os.environ.get("PHASE10_ISAAC_VERSION", "5.0.0")
@@ -143,7 +144,7 @@ class NativeFilm:
         self.camera.CreateHorizontalApertureAttr(36.)
         self.camera.CreateVerticalApertureAttr(36. * SIZE[1] / SIZE[0])
         self.transform = self.camera.AddTransformOp()
-        initial = SIZE if MODE == "record-only" or (MODE == "pilot" and ISAAC_VERSION == "5.0.0") else tuple(get_json(CONFIG / "dev_plan.json")["resolution"])
+        initial = SIZE if FILM_ONLY or (MODE == "pilot" and ISAAC_VERSION == "5.0.0") else tuple(get_json(CONFIG / "dev_plan.json")["resolution"])
         self.field = UsdGeom.Imageable.Get(stage, PARTICLE_FIELD)
         self.window = None
         if ISAAC_VERSION == "6.0.0":
@@ -303,6 +304,17 @@ class NativeFilm:
         put_json(self.output / "particle_development_capture.json", result)
         require(result["passed"], "Full native field failed a preregistered same-camera visible/hidden RGB control")
 
+    async def room_controls(self, expected):
+        folder = self.output / "controls"
+        folder.mkdir(exist_ok=True)
+        visibility(self.stage, ROOM, False)
+        try:
+            hidden = await self.grab(folder / "000000_room_hidden.png", SIZE, expected, 6)
+        finally:
+            visibility(self.stage, ROOM, True)
+        visible = await self.grab(folder / "000000_room_restored.png", SIZE, expected, 6)
+        return {"hidden_room_control": hidden, "visible_room_control": visible}
+
     async def capture_at(self, frame, index):
         tick = frame.tick
         shot = self.shots[int(tick >= self.config["end_tick"])]
@@ -329,7 +341,7 @@ class NativeFilm:
             finally:
                 visibility(self.stage, ROBOT, True)
             row["visible_robot_control"] = await self.grab(folder / f"{index:06}_robot_restored.png", SIZE, expected, 5)
-            if not self.field and (tick in (0, 1600) or wide) and LIGHT_PRESET != "historical":
+            if MODE != "production" and not self.field and (tick in (0, 1600) or wide) and LIGHT_PRESET != "historical":
                 aim_lights(self.stage, "historical")
                 try:
                     row["historical_lighting_control"] = await self.grab(folder / f"{index:06}_historical_lights.png",
@@ -345,12 +357,12 @@ class NativeFilm:
                     folder / f"{index:06}_original_wide_diagnostic.png", SIZE, wide_matrix, 8)
                 self.place(pose, focal, SIZE)
             if tick == 0 and not self.field:
-                visibility(self.stage, ROOM, False)
-                try:
-                    row["hidden_room_control"] = await self.grab(folder / "000000_room_hidden.png", SIZE, expected, 6)
-                finally:
-                    visibility(self.stage, ROOM, True)
-                row["visible_room_control"] = await self.grab(folder / "000000_room_restored.png", SIZE, expected, 6)
+                if MODE == "production":
+                    row.update(self.before_solve, room_control_phase="before_solve")
+                    require(row["visible_room_control"]["hydra_frame_number"] < row["hydra_frame_number"],
+                            "Room visibility probe overlapped the production solve")
+                else:
+                    row.update(await self.room_controls(expected))
             if self.field and tick == self.field_end_tick:
                 visibility(self.stage, PARTICLE_FIELD, False)
                 try:
@@ -406,7 +418,7 @@ async def execute(stage):
                                          "lighting_preset": LIGHT_PRESET, "lighting_rects": LIGHTS[LIGHT_PRESET],
                                          "arm": ARM, "mode": MODE})
     film = NativeFilm(stage, plan, OUTPUT)
-    if counts or (not SHORT_TAKE and MODE != "record-only"):
+    if counts or (not SHORT_TAKE and not FILM_ONLY):
         try:
             if counts:
                 await film.field_dev_controls()
@@ -420,8 +432,13 @@ async def execute(stage):
             return
     if not counts and MODE != "pilot":
         # Warm up the exact full-size target on the opening lens before the frozen solve starts.
-        film.place(np.asarray(plan["shots"][0]["optical_c2w"]), plan["focal_mm_at_36mm_aperture"], SIZE)
+        opening = film.place(np.asarray(plan["shots"][0]["optical_c2w"]), plan["focal_mm_at_36mm_aperture"], SIZE)
         await asyncio.wait_for(film.viewport.wait_for_rendered_frames(WARMUP), timeout=85.)
+        if MODE == "production":
+            # Complete the visual presence check before PhysX starts. Keep room and
+            # route lighting stable for every live tick, including the first one.
+            film.before_solve = await film.room_controls(opening)
+            await asyncio.wait_for(film.viewport.wait_for_rendered_frames(3 * WARMUP), timeout=85.)
     patrol = FilmPatrol(stage, replay, case, model, guard, OUTPUT, config, "record")
     patrol.film = film
     links, ledger = (OUTPUT / f for f in ("rigid_link_poses.jsonl", "native_frames.jsonl"))

@@ -1,0 +1,24 @@
+{
+  "robot": "ROBOTIS TurtleBot3 Burger",
+  "source_revision": "90a68bd2e3c61c12966779da89d8eeaec82730e9",
+  "source_license": "Apache-2.0",
+  "source_license_file": "study/phase6/2026-12-08/P0_robot_model/robot_description/LICENSE-TurtleBot3",
+  "files": {
+    "burger_dynamics.usda": {
+      "location": "repository",
+      "sha256": "929e0180f277ca0950b03cad22796fbb888065157166cf93825e5430b1f732bc"
+    },
+    "robot_geometry.json": {
+      "location": "repository",
+      "sha256": "b72627a158b1bab0a8c1f3cad2c0e58ed961f3eb2bb0959e2ed78bb106010495"
+    },
+    "robot_visual.usdc": {
+      "location": "TUM_ROBOT",
+      "sha256": "43293991069e044b165997efc91b195f5e16eb621ddfea885ba9e4f4db4df6cc"
+    },
+    "cad_parts.npz": {
+      "location": "TUM_ROBOT",
+      "sha256": "b7341f8e1e78e85977b6db514eed91ecb56b8e0fa1d4447ed731a6196e858e70"
+    }
+  }
+}

@@ -24,9 +24,11 @@ def project(xyz, pose, K):
     return uv * np.diag(K)[:2] + K[:2, 2], z
 
 
-def run(survey_dir, config, out):
+def run(survey_dir, config, out, *, raw=None):
     out.mkdir(parents=True, exist_ok=True)
     survey = Survey(survey_dir, json.loads(config.read_text()))
+    if raw is not None:
+        survey.root = raw.resolve()
     mesh_file = survey_dir / 'registered_rgbd_tsdf.ply'
     mesh = o3d.io.read_triangle_mesh(str(mesh_file))
     vertices = np.asarray(mesh.vertices).astype('f4')
@@ -117,7 +119,8 @@ def run(survey_dir, config, out):
     atlas[row, col] = np.rint(255*np.asarray(mesh.vertex_colors)[faces[fallback]].mean(axis=1)).astype('u1')
     uv[fallback] = np.stack([col+.5, row+.5], axis=1)[:, None, :]/4096
     uv[..., 1] = 1-uv[..., 1]
-    cv2.imwrite(str(out/'rgb.png'), cv2.cvtColor(atlas, cv2.COLOR_RGB2BGR))
+    if not cv2.imwrite(str(out/'rgb.png'), cv2.cvtColor(atlas, cv2.COLOR_RGB2BGR)):
+        raise OSError(f'Could not write RGB atlas to {out}')
     np.savez_compressed(out/'layout.npz', uv=uv, labels=labels.astype('i2'), supported=supported,
                         selected=survey.train[picked], area_m2=area, faces=faces)
     report = dict(mesh_sha256=digest(mesh_file), layout_sha256=digest(out/'layout.npz'),

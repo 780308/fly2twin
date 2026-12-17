@@ -202,9 +202,14 @@ def checkpoint_state(config, iteration, splats, optimizers, strategy_state, sche
                 max_tile_intersections=max_intersections, train_seconds=seconds)
 
 
-def run(arm, output, cache, cap, seed, until=None, resume=None, keep=(), lr_steps=None, seed_path=None, extend=False):
+def run(arm, output, cache, cap, seed, until=None, resume=None, keep=(), lr_steps=None, seed_path=None,
+        extend=False, *, survey=None):
     wall_started = perf_counter()
-    survey = old_survey()
+    historical = survey is None
+    if historical:
+        survey = old_survey()
+    elif arm != "H2" or seed_path is None:
+        raise ValueError("A rebuilt survey uses the independent H2 initializer")
     receipt = read(cache / "receipt.json")
     if receipt["frames"] != survey.train.tolist() or receipt["resolution"] != [WIDTH, HEIGHT]:
         raise ValueError("Training cache must match the frozen roster at native resolution")
@@ -244,6 +249,21 @@ def run(arm, output, cache, cap, seed, until=None, resume=None, keep=(), lr_step
                   opacity_reset_indexing="0-based positive multiples, before refine stop",
                   torch_version=torch.__version__, gsplat_version=gsplat.__version__,
                   fixed_pose=True, fixed_exposure=True, fixed_intrinsics=True)
+    if not historical:
+        camera_sha = digest(survey.path / "survey.npz")
+        if receipt["source_cameras_sha256"] != camera_sha:
+            raise ValueError("Training cache and rebuilt survey have different cameras")
+        run = survey.path.parent
+        config.update(
+            init=init_path.resolve().relative_to(run).as_posix(),
+            source_cameras=(survey.path / "survey.npz").relative_to(run).as_posix(),
+            source_cameras_sha256=camera_sha,
+            rasterize_mode="classic",
+            geometry_source_sha256={
+                str(path.relative_to(REPO)): digest(path)
+                for path in sorted((REPO / "recon/gaussian").glob("*.py"))
+            },
+        )
     output.mkdir(parents=True, exist_ok=True)
     existing = output / "config.json"
     implementation_sha = config["fit_sha256"]
@@ -254,11 +274,12 @@ def run(arm, output, cache, cap, seed, until=None, resume=None, keep=(), lr_step
         original_path = resume.parent / "config.json"
         original_config = read(original_path)
         original_commit = original_config["source_commit"]
-        if implementation_commit != original_commit:
+        if historical and implementation_commit != original_commit:
             subprocess.run(["git", "diff", "--quiet", original_commit, "--", "recon",
                             "scripts/phase9/visual", "scripts/phase9/t3"], cwd=REPO, check=True)
-            config["source_commit"] = original_commit
-        config["fit_sha256"] = original_config["fit_sha256"]
+        config["source_commit"] = original_commit
+        if historical:
+            config["fit_sha256"] = original_config["fit_sha256"]
     if existing.exists() and read(existing) != config:
         raise ValueError("Existing output configuration differs from this invocation")
     dump(existing, config)
@@ -368,28 +389,42 @@ def run(arm, output, cache, cap, seed, until=None, resume=None, keep=(), lr_step
     print(json.dumps(dict(event="segment_end", **cost)), flush=True)
 
 
-def export(checkpoint, output, published_output=None):
+def export(checkpoint, output, published_output=None, *, survey=None):
     snapshot = torch.load(checkpoint, map_location="cpu", weights_only=False)
     config = snapshot["config"]
-    old = old_survey()
+    historical = survey is None
+    old = old_survey() if historical else survey
+    initial = Path(config["init"])
+    if not historical:
+        run = old.path.parent
+        initial = (run / initial).resolve(strict=True)
+        if (not initial.is_relative_to(run) or config["init_sha256"] != digest(initial)
+                or config["source_cameras"] != (old.path / "survey.npz").relative_to(run).as_posix()
+                or config["source_cameras_sha256"] != digest(old.path / "survey.npz")):
+            raise ValueError("Checkpoint inputs differ from the rebuilt export inputs")
     out = output / "export"
     out.mkdir(parents=True)
     (output / "fuse").mkdir()
     (output / "train").mkdir()
-    shutil.copyfile(config["init"], output / "fuse/initial.npz")
+    shutil.copyfile(initial, output / "fuse/initial.npz")
     final = output / "train/final.pt"
     atomic_save(final, dict(splats=snapshot["splats"], config=config, pose=None, affine=None))
     export_scene(output, out, camera_export_data(old), reference_drone=True,
                  name=f'{config["arm"]} · {snapshot["iteration"]:,} updates',
                  subtitle="TUM Freiburg1 Room · fixed mocap metres")
-    if published_output is not None:
+    if not historical or published_output is not None:
         scene_path = out / "scene.json"
         scene = read(scene_path)
-        scene["checkpoint"] = str((published_output / "train/final.pt").resolve())
+        if historical:
+            scene["checkpoint"] = str((published_output / "train/final.pt").resolve())
+        else:
+            scene["checkpoint"] = "../train/final.pt"
+            scene["coordinates"]["gravity_alignment"] = "Survey floor from training Kinect depths; +Z checked with gravity."
         dump(scene_path, scene)
     dump(output / "identity.json", {
         "arm": config["arm"], "iteration": snapshot["iteration"], "active_sh_degree": snapshot["active_sh_degree"],
         "checkpoint": str(checkpoint), "checkpoint_sha256": digest(checkpoint),
+        **({"portable_checkpoint_sha256": digest(final)} if not historical else {}),
         "full_coefficient_count": 16, "export_sha256": {path.name: digest(path) for path in sorted(out.iterdir())},
     })
 

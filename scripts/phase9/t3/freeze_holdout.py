@@ -33,7 +33,18 @@ def poses(gt, times, transform):
     return transform @ transforms
 
 
-def freeze(survey, output):
+def source_paths(survey, root):
+    return {
+        "survey/frames.csv": survey / "frames.csv",
+        "survey/survey.npz": survey / "survey.npz",
+        "raw/rgb.txt": root / "rgb.txt",
+        "raw/depth.txt": root / "depth.txt",
+        "raw/groundtruth.txt": root / "groundtruth.txt",
+        "code/freeze_holdout.py": Path(__file__).resolve(),
+    }
+
+
+def freeze(survey, output, *, relocatable=False):
     root = Path(json.loads((survey / 'survey.json').read_text())['dataset_root'])
     with (survey / 'frames.csv').open() as stream:
         old = list(csv.DictReader(stream))
@@ -99,8 +110,8 @@ def freeze(survey, output):
              train=np.empty(0, dtype=int), holdout=np.arange(len(records)))
     train_times = [float(r['rgb_s']) for r in old if r['training'] == 'True']
     nearest = np.min(abs(rgb_times[:, None] - train_times), axis=1)
-    sources = [survey / 'frames.csv', survey / 'survey.npz', root / 'rgb.txt', root / 'depth.txt',
-               root / 'groundtruth.txt', Path(__file__).resolve()]
+    sources = source_paths(survey, root)
+    observed = {name if relocatable else str(path): digest(path) for name, path in sources.items()}
     receipt = dict(dataset_root=str(root), eligible_unique_pairs=len(matched), selected=len(records),
                    train_frames=0, overlapping_old_rgb=len(old_rgb & {r['rgb'] for r in records}),
                    overlapping_old_depth=len(old_depth & {r['depth'] for r in records}),
@@ -109,7 +120,7 @@ def freeze(survey, output):
                    max_pose_gap_s=max(r['pose_gap_s'] for r in records),
                    selection='Unique unpublished RGB and depth pairs, max 25 ms skew, max 40 ms mocap gap. Closest to each of 91 equal temporal-bin midpoints. No image or depth values read.',
                    geometry='Same-scene temporal interpolation; navigation used original off-survey depth images.',
-                   observed_at_freeze={str(f):digest(f) for f in sources},
+                   observed_at_freeze=observed,
                    frozen_sha256={f:digest(output / f) for f in ['frames.csv','survey.npz']})
     (output / 'freeze_receipt.json').write_text(json.dumps(receipt,indent=2) + '\n')
 

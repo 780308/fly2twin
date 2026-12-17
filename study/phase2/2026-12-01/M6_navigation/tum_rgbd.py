@@ -96,7 +96,7 @@ def horizontal_samples(raw, pose, pixel_stride, index):
     return center[keep]
 
 
-def fit_floor(root, rows, poses, train, heldout):
+def fit_floor(root, rows, poses, train, heldout, segmenter=None):
     samples = np.vstack([projective_samples(read_depth(root, rows[i]), poses[i], 14, i) for i in train])
     center = np.median(poses[train, :3, 3], axis=0)
     # Kinect records nearly horizontal rotations in the office. The calibrated
@@ -108,8 +108,11 @@ def fit_floor(root, rows, poses, train, heldout):
     candidates = []
     remaining = lower
     for _ in range(5):
-        cloud = o3d.geometry.PointCloud(o3d.utility.Vector3dVector(remaining))
-        plane, inliers = cloud.segment_plane(.025, 3, 3000)
+        if segmenter is None:
+            cloud = o3d.geometry.PointCloud(o3d.utility.Vector3dVector(remaining))
+            plane, inliers = cloud.segment_plane(.025, 3, 3000)
+        else:
+            plane, inliers = segmenter(remaining)
         plane *= 1 if plane[2] >= 0 else -1
         camera_height = float(plane[:3] @ center + plane[3])
         angle = float(np.degrees(np.arccos(np.clip(plane[2] / np.linalg.norm(plane[:3]), -1, 1))))
@@ -210,7 +213,7 @@ def gravity_observation(root, world_from_mocap):
             "gravity_floor_normal_angle_deg": gravity_angle, "acceptance": "PASS"}
 
 
-def run(root, out):
+def run(root, out, segmenter=None):
     out.mkdir(exist_ok=False, parents=True)
     cv2.setNumThreads(2)
     rows, rgb_c2w, depth_c2w = associate(root)
@@ -218,7 +221,7 @@ def run(root, out):
     holdout = np.setdiff1d(np.arange(len(rows)), train)
     if len(train) < 300 or len(holdout) < 50:
         raise RuntimeError(f"Only {len(train)} training and {len(holdout)} held-out frames")
-    level, floor = fit_floor(root, rows, depth_c2w, train, holdout)
+    level, floor = fit_floor(root, rows, depth_c2w, train, holdout, segmenter)
     floor["gravity_observation"] = gravity_observation(root, level)
     rgb_c2w = level @ rgb_c2w
     depth_c2w = level @ depth_c2w

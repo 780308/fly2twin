@@ -1,0 +1,95 @@
+{
+  "revision": "90a68bd2e3c61c12966779da89d8eeaec82730e9",
+  "url": "https://raw.githubusercontent.com/ROBOTIS-GIT/turtlebot3/90a68bd2e3c61c12966779da89d8eeaec82730e9/turtlebot3_description/meshes/",
+  "source_sha256": {
+    "bases/burger_base.stl": "7d7f3329a437b43bbcbbec59f9a2d1df1d88b59c3882c543d979baf73670f025",
+    "wheels/left_tire.stl": "578c9452ee51c2f71e5e6723b503d784e58a6ac317fa53ee308e645f204c8d6a",
+    "wheels/right_tire.stl": "407aaf271ba7051c6186b220e1dc36b2a6eca688fced66a3347f49747b684596",
+    "sensors/lds.stl": "98f0bd7046159f83caab9509293112ef13534368535669124b91b5114c3132f6"
+  },
+  "sources": {
+    "Base/Appearance/Chassis": {
+      "source": "burger_base.stl",
+      "faces": 96524,
+      "local_bounds_m": [
+        [
+          -0.10077350616455079,
+          -0.07417273712158204,
+          -0.010122500419616699
+        ],
+        [
+          0.03677350616455079,
+          0.07417273712158204,
+          0.16246592712402344
+        ]
+      ],
+      "rigid_parent": "/World/DynamicRobot/Base"
+    },
+    "Base/Appearance/Lidar": {
+      "source": "lds.stl",
+      "faces": 14566,
+      "local_bounds_m": [
+        [
+          -0.0649998779296875,
+          -0.03438481903076172,
+          0.14179999923706055
+        ],
+        [
+          0.028848316192626955,
+          0.0345,
+          0.181
+        ]
+      ],
+      "rigid_parent": "/World/DynamicRobot/Base"
+    },
+    "LeftWheel/Appearance/Tire": {
+      "source": "left_tire.stl",
+      "faces": 21672,
+      "local_bounds_m": [
+        [
+          -0.03299998092651367,
+          -0.009100000381469726,
+          -0.03299998092651367
+        ],
+        [
+          0.03299998092651367,
+          0.009100000381469726,
+          0.03299998092651367
+        ]
+      ],
+      "rigid_parent": "/World/DynamicRobot/LeftWheel"
+    },
+    "RightWheel/Appearance/Tire": {
+      "source": "right_tire.stl",
+      "faces": 21672,
+      "local_bounds_m": [
+        [
+          -0.03299998092651367,
+          -0.009100000381469726,
+          -0.03299998092651367
+        ],
+        [
+          0.03299998092651367,
+          0.009100000381469726,
+          0.03299998092651367
+        ]
+      ],
+      "rigid_parent": "/World/DynamicRobot/RightWheel"
+    }
+  },
+  "visual_max_upright_xy_radius_m": 0.1045413529454786,
+  "visual_bounds_in_base_m": [
+    [
+      -0.10077350616455079,
+      -0.08910000038146973,
+      -0.010122500419616699
+    ],
+    [
+      0.03677350616455079,
+      0.08910000038146973,
+      0.181
+    ]
+  ],
+  "collider_upright_radius_m": 0.12370933675353693,
+  "visual_support_radius_m": 0.006000000000000002
+}

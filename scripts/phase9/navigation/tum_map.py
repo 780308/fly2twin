@@ -91,25 +91,31 @@ def counts(grid):
             (("unknown", -1), ("free", 0), ("occupied", 1))}
 
 
-def run(args):
-    cfg = json.loads(args.config.read_text())
-    survey = json.loads((args.survey / "survey.json").read_text())
+def read_native_depth(root, name):
+    path = root / name
+    raw = cv2.imread(str(path), cv2.IMREAD_UNCHANGED)
+    if raw is None or raw.dtype != np.uint16 or raw.shape != (480, 640):
+        raise ValueError(f"Invalid native Kinect depth {path}")
+    return raw
+
+
+def build(survey_dir, config, output, *, raw=None, safety=None, historical_costmap=None):
+    cfg = json.loads(config.read_text())
+    survey = json.loads((survey_dir / "survey.json").read_text())
     if survey["metric_registration_gate"] != "PASS":
         raise ValueError("Frozen survey metric registration must pass")
-    root = Path(survey["dataset_root"])
-    with np.load(args.survey / "survey.npz") as arrays:
+    root = Path(survey["dataset_root"]) if raw is None else raw.resolve(strict=True)
+    with np.load(survey_dir / "survey.npz") as arrays:
         transform = arrays["T_world_from_mocap"]
-    records, summary = qualified_frames(root, args.survey, transform, cfg)
-    args.output.mkdir()
+    records, summary = qualified_frames(root, survey_dir, transform, cfg)
+    output.mkdir()
     cell = cfg["resolution_m"]
     ray_sets, floor_sets, slopes, origins, readback = [], [], [], [], []
     for i, (time, name), gap, pose in records:
         path = root / name
-        raw = cv2.imread(str(path), cv2.IMREAD_UNCHANGED)
-        if raw is None or raw.dtype != np.uint16 or raw.shape != (480, 640):
-            raise ValueError(f"Invalid native Kinect depth {path}")
+        depth = read_native_depth(root, name)
         endpoint, floor, slope, valid, total = samples(
-            raw, pose, np.array(survey["TUM_recommended_ros_default_K"]), cfg["pixel_stride"], i, cfg)
+            depth, pose, np.array(survey["TUM_recommended_ros_default_K"]), cfg["pixel_stride"], i, cfg)
         ray_sets.append(endpoint)
         floor_sets.append(floor)
         slopes.append(slope)
@@ -156,8 +162,10 @@ def run(args):
     nav[occupied] = 1
     assert not np.any((state == 0) & (hit > 0))
     assert np.all(supported[nav == 0]) and np.all(seen_free[nav == 0])
-    old = old_map(args.historical_costmap)
-    radius, margin = old["envelope_radius_m"], old["min_margin_m"]
+    old = old_map(historical_costmap) if historical_costmap is not None else None
+    if safety is None:
+        safety = old
+    radius, margin = (float(safety[key]) for key in ("envelope_radius_m", "min_margin_m"))
     clearance = np.maximum(0., ndimage.distance_transform_edt(np.pad(nav == 0, 1))[1:-1, 1:-1]
                            * cell - cell / np.sqrt(2)) - radius
     center = (nav == 0) & (clearance >= margin + cfg["planning_reserve_m"])
@@ -170,26 +178,26 @@ def run(args):
     obstacle_bottom = np.min(np.where((state == 1) & (z_bottom >= body_lo - cell / 2),
                                       z_bottom, np.inf), axis=-1)
     obstacle_bottom[~np.isfinite(obstacle_bottom)] = np.nan
-    np.savez_compressed(args.output / "observed_free_map.npz", state=state, state_2d=nav, hit_frames=hit,
+    np.savez_compressed(output / "observed_free_map.npz", state=state, state_2d=nav, hit_frames=hit,
                         free_frames=free, floor_evidence_frames=floor_count, floor_z_m=floor_z,
                         floor_slope_deg=floor_slope, headroom_observed_m=headroom,
                         lowest_obstacle_z_m=obstacle_bottom, body_band=bands, grid_origin_m=origin,
                         resolution_m=cell, camera_xyz_m=camera, T_world_from_mocap=transform)
-    np.savez_compressed(args.output / "conservative_navigation_map.npz", state_2d=nav, grid_origin_m=origin,
+    np.savez_compressed(output / "conservative_navigation_map.npz", state_2d=nav, grid_origin_m=origin,
                         resolution_m=cell, envelope_radius_m=radius, min_margin_m=margin,
                         center_clearance_m=clearance, center_allowed=center, components=labels)
-    with (args.output / "input_depth_manifest.csv").open("x") as handle:
+    with (output / "input_depth_manifest.csv").open("x") as handle:
         writer = csv.writer(handle)
         writer.writerow(("raw_depth_id", "time_s", "depth_file", "valid_rays", "valid_fraction",
                          "horizontal_floor_rays", "pose_gap_s", "sha256"))
         writer.writerows(readback)
-    for name, path in {"survey_frames": args.survey / "frames.csv", "survey": args.survey / "survey.npz",
-                       "survey_parameters": args.survey / "survey.json", "depth_index": root / "depth.txt",
+    for name, path in {"survey_frames": survey_dir / "frames.csv", "survey": survey_dir / "survey.npz",
+                       "survey_parameters": survey_dir / "survey.json", "depth_index": root / "depth.txt",
                        "groundtruth": root / "groundtruth.txt", "accelerometer": root / "accelerometer.txt",
-                       "config": args.config}.items():
+                       "config": config}.items():
         summary.setdefault("input_sha256", {})[name] = digest(path)
     summary.update({"frame": "frozen TUM survey world, metric right-handed Z-up",
-                    "config": cfg, "historical_costmap": old, "camera_bounds_m": [camera.min(0).tolist(), camera.max(0).tolist()],
+                    "config": cfg, "camera_bounds_m": [camera.min(0).tolist(), camera.max(0).tolist()],
                     "depth_endpoint_bounds_m": [endpoints.min(0).tolist(), endpoints.max(0).tolist()],
                     "grid_origin_m": origin.tolist(), "grid_shape": shape, "state_3d": counts(state),
                     "state_2d": counts(nav), "qualified_rays": len(endpoints), "rays_blocked_by_repeated_hit_voxel": stopped,
@@ -197,8 +205,17 @@ def run(args):
                     "horizontal_floor_endpoints": len(floor_points), "repeated_floor_cells": int(supported.sum()),
                     "center_components_at_reserve": sorted(np.bincount(labels.ravel())[1:].tolist(), reverse=True),
                     "body_band_voxel_bottoms_m": z_bottom[bands].tolist(),
-                    "depth_manifest_sha256": digest(args.output / "input_depth_manifest.csv")})
-    (args.output / "map_summary.json").write_text(json.dumps(summary, indent=2) + "\n")
+                    "depth_manifest_sha256": digest(output / "input_depth_manifest.csv")})
+    if old is not None:
+        summary["historical_costmap"] = old
+    if raw is not None:
+        summary["raw_root_resolved"] = str(root)
+        summary["safety"] = safety
+    (output / "map_summary.json").write_text(json.dumps(summary, indent=2) + "\n")
+
+
+def run(args):
+    build(args.survey, args.config, args.output, historical_costmap=args.historical_costmap)
 
 
 if __name__ == "__main__":

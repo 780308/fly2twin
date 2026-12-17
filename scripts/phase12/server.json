@@ -1,0 +1,18 @@
+{
+  "work": "../fly2twin_work",
+  "native_python": "../fly2twin_work/environment/native/bin/python",
+  "cpu_python": "../s20_work/method_baselines/environments/pgsr_r0/bin/python",
+  "cuda": "../s20_work/method_baselines/environments/p1_3dgs",
+  "extensions": "../fly2twin_work/phase12_tum_real2sim_20261217/fixed/software/extensions",
+  "metrics": "../fly2twin_work/environment/truck/metrics",
+  "torch_home": "../fly2twin_work/models/torch",
+  "usd": "../fly2twin_work/phase12_tum_real2sim_20261217/fixed/software/usd_python",
+  "graphics": "../fly2twin_work/phase12_tum_real2sim_20261217/fixed/software/graphics",
+  "robot": "../fly2twin_work/phase12_tum_real2sim_20261217/fixed/robot",
+  "ffmpeg": "../s20_work/method_baselines/tools/ffmpeg_imageio_0_6_0/ffmpeg-linux-x86_64-v7.0.2",
+  "ffprobe": "../s20_work/calibration_environment/li_init_ros1/bin/ffprobe",
+  "image": "isaac-sim-5.0.0-turbovnc:local",
+  "image_id": "sha256:09619306e2f2ac8ab7f8ee9ebd2e4182e7cbf122148f706e9e8aa5caa3980da9",
+  "min_gpu_free_mib": 4100,
+  "min_disk_free_gib": 50
+}

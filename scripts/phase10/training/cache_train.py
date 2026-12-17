@@ -13,12 +13,14 @@ from .inputs import HEIGHT, SEED_POINTS, WIDTH, old_survey, read
 from scripts.phase9.visual.input_data import digest
 
 
-def build(output):
+def build(output, *, survey=None):
     if (output / "receipt.json").exists():
         return
     started = perf_counter()
     cv2.setNumThreads(1)
-    survey = old_survey()
+    historical = survey is None
+    if historical:
+        survey = old_survey()
     output.mkdir(parents=True, exist_ok=True)
     height, width = HEIGHT, WIDTH
     count = len(survey.train)
@@ -26,7 +28,7 @@ def build(output):
     rgb = np.lib.format.open_memmap(output / "rgb.npy", mode="w+", dtype=np.uint8, shape=(*shape, 3))
     depth = np.lib.format.open_memmap(output / "depth.npy", mode="w+", dtype=np.float32, shape=shape)
     mask = np.lib.format.open_memmap(output / "mask.npy", mode="w+", dtype=np.bool_, shape=shape)
-    if digest(SEED_POINTS) != read(SEED_POINTS.parent / "initialization.json")["initial_sha256"]["T2"]:
+    if historical and digest(SEED_POINTS) != read(SEED_POINTS.parent / "initialization.json")["initial_sha256"]["T2"]:
         raise ValueError("Changed Phase IX metric initialization")
 
     def frame(i):
@@ -47,7 +49,11 @@ def build(output):
         "resolution": [width, height], "frames": survey.train.tolist(),
         "K_native": survey.K.tolist(), "raw_inputs_sha256": dict(zip(map(str, survey.train), raw_hashes)),
         "arrays_sha256": {name: digest(output / name) for name in ("rgb.npy", "depth.npy", "mask.npy")},
-        "seed_xyz_rgb_sha256": digest(SEED_POINTS), "seconds": perf_counter() - started,
+        **({"seed_xyz_rgb_sha256": digest(SEED_POINTS)} if historical else {
+            "survey_protocol_sha256": digest(survey.path / "protocol.json"),
+            "source_cameras_sha256": digest(survey.path / "survey.npz"),
+        }),
+        "seconds": perf_counter() - started,
     })
 
 

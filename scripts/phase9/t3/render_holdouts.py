@@ -9,7 +9,7 @@ from time import perf_counter
 import numpy as np
 
 from recon.io.common import dump
-from scripts.phase9.t3.freeze_holdout import poses
+from scripts.phase9.t3.freeze_holdout import poses, source_paths
 from scripts.phase9.visual.input_data import Survey, backproject, digest
 from scripts.phase9.visual.render_views import gaussian_renderer, mesh_renderer
 
@@ -19,22 +19,36 @@ def read_json(path):
 
 
 class ExtraHoldout(Survey):
-    def __init__(self, old, frozen, protocol_path):
+    def __init__(self, old, frozen, protocol_path, *, rebuilt_roster=None):
         self.config = old.config
         self.root = old.root
         self.path = frozen
         published = protocol_path.parent
-        receipt = read_json(published / "holdout_freeze_receipt.json")
         protocol = read_json(protocol_path)
-        if read_json(frozen / "freeze_receipt.json") != receipt:
-            raise ValueError("Frozen and published receipts disagree")
+        receipt_path = frozen / "freeze_receipt.json"
+        receipt = read_json(receipt_path)
+        if rebuilt_roster is None:
+            if read_json(published / "holdout_freeze_receipt.json") != receipt:
+                raise ValueError("Frozen and published receipts disagree")
+            roster = published / "extra_91_frames.csv"
+        else:
+            if digest(receipt_path) != protocol["extra_freeze_receipt_sha256"]:
+                raise ValueError("Rebuilt holdout receipt changed")
+            roster = rebuilt_roster
         for name, sha in receipt["frozen_sha256"].items():
             if digest(frozen / name) != sha:
                 raise ValueError(f"Frozen holdout changed: {name}")
-        if digest(published / "extra_91_frames.csv") != receipt["frozen_sha256"]["frames.csv"]:
+        if digest(roster) != receipt["frozen_sha256"]["frames.csv"]:
             raise ValueError("Published holdout differs from frozen cameras")
-        for path, sha in receipt["observed_at_freeze"].items():
-            if digest(Path(path)) != sha:
+        observed = receipt["observed_at_freeze"]
+        if rebuilt_roster is not None:
+            current = source_paths(old.path, self.root)
+            if set(current) != set(observed):
+                raise ValueError("Rebuilt holdout receipt has unexpected source names")
+        else:
+            current = {name: Path(name) for name in observed}
+        for name, path in current.items():
+            if digest(path) != observed[name]:
                 raise ValueError(f"Source changed since holdout freeze: {path}")
         with (frozen / "frames.csv").open(newline="") as stream:
             self.rows = list(csv.DictReader(stream))

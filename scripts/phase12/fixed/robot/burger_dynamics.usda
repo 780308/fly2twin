@@ -1,0 +1,249 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def Xform "World"
+{
+    def Xform "DynamicRobot" (
+        prepend apiSchemas = ["PhysicsArticulationRootAPI", "PhysxArticulationAPI"]
+    )
+    {
+        custom string fly2twin:modelName = "ROBOTIS TurtleBot3 Burger URDF-derived differential drive"
+        bool physxArticulation:enabledSelfCollisions = 0
+        int physxArticulation:solverPositionIterationCount = 24
+        int physxArticulation:solverVelocityIterationCount = 8
+        quatf xformOp:orient = (1, 0, 0, 0)
+        double3 xformOp:translate = (0, 0, 0)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+
+        def Xform "Base" (
+            prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysxRigidBodyAPI", "PhysicsMassAPI", "PhysxContactReportAPI"]
+        )
+        {
+            point3f physics:centerOfMass = (-0.0038819453, 0, 0.020865455)
+            float3 physics:diagonalInertia = (0.0030007455, 0.0061837104, 0.0062858243)
+            bool physics:kinematicEnabled = 0
+            float physics:mass = 0.93973505
+            quatf physics:principalAxes = (0.7670524, 0.04916606, 0.6383523, -0.041468646)
+            bool physics:rigidBodyEnabled = 1
+            float physxContactReport:threshold = 0
+            bool physxRigidBody:disableGravity = 0
+            float physxRigidBody:maxDepenetrationVelocity = 1.5
+            float physxRigidBody:sleepThreshold = 0
+            double3 xformOp:translate = (0, 0, 0)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+
+            def Cube "Chassis" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </World/PhaseVIMaterials/body>
+                bool physics:collisionEnabled = 1
+                float physxCollision:contactOffset = 0.003
+                float physxCollision:restOffset = 0
+                color3f[] primvars:displayColor = [(0.1, 0.63, 0.68)]
+                double size = 1
+                float3 xformOp:scale = (0.14, 0.14, 0.143)
+                double3 xformOp:translate = (-0.032, 0, 0.07)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Cylinder "SensorHousing" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                double height = 0.0315
+                rel material:binding:physics = </World/PhaseVIMaterials/body>
+                bool physics:collisionEnabled = 1
+                float physxCollision:contactOffset = 0.003
+                float physxCollision:restOffset = 0
+                color3f[] primvars:displayColor = [(0.17, 0.17, 0.17)]
+                double radius = 0.055
+                double3 xformOp:translate = (-0.017, 0, 0.16549999999999998)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+        }
+
+        def Xform "LeftWheel" (
+            prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysxRigidBodyAPI", "PhysicsMassAPI", "PhysxContactReportAPI"]
+        )
+        {
+            point3f physics:centerOfMass = (0, 0, 0)
+            float3 physics:diagonalInertia = (0.000011175576, 0.000011192413, 0.000020712561)
+            bool physics:kinematicEnabled = 0
+            float physics:mass = 0.02849894
+            quatf physics:principalAxes = (0.7071065, -0.70710593, 0.00066976313, 0.0011100419)
+            bool physics:rigidBodyEnabled = 1
+            float physxContactReport:threshold = 0
+            bool physxRigidBody:disableGravity = 0
+            float physxRigidBody:maxDepenetrationVelocity = 1.5
+            float physxRigidBody:sleepThreshold = 0
+            double3 xformOp:translate = (0, 0.08, 0.023)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+
+            def Cylinder "Tire" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Y"
+                double height = 0.018
+                rel material:binding:physics = </World/PhaseVIMaterials/tire>
+                bool physics:collisionEnabled = 1
+                float physxCollision:contactOffset = 0.003
+                float physxCollision:restOffset = 0
+                color3f[] primvars:displayColor = [(0.17, 0.17, 0.17)]
+                double radius = 0.033
+            }
+        }
+
+        def "Joints"
+        {
+            def PhysicsRevoluteJoint "LeftWheel" (
+                prepend apiSchemas = ["PhysxJointAPI", "PhysicsDriveAPI:angular"]
+            )
+            {
+                float drive:angular:physics:damping = 0.002094395
+                float drive:angular:physics:maxForce = 0.07
+                float drive:angular:physics:stiffness = 0
+                float drive:angular:physics:targetVelocity = 0
+                uniform token drive:angular:physics:type = "force"
+                uniform token physics:axis = "Y"
+                rel physics:body0 = </World/DynamicRobot/Base>
+                rel physics:body1 = </World/DynamicRobot/LeftWheel>
+                bool physics:collisionEnabled = 0
+                point3f physics:localPos0 = (0, 0.08, 0.023)
+                point3f physics:localPos1 = (0, 0, 0)
+                float physxJoint:jointFriction = 0
+                float physxJoint:maxJointVelocity = 1718.8734
+            }
+
+            def PhysicsRevoluteJoint "RightWheel" (
+                prepend apiSchemas = ["PhysxJointAPI", "PhysicsDriveAPI:angular"]
+            )
+            {
+                float drive:angular:physics:damping = 0.002094395
+                float drive:angular:physics:maxForce = 0.07
+                float drive:angular:physics:stiffness = 0
+                float drive:angular:physics:targetVelocity = 0
+                uniform token drive:angular:physics:type = "force"
+                uniform token physics:axis = "Y"
+                rel physics:body0 = </World/DynamicRobot/Base>
+                rel physics:body1 = </World/DynamicRobot/RightWheel>
+                bool physics:collisionEnabled = 0
+                point3f physics:localPos0 = (0, -0.08, 0.023)
+                point3f physics:localPos1 = (0, 0, 0)
+                float physxJoint:jointFriction = 0
+                float physxJoint:maxJointVelocity = 1718.8734
+            }
+
+            def PhysicsSphericalJoint "Support0"
+            {
+                rel physics:body0 = </World/DynamicRobot/Base>
+                rel physics:body1 = </World/DynamicRobot/Support0>
+                bool physics:collisionEnabled = 0
+                point3f physics:localPos0 = (-0.081, 0, -0.004)
+                point3f physics:localPos1 = (0, 0, 0)
+            }
+        }
+
+        def Xform "RightWheel" (
+            prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysxRigidBodyAPI", "PhysicsMassAPI", "PhysxContactReportAPI"]
+        )
+        {
+            point3f physics:centerOfMass = (0, 0, 0)
+            float3 physics:diagonalInertia = (0.000011175576, 0.000011192413, 0.000020712561)
+            bool physics:kinematicEnabled = 0
+            float physics:mass = 0.02849894
+            quatf physics:principalAxes = (0.7071065, -0.70710593, 0.00066976313, 0.0011100419)
+            bool physics:rigidBodyEnabled = 1
+            float physxContactReport:threshold = 0
+            bool physxRigidBody:disableGravity = 0
+            float physxRigidBody:maxDepenetrationVelocity = 1.5
+            float physxRigidBody:sleepThreshold = 0
+            double3 xformOp:translate = (0, -0.08, 0.023)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+
+            def Cylinder "Tire" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Y"
+                double height = 0.018
+                rel material:binding:physics = </World/PhaseVIMaterials/tire>
+                bool physics:collisionEnabled = 1
+                float physxCollision:contactOffset = 0.003
+                float physxCollision:restOffset = 0
+                color3f[] primvars:displayColor = [(0.17, 0.17, 0.17)]
+                double radius = 0.033
+            }
+        }
+
+        def Xform "Support0" (
+            prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysxRigidBodyAPI", "PhysicsMassAPI", "PhysxContactReportAPI"]
+        )
+        {
+            point3f physics:centerOfMass = (0, 0, 0)
+            float3 physics:diagonalInertia = (7.2e-8, 7.2e-8, 7.2e-8)
+            bool physics:kinematicEnabled = 0
+            float physics:mass = 0.005
+            quatf physics:principalAxes = (1, 0, 0, 0)
+            bool physics:rigidBodyEnabled = 1
+            float physxContactReport:threshold = 0
+            bool physxRigidBody:disableGravity = 0
+            float physxRigidBody:maxDepenetrationVelocity = 1.5
+            float physxRigidBody:sleepThreshold = 0
+            double3 xformOp:translate = (-0.081, 0, -0.004)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+
+            def Sphere "Contact" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </World/PhaseVIMaterials/support>
+                bool physics:collisionEnabled = 1
+                float physxCollision:contactOffset = 0.003
+                float physxCollision:restOffset = 0
+                color3f[] primvars:displayColor = [(0.84, 0.66, 0.25)]
+                double radius = 0.006000000000000002
+            }
+        }
+    }
+
+    def "PhaseVIMaterials"
+    {
+        def Material "body" (
+            prepend apiSchemas = ["PhysicsMaterialAPI", "PhysxMaterialAPI"]
+        )
+        {
+            float physics:dynamicFriction = 0.33
+            float physics:restitution = 0
+            float physics:staticFriction = 0.45
+            uniform token physxMaterial:frictionCombineMode = "average"
+        }
+
+        def Material "tire" (
+            prepend apiSchemas = ["PhysicsMaterialAPI", "PhysxMaterialAPI"]
+        )
+        {
+            float physics:dynamicFriction = 0.9
+            float physics:restitution = 0
+            float physics:staticFriction = 1.1
+            uniform token physxMaterial:frictionCombineMode = "average"
+        }
+
+        def Material "support" (
+            prepend apiSchemas = ["PhysicsMaterialAPI", "PhysxMaterialAPI"]
+        )
+        {
+            float physics:dynamicFriction = 0.05
+            float physics:restitution = 0
+            float physics:staticFriction = 0.07
+            uniform token physxMaterial:frictionCombineMode = "min"
+        }
+    }
+}
+

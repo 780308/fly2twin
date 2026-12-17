@@ -50,6 +50,7 @@ trap cleanup EXIT
 trap 'exit 143' SIGTERM
 timeout --signal=TERM --kill-after=4 "${PHASE9_CAPTURE_TIMEOUT_S:-2400}" \
     docker run --rm --name "$container" "${device[@]}" --network none --user 0:0 \
+    --label "fly2twin.phase12=${FLY2TWIN_PHASE12_JOB:-unset}" \
     -e ACCEPT_EULA=Y -e PYTHONDONTWRITEBYTECODE=1 -e "PHASE9_KIT=$kit" \
     -e OPENBLAS_NUM_THREADS=1 -e OMP_NUM_THREADS=2 \
     -e "PHASE9_MODE=$mode" -e "PHASE9_STAGE=$(basename "$stage")" \

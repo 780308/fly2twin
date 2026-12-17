@@ -19,7 +19,7 @@ def build(base, layout_path, texture, output):
     receipt = json.loads((base/'package_receipt.json').read_text())
     for name, hashed in receipt['sha256'].items():
         if sha(base/name) != hashed:
-            raise ValueError(f'Historical layer changed: {name}')
+            raise ValueError(f'Base package asset changed: {name}')
         shutil.copyfile(base/name, output/name)
     shutil.copyfile(texture, output/'appearance.png')
     stage = Usd.Stage.Open(str(output/'survey_visual.usdc'))

@@ -16,9 +16,10 @@ GRID_ZERO = GRID_SIDE // 2
 COUNT = 60000
 
 
-def run(cache, output, seed):
+def run(cache, output, seed, *, survey=None):
     started = perf_counter()
-    survey = old_survey()
+    if survey is None:
+        survey = old_survey()
     receipt = read(cache / "receipt.json")
     if receipt["frames"] != survey.train.tolist():
         raise ValueError("Independent initialization can only read training pixels")

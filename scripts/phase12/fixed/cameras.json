@@ -1,0 +1,13 @@
+{
+  "description": "Phase X smooth survey shot. Recompute all poses from regenerated TUM associations.",
+  "anchors": [275, 94],
+  "smooth": ["smooth", 220, 660, 29.53125, 14.0, -4.0, 3.5],
+  "wide_control": ["smooth", 96, 720, 22.1484375, 0.0, 0.0, 0.0],
+  "wide_tick": 312,
+  "pilot": ["extra_005", "extra_056", "extra_070"],
+  "views": {
+    "train": [94, 95, 275],
+    "extra": [5, 17, 28, 29, 39, 51, 56, 62, 70, 73, 78, 85],
+    "legacy": [27, 87, 142, 197, 257, 312, 367, 427]
+  }
+}
