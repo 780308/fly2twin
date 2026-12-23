@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "nav_executable": "habitat/run_001/cpu-build/Release/bin/phase13_habitat_nav",
+  "nav_executable_sha256": "cd6011db170109c595975669de5f8a343926b0b83b97e85124384b3a614fd145",
+  "split_counts": {"dev": 44, "confirm": 20},
+  "repeats": 2,
+  "scenes": {
+    "fr1": {
+      "run": "fr1/run_002",
+      "equivalent_run": "fr1/run_001",
+      "existing_bake": "habitat/run_001/tum_dev",
+      "bake_receipt_sha256": "c645818c5ac29423d8172af400452eb0b6c774618edb1cd524054b8243114002",
+      "queries_sha256": "324a170637eb7568a70b4cea3d353269b461a9658976a8143882d9392d2f0720",
+      "navmesh_sha256": "ec3f7c30eddccc23d05e509222cb31c7d9b95bec9294c49b9a9fcc1aee0483b7",
+      "stage_sha256": "12948010caaaa175e7033a11d35d3c15c64a138e224bdb8a74ee359e7ad4d2cd",
+      "collision_sha256": "7f8a048ee312b830bfbd2cf8ef3be7cb3a06ae957155a3cf85ecfe89b94124ce",
+      "grid_sha256": "003300260eec5ac739ccef4555dc52ef8fe0cdd502120260e96b173183a09536"
+    },
+    "fr3": {
+      "run": "fr3/run_001",
+      "existing_bake": "habitat/run_001/fr3_dev",
+      "bake_receipt_sha256": "b2cc9a67f9a917e53e4140e21f45f5644d2c5fc730ad763b768efe20e844aa4d",
+      "queries_sha256": "77c224127ca7d68253e8408de2484f5ebcb41306d54e9367ad18962e1f5c4c36",
+      "navmesh_sha256": "b446e9a53c98d8e76e266323a0c0dfc10f6a3e36d3b3e33ce852ceee429ece70",
+      "stage_sha256": "12948010caaaa175e7033a11d35d3c15c64a138e224bdb8a74ee359e7ad4d2cd",
+      "collision_sha256": "a0310b9dd2f6c48f600000de4a3d7193313f6e8eab686327621dcbfff91c5710",
+      "grid_sha256": "034877e44b6173025d2adb201c1c6b1554ee506ed05626123d568c1cc66a33c4"
+    },
+    "icl": {
+      "run": "icl/run_001",
+      "existing_bake": "habitat/run_001/icl_dev",
+      "bake_receipt_sha256": "1b5c6064d5dd225ccd38324e722e94cee8cc37d8142b65fb26b465231eeeac87",
+      "queries_sha256": "d45351cd68079ed3cceedf22305badc7088baf0f97e72c7ed79a911de6346ccd",
+      "navmesh_sha256": "1329fed50d4320b52f7c3fa979da1d5130fdeb363aed7d7e1c2018a35abc0230",
+      "stage_sha256": "12948010caaaa175e7033a11d35d3c15c64a138e224bdb8a74ee359e7ad4d2cd",
+      "collision_sha256": "0433acd8c5286165fb8cc20dccab4b9fc3bd6342509edc22254f11a7745ca3b9",
+      "grid_sha256": "3c1f7a47e9f3b25413be2204b9abaf5ee9059a976852452a10c2bc2bdeb95"
+    }
+  },
+  "icl_reference": {
+    "obj": "icl/reference_001/raw/living-room.obj",
+    "obj_sha256": "510a92993ee7c87bbfe829334a0655860768b6a609439b55e2588f71aa75d968",
+    "world_transform": "icl/run_001/survey/world.json",
+    "world_transform_sha256": "aaf9034c569b522d09bdf1f6f135c8c36ee0fe325febeab714e943a5318ea00a",
+    "dev_calibrated": "physical/run_001/icl_reference_dev_published_basis.json",
+    "dev_calibrated_sha256": "77fd8fdd87bad26f2fcda19455bfae06767e4ff564cf6d388eaec700dacaa891"
+  }
+}
