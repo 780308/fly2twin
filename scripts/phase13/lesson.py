@@ -1,7 +1,8 @@
 """Recompute selected Phase XIII checks from the small files in Git. Python stdlib only."""
 import argparse
+import csv
 import json
-from math import dist, isclose
+from math import acos, degrees, dist, isclose
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parents[2]/"study/phase13/evidence"
@@ -56,8 +57,71 @@ def safety():
     print(f"s2-08 straight GT clearance {gap*1000:.2f} mm | grid {grid['status']} {grid['length_m']:.3f} m")
 
 
+def pose_errors(q, g):
+    # With world-from-camera rotation columns, tr(Rq^T Rg) is their Frobenius inner product.
+    metres = dist([r[3] for r in q[:3]], [r[3] for r in g[:3]])
+    trace = sum(q[i][j]*g[i][j] for i in range(3) for j in range(3))
+    return metres, degrees(acos(min(1., max(-1., (trace - 1.)/2.))))
+
+
+def retrieval():
+    root = HERE.parent/"visual"
+    def cameras(split):
+        return {r["id"]: r["c2w"] for r in
+                json.loads((root/f"cameras_fr3_{split}.json").read_text())["frames"]}
+    g = cameras("gallery")
+    if len(g) != 96:
+        raise ValueError("Expected 96 gallery poses")
+    for split in ("dev", "confirm"):
+        q = cameras(split)
+        with (root/f"fr3_{split}.csv").open() as f:
+            rows = list(csv.DictReader(f))
+        eligible = {}
+        for key, pose in q.items():
+            eligible[key] = {name for name, camera in g.items()
+                             for t, r in [pose_errors(pose, camera)] if t <= .5 and r <= 30}
+        n = len(q)
+        available = sum(bool(v) for v in eligible.values())
+        for arm in ("A", "B", "C"):
+            scores = [row for row in rows if row["arm"] == arm]
+            if len(scores) != n or {row["id"] for row in scores} != set(q):
+                raise ValueError("Unexpected roster")
+            top1 = top5 = 0
+            for row in scores:
+                key, ids = row["id"], row["first_five"].split()
+                good = eligible[key]
+                one, five = ids[0] in good, bool(set(ids) & good)
+                if (str(one) != row["top1"] or str(five) != row["top5"]
+                        or int(row["eligible_count"]) != len(good)):
+                    raise ValueError(f"Incorrect label for {key}")
+                top1 += one
+                top5 += five
+                if key == "dev_029" and arm == "A":
+                    for name in ids[:2]:
+                        m, deg = pose_errors(q[key], g[name])
+                        print(f"{arm} {key} -> {name}  {m:.3f} m  {deg:.2f} deg  {name in good}")
+            print(f"fr3 {split} {arm} top1 {top1}/{n} | matchable {top1}/{available} | top5 {top5}/{n}")
+
+
+def conflict():
+    sample = json.loads((HERE/"fr3_s4-13.json").read_text())
+    x, y, z = sample["world_hit_m"]
+    v = apply(sample["pose"]["c2w"], [a * sample["collision_z_m"] for a in sample["ray_camera"]] + [1])
+    if dist(v[:3], [x, y, z]) > 1e-6:
+        raise ValueError("Collision ray does not hit the reported point")
+    foot = sample["paths"][-1][:2]
+    gap = dist([x, y], foot) - sample["radius_m"]
+    sweep = sample["sweep"]
+    nearest = sweep["nearest_triangle_centerline_upper_m"] - sample["radius_m"]
+    if not nearest <= gap < 0 or sweep["status"] != "BLOCKED":
+        raise ValueError("Hit outside the expected footprint")
+    print(f"s4-13 at {sample['pixel']} | ray hit z {1000*z:.2f} mm above floor")
+    print(f"clearance at visible hit {1000*gap:.2f} mm | all triangles {1000*nearest:.2f} mm")
+    print(f"optical z | A {sample['A_z_m']:.4f} m | C {sample['C_z_m']:.4f} m | USD {sample['collision_z_m']:.4f} m")
+
+
 if __name__ == "__main__":
-    topics = dict(photo=photo, pixel=pixel, safety=safety)
+    topics = dict(photo=photo, pixel=pixel, safety=safety, retrieval=retrieval, conflict=conflict)
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument("topic", choices=topics)
     topics[cli.parse_args().topic]()

@@ -1,0 +1,191 @@
+{
+  "pid": 2012735,
+  "photos": {
+    "fr1_dev": [
+      {
+        "id": "legacy_257",
+        "labels": {
+          "中位": [
+            "A",
+            "B"
+          ]
+        },
+        "images": {
+          "实拍": "acf4e71a2c70731e0834745d5a52cde2a2200ddef4da77dafc6bbbcafb308642",
+          "A": "c80ed53fbb1fcf1f034b5cfed5a5cc8df950ede679ffff5ba6748ebcb14b8c11",
+          "B": "ecbbe70496f92d71a2349da16f7a9696701ca75a5e048dee04fd035659649b3e",
+          "C": "9a18faeb369ae587a40834842184496ae80823d6cc7faa4cc0989d67d94d7943"
+        }
+      },
+      {
+        "id": "extra_085",
+        "labels": {
+          "中位": [
+            "C"
+          ]
+        },
+        "images": {
+          "实拍": "3afdd70f073eddef47f88518c5c03eefbe0494797531d76c9344244cda3ced70",
+          "A": "6fdd7dbb453acc75cde976769f4c650493155412f54d711da0bb47bd71d1c4f2",
+          "B": "c9f787a40c5cacc133b6980471c7e1ea1ef290cf7ae18c3a6859f7c535b5dd76",
+          "C": "adaf8107b5d4067ebf00d7e1879938e34a7d817f8d5d7a6582dc8d8e38fb60ce"
+        }
+      },
+      {
+        "id": "extra_070",
+        "labels": {
+          "最差": [
+            "A",
+            "B"
+          ]
+        },
+        "images": {
+          "实拍": "107cf033a1bda61842e239500fd5f395c7099fedb29dffa45e4a3d6c92d24f67",
+          "A": "db6cb929d677169e14122a7fc7aa8f2b2980287f196fa3ee6e12ce14e0af5ddd",
+          "B": "6cc2350aa7a242a3af90ba6eee6a1d087bc12ddd9e8d9ada1f0d101a55dd8165",
+          "C": "650715185e61df6e1e7770c8cba79ded9d488a9f6c90b16f6ea83df2e07d3942"
+        }
+      },
+      {
+        "id": "legacy_427",
+        "labels": {
+          "最差": [
+            "C"
+          ]
+        },
+        "images": {
+          "实拍": "5baf231ffa22f6f8793eba8ca18706ccb762d17c90b2bd14703fd9715e698830",
+          "A": "861773d2440312327423c1680b171f9c0e2ebefa9153bc8cfa6acfc7a2f50029",
+          "B": "16588e2e449f3451a4aa73f6806e8b9bb73b01c834c30b64151989ab8f305f22",
+          "C": "c365d71509ad916614b501bf79e23b77ca40f2b870ca10af671b73027d7801f0"
+        }
+      }
+    ],
+    "fr3_dev": [
+      {
+        "id": "dev_030",
+        "labels": {
+          "中位": [
+            "A",
+            "B"
+          ]
+        },
+        "images": {
+          "实拍": "d6253b6bf1b7f30ed015e73129ff05f2e78ce3ee5712e435b2729fb97af7643d",
+          "A": "d00bcf7b48a2b19d82a558dc74d033660c2794340f0263c59e71855406d4881f",
+          "B": "411682f5735b2e8ec0b37cffaa319a0477f9324502e16e1234c5d31e4ee522c4",
+          "C": "0e9996fadcce65781feff252cde17a455610c5430b08dcd6f601b9ed8c1acf25"
+        }
+      },
+      {
+        "id": "dev_022",
+        "labels": {
+          "中位": [
+            "C"
+          ]
+        },
+        "images": {
+          "实拍": "0a1290fae4db0f755d7a8c0145d01ac1efb2a7027158e8e575378a2e510d3d35",
+          "A": "ea57aa33ea2fb40f3a02b8260a6fbc906d5e1b0a7f3abfc6f58f318712d982d4",
+          "B": "0e3c3ae5c8e7758ddc3cb8fb59bfc33f13aece571d10e0bd0596abc812d05fef",
+          "C": "33e6c7a53d60208ddf8a067cb33855e40b9117d156a590cdf43c6a654f0de6ca"
+        }
+      },
+      {
+        "id": "dev_008",
+        "labels": {
+          "最差": [
+            "A",
+            "B"
+          ]
+        },
+        "images": {
+          "实拍": "f66fccd1ffa336dc22be0219bc6d16e647c8abaa3f130a56993c7f563249d380",
+          "A": "3c124f1a59d62e35ede2edf7210dac1639db827878ea0629f28bbc55c0a01464",
+          "B": "a8d1b3b46e2d5ab5ed400f6eb984a7f00a52fccca989e1bec36cb0e43b08962f",
+          "C": "943dd372a9686e7a89741f15ea9b3a3862954afaeadce2e03b522726a4c7805e"
+        }
+      },
+      {
+        "id": "dev_010",
+        "labels": {
+          "最差": [
+            "C"
+          ]
+        },
+        "images": {
+          "实拍": "c9b3d411d5f0f0ce8dd4f82dcb14b1042517ff5efe09f49a1019e9e56f10ac43",
+          "A": "943f1197671e7ed43c1e330963b037e21d81e0d30cd766d67ad8f08d6aa7ba4b",
+          "B": "dafebf84aa2ccce8d4bb04ffb17f663be9f51b786086e1c50bb752c5e991dea8",
+          "C": "85115497c97f8ae268abae3121e4c5d7bfcdbf2acc9c2c89ba5d31e2c0baa882"
+        }
+      }
+    ],
+    "fr3_confirm": [
+      {
+        "id": "confirm_018",
+        "labels": {
+          "中位": [
+            "A",
+            "B"
+          ]
+        },
+        "images": {
+          "实拍": "1ed46b2fc8246b7252704e0288742bca8445bfbf98de179079abdf94ee92673a",
+          "A": "eaa6d3db9148b963cd81815570834827fcdf3408fd2182435c9c38e9d5182a8d",
+          "B": "49c41fa14910ab98c97efa79f927838215473aa2ce7db29eee4ce3ddaaacd8b3",
+          "C": "3ddd2f0678864b4aefca2c7d9e96558a0ea00db3345780bbfaef9a5979556b8b"
+        }
+      },
+      {
+        "id": "confirm_023",
+        "labels": {
+          "中位": [
+            "C"
+          ]
+        },
+        "images": {
+          "实拍": "d9431602b852e1a80af25bcaf5ef867fc47cb913ee228fb967d09369daa34c6d",
+          "A": "27821e47994356a27b99a3356424fa43f0f06f0cae2f194120e31af78d30e787",
+          "B": "e3a3048dc858841deedaacc2bd1b876e113ecb0b3ead83d93b7f2c611dba7a3d",
+          "C": "1f78d61e67d3f43cde8b4fa722c634022b1780727b5f6514968f0e1c22dc75cc"
+        }
+      },
+      {
+        "id": "confirm_031",
+        "labels": {
+          "最差": [
+            "A",
+            "B"
+          ]
+        },
+        "images": {
+          "实拍": "e5f9e14317b77014518776fb797914fb9a0819d9376412733edb1f3a8521293b",
+          "A": "45263e1db3c289f37fa00765e5b5ae72267e8f7b3a586bd16d14c2cc5ee1c0d0",
+          "B": "6980e2423cb6f96ed0cd187214c9856af7c69cc40258509d392283aab3cf4ee5",
+          "C": "1b026cfdab17ab3c6196009d66268f1fa77a09c23693aa754e92207a340c02b9"
+        }
+      },
+      {
+        "id": "confirm_030",
+        "labels": {
+          "最差": [
+            "C"
+          ]
+        },
+        "images": {
+          "实拍": "d881214def9d8811e1450f01b96f92b8ef8f3bddc9ca8741fabd24c98994fb35",
+          "A": "3ec3559ef6f9f5b23d5aa7779b867565cd029bf46a2f699ff7a62cc17d19e178",
+          "B": "4e242608c1f9fd1ff697e4976414d5d31317f783128efc0f92b6ae6954906c87",
+          "C": "6719af800ef5a760e31933aa91a3e8cd5ec1cd53438b9f1d0fe38cd65d7411bb"
+        }
+      }
+    ]
+  },
+  "files": {
+    "fr1_dev.jpg": "b319e5fd132133a90029bb7e9c0a538046480cc57dd7217877765907007a4d4f",
+    "fr3_confirm.jpg": "559c425902119978e2e0ee85704d2a2c6ef67da51bee0b3d539bf0f69f4e0a56",
+    "fr3_dev.jpg": "bea40b8e32f173a91a15efeee1857ae9cd6033c49b8a7c1010c165a934ea5099",
+    "fr3_s4-13.png": "538f1f3d03680d23f575b2be51cbd1563371abf8d8d4b3761935327464bf6bfb"
+  }
+}

@@ -1,0 +1,336 @@
+{
+  "scene": "fr3",
+  "case_id": "s4-13",
+  "use": "static exploratory query, no physical integration or GT",
+  "base_height_m": 0.01,
+  "camera_height_m": 0.18000000000000002,
+  "pose": {
+    "id": "fr3_s4-13",
+    "timestamp_s": 0.0,
+    "c2w": [
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.33000000000000035
+      ],
+      [
+        -1.0,
+        0.0,
+        0.0,
+        2.2250000000000005
+      ],
+      [
+        0.0,
+        -1.0,
+        0.0,
+        0.18000000000000002
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "K": [
+      [
+        420.0,
+        0.0,
+        319.5
+      ],
+      [
+        0.0,
+        420.0,
+        239.5
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "width": 640,
+    "height": 480,
+    "split": "static_diagnostic",
+    "base_c2w": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.27500000000000036
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        2.2250000000000005
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.01
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  "vertices": [
+    [
+      0.7633846998214722,
+      2.237499952316284,
+      0.012500000186264515
+    ],
+    [
+      0.762499988079071,
+      2.2125000953674316,
+      0.018060192465782166
+    ],
+    [
+      0.7875000238418579,
+      2.237499952316284,
+      0.029841339215636253
+    ]
+  ],
+  "request_hash": "b19a8f67255fc06e0aaece63b21ac466894a459496984198ec3dee46748ff41c",
+  "evidence_hash": "526526bc5dcab562e39ded047dbe1dae544c53a869829b58d076340c552d61d1",
+  "collision": [
+    {
+      "prim": "/World/Collision/Floor",
+      "role": "support",
+      "layer": "/home/dongxianghong/projects/fly2twin_work/phase13_real2sim/fr3/run_001/A/scene/measured_collision.usdc",
+      "vertices": 14971,
+      "triangles": 26466,
+      "world_from_mesh": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "bounds_m": [
+        [
+          -6.550000190734863,
+          -3.9000000953674316,
+          0.0
+        ],
+        [
+          2.8499999046325684,
+          3.8499999046325684,
+          0.0
+        ]
+      ]
+    },
+    {
+      "prim": "/World/Collision/MeasuredObstacles",
+      "role": "obstacle",
+      "layer": "/home/dongxianghong/projects/fly2twin_work/phase13_real2sim/fr3/run_001/A/scene/measured_collision.usdc",
+      "vertices": 69635,
+      "triangles": 98086,
+      "world_from_mesh": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "bounds_m": [
+        [
+          -7.58121919631958,
+          -5.262499809265137,
+          0.012500000186264515
+        ],
+        [
+          4.662499904632568,
+          5.212500095367432,
+          0.26249998807907104
+        ]
+      ]
+    }
+  ],
+  "sweep": {
+    "status": "BLOCKED",
+    "blocked_reason": [
+      "collision"
+    ],
+    "unknown_reason": [],
+    "support_stations": 36,
+    "supported_stations": 36,
+    "support_centerline_to_boundary_m": 0.38890872122323067,
+    "maximum_ground_slope_deg": 0.0,
+    "maximum_station_height_change_m": 0.0,
+    "nearest_triangle_centerline_upper_m": 0.08788731183593142,
+    "nearest_triangle_centerline_lower_m": 0.08788731183593142,
+    "clearance_after_effective_radius_lower_m": -0.04611268816406859,
+    "distance_search_radius_m": 1.0,
+    "nearest_triangle": {
+      "centerline_xy_m": [
+        0.675000011920929,
+        2.2249999046325684
+      ],
+      "surface_xy_m": [
+        0.762832342199635,
+        2.2218916350885065
+      ],
+      "obstacle_triangle": 82615,
+      "body_height_z_interval_m": [
+        1e-07,
+        0.19125
+      ]
+    }
+  },
+  "paths": [
+    [
+      0.27500000000000036,
+      2.2250000000000005,
+      0.0
+    ],
+    [
+      0.2750000059604645,
+      2.2249999046325684,
+      0.0
+    ],
+    [
+      0.675000011920929,
+      2.2249999046325684,
+      0.0
+    ],
+    [
+      0.6750000000000007,
+      2.2250000000000005,
+      0.0
+    ]
+  ],
+  "radius_m": 0.134,
+  "height_m": 0.19125,
+  "clip_lower_sensitivity_m": {
+    "0.02": {
+      "nearest_m": 0.09199909332900244,
+      "triangle": {
+        "centerline_xy_m": [
+          0.675000011920929,
+          2.2249999046325684
+        ],
+        "surface_xy_m": [
+          0.7666163325027554,
+          2.2166164103487684
+        ],
+        "obstacle_triangle": 82616,
+        "body_height_z_interval_m": [
+          0.02,
+          0.19125
+        ]
+      },
+      "inside": true
+    },
+    "0.03": {
+      "nearest_m": 0.3133105945074158,
+      "triangle": {
+        "centerline_xy_m": [
+          0.675000011920929,
+          2.2249999046325684
+        ],
+        "surface_xy_m": [
+          0.98605831497959,
+          2.262500047683716
+        ],
+        "obstacle_triangle": 79225,
+        "body_height_z_interval_m": [
+          0.03,
+          0.19125
+        ]
+      },
+      "inside": false
+    },
+    "0.05": {
+      "nearest_m": 0.510793100201727,
+      "triangle": {
+        "centerline_xy_m": [
+          0.27500000000000036,
+          2.2250000000000005
+        ],
+        "surface_xy_m": [
+          -0.2259087556910275,
+          2.3250000484287767
+        ],
+        "obstacle_triangle": 69917,
+        "body_height_z_interval_m": [
+          0.05,
+          0.19125
+        ]
+      },
+      "inside": false
+    }
+  },
+  "pixel": [
+    316,
+    392
+  ],
+  "triangle_visible_pixels": 299,
+  "ray_camera": [
+    -0.008333333333333333,
+    0.3630952380952381,
+    1.0
+  ],
+  "world_hit_m": [
+    0.7707329261302951,
+    2.2286727743844197,
+    0.019971973250309666
+  ],
+  "ray_range_m": 0.46890081125164446,
+  "collision_z_m": 0.4407329261302948,
+  "A_z_m": 0.4407329261302948,
+  "coverage": {
+    "A": 0.36794596354166664,
+    "collision": 0.37486653645833334
+  },
+  "C_z_m": 0.17663784325122833,
+  "C_alpha": 0.9992462992668152,
+  "C_coverage": 1.0,
+  "backend": "gsplat expected optical-z (RGB+ED), full INRIA PLY SH3",
+  "depth_source": "3DGS alpha-normalised expected optical z",
+  "model_sha256": "5d63d947b8d9563f2b932c48ed558c9f6bde15c61d1ad8bc4d04e4595e16c672"
+}

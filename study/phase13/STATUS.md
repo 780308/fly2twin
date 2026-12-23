@@ -41,3 +41,11 @@ python3 -m scripts.phase13 run --scene fr1 --route A --root "$W"
 ## 19:21　确认前物理摘要勘误
 
 规则和程序在 5c26707 锁定，fr3 视觉确认于随后开始。物理准入首次预检运行 0.12 s 退出 1（physical/admission_001.wrapper.log），任何原始 D、准入或独立确认进程都未启动。ICL grid_sha256 手抄遗漏 985，只含 61 字符。依据原始 navigation 签收、冻结 queries/paths.json 中 construction_map_sha256 以及现存 .npz 三方逐字相同的摘要恢复为 64 位。三场现有摘要已重读验证。只修正这一字段，原候选、程序、划分和判据保持 5c26707。
+
+## 19:22–19:42　确认、恢复、可视证据和独立重读
+
+- `fr3/run_001` 确认主进程 2009026 用时 39.563 s，首位 A/B/C 为 34/35/37，分母均为 40。`ops/vr_scores_001` 另启评分进程，原四臂结果相同。`ops/report_001` 和 `ops/shuffle_001` 导出 [逐例、像素支持与置乱检查](visual/README.md)，已核对正式 CSV 逐字节一致。[第 5 章](learn/05_evaluation.md) 增加仅依赖标准库的检索练习。
+- `physical/admission_001` 41 个子进程退出 0。全部 192 个原查询各重开两遍，D 几何和准入零翻转。独立 ICL 开发 6/6、确认 5/5 无净增。`habitat/diagnostic_001` 记录 Recast 高度场，重烘的网格和查询仍与原件相同。`fr3/ray_case_001` 复现 82615，`ops/figures_002` 出图，见 [第 6 章](learn/06_case_study.md)。
+- `fr3/recovery_001` 只对副本中自己的评分子进程做中断，先拒绝未完成签收，再从原父产物恢复。下游参数改变只重算两个评分阶段。[恢复证据](evidence/recovery.json)。主机 fr1、fr3 的 A 和 ABC 以及 ICL A 均完成 verify。
+- `fr1/film_001` 和 `fr1/film_share_001` 母片与轻量版各全解码 602 帧。`review/run_001` 独立重开 USD、原始动捕和排序、深度及画质分母、物理轨迹、接触、片中时钟和练习。`s4-13` 无安全余量相交 46.11 mm，t0412 的 C 期望 z 不能替代网格首交。[补充实测像素](learn/02_coordinates.md)。
+- 本轮首次大包推送中断时对照远端仍为 faa2e5a，按提交分开重推，先 5d954c1，随后 2266ce9，远端逐一复核。下一步用 `python3 -m scripts.phase13.lesson retrieval` 复查分母，汇总成本、可复跑环境和交付材料。
