@@ -1,0 +1,673 @@
+{
+  "acquisition": {
+    "pid": 2016953,
+    "source_sha256": "f163578d6d1b04ccd930b55b86fba2a5f3ab0af90f8ca4155061e7d34d99decf",
+    "start": "2026-12-23T11:56:14+00:00",
+    "archives": [
+      {
+        "path": "fr1/input_001/rgbd_dataset_freiburg1_room.tgz",
+        "archive": "/home/dongxianghong/projects/fly2twin_work/phase2_20261201/m6_public_rgbd_01/room_from_validated_ranges.tgz",
+        "sha256": "5ace47a1d2e53696bc939a84999293a04a7226958e848a609666691fd3cc38da",
+        "bytes": 782381450,
+        "extracted": 2726,
+        "verify_or_fetch_s": 0.35655093751847744,
+        "unpack_s": 2.6690395697951317
+      },
+      {
+        "path": "fr3/input_001/rgbd_dataset_freiburg3_long_office_household.tgz",
+        "archive": "/home/dongxianghong/projects/fly2twin_work/phase13_real2sim/fr3/input_001/rgbd_dataset_freiburg3_long_office_household.tgz",
+        "sha256": "c7cd8e1afb87c80e5744a356214819b110fa09b4744fa4ba0cc2382f9ba59e9c",
+        "bytes": 1483556251,
+        "extracted": 5098,
+        "verify_or_fetch_s": 0.7111013680696487,
+        "unpack_s": 5.80153698194772
+      },
+      {
+        "path": "icl/input_001/livingRoom0n.gt.sim",
+        "archive": "/home/dongxianghong/projects/fly2twin_work/phase13_real2sim/icl/input_001/livingRoom0n.gt.sim",
+        "sha256": "c7f1a4a7757a8d7ed85485c9fd3c645dfa22de46d9e277897f8528136e267aa4",
+        "bytes": 172216,
+        "extracted": 1,
+        "verify_or_fetch_s": 0.0010478263720870018,
+        "unpack_s": 8.585769683122635e-05
+      },
+      {
+        "path": "icl/input_001/living_room_traj0_frei_png.tar.gz",
+        "archive": "/home/dongxianghong/projects/fly2twin_work/phase13_real2sim/icl/input_001/living_room_traj0_frei_png.tar.gz",
+        "sha256": "4eca8c2e9f77c1bd7436c746d22ea6144b8c01fe9bc29a84e734186823f1f1ad",
+        "bytes": 711444709,
+        "extracted": 3020,
+        "verify_or_fetch_s": 0.34314780961722136,
+        "unpack_s": 3.337126829661429
+      },
+      {
+        "path": "icl/reference_001/living_room_obj_mtl.tar.gz",
+        "archive": "/home/dongxianghong/projects/fly2twin_work/phase13_real2sim/icl/reference_001/living_room_obj_mtl.tar.gz",
+        "sha256": "a5d00735438d8f06ba424f86ce7e674a0352f3ae1a4d43fddcfc67fd6f82126f",
+        "bytes": 7408671,
+        "extracted": 128,
+        "verify_or_fetch_s": 0.004233891144394875,
+        "unpack_s": 0.059430480003356934
+      }
+    ],
+    "scenes": {
+      "fr1": {
+        "path": "/home/dongxianghong/projects/fly2twin_work/phase13_real2sim/ops/cold_001/data/fr1/input_001/raw/rgbd_dataset_freiburg1_room",
+        "files": 2726,
+        "raw_sha256": "2c303e95d2d6f3de476af4bcb360addc5c526eb1ba683d84148fb37b8c4a74d5"
+      },
+      "fr3": {
+        "path": "/home/dongxianghong/projects/fly2twin_work/phase13_real2sim/ops/cold_001/data/fr3/input_001/raw/rgbd_dataset_freiburg3_long_office_household",
+        "files": 5098,
+        "raw_sha256": "a42c126656167816cd14780b431e6034247c69667582db88d1743f56eea696fc"
+      },
+      "icl": {
+        "path": "/home/dongxianghong/projects/fly2twin_work/phase13_real2sim/ops/cold_001/data/icl/input_001/raw",
+        "files": 3021,
+        "raw_sha256": "9b5419139a3c5679cbf4987de3c686ac34fd5ff8b2203dfb957e683d3ceee452"
+      }
+    },
+    "download": false,
+    "ended": "2026-12-23T11:56:30+00:00",
+    "seconds": 15.200267096981406,
+    "obj_sha256": "510a92993ee7c87bbfe829334a0655860768b6a609439b55e2588f71aa75d968",
+    "status": "PASS"
+  },
+  "scenes": {
+    "fr1": {
+      "baseline": "run_002",
+      "sha256": {
+        "A/scene/appearance.png": "4d19337ccc64d401e40ca56f4fc91238daa305869a9dd345ef79e43e2dc79c85",
+        "A/scene/costmap.npz": "ec8f499d4dfacbe31ad7ad18a4d52e8dffa290ad3d7fa2e76d5e69a60a4517c0",
+        "A/scene/measured_collision.usdc": "7f8a048ee312b830bfbd2cf8ef3be7cb3a06ae957155a3cf85ecfe89b94124ce",
+        "A/scene/route.json": "6818cc239fdd5c96a5ff823016f3ba2f327edab9e63a47375c6542fbf9eb3f77",
+        "A/scene/scene.usda": "12948010caaaa175e7033a11d35d3c15c64a138e224bdb8a74ee359e7ad4d2cd",
+        "A/scene/survey_visual.usdc": "a5b9fc59fc6621c0f71cc3efc67798542f20c35007a8fb7c7f9e8bccc3c97c6f",
+        "A/scene/robot_visual.usdc": "43293991069e044b165997efc91b195f5e16eb621ddfea885ba9e4f4db4df6cc",
+        "A/scene/burger_dynamics.usda": "929e0180f277ca0950b03cad22796fbb888065157166cf93825e5430b1f732bc",
+        "A/first.png": "28ffc3362b05de2754f6327a27ad0ae9468c0fda49d058702dff6da9c9608b8d",
+        "A/first_z_m.npy": "6393ec50ca774b7ca5502c268e4d5599bf5627edda520f4c21e708c3cb7e7790",
+        "queries/paths.json": "324a170637eb7568a70b4cea3d353269b461a9658976a8143882d9392d2f0720",
+        "survey/frames.csv": "0fe12993a31a40a589849024e4ad4d244c8e206a9c1602f4921517657ceea701",
+        "survey/registered_rgbd_tsdf.ply": "d458d60651ba3684fec98a2b730be7d0d0c3ab7833905f431fc682937401de9c",
+        "navigation/map/observed_free_map.npz": "003300260eec5ac739ccef4555dc52ef8fe0cdd502120260e96b173183a09536",
+        "dry/trajectory_tum_patrol.csv": "0a2015359411246d2213b7877062574a4a1bdd24deb097934c81a07a8d20b59a",
+        "dry/rigid_link_poses.jsonl": "1e24fcd80edf7a179097250ec0de22ca85febe1665ea25cc4f611ca38babc1a7",
+        "dry/contacts_tum_patrol.csv": "9f289d93c5f5dbd9c036c090f0fa5630044c76f54e836c88360559390ee40bc5",
+        "onboard/views.json": "63d61064d9b254ffd7b9e0562147931cea1bf84e4a1af3c4e1ea3b18b267b951"
+      },
+      "changed": {},
+      "match": 18,
+      "n": 18,
+      "run": [
+        {
+          "id": "1798027149017942485-run",
+          "run": "/home/dongxianghong/projects/fly2twin_work/phase13_real2sim/ops/cold_001/runs/fr1/run_001",
+          "started": "2026-12-23T11:59:09+00:00",
+          "updated": "2026-12-23T12:00:23+00:00",
+          "operation": "run",
+          "main_pid": 2018009,
+          "invocation": "python3 -m scripts.phase13 run --scene fr1 --root /home/dongxianghong/projects/fly2twin_work/phase13_real2sim/ops/cold_001/runs --raw /home/dongxianghong/projects/fly2twin_work/phase13_real2sim/ops/cold_001/data/fr1/input_001/raw/rgbd_dataset_freiburg1_room --route A",
+          "route": "A",
+          "split": "dev",
+          "through": null,
+          "completed": [
+            "survey",
+            "navigation",
+            "layout",
+            "A",
+            "dry",
+            "onboard",
+            "queries"
+          ],
+          "reused": [],
+          "elapsed_seconds": 74.31,
+          "wait_gpu_seconds": 0.0,
+          "stage_finish_s": {
+            "survey": 13.3628,
+            "navigation": 29.1704,
+            "layout": 59.087,
+            "A": 63.106,
+            "dry": 70.8949,
+            "onboard": 73.8865,
+            "queries": 74.3099
+          },
+          "status": "complete",
+          "exit_code": 0,
+          "next": "python3 -m scripts.phase13 verify /home/dongxianghong/projects/fly2twin_work/phase13_real2sim/ops/cold_001/runs/fr1/run_001 --route A --split dev",
+          "raw_files": 2726,
+          "raw_sha256": "2c303e95d2d6f3de476af4bcb360addc5c526eb1ba683d84148fb37b8c4a74d5",
+          "receipt": "fr1/run_001/logs/1798027149017942485-run/attempt.json",
+          "head": "3fb9ff1b58dfeaa393625a10e0c0b1edc9e9e7d1",
+          "dirty": true,
+          "config_sha256": "d16b63371f18c93cc6a1380d7132eb2eb1e2c3a1dd0e3c10f2dd94ff542f47f5",
+          "attempt_sha256": "04ab2dae0b009a1f51445289d932ee845111ed73255384bbb7a95f4d17e209d2",
+          "stages": {
+            "A": {
+              "status": "complete",
+              "reason": "incomplete",
+              "pid": 2018184,
+              "log": "logs/1798027149017942485-run/A.log",
+              "exit_code": 0,
+              "seconds": 3.967,
+              "product": "3ca50535986c72b1a8e2d24bd013b283b22acc84d1317e9c4571487d19677d61",
+              "identity": "d13cec21ff394ac7a471a9f5975224eba9d11686294b0e31bf49c505de81bd9f",
+              "receipt_sha256": "19f0994ee475f4397e8a457107ded59704871d4a12144a3939ce8a848d812825"
+            },
+            "dry": {
+              "status": "complete",
+              "reason": "incomplete",
+              "pid": 2018216,
+              "log": "logs/1798027149017942485-run/dry.log",
+              "exit_code": 0,
+              "seconds": 7.767,
+              "product": "fa8ad01df44a7563667600c798bfaa9c42f527484b82ff594273ae958944cc3b",
+              "identity": "401af49ee5715ef9b7b9e86a684b29fbd82f8a34a4a759c372aa53b26706d297",
+              "receipt_sha256": "0673bf686ea64c4db0c62bdddf4f283b266d86314b7e8925408e1847d96c737a"
+            },
+            "layout": {
+              "status": "complete",
+              "reason": "incomplete",
+              "pid": 2018134,
+              "log": "logs/1798027149017942485-run/layout.log",
+              "exit_code": 0,
+              "seconds": 29.872,
+              "product": "c072c0086e3345b7104a3593c6feebac5490c06eabb515fbe9b042df5b2c816a",
+              "identity": "58a537def105a0aecc7cb38080ffd990b599f345c5ae0f0eebfa3a607ff3f951",
+              "receipt_sha256": "bdd53c437d899cfd42d6bf23a5f99e39187e9fe9fdbd7e775c0d3df44d02a09b"
+            },
+            "navigation": {
+              "status": "complete",
+              "reason": "incomplete",
+              "pid": 2018109,
+              "log": "logs/1798027149017942485-run/navigation.log",
+              "exit_code": 0,
+              "seconds": 15.769,
+              "product": "50faa26cfab57e56bbbb75f9f069f6308264c24dde779998c7ab5175993e677c",
+              "identity": "e07bc585c10124872d013a62efb30630a5b5151b2602d153d7c77d28d3656b4c",
+              "receipt_sha256": "c0a4ceb72e5ca87d3be0ef6c52edd460c465a2a42c23fd182b7bf641463ffd97"
+            },
+            "onboard": {
+              "status": "complete",
+              "reason": "incomplete",
+              "pid": 2018505,
+              "log": "logs/1798027149017942485-run/onboard.log",
+              "exit_code": 0,
+              "seconds": 2.967,
+              "product": "8089c9f47632a1b1893dc58429e81ec9811d83bc8d6c0d970cd1fdbb37083f19",
+              "identity": "244891653fbef0bfa13871867942a389fe4770e51ffecae494506df61e3a646e",
+              "receipt_sha256": "cd4910d45f2c6f9eaac8addab35d893772ab1358d79ea7e5111213bf43dfe801"
+            },
+            "queries": {
+              "status": "complete",
+              "reason": "incomplete",
+              "pid": 2018544,
+              "log": "logs/1798027149017942485-run/queries.log",
+              "exit_code": 0,
+              "seconds": 0.414,
+              "product": "6adc12039eb5d751e3ff5d8e5ac81b0408f0b5c80885e749b1e84a478d712f9a",
+              "identity": "bfcad8f092eb0353b7aa8bfce8a0a3394277147c8c8615f83f32653b8b81d6fd",
+              "receipt_sha256": "0d667911a66161518212c8563cf4bcbc37fc61b7a386bb3ce4043777d4ccee7a"
+            },
+            "survey": {
+              "status": "complete",
+              "reason": "incomplete",
+              "pid": 2018079,
+              "log": "logs/1798027149017942485-run/survey.log",
+              "exit_code": 0,
+              "seconds": 11.117,
+              "product": "c45d030c975e6c297fa3d8f9cf0a067ebed8f1526ce933270d2860523a0b814f",
+              "identity": "4de3ef0ef02df9787b8b593ac24266580964628bd42daa6fce3da1da543a66d4",
+              "receipt_sha256": "8ecb9685eb9a760882dcab996e7f1c196c13a18c03e446e0878b7d94c212ff36"
+            }
+          }
+        },
+        {
+          "id": "1798027223356964149-verify",
+          "run": "/home/dongxianghong/projects/fly2twin_work/phase13_real2sim/ops/cold_001/runs/fr1/run_001",
+          "started": "2026-12-23T12:00:23+00:00",
+          "updated": "2026-12-23T12:00:29+00:00",
+          "operation": "verify",
+          "main_pid": 2018550,
+          "invocation": "python3 -m scripts.phase13 verify /home/dongxianghong/projects/fly2twin_work/phase13_real2sim/ops/cold_001/runs/fr1/run_001 --route A",
+          "route": "A",
+          "split": "dev",
+          "through": null,
+          "completed": [],
+          "reused": [
+            "survey",
+            "navigation",
+            "layout",
+            "A",
+            "dry",
+            "onboard",
+            "queries"
+          ],
+          "elapsed_seconds": 6.068,
+          "wait_gpu_seconds": 0.0,
+          "stage_finish_s": {},
+          "status": "complete",
+          "exit_code": 0,
+          "next": "python3 -m scripts.phase13 verify /home/dongxianghong/projects/fly2twin_work/phase13_real2sim/ops/cold_001/runs/fr1/run_001 --route A --split dev",
+          "raw_files": 2726,
+          "raw_sha256": "2c303e95d2d6f3de476af4bcb360addc5c526eb1ba683d84148fb37b8c4a74d5",
+          "receipt": "fr1/run_001/logs/1798027223356964149-verify/attempt.json",
+          "head": "3fb9ff1b58dfeaa393625a10e0c0b1edc9e9e7d1",
+          "dirty": true,
+          "config_sha256": "d16b63371f18c93cc6a1380d7132eb2eb1e2c3a1dd0e3c10f2dd94ff542f47f5",
+          "attempt_sha256": "47b3f23342ce17bb49dde2456a4289568973be0d70391d9d2bfdc2e8dc64a435",
+          "stages": {}
+        }
+      ],
+      "isolation": [
+        {
+          "stage": "A.isolation.json",
+          "sha256": "af2fe93c37df6a724f5ab68fc72426c5aecbe08e90c102ba5acd0f45b615f857",
+          "forbidden": 0
+        },
+        {
+          "stage": "layout.isolation.json",
+          "sha256": "b2e3a9d3c9b49c31d8b609700b10bc76afb702ab521b725fd2cf1c6163544ed6",
+          "forbidden": 0
+        },
+        {
+          "stage": "navigation.isolation.json",
+          "sha256": "593457b0d9afc66778e0a4b29e97d8e2cc629643e8d4fa75080a33d92dffd6c3",
+          "forbidden": 0
+        },
+        {
+          "stage": "onboard.isolation.json",
+          "sha256": "48dc4846069c42f2b48693d72fb928d73f79805f0544810fe0fc70a2871e179a",
+          "forbidden": 0
+        },
+        {
+          "stage": "queries.isolation.json",
+          "sha256": "59412b5931b740b6ea98ef3c74e5c8e84ecf9cc8206b0177e6f3725f4e1662ec",
+          "forbidden": 0
+        },
+        {
+          "stage": "survey.isolation.json",
+          "sha256": "512a959c8e5da746bb5de72cefc0a78c176dcd3544876d06a7a6a7cd401879b8",
+          "forbidden": 0
+        },
+        {
+          "stage": "reopen_A.isolation.json",
+          "sha256": "8716d0f41dd157ddf276405609572340362d107bfc27df3bf699bbe8bc3ebb46",
+          "forbidden": 0
+        }
+      ]
+    },
+    "fr3": {
+      "baseline": "run_001",
+      "sha256": {
+        "A/scene/appearance.png": "59487912f2389a9eb0ba6f481925f4b7a850c1847c02468da89121164c157c8d",
+        "A/scene/costmap.npz": "b901fe5de2c0800df85ffc60c51297c7d2365a1c41d73855b6fdc9d0c32a6084",
+        "A/scene/measured_collision.usdc": "a0310b9dd2f6c48f600000de4a3d7193313f6e8eab686327621dcbfff91c5710",
+        "A/scene/route.json": "2c4985a4fe2a74a75aa97308666a90f3069379d898320e561453984de18b9005",
+        "A/scene/scene.usda": "12948010caaaa175e7033a11d35d3c15c64a138e224bdb8a74ee359e7ad4d2cd",
+        "A/scene/survey_visual.usdc": "f39e13332fd8b394609ecb0f73244af58e912fdd6f1a8409e4ea05e9797c50ba",
+        "A/scene/robot_visual.usdc": "43293991069e044b165997efc91b195f5e16eb621ddfea885ba9e4f4db4df6cc",
+        "A/scene/burger_dynamics.usda": "929e0180f277ca0950b03cad22796fbb888065157166cf93825e5430b1f732bc",
+        "A/first.png": "806985b19c2cc2131cf9dd72fe1349956685340e7fdb038760e717f59de63377",
+        "A/first_z_m.npy": "af84e986f35f141df93b4575af3c0c21acd8d3e1db952a52b189c932e5a8f545",
+        "queries/paths.json": "77c224127ca7d68253e8408de2484f5ebcb41306d54e9367ad18962e1f5c4c36",
+        "survey/frames.csv": "c5dab6a782feca961842b2b791f8aace47db01310f1ecb160eb51e30484674b4",
+        "survey/registered_rgbd_tsdf.ply": "70c9522ab594daec12cbe8f5cca42cdd9b3111118f4bcfc41f9cc0c1fd09ad05",
+        "navigation/map/observed_free_map.npz": "034877e44b6173025d2adb201c1c6b1554ee506ed05626123d568c1cc66a33c4"
+      },
+      "changed": {},
+      "match": 14,
+      "n": 14,
+      "run": [
+        {
+          "id": "1798026990050559532-run",
+          "run": "/home/dongxianghong/projects/fly2twin_work/phase13_real2sim/ops/cold_001/runs/fr3/run_001",
+          "started": "2026-12-23T11:56:30+00:00",
+          "updated": "2026-12-23T11:58:09+00:00",
+          "operation": "run",
+          "main_pid": 2016991,
+          "invocation": "python3 -m scripts.phase13 run --scene fr3 --root /home/dongxianghong/projects/fly2twin_work/phase13_real2sim/ops/cold_001/runs --raw /home/dongxianghong/projects/fly2twin_work/phase13_real2sim/ops/cold_001/data/fr3/input_001/raw/rgbd_dataset_freiburg3_long_office_household --route A",
+          "route": "A",
+          "split": "dev",
+          "through": null,
+          "completed": [
+            "survey",
+            "navigation",
+            "layout",
+            "A",
+            "queries"
+          ],
+          "reused": [],
+          "elapsed_seconds": 99.51,
+          "wait_gpu_seconds": 0.0,
+          "stage_finish_s": {
+            "survey": 10.3609,
+            "navigation": 63.1964,
+            "layout": 93.6108,
+            "A": 97.6298,
+            "queries": 99.5101
+          },
+          "status": "complete",
+          "exit_code": 0,
+          "next": "python3 -m scripts.phase13 verify /home/dongxianghong/projects/fly2twin_work/phase13_real2sim/ops/cold_001/runs/fr3/run_001 --route A --split dev",
+          "raw_files": 5098,
+          "raw_sha256": "a42c126656167816cd14780b431e6034247c69667582db88d1743f56eea696fc",
+          "receipt": "fr3/run_001/logs/1798026990050559532-run/attempt.json",
+          "head": "3fb9ff1b58dfeaa393625a10e0c0b1edc9e9e7d1",
+          "dirty": true,
+          "config_sha256": "d16b63371f18c93cc6a1380d7132eb2eb1e2c3a1dd0e3c10f2dd94ff542f47f5",
+          "attempt_sha256": "388fb6b187e56146b9b80d0c2a54dede3be6fd48893bcbaf1a86f9d74d771a6b",
+          "stages": {
+            "A": {
+              "status": "complete",
+              "reason": "incomplete",
+              "pid": 2017487,
+              "log": "logs/1798026990050559532-run/A.log",
+              "exit_code": 0,
+              "seconds": 3.967,
+              "product": "40831022cf667b63bafa4e2ad68b6c6f37f4dca42916382d7569f486c355b8ed",
+              "identity": "4ccad103c16bd9ec1dbd1e3a68dae92d488741a8ab7f3e1942bc0a10a428835d",
+              "receipt_sha256": "95fb8af6924feff1d20b57d6c686b7c3a736f81db30aeabcbc1ff7eb754ddf22"
+            },
+            "layout": {
+              "status": "complete",
+              "reason": "incomplete",
+              "pid": 2017357,
+              "log": "logs/1798026990050559532-run/layout.log",
+              "exit_code": 0,
+              "seconds": 30.367,
+              "product": "bf6024ad695cda430e80689dd2e4be95082c1b3988056cee40e7cbefb6e99e4b",
+              "identity": "b420e0720e65a2376a434075bf0ad3e244ee5fd6a3b66fe03443899459f362e8",
+              "receipt_sha256": "9ac6646a9e3d165076f211ee610758c443b10ec04ffc3297f8441ffa88547ba5"
+            },
+            "navigation": {
+              "status": "complete",
+              "reason": "incomplete",
+              "pid": 2017129,
+              "log": "logs/1798026990050559532-run/navigation.log",
+              "exit_code": 0,
+              "seconds": 52.767,
+              "product": "70ff92d34843a211438f180e350313f507d0bcc20beb3b188db4dc28fe6709ed",
+              "identity": "49008d94990cd4d5392cc5abd4f3e5d8caa3676a36d42b6e4f7adfc8cde8e931",
+              "receipt_sha256": "74df005942b4d2710990e01e8137c32d2cdcb2b8545bc4c2188170a2103c4f0d"
+            },
+            "queries": {
+              "status": "complete",
+              "reason": "incomplete",
+              "pid": 2017531,
+              "log": "logs/1798026990050559532-run/queries.log",
+              "exit_code": 0,
+              "seconds": 1.868,
+              "product": "49921fc14d63202770fd5772ffbb04c7658b295749a954a8bd7d7db1fa5fc1e8",
+              "identity": "87aa6dc8a85fbe6060a366b94a474657bc592b0dc8f895434286354fdbf92d7e",
+              "receipt_sha256": "4edd559547f9938ef250b6348eec2cec66d2c281833a1151426a1cf62f80b117"
+            },
+            "survey": {
+              "status": "complete",
+              "reason": "incomplete",
+              "pid": 2017082,
+              "log": "logs/1798026990050559532-run/survey.log",
+              "exit_code": 0,
+              "seconds": 7.717,
+              "product": "e58d7e8ef7db339ce5cd77dfbe7e736b2b82741645ff4651832cda24aaad1a0c",
+              "identity": "46a5fb9aa5ac13ed5e4be59ac8eee887fa0214ae36fc7e63ca1767d03d3836dc",
+              "receipt_sha256": "684d9ea7d2364d8ef79ed2fc5c55e7446e79ff881383260142bcf92e2d12cc68"
+            }
+          }
+        },
+        {
+          "id": "1798027089591899407-verify",
+          "run": "/home/dongxianghong/projects/fly2twin_work/phase13_real2sim/ops/cold_001/runs/fr3/run_001",
+          "started": "2026-12-23T11:58:09+00:00",
+          "updated": "2026-12-23T11:58:16+00:00",
+          "operation": "verify",
+          "main_pid": 2017538,
+          "invocation": "python3 -m scripts.phase13 verify /home/dongxianghong/projects/fly2twin_work/phase13_real2sim/ops/cold_001/runs/fr3/run_001 --route A",
+          "route": "A",
+          "split": "dev",
+          "through": null,
+          "completed": [],
+          "reused": [
+            "survey",
+            "navigation",
+            "layout",
+            "A",
+            "queries"
+          ],
+          "elapsed_seconds": 6.458,
+          "wait_gpu_seconds": 0.0,
+          "stage_finish_s": {},
+          "status": "complete",
+          "exit_code": 0,
+          "next": "python3 -m scripts.phase13 verify /home/dongxianghong/projects/fly2twin_work/phase13_real2sim/ops/cold_001/runs/fr3/run_001 --route A --split dev",
+          "raw_files": 5098,
+          "raw_sha256": "a42c126656167816cd14780b431e6034247c69667582db88d1743f56eea696fc",
+          "receipt": "fr3/run_001/logs/1798027089591899407-verify/attempt.json",
+          "head": "3fb9ff1b58dfeaa393625a10e0c0b1edc9e9e7d1",
+          "dirty": true,
+          "config_sha256": "d16b63371f18c93cc6a1380d7132eb2eb1e2c3a1dd0e3c10f2dd94ff542f47f5",
+          "attempt_sha256": "9049b1cbaaabbc5ee65a6b2377a771b4034498f65b743dd25de5caf95cb11d3e",
+          "stages": {}
+        }
+      ],
+      "isolation": [
+        {
+          "stage": "A.isolation.json",
+          "sha256": "da2db3b40337782a566ee0443446d73054c7f0b0961b8d52feb993d0d4a43056",
+          "forbidden": 0
+        },
+        {
+          "stage": "layout.isolation.json",
+          "sha256": "112adc8c139c198f30a5ef697c2def83124a743f59834c8861e28fdb2eb25711",
+          "forbidden": 0
+        },
+        {
+          "stage": "navigation.isolation.json",
+          "sha256": "24d90e0b83b27f8cd7c5fe51adf4c171093c972b7e2c403a1ceaeb3f80020d90",
+          "forbidden": 0
+        },
+        {
+          "stage": "queries.isolation.json",
+          "sha256": "b4a245b99b1b019ff5c90a05494501b53553a62b03fe0a4d05ee97c745cb0100",
+          "forbidden": 0
+        },
+        {
+          "stage": "survey.isolation.json",
+          "sha256": "4e95807ab1435b0ecd4f29974c982364a8e950ab4fa10bb254f711ad7d34afba",
+          "forbidden": 0
+        },
+        {
+          "stage": "reopen_A.isolation.json",
+          "sha256": "f8eb5963b55cf672a7dea20fee1644216f894a70811afa663d436cde93ddb40f",
+          "forbidden": 0
+        }
+      ]
+    },
+    "icl": {
+      "baseline": "run_001",
+      "sha256": {
+        "A/scene/appearance.png": "ad62c296bdd19c0163a5f0e93abf29b8c9833908e559aa31ca96920b79b1ed1b",
+        "A/scene/costmap.npz": "71526a9e2908e4b6992ef9d2f8347641d81002ef49914a17e5d75349eed64e17",
+        "A/scene/measured_collision.usdc": "0433acd8c5286165fb8cc20dccab4b9fc3bd6342509edc22254f11a7745ca3b9",
+        "A/scene/route.json": "5dd29996f51cdfafd6a185cdc943d25d6ee95b840a69f60a26945b84b2266585",
+        "A/scene/scene.usda": "12948010caaaa175e7033a11d35d3c15c64a138e224bdb8a74ee359e7ad4d2cd",
+        "A/scene/survey_visual.usdc": "56f394f187f7bb7f15164c9ff73c88d25ccabe8b06f01c53c06431afb7b9e63c",
+        "A/scene/robot_visual.usdc": "43293991069e044b165997efc91b195f5e16eb621ddfea885ba9e4f4db4df6cc",
+        "A/scene/burger_dynamics.usda": "929e0180f277ca0950b03cad22796fbb888065157166cf93825e5430b1f732bc",
+        "A/first.png": "b835f666622c08290921948a2211f8136d5d44c52509c4d5e24eed878b94fc48",
+        "A/first_z_m.npy": "82b6258c036f512181c366488e9d0aebb51500f37339cb9901fd77c432097281",
+        "queries/paths.json": "d45351cd68079ed3cceedf22305badc7088baf0f97e72c7ed79a911de6346ccd",
+        "survey/frames.csv": "46586fbdb10a554d2617ece362e07fa9436ed247ee8556f19034ba03079ffffb",
+        "survey/registered_rgbd_tsdf.ply": "9399dfc86c7b71f8dece3d46897252966df56e51e4315d0d7750e16af12b51b7",
+        "navigation/map/observed_free_map.npz": "3c1f7a47e9f3b25413be2204b9abaf5ee9059a976985852452a10c2bc2bdeb95"
+      },
+      "changed": {},
+      "match": 14,
+      "n": 14,
+      "run": [
+        {
+          "id": "1798027096097356583-run",
+          "run": "/home/dongxianghong/projects/fly2twin_work/phase13_real2sim/ops/cold_001/runs/icl/run_001",
+          "started": "2026-12-23T11:58:16+00:00",
+          "updated": "2026-12-23T11:59:03+00:00",
+          "operation": "run",
+          "main_pid": 2017644,
+          "invocation": "python3 -m scripts.phase13 run --scene icl --root /home/dongxianghong/projects/fly2twin_work/phase13_real2sim/ops/cold_001/runs --raw /home/dongxianghong/projects/fly2twin_work/phase13_real2sim/ops/cold_001/data/icl/input_001/raw --route A",
+          "route": "A",
+          "split": "dev",
+          "through": null,
+          "completed": [
+            "survey",
+            "navigation",
+            "layout",
+            "A",
+            "queries"
+          ],
+          "reused": [],
+          "elapsed_seconds": 47.294,
+          "wait_gpu_seconds": 0.0,
+          "stage_finish_s": {
+            "survey": 8.8253,
+            "navigation": 24.8666,
+            "layout": 43.7155,
+            "A": 47.0695,
+            "queries": 47.2938
+          },
+          "status": "complete",
+          "exit_code": 0,
+          "next": "python3 -m scripts.phase13 verify /home/dongxianghong/projects/fly2twin_work/phase13_real2sim/ops/cold_001/runs/icl/run_001 --route A --split dev",
+          "raw_files": 3021,
+          "raw_sha256": "9b5419139a3c5679cbf4987de3c686ac34fd5ff8b2203dfb957e683d3ceee452",
+          "receipt": "icl/run_001/logs/1798027096097356583-run/attempt.json",
+          "head": "3fb9ff1b58dfeaa393625a10e0c0b1edc9e9e7d1",
+          "dirty": true,
+          "config_sha256": "d16b63371f18c93cc6a1380d7132eb2eb1e2c3a1dd0e3c10f2dd94ff542f47f5",
+          "attempt_sha256": "68077cfee8ea115b66b72ab23767f981e21d0298516d9956c244710f2a8434e5",
+          "stages": {
+            "A": {
+              "status": "complete",
+              "reason": "incomplete",
+              "pid": 2017877,
+              "log": "logs/1798027096097356583-run/A.log",
+              "exit_code": 0,
+              "seconds": 3.317,
+              "product": "4d68fd31fa28aa5794ce68c0841859c475295b11b9fd4e6303e51be23103cd5e",
+              "identity": "f5f42a54508fa30ba2e47b08513659366d635af42766c6d30faaaca56cd0a576",
+              "receipt_sha256": "47b5181264ce4a7249894a5ec4f4f31c0d346554277b8d35b6192069c15ac7d4"
+            },
+            "layout": {
+              "status": "complete",
+              "reason": "incomplete",
+              "pid": 2017818,
+              "log": "logs/1798027096097356583-run/layout.log",
+              "exit_code": 0,
+              "seconds": 18.816,
+              "product": "c59e88cc9b37f4296b3bd76b210ba123d946edab4db241bcaabb11893315464c",
+              "identity": "893c9db1a99533d1e3a9ffa66bbbd5b055695215c8074a8afb06f9d4f31537ea",
+              "receipt_sha256": "a1c6600267b7f715ae4191fd82e66b05fbc5b5a1e954b98c3d50bb0a12560673"
+            },
+            "navigation": {
+              "status": "complete",
+              "reason": "incomplete",
+              "pid": 2017758,
+              "log": "logs/1798027096097356583-run/navigation.log",
+              "exit_code": 0,
+              "seconds": 16.002,
+              "product": "c69ffb7d3d4cd33de4c935c7467dfa3c4bcd7f03fa4777552997d32827a33413",
+              "identity": "edf29497df5ce6dc3c8c76b703fa8df070464e43fea2102d3e5f159ffa1e8edb",
+              "receipt_sha256": "3b89b20216ea841c7235cd5e91e9e9c89cf1eca22e99fc4d2bd5d3ff50d4a3ef"
+            },
+            "queries": {
+              "status": "complete",
+              "reason": "incomplete",
+              "pid": 2017909,
+              "log": "logs/1798027096097356583-run/queries.log",
+              "exit_code": 0,
+              "seconds": 0.215,
+              "product": "95dd52685fbd8e7e71808248d005987a0da32d6b6f7fa6ef711f6a0fbf332d52",
+              "identity": "ed7f08abf3850eb662587e69e8d20825a2f0270dc608f84bf49e3dafde1f6944",
+              "receipt_sha256": "15b3b89ab61498e38ba378615e3b1a91efbed6ecdecd6d1bba94da6d4b846897"
+            },
+            "survey": {
+              "status": "complete",
+              "reason": "incomplete",
+              "pid": 2017715,
+              "log": "logs/1798027096097356583-run/survey.log",
+              "exit_code": 0,
+              "seconds": 6.567,
+              "product": "0688e25bbbb8f3471db453d3e210ec73de88bcb0058eeafab182394475e3204b",
+              "identity": "2dee03bbbb3f7ab6dd2a7a0f8a2a79ad491eea209ccc3f1c2712952fce902ed4",
+              "receipt_sha256": "36ea4d3c5f167d16e430e6cdfa7959eb423fd0cb9e6ac7b21abfc046bedde089"
+            }
+          }
+        },
+        {
+          "id": "1798027143423094415-verify",
+          "run": "/home/dongxianghong/projects/fly2twin_work/phase13_real2sim/ops/cold_001/runs/icl/run_001",
+          "started": "2026-12-23T11:59:03+00:00",
+          "updated": "2026-12-23T11:59:08+00:00",
+          "operation": "verify",
+          "main_pid": 2017915,
+          "invocation": "python3 -m scripts.phase13 verify /home/dongxianghong/projects/fly2twin_work/phase13_real2sim/ops/cold_001/runs/icl/run_001 --route A",
+          "route": "A",
+          "split": "dev",
+          "through": null,
+          "completed": [],
+          "reused": [
+            "survey",
+            "navigation",
+            "layout",
+            "A",
+            "queries"
+          ],
+          "elapsed_seconds": 5.546,
+          "wait_gpu_seconds": 0.0,
+          "stage_finish_s": {},
+          "status": "complete",
+          "exit_code": 0,
+          "next": "python3 -m scripts.phase13 verify /home/dongxianghong/projects/fly2twin_work/phase13_real2sim/ops/cold_001/runs/icl/run_001 --route A --split dev",
+          "raw_files": 3021,
+          "raw_sha256": "9b5419139a3c5679cbf4987de3c686ac34fd5ff8b2203dfb957e683d3ceee452",
+          "receipt": "icl/run_001/logs/1798027143423094415-verify/attempt.json",
+          "head": "3fb9ff1b58dfeaa393625a10e0c0b1edc9e9e7d1",
+          "dirty": true,
+          "config_sha256": "d16b63371f18c93cc6a1380d7132eb2eb1e2c3a1dd0e3c10f2dd94ff542f47f5",
+          "attempt_sha256": "a245471c4c2c432a57cd13cdc36b71a98da37aaed88bed63d668eefdc89ff6e3",
+          "stages": {}
+        }
+      ],
+      "isolation": [
+        {
+          "stage": "A.isolation.json",
+          "sha256": "97a6f1eb926b23246ce5ba4925c3209c9486d7c8bbefa4e4bbf58ad9efc7d555",
+          "forbidden": 0
+        },
+        {
+          "stage": "layout.isolation.json",
+          "sha256": "52d7c716cdb6cfeea410e6cb830315cc80370baa4182850c64bdb4763badf8a1",
+          "forbidden": 0
+        },
+        {
+          "stage": "navigation.isolation.json",
+          "sha256": "75959cca40db00d0d87fe493193e889fe5419b2b55bfd311da3625dd105e64ab",
+          "forbidden": 0
+        },
+        {
+          "stage": "queries.isolation.json",
+          "sha256": "647f4375236c7fa0c7932d67c3f05804acc7880748f63553a85909b2af328159",
+          "forbidden": 0
+        },
+        {
+          "stage": "survey.isolation.json",
+          "sha256": "a955b09037219281b5b68912648dada86b3fab599426b4dd88425c78c0d5f908",
+          "forbidden": 0
+        },
+        {
+          "stage": "reopen_A.isolation.json",
+          "sha256": "d19a776cbafc4aed10a6302151a69667c7e543540cab31e4e4baa350d7296d8b",
+          "forbidden": 0
+        }
+      ]
+    }
+  }
+}

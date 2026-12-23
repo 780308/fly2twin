@@ -54,3 +54,9 @@ python3 -m scripts.phase13 run --scene fr1 --route A --root "$W"
 
 - `5ae8ade` 事后登记新场景自动路线，仅用原守卫。`physical/wheel_001` 驾驶进程 fr3 2014473、ICL 2014792 退出 0。实际 0.236749 和 1.401120 m。两次都停在原容差内，零非支撑碰撞、零保护停车。原正式交付回执仍是静态。fr3 四个额外 D 候选均未满足原地图预检查，零模拟步。`physical/low_views_001` 完成 fr3 B/C 重开及 ICL OBJ 对照，`vr/fr3_wheel_001` 重开九帧。`physical/visibility_001` 重投构建深度，见 [低处观测](physical/exploration.md)。
 - `review/run_002` 指出角度遥测中的 `wheel_travel_rad` 是最大读数减最小读数。fr1 `paired_physics` 的 `shaft_travel_rad` 同样如此。三处均有 4π 回卷，故这两个初版字段仅能解释为读数范围，不能用作累计角位移。这不改变从底盘世界位置重算的里程。保留原证据，下一步解缠和轮速积分交叉核查，独立复开两条新路线。只更新 fr1 受影响的配对检查与机载回放。
+
+## 19:55–20:00　角度修正、独立复开和数据迁移
+
+- `51ded01` 修正周期读数，保留极差、解缠位移、累计绝对转角和速度积分。`ops/shaft_refresh_001` 先验证旧签收确被拒绝，再用 `1798026917427540173-resume` 重算且仅重算 paired_physics 与 motion_A/B/C。训练 PLY、dry 回执、轨迹与检索报告摘要不变。两遍机载 RGB、深度各 1,806 个文件逐字节一致。新日志耗时不同，影片仍源自初次回放。
+- `physical/wheel_002` 的两条路线、刚体、接触、相机及像素与初版一致。独立复查 `review/run_002` 重算 2,783 个新物理时刻的净距，另算 171,800 个低机位点在 362 张构建图下的深度投票，验证三种容差。已更新学习 [03](learn/03_vr_robo.md)、[04](learn/04_habitat_gs.md)、[06](learn/06_case_study.md)。原保护不允许执行争议 D 候选，`physical/oriented_001` 只做几何检查。
+- `3fb9ff1` 后用 `ops/cold_001` 原压缩包离线核验、换路径重新解压。`ops/cold_001/runs/{fr3,icl,fr1}/run_001` 均从空目录重建 A 并另进程重开，首包 97.630、47.070、63.106 s，零构建阶段缓存命中。[46 项选定产物](evidence/cold.json) 全部与正式包逐字节一致。未重训高斯。下一步运行 `python3 -m scripts.phase13.ledger`、归并成本、文档和独立交付复核。

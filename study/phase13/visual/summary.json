@@ -2578,7 +2578,7 @@
         "n": 602,
         "failures": 0,
         "camera_sha256": "63d61064d9b254ffd7b9e0562147931cea1bf84e4a1af3c4e1ea3b18b267b951",
-        "render_sha256": "d2e92486e7c07d64178405f15601f4aa124787d929197d286badb8dc195cb608",
+        "render_sha256": "e9e75fee9ebe3e83a0e72a6f24d0299f436146961099332ab37297334f19d328",
         "valid": {
           "n": 602,
           "mean": 0.7448021785022149,
@@ -2620,7 +2620,7 @@
         "n": 602,
         "failures": 0,
         "camera_sha256": "63d61064d9b254ffd7b9e0562147931cea1bf84e4a1af3c4e1ea3b18b267b951",
-        "render_sha256": "77393573109b59373a95ba484d3107c802d31132b6089c2799b40d34ccb96efd",
+        "render_sha256": "7e7afc80b8aa54fdcd44ee67c7ae223acfd86cec923497e05604cb3d0de90721",
         "valid": {
           "n": 602,
           "mean": 0.7448021785022149,
@@ -2662,7 +2662,7 @@
         "n": 602,
         "failures": 0,
         "camera_sha256": "63d61064d9b254ffd7b9e0562147931cea1bf84e4a1af3c4e1ea3b18b267b951",
-        "render_sha256": "5eca670f733fcf064cafbd6bf8df4bbaf8f48cde435719d707250a63f9c7af8a",
+        "render_sha256": "25466fe9a531e07c3a42a8bf385f97859949feed6d753e75f40ffdab60954977",
         "valid": {
           "n": 602,
           "mean": 0.9614834016818937,

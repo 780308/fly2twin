@@ -80,9 +80,27 @@
       "final_speed_m_s": 0.0007778379486379003,
       "final_yaw_rad_s": 0.007123490795493126,
       "ticks": 2408,
-      "shaft_travel_rad": {
-        "left": 12.554295063018799,
-        "right": 12.554897785186768
+      "wheel_rotation": {
+        "left": {
+          "raw_readout_span_rad": 12.554295063018799,
+          "wrap_period_rad": 12.566370614359172,
+          "wraps": 4,
+          "signed_change_rad": 48.418980868615336,
+          "accumulated_abs_rad": 48.41945103005347,
+          "integrated_speed_signed_rad": 48.26014620592322,
+          "integrated_speed_abs_rad": 48.570630206669726,
+          "max_abs_step_minus_speed_dt_rad": 0.04933321475982262
+        },
+        "right": {
+          "raw_readout_span_rad": 12.554897785186768,
+          "wrap_period_rad": 12.566370614359172,
+          "wraps": 3,
+          "signed_change_rad": 43.467565441100035,
+          "accumulated_abs_rad": 48.30950918194492,
+          "integrated_speed_signed_rad": 43.77181795698513,
+          "integrated_speed_abs_rad": 48.54983210889233,
+          "max_abs_step_minus_speed_dt_rad": 0.06539543867110933
+        }
       },
       "hashes": {
         "trajectory_tum_patrol.csv": "0a2015359411246d2213b7877062574a4a1bdd24deb097934c81a07a8d20b59a",
@@ -116,9 +134,27 @@
       "final_speed_m_s": 0.0007778379486379003,
       "final_yaw_rad_s": 0.007123490795493126,
       "ticks": 2408,
-      "shaft_travel_rad": {
-        "left": 12.554295063018799,
-        "right": 12.554897785186768
+      "wheel_rotation": {
+        "left": {
+          "raw_readout_span_rad": 12.554295063018799,
+          "wrap_period_rad": 12.566370614359172,
+          "wraps": 4,
+          "signed_change_rad": 48.418980868615336,
+          "accumulated_abs_rad": 48.41945103005347,
+          "integrated_speed_signed_rad": 48.26014620592322,
+          "integrated_speed_abs_rad": 48.570630206669726,
+          "max_abs_step_minus_speed_dt_rad": 0.04933321475982262
+        },
+        "right": {
+          "raw_readout_span_rad": 12.554897785186768,
+          "wrap_period_rad": 12.566370614359172,
+          "wraps": 3,
+          "signed_change_rad": 43.467565441100035,
+          "accumulated_abs_rad": 48.30950918194492,
+          "integrated_speed_signed_rad": 43.77181795698513,
+          "integrated_speed_abs_rad": 48.54983210889233,
+          "max_abs_step_minus_speed_dt_rad": 0.06539543867110933
+        }
       },
       "hashes": {
         "trajectory_tum_patrol.csv": "0a2015359411246d2213b7877062574a4a1bdd24deb097934c81a07a8d20b59a",
@@ -131,5 +167,6 @@
         "burger_dynamics.usda": "929e0180f277ca0950b03cad22796fbb888065157166cf93825e5430b1f732bc"
       }
     }
-  }
+  },
+  "legacy_readout_note": "First replay before 51ded01 used a wrapped shaft range. See wheel_repeat.json for both fields."
 }
