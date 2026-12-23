@@ -9,6 +9,7 @@ from time import monotonic
 import numpy as np
 
 from scripts.phase6.dynamics.safety import MapGuard
+from .wheels import both
 from scripts.phase12.runtime import REPO, fingerprint, gpu, now, query, read, revision, sha, storage, write
 
 
@@ -87,10 +88,11 @@ def verify(pkg, drive):
     end = field("t_s") >= field("t_s")[-1]-.5
     speed = float(field("speed_m_s")[end].max())
     yaw = float(abs(field("wz_rad_s")[end]).max())
-    travel = {s: float(np.ptp(field(s+"_wheel_position_rad"))) for s in ("left", "right")}
+    wheels = both(field)
     support = n["supported_after_settling_samples_n"]/n["after_settling_samples_n"]
     gates = dict(native=data["status"] == "PASS" and all(data["criteria"].values()),
-                 wheels=min(travel.values()) > 1, reached=error <= .025 and data["criteria"]["completed_all_waypoints"],
+                 wheels=all(min(w["accumulated_abs_rad"], w["integrated_speed_abs_rad"]) > 1 for w in wheels.values()),
+                 reached=error <= .025 and data["criteria"]["completed_all_waypoints"],
                  clearance=gap >= .12071067811865475, support=support >= .975, brake=speed < .02 and yaw <= .08,
                  guard=n["guard_stops_n"] == 0, nonsupport=data["all_nonsupport_contact_rows_n"] == 0
                  and not any(r["kind"] == "collision" for r in contacts) and n["collision_events_n"] == 0)
@@ -100,7 +102,7 @@ def verify(pkg, drive):
                 supported=n["supported_after_settling_samples_n"], after_settling=n["after_settling_samples_n"],
                 support_fraction=support, contacts=len(contacts), nonsupport=data["all_nonsupport_contact_rows_n"],
                 guard_stops=n["guard_stops_n"], peak_final_speed_m_s=speed, peak_final_yaw_rad_s=yaw,
-                wheel_travel_rad=travel, hashes={p: sha(drive/p) for p in (
+                wheel_rotation=wheels, hashes={p: sha(drive/p) for p in (
                     "case_spec.json", "physics_validation.json", "contacts_tum_patrol.csv",
                     "trajectory_tum_patrol.csv", "rigid_link_poses.jsonl", "code.sha256")})
 

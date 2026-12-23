@@ -7,6 +7,7 @@ import numpy as np
 
 from scripts.phase12.runtime import read,sha,write
 from .onboard import poses
+from .wheels import both
 
 
 def inspect(run):
@@ -31,7 +32,9 @@ def inspect(run):
         np.testing.assert_allclose(length,n["path_length_m"],atol=1e-8)
         np.testing.assert_allclose(clearance,n["min_map_swept_clearance_m"],atol=1e-8)
         support=n["supported_after_settling_samples_n"]/n["after_settling_samples_n"]
-        checks=dict(wheel_joint_drive=all(abs(field(s+"_wheel_position_rad")).max()>1 for s in ("left","right")),
+        wheels=both(field)
+        checks=dict(wheel_joint_drive=all(min(w["accumulated_abs_rad"],w["integrated_speed_abs_rad"])>1
+                                          for w in wheels.values()),
             length=abs(length/1.517112-1)<=.01, clearance=clearance>=.12071067811865475,
             waypoints=trace["criteria"]["completed_all_waypoints"] and n["end_error_m"]<=.025,
             clock=trace["trajectory_rate_hz"]==120 and len(records)==2408 and len(poses(root))==602,
@@ -45,7 +48,7 @@ def inspect(run):
                          supported=n["supported_after_settling_samples_n"], denominator=n["after_settling_samples_n"],
                          final_speed_m_s=float(field("speed_m_s")[last].max()),
                          final_yaw_rad_s=float(abs(field("wz_rad_s")[last]).max()), ticks=len(records),
-                         shaft_travel_rad={s:float(np.ptp(field(s+"_wheel_position_rad"))) for s in ("left","right")},
+                         wheel_rotation=wheels,
                          hashes={file:sha(root/file) for file in
                                  ("trajectory_tum_patrol.csv","contacts_tum_patrol.csv","rigid_link_poses.jsonl")},
                          layers={file:sha(run/arm/"scene"/file) for file in
