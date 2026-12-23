@@ -1,0 +1,419 @@
+{
+  "state": "PASS",
+  "comparison": "paired appearance difference in digital numbers",
+  "views": {
+    "path": "/home/dongxianghong/projects/fly2twin_work/phase13_real2sim/physical/wheel_001/fr3/requests.json",
+    "sha256": "fbf3b745660c3970adfc5ec19543395912410ca3eb036e1baf40474f3d31e150",
+    "bytes": 13567
+  },
+  "C_manifest": {
+    "path": "/home/dongxianghong/projects/fly2twin_work/phase13_real2sim/vr/fr3_wheel_001/rgb/render_manifest.json",
+    "sha256": "8db27a16fec5b3e7986a017df8838e39a230b941075d08d5a5f0d3c0be321e95",
+    "bytes": 40283
+  },
+  "references": {
+    "A": {
+      "frames_root": "/home/dongxianghong/projects/fly2twin_work/phase13_real2sim/physical/wheel_001/fr3",
+      "views": {
+        "path": "/home/dongxianghong/projects/fly2twin_work/phase13_real2sim/physical/wheel_001/fr3/requests.json",
+        "sha256": "fbf3b745660c3970adfc5ec19543395912410ca3eb036e1baf40474f3d31e150",
+        "bytes": 13567
+      }
+    },
+    "B": {
+      "frames_root": "/home/dongxianghong/projects/fly2twin_work/phase13_real2sim/physical/low_views_001/fr3/pilot_B/frames",
+      "views": {
+        "path": "/home/dongxianghong/projects/fly2twin_work/phase13_real2sim/physical/low_views_001/fr3/pilot_B/render_manifest.json",
+        "sha256": "52065a35070a41b9448a9afb7f7f644fa8c568d37f7a0ce81729041abc32d10d",
+        "bytes": 19930
+      }
+    },
+    "gsplat": {
+      "frames_root": "/home/dongxianghong/projects/fly2twin_work/phase13_real2sim/physical/low_views_001/fr3/pilot_C/frames",
+      "views": {
+        "path": "/home/dongxianghong/projects/fly2twin_work/phase13_real2sim/physical/low_views_001/fr3/pilot_C/render_manifest.json",
+        "sha256": "e0f8139797fd2b7e556dedb340a2a5680dd5f013a04ae216ef94bf4a38cecbdc",
+        "bytes": 19741
+      }
+    }
+  },
+  "summary": {
+    "A": {
+      "requested_frames": 9,
+      "valid_pairs": 9,
+      "mean_frame_mae_rgb_dn": 103.4762016541281
+    },
+    "B": {
+      "requested_frames": 9,
+      "valid_pairs": 9,
+      "mean_frame_mae_rgb_dn": 103.54455825617282
+    },
+    "gsplat": {
+      "requested_frames": 9,
+      "valid_pairs": 9,
+      "mean_frame_mae_rgb_dn": 0.0418553481867284
+    }
+  },
+  "frames": [
+    {
+      "id": "t0000",
+      "tick": 0,
+      "timestamp_s": 0.0,
+      "pairs": {
+        "A": {
+          "state": "PASS",
+          "reference": {
+            "path": "/home/dongxianghong/projects/fly2twin_work/phase13_real2sim/physical/wheel_001/fr3/t0000.png",
+            "sha256": "a9c7a0d9d17c68a878f73bf5ecacf9f4747044ea42abe37b9473dd719e2c504d",
+            "bytes": 82669
+          },
+          "mae_rgb_dn": 103.71186848958334,
+          "different_pixels": 307200,
+          "total_pixels": 307200
+        },
+        "B": {
+          "state": "PASS",
+          "reference": {
+            "path": "/home/dongxianghong/projects/fly2twin_work/phase13_real2sim/physical/low_views_001/fr3/pilot_B/frames/t0000.png",
+            "sha256": "18d768037de9acf237ec69df6c6d7d0c46a7f33ceb1d213c3a44c35628276aca",
+            "bytes": 60687
+          },
+          "mae_rgb_dn": 103.73327256944444,
+          "different_pixels": 307200,
+          "total_pixels": 307200
+        },
+        "gsplat": {
+          "state": "PASS",
+          "reference": {
+            "path": "/home/dongxianghong/projects/fly2twin_work/phase13_real2sim/physical/low_views_001/fr3/pilot_C/frames/t0000.png",
+            "sha256": "d18a63cb1a2d22bbcaf9b678cbf12e95cb1145f30b84264fd693baae466413c3",
+            "bytes": 152306
+          },
+          "mae_rgb_dn": 0.037934027777777775,
+          "different_pixels": 17091,
+          "total_pixels": 307200
+        }
+      }
+    },
+    {
+      "id": "t0088",
+      "tick": 88,
+      "timestamp_s": 0.7333333333333333,
+      "pairs": {
+        "A": {
+          "state": "PASS",
+          "reference": {
+            "path": "/home/dongxianghong/projects/fly2twin_work/phase13_real2sim/physical/wheel_001/fr3/t0088.png",
+            "sha256": "724496538969da494ce8da059eda3bde8e534a85f7536c1972208a44605e7006",
+            "bytes": 82921
+          },
+          "mae_rgb_dn": 103.437568359375,
+          "different_pixels": 307200,
+          "total_pixels": 307200
+        },
+        "B": {
+          "state": "PASS",
+          "reference": {
+            "path": "/home/dongxianghong/projects/fly2twin_work/phase13_real2sim/physical/low_views_001/fr3/pilot_B/frames/t0088.png",
+            "sha256": "9ba1e538d5715fb454c9f4feda57729607e3d98612da734874559e835f5ff550",
+            "bytes": 60865
+          },
+          "mae_rgb_dn": 103.45873155381945,
+          "different_pixels": 307200,
+          "total_pixels": 307200
+        },
+        "gsplat": {
+          "state": "PASS",
+          "reference": {
+            "path": "/home/dongxianghong/projects/fly2twin_work/phase13_real2sim/physical/low_views_001/fr3/pilot_C/frames/t0088.png",
+            "sha256": "a611b627d2d9fa4c8196d71aedcdca76fafd7b71e7c7f06625b9eb5cb68c2d8f",
+            "bytes": 151754
+          },
+          "mae_rgb_dn": 0.03875217013888889,
+          "different_pixels": 17670,
+          "total_pixels": 307200
+        }
+      }
+    },
+    {
+      "id": "t0172",
+      "tick": 172,
+      "timestamp_s": 1.4333333333333333,
+      "pairs": {
+        "A": {
+          "state": "PASS",
+          "reference": {
+            "path": "/home/dongxianghong/projects/fly2twin_work/phase13_real2sim/physical/wheel_001/fr3/t0172.png",
+            "sha256": "81715d47df9b3e0b0119989253e5cc0e11d35017dec4abca92b544eefdf69160",
+            "bytes": 82435
+          },
+          "mae_rgb_dn": 103.36597764756945,
+          "different_pixels": 307200,
+          "total_pixels": 307200
+        },
+        "B": {
+          "state": "PASS",
+          "reference": {
+            "path": "/home/dongxianghong/projects/fly2twin_work/phase13_real2sim/physical/low_views_001/fr3/pilot_B/frames/t0172.png",
+            "sha256": "6c3d38154b3443096927a8f57d1b9adeb0475f4d428589e300c2919d7b09ae31",
+            "bytes": 60305
+          },
+          "mae_rgb_dn": 103.40294162326389,
+          "different_pixels": 307200,
+          "total_pixels": 307200
+        },
+        "gsplat": {
+          "state": "PASS",
+          "reference": {
+            "path": "/home/dongxianghong/projects/fly2twin_work/phase13_real2sim/physical/low_views_001/fr3/pilot_C/frames/t0172.png",
+            "sha256": "493404e9fe740962032ba2989c2edefaa1b2c469ab6b1b30fc50ad3b614183e8",
+            "bytes": 148625
+          },
+          "mae_rgb_dn": 0.03891384548611111,
+          "different_pixels": 18460,
+          "total_pixels": 307200
+        }
+      }
+    },
+    {
+      "id": "t0256",
+      "tick": 256,
+      "timestamp_s": 2.1333333333333333,
+      "pairs": {
+        "A": {
+          "state": "PASS",
+          "reference": {
+            "path": "/home/dongxianghong/projects/fly2twin_work/phase13_real2sim/physical/wheel_001/fr3/t0256.png",
+            "sha256": "ae7bb90c70428934e9a6597f65e410877ffcbb270fa28f64582a6f04f2974df0",
+            "bytes": 82410
+          },
+          "mae_rgb_dn": 102.77213433159723,
+          "different_pixels": 307200,
+          "total_pixels": 307200
+        },
+        "B": {
+          "state": "PASS",
+          "reference": {
+            "path": "/home/dongxianghong/projects/fly2twin_work/phase13_real2sim/physical/low_views_001/fr3/pilot_B/frames/t0256.png",
+            "sha256": "0d161622f3757c51bb6643b192c1c4a325feddb095b9824a18868ed12758b025",
+            "bytes": 59898
+          },
+          "mae_rgb_dn": 102.83942599826389,
+          "different_pixels": 307200,
+          "total_pixels": 307200
+        },
+        "gsplat": {
+          "state": "PASS",
+          "reference": {
+            "path": "/home/dongxianghong/projects/fly2twin_work/phase13_real2sim/physical/low_views_001/fr3/pilot_C/frames/t0256.png",
+            "sha256": "627857f1d6a95806f582ed6d8f790aaa69a367655ad1a836656353708fe0039b",
+            "bytes": 134280
+          },
+          "mae_rgb_dn": 0.049442274305555554,
+          "different_pixels": 26289,
+          "total_pixels": 307200
+        }
+      }
+    },
+    {
+      "id": "t0344",
+      "tick": 344,
+      "timestamp_s": 2.8666666666666667,
+      "pairs": {
+        "A": {
+          "state": "PASS",
+          "reference": {
+            "path": "/home/dongxianghong/projects/fly2twin_work/phase13_real2sim/physical/wheel_001/fr3/t0344.png",
+            "sha256": "2e35f16a7bf2766b7d7d7d593e90012e6d679bdfee65756ea845692829209624",
+            "bytes": 79383
+          },
+          "mae_rgb_dn": 102.75993055555556,
+          "different_pixels": 307200,
+          "total_pixels": 307200
+        },
+        "B": {
+          "state": "PASS",
+          "reference": {
+            "path": "/home/dongxianghong/projects/fly2twin_work/phase13_real2sim/physical/low_views_001/fr3/pilot_B/frames/t0344.png",
+            "sha256": "616aac65c589305347ed197d1da77a5754c4a0c1499cbb53d9e9518ee987312c",
+            "bytes": 58210
+          },
+          "mae_rgb_dn": 102.86404296875,
+          "different_pixels": 307200,
+          "total_pixels": 307200
+        },
+        "gsplat": {
+          "state": "PASS",
+          "reference": {
+            "path": "/home/dongxianghong/projects/fly2twin_work/phase13_real2sim/physical/low_views_001/fr3/pilot_C/frames/t0344.png",
+            "sha256": "cb410cc9c5e57bffb121b068d920509732ec91f0fec33a91306fc0fedc6b30b8",
+            "bytes": 125043
+          },
+          "mae_rgb_dn": 0.074873046875,
+          "different_pixels": 48082,
+          "total_pixels": 307200
+        }
+      }
+    },
+    {
+      "id": "t0432",
+      "tick": 432,
+      "timestamp_s": 3.6,
+      "pairs": {
+        "A": {
+          "state": "PASS",
+          "reference": {
+            "path": "/home/dongxianghong/projects/fly2twin_work/phase13_real2sim/physical/wheel_001/fr3/t0432.png",
+            "sha256": "66af652d5e16179dc18075653b9cca7ac7f06f2ea83b04b86c7f0cf190724f17",
+            "bytes": 77981
+          },
+          "mae_rgb_dn": 103.75491753472222,
+          "different_pixels": 307200,
+          "total_pixels": 307200
+        },
+        "B": {
+          "state": "PASS",
+          "reference": {
+            "path": "/home/dongxianghong/projects/fly2twin_work/phase13_real2sim/physical/low_views_001/fr3/pilot_B/frames/t0432.png",
+            "sha256": "3f8aad26d55782aa840fe8cf7a509015bbf4f7ebc891bad3e71fbe30032e4671",
+            "bytes": 56659
+          },
+          "mae_rgb_dn": 103.84880750868055,
+          "different_pixels": 307200,
+          "total_pixels": 307200
+        },
+        "gsplat": {
+          "state": "PASS",
+          "reference": {
+            "path": "/home/dongxianghong/projects/fly2twin_work/phase13_real2sim/physical/low_views_001/fr3/pilot_C/frames/t0432.png",
+            "sha256": "c62065ebd33b54ba365f12aeaebc02ecb24cdee4b4de055b0cc20706f52891a2",
+            "bytes": 117952
+          },
+          "mae_rgb_dn": 0.03391276041666667,
+          "different_pixels": 15620,
+          "total_pixels": 307200
+        }
+      }
+    },
+    {
+      "id": "t0516",
+      "tick": 516,
+      "timestamp_s": 4.3,
+      "pairs": {
+        "A": {
+          "state": "PASS",
+          "reference": {
+            "path": "/home/dongxianghong/projects/fly2twin_work/phase13_real2sim/physical/wheel_001/fr3/t0516.png",
+            "sha256": "9c7d6d94259e3dc8f04f0d5395acb888411b5e08cba7b04e91143295aded0a0e",
+            "bytes": 77512
+          },
+          "mae_rgb_dn": 103.82947699652777,
+          "different_pixels": 307200,
+          "total_pixels": 307200
+        },
+        "B": {
+          "state": "PASS",
+          "reference": {
+            "path": "/home/dongxianghong/projects/fly2twin_work/phase13_real2sim/physical/low_views_001/fr3/pilot_B/frames/t0516.png",
+            "sha256": "e47bc43b981f3cf8db771299b8f88a248970d208dca93f4e6bc468a61f08fdbc",
+            "bytes": 56331
+          },
+          "mae_rgb_dn": 103.91959309895833,
+          "different_pixels": 307200,
+          "total_pixels": 307200
+        },
+        "gsplat": {
+          "state": "PASS",
+          "reference": {
+            "path": "/home/dongxianghong/projects/fly2twin_work/phase13_real2sim/physical/low_views_001/fr3/pilot_C/frames/t0516.png",
+            "sha256": "32974986143a5af5cc6c6c2885eb2adfe6e6ea5dd06ab63145a1263e146e384d",
+            "bytes": 117521
+          },
+          "mae_rgb_dn": 0.034339192708333334,
+          "different_pixels": 15599,
+          "total_pixels": 307200
+        }
+      }
+    },
+    {
+      "id": "t0600",
+      "tick": 600,
+      "timestamp_s": 5.0,
+      "pairs": {
+        "A": {
+          "state": "PASS",
+          "reference": {
+            "path": "/home/dongxianghong/projects/fly2twin_work/phase13_real2sim/physical/wheel_001/fr3/t0600.png",
+            "sha256": "a3439a809a19bb72cd4ef33886f5ed848db712552a8dd5b49c59a1262bb0e947",
+            "bytes": 77537
+          },
+          "mae_rgb_dn": 103.82717556423611,
+          "different_pixels": 307200,
+          "total_pixels": 307200
+        },
+        "B": {
+          "state": "PASS",
+          "reference": {
+            "path": "/home/dongxianghong/projects/fly2twin_work/phase13_real2sim/physical/low_views_001/fr3/pilot_B/frames/t0600.png",
+            "sha256": "5ed828c258d0645525f1d203857487bb7d5b43b75a4f079020aa98806b4734af",
+            "bytes": 56364
+          },
+          "mae_rgb_dn": 103.91735894097222,
+          "different_pixels": 307200,
+          "total_pixels": 307200
+        },
+        "gsplat": {
+          "state": "PASS",
+          "reference": {
+            "path": "/home/dongxianghong/projects/fly2twin_work/phase13_real2sim/physical/low_views_001/fr3/pilot_C/frames/t0600.png",
+            "sha256": "2c69f5ea073a51d0606938f3b7b10af63bbcf733261bd8667906a148fd36b2f1",
+            "bytes": 117543
+          },
+          "mae_rgb_dn": 0.03431749131944444,
+          "different_pixels": 15593,
+          "total_pixels": 307200
+        }
+      }
+    },
+    {
+      "id": "t0688",
+      "tick": 688,
+      "timestamp_s": 5.733333333333333,
+      "pairs": {
+        "A": {
+          "state": "PASS",
+          "reference": {
+            "path": "/home/dongxianghong/projects/fly2twin_work/phase13_real2sim/physical/wheel_001/fr3/t0688.png",
+            "sha256": "f2286fb819878793fc4e2d3e88c8bfa0e8d20c7064d8497622fdeb564f6e7090",
+            "bytes": 77583
+          },
+          "mae_rgb_dn": 103.82676540798612,
+          "different_pixels": 307200,
+          "total_pixels": 307200
+        },
+        "B": {
+          "state": "PASS",
+          "reference": {
+            "path": "/home/dongxianghong/projects/fly2twin_work/phase13_real2sim/physical/low_views_001/fr3/pilot_B/frames/t0688.png",
+            "sha256": "cb009dc422b2ac9d6093cba35640d9abf1efdd0622a44c4b651e4b128dcd352c",
+            "bytes": 56407
+          },
+          "mae_rgb_dn": 103.91685004340277,
+          "different_pixels": 307200,
+          "total_pixels": 307200
+        },
+        "gsplat": {
+          "state": "PASS",
+          "reference": {
+            "path": "/home/dongxianghong/projects/fly2twin_work/phase13_real2sim/physical/low_views_001/fr3/pilot_C/frames/t0688.png",
+            "sha256": "2908141c151e761ba4cbc141574990fa00c4a6ad973771ea80bbd0510daf3a9d",
+            "bytes": 117492
+          },
+          "mae_rgb_dn": 0.03421332465277778,
+          "different_pixels": 15592,
+          "total_pixels": 307200
+        }
+      }
+    }
+  ]
+}

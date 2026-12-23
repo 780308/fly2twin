@@ -49,3 +49,8 @@ python3 -m scripts.phase13 run --scene fr1 --route A --root "$W"
 - `fr3/recovery_001` 只对副本中自己的评分子进程做中断，先拒绝未完成签收，再从原父产物恢复。下游参数改变只重算两个评分阶段。[恢复证据](evidence/recovery.json)。主机 fr1、fr3 的 A 和 ABC 以及 ICL A 均完成 verify。
 - `fr1/film_001` 和 `fr1/film_share_001` 母片与轻量版各全解码 602 帧。`review/run_001` 独立重开 USD、原始动捕和排序、深度及画质分母、物理轨迹、接触、片中时钟和练习。`s4-13` 无安全余量相交 46.11 mm，t0412 的 C 期望 z 不能替代网格首交。[补充实测像素](learn/02_coordinates.md)。
 - 本轮首次大包推送中断时对照远端仍为 faa2e5a，按提交分开重推，先 5d954c1，随后 2266ce9，远端逐一复核。下一步用 `python3 -m scripts.phase13.lesson retrieval` 复查分母，汇总成本、可复跑环境和交付材料。
+
+## 19:45–19:54　补充轮驱和首次低机位原始证据
+
+- `5ae8ade` 事后登记新场景自动路线，仅用原守卫。`physical/wheel_001` 驾驶进程 fr3 2014473、ICL 2014792 退出 0。实际 0.236749 和 1.401120 m。两次都停在原容差内，零非支撑碰撞、零保护停车。原正式交付回执仍是静态。fr3 四个额外 D 候选均未满足原地图预检查，零模拟步。`physical/low_views_001` 完成 fr3 B/C 重开及 ICL OBJ 对照，`vr/fr3_wheel_001` 重开九帧。`physical/visibility_001` 重投构建深度，见 [低处观测](physical/exploration.md)。
+- `review/run_002` 指出角度遥测中的 `wheel_travel_rad` 是最大读数减最小读数。fr1 `paired_physics` 的 `shaft_travel_rad` 同样如此。三处均有 4π 回卷，故这两个初版字段仅能解释为读数范围，不能用作累计角位移。这不改变从底盘世界位置重算的里程。保留原证据，下一步解缠和轮速积分交叉核查，独立复开两条新路线。只更新 fr1 受影响的配对检查与机载回放。
