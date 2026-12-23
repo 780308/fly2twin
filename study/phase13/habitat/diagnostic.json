@@ -1,0 +1,1327 @@
+{
+  "status": "PASS",
+  "composed_collision": {
+    "stage": "/home/dongxianghong/projects/fly2twin_work/phase13_real2sim/fr3/run_001/A/scene/scene.usda",
+    "layers": [
+      {
+        "path": "/home/dongxianghong/projects/fly2twin_work/phase13_real2sim/fr3/run_001/A/scene/burger_dynamics.usda",
+        "sha256": "929e0180f277ca0950b03cad22796fbb888065157166cf93825e5430b1f732bc"
+      },
+      {
+        "path": "/home/dongxianghong/projects/fly2twin_work/phase13_real2sim/fr3/run_001/A/scene/dynamic_scene.usdc",
+        "sha256": "909c1ad5070077055fd94dfe7b60105d54f3bb4760a5ab1333bc2f7fc54e5ae8"
+      },
+      {
+        "path": "/home/dongxianghong/projects/fly2twin_work/phase13_real2sim/fr3/run_001/A/scene/measured_collision.usdc",
+        "sha256": "a0310b9dd2f6c48f600000de4a3d7193313f6e8eab686327621dcbfff91c5710"
+      },
+      {
+        "path": "/home/dongxianghong/projects/fly2twin_work/phase13_real2sim/fr3/run_001/A/scene/robot_visual.usdc",
+        "sha256": "43293991069e044b165997efc91b195f5e16eb621ddfea885ba9e4f4db4df6cc"
+      },
+      {
+        "path": "/home/dongxianghong/projects/fly2twin_work/phase13_real2sim/fr3/run_001/A/scene/route_overlay.usdc",
+        "sha256": "76d155573a87f978ea98a5b56b5fcd1d780a7f48b7523fa90da48190286698ce"
+      },
+      {
+        "path": "/home/dongxianghong/projects/fly2twin_work/phase13_real2sim/fr3/run_001/A/scene/scene.usda",
+        "sha256": "12948010caaaa175e7033a11d35d3c15c64a138e224bdb8a74ee359e7ad4d2cd"
+      },
+      {
+        "path": "/home/dongxianghong/projects/fly2twin_work/phase13_real2sim/fr3/run_001/A/scene/survey_visual.usdc",
+        "sha256": "f39e13332fd8b394609ecb0f73244af58e912fdd6f1a8409e4ea05e9797c50ba"
+      }
+    ],
+    "scene_colliders": [
+      {
+        "prim": "/World/Collision/Floor",
+        "role": "support",
+        "layer": "/home/dongxianghong/projects/fly2twin_work/phase13_real2sim/fr3/run_001/A/scene/measured_collision.usdc",
+        "vertices": 14971,
+        "triangles": 26466,
+        "world_from_mesh": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "bounds_m": [
+          [
+            -6.550000190734863,
+            -3.9000000953674316,
+            0.0
+          ],
+          [
+            2.8499999046325684,
+            3.8499999046325684,
+            0.0
+          ]
+        ]
+      },
+      {
+        "prim": "/World/Collision/MeasuredObstacles",
+        "role": "obstacle",
+        "layer": "/home/dongxianghong/projects/fly2twin_work/phase13_real2sim/fr3/run_001/A/scene/measured_collision.usdc",
+        "vertices": 69635,
+        "triangles": 98086,
+        "world_from_mesh": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "bounds_m": [
+          [
+            -7.58121919631958,
+            -5.262499809265137,
+            0.012500000186264515
+          ],
+          [
+            4.662499904632568,
+            5.212500095367432,
+            0.26249998807907104
+          ]
+        ]
+      }
+    ],
+    "robot_colliders_excluded": [
+      "/World/DynamicRobot/Base/Chassis",
+      "/World/DynamicRobot/Base/SensorHousing",
+      "/World/DynamicRobot/LeftWheel/Tire",
+      "/World/DynamicRobot/RightWheel/Tire",
+      "/World/DynamicRobot/Support0/Contact"
+    ]
+  },
+  "admission_sha256": "526526bc5dcab562e39ded047dbe1dae544c53a869829b58d076340c552d61d1",
+  "identical_replay_sha256": {
+    "triangles": "ef964e208747265e317f4ae2c69a4e7d5564d82f472be00c9b8424130e284426",
+    "navmesh": "b446e9a53c98d8e76e266323a0c0dfc10f6a3e36d3b3e33ce852ceee429ece70",
+    "queries": "c4e7fd9d8b09544a9d12f7da29256505ee3dd230ec2cc4a8048874c331ed4d2b"
+  },
+  "settings": {
+    "contour_config": {
+      "error_cells": "1.29999995",
+      "max_edge_cells": "600"
+    },
+    "detail_config": {
+      "spacing_m": "0.119999997",
+      "max_error_m": "0.00999999978",
+      "polygon_count": "176",
+      "detail_vertices": "692",
+      "detail_triangles": "340"
+    },
+    "erosion_config": {
+      "radius": "7"
+    },
+    "filter_config": {
+      "height": "20",
+      "climb": "2"
+    },
+    "raster_config": {
+      "vertices": "84606",
+      "triangles": "124552",
+      "width": "612",
+      "height": "524",
+      "origin_x": "-7.5812192",
+      "origin_y": "0",
+      "origin_z": "-5.2125001",
+      "cs": "0.0199999996",
+      "ch": "0.00999999978",
+      "merge": "2"
+    }
+  },
+  "cases": [
+    {
+      "id": "s4-13",
+      "primitive": 82615,
+      "bake_face": 109081,
+      "world_vertices_m": [
+        [
+          0.7633846998214722,
+          2.237499952316284,
+          0.012500000186264515
+        ],
+        [
+          0.762499988079071,
+          2.2125000953674316,
+          0.018060192465782166
+        ],
+        [
+          0.7875000238418579,
+          2.237499952316284,
+          0.029841339215636253
+        ]
+      ],
+      "bake_vertices_m_y_up": [
+        [
+          0.7633846998214722,
+          0.012500000186264515,
+          -2.237499952316284
+        ],
+        [
+          0.762499988079071,
+          0.018060192465782166,
+          -2.2125000953674316
+        ],
+        [
+          0.7875000238418579,
+          0.029841339215636253,
+          -2.237499952316284
+        ]
+      ],
+      "face_slope_deg": 37.257241355367945,
+      "closest_original": {
+        "center": [
+          0.6750000000000007,
+          2.2250000000000005
+        ],
+        "obstacle": [
+          0.7628323455554299,
+          2.2218917299153156
+        ],
+        "obstacle_z_m": 0.01597140875745806,
+        "horizontal_distance_m": 0.0878873271222175
+      },
+      "closest_reported_unbridged": {
+        "center": [
+          0.675000011920929,
+          2.2249999046325684
+        ],
+        "obstacle": [
+          0.762832342199635,
+          2.2218916350885065
+        ],
+        "obstacle_z_m": 0.01597142984779032,
+        "horizontal_distance_m": 0.08788731183593142
+      },
+      "body_radius_m": 0.134,
+      "horizontal_snap_m": [
+        9.555351512072215e-08,
+        9.610960227565504e-08
+      ],
+      "path": {
+        "id": "s4-13",
+        "group": "unknown_boundary",
+        "split": "dev",
+        "start": [
+          0.27500000000000036,
+          2.2250000000000005,
+          0.0
+        ],
+        "goal": [
+          0.6750000000000007,
+          2.2250000000000005,
+          0.0
+        ],
+        "unknown_boundary_in_construction": true,
+        "centerline_distance_to_uninflated_occupied_cells_m": 0.0,
+        "start_navigable": true,
+        "goal_navigable": true,
+        "start_island": 0,
+        "goal_island": 0,
+        "snapped_start": [
+          0.2750000059604645,
+          2.2249999046325684,
+          0.009999999776482582
+        ],
+        "snapped_goal": [
+          0.675000011920929,
+          2.2249999046325684,
+          0.012302903458476067
+        ],
+        "snap_start_distance_m": 0.009999999776482582,
+        "snap_goal_distance_m": 0.012302903458476067,
+        "official_find_path": true,
+        "official_geodesic_distance_m": 0.4000000059604645,
+        "official_waypoints": [
+          [
+            0.2750000059604645,
+            2.2249999046325684,
+            0.0
+          ],
+          [
+            0.675000011920929,
+            2.2249999046325684,
+            0.0
+          ]
+        ],
+        "direct_step_endpoint": [
+          0.675000011920929,
+          2.2249999046325684,
+          0.012302903458476067
+        ],
+        "reachable": true,
+        "waypoints": [
+          [
+            0.2750000059604645,
+            2.2249999046325684,
+            0.0
+          ],
+          [
+            0.675000011920929,
+            2.2249999046325684,
+            0.0
+          ]
+        ],
+        "length_m": 0.4000000059604645,
+        "direct_segment_reachable": true
+      },
+      "admission_body": {
+        "status": "BLOCKED",
+        "blocked_reason": [
+          "collision"
+        ],
+        "unknown_reason": [],
+        "support_stations": 36,
+        "supported_stations": 36,
+        "support_centerline_to_boundary_m": 0.38890872122323067,
+        "maximum_ground_slope_deg": 0.0,
+        "maximum_station_height_change_m": 0.0,
+        "nearest_triangle_centerline_upper_m": 0.08788731183593142,
+        "nearest_triangle_centerline_lower_m": 0.08788731183593142,
+        "clearance_after_effective_radius_lower_m": -0.04611268816406859,
+        "distance_search_radius_m": 1.0,
+        "nearest_triangle": {
+          "centerline_xy_m": [
+            0.675000011920929,
+            2.2249999046325684
+          ],
+          "surface_xy_m": [
+            0.762832342199635,
+            2.2218916350885065
+          ],
+          "obstacle_triangle": 82615,
+          "body_height_z_interval_m": [
+            1e-07,
+            0.19125
+          ]
+        }
+      },
+      "individual_face_raster": [
+        {
+          "face": "109081",
+          "area": "0",
+          "x": "417",
+          "z": "148",
+          "smin": "1",
+          "smax": "3"
+        },
+        {
+          "face": "109081",
+          "area": "0",
+          "x": "418",
+          "z": "148",
+          "smin": "2",
+          "smax": "3"
+        },
+        {
+          "face": "109081",
+          "area": "0",
+          "x": "417",
+          "z": "149",
+          "smin": "1",
+          "smax": "3"
+        },
+        {
+          "face": "109081",
+          "area": "0",
+          "x": "418",
+          "z": "149",
+          "smin": "2",
+          "smax": "3"
+        }
+      ],
+      "selected_raster_cell_replay": [
+        {
+          "face": "22628",
+          "face_area": "63",
+          "x": "417",
+          "z": "149",
+          "before": "",
+          "after": "0:1:63"
+        },
+        {
+          "face": "22628",
+          "face_area": "63",
+          "x": "418",
+          "z": "148",
+          "before": "",
+          "after": "0:1:63"
+        },
+        {
+          "face": "22628",
+          "face_area": "63",
+          "x": "418",
+          "z": "149",
+          "before": "",
+          "after": "0:1:63"
+        },
+        {
+          "face": "22629",
+          "face_area": "63",
+          "x": "417",
+          "z": "148",
+          "before": "",
+          "after": "0:1:63"
+        },
+        {
+          "face": "109081",
+          "face_area": "0",
+          "x": "417",
+          "z": "148",
+          "before": "0:1:63",
+          "after": "0:3:63"
+        },
+        {
+          "face": "109081",
+          "face_area": "0",
+          "x": "417",
+          "z": "149",
+          "before": "0:1:63",
+          "after": "0:3:63"
+        },
+        {
+          "face": "109081",
+          "face_area": "0",
+          "x": "418",
+          "z": "148",
+          "before": "0:1:63",
+          "after": "0:1:63|2:3:0"
+        },
+        {
+          "face": "109081",
+          "face_area": "0",
+          "x": "418",
+          "z": "149",
+          "before": "0:1:63",
+          "after": "0:1:63|2:3:0"
+        },
+        {
+          "face": "109089",
+          "face_area": "0",
+          "x": "418",
+          "z": "149",
+          "before": "0:1:63|2:3:0",
+          "after": "0:3:63"
+        }
+      ],
+      "witness_spans_after_each_stage": {
+        "01_raster": [
+          {
+            "x": "417",
+            "z": "148",
+            "smin": "0",
+            "smax": "3",
+            "area": "63"
+          },
+          {
+            "x": "418",
+            "z": "148",
+            "smin": "0",
+            "smax": "1",
+            "area": "63"
+          },
+          {
+            "x": "418",
+            "z": "148",
+            "smin": "2",
+            "smax": "3",
+            "area": "0"
+          },
+          {
+            "x": "417",
+            "z": "149",
+            "smin": "0",
+            "smax": "3",
+            "area": "63"
+          },
+          {
+            "x": "418",
+            "z": "149",
+            "smin": "0",
+            "smax": "3",
+            "area": "63"
+          }
+        ],
+        "02_low_obstacle_filter": [
+          {
+            "x": "417",
+            "z": "148",
+            "smin": "0",
+            "smax": "3",
+            "area": "63"
+          },
+          {
+            "x": "418",
+            "z": "148",
+            "smin": "0",
+            "smax": "1",
+            "area": "63"
+          },
+          {
+            "x": "418",
+            "z": "148",
+            "smin": "2",
+            "smax": "3",
+            "area": "63"
+          },
+          {
+            "x": "417",
+            "z": "149",
+            "smin": "0",
+            "smax": "3",
+            "area": "63"
+          },
+          {
+            "x": "418",
+            "z": "149",
+            "smin": "0",
+            "smax": "3",
+            "area": "63"
+          }
+        ],
+        "03_ledge_filter": [
+          {
+            "x": "417",
+            "z": "148",
+            "smin": "0",
+            "smax": "3",
+            "area": "63"
+          },
+          {
+            "x": "418",
+            "z": "148",
+            "smin": "0",
+            "smax": "1",
+            "area": "63"
+          },
+          {
+            "x": "418",
+            "z": "148",
+            "smin": "2",
+            "smax": "3",
+            "area": "63"
+          },
+          {
+            "x": "417",
+            "z": "149",
+            "smin": "0",
+            "smax": "3",
+            "area": "63"
+          },
+          {
+            "x": "418",
+            "z": "149",
+            "smin": "0",
+            "smax": "3",
+            "area": "63"
+          }
+        ],
+        "04_headroom_filter": [
+          {
+            "x": "417",
+            "z": "148",
+            "smin": "0",
+            "smax": "3",
+            "area": "63"
+          },
+          {
+            "x": "418",
+            "z": "148",
+            "smin": "0",
+            "smax": "1",
+            "area": "0"
+          },
+          {
+            "x": "418",
+            "z": "148",
+            "smin": "2",
+            "smax": "3",
+            "area": "63"
+          },
+          {
+            "x": "417",
+            "z": "149",
+            "smin": "0",
+            "smax": "3",
+            "area": "63"
+          },
+          {
+            "x": "418",
+            "z": "149",
+            "smin": "0",
+            "smax": "3",
+            "area": "63"
+          }
+        ],
+        "05_compact": [
+          {
+            "x": "417",
+            "z": "148",
+            "y": "3",
+            "h": "255",
+            "area": "63",
+            "region": "0",
+            "connection": "0"
+          },
+          {
+            "x": "418",
+            "z": "148",
+            "y": "3",
+            "h": "255",
+            "area": "63",
+            "region": "0",
+            "connection": "0"
+          },
+          {
+            "x": "417",
+            "z": "149",
+            "y": "3",
+            "h": "255",
+            "area": "63",
+            "region": "0",
+            "connection": "0"
+          },
+          {
+            "x": "418",
+            "z": "149",
+            "y": "3",
+            "h": "255",
+            "area": "63",
+            "region": "0",
+            "connection": "0"
+          }
+        ],
+        "06_erosion": [
+          {
+            "x": "417",
+            "z": "148",
+            "y": "3",
+            "h": "255",
+            "area": "63",
+            "region": "0",
+            "connection": "0"
+          },
+          {
+            "x": "418",
+            "z": "148",
+            "y": "3",
+            "h": "255",
+            "area": "63",
+            "region": "0",
+            "connection": "0"
+          },
+          {
+            "x": "417",
+            "z": "149",
+            "y": "3",
+            "h": "255",
+            "area": "63",
+            "region": "0",
+            "connection": "0"
+          },
+          {
+            "x": "418",
+            "z": "149",
+            "y": "3",
+            "h": "255",
+            "area": "63",
+            "region": "0",
+            "connection": "0"
+          }
+        ],
+        "07_regions": [
+          {
+            "x": "417",
+            "z": "148",
+            "y": "3",
+            "h": "255",
+            "area": "63",
+            "region": "5",
+            "connection": "0"
+          },
+          {
+            "x": "418",
+            "z": "148",
+            "y": "3",
+            "h": "255",
+            "area": "63",
+            "region": "5",
+            "connection": "0"
+          },
+          {
+            "x": "417",
+            "z": "149",
+            "y": "3",
+            "h": "255",
+            "area": "63",
+            "region": "5",
+            "connection": "0"
+          },
+          {
+            "x": "418",
+            "z": "149",
+            "y": "3",
+            "h": "255",
+            "area": "63",
+            "region": "5",
+            "connection": "0"
+          }
+        ]
+      },
+      "detour": {
+        "start_x": "0.275000006",
+        "start_y": "0",
+        "start_z": "-2.2249999",
+        "goal_x": "0.675000012",
+        "goal_y": "0",
+        "goal_z": "-2.2249999",
+        "corridor": "11",
+        "point_count": "2"
+      },
+      "triangle_distance_to_retained_low_grid_footprint_m": 0.0,
+      "triangle_distance_to_final_detour_corridor_m": 0.0,
+      "reported_xy_length_outside_retained_low_grid_m": 5.773159728050814e-15
+    },
+    {
+      "id": "s4-04",
+      "primitive": 84379,
+      "bake_face": 110845,
+      "world_vertices_m": [
+        [
+          -0.0625,
+          1.8875000476837158,
+          0.019039161503314972
+        ],
+        [
+          -0.08749999850988388,
+          1.8875000476837158,
+          0.02846163511276245
+        ],
+        [
+          -0.08749999850988388,
+          1.8624999523162842,
+          0.022813117131590843
+        ]
+      ],
+      "bake_vertices_m_y_up": [
+        [
+          -0.0625,
+          0.019039161503314972,
+          -1.8875000476837158
+        ],
+        [
+          -0.08749999850988388,
+          0.02846163511276245,
+          -1.8875000476837158
+        ],
+        [
+          -0.08749999850988388,
+          0.022813117131590843,
+          -1.8624999523162842
+        ]
+      ],
+      "face_slope_deg": 23.722287173233983,
+      "closest_original": {
+        "center": [
+          -0.025000000000000355,
+          1.8250000000000002
+        ],
+        "obstacle": [
+          -0.0750000964846479,
+          1.8749999027699173
+        ],
+        "obstacle_z_m": 0.02092615399507758,
+        "horizontal_distance_m": 0.07071067759168508
+      },
+      "closest_reported_unbridged": {
+        "center": [
+          -0.02088272199034691,
+          1.8202946186065674
+        ],
+        "obstacle": [
+          -0.07529415615229397,
+          1.8747058419629952
+        ],
+        "obstacle_z_m": 0.020970544723233953,
+        "horizontal_distance_m": 0.07694923907812853
+      },
+      "body_radius_m": 0.134,
+      "horizontal_snap_m": [
+        0.006252406917854867,
+        4.7683715642676816e-08
+      ],
+      "path": {
+        "id": "s4-04",
+        "group": "unknown_boundary",
+        "split": "dev",
+        "start": [
+          -0.025000000000000355,
+          1.8250000000000002,
+          0.0
+        ],
+        "goal": [
+          0.375,
+          1.8250000000000002,
+          0.0
+        ],
+        "unknown_boundary_in_construction": true,
+        "centerline_distance_to_uninflated_occupied_cells_m": 0.0,
+        "start_navigable": true,
+        "goal_navigable": true,
+        "start_island": 0,
+        "goal_island": 0,
+        "snapped_start": [
+          -0.02088272199034691,
+          1.8202946186065674,
+          0.009999999776482582
+        ],
+        "snapped_goal": [
+          0.375,
+          1.8250000476837158,
+          0.009999999776482582
+        ],
+        "snap_start_distance_m": 0.011793770827353,
+        "snap_goal_distance_m": 0.009999999776482582,
+        "official_find_path": true,
+        "official_geodesic_distance_m": 0.39603695273399353,
+        "official_waypoints": [
+          [
+            -0.02088272199034691,
+            1.8202946186065674,
+            0.009999999776482582
+          ],
+          [
+            0.375,
+            1.8250000476837158,
+            0.0
+          ]
+        ],
+        "direct_step_endpoint": [
+          -0.020882707089185715,
+          1.8202946186065674,
+          0.009999999776482582
+        ],
+        "reachable": true,
+        "waypoints": [
+          [
+            -0.02088272199034691,
+            1.8202946186065674,
+            0.009999999776482582
+          ],
+          [
+            0.375,
+            1.8250000476837158,
+            0.0
+          ]
+        ],
+        "length_m": 0.39603695273399353,
+        "direct_segment_reachable": false
+      },
+      "admission_body": {
+        "status": "BLOCKED",
+        "blocked_reason": [
+          "collision"
+        ],
+        "unknown_reason": [],
+        "support_stations": 35,
+        "supported_stations": 35,
+        "support_centerline_to_boundary_m": 0.3020760649870123,
+        "maximum_ground_slope_deg": 0.0,
+        "maximum_station_height_change_m": 0.0,
+        "nearest_triangle_centerline_upper_m": 0.07071067759168509,
+        "nearest_triangle_centerline_lower_m": 0.07071067759168509,
+        "clearance_after_effective_radius_lower_m": -0.06328932240831492,
+        "distance_search_radius_m": 1.0,
+        "nearest_triangle": {
+          "centerline_xy_m": [
+            -0.025000000000000355,
+            1.8250000000000002
+          ],
+          "surface_xy_m": [
+            -0.0750000964846479,
+            1.8749999027699173
+          ],
+          "obstacle_triangle": 84379,
+          "body_height_z_interval_m": [
+            1e-07,
+            0.19125
+          ]
+        }
+      },
+      "individual_face_raster": [
+        {
+          "face": "110845",
+          "area": "0",
+          "x": "374",
+          "z": "166",
+          "smin": "2",
+          "smax": "3"
+        },
+        {
+          "face": "110845",
+          "area": "0",
+          "x": "375",
+          "z": "166",
+          "smin": "1",
+          "smax": "3"
+        },
+        {
+          "face": "110845",
+          "area": "0",
+          "x": "374",
+          "z": "167",
+          "smin": "2",
+          "smax": "3"
+        },
+        {
+          "face": "110845",
+          "area": "0",
+          "x": "375",
+          "z": "167",
+          "smin": "2",
+          "smax": "3"
+        }
+      ],
+      "selected_raster_cell_replay": [
+        {
+          "face": "19080",
+          "face_area": "63",
+          "x": "374",
+          "z": "166",
+          "before": "",
+          "after": "0:1:63"
+        },
+        {
+          "face": "19080",
+          "face_area": "63",
+          "x": "374",
+          "z": "167",
+          "before": "",
+          "after": "0:1:63"
+        },
+        {
+          "face": "19290",
+          "face_area": "63",
+          "x": "375",
+          "z": "166",
+          "before": "",
+          "after": "0:1:63"
+        },
+        {
+          "face": "19290",
+          "face_area": "63",
+          "x": "375",
+          "z": "167",
+          "before": "",
+          "after": "0:1:63"
+        },
+        {
+          "face": "110845",
+          "face_area": "0",
+          "x": "374",
+          "z": "166",
+          "before": "0:1:63",
+          "after": "0:1:63|2:3:0"
+        },
+        {
+          "face": "110845",
+          "face_area": "0",
+          "x": "374",
+          "z": "167",
+          "before": "0:1:63",
+          "after": "0:1:63|2:3:0"
+        },
+        {
+          "face": "110845",
+          "face_area": "0",
+          "x": "375",
+          "z": "166",
+          "before": "0:1:63",
+          "after": "0:3:63"
+        },
+        {
+          "face": "110845",
+          "face_area": "0",
+          "x": "375",
+          "z": "167",
+          "before": "0:1:63",
+          "after": "0:1:63|2:3:0"
+        }
+      ],
+      "witness_spans_after_each_stage": {
+        "01_raster": [
+          {
+            "x": "374",
+            "z": "166",
+            "smin": "0",
+            "smax": "1",
+            "area": "63"
+          },
+          {
+            "x": "374",
+            "z": "166",
+            "smin": "2",
+            "smax": "3",
+            "area": "0"
+          },
+          {
+            "x": "375",
+            "z": "166",
+            "smin": "0",
+            "smax": "3",
+            "area": "63"
+          },
+          {
+            "x": "374",
+            "z": "167",
+            "smin": "0",
+            "smax": "1",
+            "area": "63"
+          },
+          {
+            "x": "374",
+            "z": "167",
+            "smin": "2",
+            "smax": "3",
+            "area": "0"
+          },
+          {
+            "x": "375",
+            "z": "167",
+            "smin": "0",
+            "smax": "1",
+            "area": "63"
+          },
+          {
+            "x": "375",
+            "z": "167",
+            "smin": "2",
+            "smax": "3",
+            "area": "0"
+          }
+        ],
+        "02_low_obstacle_filter": [
+          {
+            "x": "374",
+            "z": "166",
+            "smin": "0",
+            "smax": "1",
+            "area": "63"
+          },
+          {
+            "x": "374",
+            "z": "166",
+            "smin": "2",
+            "smax": "3",
+            "area": "63"
+          },
+          {
+            "x": "375",
+            "z": "166",
+            "smin": "0",
+            "smax": "3",
+            "area": "63"
+          },
+          {
+            "x": "374",
+            "z": "167",
+            "smin": "0",
+            "smax": "1",
+            "area": "63"
+          },
+          {
+            "x": "374",
+            "z": "167",
+            "smin": "2",
+            "smax": "3",
+            "area": "63"
+          },
+          {
+            "x": "375",
+            "z": "167",
+            "smin": "0",
+            "smax": "1",
+            "area": "63"
+          },
+          {
+            "x": "375",
+            "z": "167",
+            "smin": "2",
+            "smax": "3",
+            "area": "63"
+          }
+        ],
+        "03_ledge_filter": [
+          {
+            "x": "374",
+            "z": "166",
+            "smin": "0",
+            "smax": "1",
+            "area": "63"
+          },
+          {
+            "x": "374",
+            "z": "166",
+            "smin": "2",
+            "smax": "3",
+            "area": "63"
+          },
+          {
+            "x": "375",
+            "z": "166",
+            "smin": "0",
+            "smax": "3",
+            "area": "63"
+          },
+          {
+            "x": "374",
+            "z": "167",
+            "smin": "0",
+            "smax": "1",
+            "area": "63"
+          },
+          {
+            "x": "374",
+            "z": "167",
+            "smin": "2",
+            "smax": "3",
+            "area": "63"
+          },
+          {
+            "x": "375",
+            "z": "167",
+            "smin": "0",
+            "smax": "1",
+            "area": "63"
+          },
+          {
+            "x": "375",
+            "z": "167",
+            "smin": "2",
+            "smax": "3",
+            "area": "63"
+          }
+        ],
+        "04_headroom_filter": [
+          {
+            "x": "374",
+            "z": "166",
+            "smin": "0",
+            "smax": "1",
+            "area": "0"
+          },
+          {
+            "x": "374",
+            "z": "166",
+            "smin": "2",
+            "smax": "3",
+            "area": "63"
+          },
+          {
+            "x": "375",
+            "z": "166",
+            "smin": "0",
+            "smax": "3",
+            "area": "63"
+          },
+          {
+            "x": "374",
+            "z": "167",
+            "smin": "0",
+            "smax": "1",
+            "area": "0"
+          },
+          {
+            "x": "374",
+            "z": "167",
+            "smin": "2",
+            "smax": "3",
+            "area": "63"
+          },
+          {
+            "x": "375",
+            "z": "167",
+            "smin": "0",
+            "smax": "1",
+            "area": "0"
+          },
+          {
+            "x": "375",
+            "z": "167",
+            "smin": "2",
+            "smax": "3",
+            "area": "63"
+          }
+        ],
+        "05_compact": [
+          {
+            "x": "374",
+            "z": "166",
+            "y": "3",
+            "h": "255",
+            "area": "63",
+            "region": "0",
+            "connection": "0"
+          },
+          {
+            "x": "375",
+            "z": "166",
+            "y": "3",
+            "h": "255",
+            "area": "63",
+            "region": "0",
+            "connection": "0"
+          },
+          {
+            "x": "374",
+            "z": "167",
+            "y": "3",
+            "h": "255",
+            "area": "63",
+            "region": "0",
+            "connection": "0"
+          },
+          {
+            "x": "375",
+            "z": "167",
+            "y": "3",
+            "h": "255",
+            "area": "63",
+            "region": "0",
+            "connection": "0"
+          }
+        ],
+        "06_erosion": [
+          {
+            "x": "374",
+            "z": "166",
+            "y": "3",
+            "h": "255",
+            "area": "0",
+            "region": "0",
+            "connection": "0"
+          },
+          {
+            "x": "375",
+            "z": "166",
+            "y": "3",
+            "h": "255",
+            "area": "0",
+            "region": "0",
+            "connection": "0"
+          },
+          {
+            "x": "374",
+            "z": "167",
+            "y": "3",
+            "h": "255",
+            "area": "0",
+            "region": "0",
+            "connection": "0"
+          },
+          {
+            "x": "375",
+            "z": "167",
+            "y": "3",
+            "h": "255",
+            "area": "0",
+            "region": "0",
+            "connection": "0"
+          }
+        ],
+        "07_regions": [
+          {
+            "x": "374",
+            "z": "166",
+            "y": "3",
+            "h": "255",
+            "area": "0",
+            "region": "0",
+            "connection": "0"
+          },
+          {
+            "x": "375",
+            "z": "166",
+            "y": "3",
+            "h": "255",
+            "area": "0",
+            "region": "0",
+            "connection": "0"
+          },
+          {
+            "x": "374",
+            "z": "167",
+            "y": "3",
+            "h": "255",
+            "area": "0",
+            "region": "0",
+            "connection": "0"
+          },
+          {
+            "x": "375",
+            "z": "167",
+            "y": "3",
+            "h": "255",
+            "area": "0",
+            "region": "0",
+            "connection": "0"
+          }
+        ]
+      },
+      "detour": {
+        "start_x": "-0.0250000004",
+        "start_y": "0",
+        "start_z": "-1.82500005",
+        "goal_x": "0.375",
+        "goal_y": "0",
+        "goal_z": "-1.82500005",
+        "corridor": "12|13|11",
+        "point_count": "2"
+      },
+      "triangle_distance_to_retained_low_grid_footprint_m": 0.08222270402304549,
+      "triangle_distance_to_final_detour_corridor_m": 0.07563056051195856,
+      "reported_xy_length_outside_retained_low_grid_m": 0.019664759312790932
+    }
+  ]
+}
