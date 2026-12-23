@@ -28,7 +28,7 @@ VR-Robo 解决“怎样在同一底盘状态下换视觉层”，Habitat-GS 解�
 ## 数据与发布范围
 
 - TUM RGB-D SLAM Dataset and Benchmark，Jürgen Sturm、Nikolas Engelhard、Felix Endres、Wolfram Burgard、Daniel Cremers。[原始来源及许可](https://cvg.cit.tum.de/data/datasets/rgbd-dataset#license)，[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。本目录对照图含实拍裁排、降采样和自建场景渲染，影片为本轮模拟与离线渲染合成。
-- ICL-NUIM，Ankur Handa、Thomas Whelan、John McDonald、Andrew J. Davison。[Living Room 场景与观测](https://www.doc.ic.ac.uk/~ahanda/VaFRIC/iclnuim.html)，[CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)。比较图含本轮合成重投影、独立表面深度可视化和路径标注。原包、参考 OBJ 单独保存。
+- ICL-NUIM，Ankur Handa、Thomas Whelan、John McDonald、Andrew J. Davison。[Living Room 场景与观测](https://www.doc.ic.ac.uk/~ahanda/VaFRIC/iclnuim.html)，[CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)。[独立客厅表面](https://www.doc.ic.ac.uk/~ahanda/VaFRIC/living_room.html)的建模者为 Jaime Vives Piqueres。比较图含本轮合成重投影、独立表面深度可视化和路径标注。原包、参考 OBJ 单独保存。
 - [VR 根 MIT 与组件声明](vr/README.md)分列。CUDA 补丁附[上游许可](../../scripts/phase13/vr/VR_ROBO_RASTERIZER_LICENSE.md)。[Habitat-GS 根 PRL、样例 Apache-2.0 与各组件](habitat/REPRODUCE.md)分列，使用范围为个人学术评估。未上传官方样例影像、上游工程、外部编译包、完整高斯、Isaac 环境或网络权重。已有软件依赖沿用[上一阶段](../phase12/reproduce.md)记录。
 
 [研究结论](README.md) · [个人学习](learn/README.md)

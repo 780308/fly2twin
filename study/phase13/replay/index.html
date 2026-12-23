@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Fly2Twin · 三间房的实测记录</title>
+<link rel="stylesheet" href="screen.css">
+<script src="data.js" defer></script>
+<script src="read.js" defer></script>
+</head>
+<body>
+<header>
+ <div class="brand"><svg width="31" height="31" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M16 2 29 9v14l-13 7-13-7V9z M3 9l13 7 13-7 M16 16v14 M3 16l7 3.5L23 13v7"/></svg> Fly2Twin <span>PHASE 13</span></div>
+ <div class="edition">室内 RGB-D　/　2026.12.23</div>
+</header>
+<main>
+<div class="intro">
+ <h1>同一间房，机器人看到了什么，能走到哪里？</h1>
+ <p>照片网格负责基本外观，实测深度约束碰撞和通行。低机位的画面还有多少可信信息，逐帧核对。</p>
+</div>
+<nav aria-label="证据分组">
+ <a href="#drive">01　同刻轮驱</a><a href="#vision">02　实拍检索</a><a href="#paths">03　路径争议</a><a href="#low">04　低处盲区</a>
+</nav>
+<noscript>交互读数需启用 JavaScript。也可以<a href="../media/fr1_onboard.mp4">直接播放对照片</a>。</noscript>
+
+<section id="drive">
+ <div class="title"><h2>Freiburg1 Room <span>120 Hz 物理步进　/　30 fps 离线回放</span></h2><a href="../media/fr1_onboard.mp4">打开 MP4 ↗</a></div>
+ <div class="film">
+  <video id="movie" controls playsinline preload="metadata" muted poster="../media/frame_0412.jpg" src="../media/fr1_onboard.mp4" aria-label="同一轮驱时刻的照片网格、高斯纹理网格、直接高斯和路径"></video>
+  <div id="videoError" class="note" hidden>当前浏览器无法播放 H.264。可用系统播放器打开 MP4，或用下方时间条读取每一帧的实测数值。</div>
+  <div class="scope">
+   <div class="readouts" id="clock"></div>
+   <input type="range" min="0" max="601" value="103" aria-label="轮驱视频帧" id="scrub">
+   <div class="actions"><button data-jump="0">起步</button><button data-jump="412">412 · 桌沿</button><button data-jump="440">440 · 同步取图</button><button data-jump="1124">1124 · 转向</button><button data-jump="2404">末帧</button></div>
+  </div>
+ </div>
+ <p class="note">这 602 帧来自同一条 1.517112 m 仿真轮驱轨迹。真值位姿控制轮关节，图像不参与控制。P 表示物理时刻，覆盖指有效图像像素占比。网格用首交，高斯用 alpha ≥ 0.6 的期望深度。</p>
+ <div class="links"><a href="../media/clock.csv">原始时钟 CSV</a><a href="../visual/motion.csv">逐帧跳变 CSV</a><a href="../media/frame_0412.jpg">打开第 412 步静帧</a></div>
+</section>
+
+<section id="vision" hidden>
+ <div class="title"><h2>同一查询，五套图库 <span>每套 96 张　/　0.50 m 以内且转角不超过 30°</span></h2><a id="vCsv">逐例 CSV ↗</a></div>
+ <div class="controls">
+ <label>场景与划分<select id="vSet"><option value="fr3_confirm">Freiburg3 · 确认</option><option value="fr3_dev">Freiburg3 · 开发</option><option value="fr1_dev">Freiburg1 · 回归</option></select></label>
+ <label>筛选<select id="vFilter"><option value="all">全部实拍查询</option><option value="gain">仅 A 未中、C 首位命中</option><option value="missing">无合格参考</option><option value="probe">有深度读数</option></select></label>
+ <label>查询编号<select id="vId"></select></label>
+ <div class="actions"><button id="vPrev" aria-label="上一张查询">←</button><button id="vNext" aria-label="下一张查询">→</button></div>
+ </div>
+ <p id="vGroup" class="note"></p>
+ <div id="vDetail">
+ <div class="duo">
+  <div class="mosaic"><img id="rgb" width="720" height="540" alt="相同机位的实拍图、照片网格、高斯纹理网格和直接高斯"><span>实拍</span><span class="cA">A　照片网格</span><span class="cB">B　高斯纹理网格</span><span class="cC">C　直接高斯</span></div>
+  <div class="panel"><h3 id="vTitle"></h3><p id="match"></p>
+   <div class="scroll"><table><thead><tr><th>图库</th><th>首位</th><th>平移 m</th><th>转角 °</th><th>前五</th></tr></thead><tbody id="rank"></tbody></table></div>
+   <div class="scroll"><table><thead><tr><th>同位姿</th><th>dB ↑</th><th>LPIPS ↓</th><th>覆盖</th><th>MAE mm</th></tr></thead><tbody id="scores"></tbody></table></div>
+   <p id="interpret" class="accent"></p>
+  </div>
+ </div>
+ <article id="depthProbe">
+  <div class="title"><h3>同一束光线的三种深度</h3><span class="legend">近 0 m　<i></i>　远 ≥ 5 m</span></div>
+  <div id="rays">
+   <figure><canvas width="160" height="120" aria-label="实测深度"></canvas><figcaption>实测注册</figcaption></figure>
+   <figure><canvas width="160" height="120" aria-label="网格首交"></canvas><figcaption>A / B　首交</figcaption></figure>
+   <figure><canvas width="160" height="120" aria-label="高斯期望深度"></canvas><figcaption>C　期望 z</figcaption></figure>
+  </div>
+  <div class="controls coords"><label>横坐标<input id="u" type="range" min="0" max="159" value="80"></label><label>纵坐标<input id="v" type="range" min="0" max="119" value="60"></label><output id="zText"></output></div>
+  <p>点击任一深度图或移动滑块查看同一像素。按 4 像素等距抽样，原坐标从 (2, 2) 开始，四舍五入到毫米。黑色表示缺测或预测无效。12 张示例附有此探针，表格按全分辨率计。</p>
+ </article>
+ </div>
+ <p class="note">左侧拼图均为同一查询机位的实拍与离线渲染。右表的检索使用各自实际渲染的图库。深度覆盖以实测有效像素为分母，误差只算共同有效部分。VR 只给出 RGB。时间留出仍可能与构建轨迹空间相邻。</p>
+</section>
+
+<section id="paths" hidden>
+ <div class="title"><h2>指定直段与可行绕路 <span>圆柱半径 134 mm　/　高 191.25 mm</span></h2><a id="pCsv">逐段 CSV ↗</a></div>
+ <div class="controls">
+ <label>房间<select id="pScene"><option value="fr3">Freiburg3</option><option value="icl">ICL · 独立参考</option><option value="fr1">Freiburg1</option></select></label>
+ <label>划分<select id="pSplit"><option value="dev">开发 44 条</option><option value="confirm">确认 20 条</option></select></label>
+ <label>筛选<select id="pFilter"><option value="all">所有端点</option><option value="path">D 有提案</option><option value="held">D 有提案且拒放</option><option value="unknown">地图直段未知</option></select></label>
+ <label>短段编号<select id="pId"></select></label>
+ </div>
+ <div class="actions"><button data-case="fr3 s4-13">低障与停车朝向</button><button data-case="fr3 s4-04">底盘静态侵入</button><button data-case="icl s2-08">直段与绕路</button><button data-case="fr1 s1-05">安全余量</button></div>
+ <p id="pGroup" class="note"></p>
+ <div id="pDetail" class="duo">
+  <div class="panel"><div class="title"><h3 id="pTitle"></h3><span>+X 向右，+Y 向上</span></div>
+   <svg id="map" viewBox="0 0 420 320" role="img" aria-label="冻结端点、指定直线、候选折线及圆形包络"></svg>
+   <div class="inline"><span>┄　指定段</span><span class="cA">━　栅格路径</span><span class="cC">━　D 路径</span></div>
+   <p id="endpoints"></p>
+  </div>
+  <div class="panel"><h3>指定直段 · 0.400 m</h3>
+   <div class="scroll"><table><thead><tr><th>证据</th><th>基本足迹</th><th>加余量</th><th>距离下界</th></tr></thead><tbody id="straight"></tbody></table></div>
+   <h3>原端点 · 允许绕行</h3><p id="routes"></p>
+   <p class="accent" id="decision"></p><p id="example"></p>
+  </div>
+ </div>
+ <p class="note">示意图采用同一米制比例，阴影是直段的圆形扫掠范围，路径可能重合。最近距离下界从中心线起算，尚未扣除半径。额外安全余量为 120.71 mm。真实房间缺少独立通行参考，只有 ICL 使用独立 OBJ。拒放、未知和无提案分别记录。</p>
+ <details id="case"><summary>查看 s4-13 同时刻的视觉、深度、碰撞与足迹</summary><a href="../images/fr3_s4-13.png"><img src="../images/fr3_s4-13.png" alt="s4-13 的低障和足迹证据"></a></details>
+</section>
+
+<section id="low" hidden>
+ <div class="title"><h2>车走过的地方，相机看清了吗？</h2><a href="../images/onboard_new.jpg">打开原图 ↗</a></div>
+ <div class="duo">
+ <a href="../images/onboard_new.jpg"><img src="../images/onboard_new.jpg" alt="两间新房的低机位实测及独立几何对照"></a>
+ <div class="panel">
+  <h3>Freiburg3 · 实走 0.236749 m</h3><p>9 个仿真机位，网格有效 29.86%，C 有效 99.44%。两者共同有效的 825,568 个像素里，有 757,067 个光轴深度相差超过 20 cm。缺同机位实拍，无法据此判定哪条更准。</p>
+  <h3>ICL · 实走 1.401120 m</h3><p>独立表面有命中的 2,687,406 个像素中，A 命中 1,323,028 个，覆盖 49.23%。在网格遗漏的 21,288 个抽样点中，有 19,232 个在训练相机中找不到可比较深度。</p>
+  <p class="accent">两间真实房间的 602 + 9 个车载机位，离各自图库最近也有 1.0969 m 和 1.4295 m。手持检索的命中率不能转给低机位导航。</p>
+ </div></div>
+ <div class="links"><a href="../evidence/low_views.json">低位逐帧记录</a><a href="../evidence/visibility.json">训练深度投票</a><a href="../evidence/wheel_repeat.json">二次轮驱核对</a></div>
+</section>
+</main>
+<footer>本轮仿真与离线重投影　·　TUM RGB-D Benchmark，Sturm 等，CC BY 4.0　·　ICL-NUIM，Handa 等，CC BY 3.0　·　<a href="sources.json">源文件摘要</a>　<a href="../README.md">研究说明</a></footer>
+</body>
+</html>

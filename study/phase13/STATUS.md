@@ -60,3 +60,9 @@ python3 -m scripts.phase13 run --scene fr1 --route A --root "$W"
 - `51ded01` 修正周期读数，保留极差、解缠位移、累计绝对转角和速度积分。`ops/shaft_refresh_001` 先验证旧签收确被拒绝，再用 `1798026917427540173-resume` 重算且仅重算 paired_physics 与 motion_A/B/C。训练 PLY、dry 回执、轨迹与检索报告摘要不变。两遍机载 RGB、深度各 1,806 个文件逐字节一致。新日志耗时不同，影片仍源自初次回放。
 - `physical/wheel_002` 的两条路线、刚体、接触、相机及像素与初版一致。独立复查 `review/run_002` 重算 2,783 个新物理时刻的净距，另算 171,800 个低机位点在 362 张构建图下的深度投票，验证三种容差。已更新学习 [03](learn/03_vr_robo.md)、[04](learn/04_habitat_gs.md)、[06](learn/06_case_study.md)。原保护不允许执行争议 D 候选，`physical/oriented_001` 只做几何检查。
 - `3fb9ff1` 后用 `ops/cold_001` 原压缩包离线核验、换路径重新解压。`ops/cold_001/runs/{fr3,icl,fr1}/run_001` 均从空目录重建 A 并另进程重开，首包 97.630、47.070、63.106 s，零构建阶段缓存命中。[46 项选定产物](evidence/cold.json) 全部与正式包逐字节一致。未重训高斯。下一步运行 `python3 -m scripts.phase13.ledger`、归并成本、文档和独立交付复核。
+
+## 20:02–20:17　成本、组件、离线读数
+
+- 研究分支已核对至 `0da52ba`。`ops/costs_001` 汇总[成本](cost.md)、原始时间差、训练中断下界和[传感器延迟](evidence/latency.csv)。`73ceb59` 收录两项外部接入与补充阅读。固定版 MILo 的导出脚本在 milo 子目录，已逐一查询补充卡代码路径。
+- `ops/replay_001` 使用签收影像，导出 100 份同机位对照、12 组深度抽样和三场 192 个端点对。`ops/browser_001` 的跨文件像素访问被拒，`ops/browser_002` 改由测试驱动读屏，断网的双视口和播放检查均通过。[查看练习](replay/README.md)。
+- 复核者在 `review/run_003` 独立重算三项形状侵入见证、s4-13 保持航向的间距、冷构建选件与计时。故[第 6 章](learn/06_case_study.md)已明确区分圆柱足迹和有向车体。最终手册、仓库链接和独立验收复核继续进行。
