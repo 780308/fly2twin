@@ -34,7 +34,7 @@
       "navmesh_sha256": "1329fed50d4320b52f7c3fa979da1d5130fdeb363aed7d7e1c2018a35abc0230",
       "stage_sha256": "12948010caaaa175e7033a11d35d3c15c64a138e224bdb8a74ee359e7ad4d2cd",
       "collision_sha256": "0433acd8c5286165fb8cc20dccab4b9fc3bd6342509edc22254f11a7745ca3b9",
-      "grid_sha256": "3c1f7a47e9f3b25413be2204b9abaf5ee9059a976852452a10c2bc2bdeb95"
+      "grid_sha256": "3c1f7a47e9f3b25413be2204b9abaf5ee9059a976985852452a10c2bc2bdeb95"
     }
   },
   "icl_reference": {
