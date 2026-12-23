@@ -1,0 +1,1703 @@
+{
+  "root": "/home/dongxianghong/projects/fly2twin_work/phase13_real2sim",
+  "scenes": {
+    "fr1": {
+      "first_command_epoch_s": 1798023082.9583955,
+      "times": {
+        "survey": {
+          "pid": 1994240,
+          "command_s": 13.4038,
+          "active_s": 13.4038,
+          "elapsed_s": 13.4038,
+          "receipt": "fr1/run_002/logs/1798023082958395364-run/attempt.json"
+        },
+        "navigation": {
+          "pid": 1994240,
+          "command_s": 30.4748,
+          "active_s": 30.4748,
+          "elapsed_s": 30.4748,
+          "receipt": "fr1/run_002/logs/1798023082958395364-run/attempt.json"
+        },
+        "layout": {
+          "pid": 1994240,
+          "command_s": 57.4818,
+          "active_s": 57.4818,
+          "elapsed_s": 57.4818,
+          "receipt": "fr1/run_002/logs/1798023082958395364-run/attempt.json"
+        },
+        "A": {
+          "pid": 1994240,
+          "command_s": 62.7479,
+          "active_s": 62.7479,
+          "elapsed_s": 62.7479,
+          "receipt": "fr1/run_002/logs/1798023082958395364-run/attempt.json"
+        },
+        "dry": {
+          "pid": 1994240,
+          "command_s": 71.4343,
+          "active_s": 71.4343,
+          "elapsed_s": 71.4343,
+          "receipt": "fr1/run_002/logs/1798023082958395364-run/attempt.json"
+        },
+        "onboard": {
+          "pid": 1994240,
+          "command_s": 74.6271,
+          "active_s": 74.6271,
+          "elapsed_s": 74.6271,
+          "receipt": "fr1/run_002/logs/1798023082958395364-run/attempt.json"
+        },
+        "queries": {
+          "pid": 1994240,
+          "command_s": 75.054,
+          "active_s": 75.054,
+          "elapsed_s": 75.054,
+          "receipt": "fr1/run_002/logs/1798023082958395364-run/attempt.json"
+        },
+        "seed": {
+          "pid": 1994240,
+          "command_s": 85.6072,
+          "active_s": 85.6072,
+          "elapsed_s": 85.6072,
+          "receipt": "fr1/run_002/logs/1798023082958395364-run/attempt.json"
+        },
+        "train": {
+          "pid": 1995526,
+          "command_s": 576.0447,
+          "active_s": 661.6517,
+          "elapsed_s": 667.3468004199982,
+          "receipt": "fr1/run_002/logs/1798023174260495954-resume/attempt.json"
+        },
+        "sources": {
+          "pid": 1995526,
+          "command_s": 582.0153,
+          "active_s": 667.6223,
+          "elapsed_s": 673.3174004199982,
+          "receipt": "fr1/run_002/logs/1798023174260495954-resume/attempt.json"
+        },
+        "B": {
+          "pid": 1995526,
+          "command_s": 586.276,
+          "active_s": 671.8829999999999,
+          "elapsed_s": 677.5781004199981,
+          "receipt": "fr1/run_002/logs/1798023174260495954-resume/attempt.json"
+        },
+        "dry_B": {
+          "pid": 1995526,
+          "command_s": 594.5593,
+          "active_s": 680.1663,
+          "elapsed_s": 685.8614004199982,
+          "receipt": "fr1/run_002/logs/1798023174260495954-resume/attempt.json"
+        },
+        "paired_physics": {
+          "pid": 2000607,
+          "command_s": 8.1132,
+          "active_s": 688.2801999999999,
+          "elapsed_s": 769.3857734710693,
+          "receipt": "fr1/run_002/logs/1798023844230968906-resume/attempt.json"
+        },
+        "pilot_A": {
+          "pid": 2000607,
+          "command_s": 18.7605,
+          "active_s": 698.9274999999999,
+          "elapsed_s": 780.0330734710693,
+          "receipt": "fr1/run_002/logs/1798023844230968906-resume/attempt.json"
+        },
+        "pilot_B": {
+          "pid": 2000607,
+          "command_s": 25.7564,
+          "active_s": 705.9233999999999,
+          "elapsed_s": 787.0289734710693,
+          "receipt": "fr1/run_002/logs/1798023844230968906-resume/attempt.json"
+        },
+        "pilot_C": {
+          "pid": 2002768,
+          "command_s": 8.4412,
+          "active_s": 714.3651999999998,
+          "elapsed_s": 905.9212078868866,
+          "receipt": "fr1/run_002/logs/1798023980438403386-resume/attempt.json"
+        },
+        "poses_gallery": {
+          "pid": 2002768,
+          "command_s": 9.6704,
+          "active_s": 715.5943999999998,
+          "elapsed_s": 907.1504078868866,
+          "receipt": "fr1/run_002/logs/1798023980438403386-resume/attempt.json"
+        },
+        "real_gallery": {
+          "pid": 2002768,
+          "command_s": 12.2733,
+          "active_s": 718.1972999999998,
+          "elapsed_s": 909.7533078868865,
+          "receipt": "fr1/run_002/logs/1798023980438403386-resume/attempt.json"
+        },
+        "gallery_A": {
+          "pid": 2002768,
+          "command_s": 18.6792,
+          "active_s": 724.6031999999999,
+          "elapsed_s": 916.1592078868866,
+          "receipt": "fr1/run_002/logs/1798023980438403386-resume/attempt.json"
+        },
+        "gallery_B": {
+          "pid": 2002768,
+          "command_s": 24.9755,
+          "active_s": 730.8994999999999,
+          "elapsed_s": 922.4555078868866,
+          "receipt": "fr1/run_002/logs/1798023980438403386-resume/attempt.json"
+        },
+        "gallery_C": {
+          "pid": 2002768,
+          "command_s": 29.4183,
+          "active_s": 735.3422999999999,
+          "elapsed_s": 926.8983078868866,
+          "receipt": "fr1/run_002/logs/1798023980438403386-resume/attempt.json"
+        },
+        "poses_dev": {
+          "pid": 2003887,
+          "command_s": 27.2009,
+          "active_s": 763.7719,
+          "elapsed_s": 971.4002725299836,
+          "receipt": "fr1/run_002/logs/1798024027157767902-resume/attempt.json"
+        },
+        "real_dev": {
+          "pid": 2003887,
+          "command_s": 29.0552,
+          "active_s": 765.6261999999999,
+          "elapsed_s": 973.2545725299835,
+          "receipt": "fr1/run_002/logs/1798024027157767902-resume/attempt.json"
+        },
+        "dev_A": {
+          "pid": 2003887,
+          "command_s": 32.115,
+          "active_s": 768.6859999999999,
+          "elapsed_s": 976.3143725299835,
+          "receipt": "fr1/run_002/logs/1798024027157767902-resume/attempt.json"
+        },
+        "dev_B": {
+          "pid": 2003887,
+          "command_s": 35.2231,
+          "active_s": 771.7941,
+          "elapsed_s": 979.4224725299836,
+          "receipt": "fr1/run_002/logs/1798024027157767902-resume/attempt.json"
+        },
+        "dev_C": {
+          "pid": 2003887,
+          "command_s": 38.6572,
+          "active_s": 775.2281999999999,
+          "elapsed_s": 982.8565725299835,
+          "receipt": "fr1/run_002/logs/1798024027157767902-resume/attempt.json"
+        },
+        "motion_A": {
+          "pid": 2003887,
+          "command_s": 65.1571,
+          "active_s": 801.7280999999999,
+          "elapsed_s": 1009.3564725299835,
+          "receipt": "fr1/run_002/logs/1798024027157767902-resume/attempt.json"
+        },
+        "motion_B": {
+          "pid": 2003887,
+          "command_s": 92.9225,
+          "active_s": 829.4934999999999,
+          "elapsed_s": 1037.1218725299834,
+          "receipt": "fr1/run_002/logs/1798024027157767902-resume/attempt.json"
+        },
+        "motion_C": {
+          "pid": 2004901,
+          "command_s": 19.2074,
+          "active_s": 848.7013999999999,
+          "elapsed_s": 1073.7753941177368,
+          "receipt": "fr1/run_002/logs/1798024137526389549-resume/attempt.json"
+        },
+        "score_dev": {
+          "pid": 2006984,
+          "command_s": 29.8449,
+          "active_s": 878.5468999999999,
+          "elapsed_s": 1404.8906425117493,
+          "receipt": "fr1/run_002/logs/1798024458004138013-resume/attempt.json"
+        },
+        "first_A_on_disk": {
+          "elapsed_s": 62.49057459831238,
+          "source": "A/first.png"
+        },
+        "first_onboard_on_disk": {
+          "elapsed_s": 73.8316719532013,
+          "source": "onboard/t0000.png"
+        },
+        "master": {
+          "seconds": 18.5943958228454,
+          "elapsed_s": 2074.0416045188904,
+          "file_bytes": 14077836,
+          "video_sha256": "8d6ab7f4a78a31fc971d04a0309109fafb4f6161ab90023d5b64fba23f1092e8"
+        },
+        "share": {
+          "seconds": 17.70104641932994,
+          "elapsed_s": 2150.0416045188904,
+          "file_bytes": 7573071,
+          "video_sha256": "101d3b8dfd7bc9a983c3a8b0d18a71383c3950e36675719172dbb8920dc7ba76"
+        }
+      },
+      "successful_verifies": [
+        {
+          "route": "A",
+          "elapsed_s": 5.963,
+          "pid": 2009783
+        },
+        {
+          "route": "ABC",
+          "elapsed_s": 15.042,
+          "pid": 2010037
+        },
+        {
+          "route": "ABC",
+          "elapsed_s": 15.172,
+          "pid": 2017281
+        }
+      ],
+      "memory_threshold_wait_s": 0.0,
+      "asset": {
+        "vertices": 345681,
+        "faces": 601282,
+        "first": {
+          "train": 0,
+          "K": [
+            [
+              525.0,
+              0.0,
+              319.5
+            ],
+            [
+              0.0,
+              525.0,
+              239.5
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "c2w": [
+            [
+              0.639972095568555,
+              -0.5239899005607053,
+              0.5620233989826183,
+              -1.237280026456379
+            ],
+            [
+              -0.7677885683589882,
+              -0.40693814517399884,
+              0.49487580290372,
+              0.8628683883669988
+            ],
+            [
+              -0.0306011632270463,
+              -0.7482218455195817,
+              -0.662742513119857,
+              1.5356794092996988
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "backend": "Open3D CPU, USD emissive sRGB, bilinear in linear light",
+          "valid": 305766,
+          "pixels": 307200,
+          "load_s": 0.8629363430663943,
+          "first_s": 0.2965324083343148
+        },
+        "atlas_slots": 102,
+        "atlas_capacity": 102,
+        "atlas_area_fraction": 0.7907134104260667,
+        "first_valid": 305766,
+        "geometry_checks": {
+          "triangles": 601282,
+          "colored_points": 144923,
+          "tsdf_voxel_m": 0.025,
+          "tsdf_truncation_m": 0.08,
+          "train_finite_pixel_median": 0.7650455729166666
+        },
+        "map": {
+          "indexed_depth_frames": 1360,
+          "qualified_mocap_depth_frames": 1359,
+          "outside_mocap_bounds": 0,
+          "mocap_gap_too_large": 1,
+          "frozen_depth_holdout_count": 91,
+          "frozen_depth_holdout_qualified": 91,
+          "depth_frames_used": 1268,
+          "source_sha256": "e7ca7845310ee21f0d61d256de34c053a1d8dc2d0552a6381a8db603d3431238",
+          "strict_sha256": "75187a4e9e7b009003fab8874244846c7a5634c9aa62407fa4a2cbab4842ec0e",
+          "native_pixels_per_frame": 307200,
+          "native_candidate_columns": 4058,
+          "column_depth_margin_m": 0.012,
+          "strict_largest_center": 69,
+          "native_new_free": 33,
+          "native_clear_ge_3": 191,
+          "native_clear_and_support_ge_3": 182,
+          "native_veto_count": 149,
+          "new_collision_floor_cells": 14,
+          "modeled_gap_cells": 0,
+          "input_manifest_sha256": "b7a8ecaf462cd0cfea4a8aee3a3b2cfdea56ddddfe7da5287642fa1ad012bcde",
+          "raw_root_resolved": "/home/dongxianghong/projects/fly2twin_work/phase2_20261201/m6_public_rgbd_01/input/rgbd_dataset_freiburg1_room"
+        },
+        "nav_shapes": {
+          "floor_triangles": 9736,
+          "obstacles_triangles": 39722
+        }
+      },
+      "bytes": {
+        "A/scene": 58408541,
+        "A/scene/appearance.png": 25551622,
+        "survey/registered_rgbd_tsdf.ply": 25446723,
+        "A/scene/measured_collision.usdc": 497147,
+        "navigation/map": 272467,
+        ".cache": 42448450,
+        "logs": 81326033,
+        "superseded": 4086568757,
+        "B/scene": 55538375,
+        "train": 3994349527,
+        "train/model/export/gaussians.ply": 371442292,
+        "train/model/export": 420797494,
+        "sources": 114216867
+      },
+      "D": {
+        "bytes": 9416,
+        "elapsed_s": 0.1900136163458228,
+        "pathfinder_build_wall_s": 0.02465001307427883,
+        "pathfinder_query_wall_s": 0.004846527241170406,
+        "navmesh_sha256": "ec3f7c30eddccc23d05e509222cb31c7d9b95bec9294c49b9a9fcc1aee0483b7"
+      },
+      "segments": [
+        {
+          "iteration": 30000,
+          "first": 0,
+          "train_seconds": 277.83785025496036,
+          "segment_train_seconds": 277.83785025496036,
+          "gaussians": 1497745,
+          "fit_runtime_sha256": "159566bf83e277fbe81fc436a1cd269c78b4e570244168e7be4d3931faa91fc2",
+          "total_visits": 30000,
+          "peak_allocated_mib": 1974.7890625,
+          "peak_reserved_mib": 2850.0,
+          "segment_wall_seconds": 336.87772605288774
+        },
+        {
+          "iteration": 50000,
+          "first": 30000,
+          "train_seconds": 458.1823140233755,
+          "segment_train_seconds": 180.34446376841515,
+          "gaussians": 1497745,
+          "fit_runtime_sha256": "159566bf83e277fbe81fc436a1cd269c78b4e570244168e7be4d3931faa91fc2",
+          "total_visits": 50000,
+          "peak_allocated_mib": 1787.4814453125,
+          "peak_reserved_mib": 1870.0,
+          "segment_wall_seconds": 222.37208159454167
+        }
+      ]
+    },
+    "fr3": {
+      "first_command_epoch_s": 1798023589.9886672,
+      "times": {
+        "survey": {
+          "pid": 1997840,
+          "command_s": 10.4345,
+          "active_s": 10.4345,
+          "elapsed_s": 10.4345,
+          "receipt": "fr3/run_001/logs/1798023589988667112-run/attempt.json"
+        },
+        "navigation": {
+          "pid": 1997840,
+          "command_s": 37.8542,
+          "active_s": 37.8542,
+          "elapsed_s": 37.8542,
+          "receipt": "fr3/run_001/logs/1798023589988667112-run/attempt.json"
+        },
+        "layout": {
+          "pid": 1997840,
+          "command_s": 68.7605,
+          "active_s": 68.7605,
+          "elapsed_s": 68.7605,
+          "receipt": "fr3/run_001/logs/1798023589988667112-run/attempt.json"
+        },
+        "A": {
+          "pid": 1997840,
+          "command_s": 72.9242,
+          "active_s": 72.9242,
+          "elapsed_s": 72.9242,
+          "receipt": "fr3/run_001/logs/1798023589988667112-run/attempt.json"
+        },
+        "queries": {
+          "pid": 1997840,
+          "command_s": 74.9043,
+          "active_s": 74.9043,
+          "elapsed_s": 74.9043,
+          "receipt": "fr3/run_001/logs/1798023589988667112-run/attempt.json"
+        },
+        "seed": {
+          "pid": 2001377,
+          "command_s": 14.842,
+          "active_s": 95.129,
+          "elapsed_s": 322.75765561294554,
+          "receipt": "fr3/run_001/logs/1798023897904322694-resume/attempt.json"
+        },
+        "interrupted_command": {
+          "from_launch_until_last_log_s": 253.20487785339355,
+          "receipt": "fr3/run_001/logs/1798024156791015275-resume/attempt.json",
+          "last_log_mtime_ns": 1798024409995893287
+        },
+        "train": {
+          "pid": 2006811,
+          "command_s": 128.0906,
+          "active_s": 476.42447785339357,
+          "elapsed_s": 973.9283146720886,
+          "receipt": "fr3/run_001/logs/1798024435826381900-resume/attempt.json"
+        },
+        "sources": {
+          "pid": 2006811,
+          "command_s": 133.2297,
+          "active_s": 481.56357785339355,
+          "elapsed_s": 979.0674146720886,
+          "receipt": "fr3/run_001/logs/1798024435826381900-resume/attempt.json"
+        },
+        "B": {
+          "pid": 2006811,
+          "command_s": 137.19,
+          "active_s": 485.52387785339357,
+          "elapsed_s": 983.0277146720887,
+          "receipt": "fr3/run_001/logs/1798024435826381900-resume/attempt.json"
+        },
+        "poses_gallery": {
+          "pid": 2006811,
+          "command_s": 138.4188,
+          "active_s": 486.7526778533936,
+          "elapsed_s": 984.2565146720887,
+          "receipt": "fr3/run_001/logs/1798024435826381900-resume/attempt.json"
+        },
+        "real_gallery": {
+          "pid": 2006811,
+          "command_s": 141.0235,
+          "active_s": 489.3573778533936,
+          "elapsed_s": 986.8612146720886,
+          "receipt": "fr3/run_001/logs/1798024435826381900-resume/attempt.json"
+        },
+        "gallery_A": {
+          "pid": 2006811,
+          "command_s": 147.4239,
+          "active_s": 495.7577778533936,
+          "elapsed_s": 993.2616146720886,
+          "receipt": "fr3/run_001/logs/1798024435826381900-resume/attempt.json"
+        },
+        "gallery_B": {
+          "pid": 2006811,
+          "command_s": 153.7196,
+          "active_s": 502.0534778533936,
+          "elapsed_s": 999.5573146720886,
+          "receipt": "fr3/run_001/logs/1798024435826381900-resume/attempt.json"
+        },
+        "gallery_C": {
+          "pid": 2006811,
+          "command_s": 157.2506,
+          "active_s": 505.58447785339354,
+          "elapsed_s": 1003.0883146720886,
+          "receipt": "fr3/run_001/logs/1798024435826381900-resume/attempt.json"
+        },
+        "poses_dev": {
+          "pid": 2006811,
+          "command_s": 158.4833,
+          "active_s": 506.81717785339356,
+          "elapsed_s": 1004.3210146720886,
+          "receipt": "fr3/run_001/logs/1798024435826381900-resume/attempt.json"
+        },
+        "real_dev": {
+          "pid": 2006811,
+          "command_s": 160.9563,
+          "active_s": 509.2901778533936,
+          "elapsed_s": 1006.7940146720887,
+          "receipt": "fr3/run_001/logs/1798024435826381900-resume/attempt.json"
+        },
+        "dev_A": {
+          "pid": 2006811,
+          "command_s": 165.0294,
+          "active_s": 513.3632778533936,
+          "elapsed_s": 1010.8671146720886,
+          "receipt": "fr3/run_001/logs/1798024435826381900-resume/attempt.json"
+        },
+        "dev_B": {
+          "pid": 2006811,
+          "command_s": 169.0168,
+          "active_s": 517.3506778533936,
+          "elapsed_s": 1014.8545146720886,
+          "receipt": "fr3/run_001/logs/1798024435826381900-resume/attempt.json"
+        },
+        "dev_C": {
+          "pid": 2006811,
+          "command_s": 171.9617,
+          "active_s": 520.2955778533935,
+          "elapsed_s": 1017.7994146720887,
+          "receipt": "fr3/run_001/logs/1798024435826381900-resume/attempt.json"
+        },
+        "score_dev": {
+          "pid": 2008046,
+          "command_s": 27.5675,
+          "active_s": 547.8633778533936,
+          "elapsed_s": 1051.8475233364106,
+          "receipt": "fr3/run_001/logs/1798024614268690526-resume/attempt.json"
+        },
+        "poses_confirm": {
+          "pid": 2009026,
+          "command_s": 5.51,
+          "active_s": 553.3738778533935,
+          "elapsed_s": 1239.4056067562103,
+          "receipt": "fr3/run_001/logs/1798024823884273845-resume/attempt.json"
+        },
+        "real_confirm": {
+          "pid": 2009026,
+          "command_s": 7.9822,
+          "active_s": 555.8460778533936,
+          "elapsed_s": 1241.8778067562102,
+          "receipt": "fr3/run_001/logs/1798024823884273845-resume/attempt.json"
+        },
+        "confirm_A": {
+          "pid": 2009026,
+          "command_s": 12.052,
+          "active_s": 559.9158778533936,
+          "elapsed_s": 1245.9476067562102,
+          "receipt": "fr3/run_001/logs/1798024823884273845-resume/attempt.json"
+        },
+        "confirm_B": {
+          "pid": 2009026,
+          "command_s": 16.1265,
+          "active_s": 563.9903778533935,
+          "elapsed_s": 1250.0221067562104,
+          "receipt": "fr3/run_001/logs/1798024823884273845-resume/attempt.json"
+        },
+        "confirm_C": {
+          "pid": 2009026,
+          "command_s": 19.0916,
+          "active_s": 566.9554778533935,
+          "elapsed_s": 1252.9872067562103,
+          "receipt": "fr3/run_001/logs/1798024823884273845-resume/attempt.json"
+        },
+        "score_confirm": {
+          "pid": 2009026,
+          "command_s": 39.5628,
+          "active_s": 587.4266778533936,
+          "elapsed_s": 1273.4584067562103,
+          "receipt": "fr3/run_001/logs/1798024823884273845-resume/attempt.json"
+        },
+        "first_A_on_disk": {
+          "elapsed_s": 72.70644760131836,
+          "source": "A/first.png"
+        },
+        "first_onboard_on_disk": {
+          "elapsed_s": 2835.146203994751,
+          "source": "physical/wheel_001/fr3/t0000.png"
+        },
+        "onboard_probe": {
+          "drive_s": 4.616629876196384,
+          "combined_s": 6.466721506789327
+        }
+      },
+      "successful_verifies": [
+        {
+          "route": "A",
+          "elapsed_s": 6.788,
+          "pid": 2001237
+        },
+        {
+          "route": "A",
+          "elapsed_s": 12.376,
+          "pid": 2009904
+        },
+        {
+          "route": "ABC",
+          "elapsed_s": 12.273,
+          "pid": 2010216
+        }
+      ],
+      "memory_threshold_wait_s": 0.0,
+      "asset": {
+        "vertices": 376012,
+        "faces": 616019,
+        "first": {
+          "train": 0,
+          "K": [
+            [
+              535.4,
+              0.0,
+              320.1
+            ],
+            [
+              0.0,
+              539.2,
+              247.6
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "c2w": [
+            [
+              -0.9995536256052852,
+              -0.014463043777336447,
+              -0.026141344724868305,
+              -0.6830342813372714
+            ],
+            [
+              0.016001428361171053,
+              0.4797432881018376,
+              -0.8772629775680946,
+              2.6973938204391725
+            ],
+            [
+              0.025229027522515827,
+              -0.8772896886923565,
+              -0.4792977136231052,
+              1.726021240475575
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "backend": "Open3D CPU, USD emissive sRGB, bilinear in linear light",
+          "valid": 288364,
+          "pixels": 307200,
+          "load_s": 0.7073633642867208,
+          "first_s": 0.16329931188374758
+        },
+        "atlas_slots": 102,
+        "atlas_capacity": 102,
+        "atlas_area_fraction": 0.7142212453080214,
+        "first_valid": 288364,
+        "geometry_checks": {
+          "triangles": 616019,
+          "colored_points": 154664,
+          "tsdf_voxel_m": 0.025,
+          "tsdf_truncation_m": 0.08,
+          "inspection": "20 building cameras, self-consistency only",
+          "coverage": 0.9963717163543581,
+          "p50_m": 0.01300840532779693,
+          "p90_m": 0.050474572181701705,
+          "gate": "PASS"
+        },
+        "map": {
+          "depth_frames_used": 1919,
+          "source": "construction only",
+          "roster_sha256": "6ce1acbec369bc36c092eff3fd7ca15ce1a3690d67b9f7bd0c1f85b48fcb4e1f",
+          "scene": "fr3",
+          "source_sha256": "e7ca7845310ee21f0d61d256de34c053a1d8dc2d0552a6381a8db603d3431238",
+          "strict_sha256": "55515eca8f0b927d87546a494dd3a6540c57627c6620ac4bd0ddf89b1f330353",
+          "native_pixels_per_frame": 307200,
+          "native_candidate_columns": 10209,
+          "column_depth_margin_m": 0.012,
+          "strict_largest_center": 4,
+          "native_new_free": 13,
+          "native_clear_ge_3": 1886,
+          "native_clear_and_support_ge_3": 1495,
+          "native_veto_count": 1482,
+          "new_collision_floor_cells": 7,
+          "modeled_gap_cells": 0,
+          "input_manifest_sha256": "a926cac5beb905a1fd76074bd49c5c8758c8f86d456ca6d3a817490bb4937674",
+          "raw_root_resolved": "/home/dongxianghong/projects/fly2twin_work/phase13_real2sim/fr3/input_001/raw/rgbd_dataset_freiburg3_long_office_household"
+        },
+        "nav_shapes": {
+          "floor_triangles": 26466,
+          "obstacles_triangles": 98086
+        }
+      },
+      "bytes": {
+        "A/scene": 60317716,
+        "A/scene/appearance.png": 25008690,
+        "survey/registered_rgbd_tsdf.ply": 27185185,
+        "A/scene/measured_collision.usdc": 1346705,
+        "navigation/map": 644307,
+        ".cache": 42453160,
+        "logs": 67171872,
+        "superseded": 26490,
+        "B/scene": 55789688,
+        "train": 1558873252,
+        "train/model/export/gaussians.ply": 144727883,
+        "train/model/export": 164725266,
+        "sources": 108147459
+      },
+      "D": {
+        "bytes": 27288,
+        "elapsed_s": 0.3465586034581065,
+        "pathfinder_build_wall_s": 0.06664550863206387,
+        "pathfinder_query_wall_s": 0.005570433102548122,
+        "navmesh_sha256": "b446e9a53c98d8e76e266323a0c0dfc10f6a3e36d3b3e33ce852ceee429ece70"
+      },
+      "segments": [
+        {
+          "iteration": 30000,
+          "first": 0,
+          "train_seconds": 190.56436682492495,
+          "segment_train_seconds": 190.56436682492495,
+          "gaussians": 583574,
+          "fit_runtime_sha256": "159566bf83e277fbe81fc436a1cd269c78b4e570244168e7be4d3931faa91fc2",
+          "total_visits": 30000,
+          "peak_allocated_mib": 791.876953125,
+          "peak_reserved_mib": 1032.0,
+          "segment_wall_seconds": 211.83809475135058
+        },
+        {
+          "iteration": 50000,
+          "first": 34500,
+          "train_seconds": 316.0280643803999,
+          "segment_train_seconds": 96.82006632443517,
+          "gaussians": 583574,
+          "fit_runtime_sha256": "159566bf83e277fbe81fc436a1cd269c78b4e570244168e7be4d3931faa91fc2",
+          "total_visits": 50000,
+          "peak_allocated_mib": 721.58740234375,
+          "peak_reserved_mib": 770.0,
+          "segment_wall_seconds": 110.46473830286413
+        }
+      ]
+    },
+    "icl": {
+      "first_command_epoch_s": 1798023329.2146487,
+      "times": {
+        "survey": {
+          "pid": 1996384,
+          "command_s": 9.4683,
+          "active_s": 9.4683,
+          "elapsed_s": 9.4683,
+          "receipt": "icl/run_001/logs/1798023329214648467-run/attempt.json"
+        },
+        "navigation": {
+          "pid": 1996720,
+          "command_s": 18.524,
+          "active_s": 27.992,
+          "elapsed_s": 88.27925283813477,
+          "receipt": "icl/run_001/logs/1798023398969901666-resume/attempt.json"
+        },
+        "layout": {
+          "pid": 1996720,
+          "command_s": 37.6737,
+          "active_s": 47.1417,
+          "elapsed_s": 107.42895283813476,
+          "receipt": "icl/run_001/logs/1798023398969901666-resume/attempt.json"
+        },
+        "A": {
+          "pid": 1996720,
+          "command_s": 41.0288,
+          "active_s": 50.49679999999999,
+          "elapsed_s": 110.78405283813476,
+          "receipt": "icl/run_001/logs/1798023398969901666-resume/attempt.json"
+        },
+        "queries": {
+          "pid": 1996720,
+          "command_s": 41.2532,
+          "active_s": 50.721199999999996,
+          "elapsed_s": 111.00845283813476,
+          "receipt": "icl/run_001/logs/1798023398969901666-resume/attempt.json"
+        },
+        "first_A_on_disk": {
+          "elapsed_s": 110.58679175376892,
+          "source": "A/first.png"
+        },
+        "first_onboard_on_disk": {
+          "elapsed_s": 3103.956768512726,
+          "source": "physical/wheel_001/icl/t0000.png"
+        },
+        "onboard_probe": {
+          "drive_s": 6.844345509074628,
+          "combined_s": 7.949214877560735
+        }
+      },
+      "successful_verifies": [
+        {
+          "route": "A",
+          "elapsed_s": 5.637,
+          "pid": 1997243
+        },
+        {
+          "route": "A",
+          "elapsed_s": 5.695,
+          "pid": 2001571
+        }
+      ],
+      "memory_threshold_wait_s": 0.0,
+      "asset": {
+        "vertices": 92264,
+        "faces": 179510,
+        "first": {
+          "train": 0,
+          "K": [
+            [
+              481.2,
+              0.0,
+              319.5
+            ],
+            [
+              0.0,
+              480.0,
+              239.5
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "c2w": [
+            [
+              -0.9997619636053184,
+              0.0009554273619758773,
+              -0.021796864145882344,
+              1.3690465301367214
+            ],
+            [
+              0.021800917264174217,
+              0.0044597235042332815,
+              -0.9997523847797046,
+              1.442845524308877
+            ],
+            [
+              -0.0008579827962691945,
+              -0.9999895989583201,
+              -0.004479491120599398,
+              1.3908455097604868
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "backend": "Open3D CPU, USD emissive sRGB, bilinear in linear light",
+          "valid": 306464,
+          "pixels": 307200,
+          "load_s": 0.6102997167035937,
+          "first_s": 0.0777352238073945
+        },
+        "atlas_slots": 102,
+        "atlas_capacity": 102,
+        "atlas_area_fraction": 0.9880382564459707,
+        "first_valid": 306464,
+        "geometry_checks": {
+          "triangles": 179510,
+          "colored_points": 47937,
+          "tsdf_voxel_m": 0.025,
+          "tsdf_truncation_m": 0.08,
+          "inspection": "20 building cameras, self-consistency only",
+          "coverage": 0.9968072916666667,
+          "p50_m": 0.0003690743446350675,
+          "p90_m": 0.0019515394210815281,
+          "gate": "PASS"
+        },
+        "map": {
+          "depth_frames_used": 1146,
+          "source": "construction only",
+          "roster_sha256": "91da0e14f448767af03f3833ae3a68c55bc050716a1a6aa74ce363c502658963",
+          "scene": "icl",
+          "source_sha256": "e7ca7845310ee21f0d61d256de34c053a1d8dc2d0552a6381a8db603d3431238",
+          "strict_sha256": "71526a9e2908e4b6992ef9d2f8347641d81002ef49914a17e5d75349eed64e17",
+          "native_pixels_per_frame": 307200,
+          "native_candidate_columns": 1175,
+          "column_depth_margin_m": 0.012,
+          "strict_largest_center": 186,
+          "native_new_free": 0,
+          "native_clear_ge_3": 0,
+          "native_clear_and_support_ge_3": 0,
+          "native_veto_count": 0,
+          "new_collision_floor_cells": 0,
+          "modeled_gap_cells": 0,
+          "input_manifest_sha256": "6148011838ea57aa1a24c2b7fb0868125e7e62503644c12993e4c230fea517a0",
+          "raw_root_resolved": "/home/dongxianghong/projects/fly2twin_work/phase13_real2sim/icl/input_001/raw"
+        },
+        "nav_shapes": {
+          "floor_triangles": 3726,
+          "obstacles_triangles": 7181
+        }
+      },
+      "bytes": {
+        "A/scene": 29649222,
+        "A/scene/appearance.png": 18180596,
+        "survey/registered_rgbd_tsdf.ply": 7039419,
+        "A/scene/measured_collision.usdc": 89804,
+        "navigation/map": 124394,
+        ".cache": 0,
+        "logs": 17036329,
+        "superseded": 26424
+      },
+      "D": {
+        "bytes": 3856,
+        "elapsed_s": 0.11293713189661503,
+        "pathfinder_build_wall_s": 0.0077372826635837555,
+        "pathfinder_query_wall_s": 0.005724651739001274,
+        "navmesh_sha256": "1329fed50d4320b52f7c3fa979da1d5130fdeb363aed7d7e1c2018a35abc0230"
+      }
+    }
+  },
+  "modules": {
+    "habitat/run_001": [
+      {
+        "name": "hf_assets",
+        "pid": 1981651,
+        "exit": 0,
+        "seconds": 1.8535552881658077
+      },
+      {
+        "name": "hf_val",
+        "pid": 1981942,
+        "exit": 0,
+        "seconds": 8.700948123820126
+      },
+      {
+        "name": "hf_revision",
+        "pid": 1981943,
+        "exit": 0,
+        "seconds": 8.92834737058729
+      },
+      {
+        "name": "hf_train",
+        "pid": 1981910,
+        "exit": 0,
+        "seconds": 9.042969850823283
+      },
+      {
+        "name": "source_clone",
+        "pid": 1981652,
+        "exit": 0,
+        "seconds": 65.39852196723223
+      },
+      {
+        "name": "container_env",
+        "pid": 1982243,
+        "exit": 2,
+        "seconds": 0.6451686024665833
+      },
+      {
+        "name": "gl_headers",
+        "pid": 1982855,
+        "exit": 0,
+        "seconds": 6.737429293803871
+      },
+      {
+        "name": "download_scene64",
+        "pid": 1982245,
+        "exit": 0,
+        "seconds": 65.02862193901092
+      },
+      {
+        "name": "unpack_gl",
+        "pid": 1983134,
+        "exit": 0,
+        "seconds": 0.041906644590198994
+      },
+      {
+        "name": "hf_episodes",
+        "pid": 1984001,
+        "exit": 35,
+        "seconds": 7.018442304804921
+      },
+      {
+        "name": "sample_license",
+        "pid": 1984231,
+        "exit": 0,
+        "seconds": 8.843004923313856
+      },
+      {
+        "name": "rapidjson_archive",
+        "pid": 1984232,
+        "exit": 0,
+        "seconds": 9.08724626712501
+      },
+      {
+        "name": "recast_archive",
+        "pid": 1984230,
+        "exit": 0,
+        "seconds": 9.272713038139045
+      },
+      {
+        "name": "cpu_configure",
+        "pid": 1984729,
+        "exit": 0,
+        "seconds": 0.28042048774659634
+      },
+      {
+        "name": "hf_scenes_episodes",
+        "pid": 1984726,
+        "exit": 0,
+        "seconds": 6.545869246125221
+      },
+      {
+        "name": "cpu_build",
+        "pid": 1984814,
+        "exit": 2,
+        "seconds": 4.904013921506703
+      },
+      {
+        "name": "cpu_build_retry",
+        "pid": 1986042,
+        "exit": 2,
+        "seconds": 1.0540939019992948
+      },
+      {
+        "name": "hf_pointnav",
+        "pid": 1986041,
+        "exit": 0,
+        "seconds": 5.339929714798927
+      },
+      {
+        "name": "cpu_gl_configure",
+        "pid": 1986246,
+        "exit": 1,
+        "seconds": 0.004952584393322468
+      },
+      {
+        "name": "glm_headers",
+        "pid": 1986247,
+        "exit": 0,
+        "seconds": 21.41429691016674
+      },
+      {
+        "name": "cpu_gl_configure_retry",
+        "pid": 1986596,
+        "exit": 0,
+        "seconds": 0.10962165240198374
+      },
+      {
+        "name": "cpu_gl_build",
+        "pid": 1986601,
+        "exit": 0,
+        "seconds": 3.8462534053251147
+      },
+      {
+        "name": "download_scene64_pointnav",
+        "pid": 1986599,
+        "exit": 0,
+        "seconds": 17.975070036947727
+      },
+      {
+        "name": "tum_dev",
+        "pid": 1987068,
+        "exit": 0,
+        "seconds": 0.26843002904206514
+      },
+      {
+        "name": "submodules",
+        "pid": 1982244,
+        "exit": 0,
+        "seconds": 456.9256650628522
+      },
+      {
+        "name": "full_configure",
+        "pid": 1987428,
+        "exit": 1,
+        "seconds": 15.567991256713867
+      },
+      {
+        "name": "static_nav",
+        "pid": 1988186,
+        "exit": 0,
+        "seconds": 0.017728782258927822
+      },
+      {
+        "name": "full_build",
+        "pid": 1988490,
+        "exit": 1,
+        "seconds": 24.454310649074614
+      },
+      {
+        "name": "python_dependencies",
+        "pid": 1984002,
+        "exit": 0,
+        "seconds": 462.8468593303114
+      },
+      {
+        "name": "pinned_miniz",
+        "pid": 1992286,
+        "exit": 0,
+        "seconds": 6.096960985101759
+      },
+      {
+        "name": "full_build_curand",
+        "pid": 1990102,
+        "exit": 1,
+        "seconds": 87.66657095216215
+      },
+      {
+        "name": "tum_dev_reopen",
+        "pid": 1992662,
+        "exit": 0,
+        "seconds": 0.08026200905442238
+      },
+      {
+        "name": "full_build_miniz",
+        "pid": 1992663,
+        "exit": 0,
+        "seconds": 75.73378106299788
+      },
+      {
+        "name": "scene64_rgbd",
+        "pid": 1993750,
+        "exit": 0,
+        "seconds": 3.413420950062573
+      },
+      {
+        "name": "scene64_rgbd_reopen",
+        "pid": 1994207,
+        "exit": 0,
+        "seconds": 2.4723691837862134
+      },
+      {
+        "name": "tum_package_preflight",
+        "pid": 1996983,
+        "exit": 0,
+        "seconds": 0.15511131286621094
+      },
+      {
+        "name": "tum_package_cpu_reopen",
+        "pid": 1997114,
+        "exit": 1,
+        "seconds": 1.2237392803654075
+      },
+      {
+        "name": "tum_collision_nav_cpu_reopen",
+        "pid": 1997388,
+        "exit": 0,
+        "seconds": 1.3674495639279485
+      },
+      {
+        "name": "cpu_cold_configure",
+        "pid": 1998035,
+        "exit": 0,
+        "seconds": 0.2840923983603716
+      },
+      {
+        "name": "cpu_cold_build",
+        "pid": 1998085,
+        "exit": 0,
+        "seconds": 6.185755527578294
+      },
+      {
+        "name": "cpu_cold_static",
+        "pid": 1998646,
+        "exit": 0,
+        "seconds": 0.01730047632008791
+      },
+      {
+        "name": "cpu_full_path_api",
+        "pid": 1999558,
+        "exit": 0,
+        "seconds": 1.299280609935522
+      },
+      {
+        "name": "fr3_dev",
+        "pid": 2000739,
+        "exit": 0,
+        "seconds": 0.4275228502228856
+      },
+      {
+        "name": "tum_package",
+        "pid": 2000740,
+        "exit": 0,
+        "seconds": 1.972574188373983
+      },
+      {
+        "name": "fr3_dev_reopen",
+        "pid": 2001892,
+        "exit": 0,
+        "seconds": 0.07593261264264584
+      },
+      {
+        "name": "tum_rgbd",
+        "pid": 2001946,
+        "exit": 0,
+        "seconds": 8.953577707521617
+      },
+      {
+        "name": "icl_dev",
+        "pid": 2002689,
+        "exit": 0,
+        "seconds": 0.1885461900383234
+      }
+    ],
+    "habitat/diagnostic_001": [
+      {
+        "name": "relink_retry",
+        "pid": 2012109,
+        "exit": 0,
+        "seconds": 0.5332411853596568
+      },
+      {
+        "name": "traced_bake",
+        "pid": 2012119,
+        "exit": 0,
+        "seconds": 0.17178008053451777
+      },
+      {
+        "name": "traced_query",
+        "pid": 2012121,
+        "exit": 0,
+        "seconds": 0.0032936790958046913
+      },
+      {
+        "name": "relink_full",
+        "pid": 2012656,
+        "exit": 0,
+        "seconds": 0.5323291905224323
+      },
+      {
+        "name": "full_trace_bake",
+        "pid": 2012666,
+        "exit": 0,
+        "seconds": 0.17330761905759573
+      },
+      {
+        "name": "full_trace_query",
+        "pid": 2012668,
+        "exit": 0,
+        "seconds": 0.0032958732917904854
+      },
+      {
+        "name": "relink_contours",
+        "pid": 2012864,
+        "exit": 0,
+        "seconds": 0.5550061110407114
+      },
+      {
+        "name": "trace_with_contours",
+        "pid": 2012874,
+        "exit": 0,
+        "seconds": 0.17098735366016626
+      },
+      {
+        "name": "query_with_contours",
+        "pid": 2012876,
+        "exit": 0,
+        "seconds": 0.003951931372284889
+      },
+      {
+        "name": "inspect",
+        "pid": 2012878,
+        "exit": 0,
+        "seconds": 1.395933081395924
+      },
+      {
+        "name": "recheck_from_document",
+        "pid": 2013348,
+        "exit": 0,
+        "seconds": 2.1063607949763536
+      },
+      {
+        "name": "precommit_recheck",
+        "pid": 2013697,
+        "exit": 0,
+        "seconds": 2.079842194914818
+      }
+    ],
+    "vr/preflight_001": [
+      {
+        "name": "apply_camera_clip",
+        "pid": 1982904,
+        "exit": 0,
+        "seconds": 0.0038031572476029396
+      },
+      {
+        "name": "audit_59_and_62_fields",
+        "pid": 1992625,
+        "exit": 1,
+        "seconds": 0.0970132602378726
+      },
+      {
+        "name": "audit_59_and_62_fields_retry",
+        "pid": 1992669,
+        "exit": 0,
+        "seconds": 0.10681538842618465
+      },
+      {
+        "name": "audit_fr1_onboard_pilot",
+        "pid": 1990088,
+        "exit": 0,
+        "seconds": 0.09688179846853018
+      },
+      {
+        "name": "audit_fr1_onboard_views",
+        "pid": 1990083,
+        "exit": 0,
+        "seconds": 0.22948620095849037
+      },
+      {
+        "name": "build_clipped_rasterizer",
+        "pid": 1982968,
+        "exit": 0,
+        "seconds": 54.111041294410825
+      },
+      {
+        "name": "build_official_rasterizer",
+        "pid": 1981968,
+        "exit": 0,
+        "seconds": 53.46752831712365
+      },
+      {
+        "name": "build_official_simple_knn",
+        "pid": 1982966,
+        "exit": 1,
+        "seconds": 18.33873719163239
+      },
+      {
+        "name": "build_simple_knn_cfloat",
+        "pid": 1984170,
+        "exit": 0,
+        "seconds": 39.15768119785935
+      },
+      {
+        "name": "camera_clip_normal",
+        "pid": 1986477,
+        "exit": 0,
+        "seconds": 2.8454760937020183
+      },
+      {
+        "name": "camera_clip_verify",
+        "pid": 1986572,
+        "exit": 0,
+        "seconds": 0.10475845169275999
+      },
+      {
+        "name": "camera_clip_wide",
+        "pid": 1986519,
+        "exit": 0,
+        "seconds": 2.765000986866653
+      },
+      {
+        "name": "environment",
+        "pid": 1981878,
+        "exit": 0,
+        "seconds": 9.404072299599648
+      },
+      {
+        "name": "import_official_cpu",
+        "pid": 1984171,
+        "exit": 1,
+        "seconds": 2.2331249937415123
+      },
+      {
+        "name": "import_official_full_cpu",
+        "pid": 1985436,
+        "exit": 0,
+        "seconds": 2.3179972860962152
+      },
+      {
+        "name": "l2_render_official_synthetic",
+        "pid": 1985890,
+        "exit": 0,
+        "seconds": 3.536075560376048
+      },
+      {
+        "name": "make_camera_probe",
+        "pid": 1986315,
+        "exit": 0,
+        "seconds": 0.10366715397685766
+      },
+      {
+        "name": "make_l2_fixture",
+        "pid": 1985308,
+        "exit": 0,
+        "seconds": 0.10375740379095078
+      },
+      {
+        "name": "make_phase12_views",
+        "pid": 1986832,
+        "exit": 0,
+        "seconds": 0.01517550740391016
+      },
+      {
+        "name": "official_demo_gdown",
+        "pid": 1982724,
+        "exit": 1,
+        "seconds": 0.08350375015288591
+      },
+      {
+        "name": "official_demo_gdown_retry",
+        "pid": 1984169,
+        "exit": 1,
+        "seconds": 9.026895246468484
+      },
+      {
+        "name": "official_demo_public_http",
+        "pid": 1981970,
+        "exit": 22,
+        "seconds": 12.270362542010844
+      },
+      {
+        "name": "pair_self_control",
+        "pid": 1994561,
+        "exit": 0,
+        "seconds": 0.31342832930386066
+      },
+      {
+        "name": "pair_self_control_camera_input",
+        "pid": 1996628,
+        "exit": 0,
+        "seconds": 0.12051655165851116
+      },
+      {
+        "name": "phase12_wiring",
+        "pid": 1986954,
+        "exit": 0,
+        "seconds": 4.764544500038028
+      },
+      {
+        "name": "pip_gdown_deps",
+        "pid": 1982967,
+        "exit": 0,
+        "seconds": 17.101632525213063
+      },
+      {
+        "name": "pip_overlay",
+        "pid": 1981969,
+        "exit": 0,
+        "seconds": 31.291902932338417
+      },
+      {
+        "name": "pip_render_deps",
+        "pid": 1985307,
+        "exit": 0,
+        "seconds": 14.475306309759617
+      },
+      {
+        "name": "prepare_replay",
+        "pid": 1991670,
+        "exit": 1,
+        "seconds": 203.25746253784746
+      },
+      {
+        "name": "prepare_replay_retry",
+        "pid": 1994158,
+        "exit": 0,
+        "seconds": 201.56364505458623
+      },
+      {
+        "name": "verify_phase12_wiring",
+        "pid": 1990093,
+        "exit": 0,
+        "seconds": 0.10619881376624107
+      }
+    ],
+    "vr/fr1_001": [
+      {
+        "name": "audit_inputs_pilot",
+        "pid": 1997564,
+        "exit": 0,
+        "seconds": 0.09693438373506069
+      },
+      {
+        "name": "audit_inputs_views",
+        "pid": 1997559,
+        "exit": 0,
+        "seconds": 0.2317274585366249
+      },
+      {
+        "name": "audit_invalid_camera_sample",
+        "pid": 1997804,
+        "exit": 2,
+        "seconds": 0.09512365516275167
+      },
+      {
+        "name": "c_render_dev",
+        "pid": 2004813,
+        "exit": 0,
+        "seconds": 7.07633538544178
+      },
+      {
+        "name": "c_render_gallery",
+        "pid": 2004781,
+        "exit": 0,
+        "seconds": 15.987675219774246
+      },
+      {
+        "name": "c_render_pilot",
+        "pid": 2000595,
+        "exit": 0,
+        "seconds": 5.576334756799042
+      },
+      {
+        "name": "c_render_views",
+        "pid": 2000726,
+        "exit": 0,
+        "seconds": 63.60801833961159
+      },
+      {
+        "name": "c_verify_dev",
+        "pid": 2004987,
+        "exit": 0,
+        "seconds": 0.24869109969586134
+      },
+      {
+        "name": "c_verify_gallery",
+        "pid": 2004982,
+        "exit": 0,
+        "seconds": 0.8022879408672452
+      },
+      {
+        "name": "c_verify_pilot",
+        "pid": 2000721,
+        "exit": 0,
+        "seconds": 0.16006121132522821
+      },
+      {
+        "name": "c_verify_views",
+        "pid": 2001505,
+        "exit": 0,
+        "seconds": 4.138892429880798
+      },
+      {
+        "name": "gaussian_identity",
+        "pid": 2000155,
+        "exit": 0,
+        "seconds": 0.8468524003401399
+      },
+      {
+        "name": "pair_gsplat_dev",
+        "pid": 2005051,
+        "exit": 0,
+        "seconds": 0.4398500695824623
+      },
+      {
+        "name": "pair_gsplat_gallery",
+        "pid": 2005044,
+        "exit": 0,
+        "seconds": 1.8339393958449364
+      },
+      {
+        "name": "pair_gsplat_pilot",
+        "pid": 2005039,
+        "exit": 0,
+        "seconds": 0.5940578859299421
+      },
+      {
+        "name": "paired_motion_all",
+        "pid": 2005673,
+        "exit": 0,
+        "seconds": 20.258572628721595
+      },
+      {
+        "name": "paired_pilot_ABC",
+        "pid": 2001015,
+        "exit": 0,
+        "seconds": 0.947631111368537
+      },
+      {
+        "name": "pilot_B_mesh",
+        "pid": 2000551,
+        "exit": 0,
+        "seconds": 10.38108326215297
+      },
+      {
+        "name": "sync_cpu_mock",
+        "pid": 2006717,
+        "exit": 0,
+        "seconds": 0.22335004433989525
+      },
+      {
+        "name": "sync_cpu_mock_with_reply_digest",
+        "pid": 2007180,
+        "exit": 0,
+        "seconds": 0.20626392681151628
+      },
+      {
+        "name": "synchronous_gpu_physx",
+        "pid": 2008166,
+        "exit": 0,
+        "seconds": 16.043495976366103
+      }
+    ],
+    "vr/fr3_001": [
+      {
+        "name": "audit_dev",
+        "pid": 2008458,
+        "exit": 0,
+        "seconds": 0.10533455573022366
+      },
+      {
+        "name": "audit_gallery",
+        "pid": 2008453,
+        "exit": 0,
+        "seconds": 0.11470012832432985
+      },
+      {
+        "name": "c_render_confirm",
+        "pid": 2009588,
+        "exit": 0,
+        "seconds": 7.856872935779393
+      },
+      {
+        "name": "c_render_dev",
+        "pid": 2008627,
+        "exit": 0,
+        "seconds": 7.515402705408633
+      },
+      {
+        "name": "c_render_gallery",
+        "pid": 2008582,
+        "exit": 0,
+        "seconds": 12.843565699644387
+      },
+      {
+        "name": "c_verify_confirm",
+        "pid": 2009671,
+        "exit": 0,
+        "seconds": 0.3954630056396127
+      },
+      {
+        "name": "c_verify_dev",
+        "pid": 2008657,
+        "exit": 0,
+        "seconds": 0.3840604070574045
+      },
+      {
+        "name": "c_verify_gallery",
+        "pid": 2008622,
+        "exit": 0,
+        "seconds": 0.7726539289578795
+      },
+      {
+        "name": "paired_confirm",
+        "pid": 2009747,
+        "exit": 0,
+        "seconds": 1.8308721343055367
+      },
+      {
+        "name": "paired_dev",
+        "pid": 2008728,
+        "exit": 0,
+        "seconds": 1.8287051375955343
+      },
+      {
+        "name": "paired_gallery",
+        "pid": 2008704,
+        "exit": 0,
+        "seconds": 3.649711078032851
+      }
+    ],
+    "vr_scores": {
+      "fr1_dev": {
+        "main_pid": 2008016,
+        "pid": 2008027,
+        "seconds": 15.830320555716753,
+        "exit_code": 0
+      },
+      "fr3_confirm": {
+        "main_pid": 2009679,
+        "pid": 2009687,
+        "seconds": 22.27688063494861,
+        "exit_code": 0
+      },
+      "fr3_dev": {
+        "main_pid": 2008688,
+        "pid": 2008701,
+        "seconds": 23.177442125976086,
+        "exit_code": 0
+      }
+    }
+  }
+}
