@@ -1,0 +1,121 @@
+{
+  "status": "PASS",
+  "pid": 2017453,
+  "elapsed_seconds": 0.013141423463821411,
+  "witnesses": [
+    {
+      "case": "s4-04",
+      "motion": "translation",
+      "shape": "/World/DynamicRobot/Base/Chassis",
+      "face": 84379,
+      "yaw_deg": 0.680980798219177,
+      "triangle_plane_residual_m": 3.1031676915590914e-17,
+      "triangle_barycentric_weights": [
+        0.034769327817597895,
+        0.12815002740606074,
+        0.8370806447763414
+      ],
+      "world_triangle_m": [
+        [
+          -0.0625,
+          1.8875000476837158,
+          0.019039161503314972
+        ],
+        [
+          -0.08749999850988388,
+          1.8875000476837158,
+          0.02846163511276245
+        ],
+        [
+          -0.08749999850988388,
+          1.8624999523162842,
+          0.022813117131590843
+        ]
+      ],
+      "witness_world_m": [
+        -0.08663076536625426,
+        1.8665729517340761,
+        0.02340575696527305
+      ],
+      "separate_analytic_signed_distance_m": -0.014905973892023597,
+      "erosion_certificate_depth_m": 0.00019828351775826492,
+      "input_sha256": "23451d3c3b46c77ed3ada72349a07b700e3cc7713432d4649a5b3cdb7eb8c1bc"
+    },
+    {
+      "case": "s4-13",
+      "motion": "goal_turn",
+      "shape": "/World/DynamicRobot/LeftWheel/Tire",
+      "face": 82618,
+      "yaw_deg": -51.16232342803987,
+      "triangle_plane_residual_m": 1.4088688899021424e-16,
+      "triangle_barycentric_weights": [
+        0.21848162959242878,
+        0.0013845587406752645,
+        0.780133811666896
+      ],
+      "world_triangle_m": [
+        [
+          0.762499988079071,
+          2.2389400005340576,
+          0.012500000186264515
+        ],
+        [
+          0.7875000238418579,
+          2.237499952316284,
+          0.029841339215636253
+        ],
+        [
+          0.762499988079071,
+          2.262500047683716,
+          0.02110229805111885
+        ]
+      ],
+      "witness_world_m": [
+        0.7625346020971037,
+        2.2573179960886254,
+        0.019234953711195373
+      ],
+      "separate_analytic_signed_distance_m": -0.00024507103510572337,
+      "erosion_certificate_depth_m": 0.000198832957440161,
+      "input_sha256": "11a6c29d18a4f63ce4511e161796b8e93e45a1b6249257fdbb9b2d5f76ea70ab"
+    },
+    {
+      "case": "s1-04",
+      "motion": "translation",
+      "shape": "/World/DynamicRobot/LeftWheel/Tire",
+      "face": 32672,
+      "yaw_deg": 0.0,
+      "triangle_plane_residual_m": 6.938893903907228e-18,
+      "triangle_barycentric_weights": [
+        0.948000243426597,
+        -9.245580063827268e-16,
+        0.051999756573404006
+      ],
+      "world_triangle_m": [
+        [
+          0.4124999940395355,
+          -1.337499976158142,
+          0.018563292920589447
+        ],
+        [
+          0.4124999940395355,
+          -1.3125,
+          0.029876207932829857
+        ],
+        [
+          0.3937434256076813,
+          -1.3125,
+          0.012500000186264515
+        ]
+      ],
+      "witness_world_m": [
+        0.4115246570469267,
+        -1.3361999834835778,
+        0.01824800317437126
+      ],
+      "separate_analytic_signed_distance_m": -0.0002000000006640093,
+      "erosion_certificate_depth_m": 0.00019883295744054964,
+      "input_sha256": "5637d12dee4ce0a136108ed6249f6f47a36637d44c1f4e1ffcbe82499ef11fcc"
+    }
+  ]
+}

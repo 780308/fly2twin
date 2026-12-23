@@ -1,0 +1,288 @@
+{
+  "source_scene": "fr3/run_001/A/scene/scene.usda",
+  "layers": {
+    "burger_dynamics.usda": "929e0180f277ca0950b03cad22796fbb888065157166cf93825e5430b1f732bc",
+    "dynamic_scene.usdc": "909c1ad5070077055fd94dfe7b60105d54f3bb4760a5ab1333bc2f7fc54e5ae8",
+    "measured_collision.usdc": "a0310b9dd2f6c48f600000de4a3d7193313f6e8eab686327621dcbfff91c5710",
+    "robot_visual.usdc": "43293991069e044b165997efc91b195f5e16eb621ddfea885ba9e4f4db4df6cc",
+    "route_overlay.usdc": "76d155573a87f978ea98a5b56b5fcd1d780a7f48b7523fa90da48190286698ce",
+    "scene.usda": "12948010caaaa175e7033a11d35d3c15c64a138e224bdb8a74ee359e7ad4d2cd",
+    "survey_visual.usdc": "f39e13332fd8b394609ecb0f73244af58e912fdd6f1a8409e4ea05e9797c50ba"
+  },
+  "shapes": [
+    {
+      "prim": "/World/DynamicRobot/Base/Chassis",
+      "shape": "Cube",
+      "axis": null,
+      "half_extents_m": [
+        0.07000000029802324,
+        0.07000000029802322,
+        0.07150000333786011
+      ],
+      "radius_m": null,
+      "height_m": null,
+      "center_in_base_m": [
+        -0.031999999999999584,
+        2.220446049250313e-16,
+        0.07
+      ],
+      "base_from_shape_rotation": [
+        [
+          1.0,
+          -9.912705534807233e-17,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "contact_offset_m": 0.003000000026077032,
+      "rest_offset_m": 0.0,
+      "nominal_ground_contact": false
+    },
+    {
+      "prim": "/World/DynamicRobot/Base/SensorHousing",
+      "shape": "Cylinder",
+      "axis": "Z",
+      "half_extents_m": null,
+      "radius_m": 0.055000000000000014,
+      "height_m": 0.0315,
+      "center_in_base_m": [
+        -0.016999999999999904,
+        0.0,
+        0.16549999999999998
+      ],
+      "base_from_shape_rotation": [
+        [
+          1.0,
+          -5.551115123125783e-17,
+          0.0
+        ],
+        [
+          -5.5511151231257815e-17,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "contact_offset_m": 0.003000000026077032,
+      "rest_offset_m": 0.0,
+      "nominal_ground_contact": false
+    },
+    {
+      "prim": "/World/DynamicRobot/LeftWheel/Tire",
+      "shape": "Cylinder",
+      "axis": "Y",
+      "half_extents_m": null,
+      "radius_m": 0.03300000000000001,
+      "height_m": 0.018,
+      "center_in_base_m": [
+        0.0,
+        0.0800000000000003,
+        0.023000000000000003
+      ],
+      "base_from_shape_rotation": [
+        [
+          1.0,
+          -5.551115123125783e-17,
+          0.0
+        ],
+        [
+          -5.5511151231257815e-17,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "contact_offset_m": 0.003000000026077032,
+      "rest_offset_m": 0.0,
+      "nominal_ground_contact": true
+    },
+    {
+      "prim": "/World/DynamicRobot/RightWheel/Tire",
+      "shape": "Cylinder",
+      "axis": "Y",
+      "half_extents_m": null,
+      "radius_m": 0.03300000000000001,
+      "height_m": 0.018,
+      "center_in_base_m": [
+        4.440892098500626e-16,
+        -0.07999999999999985,
+        0.023000000000000003
+      ],
+      "base_from_shape_rotation": [
+        [
+          1.0,
+          -5.551115123125783e-17,
+          0.0
+        ],
+        [
+          -5.5511151231257815e-17,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "contact_offset_m": 0.003000000026077032,
+      "rest_offset_m": 0.0,
+      "nominal_ground_contact": true
+    },
+    {
+      "prim": "/World/DynamicRobot/Support0/Contact",
+      "shape": "Sphere",
+      "axis": null,
+      "half_extents_m": null,
+      "radius_m": 0.006000000000000004,
+      "height_m": null,
+      "center_in_base_m": [
+        -0.08099999999999996,
+        1.1102230246251565e-16,
+        -0.004
+      ],
+      "base_from_shape_rotation": [
+        [
+          1.0,
+          -5.551115123125783e-17,
+          0.0
+        ],
+        [
+          -5.5511151231257815e-17,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "contact_offset_m": 0.003000000026077032,
+      "rest_offset_m": 0.0,
+      "nominal_ground_contact": true
+    }
+  ],
+  "contact_offsets_m": {
+    "floor": [
+      0.003000000026077032,
+      0.0
+    ],
+    "obstacles": [
+      null,
+      null
+    ]
+  },
+  "fr1_base_pose": {
+    "trajectory_sha256": "0a2015359411246d2213b7877062574a4a1bdd24deb097934c81a07a8d20b59a",
+    "validation_sha256": "65069f86d68817e0c5d82c67b3b039f0c70d36f413b88a08abf898aac528684e",
+    "stable_ticks": [
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120
+    ],
+    "median": {
+      "z_m": 0.010001652874052525,
+      "roll_rad": -2.0028688806052128e-06,
+      "pitch_rad": -2.034826381554477e-05
+    },
+    "minimum": {
+      "z_m": 0.010001616552472115,
+      "roll_rad": -2.3925915056279824e-06,
+      "pitch_rad": -2.354799178867517e-05
+    },
+    "maximum": {
+      "z_m": 0.010001929476857185,
+      "roll_rad": 1.5276500418904075e-06,
+      "pitch_rad": -1.9907994505557425e-05
+    }
+  },
+  "native_FR3_control_readback": {
+    "status": "PASS",
+    "record_sha256": "cdb45f3ee852c68814cb3471097e819004782a7eeb7b8dd150583d1a30e92742",
+    "rigid_poses_sha256": "5b6f4b660cc8022262f609cef5d51ae7cc96dfb0df8a35d6795c367e5c697637",
+    "FR3_stable_base_height_m": 0.010001522488892078,
+    "FR1_reference_base_height_m": 0.010001652874052525,
+    "FR3_minus_FR1_reference_height_m": -1.30385160446167e-07,
+    "contacts": {
+      "LeftWheel": {
+        "stable_center_offset_in_base_m": [
+          -2.558166272564888e-09,
+          0.07999999663398101,
+          0.02300000330284955
+        ],
+        "range_m": [
+          3.0884042614975904e-07,
+          3.8888026157590794e-07,
+          5.103711010756573e-08
+        ]
+      },
+      "RightWheel": {
+        "stable_center_offset_in_base_m": [
+          -1.5544977104153812e-08,
+          -0.08000002054467745,
+          0.023000001892539493
+        ],
+        "range_m": [
+          1.3952397726751942e-07,
+          2.59237139366153e-07,
+          4.4290935193730396e-08
+        ]
+      },
+      "Support0": {
+        "stable_center_offset_in_base_m": [
+          -0.08100002307180193,
+          -1.5571188827917526e-08,
+          -0.004000001610984699
+        ],
+        "range_m": [
+          1.6793090255873278e-07,
+          1.3758533535385142e-07,
+          3.110127332409118e-08
+        ]
+      }
+    }
+  },
+  "authored_base_parking_yaw_rad": -0.9272952658968175,
+  "source_files_sha256": {
+    "distance.cpp": "ef07bf988d5e0e5b08c60175009ec2939de007e004146a14b1b585ff82192a2b",
+    "scene.py": "0902d5b5a34397ec684f1d80df50c86e2182f7a50c5384163a0a849c7f927125",
+    "__main__.py": "50e330876e4fbf53e5045c0fa6726144f2b4c9c9abc1e2f853201c4697a3bcea",
+    "sweep.py": "3634414567950c3fe4102caa901f240ff8a2e5d402cdd42335982ddab615dba9",
+    "witness.py": "061a348a178038c10f40f2e10acc91f627d5043af8ea901d54ae212abba7f194"
+  }
+}
