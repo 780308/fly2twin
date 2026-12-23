@@ -44,15 +44,28 @@ class Survey:
             self.world_from_mocap = samples["T_world_from_mocap"]
         self.train_set = set(map(int, self.train))
         self.holdout_set = set(map(int, self.holdout))
-        if (len(self.train_set) != 362 or len(self.holdout_set) != 91
+        # A new scene has a training-only camera archive. Its query cameras
+        # and measurements are outside the arrays visible to the optimizer.
+        if config.get("schema") == "fly2twin.phase13.build.v1":
+            self.root = Path(metadata["dataset_root"])
+            n_train, n_holdout = min(362, config["eligible_training_pairs"]), 0
+            if (config["scene"] not in ("fr3", "icl") or n_train < 2
+                    or self.train.tolist() != list(range(n_train))
+                    or not np.array_equal(self.K, config["K"])
+                    or len(self.holdout) or len(self.rows) != n_train
+                    or any(row["group"] != "build" for row in self.rows)):
+                raise ValueError("Unexpected construction roster or camera calibration")
+        else:
+            n_train, n_holdout = 362, 91
+        if (len(self.train_set) != n_train or len(self.holdout_set) != n_holdout
                 or self.train_set & self.holdout_set
                 or self.train_set | self.holdout_set != set(range(len(self.rows)))
                 or any(int(row["frame_id"]) != i or (row["training"] == "True") != (i in self.train_set)
                        for i, row in enumerate(self.rows))):
-            raise ValueError("Phase VIII does not match the required, disjoint 362/91 split")
+            raise ValueError("Camera archive does not match the required disjoint split")
         for poses in (self.rgb_poses, self.depth_poses):
             rotation = poses[:, :3, :3]
-            if (poses.shape != (453, 4, 4) or not np.isfinite(poses).all()
+            if (poses.shape != (n_train+n_holdout, 4, 4) or not np.isfinite(poses).all()
                     or not np.allclose(rotation @ rotation.transpose(0, 2, 1), np.eye(3), atol=1e-6)
                     or not np.allclose(np.linalg.det(rotation), 1, atol=1e-6)):
                 raise ValueError("Invalid optical camera-to-world transforms")

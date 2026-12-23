@@ -78,7 +78,7 @@ def run(survey_dir, config, out, *, raw=None):
     candidate = np.where(candidate > 0, 1 + np.minimum(candidate, 4) * .25, 0)
     picked = []
     current = np.zeros(len(sample), dtype='f4')
-    for _ in range(102):
+    for _ in range(min(102, len(survey.train))):
         gain = np.maximum(candidate - current, 0).sum(axis=1)
         gain[picked] = -1
         index = int(np.argmax(gain))
@@ -125,7 +125,7 @@ def run(survey_dir, config, out, *, raw=None):
         raise OSError(f'Could not write RGB atlas to {out}')
     np.savez_compressed(out/'layout.npz', uv=uv, labels=labels.astype('i2'), supported=supported,
                         selected=survey.train[picked], area_m2=area, faces=faces)
-    report = dict(mesh_sha256=digest(mesh_file), layout_sha256=digest(out/'layout.npz'),
+    report = dict(slot_capacity=102, mesh_sha256=digest(mesh_file), layout_sha256=digest(out/'layout.npz'),
                   views_considered=len(survey.train), selected=counts, faces=len(faces),
                   total_area_m2=float(area.sum()), observed_area_m2=float(area[supported].sum()),
                   assigned_area_m2=float(area[assigned].sum()), observed_fraction=float(area[assigned].sum()/area[supported].sum()),

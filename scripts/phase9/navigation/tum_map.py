@@ -99,7 +99,7 @@ def read_native_depth(root, name):
     return raw
 
 
-def build(survey_dir, config, output, *, raw=None, safety=None, historical_costmap=None):
+def build(survey_dir, config, output, *, raw=None, safety=None, historical_costmap=None, observations=None):
     cfg = json.loads(config.read_text())
     survey = json.loads((survey_dir / "survey.json").read_text())
     if survey["metric_registration_gate"] != "PASS":
@@ -107,7 +107,10 @@ def build(survey_dir, config, output, *, raw=None, safety=None, historical_costm
     root = Path(survey["dataset_root"]) if raw is None else raw.resolve(strict=True)
     with np.load(survey_dir / "survey.npz") as arrays:
         transform = arrays["T_world_from_mocap"]
-    records, summary = qualified_frames(root, survey_dir, transform, cfg)
+    if observations is None:
+        records, summary = qualified_frames(root, survey_dir, transform, cfg)
+    else:
+        records, summary = observations[0], dict(observations[1])
     output.mkdir()
     cell = cfg["resolution_m"]
     ray_sets, floor_sets, slopes, origins, readback = [], [], [], [], []
@@ -191,12 +194,16 @@ def build(survey_dir, config, output, *, raw=None, safety=None, historical_costm
         writer.writerow(("raw_depth_id", "time_s", "depth_file", "valid_rays", "valid_fraction",
                          "horizontal_floor_rays", "pose_gap_s", "sha256"))
         writer.writerows(readback)
-    for name, path in {"survey_frames": survey_dir / "frames.csv", "survey": survey_dir / "survey.npz",
-                       "survey_parameters": survey_dir / "survey.json", "depth_index": root / "depth.txt",
-                       "groundtruth": root / "groundtruth.txt", "accelerometer": root / "accelerometer.txt",
-                       "config": config}.items():
+    inputs = {"survey_frames": survey_dir / "frames.csv", "survey": survey_dir / "survey.npz",
+              "survey_parameters": survey_dir / "survey.json", "config": config}
+    if observations is None:
+        inputs.update(depth_index=root / "depth.txt", groundtruth=root / "groundtruth.txt",
+                      accelerometer=root / "accelerometer.txt")
+    else:
+        inputs["mapping"] = survey_dir / "mapping.npz"
+    for name, path in inputs.items():
         summary.setdefault("input_sha256", {})[name] = digest(path)
-    summary.update({"frame": "frozen TUM survey world, metric right-handed Z-up",
+    summary.update({"frame": "metric right-handed Z-up" if observations is not None else "frozen TUM survey world, metric right-handed Z-up",
                     "config": cfg, "camera_bounds_m": [camera.min(0).tolist(), camera.max(0).tolist()],
                     "depth_endpoint_bounds_m": [endpoints.min(0).tolist(), endpoints.max(0).tolist()],
                     "grid_origin_m": origin.tolist(), "grid_shape": shape, "state_3d": counts(state),

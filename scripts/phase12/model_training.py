@@ -29,7 +29,7 @@ def verify_raw_observations(survey, *, training_only=False):
     hashes = {path: expected for expected, path in entries}
     paths = hashes
     if training_only:
-        paths = (*RAW_TABLES, *(survey.rows[i][stream] for i in survey.train for stream in ("rgb", "depth")))
+        paths = (*survey.config.get("raw_tables", RAW_TABLES), *(survey.rows[i][stream] for i in survey.train for stream in ("rgb", "depth")))
     for path in paths:
         expected = hashes[path]
         if digest(survey.root / path) != expected:

@@ -132,7 +132,7 @@ def grid_fields(state, cell, radius, margin, reserve):
     return clearance,center,labels
 
 
-def build(survey_dir, strict_dir, out, *, raw=None):
+def build(survey_dir, strict_dir, out, *, raw=None, supplied_frames=None):
     out.mkdir(parents=True,exist_ok=False)
     survey = json.loads((survey_dir/"survey.json").read_text())
     baseline = json.loads((strict_dir/"map_summary.json").read_text())
@@ -141,7 +141,10 @@ def build(survey_dir, strict_dir, out, *, raw=None):
     data = Path(survey["dataset_root"]) if raw is None else raw.resolve(strict=True)
     with np.load(survey_dir/"survey.npz") as d:
         t = d["T_world_from_mocap"]
-    frames, info = qualified_frames(data,survey_dir,t,cfg)
+    if supplied_frames is None:
+        frames, info = qualified_frames(data,survey_dir,t,cfg)
+    else:
+        frames, info = supplied_frames[0], dict(supplied_frames[1])
     with np.load(strict_dir/"conservative_navigation_map.npz") as d:
         strict=d["state_2d"]
         origin=d["grid_origin_m"]
@@ -212,7 +215,7 @@ def build(survey_dir, strict_dir, out, *, raw=None):
                 column_z_slabs_m=Z_BANDS, column_depth_margin_m=BEHIND_M,
                 original_state_counts={str(i):int((strict==i).sum()) for i in (-1,0,1)},
                 engineering_state_counts={str(i):int((state==i).sum()) for i in (-1,0,1)},
-                strict_largest_center=int(np.bincount(old_labels.ravel())[1:].max()),
+                strict_largest_center=int(np.bincount(old_labels.ravel())[1:].max(initial=0)),
                 engineering_components=sorted(np.bincount(labels.ravel())[1:].tolist(),reverse=True),
                 native_new_free=int(new.sum()), native_clear_ge_3=int((free_count>=3).sum()),
                 native_clear_and_support_ge_3=int(((free_count>=3)&(floor_count>=3)).sum()),

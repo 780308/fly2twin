@@ -21,9 +21,9 @@ def initialize(points, colors, scene_scale):
     return splats, optimizers
 
 
-def render(splats, c2w, K, width, height, degree=3, depth=False, near_plane=0.01):
+def render(splats, c2w, K, width, height, degree=3, depth=False, near_plane=0.01, far_plane=1e10):
     return rasterization(means=splats['means'], quats=splats['quats'], scales=splats['scales'].exp(),
         opacities=splats['opacities'].sigmoid(), colors=torch.cat([splats['sh0'], splats['shN']], 1),
         viewmats=torch.linalg.inv(c2w), Ks=K, width=width, height=height, sh_degree=degree,
-        near_plane=near_plane, far_plane=1e10, packed=False, sparse_grad=False, absgrad=False,
+        near_plane=near_plane, far_plane=far_plane, packed=False, sparse_grad=False, absgrad=False,
         rasterize_mode='classic', camera_model='pinhole', render_mode='RGB+ED' if depth else 'RGB')

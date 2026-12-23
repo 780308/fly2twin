@@ -45,7 +45,12 @@ def validate_indices(root):
 def open_surveys(run, raw=None):
     path = run / "survey"
     protocol_path = path / "protocol.json"
-    old = Survey(path, read(protocol_path))
+    spec = read(protocol_path)
+    old = Survey(path, spec)
+    if spec.get("schema") == "fly2twin.phase13.build.v1":
+        if raw is not None and old.root.resolve(strict=True) != raw.resolve(strict=True):
+            raise ValueError("Reconstruction uses different raw inputs")
+        return {"legacy": old}
     if raw is not None:
         raw_input(run, raw)
         if Path(read(path / "survey.json")["dataset_root"]) != raw.resolve():

@@ -84,9 +84,14 @@ class AssetRun(Run):
                             invocation=shlex.join(["python3", "-m", "scripts.phase13", *sys.argv[1:]]),
                             main_pid=os.getpid())
         self.extension = None
+        self.attempt["stage_finish_s"] = {}
 
     def update(self, status, **details):
         op = "verify" if status == "complete" else "resume"
+        if status == "between stages":
+            self.attempt["stage_finish_s"][details["stage"]] = round(time.monotonic()-self.start, 4)
+        if status == "paused":
+            details["exit_code"] = 0
         record = dict(self.attempt, **details, status=status, updated=now(),
                       elapsed_seconds=round(time.monotonic()-self.start, 3),
                       next=f"python3 -m scripts.phase13 {op} {shlex.quote(str(self.root))}"

@@ -43,7 +43,7 @@ def mesh_renderer(path, rays):
     return render, {"faces": len(faces), "vertices": len(colors), "renderer": "Open3D first intersection, barycentric sRGB vertex colors, no lighting"}
 
 
-def gaussian_renderer(export, survey, width, height, K):
+def gaussian_renderer(export, survey, width, height, K, *, near=.01, far=1e10):
     import torch
 
     from recon.gaussian.render import render
@@ -90,7 +90,8 @@ def gaussian_renderer(export, survey, width, height, K):
     @torch.inference_mode()
     def render_camera(pose):
         camera = torch.from_numpy(pose.astype("f4")[None]).cuda()
-        rgbd, alpha, _ = render(splats, camera, intrinsics, width, height, degree=3, depth=True)
+        rgbd, alpha, _ = render(splats, camera, intrinsics, width, height, degree=3, depth=True,
+                                     near_plane=near, far_plane=far)
         image = rgbd[0].cpu().numpy()
         return np.clip(image[..., :3], 0, 1), image[..., 3], alpha[0, ..., 0].cpu().numpy()
 

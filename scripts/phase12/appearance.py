@@ -34,9 +34,10 @@ def open_layout(run, survey=None):
     report = read_json(folder / "layout.json")
     roster = report["selected"]
     frames = [row["frame"] for row in roster]
-    if (len(set(frames)) != 102 or [row["slot"] for row in roster] != list(range(102))
+    expected = min(102, len(survey.train)) if survey is not None else min(102, report["views_considered"])
+    if (len(set(frames)) != expected or [row["slot"] for row in roster] != list(range(expected))
             or (survey is not None and not set(frames) <= survey.train_set)):
-        raise ValueError("Invalid 102-slot training source roster")
+        raise ValueError("Invalid training source roster")
     for name, key in (("layout.npz", "layout_sha256"), ("rgb.png", "atlas_sha256")):
         if digest(folder / name) != report[key]:
             raise ValueError(f"C0 layout evidence changed: {name}")
