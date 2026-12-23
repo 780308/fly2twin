@@ -1,0 +1,14 @@
+{
+  "global_from_obj": [
+    [-1, 0, 0, 0],
+    [0, 1, 0, 0],
+    [0, 0, 1, 0],
+    [0, 0, 0, 1]
+  ],
+  "source": "Published living-room.obj and living_room_POV_geom.inc named mesh vertex correspondence, with zero translation",
+  "source_links": [
+    "https://www.doc.ic.ac.uk/~ahanda/VaFRIC/living_room_obj_mtl.tar.gz",
+    "https://www.doc.ic.ac.uk/~ahanda/living_room_code.tgz"
+  ],
+  "named_mesh_examples": ["room_floor", "room_ceiling", "sofa2", "chair1_seat", "plate", "rug"]
+}
