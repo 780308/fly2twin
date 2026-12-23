@@ -22,6 +22,7 @@ def stages(run, raw, cfg, scene, route, split, settings):
     yield py("A", ("layout", "navigation"), "asset", "A", "--raw", raw)
     if scene == "fr1":
         yield Stage("dry", ("A",), ("bash", DRY, run/"A/scene/scene.usda", "dry", run/"dry"), isaac=True)
+        yield py("onboard", ("dry", "A"), "onboard")
     yield py("queries", ("navigation",), "physical", "freeze")
     if route == "A":
         return
@@ -33,4 +34,3 @@ def stages(run, raw, cfg, scene, route, split, settings):
     yield py("B", ("layout", "navigation", "sources"), "asset", "B", "--raw", raw)
     if scene == "fr1":
         yield Stage("dry_B", ("B",), ("bash", DRY, run/"B/scene/scene.usda", "dry", run/"dry_B"), isaac=True)
-

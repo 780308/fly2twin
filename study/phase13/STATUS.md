@@ -17,3 +17,10 @@ export W=/home/dongxianghong/projects/fly2twin_work/phase13_real2sim
 python3 -m scripts.phase12 preflight --raw ../fly2twin_work/phase2_20261201/m6_public_rgbd_01/input/rgbd_dataset_freiburg1_room --root "$W/fr1"
 python3 -m scripts.phase13 run --scene fr1 --route A --root "$W"
 ```
+
+## 18:47　首批接线
+
+- `fr1/run_001` 空目录，进程 1984524。代码起点 45e9815 及工作区改动，随后入 72474b1。survey、navigation、layout、A、dry、queries 全部退出 0。相机、几何、UV、图集、地图、碰撞、轨迹、刚体和接触 9 项与 run_003 字节一致。独立重开 1986230 退出 0。追加 onboard 生成 602 个矩阵与 9 帧。各项原始签收见 logs 和 [小表](evidence/fr1_pilot.json)。[01](learn/01_pipeline.md) 和 [02](learn/02_coordinates.md) 的两条轻量练习已执行。
+- `vr/preflight_001` 自制四模型通过七项官方渲染；`habitat/run_001` 完成 scene64 和 fr1 开发 44 个点对。开发结果与源码由各自模块单列。原始端点共同合法 9/44；吸附可改变语义。
+- 已核对 HTTPS 重试和 SSH 推送端两个列表。仓库归属 780308，GitHub 权限 push。旧远端仅 main、gh-pages 和 Phase IX 研究分支。
+- 下一步在冻结相机与物理配置后另跑正式空目录，执行 `python3 -m scripts.phase13 run --scene fr1 --route ABC`。新房间先完成输入隔离与轴向校准。

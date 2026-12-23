@@ -1,7 +1,84 @@
 {
- "base":"55a545b54e3a56cea9b88915226819f26c8ac7fc",
- "plan_sha256":"4072ae78eb4ac54efde42df51dc31cec0f473d74a95d6542eae7272c5ded617b",
- "root":"/home/dongxianghong/projects/fly2twin_work/phase13_real2sim",
- "initial":{"session":65124,"log":"ops/preflight_001/host.log","exit":0,"note":"One HTTPS remote handshake failed in inventory. See retries separately."},
- "runs":[]
+  "base": "55a545b54e3a56cea9b88915226819f26c8ac7fc",
+  "plan_sha256": "4072ae78eb4ac54efde42df51dc31cec0f473d74a95d6542eae7272c5ded617b",
+  "root": "/home/dongxianghong/projects/fly2twin_work/phase13_real2sim",
+  "initial": {
+    "session": 65124,
+    "log": "ops/preflight_001/host.log",
+    "exit": 0,
+    "note": "One HTTPS remote handshake failed in inventory. See retries separately.",
+    "preflight": {
+      "legacy": "ops/preflight_001/old_preflight.json",
+      "sha256": "26daace6f39e19324145d8825045beaf427f4fd3ef1367b6b1e2c83989a70a02",
+      "pid": 1981404,
+      "exit": 0,
+      "remote_retry": "ops/preflight_001/remote.txt"
+    }
+  },
+  "runs": [
+    {
+      "id": "1798022444914583002-run",
+      "run": "/home/dongxianghong/projects/fly2twin_work/phase13_real2sim/fr1/run_001",
+      "started": "2026-12-23T10:40:44+00:00",
+      "operation": "run",
+      "main_pid": 1984524,
+      "invocation": "python3 -m scripts.phase13 run --scene fr1 --route A --root /home/dongxianghong/projects/fly2twin_work/phase13_real2sim",
+      "completed": [
+        "survey",
+        "navigation",
+        "layout",
+        "A",
+        "dry",
+        "queries"
+      ],
+      "reused": [],
+      "elapsed_seconds": 64.487,
+      "status": "complete",
+      "exit_code": 0,
+      "next": "python3 -m scripts.phase13 verify /home/dongxianghong/projects/fly2twin_work/phase13_real2sim/fr1/run_001 --route A --split dev"
+    },
+    {
+      "id": "1798022546132757740-verify",
+      "run": "/home/dongxianghong/projects/fly2twin_work/phase13_real2sim/fr1/run_001",
+      "started": "2026-12-23T10:42:26+00:00",
+      "operation": "verify",
+      "main_pid": 1986230,
+      "invocation": "python3 -m scripts.phase13 verify /home/dongxianghong/projects/fly2twin_work/phase13_real2sim/fr1/run_001",
+      "completed": [],
+      "reused": [
+        "survey",
+        "navigation",
+        "layout",
+        "A",
+        "dry",
+        "queries"
+      ],
+      "elapsed_seconds": 5.979,
+      "status": "complete",
+      "exit_code": 0,
+      "next": "python3 -m scripts.phase13 verify /home/dongxianghong/projects/fly2twin_work/phase13_real2sim/fr1/run_001 --route A --split dev"
+    },
+    {
+      "id": "1798022628784989891-resume",
+      "run": "/home/dongxianghong/projects/fly2twin_work/phase13_real2sim/fr1/run_001",
+      "started": "2026-12-23T10:43:48+00:00",
+      "operation": "resume",
+      "main_pid": 1987266,
+      "invocation": "python3 -m scripts.phase13 resume /home/dongxianghong/projects/fly2twin_work/phase13_real2sim/fr1/run_001 --through onboard",
+      "completed": [
+        "onboard"
+      ],
+      "reused": [
+        "survey",
+        "navigation",
+        "layout",
+        "A",
+        "dry"
+      ],
+      "elapsed_seconds": 5.34,
+      "status": "paused",
+      "exit_code": 0,
+      "next": "python3 -m scripts.phase13 resume /home/dongxianghong/projects/fly2twin_work/phase13_real2sim/fr1/run_001 --route A --split dev"
+    }
+  ]
 }

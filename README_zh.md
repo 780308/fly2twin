@@ -12,6 +12,8 @@
 
 </div>
 
+## 第十三阶段 · [室内仿真资产、实测对照与学习路径](study/phase13/README.md)
+
 ## TUM 实测 RGB-D → Isaac Sim 5
 
 **[在已配置服务器上一条命令复跑](study/phase12/reproduce.md)** · [观看原生轮驱和同帧对照](https://780308.github.io/fly2twin/showcase/phase12/) · [结题报告与适用范围](study/phase12/README.md)

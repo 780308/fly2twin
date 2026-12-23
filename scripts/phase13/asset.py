@@ -115,4 +115,3 @@ if __name__ == "__main__":
         atlas = args.run / ("layout/rgb.png" if args.arm == "A" else "sources/H2_atlas.png")
         build(base, args.run / "layout/layout.npz", atlas, args.run / args.arm / "scene")
     verify(args.run, args.raw, args.arm, not args.verify)
-

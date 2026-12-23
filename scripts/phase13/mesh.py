@@ -61,4 +61,3 @@ class Mesh:
         rgb[~valid] = 0
         srgb = np.where(rgb <= .0031308, 12.92*rgb, 1.055*rgb**(1/2.4)-.055)
         return np.rint(np.clip(srgb, 0, 1)*255).astype("u1"), z, valid.astype(np.float32)
-
