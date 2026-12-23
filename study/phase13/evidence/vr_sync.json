@@ -1,0 +1,149 @@
+{
+  "state": "PASS",
+  "worker_preload_s": 3.9437053622677922,
+  "baseline_wall_s": 5.534394168294966,
+  "sync_simulation_wall_s": 7.337883771397173,
+  "timing_clock": "CLOCK_MONOTONIC (host and container)",
+  "frame_count": 2,
+  "frames": [
+    {
+      "tick": 412,
+      "request": {
+        "path": "/home/dongxianghong/projects/fly2twin_work/phase13_real2sim/vr/fr1_sync_001/requests/t0412.json",
+        "sha256": "c2c8f1e07df5b8294663a6ecc0052ee971ca0e5625f79a6291709fd8ec76150c",
+        "bytes": 265
+      },
+      "reply": {
+        "path": "/home/dongxianghong/projects/fly2twin_work/phase13_real2sim/vr/fr1_sync_001/replies/t0412.json",
+        "sha256": "8ad58fe131e1a855a857ed052c7150c9a2ce8fcd1ced40a351e29e5eefb90a5f",
+        "bytes": 2381
+      },
+      "image": {
+        "path": "/home/dongxianghong/projects/fly2twin_work/phase13_real2sim/vr/fr1_sync_001/replies/frames/t0412.png",
+        "sha256": "e9d7c1a1e6d8457e11791b33041fc9d2e985e78aafe685ec2ebe8505dddb9c03",
+        "bytes": 256478
+      },
+      "request_sha_match": true,
+      "reply_sha_match": true,
+      "image_sha_match": true,
+      "same_intrinsics_and_timestamp": true,
+      "timing_in_order": true,
+      "unchanged_tick_while_waiting": true,
+      "monotonic_ns": {
+        "request": 4752165229711187,
+        "worker_receive": 4752165233363308,
+        "render_complete": 4752165465243630,
+        "png_ready": 4752165552524144,
+        "receipt": 4752165553891511,
+        "next_step_begin": 4752165554081310,
+        "next_step_complete": 4752165557213467
+      },
+      "blocking_wait_ms": 324.18032400000004,
+      "worker_observation_ms": 231.88032199999998,
+      "worker_png_ms": 87.280514,
+      "c2w_max_abs_delta": 0.0,
+      "rgb_mae_dn": 0.0,
+      "different_pixels": 0,
+      "passed": true
+    },
+    {
+      "tick": 440,
+      "request": {
+        "path": "/home/dongxianghong/projects/fly2twin_work/phase13_real2sim/vr/fr1_sync_001/requests/t0440.json",
+        "sha256": "3592ef47d659d8190328d2fe31570f0170891b3e747b95d495ba952617320eb8",
+        "bytes": 266
+      },
+      "reply": {
+        "path": "/home/dongxianghong/projects/fly2twin_work/phase13_real2sim/vr/fr1_sync_001/replies/t0440.json",
+        "sha256": "5fab70cd9205093ab3ee1b42487d3f4570f5d4811c5a2ed44f9ff6c237caf36b",
+        "bytes": 2387
+      },
+      "image": {
+        "path": "/home/dongxianghong/projects/fly2twin_work/phase13_real2sim/vr/fr1_sync_001/replies/frames/t0440.png",
+        "sha256": "fbc85b131ccada5ef77cf20c219a75fc1cbd3e8c5d0aa5fde070a432ba34eb6a",
+        "bytes": 292499
+      },
+      "request_sha_match": true,
+      "reply_sha_match": true,
+      "image_sha_match": true,
+      "same_intrinsics_and_timestamp": true,
+      "timing_in_order": true,
+      "unchanged_tick_while_waiting": true,
+      "monotonic_ns": {
+        "request": 4752165627959773,
+        "worker_receive": 4752165628935941,
+        "render_complete": 4752165634034763,
+        "png_ready": 4752165718747961,
+        "receipt": 4752165719930570,
+        "next_step_begin": 4752165720128890,
+        "next_step_complete": 4752165723247171
+      },
+      "blocking_wait_ms": 91.970797,
+      "worker_observation_ms": 5.098822,
+      "worker_png_ms": 84.71319799999999,
+      "c2w_max_abs_delta": 0.0,
+      "rgb_mae_dn": 0.0,
+      "different_pixels": 0,
+      "passed": true
+    }
+  ],
+  "physical_run": {
+    "baseline": "PASS",
+    "actual": "PASS",
+    "criteria_same": true,
+    "assets_same": true,
+    "samples_baseline": 2408,
+    "samples_actual": 2408,
+    "actual_criteria": {
+      "phase6_native_route_pass": true,
+      "no_positive_nonsupport_normal_impulses": true,
+      "rest_at_goal": true,
+      "continuous_minimum_clearance": true,
+      "no_guard_stops": true,
+      "completed_all_waypoints": true,
+      "forward_drive_samples": true,
+      "distance_gate": true
+    }
+  },
+  "physical_output_comparison": {
+    "trajectory_tum_patrol.csv": {
+      "baseline": {
+        "path": "/home/dongxianghong/projects/fly2twin_work/phase13_real2sim/fr1/run_002/dry/trajectory_tum_patrol.csv",
+        "sha256": "0a2015359411246d2213b7877062574a4a1bdd24deb097934c81a07a8d20b59a",
+        "bytes": 2130362
+      },
+      "actual": {
+        "path": "/home/dongxianghong/projects/fly2twin_work/phase13_real2sim/vr/fr1_sync_001/execution/trajectory_tum_patrol.csv",
+        "sha256": "0a2015359411246d2213b7877062574a4a1bdd24deb097934c81a07a8d20b59a",
+        "bytes": 2130362
+      },
+      "sha_match": true
+    },
+    "rigid_link_poses.jsonl": {
+      "baseline": {
+        "path": "/home/dongxianghong/projects/fly2twin_work/phase13_real2sim/fr1/run_002/dry/rigid_link_poses.jsonl",
+        "sha256": "1e24fcd80edf7a179097250ec0de22ca85febe1665ea25cc4f611ca38babc1a7",
+        "bytes": 1600879
+      },
+      "actual": {
+        "path": "/home/dongxianghong/projects/fly2twin_work/phase13_real2sim/vr/fr1_sync_001/execution/rigid_link_poses.jsonl",
+        "sha256": "1e24fcd80edf7a179097250ec0de22ca85febe1665ea25cc4f611ca38babc1a7",
+        "bytes": 1600879
+      },
+      "sha_match": true
+    },
+    "contacts_tum_patrol.csv": {
+      "baseline": {
+        "path": "/home/dongxianghong/projects/fly2twin_work/phase13_real2sim/fr1/run_002/dry/contacts_tum_patrol.csv",
+        "sha256": "9f289d93c5f5dbd9c036c090f0fa5630044c76f54e836c88360559390ee40bc5",
+        "bytes": 6980681
+      },
+      "actual": {
+        "path": "/home/dongxianghong/projects/fly2twin_work/phase13_real2sim/vr/fr1_sync_001/execution/contacts_tum_patrol.csv",
+        "sha256": "9f289d93c5f5dbd9c036c090f0fa5630044c76f54e836c88360559390ee40bc5",
+        "bytes": 6980681
+      },
+      "sha_match": true
+    }
+  }
+}
