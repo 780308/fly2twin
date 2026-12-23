@@ -16,6 +16,13 @@ def attempts(root):
         if not doc["invocation"].startswith("python3 -m scripts.phase13 "):
             continue
         record = {k: doc[k] for k in FIELDS if k in doc}
+        if (doc.get("status")=="running" and (root/"ops/fr3_train_interrupted_001/status.json").exists()
+                and doc["id"]==read(root/"ops/fr3_train_interrupted_001/status.json")["id"]):
+            record.update(receipt_status="running",status="interrupted",shell_exit=143,stage_exit=None,
+                          last_logged_step=34700, restart_step=34500,
+                          snapshot="ops/fr3_train_interrupted_001/process.txt")
+        if doc["id"]=="1798022628784989891-resume":
+            record.update(shell_exit=0, note="Early pause predates explicit exit_code field")
         record["receipt"] = str(path.relative_to(root))
         record["head"] = doc["code"]["head"]
         record["dirty"] = bool(doc["code"]["changes"])

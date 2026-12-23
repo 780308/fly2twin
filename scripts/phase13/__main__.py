@@ -79,7 +79,9 @@ class AssetRun(Run):
         self.scene = manifest["scene"]
         self.route = args.route or manifest["route"]
         self.split = args.split or manifest.get("split", "dev")
-        self.settings = manifest.get("settings", {})
+        self.settings = dict(manifest.get("settings", {}))
+        if args.examples is not None:
+            self.settings["examples"] = args.examples
         self.attempt.update(scene=self.scene, route=self.route, split=self.split,
                             invocation=shlex.join(["python3", "-m", "scripts.phase13", *sys.argv[1:]]),
                             main_pid=os.getpid())
@@ -181,7 +183,17 @@ class AssetRun(Run):
                         if not ext.exists() and self.mode != "verify":
                             shutil.copytree(source, ext)
                         self.verify_extension()
+                    if stage.name.startswith("score_"):
+                        ckpt = "alexnet-owt-7be5be79.pth"
+                        digest_net = sha(Path(cfg["torch_home"])/"hub/checkpoints"/ckpt)
+                        calibration = sha(Path(cfg["metrics"])/"torchmetrics/functional/image/lpips_models/alex.pth")
+                        if (digest_net != "7be5be791159472b1fbf3c69796f7cb30dca7ad8466c2df70058c37116cdee02"
+                                or calibration != "df73285e35b22355a2df87cdb6b70b343713b667eddbda73e1977e0c860835c0"):
+                            raise ValueError("Score network weights differ from preregistered AlexNet and LPIPS")
+                        self.pre["dependencies"][ckpt] = digest_net
                     bindings = stage_inputs(stage, cfg, self.pre, digest)
+                    if stage.name.startswith("score_"):
+                        bindings["lpips_calibration"] = calibration
                     self.stage(stage, bindings)
                     if stage.name == self.through:
                         self.update("paused", stage=stage.name)
@@ -207,6 +219,8 @@ def main():
         else:
             p.add_argument("directory", type=Path)
         p.add_argument("--through")
+        p.add_argument("--examples", type=int, choices=range(1,21), metavar="1..20",
+                       help="Number of diagnostic worst views to list in the score report")
         p.add_argument("--route", choices=["A", "ABC"])
         p.add_argument("--split", choices=["dev", "confirm"])
     args = cli.parse_args()

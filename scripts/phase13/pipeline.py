@@ -49,3 +49,8 @@ def stages(run, raw, cfg, scene, route, split, settings):
         for source, parent in (("A","A"),("B","B"),("C","train")):
             yield py("motion_"+source, ("paired_physics","onboard",parent), "observe", source, "motion",
                      "--raw", raw, gpu=source=="C")
+    for group in ["dev"] + (["confirm"] if split == "confirm" and scene == "fr3" else []):
+        inputs = tuple(name for k in ("gallery", group) for name in
+                       ("poses_"+k, "real_"+k, k+"_A", k+"_B", k+"_C"))
+        yield py("score_"+group, inputs, "evaluation", group,
+                 "--examples", str(settings.get("examples", 3)))

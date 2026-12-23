@@ -35,3 +35,20 @@ flowchart LR
 **自测**　若把 20 个未知全部记成“判阻”，误封率会是多少？答为 (2+9)/14 = 78.6%。这衡量把未知变成停车命令的行为。原始表示的误封和拒判应保留两项。
 
 [下一页从一条路查错](06_case_study.md) · [学习目录](README.md)
+
+## 为什么 10/40 和 10/14 都要报
+
+[fr3 开发逐例](../visual/fr3_dev.csv) 有 5 种图库，各 40 个真实相机查询。photo 来自 96 张构建照片，A 与 B 是同一网格的两张不同图集，C 与 VR 来自同一个高斯文件。给检索进程的是独立打乱后的 N×480×640×3 个 8 位数。AlexNet 的 256×6×6 特征拉直成 9,216 维单位向量，内积大的排在前面。位姿只在排序完成后参与评分。看 [blind.py](../../../scripts/phase13/blind.py) 的 Extractor 与 rank，再看 [evaluation.py](../../../scripts/phase13/evaluation.py) 的 errors 与 join。感知距离采用 [Zhang 等，CVPR 2018](https://richzhang.github.io/PerceptualSimilarity/) 提出的特征比较思路，LPIPS 的 AlexNet 标定与检索特征的余弦分数作用不同。
+
+若候选相机中心相距 ≤0.50 m 且旋转差 ≤30°，它才算合格。dev_029 只有一个合格参考 g030，距离 0.445 m，角差 28.06°。A 首推 g033，角差只有 12.09°，却相距 0.685 m。第二名才是 g030。B、C 和 VR 均把 g030 排在首位。查看 first_five 和 eligible_count 两列即可区分排序错误与没有候选。
+
+```bash
+python3 - <<'PY'
+import csv
+a = [r for r in csv.DictReader(open('study/phase13/visual/fr3_dev.csv')) if r['arm']=='A']
+m = [r for r in a if r['matchable']=='True']
+print(len(a), len(m), sum(r['top1']=='True' for r in m), sum(r['top5']=='True' for r in a))
+PY
+```
+
+预期为 40、14、10、14。26 个相机没有同时合格的参考。只报 10/14 会高估可提供的服务，只报 10/40 又难以判断检索器能否从现有候选里选对。在 [fr1 开发逐例](../visual/fr1_dev.csv) 上，A/B/C 各 20/20。三个图库各 96 张的自查询均全部找回，打乱位姿标签后首位只中 2/20。这个旧场景对首位率已经失去区分能力。
