@@ -6,6 +6,8 @@
 
 [先看 20 秒影片](media/fr1_onboard.mp4) · [本地交互查看](replay/README.md) · [六章个人学习](learn/README.md) · [流程图](../../docs/pipeline/phase13_pipeline.md) · [复跑](reproduce.md) · [取回资产](artifacts.md)
 
+**离线阅读。** 取回服务器上的 `/home/dongxianghong/projects/fly2twin_work/phase13_real2sim/delivery/reading_001/Fly2Twin-Phase13.zip`，解压后打开 `Fly2Twin-Phase13/index.html`。包含影片、可切换的查询与路径、11 张矢量流程图和六章教材。[取回命令与校验方法](replay/README.md)
+
 [冻结协议](protocol.md) · [正式批](formal.md) · [确认前锁定](lock.md) · [主运行清单](runs.json) · [进度与失败](STATUS.md) · [独立复核](review.md)
 
 ## 验收

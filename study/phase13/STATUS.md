@@ -1,5 +1,7 @@
 # Phase XIII 进度与续接
 
+**本轮实验与独立复核已结束。** 结论见[验收表](README.md)。下文按北京时间保留当时状态，早期的待办应结合后续条目阅读。仅复查可先执行 `python3 -B -m scripts.phase13.lesson pixel`。无待恢复的训练或仿真。
+
 2026-12-23 18:34 北京时间启动。研究树 `/home/dongxianghong/projects/fly2twin_phase13_20261223`，从 `55a545b54e3a56cea9b88915226819f26c8ac7fc` 建立 `research/phase13-real2sim-assets-2026-12-23`。原树有五处跟踪改动和未跟踪计划等文件，保持不动。以原树当前约定分工，决策 gpt-6.3-astra xhigh，实施 gpt-6.2-sol xhigh，独立复核按原树 AGENTS.md 的 gpt-6.2-astra xhigh。发布只针对本轮分支。
 
 在仓库根执行，以下路径均相对 `W=/home/dongxianghong/projects/fly2twin_work/phase13_real2sim`。运行清单见 [runs.json](runs.json)。复接先读各 run 的 status.json、logs 和 state，核实 PID、开始时钟、容器和锁再恢复。故障保留首条错误和旧目录。
@@ -79,3 +81,10 @@ python3 -m scripts.phase13 run --scene fr1 --route A --root "$W"
 - `review/run_004` 独立从原始文件重算首页分母和七份归档，直接核对 104 个 tar 成员及九个迁移回执。第一次链接扫描时复核页还未生成。补齐后再次扫描 477 个本地引用和 7 个锚点，解码全部 100 张 WebP，均通过。
 - 根据复核者建议，`ops/handout_001` 将每一个已核验 tar 与来源、变更和校验信息合为[可单独取回的 ZIP](evidence/bundles.json)。A/B 的五个包均附 ROBOTIS 上游许可全文。回读七个 ZIP 所有成员并从复制的 fr3_A 外包再次完成隔离重开。
 - `ops/receipts_001` 初次收录 269 条辅助记录，补取四个有向几何进程的真实退出码后 `ops/receipts_002` 纳入前次汇总任务。[索引](evidence/operations.json)计 270 条，611 个文件。主清单新增原件摘要索引。下一步验证便携阅读包和最终远端。
+
+## 20:47–20:56　离线阅读、公开引用和发布核对
+
+- `ops/receipts_003` 只清理两个封装脚本的尾随空行后，独立生成七份 ZIP 逐份对比，SHA-256 全部相同。随库 [辅助快照](evidence/operations.json) 增加第二次索引的日志，共 271 条进程回执、618 份文件。此后的阅读包与发布记录见 [runs.json](runs.json) 的 `final.release`。远端研究页已核对至 `3835d69`。
+- `ops/book_001` 在新目录验证五条练习和交互页。扩大到所有 HTML 后，`ops/bookcheck_001` 碰到早期源码模板引用未随包交付的历史媒体。改为只取当前流程直接引用的旧代码和必要原件。`ops/book_002` 测试选择器对全角空格匹配失败，按可访问名称规范化空白后 `ops/bookcheck_002` 双端通过。`ops/book_003` 增加移动端原图大小展示和滚动检查，再跑 36 页与 5 个练习，全部通过。阅读包是 Git 快照，完整实验仍需服务器原始输入和运行环境。
+- `ops/links_001` 对 72 个外部引用分组。31 个固定源文件或目录从本地精确版本读取，另查 GitHub 文件和分支，行号均在文件内。其他站点去重后 23 个页面或文件地址 HEAD 返回 200。`ops/fragments_001` 查证两个网页锚点，机器人目录 API 请求失败，`ops/fragments_002` 直接访问固定版网页 200，核实三组网格路径。Apache 文本与 URDF 的 Git 对象与上游一致。
+- [研究结论](README.md)保持 A 默认、C 可选、B 与 D 对照，D 准入只提示。新房间不能支持低视点定位或长程实机安全结论。最终快照的生成与解压检查保存至 `ops/book_release_001`，取回方式见[阅读包手册](replay/README.md)，远端每次核对以 `ops/preflight_001/remote_<提交前七位>.txt` 为据。

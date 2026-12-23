@@ -2950,6 +2950,24 @@
       "icl": "icl/run_001"
     },
     "issue_log": "STATUS.md",
-    "next_read_only": "python3 -B -m scripts.phase13.lesson pixel"
+    "next_read_only": "python3 -B -m scripts.phase13.lesson pixel",
+    "release": {
+      "server_directory": "delivery/reading_001",
+      "entry": "Fly2Twin-Phase13/index.html",
+      "zip_file": "Fly2Twin-Phase13.zip",
+      "receipt": "delivery/reading_001/summary.json",
+      "test": "ops/book_release_001",
+      "status_file": "ops/book_release_001/exit",
+      "offline_checked": "ops/book_release_001/reader/reader.json",
+      "viewer": "ops/book_release_001/browser/checks.json",
+      "preliminary": "ops/book_003/export/summary.json",
+      "public_links": "ops/links_001",
+      "anchors": [
+        "ops/fragments_001",
+        "ops/fragments_002"
+      ],
+      "original_runs": "evidence/operations.json",
+      "final_remote": "ops/preflight_001/remote_<7-digit-commit>.txt"
+    }
   }
 }

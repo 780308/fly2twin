@@ -14,6 +14,10 @@
 
 ## 第十三阶段 · [室内仿真资产、实测对照与学习路径](study/phase13/README.md)
 
+两间真实房间做图像检索，一间合成客厅提供独立几何参照。先用照片网格和实测碰撞面交付场景，有额外画质需求时接入完整高斯。
+
+[20 秒同刻对照片](study/phase13/media/fr1_onboard.mp4) · [离线查看与取回](study/phase13/replay/README.md) · [服务器复跑](study/phase13/reproduce.md) · [六章个人学习](study/phase13/learn/README.md)
+
 ## TUM 实测 RGB-D → Isaac Sim 5
 
 **[在已配置服务器上一条命令复跑](study/phase12/reproduce.md)** · [观看原生轮驱和同帧对照](https://780308.github.io/fly2twin/showcase/phase12/) · [结题报告与适用范围](study/phase12/README.md)

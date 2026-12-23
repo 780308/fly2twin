@@ -23,3 +23,40 @@ NODE="$BASE/fly2twin_work/environment/native/lib/python3.11/site-packages/nodejs
 [浏览器实测](checks.json) 在断网模式用 Chromium 131，以 1320×950、390×844 两个视口启动，验证影片有画面、5 处定位、播放推进、切页暂停、3 个确认增益样本、26 个开发无候选、空筛选、100 个相机、12 个深度例与全部 192 条路径。桌面检查额外解码全部 WebP。首次检查要求网页读取跨文件视频像素，浏览器按本地文件隔离规则拒绝。改为从测试驱动取得屏幕截图验证画面，保留默认隔离。测试与原始影像均未启用网络服务。屏幕证据在 `ops/browser_002/browser`。
 
 [回到研究结论](../README.md)
+
+## 可直接阅读的整包
+
+服务器目录为 `/home/dongxianghong/projects/fly2twin_work/phase13_real2sim/delivery/reading_001`。一并取回 `Fly2Twin-Phase13.zip` 和 `SHA256SUMS`。解压后双击 **`Fly2Twin-Phase13/index.html`**。首页可以播放、按机位找画面、选择一条路径，或进入六章课程。流程图上方可勾选按原尺寸展开。离线页中的外部论文与上游代码链接仅在主动点击时需要联网。
+
+```bash
+# 在有权访问服务器的工作站新目录中运行
+set -euo pipefail
+: "${HOST:?请先设置服务器 SSH 别名}"
+d=/home/dongxianghong/projects/fly2twin_work/phase13_real2sim/delivery/reading_001
+rsync -avP "$HOST:$d/Fly2Twin-Phase13.zip" "$HOST:$d/SHA256SUMS" .
+sha256sum -c SHA256SUMS
+unzip Fly2Twin-Phase13.zip
+cd Fly2Twin-Phase13
+sha256sum --quiet -c SHA256SUMS
+python3 -B -m scripts.phase13.lesson pixel
+```
+
+`REVISION.txt` 是 Git 快照，外层 `summary.json` 记录 ZIP 大小和 SHA。此阅读包包含原始 Markdown、公开轻量证据、相关代码、影片、预渲染的 SVG 和独立 HTML 阅读页。大文件见[服务器资产说明](../artifacts.md)。阅读包仅供查看与五个短练习。完整实验需要研究仓库、Git 历史、输入和既有环境。
+
+### 服务器重建与断网检查
+
+在[手册第 2 节](../reproduce.md)的变量基础上，使用本机现有 Python-Markdown、Node、Playwright 和 VS Code 的 Mermaid 模块。`MER` 为已验证的扩展目录，扩展升级后需重新定位到含单个 `mermaid.core-*.js` 文件和依赖的同一目录。渲染时模块请求由 Playwright 从本地文件满足，包内只交付图和项目自行编写的查看逻辑。使用已提交的代码和正文。
+
+```bash
+export NODE_PATH="$BASE/fly2twin_work/progress/.browser/node_modules"
+export CHROME="$BASE/fly2twin_work/progress/.browser/cft/chrome-headless-shell-linux64/chrome-headless-shell"
+export NODE="$BASE/fly2twin_work/environment/native/lib/python3.11/site-packages/nodejs_wheel/bin/node"
+export MER="$HOME/.vscode-server/bin/88e44fa0e00b08f7758b4f6d05632e4fd5e4df6f/extensions/markdown-language-features/markdown-editor-out"
+"$PY" -B -m scripts.phase13.reader --out "$work/export" --revision HEAD
+unzip -q "$work/export/Fly2Twin-Phase13.zip" -d "$work/unpacked"
+copy="$work/unpacked/Fly2Twin-Phase13"
+"$NODE" scripts/phase13/reader/check.cjs "$copy" "$work/page_test"
+(cd "$copy" && "$NODE" scripts/phase13/replay_check.cjs "$work/player_test")
+```
+
+预验 `ops/book_003` 从提交 `3835d69` 的材料制作，断网检查 36 页、11 张预渲染图、64 张表，两个视口分别检查 1,527 个本地资源或链接和 49 个锚点。第 2 章图宽从 306 px 展开至 1,520 px 后可滚至右端。最终正文增加本节，实际计数请看 `ops/book_release_001/reader/reader.json`。[查看器生成](../../../scripts/phase13/reader/__main__.py) · [浏览器核验](../../../scripts/phase13/reader/check.cjs)

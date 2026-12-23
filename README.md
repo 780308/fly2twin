@@ -14,6 +14,10 @@ Incremental drone reconstruction · Interactive digital twin · Differentiable v
 
 ## Phase XIII · [Real2Sim assets, tests and hands-on lessons](study/phase13/README.md)
 
+Three rooms, two real-world image retrieval tests and a separate synthetic geometry reference. Start with the photo mesh and measured collision surfaces. Add a Gaussian camera for RGB when the budget permits.
+
+[20-second same-pose replay](study/phase13/media/fr1_onboard.mp4) · [Offline viewer](study/phase13/replay/README.md) · [Reproduce on the server](study/phase13/reproduce.md) · [Six practical lessons](study/phase13/learn/README.md)
+
 ## TUM RGB-D → Isaac Sim 5
 
 **[Run the complete pipeline on the configured server](study/phase12/reproduce.md)** · [Watch the patrol and paired replay](https://780308.github.io/fly2twin/showcase/phase12/) · [Results and limits](study/phase12/README.md)
