@@ -143,7 +143,7 @@ def write_table(out, rows):
                "grid_path_body_length_m", "external_path", "external_path_length_m", "external_direct_segment",
                "external_path_common_sweep_body")
     with out.open("x", newline="") as stream:
-        writer = csv.writer(stream)
+        writer = csv.writer(stream, lineterminator="\n")
         writer.writerow(columns)
         for row in rows:
             physical = row["fixed_segment"]

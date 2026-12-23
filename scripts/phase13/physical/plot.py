@@ -28,7 +28,7 @@ def plot(run, evidence_path, out, cases):
     grid = ObservationMap.read(run / frozen["construction_map"])
     if not cases:
         raise ValueError("Select at least one evaluated case")
-    fig, axs = plt.subplots(ceil(len(cases) / 2), 2, figsize=(10.2, 4.7 * ceil(len(cases) / 2)), squeeze=False)
+    fig, axs = plt.subplots(ceil(len(cases) / 2), 2, figsize=(11.2, 4.8 * ceil(len(cases) / 2)), squeeze=False)
     extents = np.r_[grid.origin, grid.origin + grid.cell * np.array(grid.state.shape)][[0, 2, 1, 3]]
     colors = ["#b4b9be", "#e7ecdc", "#42352d"]
     drawn_labels = set()
@@ -59,14 +59,15 @@ def plot(run, evidence_path, out, cases):
                 nearest.append(contact["surface_xy_m"])
                 drawn_labels.add(color)
         grid_state = row["fixed_segment"]["grid"]["body"]["status"]
-        second_line = [f"USD with margin {raw['with_margin']['status']}"]
+        second_line = [f"USD + margin {raw['with_margin']['status']}"]
         if truth.get("execution") == "EXECUTED":
-            second_line.append(f"Reference {truth['status']}")
-        if routes["external"]["status"] != "NOT_EXECUTED":
-            second_line.append(f"D {routes['external']['status']}")
-        axis.set(title=f"{case}  |  Grid {grid_state}  |  USD {raw['body']['status']}\n"
-                       + "   ·   ".join(second_line),
-                 xlabel="World X (m)", ylabel="World Y (m)", aspect="equal")
+            second_line.append(f"GT {truth['status']}")
+        external_state = routes["external"]["status"]
+        if external_state != "NOT_EXECUTED":
+            second_line.append("D path" if external_state == "PATH_FOUND" else "D no path")
+        axis.set_title(f"{case}  |  Grid {grid_state}  |  USD {raw['body']['status']}\n" + "  ·  ".join(second_line),
+                       fontsize=10)
+        axis.set(xlabel="World X (m)", ylabel="World Y (m)", aspect="equal")
         xmin, ymin, xmax, ymax = line.buffer(RADIUS + MARGIN).bounds
         for sx, sy in nearest:
             xmin, xmax = min(xmin, sx), max(xmax, sx)
@@ -86,8 +87,8 @@ def plot(run, evidence_path, out, cases):
                                               ("#b12d28", ":", "Nearest USD surface"),
                                               ("#4058a0", ":", "Nearest reference surface"))
                   if color in drawn_labels)
-    fig.legend(handles=legend, loc="lower center", ncols=3, fontsize=9)
-    fig.tight_layout(rect=(0, .065, 1, 1))
+    fig.legend(handles=legend, loc="lower center", ncols=4, fontsize=8.5)
+    fig.tight_layout(rect=(0, .10 if len(cases) > 2 else .16, 1, 1))
     out.parent.mkdir(parents=True, exist_ok=True)
     fig.savefig(out, dpi=175)
     plt.close(fig)
