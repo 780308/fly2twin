@@ -1,0 +1,189 @@
+{
+  "status": "PASS",
+  "scene": "fr1",
+  "dataset": "/home/dongxianghong/projects/fly2twin_work/phase13_real2sim/habitat/run_001/tum_package/fr1.scene_dataset_config.json",
+  "views": "/home/dongxianghong/projects/fly2twin_work/phase13_real2sim/habitat/run_001/tum_package/cameras.json",
+  "K": [
+    [
+      420.0,
+      0.0,
+      319.5
+    ],
+    [
+      0.0,
+      420.0,
+      239.5
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "camera_resolution_hw": [
+    480,
+    640
+  ],
+  "horizontal_fov_deg": 74.60789655596686,
+  "camera_height_above_agent_m": 0.0,
+  "near_m": 0.05,
+  "far_m": 10.0,
+  "sensor_calls": 3,
+  "simulator_startup_s": 7.0720554003492,
+  "metrics": {
+    "rgb_changed_pixels": 288985,
+    "rgb_restored_pixels_different": 0,
+    "depth_changed_pixels": 304076,
+    "depth_restored_pixels_different": 0
+  },
+  "checks": {
+    "rgb_changed_after_turn": true,
+    "rgb_exact_after_restore": true,
+    "depth_positive_in_all_frames": true,
+    "depth_changed_after_turn": true,
+    "depth_within_10um_after_restore": true
+  },
+  "frames": [
+    {
+      "position_y_up_m": [
+        -1.4437182289111468,
+        0.18000886365063876,
+        0.762395448391888
+      ],
+      "rotation_wxyz": [
+        0.9732401728890675,
+        2.6856103104484106e-05,
+        -0.2297902616900432,
+        2.80362148418921e-05
+      ],
+      "sensor_poses": {
+        "depth": {
+          "position_y_up_m": [
+            -1.4437181949615479,
+            0.18000885844230652,
+            0.762395441532135
+          ],
+          "rotation_wxyz": [
+            0.9732401967048645,
+            2.6856103431782685e-05,
+            -0.22979025542736053,
+            2.803621464408934e-05
+          ]
+        },
+        "rgb": {
+          "position_y_up_m": [
+            -1.4437181949615479,
+            0.18000885844230652,
+            0.762395441532135
+          ],
+          "rotation_wxyz": [
+            0.9732401967048645,
+            2.6856103431782685e-05,
+            -0.22979025542736053,
+            2.803621464408934e-05
+          ]
+        }
+      },
+      "rgb": "t0412_rgb.png",
+      "depth_m": "t0412_depth_m.npy",
+      "depth_valid_positive_pixels": 303906,
+      "depth_median_m": 1.2564417123794556,
+      "depth_dtype": "float32",
+      "get_sensor_observations_s": 0.007752120494842529
+    },
+    {
+      "position_y_up_m": [
+        -1.4330260944121034,
+        0.1800040989296928,
+        0.7410197458728047
+      ],
+      "rotation_wxyz": [
+        0.9732505532928791,
+        1.4194267638111444e-05,
+        -0.22974629547725878,
+        5.301283032699133e-06
+      ],
+      "sensor_poses": {
+        "depth": {
+          "position_y_up_m": [
+            -1.4330260753631592,
+            0.18000410497188568,
+            0.7410197257995605
+          ],
+          "rotation_wxyz": [
+            0.9732505679130554,
+            1.4194267350831069e-05,
+            -0.22974629700183868,
+            5.301283181324834e-06
+          ]
+        },
+        "rgb": {
+          "position_y_up_m": [
+            -1.4330260753631592,
+            0.18000410497188568,
+            0.7410197257995605
+          ],
+          "rotation_wxyz": [
+            0.9732505679130554,
+            1.4194267350831069e-05,
+            -0.22974629700183868,
+            5.301283181324834e-06
+          ]
+        }
+      },
+      "rgb": "t0440_rgb.png",
+      "depth_m": "t0440_depth_m.npy",
+      "depth_valid_positive_pixels": 304009,
+      "depth_median_m": 1.2303012609481812,
+      "depth_dtype": "float32",
+      "get_sensor_observations_s": 0.003472397103905678
+    },
+    {
+      "position_y_up_m": [
+        -1.4437182289111468,
+        0.18000886365063876,
+        0.762395448391888
+      ],
+      "rotation_wxyz": [
+        0.9732401728890675,
+        2.6856103104484106e-05,
+        -0.2297902616900432,
+        2.80362148418921e-05
+      ],
+      "sensor_poses": {
+        "depth": {
+          "position_y_up_m": [
+            -1.4437181949615479,
+            0.18000885844230652,
+            0.762395441532135
+          ],
+          "rotation_wxyz": [
+            0.9732401967048645,
+            2.6856103431782685e-05,
+            -0.22979025542736053,
+            2.803621464408934e-05
+          ]
+        },
+        "rgb": {
+          "position_y_up_m": [
+            -1.4437181949615479,
+            0.18000885844230652,
+            0.762395441532135
+          ],
+          "rotation_wxyz": [
+            0.9732401967048645,
+            2.6856103431782685e-05,
+            -0.22979025542736053,
+            2.803621464408934e-05
+          ]
+        }
+      },
+      "rgb": "restored_rgb.png",
+      "depth_m": "restored_depth_m.npy",
+      "depth_valid_positive_pixels": 303906,
+      "depth_median_m": 1.2564417123794556,
+      "depth_dtype": "float32",
+      "get_sensor_observations_s": 0.0035246023908257484
+    }
+  ]
+}

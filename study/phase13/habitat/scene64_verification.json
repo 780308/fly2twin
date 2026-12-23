@@ -1,0 +1,34 @@
+{
+  "status": "PASS",
+  "verified": [
+    {
+      "id": "episode_0",
+      "published_length_m": 1.0408830642700195,
+      "actual_length_m": 1.0408830642700195
+    },
+    {
+      "id": "episode_1",
+      "published_length_m": 2.874709129333496,
+      "actual_length_m": 2.874709129333496
+    }
+  ],
+  "lifted_goal": {
+    "id": "episode_0_goal_lifted_10m",
+    "start_navigable": true,
+    "goal_navigable": false,
+    "start_island": 0,
+    "goal_island": -1,
+    "snapped_start": [
+      0.004572181962430477,
+      -0.06988775730133057,
+      -0.8604185581207275
+    ],
+    "snapped_goal": null,
+    "snap_start_distance_m": 0.0,
+    "snap_goal_distance_m": null,
+    "official_find_path": false,
+    "official_geodesic_distance_m": null,
+    "official_waypoints": [],
+    "direct_step_endpoint": null
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "status": "PASS",
+  "scene": "scene64",
+  "dataset": "/home/dongxianghong/projects/fly2twin_work/phase13_real2sim/habitat/run_001/sample/scene64.scene_dataset_config.json",
+  "episode": "0",
+  "camera_resolution_hw": [
+    240,
+    320
+  ],
+  "horizontal_fov_deg": 90.0,
+  "camera_height_above_agent_m": 0.65,
+  "sensor_calls": 3,
+  "simulator_startup_s": 1.0421599270775914,
+  "metrics": {
+    "rgb_changed_pixels": 76739,
+    "rgb_restored_pixels_different": 0,
+    "depth_changed_pixels": 76796,
+    "depth_restored_pixels_different": 0
+  },
+  "checks": {
+    "rgb_changed_after_turn": true,
+    "rgb_exact_after_restore": true,
+    "depth_positive_in_all_frames": true,
+    "depth_changed_after_turn": true,
+    "depth_within_10um_after_restore": true
+  },
+  "frames": [
+    {
+      "position_y_up_m": [
+        0.004572181962430477,
+        -0.06988775730133057,
+        -0.8604185581207275
+      ],
+      "rotation_wxyz": [
+        0.7976985131012766,
+        0.0,
+        0.6030564502565349,
+        0.0
+      ],
+      "rgb": "initial_rgb.png",
+      "depth_m": "initial_depth_m.npy",
+      "depth_valid_positive_pixels": 76800,
+      "depth_median_m": 1.0050039291381836,
+      "depth_dtype": "float32",
+      "get_sensor_observations_s": 0.006219531409442425
+    },
+    {
+      "position_y_up_m": [
+        0.004572181962430477,
+        -0.06988775730133057,
+        -0.8604185581207275
+      ],
+      "rotation_wxyz": [
+        0.6144351007985996,
+        0.0,
+        0.7889673674535689,
+        0.0
+      ],
+      "rgb": "turn_30deg_rgb.png",
+      "depth_m": "turn_30deg_depth_m.npy",
+      "depth_valid_positive_pixels": 76800,
+      "depth_median_m": 0.9643117189407349,
+      "depth_dtype": "float32",
+      "get_sensor_observations_s": 0.0010170573368668556
+    },
+    {
+      "position_y_up_m": [
+        0.004572181962430477,
+        -0.06988775730133057,
+        -0.8604185581207275
+      ],
+      "rotation_wxyz": [
+        0.7976985131012766,
+        0.0,
+        0.6030564502565349,
+        0.0
+      ],
+      "rgb": "restored_rgb.png",
+      "depth_m": "restored_depth_m.npy",
+      "depth_valid_positive_pixels": 76800,
+      "depth_median_m": 1.0050039291381836,
+      "depth_dtype": "float32",
+      "get_sensor_observations_s": 0.0011061765253543854
+    }
+  ]
+}

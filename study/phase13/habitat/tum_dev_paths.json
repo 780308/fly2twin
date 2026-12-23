@@ -1,0 +1,2540 @@
+{
+  "schema_version": 1,
+  "frame": "Z_UP_m",
+  "split": "dev",
+  "path_policy": "official_find_path and both original endpoints pass isNavigable",
+  "max_vertical_endpoint_delta_m": 0.02,
+  "max_direct_lateral_error_m": 0.01,
+  "navmesh_area_m2": 3.7920002937316895,
+  "island_count": 4,
+  "paths": [
+    {
+      "id": "s1-01",
+      "group": "distance_lt_radius",
+      "split": "dev",
+      "start": [
+        -0.3249999999999993,
+        -0.3250000000000002,
+        0.0
+      ],
+      "goal": [
+        -0.3249999999999993,
+        0.07500000000000018,
+        0.0
+      ],
+      "unknown_boundary_in_construction": true,
+      "centerline_distance_to_uninflated_occupied_cells_m": 0.025,
+      "start_navigable": true,
+      "goal_navigable": false,
+      "start_island": 2,
+      "goal_island": 2,
+      "snapped_start": [
+        -0.32499998807907104,
+        -0.32499998807907104,
+        0.009999999776482582
+      ],
+      "snapped_goal": [
+        -0.32499998807907104,
+        -0.029999971389770508,
+        0.009999999776482582
+      ],
+      "snap_start_distance_m": 0.009999999776482582,
+      "snap_goal_distance_m": 0.10547509044408798,
+      "official_find_path": true,
+      "official_geodesic_distance_m": 0.295169472694397,
+      "official_waypoints": [
+        [
+          -0.32499998807907104,
+          -0.32499998807907104,
+          0.0
+        ],
+        [
+          -0.32499998807907104,
+          -0.029999971389770508,
+          0.009999999776482582
+        ]
+      ],
+      "direct_step_endpoint": null,
+      "reachable": false,
+      "waypoints": [],
+      "length_m": null,
+      "direct_segment_reachable": false
+    },
+    {
+      "id": "s1-02",
+      "group": "distance_lt_radius",
+      "split": "dev",
+      "start": [
+        -0.024999999999999467,
+        -0.27499999999999947,
+        0.0
+      ],
+      "goal": [
+        -0.024999999999999467,
+        0.125,
+        0.0
+      ],
+      "unknown_boundary_in_construction": true,
+      "centerline_distance_to_uninflated_occupied_cells_m": 0.07500000000000001,
+      "start_navigable": false,
+      "goal_navigable": false,
+      "start_island": 2,
+      "goal_island": 2,
+      "snapped_start": [
+        -0.12237724661827087,
+        -0.19385245442390442,
+        0.009999999776482582
+      ],
+      "snapped_goal": [
+        -0.025000005960464478,
+        0.09000015258789062,
+        0.009999999776482582
+      ],
+      "snap_start_distance_m": 0.1271505206823349,
+      "snap_goal_distance_m": 0.03640040010213852,
+      "official_find_path": true,
+      "official_geodesic_distance_m": 0.300091028213501,
+      "official_waypoints": [
+        [
+          -0.12237724661827087,
+          -0.19385245442390442,
+          0.009999999776482582
+        ],
+        [
+          -0.025000005960464478,
+          0.09000015258789062,
+          0.009999999776482582
+        ]
+      ],
+      "direct_step_endpoint": null,
+      "reachable": false,
+      "waypoints": [],
+      "length_m": null,
+      "direct_segment_reachable": false
+    },
+    {
+      "id": "s1-04",
+      "group": "distance_lt_radius",
+      "split": "dev",
+      "start": [
+        -0.9249999999999998,
+        1.9750000000000005,
+        0.0
+      ],
+      "goal": [
+        -0.5249999999999995,
+        1.9750000000000005,
+        0.0
+      ],
+      "unknown_boundary_in_construction": true,
+      "centerline_distance_to_uninflated_occupied_cells_m": 0.0,
+      "start_navigable": true,
+      "goal_navigable": false,
+      "start_island": 0,
+      "goal_island": 0,
+      "snapped_start": [
+        -0.925000011920929,
+        1.975000023841858,
+        0.009999999776482582
+      ],
+      "snapped_goal": [
+        -0.8325002193450928,
+        1.975000023841858,
+        0.009999999776482582
+      ],
+      "snap_start_distance_m": 0.009999999776482582,
+      "snap_goal_distance_m": 0.30766281485557556,
+      "official_find_path": true,
+      "official_geodesic_distance_m": 0.09303876012563705,
+      "official_waypoints": [
+        [
+          -0.925000011920929,
+          1.975000023841858,
+          0.0
+        ],
+        [
+          -0.8325002193450928,
+          1.975000023841858,
+          0.009999999776482582
+        ]
+      ],
+      "direct_step_endpoint": null,
+      "reachable": false,
+      "waypoints": [],
+      "length_m": null,
+      "direct_segment_reachable": false
+    },
+    {
+      "id": "s1-05",
+      "group": "distance_lt_radius",
+      "split": "dev",
+      "start": [
+        -1.6749999999999998,
+        -2.5250000000000004,
+        0.0
+      ],
+      "goal": [
+        -1.6749999999999998,
+        -2.125,
+        0.0
+      ],
+      "unknown_boundary_in_construction": true,
+      "centerline_distance_to_uninflated_occupied_cells_m": 0.0,
+      "start_navigable": true,
+      "goal_navigable": true,
+      "start_island": 2,
+      "goal_island": 2,
+      "snapped_start": [
+        -1.6749999523162842,
+        -2.5250000953674316,
+        0.009999999776482582
+      ],
+      "snapped_goal": [
+        -1.6749999523162842,
+        -2.125,
+        0.009999999776482582
+      ],
+      "snap_start_distance_m": 0.009999999776482582,
+      "snap_goal_distance_m": 0.009999999776482582,
+      "official_find_path": true,
+      "official_geodesic_distance_m": 0.40000009536743164,
+      "official_waypoints": [
+        [
+          -1.6749999523162842,
+          -2.5250000953674316,
+          0.0
+        ],
+        [
+          -1.6749999523162842,
+          -2.125,
+          0.0
+        ]
+      ],
+      "direct_step_endpoint": [
+        -1.6749999523162842,
+        -2.125,
+        0.009999999776482582
+      ],
+      "reachable": true,
+      "waypoints": [
+        [
+          -1.6749999523162842,
+          -2.5250000953674316,
+          0.0
+        ],
+        [
+          -1.6749999523162842,
+          -2.125,
+          0.0
+        ]
+      ],
+      "length_m": 0.40000009536743164,
+      "direct_segment_reachable": true
+    },
+    {
+      "id": "s1-07",
+      "group": "distance_lt_radius",
+      "split": "dev",
+      "start": [
+        -1.4249999999999998,
+        -2.075,
+        0.0
+      ],
+      "goal": [
+        -1.0249999999999995,
+        -2.075,
+        0.0
+      ],
+      "unknown_boundary_in_construction": true,
+      "centerline_distance_to_uninflated_occupied_cells_m": 0.025,
+      "start_navigable": true,
+      "goal_navigable": false,
+      "start_island": 2,
+      "goal_island": 2,
+      "snapped_start": [
+        -1.4249999523162842,
+        -2.075000047683716,
+        0.009999999776482582
+      ],
+      "snapped_goal": [
+        -1.072500228881836,
+        -2.049999713897705,
+        0.009999999776482582
+      ],
+      "snap_start_distance_m": 0.009999999776482582,
+      "snap_goal_distance_m": 0.05460119619965553,
+      "official_find_path": true,
+      "official_geodesic_distance_m": 0.37003666162490845,
+      "official_waypoints": [
+        [
+          -1.4249999523162842,
+          -2.075000047683716,
+          0.0
+        ],
+        [
+          -1.2725000381469727,
+          -2.0099997520446777,
+          0.009999999776482582
+        ],
+        [
+          -1.1725001335144043,
+          -2.0299997329711914,
+          0.009999999776482582
+        ],
+        [
+          -1.072500228881836,
+          -2.049999713897705,
+          0.009999999776482582
+        ]
+      ],
+      "direct_step_endpoint": null,
+      "reachable": false,
+      "waypoints": [],
+      "length_m": null,
+      "direct_segment_reachable": false
+    },
+    {
+      "id": "s1-08",
+      "group": "distance_lt_radius",
+      "split": "dev",
+      "start": [
+        -1.7749999999999995,
+        1.9750000000000005,
+        0.0
+      ],
+      "goal": [
+        -1.7749999999999995,
+        2.375000000000001,
+        0.0
+      ],
+      "unknown_boundary_in_construction": true,
+      "centerline_distance_to_uninflated_occupied_cells_m": 0.0,
+      "start_navigable": false,
+      "goal_navigable": false,
+      "start_island": 0,
+      "goal_island": 0,
+      "snapped_start": [
+        -1.5888746976852417,
+        1.9661369323730469,
+        0.009999999776482582
+      ],
+      "snapped_goal": [
+        -1.6125001907348633,
+        2.4100000858306885,
+        0.009999999776482582
+      ],
+      "snap_start_distance_m": 0.1866043210029602,
+      "snap_goal_distance_m": 0.16652683913707733,
+      "official_find_path": true,
+      "official_geodesic_distance_m": 0.4519560933113098,
+      "official_waypoints": [
+        [
+          -1.5888746976852417,
+          1.9661369323730469,
+          0.009999999776482582
+        ],
+        [
+          -1.572500228881836,
+          2.309999942779541,
+          0.009999999776482582
+        ],
+        [
+          -1.6125001907348633,
+          2.4100000858306885,
+          0.009999999776482582
+        ]
+      ],
+      "direct_step_endpoint": null,
+      "reachable": false,
+      "waypoints": [],
+      "length_m": null,
+      "direct_segment_reachable": false
+    },
+    {
+      "id": "s1-10",
+      "group": "distance_lt_radius",
+      "split": "dev",
+      "start": [
+        1.5750000000000002,
+        -0.07500000000000018,
+        0.0
+      ],
+      "goal": [
+        1.5750000000000002,
+        0.3250000000000002,
+        0.0
+      ],
+      "unknown_boundary_in_construction": true,
+      "centerline_distance_to_uninflated_occupied_cells_m": 0.0,
+      "start_navigable": false,
+      "goal_navigable": false,
+      "start_island": 3,
+      "goal_island": 3,
+      "snapped_start": [
+        1.4805145263671875,
+        -0.13169120252132416,
+        0.009999999776482582
+      ],
+      "snapped_goal": [
+        1.4674997329711914,
+        -0.1099998950958252,
+        0.009999999776482582
+      ],
+      "snap_start_distance_m": 0.11064088344573975,
+      "snap_goal_distance_m": 0.44819775223731995,
+      "official_find_path": true,
+      "official_geodesic_distance_m": 0.025296198204159737,
+      "official_waypoints": [
+        [
+          1.4805145263671875,
+          -0.13169120252132416,
+          0.009999999776482582
+        ],
+        [
+          1.4674997329711914,
+          -0.1099998950958252,
+          0.009999999776482582
+        ]
+      ],
+      "direct_step_endpoint": null,
+      "reachable": false,
+      "waypoints": [],
+      "length_m": null,
+      "direct_segment_reachable": false
+    },
+    {
+      "id": "s1-11",
+      "group": "distance_lt_radius",
+      "split": "dev",
+      "start": [
+        -1.1249999999999991,
+        1.6250000000000009,
+        0.0
+      ],
+      "goal": [
+        -1.1249999999999991,
+        2.0249999999999995,
+        0.0
+      ],
+      "unknown_boundary_in_construction": true,
+      "centerline_distance_to_uninflated_occupied_cells_m": 0.025,
+      "start_navigable": true,
+      "goal_navigable": true,
+      "start_island": 0,
+      "goal_island": 0,
+      "snapped_start": [
+        -1.125,
+        1.625,
+        0.009999999776482582
+      ],
+      "snapped_goal": [
+        -1.125,
+        2.0250000953674316,
+        0.009999999776482582
+      ],
+      "snap_start_distance_m": 0.009999999776482582,
+      "snap_goal_distance_m": 0.009999999776482582,
+      "official_find_path": true,
+      "official_geodesic_distance_m": 0.40000009536743164,
+      "official_waypoints": [
+        [
+          -1.125,
+          1.625,
+          0.0
+        ],
+        [
+          -1.125,
+          2.0250000953674316,
+          0.0
+        ]
+      ],
+      "direct_step_endpoint": [
+        -1.125,
+        2.0250000953674316,
+        0.009999999776482582
+      ],
+      "reachable": true,
+      "waypoints": [
+        [
+          -1.125,
+          1.625,
+          0.0
+        ],
+        [
+          -1.125,
+          2.0250000953674316,
+          0.0
+        ]
+      ],
+      "length_m": 0.40000009536743164,
+      "direct_segment_reachable": true
+    },
+    {
+      "id": "s1-13",
+      "group": "distance_lt_radius",
+      "split": "dev",
+      "start": [
+        -2.175,
+        -1.1749999999999998,
+        0.0
+      ],
+      "goal": [
+        -2.5749999999999993,
+        -1.1749999999999998,
+        0.0
+      ],
+      "unknown_boundary_in_construction": true,
+      "centerline_distance_to_uninflated_occupied_cells_m": 0.0,
+      "start_navigable": false,
+      "goal_navigable": false,
+      "start_island": 2,
+      "goal_island": 2,
+      "snapped_start": [
+        -2.0525002479553223,
+        -1.3299999237060547,
+        0.009999999776482582
+      ],
+      "snapped_goal": [
+        -2.0525002479553223,
+        -1.3299999237060547,
+        0.009999999776482582
+      ],
+      "snap_start_distance_m": 0.19781599938869476,
+      "snap_goal_distance_m": 0.545097291469574,
+      "official_find_path": true,
+      "official_geodesic_distance_m": 0.0,
+      "official_waypoints": [
+        [
+          -2.0525002479553223,
+          -1.3299999237060547,
+          0.009999999776482582
+        ],
+        [
+          -2.0525002479553223,
+          -1.3299999237060547,
+          0.009999999776482582
+        ]
+      ],
+      "direct_step_endpoint": null,
+      "reachable": false,
+      "waypoints": [],
+      "length_m": null,
+      "direct_segment_reachable": false
+    },
+    {
+      "id": "s1-14",
+      "group": "distance_lt_radius",
+      "split": "dev",
+      "start": [
+        0.9750000000000005,
+        0.625,
+        0.0
+      ],
+      "goal": [
+        1.3750000000000009,
+        0.625,
+        0.0
+      ],
+      "unknown_boundary_in_construction": true,
+      "centerline_distance_to_uninflated_occupied_cells_m": 0.125,
+      "start_navigable": false,
+      "goal_navigable": false,
+      "start_island": 1,
+      "goal_island": 1,
+      "snapped_start": [
+        0.7560391426086426,
+        0.975337028503418,
+        0.009999999776482582
+      ],
+      "snapped_goal": [
+        0.9074997901916504,
+        1.0700000524520874,
+        0.009999999776482582
+      ],
+      "snap_start_distance_m": 0.4132552742958069,
+      "snap_goal_distance_m": 0.6455087065696716,
+      "official_find_path": true,
+      "official_geodesic_distance_m": 0.1786096692085266,
+      "official_waypoints": [
+        [
+          0.7560391426086426,
+          0.975337028503418,
+          0.009999999776482582
+        ],
+        [
+          0.9074997901916504,
+          1.0700000524520874,
+          0.009999999776482582
+        ]
+      ],
+      "direct_step_endpoint": null,
+      "reachable": false,
+      "waypoints": [],
+      "length_m": null,
+      "direct_segment_reachable": false
+    },
+    {
+      "id": "s1-16",
+      "group": "distance_lt_radius",
+      "split": "dev",
+      "start": [
+        -2.3249999999999993,
+        -0.8250000000000002,
+        0.0
+      ],
+      "goal": [
+        -1.9249999999999998,
+        -0.8250000000000002,
+        0.0
+      ],
+      "unknown_boundary_in_construction": true,
+      "centerline_distance_to_uninflated_occupied_cells_m": 0.0,
+      "start_navigable": false,
+      "goal_navigable": false,
+      "start_island": 2,
+      "goal_island": 2,
+      "snapped_start": [
+        -1.9325001239776611,
+        -0.929999828338623,
+        0.009999999776482582
+      ],
+      "snapped_goal": [
+        -1.9007353782653809,
+        -0.922058641910553,
+        0.009999999776482582
+      ],
+      "snap_start_distance_m": 0.4064248502254486,
+      "snap_goal_distance_m": 0.100544273853302,
+      "official_find_path": true,
+      "official_geodesic_distance_m": 0.03274235129356384,
+      "official_waypoints": [
+        [
+          -1.9325001239776611,
+          -0.929999828338623,
+          0.009999999776482582
+        ],
+        [
+          -1.9007353782653809,
+          -0.922058641910553,
+          0.009999999776482582
+        ]
+      ],
+      "direct_step_endpoint": null,
+      "reachable": false,
+      "waypoints": [],
+      "length_m": null,
+      "direct_segment_reachable": false
+    },
+    {
+      "id": "s2-01",
+      "group": "distance_lt_radius_plus_margin",
+      "split": "dev",
+      "start": [
+        -1.1749999999999998,
+        1.1250000000000009,
+        0.0
+      ],
+      "goal": [
+        -1.1749999999999998,
+        1.5249999999999995,
+        0.0
+      ],
+      "unknown_boundary_in_construction": true,
+      "centerline_distance_to_uninflated_occupied_cells_m": 0.19039432764659772,
+      "start_navigable": false,
+      "goal_navigable": true,
+      "start_island": 0,
+      "goal_island": 0,
+      "snapped_start": [
+        -1.2666923999786377,
+        1.1364614963531494,
+        0.009999999776482582
+      ],
+      "snapped_goal": [
+        -1.1749999523162842,
+        1.524999976158142,
+        0.009999999776482582
+      ],
+      "snap_start_distance_m": 0.09294552356004715,
+      "snap_goal_distance_m": 0.009999999776482582,
+      "official_find_path": true,
+      "official_geodesic_distance_m": 0.40030887722969055,
+      "official_waypoints": [
+        [
+          -1.2666923999786377,
+          1.1364614963531494,
+          0.009999999776482582
+        ],
+        [
+          -1.252500057220459,
+          1.25,
+          0.009999999776482582
+        ],
+        [
+          -1.1749999523162842,
+          1.524999976158142,
+          0.0
+        ]
+      ],
+      "direct_step_endpoint": null,
+      "reachable": false,
+      "waypoints": [],
+      "length_m": null,
+      "direct_segment_reachable": false
+    },
+    {
+      "id": "s2-02",
+      "group": "distance_lt_radius_plus_margin",
+      "split": "dev",
+      "start": [
+        -1.6249999999999991,
+        -0.6749999999999998,
+        0.0
+      ],
+      "goal": [
+        -1.2249999999999996,
+        -0.6749999999999998,
+        0.0
+      ],
+      "unknown_boundary_in_construction": false,
+      "centerline_distance_to_uninflated_occupied_cells_m": 0.225,
+      "start_navigable": true,
+      "goal_navigable": true,
+      "start_island": 2,
+      "goal_island": 2,
+      "snapped_start": [
+        -1.625,
+        -0.675000011920929,
+        0.009999999776482582
+      ],
+      "snapped_goal": [
+        -1.225000023841858,
+        -0.675000011920929,
+        0.009999999776482582
+      ],
+      "snap_start_distance_m": 0.009999999776482582,
+      "snap_goal_distance_m": 0.009999999776482582,
+      "official_find_path": true,
+      "official_geodesic_distance_m": 0.3999999761581421,
+      "official_waypoints": [
+        [
+          -1.625,
+          -0.675000011920929,
+          0.0
+        ],
+        [
+          -1.225000023841858,
+          -0.675000011920929,
+          0.0
+        ]
+      ],
+      "direct_step_endpoint": [
+        -1.225000023841858,
+        -0.675000011920929,
+        0.009999999776482582
+      ],
+      "reachable": true,
+      "waypoints": [
+        [
+          -1.625,
+          -0.675000011920929,
+          0.0
+        ],
+        [
+          -1.225000023841858,
+          -0.675000011920929,
+          0.0
+        ]
+      ],
+      "length_m": 0.3999999761581421,
+      "direct_segment_reachable": true
+    },
+    {
+      "id": "s2-04",
+      "group": "distance_lt_radius_plus_margin",
+      "split": "dev",
+      "start": [
+        -1.2249999999999996,
+        -2.425,
+        0.0
+      ],
+      "goal": [
+        -0.8249999999999993,
+        -2.425,
+        0.0
+      ],
+      "unknown_boundary_in_construction": true,
+      "centerline_distance_to_uninflated_occupied_cells_m": 0.1767766952966369,
+      "start_navigable": false,
+      "goal_navigable": false,
+      "start_island": 2,
+      "goal_island": 2,
+      "snapped_start": [
+        -1.4325001239776611,
+        -2.3899998664855957,
+        0.009999999776482582
+      ],
+      "snapped_goal": [
+        -1.1125001907348633,
+        -2.109999656677246,
+        0.009999999776482582
+      ],
+      "snap_start_distance_m": 0.21066869795322418,
+      "snap_goal_distance_m": 0.42659297585487366,
+      "official_find_path": true,
+      "official_geodesic_distance_m": 0.6482544541358948,
+      "official_waypoints": [
+        [
+          -1.4325001239776611,
+          -2.3899998664855957,
+          0.009999999776482582
+        ],
+        [
+          -1.4325001239776611,
+          -2.1700000762939453,
+          0.009999999776482582
+        ],
+        [
+          -1.2725000381469727,
+          -2.0099997520446777,
+          0.009999999776482582
+        ],
+        [
+          -1.1725001335144043,
+          -2.0299997329711914,
+          0.009999999776482582
+        ],
+        [
+          -1.1125001907348633,
+          -2.109999656677246,
+          0.009999999776482582
+        ]
+      ],
+      "direct_step_endpoint": null,
+      "reachable": false,
+      "waypoints": [],
+      "length_m": null,
+      "direct_segment_reachable": false
+    },
+    {
+      "id": "s2-05",
+      "group": "distance_lt_radius_plus_margin",
+      "split": "dev",
+      "start": [
+        0.5750000000000002,
+        1.4750000000000005,
+        0.0
+      ],
+      "goal": [
+        0.9750000000000005,
+        1.4750000000000005,
+        0.0
+      ],
+      "unknown_boundary_in_construction": true,
+      "centerline_distance_to_uninflated_occupied_cells_m": 0.17500000000000002,
+      "start_navigable": false,
+      "goal_navigable": true,
+      "start_island": 1,
+      "goal_island": 1,
+      "snapped_start": [
+        0.6995192170143127,
+        1.4500962495803833,
+        0.009999999776482582
+      ],
+      "snapped_goal": [
+        0.9750000238418579,
+        1.475000023841858,
+        0.009999999776482582
+      ],
+      "snap_start_distance_m": 0.12737831473350525,
+      "snap_goal_distance_m": 0.009999999776482582,
+      "official_find_path": true,
+      "official_geodesic_distance_m": 0.2815072536468506,
+      "official_waypoints": [
+        [
+          0.6995192170143127,
+          1.4500962495803833,
+          0.009999999776482582
+        ],
+        [
+          0.8874998092651367,
+          1.4900000095367432,
+          0.009999999776482582
+        ],
+        [
+          0.9750000238418579,
+          1.475000023841858,
+          0.0
+        ]
+      ],
+      "direct_step_endpoint": null,
+      "reachable": false,
+      "waypoints": [],
+      "length_m": null,
+      "direct_segment_reachable": false
+    },
+    {
+      "id": "s2-07",
+      "group": "distance_lt_radius_plus_margin",
+      "split": "dev",
+      "start": [
+        -1.6249999999999991,
+        -1.3250000000000002,
+        0.0
+      ],
+      "goal": [
+        -1.6249999999999991,
+        -0.9249999999999998,
+        0.0
+      ],
+      "unknown_boundary_in_construction": true,
+      "centerline_distance_to_uninflated_occupied_cells_m": 0.23717082451262847,
+      "start_navigable": true,
+      "goal_navigable": true,
+      "start_island": 2,
+      "goal_island": 2,
+      "snapped_start": [
+        -1.625,
+        -1.3250000476837158,
+        0.009999999776482582
+      ],
+      "snapped_goal": [
+        -1.625,
+        -0.925000011920929,
+        0.009999999776482582
+      ],
+      "snap_start_distance_m": 0.009999999776482582,
+      "snap_goal_distance_m": 0.009999999776482582,
+      "official_find_path": true,
+      "official_geodesic_distance_m": 0.40000003576278687,
+      "official_waypoints": [
+        [
+          -1.625,
+          -1.3250000476837158,
+          0.0
+        ],
+        [
+          -1.625,
+          -0.925000011920929,
+          0.0
+        ]
+      ],
+      "direct_step_endpoint": [
+        -1.625,
+        -0.925000011920929,
+        0.009999999776482582
+      ],
+      "reachable": true,
+      "waypoints": [
+        [
+          -1.625,
+          -1.3250000476837158,
+          0.0
+        ],
+        [
+          -1.625,
+          -0.925000011920929,
+          0.0
+        ]
+      ],
+      "length_m": 0.40000003576278687,
+      "direct_segment_reachable": true
+    },
+    {
+      "id": "s2-08",
+      "group": "distance_lt_radius_plus_margin",
+      "split": "dev",
+      "start": [
+        -1.2749999999999995,
+        1.4750000000000005,
+        0.0
+      ],
+      "goal": [
+        -1.2749999999999995,
+        1.8750000000000009,
+        0.0
+      ],
+      "unknown_boundary_in_construction": false,
+      "centerline_distance_to_uninflated_occupied_cells_m": 0.17500000000000002,
+      "start_navigable": true,
+      "goal_navigable": true,
+      "start_island": 0,
+      "goal_island": 0,
+      "snapped_start": [
+        -1.274999976158142,
+        1.475000023841858,
+        0.009999999776482582
+      ],
+      "snapped_goal": [
+        -1.274999976158142,
+        1.875,
+        0.009999999776482582
+      ],
+      "snap_start_distance_m": 0.009999999776482582,
+      "snap_goal_distance_m": 0.009999999776482582,
+      "official_find_path": true,
+      "official_geodesic_distance_m": 0.3999999761581421,
+      "official_waypoints": [
+        [
+          -1.274999976158142,
+          1.475000023841858,
+          0.0
+        ],
+        [
+          -1.274999976158142,
+          1.875,
+          0.0
+        ]
+      ],
+      "direct_step_endpoint": [
+        -1.274999976158142,
+        1.875,
+        0.009999999776482582
+      ],
+      "reachable": true,
+      "waypoints": [
+        [
+          -1.274999976158142,
+          1.475000023841858,
+          0.0
+        ],
+        [
+          -1.274999976158142,
+          1.875,
+          0.0
+        ]
+      ],
+      "length_m": 0.3999999761581421,
+      "direct_segment_reachable": true
+    },
+    {
+      "id": "s2-10",
+      "group": "distance_lt_radius_plus_margin",
+      "split": "dev",
+      "start": [
+        -1.3749999999999991,
+        2.125000000000001,
+        0.0
+      ],
+      "goal": [
+        -0.9749999999999996,
+        2.125000000000001,
+        0.0
+      ],
+      "unknown_boundary_in_construction": true,
+      "centerline_distance_to_uninflated_occupied_cells_m": 0.1767766952966369,
+      "start_navigable": true,
+      "goal_navigable": true,
+      "start_island": 0,
+      "goal_island": 0,
+      "snapped_start": [
+        -1.375,
+        2.125,
+        0.009999999776482582
+      ],
+      "snapped_goal": [
+        -0.9750000238418579,
+        2.125,
+        0.009999999776482582
+      ],
+      "snap_start_distance_m": 0.009999999776482582,
+      "snap_goal_distance_m": 0.009999999776482582,
+      "official_find_path": true,
+      "official_geodesic_distance_m": 0.3999999761581421,
+      "official_waypoints": [
+        [
+          -1.375,
+          2.125,
+          0.0
+        ],
+        [
+          -0.9750000238418579,
+          2.125,
+          0.0
+        ]
+      ],
+      "direct_step_endpoint": [
+        -0.9750000238418579,
+        2.125,
+        0.009999999776482582
+      ],
+      "reachable": true,
+      "waypoints": [
+        [
+          -1.375,
+          2.125,
+          0.0
+        ],
+        [
+          -0.9750000238418579,
+          2.125,
+          0.0
+        ]
+      ],
+      "length_m": 0.3999999761581421,
+      "direct_segment_reachable": true
+    },
+    {
+      "id": "s2-11",
+      "group": "distance_lt_radius_plus_margin",
+      "split": "dev",
+      "start": [
+        0.7250000000000005,
+        0.9750000000000005,
+        0.0
+      ],
+      "goal": [
+        0.3250000000000002,
+        0.9750000000000005,
+        0.0
+      ],
+      "unknown_boundary_in_construction": true,
+      "centerline_distance_to_uninflated_occupied_cells_m": 0.14577379737113252,
+      "start_navigable": false,
+      "goal_navigable": false,
+      "start_island": 1,
+      "goal_island": 1,
+      "snapped_start": [
+        0.7389325499534607,
+        0.983707845211029,
+        0.009999999776482582
+      ],
+      "snapped_goal": [
+        0.5074996948242188,
+        1.1500000953674316,
+        0.009999999776482582
+      ],
+      "snap_start_distance_m": 0.019233861938118935,
+      "snap_goal_distance_m": 0.2530438005924225,
+      "official_find_path": true,
+      "official_geodesic_distance_m": 0.313936322927475,
+      "official_waypoints": [
+        [
+          0.7389325499534607,
+          0.983707845211029,
+          0.009999999776482582
+        ],
+        [
+          0.6475000381469727,
+          1.1299999952316284,
+          0.009999999776482582
+        ],
+        [
+          0.5074996948242188,
+          1.1500000953674316,
+          0.009999999776482582
+        ]
+      ],
+      "direct_step_endpoint": null,
+      "reachable": false,
+      "waypoints": [],
+      "length_m": null,
+      "direct_segment_reachable": false
+    },
+    {
+      "id": "s2-13",
+      "group": "distance_lt_radius_plus_margin",
+      "split": "dev",
+      "start": [
+        1.1250000000000009,
+        -0.875,
+        0.0
+      ],
+      "goal": [
+        1.5250000000000012,
+        -0.875,
+        0.0
+      ],
+      "unknown_boundary_in_construction": false,
+      "centerline_distance_to_uninflated_occupied_cells_m": 0.1767766952966369,
+      "start_navigable": true,
+      "goal_navigable": true,
+      "start_island": 3,
+      "goal_island": 3,
+      "snapped_start": [
+        1.125,
+        -0.875,
+        0.009999999776482582
+      ],
+      "snapped_goal": [
+        1.524999976158142,
+        -0.875,
+        0.009999999776482582
+      ],
+      "snap_start_distance_m": 0.009999999776482582,
+      "snap_goal_distance_m": 0.009999999776482582,
+      "official_find_path": true,
+      "official_geodesic_distance_m": 0.3999999761581421,
+      "official_waypoints": [
+        [
+          1.125,
+          -0.875,
+          0.0
+        ],
+        [
+          1.524999976158142,
+          -0.875,
+          0.0
+        ]
+      ],
+      "direct_step_endpoint": [
+        1.524999976158142,
+        -0.875,
+        0.009999999776482582
+      ],
+      "reachable": true,
+      "waypoints": [
+        [
+          1.125,
+          -0.875,
+          0.0
+        ],
+        [
+          1.524999976158142,
+          -0.875,
+          0.0
+        ]
+      ],
+      "length_m": 0.3999999761581421,
+      "direct_segment_reachable": true
+    },
+    {
+      "id": "s2-14",
+      "group": "distance_lt_radius_plus_margin",
+      "split": "dev",
+      "start": [
+        0.1750000000000007,
+        -0.125,
+        0.0
+      ],
+      "goal": [
+        0.5750000000000002,
+        -0.125,
+        0.0
+      ],
+      "unknown_boundary_in_construction": true,
+      "centerline_distance_to_uninflated_occupied_cells_m": 0.14577379737113252,
+      "start_navigable": false,
+      "goal_navigable": false,
+      "start_island": 2,
+      "goal_island": 2,
+      "snapped_start": [
+        0.055541083216667175,
+        -0.07190722227096558,
+        0.009999999776482582
+      ],
+      "snapped_goal": [
+        0.12152031809091568,
+        0.07654625177383423,
+        0.009999999776482582
+      ],
+      "snap_start_distance_m": 0.1311078816652298,
+      "snap_goal_distance_m": 0.4963513910770416,
+      "official_find_path": true,
+      "official_geodesic_distance_m": 0.16245520114898682,
+      "official_waypoints": [
+        [
+          0.055541083216667175,
+          -0.07190722227096558,
+          0.009999999776482582
+        ],
+        [
+          0.12152031809091568,
+          0.07654625177383423,
+          0.009999999776482582
+        ]
+      ],
+      "direct_step_endpoint": null,
+      "reachable": false,
+      "waypoints": [],
+      "length_m": null,
+      "direct_segment_reachable": false
+    },
+    {
+      "id": "s2-16",
+      "group": "distance_lt_radius_plus_margin",
+      "split": "dev",
+      "start": [
+        0.1750000000000007,
+        -0.024999999999999467,
+        0.0
+      ],
+      "goal": [
+        0.1750000000000007,
+        -0.4249999999999998,
+        0.0
+      ],
+      "unknown_boundary_in_construction": true,
+      "centerline_distance_to_uninflated_occupied_cells_m": 0.225,
+      "start_navigable": false,
+      "goal_navigable": false,
+      "start_island": 2,
+      "goal_island": 2,
+      "snapped_start": [
+        0.09265445172786713,
+        0.011597976088523865,
+        0.009999999776482582
+      ],
+      "snapped_goal": [
+        0.047499895095825195,
+        -0.08999991416931152,
+        0.009999999776482582
+      ],
+      "snap_start_distance_m": 0.0906653180718422,
+      "snap_goal_distance_m": 0.35858240723609924,
+      "official_find_path": true,
+      "official_geodesic_distance_m": 0.11118032783269882,
+      "official_waypoints": [
+        [
+          0.09265445172786713,
+          0.011597976088523865,
+          0.009999999776482582
+        ],
+        [
+          0.047499895095825195,
+          -0.08999991416931152,
+          0.009999999776482582
+        ]
+      ],
+      "direct_step_endpoint": null,
+      "reachable": false,
+      "waypoints": [],
+      "length_m": null,
+      "direct_segment_reachable": false
+    },
+    {
+      "id": "s3-01",
+      "group": "distance_ge_radius_plus_margin",
+      "split": "dev",
+      "start": [
+        -0.9749999999999996,
+        -0.8250000000000002,
+        0.0
+      ],
+      "goal": [
+        -0.9749999999999996,
+        -0.4249999999999998,
+        0.0
+      ],
+      "unknown_boundary_in_construction": true,
+      "centerline_distance_to_uninflated_occupied_cells_m": 0.7424621202458749,
+      "start_navigable": false,
+      "goal_navigable": true,
+      "start_island": 2,
+      "goal_island": 2,
+      "snapped_start": [
+        -0.9750000238418579,
+        -0.6499998569488525,
+        0.009999999776482582
+      ],
+      "snapped_goal": [
+        -0.9750000238418579,
+        -0.42500001192092896,
+        0.009999999776482582
+      ],
+      "snap_start_distance_m": 0.17528560757637024,
+      "snap_goal_distance_m": 0.009999999776482582,
+      "official_find_path": true,
+      "official_geodesic_distance_m": 0.22522196173667908,
+      "official_waypoints": [
+        [
+          -0.9750000238418579,
+          -0.6499998569488525,
+          0.009999999776482582
+        ],
+        [
+          -0.9750000238418579,
+          -0.42500001192092896,
+          0.0
+        ]
+      ],
+      "direct_step_endpoint": null,
+      "reachable": false,
+      "waypoints": [],
+      "length_m": null,
+      "direct_segment_reachable": false
+    },
+    {
+      "id": "s3-02",
+      "group": "distance_ge_radius_plus_margin",
+      "split": "dev",
+      "start": [
+        -1.3749999999999991,
+        -1.8250000000000002,
+        0.0
+      ],
+      "goal": [
+        -0.9749999999999996,
+        -1.8250000000000002,
+        0.0
+      ],
+      "unknown_boundary_in_construction": true,
+      "centerline_distance_to_uninflated_occupied_cells_m": 0.275,
+      "start_navigable": true,
+      "goal_navigable": false,
+      "start_island": 2,
+      "goal_island": 2,
+      "snapped_start": [
+        -1.375,
+        -1.8250000476837158,
+        0.009999999776482582
+      ],
+      "snapped_goal": [
+        -1.0829696655273438,
+        -1.8301414251327515,
+        0.009999999776482582
+      ],
+      "snap_start_distance_m": 0.009999999776482582,
+      "snap_goal_distance_m": 0.10855356603860855,
+      "official_find_path": true,
+      "official_geodesic_distance_m": 0.2922467291355133,
+      "official_waypoints": [
+        [
+          -1.375,
+          -1.8250000476837158,
+          0.0
+        ],
+        [
+          -1.0829696655273438,
+          -1.8301414251327515,
+          0.009999999776482582
+        ]
+      ],
+      "direct_step_endpoint": null,
+      "reachable": false,
+      "waypoints": [],
+      "length_m": null,
+      "direct_segment_reachable": false
+    },
+    {
+      "id": "s3-04",
+      "group": "distance_ge_radius_plus_margin",
+      "split": "dev",
+      "start": [
+        -1.1249999999999991,
+        -0.7249999999999996,
+        0.0
+      ],
+      "goal": [
+        -1.1249999999999991,
+        -1.125,
+        0.0
+      ],
+      "unknown_boundary_in_construction": true,
+      "centerline_distance_to_uninflated_occupied_cells_m": 0.7250000000000001,
+      "start_navigable": false,
+      "goal_navigable": false,
+      "start_island": 2,
+      "goal_island": 2,
+      "snapped_start": [
+        -1.139461636543274,
+        -0.6996922492980957,
+        0.009999999776482582
+      ],
+      "snapped_goal": [
+        -1.2925002574920654,
+        -1.1699998378753662,
+        0.009999999776482582
+      ],
+      "snap_start_distance_m": 0.03081594407558441,
+      "snap_goal_distance_m": 0.17372772097587585,
+      "official_find_path": true,
+      "official_geodesic_distance_m": 0.5863098502159119,
+      "official_waypoints": [
+        [
+          -1.139461636543274,
+          -0.6996922492980957,
+          0.009999999776482582
+        ],
+        [
+          -1.192500114440918,
+          -0.7300000190734863,
+          0.009999999776482582
+        ],
+        [
+          -1.3325002193450928,
+          -0.8499999046325684,
+          0.009999999776482582
+        ],
+        [
+          -1.3525002002716064,
+          -1.0899999141693115,
+          0.009999999776482582
+        ],
+        [
+          -1.2925002574920654,
+          -1.1699998378753662,
+          0.009999999776482582
+        ]
+      ],
+      "direct_step_endpoint": null,
+      "reachable": false,
+      "waypoints": [],
+      "length_m": null,
+      "direct_segment_reachable": false
+    },
+    {
+      "id": "s3-05",
+      "group": "distance_ge_radius_plus_margin",
+      "split": "dev",
+      "start": [
+        -0.17499999999999982,
+        -1.6749999999999998,
+        0.0
+      ],
+      "goal": [
+        -0.5749999999999993,
+        -1.6749999999999998,
+        0.0
+      ],
+      "unknown_boundary_in_construction": true,
+      "centerline_distance_to_uninflated_occupied_cells_m": 0.275,
+      "start_navigable": false,
+      "goal_navigable": false,
+      "start_island": 2,
+      "goal_island": 2,
+      "snapped_start": [
+        -1.0882863998413086,
+        -1.7184897661209106,
+        0.009999999776482582
+      ],
+      "snapped_goal": [
+        -1.0891914367675781,
+        -1.6994853019714355,
+        0.009999999776482582
+      ],
+      "snap_start_distance_m": 0.9143759608268738,
+      "snap_goal_distance_m": 0.5148712396621704,
+      "official_find_path": true,
+      "official_geodesic_distance_m": 0.019026001915335655,
+      "official_waypoints": [
+        [
+          -1.0882863998413086,
+          -1.7184897661209106,
+          0.009999999776482582
+        ],
+        [
+          -1.0891914367675781,
+          -1.6994853019714355,
+          0.009999999776482582
+        ]
+      ],
+      "direct_step_endpoint": null,
+      "reachable": false,
+      "waypoints": [],
+      "length_m": null,
+      "direct_segment_reachable": false
+    },
+    {
+      "id": "s3-07",
+      "group": "distance_ge_radius_plus_margin",
+      "split": "dev",
+      "start": [
+        -1.3749999999999991,
+        -0.024999999999999467,
+        0.0
+      ],
+      "goal": [
+        -0.9749999999999996,
+        -0.024999999999999467,
+        0.0
+      ],
+      "unknown_boundary_in_construction": true,
+      "centerline_distance_to_uninflated_occupied_cells_m": 0.5303300858899107,
+      "start_navigable": false,
+      "goal_navigable": false,
+      "start_island": 2,
+      "goal_island": 2,
+      "snapped_start": [
+        -1.364364743232727,
+        -0.14198756217956543,
+        0.009999999776482582
+      ],
+      "snapped_goal": [
+        -0.9473077654838562,
+        -0.06653837859630585,
+        0.009999999776482582
+      ],
+      "snap_start_distance_m": 0.11789486557245255,
+      "snap_goal_distance_m": 0.050914615392684937,
+      "official_find_path": true,
+      "official_geodesic_distance_m": 0.4316670596599579,
+      "official_waypoints": [
+        [
+          -1.364364743232727,
+          -0.14198756217956543,
+          0.009999999776482582
+        ],
+        [
+          -1.0125000476837158,
+          -0.1099998950958252,
+          0.009999999776482582
+        ],
+        [
+          -0.9473077654838562,
+          -0.06653837859630585,
+          0.009999999776482582
+        ]
+      ],
+      "direct_step_endpoint": null,
+      "reachable": false,
+      "waypoints": [],
+      "length_m": null,
+      "direct_segment_reachable": false
+    },
+    {
+      "id": "s3-08",
+      "group": "distance_ge_radius_plus_margin",
+      "split": "dev",
+      "start": [
+        -0.22499999999999964,
+        -1.625,
+        0.0
+      ],
+      "goal": [
+        -0.6249999999999991,
+        -1.625,
+        0.0
+      ],
+      "unknown_boundary_in_construction": true,
+      "centerline_distance_to_uninflated_occupied_cells_m": 0.325,
+      "start_navigable": false,
+      "goal_navigable": false,
+      "start_island": 2,
+      "goal_island": 2,
+      "snapped_start": [
+        -1.0907751321792603,
+        -1.6662273406982422,
+        0.009999999776482582
+      ],
+      "snapped_goal": [
+        -1.0916800498962402,
+        -1.6472227573394775,
+        0.009999999776482582
+      ],
+      "snap_start_distance_m": 0.8668138384819031,
+      "snap_goal_distance_m": 0.4673158824443817,
+      "official_find_path": true,
+      "official_geodesic_distance_m": 0.01902611553668976,
+      "official_waypoints": [
+        [
+          -1.0907751321792603,
+          -1.6662273406982422,
+          0.009999999776482582
+        ],
+        [
+          -1.0916800498962402,
+          -1.6472227573394775,
+          0.009999999776482582
+        ]
+      ],
+      "direct_step_endpoint": null,
+      "reachable": false,
+      "waypoints": [],
+      "length_m": null,
+      "direct_segment_reachable": false
+    },
+    {
+      "id": "s3-10",
+      "group": "distance_ge_radius_plus_margin",
+      "split": "dev",
+      "start": [
+        1.0250000000000012,
+        -0.8250000000000002,
+        0.0
+      ],
+      "goal": [
+        0.6250000000000009,
+        -0.8250000000000002,
+        0.0
+      ],
+      "unknown_boundary_in_construction": true,
+      "centerline_distance_to_uninflated_occupied_cells_m": 0.5062114182829147,
+      "start_navigable": true,
+      "goal_navigable": false,
+      "start_island": 3,
+      "goal_island": 3,
+      "snapped_start": [
+        1.024999976158142,
+        -0.824999988079071,
+        0.009999999776482582
+      ],
+      "snapped_goal": [
+        0.9363914132118225,
+        -0.9979950189590454,
+        0.009999999776482582
+      ],
+      "snap_start_distance_m": 0.009999999776482582,
+      "snap_goal_distance_m": 0.35635921359062195,
+      "official_find_path": true,
+      "official_geodesic_distance_m": 0.1957288384437561,
+      "official_waypoints": [
+        [
+          1.024999976158142,
+          -0.824999988079071,
+          0.0
+        ],
+        [
+          1.0074996948242188,
+          -0.869999885559082,
+          0.009999999776482582
+        ],
+        [
+          0.9363914132118225,
+          -0.9979950189590454,
+          0.009999999776482582
+        ]
+      ],
+      "direct_step_endpoint": null,
+      "reachable": false,
+      "waypoints": [],
+      "length_m": null,
+      "direct_segment_reachable": false
+    },
+    {
+      "id": "s3-11",
+      "group": "distance_ge_radius_plus_margin",
+      "split": "dev",
+      "start": [
+        -1.2749999999999995,
+        -1.6749999999999998,
+        0.0
+      ],
+      "goal": [
+        -1.2749999999999995,
+        -1.2749999999999995,
+        0.0
+      ],
+      "unknown_boundary_in_construction": true,
+      "centerline_distance_to_uninflated_occupied_cells_m": 0.4257346591481601,
+      "start_navigable": true,
+      "goal_navigable": true,
+      "start_island": 2,
+      "goal_island": 2,
+      "snapped_start": [
+        -1.274999976158142,
+        -1.6749999523162842,
+        0.009999999776482582
+      ],
+      "snapped_goal": [
+        -1.274999976158142,
+        -1.274999976158142,
+        0.009999999776482582
+      ],
+      "snap_start_distance_m": 0.009999999776482582,
+      "snap_goal_distance_m": 0.009999999776482582,
+      "official_find_path": true,
+      "official_geodesic_distance_m": 0.3999999761581421,
+      "official_waypoints": [
+        [
+          -1.274999976158142,
+          -1.6749999523162842,
+          0.0
+        ],
+        [
+          -1.274999976158142,
+          -1.274999976158142,
+          0.0
+        ]
+      ],
+      "direct_step_endpoint": [
+        -1.274999976158142,
+        -1.274999976158142,
+        0.009999999776482582
+      ],
+      "reachable": true,
+      "waypoints": [
+        [
+          -1.274999976158142,
+          -1.6749999523162842,
+          0.0
+        ],
+        [
+          -1.274999976158142,
+          -1.274999976158142,
+          0.0
+        ]
+      ],
+      "length_m": 0.3999999761581421,
+      "direct_segment_reachable": true
+    },
+    {
+      "id": "s3-13",
+      "group": "distance_ge_radius_plus_margin",
+      "split": "dev",
+      "start": [
+        -1.2249999999999996,
+        -2.575,
+        0.0
+      ],
+      "goal": [
+        -1.2249999999999996,
+        -2.975,
+        0.0
+      ],
+      "unknown_boundary_in_construction": true,
+      "centerline_distance_to_uninflated_occupied_cells_m": 0.3259601202601325,
+      "start_navigable": false,
+      "goal_navigable": false,
+      "start_island": 2,
+      "goal_island": 2,
+      "snapped_start": [
+        -1.446600079536438,
+        -2.408799648284912,
+        0.009999999776482582
+      ],
+      "snapped_goal": [
+        -1.6525001525878906,
+        -2.9099998474121094,
+        0.009999999776482582
+      ],
+      "snap_start_distance_m": 0.2771807312965393,
+      "snap_goal_distance_m": 0.4325290322303772,
+      "official_find_path": true,
+      "official_geodesic_distance_m": 0.556500256061554,
+      "official_waypoints": [
+        [
+          -1.446600079536438,
+          -2.408799648284912,
+          0.009999999776482582
+        ],
+        [
+          -1.5525002479553223,
+          -2.549999713897705,
+          0.009999999776482582
+        ],
+        [
+          -1.6525001525878906,
+          -2.7899999618530273,
+          0.009999999776482582
+        ],
+        [
+          -1.6525001525878906,
+          -2.9099998474121094,
+          0.009999999776482582
+        ]
+      ],
+      "direct_step_endpoint": null,
+      "reachable": false,
+      "waypoints": [],
+      "length_m": null,
+      "direct_segment_reachable": false
+    },
+    {
+      "id": "s3-14",
+      "group": "distance_ge_radius_plus_margin",
+      "split": "dev",
+      "start": [
+        -1.2749999999999995,
+        -1.375,
+        0.0
+      ],
+      "goal": [
+        -0.8749999999999991,
+        -1.375,
+        0.0
+      ],
+      "unknown_boundary_in_construction": true,
+      "centerline_distance_to_uninflated_occupied_cells_m": 0.5755432216610669,
+      "start_navigable": true,
+      "goal_navigable": false,
+      "start_island": 2,
+      "goal_island": 2,
+      "snapped_start": [
+        -1.274999976158142,
+        -1.375,
+        0.009999999776482582
+      ],
+      "snapped_goal": [
+        -1.1465774774551392,
+        -1.5421242713928223,
+        0.009999999776482582
+      ],
+      "snap_start_distance_m": 0.009999999776482582,
+      "snap_goal_distance_m": 0.31903737783432007,
+      "official_find_path": true,
+      "official_geodesic_distance_m": 0.21100440621376038,
+      "official_waypoints": [
+        [
+          -1.274999976158142,
+          -1.375,
+          0.0
+        ],
+        [
+          -1.1465774774551392,
+          -1.5421242713928223,
+          0.009999999776482582
+        ]
+      ],
+      "direct_step_endpoint": null,
+      "reachable": false,
+      "waypoints": [],
+      "length_m": null,
+      "direct_segment_reachable": false
+    },
+    {
+      "id": "s3-16",
+      "group": "distance_ge_radius_plus_margin",
+      "split": "dev",
+      "start": [
+        -0.8249999999999993,
+        -0.625,
+        0.0
+      ],
+      "goal": [
+        -0.4249999999999998,
+        -0.625,
+        0.0
+      ],
+      "unknown_boundary_in_construction": true,
+      "centerline_distance_to_uninflated_occupied_cells_m": 0.7250000000000001,
+      "start_navigable": false,
+      "goal_navigable": false,
+      "start_island": 2,
+      "goal_island": 2,
+      "snapped_start": [
+        -0.8315358757972717,
+        -0.5883991718292236,
+        0.009999999776482582
+      ],
+      "snapped_goal": [
+        -0.4438968300819397,
+        -0.5191779732704163,
+        0.009999999776482582
+      ],
+      "snap_start_distance_m": 0.03850115090608597,
+      "snap_goal_distance_m": 0.10796013474464417,
+      "official_find_path": true,
+      "official_geodesic_distance_m": 0.3937709927558899,
+      "official_waypoints": [
+        [
+          -0.8315358757972717,
+          -0.5883991718292236,
+          0.009999999776482582
+        ],
+        [
+          -0.4438968300819397,
+          -0.5191779732704163,
+          0.009999999776482582
+        ]
+      ],
+      "direct_step_endpoint": null,
+      "reachable": false,
+      "waypoints": [],
+      "length_m": null,
+      "direct_segment_reachable": false
+    },
+    {
+      "id": "s4-01",
+      "group": "unknown_boundary",
+      "split": "dev",
+      "start": [
+        -1.3249999999999993,
+        1.1250000000000009,
+        0.0
+      ],
+      "goal": [
+        -1.3249999999999993,
+        0.7250000000000005,
+        0.0
+      ],
+      "unknown_boundary_in_construction": true,
+      "centerline_distance_to_uninflated_occupied_cells_m": 0.5062114182829147,
+      "start_navigable": true,
+      "goal_navigable": false,
+      "start_island": 0,
+      "goal_island": 0,
+      "snapped_start": [
+        -1.3229000568389893,
+        1.1277999877929688,
+        0.009999999776482582
+      ],
+      "snapped_goal": [
+        -1.2725000381469727,
+        1.090000033378601,
+        0.009999999776482582
+      ],
+      "snap_start_distance_m": 0.010594804771244526,
+      "snap_goal_distance_m": 0.36889195442199707,
+      "official_find_path": true,
+      "official_geodesic_distance_m": 0.06299998611211777,
+      "official_waypoints": [
+        [
+          -1.3229000568389893,
+          1.1277999877929688,
+          0.009999999776482582
+        ],
+        [
+          -1.2725000381469727,
+          1.090000033378601,
+          0.009999999776482582
+        ]
+      ],
+      "direct_step_endpoint": null,
+      "reachable": false,
+      "waypoints": [],
+      "length_m": null,
+      "direct_segment_reachable": false
+    },
+    {
+      "id": "s4-02",
+      "group": "unknown_boundary",
+      "split": "dev",
+      "start": [
+        -0.6249999999999991,
+        0.22500000000000053,
+        0.0
+      ],
+      "goal": [
+        -1.0249999999999995,
+        0.22500000000000053,
+        0.0
+      ],
+      "unknown_boundary_in_construction": true,
+      "centerline_distance_to_uninflated_occupied_cells_m": 0.19039432764659772,
+      "start_navigable": false,
+      "goal_navigable": false,
+      "start_island": 2,
+      "goal_island": 2,
+      "snapped_start": [
+        -0.625,
+        -0.029999971389770508,
+        0.009999999776482582
+      ],
+      "snapped_goal": [
+        -0.8925001621246338,
+        -0.029999971389770508,
+        0.009999999776482582
+      ],
+      "snap_start_distance_m": 0.2551959753036499,
+      "snap_goal_distance_m": 0.2875433564186096,
+      "official_find_path": true,
+      "official_geodesic_distance_m": 0.2675001621246338,
+      "official_waypoints": [
+        [
+          -0.625,
+          -0.029999971389770508,
+          0.009999999776482582
+        ],
+        [
+          -0.8925001621246338,
+          -0.029999971389770508,
+          0.009999999776482582
+        ]
+      ],
+      "direct_step_endpoint": null,
+      "reachable": false,
+      "waypoints": [],
+      "length_m": null,
+      "direct_segment_reachable": false
+    },
+    {
+      "id": "s4-04",
+      "group": "unknown_boundary",
+      "split": "dev",
+      "start": [
+        -1.2749999999999995,
+        -0.5249999999999995,
+        0.0
+      ],
+      "goal": [
+        -1.2749999999999995,
+        -0.125,
+        0.0
+      ],
+      "unknown_boundary_in_construction": true,
+      "centerline_distance_to_uninflated_occupied_cells_m": 0.588430114796991,
+      "start_navigable": true,
+      "goal_navigable": true,
+      "start_island": 2,
+      "goal_island": 2,
+      "snapped_start": [
+        -1.274999976158142,
+        -0.5249999761581421,
+        0.009999999776482582
+      ],
+      "snapped_goal": [
+        -1.2742007970809937,
+        -0.13379085063934326,
+        0.009999999776482582
+      ],
+      "snap_start_distance_m": 0.009999999776482582,
+      "snap_goal_distance_m": 0.01333858072757721,
+      "official_find_path": true,
+      "official_geodesic_distance_m": 0.39133772253990173,
+      "official_waypoints": [
+        [
+          -1.274999976158142,
+          -0.5249999761581421,
+          0.0
+        ],
+        [
+          -1.2742007970809937,
+          -0.13379085063934326,
+          0.009999999776482582
+        ]
+      ],
+      "direct_step_endpoint": [
+        -1.274999976158142,
+        -0.13386349380016327,
+        0.009999999776482582
+      ],
+      "reachable": true,
+      "waypoints": [
+        [
+          -1.274999976158142,
+          -0.5249999761581421,
+          0.0
+        ],
+        [
+          -1.2742007970809937,
+          -0.13379085063934326,
+          0.009999999776482582
+        ]
+      ],
+      "length_m": 0.39133772253990173,
+      "direct_segment_reachable": true
+    },
+    {
+      "id": "s4-05",
+      "group": "unknown_boundary",
+      "split": "dev",
+      "start": [
+        0.9750000000000005,
+        1.0750000000000002,
+        0.0
+      ],
+      "goal": [
+        1.3750000000000009,
+        1.0750000000000002,
+        0.0
+      ],
+      "unknown_boundary_in_construction": true,
+      "centerline_distance_to_uninflated_occupied_cells_m": 0.0,
+      "start_navigable": false,
+      "goal_navigable": false,
+      "start_island": 1,
+      "goal_island": 1,
+      "snapped_start": [
+        0.9074997901916504,
+        1.0700000524520874,
+        0.009999999776482582
+      ],
+      "snapped_goal": [
+        0.9074997901916504,
+        1.0700000524520874,
+        0.009999999776482582
+      ],
+      "snap_start_distance_m": 0.06841988861560822,
+      "snap_goal_distance_m": 0.4676339030265808,
+      "official_find_path": true,
+      "official_geodesic_distance_m": 0.0,
+      "official_waypoints": [
+        [
+          0.9074997901916504,
+          1.0700000524520874,
+          0.009999999776482582
+        ],
+        [
+          0.9074997901916504,
+          1.0700000524520874,
+          0.009999999776482582
+        ]
+      ],
+      "direct_step_endpoint": null,
+      "reachable": false,
+      "waypoints": [],
+      "length_m": null,
+      "direct_segment_reachable": false
+    },
+    {
+      "id": "s4-07",
+      "group": "unknown_boundary",
+      "split": "dev",
+      "start": [
+        -0.22499999999999964,
+        -2.375,
+        0.0
+      ],
+      "goal": [
+        -0.22499999999999964,
+        -1.9749999999999996,
+        0.0
+      ],
+      "unknown_boundary_in_construction": true,
+      "centerline_distance_to_uninflated_occupied_cells_m": 0.0,
+      "start_navigable": false,
+      "goal_navigable": false,
+      "start_island": 2,
+      "goal_island": 2,
+      "snapped_start": [
+        -1.072500228881836,
+        -2.049999713897705,
+        0.009999999776482582
+      ],
+      "snapped_goal": [
+        -1.0741461515426636,
+        -2.0154354572296143,
+        0.009999999776482582
+      ],
+      "snap_start_distance_m": 0.9077343940734863,
+      "snap_goal_distance_m": 0.8501671552658081,
+      "official_find_path": true,
+      "official_geodesic_distance_m": 0.03460342437028885,
+      "official_waypoints": [
+        [
+          -1.072500228881836,
+          -2.049999713897705,
+          0.009999999776482582
+        ],
+        [
+          -1.0741461515426636,
+          -2.0154354572296143,
+          0.009999999776482582
+        ]
+      ],
+      "direct_step_endpoint": null,
+      "reachable": false,
+      "waypoints": [],
+      "length_m": null,
+      "direct_segment_reachable": false
+    },
+    {
+      "id": "s4-08",
+      "group": "unknown_boundary",
+      "split": "dev",
+      "start": [
+        -1.7749999999999995,
+        -0.3250000000000002,
+        0.0
+      ],
+      "goal": [
+        -1.7749999999999995,
+        0.07500000000000018,
+        0.0
+      ],
+      "unknown_boundary_in_construction": true,
+      "centerline_distance_to_uninflated_occupied_cells_m": 0.125,
+      "start_navigable": true,
+      "goal_navigable": false,
+      "start_island": 2,
+      "goal_island": 2,
+      "snapped_start": [
+        -1.774999976158142,
+        -0.32499998807907104,
+        0.009999999776482582
+      ],
+      "snapped_goal": [
+        -1.7396700382232666,
+        0.06490574032068253,
+        0.009999999776482582
+      ],
+      "snap_start_distance_m": 0.009999999776482582,
+      "snap_goal_distance_m": 0.038080159574747086,
+      "official_find_path": true,
+      "official_geodesic_distance_m": 0.39163079857826233,
+      "official_waypoints": [
+        [
+          -1.774999976158142,
+          -0.32499998807907104,
+          0.0
+        ],
+        [
+          -1.7396700382232666,
+          0.06490574032068253,
+          0.009999999776482582
+        ]
+      ],
+      "direct_step_endpoint": null,
+      "reachable": false,
+      "waypoints": [],
+      "length_m": null,
+      "direct_segment_reachable": false
+    },
+    {
+      "id": "s4-10",
+      "group": "unknown_boundary",
+      "split": "dev",
+      "start": [
+        0.3250000000000002,
+        2.425,
+        0.0
+      ],
+      "goal": [
+        0.3250000000000002,
+        2.0249999999999995,
+        0.0
+      ],
+      "unknown_boundary_in_construction": true,
+      "centerline_distance_to_uninflated_occupied_cells_m": 0.0,
+      "start_navigable": false,
+      "goal_navigable": false,
+      "start_island": 1,
+      "goal_island": 1,
+      "snapped_start": [
+        0.9074997901916504,
+        2.3299999237060547,
+        0.009999999776482582
+      ],
+      "snapped_goal": [
+        0.807499885559082,
+        1.75,
+        0.009999999776482582
+      ],
+      "snap_start_distance_m": 0.5902804732322693,
+      "snap_goal_distance_m": 0.5554558634757996,
+      "official_find_path": true,
+      "official_geodesic_distance_m": 0.6706427931785583,
+      "official_waypoints": [
+        [
+          0.9074997901916504,
+          2.3299999237060547,
+          0.009999999776482582
+        ],
+        [
+          1.0074996948242188,
+          1.9900000095367432,
+          0.009999999776482582
+        ],
+        [
+          0.867499828338623,
+          1.7899999618530273,
+          0.009999999776482582
+        ],
+        [
+          0.807499885559082,
+          1.75,
+          0.009999999776482582
+        ]
+      ],
+      "direct_step_endpoint": null,
+      "reachable": false,
+      "waypoints": [],
+      "length_m": null,
+      "direct_segment_reachable": false
+    },
+    {
+      "id": "s4-11",
+      "group": "unknown_boundary",
+      "split": "dev",
+      "start": [
+        0.7250000000000005,
+        1.7749999999999995,
+        0.0
+      ],
+      "goal": [
+        0.7250000000000005,
+        2.175,
+        0.0
+      ],
+      "unknown_boundary_in_construction": true,
+      "centerline_distance_to_uninflated_occupied_cells_m": 0.0,
+      "start_navigable": false,
+      "goal_navigable": false,
+      "start_island": 1,
+      "goal_island": 1,
+      "snapped_start": [
+        0.807499885559082,
+        1.75,
+        0.009999999776482582
+      ],
+      "snapped_goal": [
+        0.9349281191825867,
+        2.236743450164795,
+        0.009999999776482582
+      ],
+      "snap_start_distance_m": 0.08678263425827026,
+      "snap_goal_distance_m": 0.21904809772968292,
+      "official_find_path": true,
+      "official_geodesic_distance_m": 0.573436439037323,
+      "official_waypoints": [
+        [
+          0.807499885559082,
+          1.75,
+          0.009999999776482582
+        ],
+        [
+          0.867499828338623,
+          1.7899999618530273,
+          0.009999999776482582
+        ],
+        [
+          1.0074996948242188,
+          1.9900000095367432,
+          0.009999999776482582
+        ],
+        [
+          0.9349281191825867,
+          2.236743450164795,
+          0.009999999776482582
+        ]
+      ],
+      "direct_step_endpoint": null,
+      "reachable": false,
+      "waypoints": [],
+      "length_m": null,
+      "direct_segment_reachable": false
+    },
+    {
+      "id": "s4-13",
+      "group": "unknown_boundary",
+      "split": "dev",
+      "start": [
+        0.8250000000000002,
+        -1.0249999999999995,
+        0.0
+      ],
+      "goal": [
+        0.8250000000000002,
+        -0.625,
+        0.0
+      ],
+      "unknown_boundary_in_construction": true,
+      "centerline_distance_to_uninflated_occupied_cells_m": 0.3758324094593227,
+      "start_navigable": false,
+      "goal_navigable": false,
+      "start_island": 3,
+      "goal_island": 3,
+      "snapped_start": [
+        0.9074997901916504,
+        -1.0499999523162842,
+        0.009999999776482582
+      ],
+      "snapped_goal": [
+        1.0074996948242188,
+        -0.7100000381469727,
+        0.009999999776482582
+      ],
+      "snap_start_distance_m": 0.08678257465362549,
+      "snap_goal_distance_m": 0.20157170295715332,
+      "official_find_path": true,
+      "official_geodesic_distance_m": 0.36591243743896484,
+      "official_waypoints": [
+        [
+          0.9074997901916504,
+          -1.0499999523162842,
+          0.009999999776482582
+        ],
+        [
+          1.0074996948242188,
+          -0.869999885559082,
+          0.009999999776482582
+        ],
+        [
+          1.0074996948242188,
+          -0.7100000381469727,
+          0.009999999776482582
+        ]
+      ],
+      "direct_step_endpoint": null,
+      "reachable": false,
+      "waypoints": [],
+      "length_m": null,
+      "direct_segment_reachable": false
+    },
+    {
+      "id": "s4-14",
+      "group": "unknown_boundary",
+      "split": "dev",
+      "start": [
+        -1.4249999999999998,
+        2.375000000000001,
+        0.0
+      ],
+      "goal": [
+        -1.8249999999999993,
+        2.375000000000001,
+        0.0
+      ],
+      "unknown_boundary_in_construction": true,
+      "centerline_distance_to_uninflated_occupied_cells_m": 0.0,
+      "start_navigable": true,
+      "goal_navigable": false,
+      "start_island": 0,
+      "goal_island": 0,
+      "snapped_start": [
+        -1.4249999523162842,
+        2.375,
+        0.009999999776482582
+      ],
+      "snapped_goal": [
+        -1.6125001907348633,
+        2.4100000858306885,
+        0.009999999776482582
+      ],
+      "snap_start_distance_m": 0.009999999776482582,
+      "snap_goal_distance_m": 0.21559497714042664,
+      "official_find_path": true,
+      "official_geodesic_distance_m": 0.19100090861320496,
+      "official_waypoints": [
+        [
+          -1.4249999523162842,
+          2.375,
+          0.0
+        ],
+        [
+          -1.6125001907348633,
+          2.4100000858306885,
+          0.009999999776482582
+        ]
+      ],
+      "direct_step_endpoint": null,
+      "reachable": false,
+      "waypoints": [],
+      "length_m": null,
+      "direct_segment_reachable": false
+    },
+    {
+      "id": "s4-16",
+      "group": "unknown_boundary",
+      "split": "dev",
+      "start": [
+        1.5250000000000012,
+        -1.1749999999999998,
+        0.0
+      ],
+      "goal": [
+        1.9249999999999998,
+        -1.1749999999999998,
+        0.0
+      ],
+      "unknown_boundary_in_construction": true,
+      "centerline_distance_to_uninflated_occupied_cells_m": 0.0,
+      "start_navigable": false,
+      "goal_navigable": false,
+      "start_island": 3,
+      "goal_island": 3,
+      "snapped_start": [
+        1.5858603715896606,
+        -1.1019670963287354,
+        0.009999999776482582
+      ],
+      "snapped_goal": [
+        1.807499885559082,
+        -1.1749999523162842,
+        0.009999999776482582
+      ],
+      "snap_start_distance_m": 0.09559176862239838,
+      "snap_goal_distance_m": 0.11792483180761337,
+      "official_find_path": true,
+      "official_geodesic_distance_m": 0.2333621084690094,
+      "official_waypoints": [
+        [
+          1.5858603715896606,
+          -1.1019670963287354,
+          0.009999999776482582
+        ],
+        [
+          1.807499885559082,
+          -1.1749999523162842,
+          0.009999999776482582
+        ]
+      ],
+      "direct_step_endpoint": null,
+      "reachable": false,
+      "waypoints": [],
+      "length_m": null,
+      "direct_segment_reachable": false
+    }
+  ]
+}
