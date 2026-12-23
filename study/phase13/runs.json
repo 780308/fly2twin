@@ -2878,5 +2878,78 @@
     "learn/05_evaluation.md",
     "learn/06_case_study.md",
     "learn/README.md"
-  ]
+  ],
+  "auxiliary": {
+    "jobs_and_logs": {
+      "path": "evidence/operations.json",
+      "sha256": "4514d0ca012ee0ec6fd3b6cf79e6da2e57390b08f84fc24365ac1ebf355975ef"
+    },
+    "server_assets": {
+      "path": "evidence/artifacts.json",
+      "sha256": "c82475f560b8b29759d21e8244727554351262d94a6eb092ca6cffb83decf32c"
+    },
+    "transfer": {
+      "path": "evidence/bundles.json",
+      "sha256": "4eb3112aa957cd2be728dc868ba84ec321a62a33ebf14623f90833eedcd89484"
+    },
+    "independent_reopening": {
+      "path": "evidence/relocated.json",
+      "sha256": "b4510aee37a320ef0db0966ed78ed144b392f242f58b19611551ded6b4802b8e"
+    },
+    "recovery": {
+      "path": "evidence/recovery.json",
+      "sha256": "173efc1e9f3071304338eb086f2cdf161fd09d012770cff7357df2f9ecc7a7a1"
+    },
+    "inputs": {
+      "path": "evidence/inputs.json",
+      "sha256": "72edfe717811ab10f435c4c2ace29d33e8313402f8aea1aed6ebe5a254bbbac0"
+    },
+    "cold": {
+      "path": "evidence/cold.json",
+      "sha256": "c5f1d90327b8fbc27c97a83f15345edd492992e3c887cff9aef0c5e8970894d3"
+    },
+    "scores": {
+      "path": "visual/summary.json",
+      "sha256": "ff96156fb732f9c07b37e4bae2edb4ffc4821d3bd6417bbbc6bad2a9de792774"
+    },
+    "admission": {
+      "path": "physical/admission_replay_paths.csv",
+      "sha256": "2218e83d4cbb9f7e31c07746a03967fea488d62a744c373ee72f855b57f9b146"
+    },
+    "clock": {
+      "path": "media/clock.csv",
+      "sha256": "ffaa6e930555ff5c959c2d7e9bd9828086eb4627d0c71db4c64a6e15023efa62"
+    },
+    "costs": {
+      "path": "evidence/costs.json",
+      "sha256": "e3979b0f3a34f2891f252786797d305e6572225074ab6689d6eb4b6b71f05351"
+    },
+    "stages": {
+      "path": "evidence/stages.csv",
+      "sha256": "922973446dd3f3da6fe6ece9e085d7f80a9dad3c99f68773c9efd0da95ea4a54"
+    },
+    "delay": {
+      "path": "evidence/latency.csv",
+      "sha256": "b16ac75ec0fed1d749c8f732c83fde206fabe74cc913ffa675296925a592fb29"
+    },
+    "replay": {
+      "path": "replay/sources.json",
+      "sha256": "9b7ef2bc0222b0df5544f97ea08be9e496766ef6a203fd82208dcc5ec6599e37"
+    }
+  },
+  "final": {
+    "report": "README.md",
+    "engineering": "engineering.md",
+    "review": "review.md",
+    "reproduce": "reproduce.md",
+    "conclusion": "A default, C RGB optional. B and D comparison only. Independent admission gain 0.",
+    "scope": "Three rooms. No real onboard reference, real-world safety claim or visual control.",
+    "scene_runs": {
+      "fr1": "fr1/run_002",
+      "fr3": "fr3/run_001",
+      "icl": "icl/run_001"
+    },
+    "issue_log": "STATUS.md",
+    "next_read_only": "python3 -B -m scripts.phase13.lesson pixel"
+  }
 }

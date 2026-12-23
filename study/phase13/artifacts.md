@@ -1,8 +1,10 @@
 # 服务器产物、取回和校验
 
-**先用第二版 `delivery/run_002`。** 工作根为 `/home/dongxianghong/projects/fly2twin_work/phase13_real2sim`，下称 `$W`。第一版只保留作包装试验记录，里面的高斯导出欠缺本项目读回所需的相机表和身份文件。Git 保留[完整目录与 SHA-256](evidence/artifacts.json)、[场景摘要](evidence/assets.json)、[离开原目录的 9 份回执](evidence/relocated.json)和轻量证据。下载或转交前请核对[各组件许可和署名](external.md)。
+**取回时请选 `delivery/handoff_001/*.zip`，本机重开使用内层 `delivery/run_002/*.tar`。** 工作根为 `/home/dongxianghong/projects/fly2twin_work/phase13_real2sim`，下称 `$W`。第一版只保留作包装试验记录，里面的高斯导出欠缺本项目读回所需的相机表和身份文件。Git 保留[完整目录与 SHA-256](evidence/artifacts.json)、[场景摘要](evidence/assets.json)、[离开原目录的 9 份回执](evidence/relocated.json)和轻量证据。下载或转交前请核对[各组件许可和署名](external.md)。
 
 ## 按用途取包
+
+[取回包完整校验表](evidence/bundles.json)记录 7 个外包 ZIP。用表中同名的 `.zip` 取回，例如 `fr3_A.zip`。每份都有 [NOTICE.md](NOTICE.md)、`SHA256SUMS` 与未经改动的一个内层 tar，A/B 同时附上 [ROBOTIS 许可全文](../phase6/2026-12-08/P0_robot_model/robot_description/LICENSE-TurtleBot3)。保留来源说明和校验表，避免单发模型。使用[外包脚本](../../scripts/phase13/handout.py)时以 `--root "$W" --out "$testdir/bundles"` 写入新目录。7 个 ZIP 的所有成员已逐一回读。另在本机经 rsync 复制 `fr3_A.zip`，校验、提取再完成隔离重开，详见 `ops/handout_001`。去掉封装脚本末尾空行后在 `ops/receipts_003/repeat_zip` 重新生成，七个 ZIP 字节保持一致，随 Git 的回执绑定最终版脚本。没有向外部主机传输。
 
 | 文件，均在 `$W/delivery/run_002/` | 字节 | SHA-256 前 16 位 | 实际重开 |
 |---|---:|---|---|
@@ -35,25 +37,27 @@ python3 -B -m scripts.phase13.relocate --out "$testdir/read" --only fr3_A
 
 ## 从有权限的工作站取回
 
-在工作站研究分支根目录，`HOST` 为本人已有的 SSH 登录别名。只需复核数字和影片时，直接看分支内的[离线页](replay/README.md)，不必下载模型。以下例子仅取一个 tar，按 Git 里的完整摘要验收后再解包。
+在工作站研究分支根目录，`HOST` 为本人已有的 SSH 登录别名。只需复核数字和影片时，直接看分支内的[离线页](replay/README.md)，不必下载模型。以下例子取一个 ZIP，按 Git 里的完整摘要验收后再解包。使用空目录避免多个外包的许可和清单同名。
 
 ```bash
+set -euo pipefail
 W=/home/dongxianghong/projects/fly2twin_work/phase13_real2sim
 : "${HOST:?请先设置服务器 SSH 别名}"
-mkdir -p take
-rsync -avP "$HOST:$W/delivery/run_002/fr3_A.tar" take/
+mkdir take
+rsync -avP "$HOST:$W/delivery/handoff_001/fr3_A.zip" take/
 python3 - <<'PY'
 import hashlib, json, pathlib
-p = pathlib.Path("take/fr3_A.tar")
-ref = json.load(open("study/phase13/evidence/artifacts.json"))["groups"]["fr3_A"]
+p = pathlib.Path("take/fr3_A.zip")
+ref = json.load(open("study/phase13/evidence/bundles.json"))["bundles"]["fr3_A"]
 h = hashlib.sha256()
 with p.open("rb") as f:
     for block in iter(lambda: f.read(1048576), b""):
         h.update(block)
-if (h.hexdigest(), p.stat().st_size) != (ref["archive_sha256"], ref["archive_bytes"]):
+if (h.hexdigest(), p.stat().st_size) != (ref["sha256"], ref["size"]):
     raise SystemExit("包校验失败")
 print(h.hexdigest())
 PY
+(cd take && unzip fr3_A.zip && sha256sum -c SHA256SUMS)
 mkdir take/open_fr3 && tar -xf take/fr3_A.tar -C take/open_fr3
 ```
 
