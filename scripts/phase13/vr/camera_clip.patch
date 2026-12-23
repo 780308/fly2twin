@@ -1,0 +1,9 @@
+--- a/cuda_rasterizer/auxiliary.h
++++ b/cuda_rasterizer/auxiliary.h
+@@ -150,2 +149,0 @@
+-	float p_w = 1.0f / (p_hom.w + 0.0000001f);
+-	float3 p_proj = { p_hom.x * p_w, p_hom.y * p_w, p_hom.z * p_w };
+@@ -154 +152,2 @@
+-	if (p_view.z <= 0.2f)// || ((p_proj.x < -1.3 || p_proj.x > 1.3 || p_proj.y < -1.3 || p_proj.y > 1.3)))
++	// Honor projection near/far in [0, 1] NDC, with +Z in front of the camera.
++	if (p_hom.w <= 0.0f || p_hom.z < 0.0f || p_hom.z > p_hom.w)
