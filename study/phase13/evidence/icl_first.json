@@ -1,0 +1,1796 @@
+{
+  "source": "physical/run_001/icl_dev",
+  "sha256": "0d39169372ce05473dc54453445cb4454256a28e06c67da4c56103f3a216343b",
+  "rows": [
+    {
+      "id": "s1-01",
+      "group": "distance_lt_radius",
+      "split": "dev",
+      "grid_body": "BLOCKED",
+      "grid_with_margin": "BLOCKED",
+      "loaded_collision_body": "BLOCKED",
+      "loaded_collision_with_margin": "BLOCKED",
+      "reference_body": "BLOCKED",
+      "reference_with_margin": "BLOCKED",
+      "grid_path_body": "ENDPOINT_BLOCKED",
+      "grid_path_body_length_m": "",
+      "external_path": "NOT_EXECUTED",
+      "external_path_length_m": "",
+      "external_direct_segment": "",
+      "external_path_common_sweep_body": ""
+    },
+    {
+      "id": "s1-02",
+      "group": "distance_lt_radius",
+      "split": "dev",
+      "grid_body": "BLOCKED",
+      "grid_with_margin": "BLOCKED",
+      "loaded_collision_body": "BLOCKED",
+      "loaded_collision_with_margin": "BLOCKED",
+      "reference_body": "BLOCKED",
+      "reference_with_margin": "BLOCKED",
+      "grid_path_body": "ENDPOINT_BLOCKED",
+      "grid_path_body_length_m": "",
+      "external_path": "NOT_EXECUTED",
+      "external_path_length_m": "",
+      "external_direct_segment": "",
+      "external_path_common_sweep_body": ""
+    },
+    {
+      "id": "s1-04",
+      "group": "distance_lt_radius",
+      "split": "dev",
+      "grid_body": "BLOCKED",
+      "grid_with_margin": "BLOCKED",
+      "loaded_collision_body": "BLOCKED",
+      "loaded_collision_with_margin": "BLOCKED",
+      "reference_body": "BLOCKED",
+      "reference_with_margin": "BLOCKED",
+      "grid_path_body": "ENDPOINT_BLOCKED",
+      "grid_path_body_length_m": "",
+      "external_path": "NOT_EXECUTED",
+      "external_path_length_m": "",
+      "external_direct_segment": "",
+      "external_path_common_sweep_body": ""
+    },
+    {
+      "id": "s1-05",
+      "group": "distance_lt_radius",
+      "split": "dev",
+      "grid_body": "BLOCKED",
+      "grid_with_margin": "BLOCKED",
+      "loaded_collision_body": "BLOCKED",
+      "loaded_collision_with_margin": "BLOCKED",
+      "reference_body": "BLOCKED",
+      "reference_with_margin": "BLOCKED",
+      "grid_path_body": "ENDPOINT_BLOCKED",
+      "grid_path_body_length_m": "",
+      "external_path": "NOT_EXECUTED",
+      "external_path_length_m": "",
+      "external_direct_segment": "",
+      "external_path_common_sweep_body": ""
+    },
+    {
+      "id": "s1-07",
+      "group": "distance_lt_radius",
+      "split": "dev",
+      "grid_body": "BLOCKED",
+      "grid_with_margin": "BLOCKED",
+      "loaded_collision_body": "PASS",
+      "loaded_collision_with_margin": "BLOCKED",
+      "reference_body": "PASS",
+      "reference_with_margin": "BLOCKED",
+      "grid_path_body": "ENDPOINT_BLOCKED",
+      "grid_path_body_length_m": "",
+      "external_path": "NOT_EXECUTED",
+      "external_path_length_m": "",
+      "external_direct_segment": "",
+      "external_path_common_sweep_body": ""
+    },
+    {
+      "id": "s1-08",
+      "group": "distance_lt_radius",
+      "split": "dev",
+      "grid_body": "BLOCKED",
+      "grid_with_margin": "BLOCKED",
+      "loaded_collision_body": "BLOCKED",
+      "loaded_collision_with_margin": "BLOCKED",
+      "reference_body": "BLOCKED",
+      "reference_with_margin": "BLOCKED",
+      "grid_path_body": "ENDPOINT_UNKNOWN",
+      "grid_path_body_length_m": "",
+      "external_path": "NOT_EXECUTED",
+      "external_path_length_m": "",
+      "external_direct_segment": "",
+      "external_path_common_sweep_body": ""
+    },
+    {
+      "id": "s1-10",
+      "group": "distance_lt_radius",
+      "split": "dev",
+      "grid_body": "BLOCKED",
+      "grid_with_margin": "BLOCKED",
+      "loaded_collision_body": "PASS",
+      "loaded_collision_with_margin": "BLOCKED",
+      "reference_body": "PASS",
+      "reference_with_margin": "BLOCKED",
+      "grid_path_body": "ENDPOINT_BLOCKED",
+      "grid_path_body_length_m": "",
+      "external_path": "NOT_EXECUTED",
+      "external_path_length_m": "",
+      "external_direct_segment": "",
+      "external_path_common_sweep_body": ""
+    },
+    {
+      "id": "s1-11",
+      "group": "distance_lt_radius",
+      "split": "dev",
+      "grid_body": "BLOCKED",
+      "grid_with_margin": "BLOCKED",
+      "loaded_collision_body": "BLOCKED",
+      "loaded_collision_with_margin": "BLOCKED",
+      "reference_body": "BLOCKED",
+      "reference_with_margin": "BLOCKED",
+      "grid_path_body": "ENDPOINT_BLOCKED",
+      "grid_path_body_length_m": "",
+      "external_path": "NOT_EXECUTED",
+      "external_path_length_m": "",
+      "external_direct_segment": "",
+      "external_path_common_sweep_body": ""
+    },
+    {
+      "id": "s1-13",
+      "group": "distance_lt_radius",
+      "split": "dev",
+      "grid_body": "BLOCKED",
+      "grid_with_margin": "BLOCKED",
+      "loaded_collision_body": "BLOCKED",
+      "loaded_collision_with_margin": "BLOCKED",
+      "reference_body": "BLOCKED",
+      "reference_with_margin": "BLOCKED",
+      "grid_path_body": "ENDPOINT_BLOCKED",
+      "grid_path_body_length_m": "",
+      "external_path": "NOT_EXECUTED",
+      "external_path_length_m": "",
+      "external_direct_segment": "",
+      "external_path_common_sweep_body": ""
+    },
+    {
+      "id": "s1-14",
+      "group": "distance_lt_radius",
+      "split": "dev",
+      "grid_body": "BLOCKED",
+      "grid_with_margin": "BLOCKED",
+      "loaded_collision_body": "BLOCKED",
+      "loaded_collision_with_margin": "BLOCKED",
+      "reference_body": "BLOCKED",
+      "reference_with_margin": "BLOCKED",
+      "grid_path_body": "ENDPOINT_BLOCKED",
+      "grid_path_body_length_m": "",
+      "external_path": "NOT_EXECUTED",
+      "external_path_length_m": "",
+      "external_direct_segment": "",
+      "external_path_common_sweep_body": ""
+    },
+    {
+      "id": "s1-16",
+      "group": "distance_lt_radius",
+      "split": "dev",
+      "grid_body": "BLOCKED",
+      "grid_with_margin": "BLOCKED",
+      "loaded_collision_body": "BLOCKED",
+      "loaded_collision_with_margin": "BLOCKED",
+      "reference_body": "BLOCKED",
+      "reference_with_margin": "BLOCKED",
+      "grid_path_body": "ENDPOINT_BLOCKED",
+      "grid_path_body_length_m": "",
+      "external_path": "NOT_EXECUTED",
+      "external_path_length_m": "",
+      "external_direct_segment": "",
+      "external_path_common_sweep_body": ""
+    },
+    {
+      "id": "s2-01",
+      "group": "distance_lt_radius_plus_margin",
+      "split": "dev",
+      "grid_body": "PASS",
+      "grid_with_margin": "BLOCKED",
+      "loaded_collision_body": "PASS",
+      "loaded_collision_with_margin": "BLOCKED",
+      "reference_body": "PASS",
+      "reference_with_margin": "BLOCKED",
+      "grid_path_body": "PATH_FOUND",
+      "grid_path_body_length_m": "0.40000000000000013",
+      "external_path": "NOT_EXECUTED",
+      "external_path_length_m": "",
+      "external_direct_segment": "",
+      "external_path_common_sweep_body": ""
+    },
+    {
+      "id": "s2-02",
+      "group": "distance_lt_radius_plus_margin",
+      "split": "dev",
+      "grid_body": "PASS",
+      "grid_with_margin": "BLOCKED",
+      "loaded_collision_body": "PASS",
+      "loaded_collision_with_margin": "BLOCKED",
+      "reference_body": "PASS",
+      "reference_with_margin": "BLOCKED",
+      "grid_path_body": "PATH_FOUND",
+      "grid_path_body_length_m": "0.3999999999999999",
+      "external_path": "NOT_EXECUTED",
+      "external_path_length_m": "",
+      "external_direct_segment": "",
+      "external_path_common_sweep_body": ""
+    },
+    {
+      "id": "s2-04",
+      "group": "distance_lt_radius_plus_margin",
+      "split": "dev",
+      "grid_body": "UNKNOWN",
+      "grid_with_margin": "BLOCKED",
+      "loaded_collision_body": "UNKNOWN",
+      "loaded_collision_with_margin": "BLOCKED",
+      "reference_body": "BLOCKED",
+      "reference_with_margin": "BLOCKED",
+      "grid_path_body": "ENDPOINT_UNKNOWN",
+      "grid_path_body_length_m": "",
+      "external_path": "NOT_EXECUTED",
+      "external_path_length_m": "",
+      "external_direct_segment": "",
+      "external_path_common_sweep_body": ""
+    },
+    {
+      "id": "s2-05",
+      "group": "distance_lt_radius_plus_margin",
+      "split": "dev",
+      "grid_body": "UNKNOWN",
+      "grid_with_margin": "BLOCKED",
+      "loaded_collision_body": "PASS",
+      "loaded_collision_with_margin": "BLOCKED",
+      "reference_body": "PASS",
+      "reference_with_margin": "BLOCKED",
+      "grid_path_body": "ENDPOINT_UNKNOWN",
+      "grid_path_body_length_m": "",
+      "external_path": "NOT_EXECUTED",
+      "external_path_length_m": "",
+      "external_direct_segment": "",
+      "external_path_common_sweep_body": ""
+    },
+    {
+      "id": "s2-07",
+      "group": "distance_lt_radius_plus_margin",
+      "split": "dev",
+      "grid_body": "UNKNOWN",
+      "grid_with_margin": "BLOCKED",
+      "loaded_collision_body": "UNKNOWN",
+      "loaded_collision_with_margin": "UNKNOWN",
+      "reference_body": "PASS",
+      "reference_with_margin": "PASS",
+      "grid_path_body": "ENDPOINT_UNKNOWN",
+      "grid_path_body_length_m": "",
+      "external_path": "NOT_EXECUTED",
+      "external_path_length_m": "",
+      "external_direct_segment": "",
+      "external_path_common_sweep_body": ""
+    },
+    {
+      "id": "s2-08",
+      "group": "distance_lt_radius_plus_margin",
+      "split": "dev",
+      "grid_body": "UNKNOWN",
+      "grid_with_margin": "BLOCKED",
+      "loaded_collision_body": "BLOCKED",
+      "loaded_collision_with_margin": "BLOCKED",
+      "reference_body": "BLOCKED",
+      "reference_with_margin": "BLOCKED",
+      "grid_path_body": "PATH_FOUND",
+      "grid_path_body_length_m": "0.4999999999999998",
+      "external_path": "NOT_EXECUTED",
+      "external_path_length_m": "",
+      "external_direct_segment": "",
+      "external_path_common_sweep_body": ""
+    },
+    {
+      "id": "s2-10",
+      "group": "distance_lt_radius_plus_margin",
+      "split": "dev",
+      "grid_body": "UNKNOWN",
+      "grid_with_margin": "BLOCKED",
+      "loaded_collision_body": "UNKNOWN",
+      "loaded_collision_with_margin": "BLOCKED",
+      "reference_body": "BLOCKED",
+      "reference_with_margin": "BLOCKED",
+      "grid_path_body": "ENDPOINT_UNKNOWN",
+      "grid_path_body_length_m": "",
+      "external_path": "NOT_EXECUTED",
+      "external_path_length_m": "",
+      "external_direct_segment": "",
+      "external_path_common_sweep_body": ""
+    },
+    {
+      "id": "s2-11",
+      "group": "distance_lt_radius_plus_margin",
+      "split": "dev",
+      "grid_body": "UNKNOWN",
+      "grid_with_margin": "BLOCKED",
+      "loaded_collision_body": "PASS",
+      "loaded_collision_with_margin": "BLOCKED",
+      "reference_body": "PASS",
+      "reference_with_margin": "BLOCKED",
+      "grid_path_body": "ENDPOINT_UNKNOWN",
+      "grid_path_body_length_m": "",
+      "external_path": "NOT_EXECUTED",
+      "external_path_length_m": "",
+      "external_direct_segment": "",
+      "external_path_common_sweep_body": ""
+    },
+    {
+      "id": "s2-13",
+      "group": "distance_lt_radius_plus_margin",
+      "split": "dev",
+      "grid_body": "UNKNOWN",
+      "grid_with_margin": "BLOCKED",
+      "loaded_collision_body": "UNKNOWN",
+      "loaded_collision_with_margin": "BLOCKED",
+      "reference_body": "PASS",
+      "reference_with_margin": "BLOCKED",
+      "grid_path_body": "ENDPOINT_UNKNOWN",
+      "grid_path_body_length_m": "",
+      "external_path": "NOT_EXECUTED",
+      "external_path_length_m": "",
+      "external_direct_segment": "",
+      "external_path_common_sweep_body": ""
+    },
+    {
+      "id": "s2-14",
+      "group": "distance_lt_radius_plus_margin",
+      "split": "dev",
+      "grid_body": "UNKNOWN",
+      "grid_with_margin": "BLOCKED",
+      "loaded_collision_body": "UNKNOWN",
+      "loaded_collision_with_margin": "BLOCKED",
+      "reference_body": "BLOCKED",
+      "reference_with_margin": "BLOCKED",
+      "grid_path_body": "ENDPOINT_UNKNOWN",
+      "grid_path_body_length_m": "",
+      "external_path": "NOT_EXECUTED",
+      "external_path_length_m": "",
+      "external_direct_segment": "",
+      "external_path_common_sweep_body": ""
+    },
+    {
+      "id": "s2-16",
+      "group": "distance_lt_radius_plus_margin",
+      "split": "dev",
+      "grid_body": "PASS",
+      "grid_with_margin": "BLOCKED",
+      "loaded_collision_body": "PASS",
+      "loaded_collision_with_margin": "BLOCKED",
+      "reference_body": "PASS",
+      "reference_with_margin": "BLOCKED",
+      "grid_path_body": "PATH_FOUND",
+      "grid_path_body_length_m": "0.3999999999999999",
+      "external_path": "NOT_EXECUTED",
+      "external_path_length_m": "",
+      "external_direct_segment": "",
+      "external_path_common_sweep_body": ""
+    },
+    {
+      "id": "s3-01",
+      "group": "distance_ge_radius_plus_margin",
+      "split": "dev",
+      "grid_body": "UNKNOWN",
+      "grid_with_margin": "UNKNOWN",
+      "loaded_collision_body": "UNKNOWN",
+      "loaded_collision_with_margin": "UNKNOWN",
+      "reference_body": "PASS",
+      "reference_with_margin": "BLOCKED",
+      "grid_path_body": "ENDPOINT_UNKNOWN",
+      "grid_path_body_length_m": "",
+      "external_path": "NOT_EXECUTED",
+      "external_path_length_m": "",
+      "external_direct_segment": "",
+      "external_path_common_sweep_body": ""
+    },
+    {
+      "id": "s3-02",
+      "group": "distance_ge_radius_plus_margin",
+      "split": "dev",
+      "grid_body": "UNKNOWN",
+      "grid_with_margin": "UNKNOWN",
+      "loaded_collision_body": "UNKNOWN",
+      "loaded_collision_with_margin": "UNKNOWN",
+      "reference_body": "BLOCKED",
+      "reference_with_margin": "BLOCKED",
+      "grid_path_body": "ENDPOINT_UNKNOWN",
+      "grid_path_body_length_m": "",
+      "external_path": "NOT_EXECUTED",
+      "external_path_length_m": "",
+      "external_direct_segment": "",
+      "external_path_common_sweep_body": ""
+    },
+    {
+      "id": "s3-04",
+      "group": "distance_ge_radius_plus_margin",
+      "split": "dev",
+      "grid_body": "UNKNOWN",
+      "grid_with_margin": "UNKNOWN",
+      "loaded_collision_body": "UNKNOWN",
+      "loaded_collision_with_margin": "UNKNOWN",
+      "reference_body": "BLOCKED",
+      "reference_with_margin": "BLOCKED",
+      "grid_path_body": "ENDPOINT_UNKNOWN",
+      "grid_path_body_length_m": "",
+      "external_path": "NOT_EXECUTED",
+      "external_path_length_m": "",
+      "external_direct_segment": "",
+      "external_path_common_sweep_body": ""
+    },
+    {
+      "id": "s3-05",
+      "group": "distance_ge_radius_plus_margin",
+      "split": "dev",
+      "grid_body": "UNKNOWN",
+      "grid_with_margin": "UNKNOWN",
+      "loaded_collision_body": "UNKNOWN",
+      "loaded_collision_with_margin": "UNKNOWN",
+      "reference_body": "BLOCKED",
+      "reference_with_margin": "BLOCKED",
+      "grid_path_body": "ENDPOINT_UNKNOWN",
+      "grid_path_body_length_m": "",
+      "external_path": "NOT_EXECUTED",
+      "external_path_length_m": "",
+      "external_direct_segment": "",
+      "external_path_common_sweep_body": ""
+    },
+    {
+      "id": "s3-07",
+      "group": "distance_ge_radius_plus_margin",
+      "split": "dev",
+      "grid_body": "UNKNOWN",
+      "grid_with_margin": "UNKNOWN",
+      "loaded_collision_body": "UNKNOWN",
+      "loaded_collision_with_margin": "UNKNOWN",
+      "reference_body": "BLOCKED",
+      "reference_with_margin": "BLOCKED",
+      "grid_path_body": "ENDPOINT_UNKNOWN",
+      "grid_path_body_length_m": "",
+      "external_path": "NOT_EXECUTED",
+      "external_path_length_m": "",
+      "external_direct_segment": "",
+      "external_path_common_sweep_body": ""
+    },
+    {
+      "id": "s3-08",
+      "group": "distance_ge_radius_plus_margin",
+      "split": "dev",
+      "grid_body": "UNKNOWN",
+      "grid_with_margin": "UNKNOWN",
+      "loaded_collision_body": "UNKNOWN",
+      "loaded_collision_with_margin": "UNKNOWN",
+      "reference_body": "PASS",
+      "reference_with_margin": "PASS",
+      "grid_path_body": "ENDPOINT_UNKNOWN",
+      "grid_path_body_length_m": "",
+      "external_path": "NOT_EXECUTED",
+      "external_path_length_m": "",
+      "external_direct_segment": "",
+      "external_path_common_sweep_body": ""
+    },
+    {
+      "id": "s3-10",
+      "group": "distance_ge_radius_plus_margin",
+      "split": "dev",
+      "grid_body": "UNKNOWN",
+      "grid_with_margin": "UNKNOWN",
+      "loaded_collision_body": "UNKNOWN",
+      "loaded_collision_with_margin": "UNKNOWN",
+      "reference_body": "BLOCKED",
+      "reference_with_margin": "BLOCKED",
+      "grid_path_body": "ENDPOINT_UNKNOWN",
+      "grid_path_body_length_m": "",
+      "external_path": "NOT_EXECUTED",
+      "external_path_length_m": "",
+      "external_direct_segment": "",
+      "external_path_common_sweep_body": ""
+    },
+    {
+      "id": "s3-11",
+      "group": "distance_ge_radius_plus_margin",
+      "split": "dev",
+      "grid_body": "UNKNOWN",
+      "grid_with_margin": "UNKNOWN",
+      "loaded_collision_body": "UNKNOWN",
+      "loaded_collision_with_margin": "UNKNOWN",
+      "reference_body": "BLOCKED",
+      "reference_with_margin": "BLOCKED",
+      "grid_path_body": "ENDPOINT_UNKNOWN",
+      "grid_path_body_length_m": "",
+      "external_path": "NOT_EXECUTED",
+      "external_path_length_m": "",
+      "external_direct_segment": "",
+      "external_path_common_sweep_body": ""
+    },
+    {
+      "id": "s3-13",
+      "group": "distance_ge_radius_plus_margin",
+      "split": "dev",
+      "grid_body": "UNKNOWN",
+      "grid_with_margin": "UNKNOWN",
+      "loaded_collision_body": "UNKNOWN",
+      "loaded_collision_with_margin": "UNKNOWN",
+      "reference_body": "PASS",
+      "reference_with_margin": "BLOCKED",
+      "grid_path_body": "ENDPOINT_UNKNOWN",
+      "grid_path_body_length_m": "",
+      "external_path": "NOT_EXECUTED",
+      "external_path_length_m": "",
+      "external_direct_segment": "",
+      "external_path_common_sweep_body": ""
+    },
+    {
+      "id": "s3-14",
+      "group": "distance_ge_radius_plus_margin",
+      "split": "dev",
+      "grid_body": "UNKNOWN",
+      "grid_with_margin": "UNKNOWN",
+      "loaded_collision_body": "UNKNOWN",
+      "loaded_collision_with_margin": "UNKNOWN",
+      "reference_body": "BLOCKED",
+      "reference_with_margin": "BLOCKED",
+      "grid_path_body": "ENDPOINT_UNKNOWN",
+      "grid_path_body_length_m": "",
+      "external_path": "NOT_EXECUTED",
+      "external_path_length_m": "",
+      "external_direct_segment": "",
+      "external_path_common_sweep_body": ""
+    },
+    {
+      "id": "s3-16",
+      "group": "distance_ge_radius_plus_margin",
+      "split": "dev",
+      "grid_body": "UNKNOWN",
+      "grid_with_margin": "UNKNOWN",
+      "loaded_collision_body": "UNKNOWN",
+      "loaded_collision_with_margin": "UNKNOWN",
+      "reference_body": "PASS",
+      "reference_with_margin": "BLOCKED",
+      "grid_path_body": "ENDPOINT_UNKNOWN",
+      "grid_path_body_length_m": "",
+      "external_path": "NOT_EXECUTED",
+      "external_path_length_m": "",
+      "external_direct_segment": "",
+      "external_path_common_sweep_body": ""
+    },
+    {
+      "id": "s4-01",
+      "group": "unknown_boundary",
+      "split": "dev",
+      "grid_body": "BLOCKED",
+      "grid_with_margin": "BLOCKED",
+      "loaded_collision_body": "BLOCKED",
+      "loaded_collision_with_margin": "BLOCKED",
+      "reference_body": "BLOCKED",
+      "reference_with_margin": "BLOCKED",
+      "grid_path_body": "ENDPOINT_BLOCKED",
+      "grid_path_body_length_m": "",
+      "external_path": "NOT_EXECUTED",
+      "external_path_length_m": "",
+      "external_direct_segment": "",
+      "external_path_common_sweep_body": ""
+    },
+    {
+      "id": "s4-02",
+      "group": "unknown_boundary",
+      "split": "dev",
+      "grid_body": "BLOCKED",
+      "grid_with_margin": "BLOCKED",
+      "loaded_collision_body": "BLOCKED",
+      "loaded_collision_with_margin": "BLOCKED",
+      "reference_body": "BLOCKED",
+      "reference_with_margin": "BLOCKED",
+      "grid_path_body": "ENDPOINT_BLOCKED",
+      "grid_path_body_length_m": "",
+      "external_path": "NOT_EXECUTED",
+      "external_path_length_m": "",
+      "external_direct_segment": "",
+      "external_path_common_sweep_body": ""
+    },
+    {
+      "id": "s4-04",
+      "group": "unknown_boundary",
+      "split": "dev",
+      "grid_body": "BLOCKED",
+      "grid_with_margin": "BLOCKED",
+      "loaded_collision_body": "BLOCKED",
+      "loaded_collision_with_margin": "BLOCKED",
+      "reference_body": "BLOCKED",
+      "reference_with_margin": "BLOCKED",
+      "grid_path_body": "ENDPOINT_BLOCKED",
+      "grid_path_body_length_m": "",
+      "external_path": "NOT_EXECUTED",
+      "external_path_length_m": "",
+      "external_direct_segment": "",
+      "external_path_common_sweep_body": ""
+    },
+    {
+      "id": "s4-05",
+      "group": "unknown_boundary",
+      "split": "dev",
+      "grid_body": "BLOCKED",
+      "grid_with_margin": "BLOCKED",
+      "loaded_collision_body": "BLOCKED",
+      "loaded_collision_with_margin": "BLOCKED",
+      "reference_body": "BLOCKED",
+      "reference_with_margin": "BLOCKED",
+      "grid_path_body": "ENDPOINT_UNKNOWN",
+      "grid_path_body_length_m": "",
+      "external_path": "NOT_EXECUTED",
+      "external_path_length_m": "",
+      "external_direct_segment": "",
+      "external_path_common_sweep_body": ""
+    },
+    {
+      "id": "s4-07",
+      "group": "unknown_boundary",
+      "split": "dev",
+      "grid_body": "BLOCKED",
+      "grid_with_margin": "BLOCKED",
+      "loaded_collision_body": "BLOCKED",
+      "loaded_collision_with_margin": "BLOCKED",
+      "reference_body": "BLOCKED",
+      "reference_with_margin": "BLOCKED",
+      "grid_path_body": "ENDPOINT_BLOCKED",
+      "grid_path_body_length_m": "",
+      "external_path": "NOT_EXECUTED",
+      "external_path_length_m": "",
+      "external_direct_segment": "",
+      "external_path_common_sweep_body": ""
+    },
+    {
+      "id": "s4-08",
+      "group": "unknown_boundary",
+      "split": "dev",
+      "grid_body": "BLOCKED",
+      "grid_with_margin": "BLOCKED",
+      "loaded_collision_body": "UNKNOWN",
+      "loaded_collision_with_margin": "UNKNOWN",
+      "reference_body": "BLOCKED",
+      "reference_with_margin": "BLOCKED",
+      "grid_path_body": "ENDPOINT_BLOCKED",
+      "grid_path_body_length_m": "",
+      "external_path": "NOT_EXECUTED",
+      "external_path_length_m": "",
+      "external_direct_segment": "",
+      "external_path_common_sweep_body": ""
+    },
+    {
+      "id": "s4-10",
+      "group": "unknown_boundary",
+      "split": "dev",
+      "grid_body": "BLOCKED",
+      "grid_with_margin": "BLOCKED",
+      "loaded_collision_body": "BLOCKED",
+      "loaded_collision_with_margin": "BLOCKED",
+      "reference_body": "BLOCKED",
+      "reference_with_margin": "BLOCKED",
+      "grid_path_body": "ENDPOINT_BLOCKED",
+      "grid_path_body_length_m": "",
+      "external_path": "NOT_EXECUTED",
+      "external_path_length_m": "",
+      "external_direct_segment": "",
+      "external_path_common_sweep_body": ""
+    },
+    {
+      "id": "s4-11",
+      "group": "unknown_boundary",
+      "split": "dev",
+      "grid_body": "UNKNOWN",
+      "grid_with_margin": "UNKNOWN",
+      "loaded_collision_body": "UNKNOWN",
+      "loaded_collision_with_margin": "UNKNOWN",
+      "reference_body": "PASS",
+      "reference_with_margin": "PASS",
+      "grid_path_body": "ENDPOINT_UNKNOWN",
+      "grid_path_body_length_m": "",
+      "external_path": "NOT_EXECUTED",
+      "external_path_length_m": "",
+      "external_direct_segment": "",
+      "external_path_common_sweep_body": ""
+    },
+    {
+      "id": "s4-13",
+      "group": "unknown_boundary",
+      "split": "dev",
+      "grid_body": "BLOCKED",
+      "grid_with_margin": "BLOCKED",
+      "loaded_collision_body": "BLOCKED",
+      "loaded_collision_with_margin": "BLOCKED",
+      "reference_body": "BLOCKED",
+      "reference_with_margin": "BLOCKED",
+      "grid_path_body": "ENDPOINT_BLOCKED",
+      "grid_path_body_length_m": "",
+      "external_path": "NOT_EXECUTED",
+      "external_path_length_m": "",
+      "external_direct_segment": "",
+      "external_path_common_sweep_body": ""
+    },
+    {
+      "id": "s4-14",
+      "group": "unknown_boundary",
+      "split": "dev",
+      "grid_body": "BLOCKED",
+      "grid_with_margin": "BLOCKED",
+      "loaded_collision_body": "BLOCKED",
+      "loaded_collision_with_margin": "BLOCKED",
+      "reference_body": "BLOCKED",
+      "reference_with_margin": "BLOCKED",
+      "grid_path_body": "ENDPOINT_BLOCKED",
+      "grid_path_body_length_m": "",
+      "external_path": "NOT_EXECUTED",
+      "external_path_length_m": "",
+      "external_direct_segment": "",
+      "external_path_common_sweep_body": ""
+    },
+    {
+      "id": "s4-16",
+      "group": "unknown_boundary",
+      "split": "dev",
+      "grid_body": "BLOCKED",
+      "grid_with_margin": "BLOCKED",
+      "loaded_collision_body": "BLOCKED",
+      "loaded_collision_with_margin": "BLOCKED",
+      "reference_body": "BLOCKED",
+      "reference_with_margin": "BLOCKED",
+      "grid_path_body": "ENDPOINT_BLOCKED",
+      "grid_path_body_length_m": "",
+      "external_path": "NOT_EXECUTED",
+      "external_path_length_m": "",
+      "external_direct_segment": "",
+      "external_path_common_sweep_body": ""
+    }
+  ],
+  "cases": [
+    {
+      "id": "s1-07",
+      "group": "distance_lt_radius",
+      "split": "dev",
+      "start": [
+        -1.125,
+        -0.7249999999999996,
+        0.0
+      ],
+      "goal": [
+        -0.7250000000000001,
+        -0.7249999999999996,
+        0.0
+      ],
+      "unknown_boundary_in_construction": false,
+      "centerline_distance_to_uninflated_occupied_cells_m": 0.125,
+      "fixed_segment": {
+        "grid": {
+          "body": {
+            "status": "BLOCKED",
+            "blocked_reason": [
+              "occupied_cell"
+            ],
+            "unknown_reason": [],
+            "occupied_cells": 6,
+            "unknown_cells": 0,
+            "unknown_ground_cells": 0,
+            "steep_ground_cells": 0,
+            "step_edges_over_limit": 0,
+            "outside_map": false,
+            "minimum_floor_frames": 111,
+            "maximum_ground_slope_deg": 3.387817056211814,
+            "maximum_step_over_limit_m": null,
+            "nearest_occupied_centerline_m": 0.125,
+            "clearance_after_effective_radius_m": -0.009000000000000008
+          },
+          "with_margin": {
+            "status": "BLOCKED",
+            "blocked_reason": [
+              "occupied_cell"
+            ],
+            "unknown_reason": [
+              "unobserved_cell"
+            ],
+            "occupied_cells": 13,
+            "unknown_cells": 13,
+            "unknown_ground_cells": 0,
+            "steep_ground_cells": 0,
+            "step_edges_over_limit": 0,
+            "outside_map": false,
+            "minimum_floor_frames": 111,
+            "maximum_ground_slope_deg": 3.387817056211814,
+            "maximum_step_over_limit_m": null,
+            "nearest_occupied_centerline_m": 0.125,
+            "clearance_after_effective_radius_m": -0.12971067811865478
+          }
+        },
+        "loaded_collision": {
+          "body": {
+            "status": "PASS",
+            "blocked_reason": [],
+            "unknown_reason": [],
+            "support_stations": 33,
+            "supported_stations": 33,
+            "support_centerline_to_boundary_m": 0.34820969280770175,
+            "maximum_ground_slope_deg": 0.0,
+            "maximum_station_height_change_m": 0.0,
+            "nearest_triangle_centerline_upper_m": 0.13971247673034703,
+            "nearest_triangle_centerline_lower_m": 0.13971247673034703,
+            "clearance_after_effective_radius_lower_m": 0.005712476730347027,
+            "distance_search_radius_m": 1.0,
+            "nearest_triangle": {
+              "centerline_xy_m": [
+                -0.762499988079071,
+                -0.7249999999999996
+              ],
+              "surface_xy_m": [
+                -0.762499988079071,
+                -0.8647124767303467
+              ],
+              "obstacle_triangle": 3720,
+              "body_height_z_interval_m": [
+                1e-07,
+                0.19125
+              ]
+            }
+          },
+          "with_margin": {
+            "status": "BLOCKED",
+            "blocked_reason": [
+              "collision"
+            ],
+            "unknown_reason": [],
+            "support_stations": 33,
+            "supported_stations": 33,
+            "support_centerline_to_boundary_m": 0.34820969280770175,
+            "maximum_ground_slope_deg": 0.0,
+            "maximum_station_height_change_m": 0.0,
+            "nearest_triangle_centerline_upper_m": 0.13971247673034703,
+            "nearest_triangle_centerline_lower_m": 0.13971247673034703,
+            "clearance_after_effective_radius_lower_m": -0.11499820138830774,
+            "distance_search_radius_m": 1.0,
+            "nearest_triangle": {
+              "centerline_xy_m": [
+                -0.762499988079071,
+                -0.7249999999999996
+              ],
+              "surface_xy_m": [
+                -0.762499988079071,
+                -0.8647124767303467
+              ],
+              "obstacle_triangle": 3720,
+              "body_height_z_interval_m": [
+                1e-07,
+                0.19125
+              ]
+            }
+          }
+        }
+      },
+      "connectivity": {
+        "grid": {
+          "body": {
+            "endpoints": [
+              "PASS",
+              "BLOCKED"
+            ],
+            "waypoints": [],
+            "length_m": null,
+            "status": "ENDPOINT_BLOCKED"
+          },
+          "with_margin": {
+            "endpoints": [
+              "BLOCKED",
+              "BLOCKED"
+            ],
+            "waypoints": [],
+            "length_m": null,
+            "status": "ENDPOINT_BLOCKED"
+          }
+        },
+        "external": {
+          "status": "NOT_EXECUTED"
+        }
+      },
+      "reference": {
+        "body": {
+          "status": "PASS",
+          "blocked_reason": [],
+          "unknown_reason": [],
+          "support_stations": 33,
+          "supported_stations": 33,
+          "support_centerline_to_boundary_m": 1.2051071877266117,
+          "maximum_ground_slope_deg": 0.2613222717783081,
+          "maximum_station_height_change_m": 1.1942966243991965e-05,
+          "nearest_triangle_centerline_upper_m": 0.13435419500375234,
+          "nearest_triangle_centerline_lower_m": 0.13435419500375234,
+          "clearance_after_effective_radius_lower_m": 0.00035419500375233337,
+          "distance_search_radius_m": 1.0,
+          "nearest_triangle": {
+            "centerline_xy_m": [
+              -0.9280460481213327,
+              -0.7249999999999996
+            ],
+            "surface_xy_m": [
+              -0.9280460481213327,
+              -0.859354195003752
+            ],
+            "obstacle_triangle": 21555,
+            "body_height_z_interval_m": [
+              -0.005324628327197627,
+              0.18591332870655838
+            ]
+          },
+          "execution": "EXECUTED"
+        },
+        "with_margin": {
+          "status": "BLOCKED",
+          "blocked_reason": [
+            "collision"
+          ],
+          "unknown_reason": [],
+          "support_stations": 33,
+          "supported_stations": 33,
+          "support_centerline_to_boundary_m": 1.2051071877266117,
+          "maximum_ground_slope_deg": 0.2613222717783081,
+          "maximum_station_height_change_m": 1.1942966243991965e-05,
+          "nearest_triangle_centerline_upper_m": 0.13435419500375234,
+          "nearest_triangle_centerline_lower_m": 0.13435419500375234,
+          "clearance_after_effective_radius_lower_m": -0.12035648311490244,
+          "distance_search_radius_m": 1.0,
+          "nearest_triangle": {
+            "centerline_xy_m": [
+              -0.9280460481213327,
+              -0.7249999999999996
+            ],
+            "surface_xy_m": [
+              -0.9280460481213327,
+              -0.859354195003752
+            ],
+            "obstacle_triangle": 21555,
+            "body_height_z_interval_m": [
+              -0.005324628327197627,
+              0.18591332870655838
+            ]
+          },
+          "execution": "EXECUTED"
+        }
+      }
+    },
+    {
+      "id": "s1-10",
+      "group": "distance_lt_radius",
+      "split": "dev",
+      "start": [
+        -1.225,
+        -0.7249999999999996,
+        0.0
+      ],
+      "goal": [
+        -0.825,
+        -0.7249999999999996,
+        0.0
+      ],
+      "unknown_boundary_in_construction": false,
+      "centerline_distance_to_uninflated_occupied_cells_m": 0.125,
+      "fixed_segment": {
+        "grid": {
+          "body": {
+            "status": "BLOCKED",
+            "blocked_reason": [
+              "occupied_cell"
+            ],
+            "unknown_reason": [],
+            "occupied_cells": 4,
+            "unknown_cells": 0,
+            "unknown_ground_cells": 0,
+            "steep_ground_cells": 0,
+            "step_edges_over_limit": 0,
+            "outside_map": false,
+            "minimum_floor_frames": 104,
+            "maximum_ground_slope_deg": 3.387817056211814,
+            "maximum_step_over_limit_m": null,
+            "nearest_occupied_centerline_m": 0.125,
+            "clearance_after_effective_radius_m": -0.009000000000000008
+          },
+          "with_margin": {
+            "status": "BLOCKED",
+            "blocked_reason": [
+              "occupied_cell"
+            ],
+            "unknown_reason": [
+              "unobserved_cell"
+            ],
+            "occupied_cells": 10,
+            "unknown_cells": 10,
+            "unknown_ground_cells": 0,
+            "steep_ground_cells": 0,
+            "step_edges_over_limit": 0,
+            "outside_map": false,
+            "minimum_floor_frames": 104,
+            "maximum_ground_slope_deg": 3.387817056211814,
+            "maximum_step_over_limit_m": null,
+            "nearest_occupied_centerline_m": 0.125,
+            "clearance_after_effective_radius_m": -0.12971067811865478
+          }
+        },
+        "loaded_collision": {
+          "body": {
+            "status": "PASS",
+            "blocked_reason": [],
+            "unknown_reason": [],
+            "support_stations": 34,
+            "supported_stations": 34,
+            "support_centerline_to_boundary_m": 0.3824264693641748,
+            "maximum_ground_slope_deg": 0.0,
+            "maximum_station_height_change_m": 0.0,
+            "nearest_triangle_centerline_upper_m": 0.1403599070855919,
+            "nearest_triangle_centerline_lower_m": 0.1403599070855919,
+            "clearance_after_effective_radius_lower_m": 0.006359907085591893,
+            "distance_search_radius_m": 1.0,
+            "nearest_triangle": {
+              "centerline_xy_m": [
+                -0.825,
+                -0.7249999999999996
+              ],
+              "surface_xy_m": [
+                -0.8240590010521702,
+                -0.8653567527340814
+              ],
+              "obstacle_triangle": 4385,
+              "body_height_z_interval_m": [
+                1e-07,
+                0.19125
+              ]
+            }
+          },
+          "with_margin": {
+            "status": "BLOCKED",
+            "blocked_reason": [
+              "collision"
+            ],
+            "unknown_reason": [],
+            "support_stations": 34,
+            "supported_stations": 34,
+            "support_centerline_to_boundary_m": 0.3824264693641748,
+            "maximum_ground_slope_deg": 0.0,
+            "maximum_station_height_change_m": 0.0,
+            "nearest_triangle_centerline_upper_m": 0.1403599070855919,
+            "nearest_triangle_centerline_lower_m": 0.1403599070855919,
+            "clearance_after_effective_radius_lower_m": -0.11435077103306288,
+            "distance_search_radius_m": 1.0,
+            "nearest_triangle": {
+              "centerline_xy_m": [
+                -0.825,
+                -0.7249999999999996
+              ],
+              "surface_xy_m": [
+                -0.8240590010521702,
+                -0.8653567527340814
+              ],
+              "obstacle_triangle": 4385,
+              "body_height_z_interval_m": [
+                1e-07,
+                0.19125
+              ]
+            }
+          }
+        }
+      },
+      "connectivity": {
+        "grid": {
+          "body": {
+            "endpoints": [
+              "PASS",
+              "BLOCKED"
+            ],
+            "waypoints": [],
+            "length_m": null,
+            "status": "ENDPOINT_BLOCKED"
+          },
+          "with_margin": {
+            "endpoints": [
+              "PASS",
+              "BLOCKED"
+            ],
+            "waypoints": [],
+            "length_m": null,
+            "status": "ENDPOINT_BLOCKED"
+          }
+        },
+        "external": {
+          "status": "NOT_EXECUTED"
+        }
+      },
+      "reference": {
+        "body": {
+          "status": "PASS",
+          "blocked_reason": [],
+          "unknown_reason": [],
+          "support_stations": 34,
+          "supported_stations": 34,
+          "support_centerline_to_boundary_m": 1.2051069746783134,
+          "maximum_ground_slope_deg": 0.2613222717783081,
+          "maximum_station_height_change_m": 1.1581058175991893e-05,
+          "nearest_triangle_centerline_upper_m": 0.13435419500375234,
+          "nearest_triangle_centerline_lower_m": 0.13435419500375234,
+          "clearance_after_effective_radius_lower_m": 0.00035419500375233337,
+          "distance_search_radius_m": 1.0,
+          "nearest_triangle": {
+            "centerline_xy_m": [
+              -0.9280460481213327,
+              -0.7249999999999996
+            ],
+            "surface_xy_m": [
+              -0.9280460481213327,
+              -0.859354195003752
+            ],
+            "obstacle_triangle": 21555,
+            "body_height_z_interval_m": [
+              -0.005321733062653627,
+              0.1859165858791704
+            ]
+          },
+          "execution": "EXECUTED"
+        },
+        "with_margin": {
+          "status": "BLOCKED",
+          "blocked_reason": [
+            "collision"
+          ],
+          "unknown_reason": [],
+          "support_stations": 34,
+          "supported_stations": 34,
+          "support_centerline_to_boundary_m": 1.2051069746783134,
+          "maximum_ground_slope_deg": 0.2613222717783081,
+          "maximum_station_height_change_m": 1.1581058175991893e-05,
+          "nearest_triangle_centerline_upper_m": 0.13435419500375234,
+          "nearest_triangle_centerline_lower_m": 0.13435419500375234,
+          "clearance_after_effective_radius_lower_m": -0.12035648311490244,
+          "distance_search_radius_m": 1.0,
+          "nearest_triangle": {
+            "centerline_xy_m": [
+              -0.9280460481213327,
+              -0.7249999999999996
+            ],
+            "surface_xy_m": [
+              -0.9280460481213327,
+              -0.859354195003752
+            ],
+            "obstacle_triangle": 21555,
+            "body_height_z_interval_m": [
+              -0.005321733062653627,
+              0.1859165858791704
+            ]
+          },
+          "execution": "EXECUTED"
+        }
+      }
+    },
+    {
+      "id": "s2-01",
+      "group": "distance_lt_radius_plus_margin",
+      "split": "dev",
+      "start": [
+        1.8249999999999997,
+        -1.275,
+        0.0
+      ],
+      "goal": [
+        1.8249999999999997,
+        -0.8749999999999998,
+        0.0
+      ],
+      "unknown_boundary_in_construction": false,
+      "centerline_distance_to_uninflated_occupied_cells_m": 0.1767766952966369,
+      "fixed_segment": {
+        "grid": {
+          "body": {
+            "status": "PASS",
+            "blocked_reason": [],
+            "unknown_reason": [],
+            "occupied_cells": 0,
+            "unknown_cells": 0,
+            "unknown_ground_cells": 0,
+            "steep_ground_cells": 0,
+            "step_edges_over_limit": 0,
+            "outside_map": false,
+            "minimum_floor_frames": 68,
+            "maximum_ground_slope_deg": 1.0601586405577637,
+            "maximum_step_over_limit_m": null,
+            "nearest_occupied_centerline_m": 0.1767766952966369,
+            "clearance_after_effective_radius_m": 0.042776695296636885
+          },
+          "with_margin": {
+            "status": "BLOCKED",
+            "blocked_reason": [
+              "occupied_cell"
+            ],
+            "unknown_reason": [
+              "unobserved_cell"
+            ],
+            "occupied_cells": 6,
+            "unknown_cells": 12,
+            "unknown_ground_cells": 0,
+            "steep_ground_cells": 0,
+            "step_edges_over_limit": 0,
+            "outside_map": false,
+            "minimum_floor_frames": 68,
+            "maximum_ground_slope_deg": 1.0601586405577637,
+            "maximum_step_over_limit_m": null,
+            "nearest_occupied_centerline_m": 0.1767766952966369,
+            "clearance_after_effective_radius_m": -0.07793398282201788
+          }
+        },
+        "loaded_collision": {
+          "body": {
+            "status": "PASS",
+            "blocked_reason": [],
+            "unknown_reason": [],
+            "support_stations": 34,
+            "supported_stations": 34,
+            "support_centerline_to_boundary_m": 0.1767767121553838,
+            "maximum_ground_slope_deg": 0.0,
+            "maximum_station_height_change_m": 0.0,
+            "nearest_triangle_centerline_upper_m": 0.18557471972460918,
+            "nearest_triangle_centerline_lower_m": 0.18557471972460918,
+            "clearance_after_effective_radius_lower_m": 0.05157471972460917,
+            "distance_search_radius_m": 1.0,
+            "nearest_triangle": {
+              "centerline_xy_m": [
+                1.8249999999999997,
+                -1.275
+              ],
+              "surface_xy_m": [
+                1.962499976158142,
+                -1.39962637424469
+              ],
+              "obstacle_triangle": 352,
+              "body_height_z_interval_m": [
+                1e-07,
+                0.19125
+              ]
+            }
+          },
+          "with_margin": {
+            "status": "BLOCKED",
+            "blocked_reason": [
+              "collision"
+            ],
+            "unknown_reason": [],
+            "support_stations": 34,
+            "supported_stations": 34,
+            "support_centerline_to_boundary_m": 0.1767767121553838,
+            "maximum_ground_slope_deg": 0.0,
+            "maximum_station_height_change_m": 0.0,
+            "nearest_triangle_centerline_upper_m": 0.18557471972460918,
+            "nearest_triangle_centerline_lower_m": 0.18557471972460918,
+            "clearance_after_effective_radius_lower_m": -0.0691359583940456,
+            "distance_search_radius_m": 1.0,
+            "nearest_triangle": {
+              "centerline_xy_m": [
+                1.8249999999999997,
+                -1.275
+              ],
+              "surface_xy_m": [
+                1.962499976158142,
+                -1.39962637424469
+              ],
+              "obstacle_triangle": 352,
+              "body_height_z_interval_m": [
+                1e-07,
+                0.19125
+              ]
+            }
+          }
+        }
+      },
+      "connectivity": {
+        "grid": {
+          "body": {
+            "endpoints": [
+              "PASS",
+              "PASS"
+            ],
+            "waypoints": [
+              [
+                1.8249999999999997,
+                -1.275,
+                0.0
+              ],
+              [
+                1.8249999999999997,
+                -1.2249999999999996,
+                0.0
+              ],
+              [
+                1.8249999999999997,
+                -1.1749999999999998,
+                0.0
+              ],
+              [
+                1.8249999999999997,
+                -1.1249999999999998,
+                0.0
+              ],
+              [
+                1.8249999999999997,
+                -1.0749999999999997,
+                0.0
+              ],
+              [
+                1.8249999999999997,
+                -1.0249999999999997,
+                0.0
+              ],
+              [
+                1.8249999999999997,
+                -0.9749999999999999,
+                0.0
+              ],
+              [
+                1.8249999999999997,
+                -0.9249999999999998,
+                0.0
+              ],
+              [
+                1.8249999999999997,
+                -0.8749999999999998,
+                0.0
+              ]
+            ],
+            "length_m": 0.40000000000000013,
+            "status": "PATH_FOUND",
+            "graph_proposal_grid_check": {
+              "status": "PASS",
+              "blocked_reason": [],
+              "unknown_reason": [],
+              "occupied_cells": 0,
+              "unknown_cells": 0,
+              "unknown_ground_cells": 0,
+              "steep_ground_cells": 0,
+              "step_edges_over_limit": 0,
+              "outside_map": false,
+              "minimum_floor_frames": 68,
+              "maximum_ground_slope_deg": 1.0601586405577637,
+              "maximum_step_over_limit_m": null,
+              "nearest_occupied_centerline_m": 0.1767766952966369,
+              "clearance_after_effective_radius_m": 0.042776695296636885
+            },
+            "common_sweep": {
+              "status": "PASS",
+              "blocked_reason": [],
+              "unknown_reason": [],
+              "support_stations": 39,
+              "supported_stations": 39,
+              "support_centerline_to_boundary_m": 0.1767767121553838,
+              "maximum_ground_slope_deg": 0.0,
+              "maximum_station_height_change_m": 0.0,
+              "nearest_triangle_centerline_upper_m": 0.18557471972460918,
+              "nearest_triangle_centerline_lower_m": 0.18557471972460918,
+              "clearance_after_effective_radius_lower_m": 0.05157471972460917,
+              "distance_search_radius_m": 1.0,
+              "nearest_triangle": {
+                "centerline_xy_m": [
+                  1.8249999999999997,
+                  -1.275
+                ],
+                "surface_xy_m": [
+                  1.962499976158142,
+                  -1.39962637424469
+                ],
+                "obstacle_triangle": 352,
+                "body_height_z_interval_m": [
+                  1e-07,
+                  0.19125
+                ]
+              }
+            }
+          },
+          "with_margin": {
+            "endpoints": [
+              "UNKNOWN",
+              "BLOCKED"
+            ],
+            "waypoints": [],
+            "length_m": null,
+            "status": "ENDPOINT_BLOCKED"
+          }
+        },
+        "external": {
+          "status": "NOT_EXECUTED"
+        }
+      },
+      "reference": {
+        "body": {
+          "status": "PASS",
+          "blocked_reason": [],
+          "unknown_reason": [],
+          "support_stations": 34,
+          "supported_stations": 34,
+          "support_centerline_to_boundary_m": 0.4496174222159043,
+          "maximum_ground_slope_deg": 0.2613222717797028,
+          "maximum_station_height_change_m": 5.405781685437379e-05,
+          "nearest_triangle_centerline_upper_m": 0.180993829525703,
+          "nearest_triangle_centerline_lower_m": 0.180993829525703,
+          "clearance_after_effective_radius_lower_m": 0.046993829525702996,
+          "distance_search_radius_m": 1.0,
+          "nearest_triangle": {
+            "centerline_xy_m": [
+              1.8249999999999997,
+              -1.275
+            ],
+            "surface_xy_m": [
+              1.965538449655084,
+              -1.3890513502547188
+            ],
+            "obstacle_triangle": 12269,
+            "body_height_z_interval_m": [
+              -0.005095991376433044,
+              0.1860998508067126
+            ]
+          },
+          "execution": "EXECUTED"
+        },
+        "with_margin": {
+          "status": "BLOCKED",
+          "blocked_reason": [
+            "collision"
+          ],
+          "unknown_reason": [],
+          "support_stations": 34,
+          "supported_stations": 34,
+          "support_centerline_to_boundary_m": 0.4496174222159043,
+          "maximum_ground_slope_deg": 0.2613222717797028,
+          "maximum_station_height_change_m": 5.405781685437379e-05,
+          "nearest_triangle_centerline_upper_m": 0.180993829525703,
+          "nearest_triangle_centerline_lower_m": 0.180993829525703,
+          "clearance_after_effective_radius_lower_m": -0.07371684859295177,
+          "distance_search_radius_m": 1.0,
+          "nearest_triangle": {
+            "centerline_xy_m": [
+              1.8249999999999997,
+              -1.275
+            ],
+            "surface_xy_m": [
+              1.965538449655084,
+              -1.3890513502547188
+            ],
+            "obstacle_triangle": 12269,
+            "body_height_z_interval_m": [
+              -0.005095991376433044,
+              0.1860998508067126
+            ]
+          },
+          "execution": "EXECUTED"
+        }
+      }
+    },
+    {
+      "id": "s2-08",
+      "group": "distance_lt_radius_plus_margin",
+      "split": "dev",
+      "start": [
+        1.8249999999999997,
+        -1.7249999999999999,
+        0.0
+      ],
+      "goal": [
+        1.8249999999999997,
+        -1.3249999999999997,
+        0.0
+      ],
+      "unknown_boundary_in_construction": true,
+      "centerline_distance_to_uninflated_occupied_cells_m": 0.17500000000000002,
+      "fixed_segment": {
+        "grid": {
+          "body": {
+            "status": "UNKNOWN",
+            "blocked_reason": [],
+            "unknown_reason": [
+              "unobserved_cell",
+              "unobserved_ground"
+            ],
+            "occupied_cells": 0,
+            "unknown_cells": 5,
+            "unknown_ground_cells": 5,
+            "steep_ground_cells": 0,
+            "step_edges_over_limit": 0,
+            "outside_map": false,
+            "minimum_floor_frames": 0,
+            "maximum_ground_slope_deg": 13.530768387170236,
+            "maximum_step_over_limit_m": null,
+            "nearest_occupied_centerline_m": 0.17499999999999982,
+            "clearance_after_effective_radius_m": 0.040999999999999814
+          },
+          "with_margin": {
+            "status": "BLOCKED",
+            "blocked_reason": [
+              "occupied_cell"
+            ],
+            "unknown_reason": [
+              "unobserved_cell",
+              "unobserved_ground"
+            ],
+            "occupied_cells": 11,
+            "unknown_cells": 22,
+            "unknown_ground_cells": 5,
+            "steep_ground_cells": 0,
+            "step_edges_over_limit": 0,
+            "outside_map": false,
+            "minimum_floor_frames": 0,
+            "maximum_ground_slope_deg": 13.530768387170236,
+            "maximum_step_over_limit_m": null,
+            "nearest_occupied_centerline_m": 0.17499999999999982,
+            "clearance_after_effective_radius_m": -0.07971067811865495
+          }
+        },
+        "loaded_collision": {
+          "body": {
+            "status": "BLOCKED",
+            "blocked_reason": [
+              "collision"
+            ],
+            "unknown_reason": [
+              "support_footprint_gap"
+            ],
+            "support_stations": 34,
+            "supported_stations": 34,
+            "support_centerline_to_boundary_m": 0.1250000476837161,
+            "maximum_ground_slope_deg": 0.0,
+            "maximum_station_height_change_m": 0.0,
+            "nearest_triangle_centerline_upper_m": 0.09488146305084254,
+            "nearest_triangle_centerline_lower_m": 0.09488146305084254,
+            "clearance_after_effective_radius_lower_m": -0.03911853694915747,
+            "distance_search_radius_m": 1.0,
+            "nearest_triangle": {
+              "centerline_xy_m": [
+                1.8249999999999997,
+                -1.5625
+              ],
+              "surface_xy_m": [
+                1.9198814630508423,
+                -1.5625
+              ],
+              "obstacle_triangle": 318,
+              "body_height_z_interval_m": [
+                1e-07,
+                0.19125
+              ]
+            }
+          },
+          "with_margin": {
+            "status": "BLOCKED",
+            "blocked_reason": [
+              "collision"
+            ],
+            "unknown_reason": [
+              "support_footprint_gap"
+            ],
+            "support_stations": 34,
+            "supported_stations": 34,
+            "support_centerline_to_boundary_m": 0.1250000476837161,
+            "maximum_ground_slope_deg": 0.0,
+            "maximum_station_height_change_m": 0.0,
+            "nearest_triangle_centerline_upper_m": 0.09488146305084254,
+            "nearest_triangle_centerline_lower_m": 0.09488146305084254,
+            "clearance_after_effective_radius_lower_m": -0.15982921506781222,
+            "distance_search_radius_m": 1.0,
+            "nearest_triangle": {
+              "centerline_xy_m": [
+                1.8249999999999997,
+                -1.5625
+              ],
+              "surface_xy_m": [
+                1.9198814630508423,
+                -1.5625
+              ],
+              "obstacle_triangle": 318,
+              "body_height_z_interval_m": [
+                1e-07,
+                0.19125
+              ]
+            }
+          }
+        }
+      },
+      "connectivity": {
+        "grid": {
+          "body": {
+            "endpoints": [
+              "PASS",
+              "PASS"
+            ],
+            "waypoints": [
+              [
+                1.8249999999999997,
+                -1.7249999999999999,
+                0.0
+              ],
+              [
+                1.775,
+                -1.7249999999999999,
+                0.0
+              ],
+              [
+                1.775,
+                -1.6749999999999998,
+                0.0
+              ],
+              [
+                1.775,
+                -1.6249999999999998,
+                0.0
+              ],
+              [
+                1.775,
+                -1.5749999999999997,
+                0.0
+              ],
+              [
+                1.775,
+                -1.525,
+                0.0
+              ],
+              [
+                1.775,
+                -1.4749999999999996,
+                0.0
+              ],
+              [
+                1.775,
+                -1.4249999999999998,
+                0.0
+              ],
+              [
+                1.775,
+                -1.3749999999999998,
+                0.0
+              ],
+              [
+                1.775,
+                -1.3249999999999997,
+                0.0
+              ],
+              [
+                1.8249999999999997,
+                -1.3249999999999997,
+                0.0
+              ]
+            ],
+            "length_m": 0.4999999999999998,
+            "status": "PATH_FOUND",
+            "graph_proposal_grid_check": {
+              "status": "PASS",
+              "blocked_reason": [],
+              "unknown_reason": [],
+              "occupied_cells": 0,
+              "unknown_cells": 0,
+              "unknown_ground_cells": 0,
+              "steep_ground_cells": 0,
+              "step_edges_over_limit": 0,
+              "outside_map": false,
+              "minimum_floor_frames": 32,
+              "maximum_ground_slope_deg": 5.401196689582454,
+              "maximum_step_over_limit_m": null,
+              "nearest_occupied_centerline_m": 0.1749999999999998,
+              "clearance_after_effective_radius_m": 0.04099999999999979
+            },
+            "common_sweep": {
+              "status": "PASS",
+              "blocked_reason": [],
+              "unknown_reason": [],
+              "support_stations": 47,
+              "supported_stations": 47,
+              "support_centerline_to_boundary_m": 0.1457738259930541,
+              "maximum_ground_slope_deg": 0.0,
+              "maximum_station_height_change_m": 0.0,
+              "nearest_triangle_centerline_upper_m": 0.14488146305084237,
+              "nearest_triangle_centerline_lower_m": 0.14488146305084237,
+              "clearance_after_effective_radius_lower_m": 0.010881463050842366,
+              "distance_search_radius_m": 1.0,
+              "nearest_triangle": {
+                "centerline_xy_m": [
+                  1.775,
+                  -1.5625
+                ],
+                "surface_xy_m": [
+                  1.9198814630508423,
+                  -1.5625
+                ],
+                "obstacle_triangle": 318,
+                "body_height_z_interval_m": [
+                  1e-07,
+                  0.19125
+                ]
+              }
+            }
+          },
+          "with_margin": {
+            "endpoints": [
+              "BLOCKED",
+              "UNKNOWN"
+            ],
+            "waypoints": [],
+            "length_m": null,
+            "status": "ENDPOINT_BLOCKED"
+          }
+        },
+        "external": {
+          "status": "NOT_EXECUTED"
+        }
+      },
+      "reference": {
+        "body": {
+          "status": "BLOCKED",
+          "blocked_reason": [
+            "collision"
+          ],
+          "unknown_reason": [],
+          "support_stations": 34,
+          "supported_stations": 34,
+          "support_centerline_to_boundary_m": 0.20511347265368216,
+          "maximum_ground_slope_deg": 0.2613222717797028,
+          "maximum_station_height_change_m": 5.405781685437379e-05,
+          "nearest_triangle_centerline_upper_m": 0.08924887566936479,
+          "nearest_triangle_centerline_lower_m": 0.08924887566936479,
+          "clearance_after_effective_radius_lower_m": -0.04475112433063522,
+          "distance_search_radius_m": 1.0,
+          "nearest_triangle": {
+            "centerline_xy_m": [
+              1.8249999999999997,
+              -1.5129520661906475
+            ],
+            "surface_xy_m": [
+              1.9142488756693645,
+              -1.5129520661906475
+            ],
+            "obstacle_triangle": 12233,
+            "body_height_z_interval_m": [
+              -0.006183904940627303,
+              0.18501193724251833
+            ]
+          },
+          "execution": "EXECUTED"
+        },
+        "with_margin": {
+          "status": "BLOCKED",
+          "blocked_reason": [
+            "collision"
+          ],
+          "unknown_reason": [],
+          "support_stations": 34,
+          "supported_stations": 34,
+          "support_centerline_to_boundary_m": 0.20511347265368216,
+          "maximum_ground_slope_deg": 0.2613222717797028,
+          "maximum_station_height_change_m": 5.405781685437379e-05,
+          "nearest_triangle_centerline_upper_m": 0.08924887566936479,
+          "nearest_triangle_centerline_lower_m": 0.08924887566936479,
+          "clearance_after_effective_radius_lower_m": -0.16546180244928999,
+          "distance_search_radius_m": 1.0,
+          "nearest_triangle": {
+            "centerline_xy_m": [
+              1.8249999999999997,
+              -1.5129520661906475
+            ],
+            "surface_xy_m": [
+              1.9142488756693645,
+              -1.5129520661906475
+            ],
+            "obstacle_triangle": 12233,
+            "body_height_z_interval_m": [
+              -0.006183904940627303,
+              0.18501193724251833
+            ]
+          },
+          "execution": "EXECUTED"
+        }
+      }
+    }
+  ]
+}

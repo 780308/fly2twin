@@ -41,7 +41,23 @@ def photo():
     print(f"{m['samples_n']} ticks | {m['path_length_m']:.6f} m | {m['min_map_swept_clearance_m']*1000:.2f} mm")
 
 
+def safety():
+    data = json.loads((HERE/"icl_first.json").read_text())
+    rows = data["rows"]
+    for gt, wrong in (("BLOCKED","PASS"),("PASS","BLOCKED")):
+        known = [r for r in rows if r["reference_body"] == gt]
+        errors = [r["id"] for r in known if r["grid_body"] == wrong]
+        print(f"GT {gt} -> grid {wrong}: {len(errors)}/{len(known)}", *errors)
+    print(f"grid UNKNOWN {sum(r['grid_body']=='UNKNOWN' for r in rows)}/{len(rows)}")
+    case = next(r for r in data["cases"] if r["id"] == "s2-08")
+    radius = .134
+    gap = case["reference"]["body"]["nearest_triangle_centerline_upper_m"] - radius
+    grid = case["connectivity"]["grid"]["body"]
+    print(f"s2-08 straight GT clearance {gap*1000:.2f} mm | grid {grid['status']} {grid['length_m']:.3f} m")
+
+
 if __name__ == "__main__":
+    topics = dict(photo=photo, pixel=pixel, safety=safety)
     cli = argparse.ArgumentParser(description=__doc__)
-    cli.add_argument("topic", choices=["pixel","photo"])
-    {"pixel": pixel, "photo": photo}[cli.parse_args().topic]()
+    cli.add_argument("topic", choices=topics)
+    topics[cli.parse_args().topic]()

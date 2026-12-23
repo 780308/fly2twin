@@ -1,0 +1,135 @@
+{
+  "roots": [
+    "fr1/run_001/superseded/1798023921681067886-resume",
+    "fr1/run_001",
+    "fr1/run_002"
+  ],
+  "sha256": {
+    "queries/paths.json": [
+      "324a170637eb7568a70b4cea3d353269b461a9658976a8143882d9392d2f0720",
+      "324a170637eb7568a70b4cea3d353269b461a9658976a8143882d9392d2f0720",
+      "324a170637eb7568a70b4cea3d353269b461a9658976a8143882d9392d2f0720"
+    ],
+    "dry/trajectory_tum_patrol.csv": [
+      "0a2015359411246d2213b7877062574a4a1bdd24deb097934c81a07a8d20b59a",
+      "0a2015359411246d2213b7877062574a4a1bdd24deb097934c81a07a8d20b59a",
+      "0a2015359411246d2213b7877062574a4a1bdd24deb097934c81a07a8d20b59a"
+    ],
+    "dry/rigid_link_poses.jsonl": [
+      "1e24fcd80edf7a179097250ec0de22ca85febe1665ea25cc4f611ca38babc1a7",
+      "1e24fcd80edf7a179097250ec0de22ca85febe1665ea25cc4f611ca38babc1a7",
+      "1e24fcd80edf7a179097250ec0de22ca85febe1665ea25cc4f611ca38babc1a7"
+    ],
+    "dry/contacts_tum_patrol.csv": [
+      "9f289d93c5f5dbd9c036c090f0fa5630044c76f54e836c88360559390ee40bc5",
+      "9f289d93c5f5dbd9c036c090f0fa5630044c76f54e836c88360559390ee40bc5",
+      "9f289d93c5f5dbd9c036c090f0fa5630044c76f54e836c88360559390ee40bc5"
+    ],
+    "A/scene/measured_collision.usdc": [
+      "7f8a048ee312b830bfbd2cf8ef3be7cb3a06ae957155a3cf85ecfe89b94124ce",
+      "7f8a048ee312b830bfbd2cf8ef3be7cb3a06ae957155a3cf85ecfe89b94124ce",
+      "7f8a048ee312b830bfbd2cf8ef3be7cb3a06ae957155a3cf85ecfe89b94124ce"
+    ],
+    "A/scene/costmap.npz": [
+      "ec8f499d4dfacbe31ad7ad18a4d52e8dffa290ad3d7fa2e76d5e69a60a4517c0",
+      "ec8f499d4dfacbe31ad7ad18a4d52e8dffa290ad3d7fa2e76d5e69a60a4517c0",
+      "ec8f499d4dfacbe31ad7ad18a4d52e8dffa290ad3d7fa2e76d5e69a60a4517c0"
+    ],
+    "survey/registered_rgbd_tsdf.ply": [
+      "d458d60651ba3684fec98a2b730be7d0d0c3ab7833905f431fc682937401de9c",
+      "d458d60651ba3684fec98a2b730be7d0d0c3ab7833905f431fc682937401de9c",
+      "d458d60651ba3684fec98a2b730be7d0d0c3ab7833905f431fc682937401de9c"
+    ],
+    "onboard/views.json": [
+      "63d61064d9b254ffd7b9e0562147931cea1bf84e4a1af3c4e1ea3b18b267b951",
+      "63d61064d9b254ffd7b9e0562147931cea1bf84e4a1af3c4e1ea3b18b267b951",
+      "63d61064d9b254ffd7b9e0562147931cea1bf84e4a1af3c4e1ea3b18b267b951"
+    ],
+    "onboard/pilot.json": [
+      "23804265826259b43b26224ec50e3c3ae1d729364ed8f82b87b4f3852be83bba",
+      "23804265826259b43b26224ec50e3c3ae1d729364ed8f82b87b4f3852be83bba",
+      "23804265826259b43b26224ec50e3c3ae1d729364ed8f82b87b4f3852be83bba"
+    ],
+    "A/scene/survey_visual.usdc": [
+      "a5b9fc59fc6621c0f71cc3efc67798542f20c35007a8fb7c7f9e8bccc3c97c6f",
+      "a5b9fc59fc6621c0f71cc3efc67798542f20c35007a8fb7c7f9e8bccc3c97c6f",
+      "a5b9fc59fc6621c0f71cc3efc67798542f20c35007a8fb7c7f9e8bccc3c97c6f"
+    ]
+  },
+  "replay": {
+    "status": "PASS",
+    "counted_physical_samples": 1,
+    "A": {
+      "checks": {
+        "wheel_joint_drive": true,
+        "length": true,
+        "clearance": true,
+        "waypoints": true,
+        "clock": true,
+        "brake": true,
+        "support": true,
+        "guard": true,
+        "contacts": true,
+        "engine_gates": true
+      },
+      "length_m": 1.5171121611580691,
+      "clearance_m": 0.14509195219299376,
+      "end_error_m": 0.01379981845050872,
+      "supported": 2287,
+      "denominator": 2287,
+      "final_speed_m_s": 0.0007778379486379003,
+      "final_yaw_rad_s": 0.007123490795493126,
+      "ticks": 2408,
+      "shaft_travel_rad": {
+        "left": 12.554295063018799,
+        "right": 12.554897785186768
+      },
+      "hashes": {
+        "trajectory_tum_patrol.csv": "0a2015359411246d2213b7877062574a4a1bdd24deb097934c81a07a8d20b59a",
+        "contacts_tum_patrol.csv": "9f289d93c5f5dbd9c036c090f0fa5630044c76f54e836c88360559390ee40bc5",
+        "rigid_link_poses.jsonl": "1e24fcd80edf7a179097250ec0de22ca85febe1665ea25cc4f611ca38babc1a7"
+      },
+      "layers": {
+        "measured_collision.usdc": "7f8a048ee312b830bfbd2cf8ef3be7cb3a06ae957155a3cf85ecfe89b94124ce",
+        "costmap.npz": "ec8f499d4dfacbe31ad7ad18a4d52e8dffa290ad3d7fa2e76d5e69a60a4517c0",
+        "burger_dynamics.usda": "929e0180f277ca0950b03cad22796fbb888065157166cf93825e5430b1f732bc"
+      }
+    },
+    "B": {
+      "checks": {
+        "wheel_joint_drive": true,
+        "length": true,
+        "clearance": true,
+        "waypoints": true,
+        "clock": true,
+        "brake": true,
+        "support": true,
+        "guard": true,
+        "contacts": true,
+        "engine_gates": true
+      },
+      "length_m": 1.5171121611580691,
+      "clearance_m": 0.14509195219299376,
+      "end_error_m": 0.01379981845050872,
+      "supported": 2287,
+      "denominator": 2287,
+      "final_speed_m_s": 0.0007778379486379003,
+      "final_yaw_rad_s": 0.007123490795493126,
+      "ticks": 2408,
+      "shaft_travel_rad": {
+        "left": 12.554295063018799,
+        "right": 12.554897785186768
+      },
+      "hashes": {
+        "trajectory_tum_patrol.csv": "0a2015359411246d2213b7877062574a4a1bdd24deb097934c81a07a8d20b59a",
+        "contacts_tum_patrol.csv": "9f289d93c5f5dbd9c036c090f0fa5630044c76f54e836c88360559390ee40bc5",
+        "rigid_link_poses.jsonl": "1e24fcd80edf7a179097250ec0de22ca85febe1665ea25cc4f611ca38babc1a7"
+      },
+      "layers": {
+        "measured_collision.usdc": "7f8a048ee312b830bfbd2cf8ef3be7cb3a06ae957155a3cf85ecfe89b94124ce",
+        "costmap.npz": "ec8f499d4dfacbe31ad7ad18a4d52e8dffa290ad3d7fa2e76d5e69a60a4517c0",
+        "burger_dynamics.usda": "929e0180f277ca0950b03cad22796fbb888065157166cf93825e5430b1f732bc"
+      }
+    }
+  }
+}

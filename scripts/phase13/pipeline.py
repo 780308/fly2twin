@@ -34,3 +34,18 @@ def stages(run, raw, cfg, scene, route, split, settings):
     yield py("B", ("layout", "navigation", "sources"), "asset", "B", "--raw", raw)
     if scene == "fr1":
         yield Stage("dry_B", ("B",), ("bash", DRY, run/"B/scene/scene.usda", "dry", run/"dry_B"), isaac=True)
+    if scene == "fr1":
+        yield py("paired_physics", ("dry", "dry_B", "onboard"), "motion_check")
+        for source, parent in (("A","A"),("B","B"),("C","train")):
+            yield py("pilot_"+source, ("onboard",parent), "observe", source, "pilot",
+                     "--raw", raw, gpu=source=="C")
+    for group in ["gallery","dev"]+(["confirm"] if split=="confirm" and scene=="fr3" else []):
+        plan = "poses_"+group
+        yield py(plan, ("survey","navigation"), "views", "poses", group, "--raw",raw)
+        yield py("real_"+group, (plan,), "views", "reference", group, "--raw",raw)
+        for source, parent in (("A","A"),("B","B"),("C","train")):
+            yield py(group+"_"+source, (plan,parent), "observe", source,group,"--raw",raw,gpu=source=="C")
+    if scene == "fr1":
+        for source, parent in (("A","A"),("B","B"),("C","train")):
+            yield py("motion_"+source, ("paired_physics","onboard",parent), "observe", source, "motion",
+                     "--raw", raw, gpu=source=="C")

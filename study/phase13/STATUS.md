@@ -24,3 +24,10 @@ python3 -m scripts.phase13 run --scene fr1 --route A --root "$W"
 - `vr/preflight_001` 自制四模型通过七项官方渲染；`habitat/run_001` 完成 scene64 和 fr1 开发 44 个点对。开发结果与源码由各自模块单列。原始端点共同合法 9/44；吸附可改变语义。
 - 已核对 HTTPS 重试和 SSH 推送端两个列表。仓库归属 780308，GitHub 权限 push。旧远端仅 main、gh-pages 和 Phase IX 研究分支。
 - 下一步在冻结相机与物理配置后另跑正式空目录，执行 `python3 -m scripts.phase13 run --scene fr1 --route ABC`。新房间先完成输入隔离与轴向校准。
+
+## 19:09　正式照片资产、独立几何与传感器
+
+- fr1/run_002（1994240）空目录，启动至 A 重开与首帧 62.748 s，机载相机 74.627 s。1995526 训练 H2 571.257 s，换 B 再跑。2000607 配对通过。fr1/run_001 因模型调查模块兼容扩展重新构建，初始输出仍在 superseded/1798023921681067886-resume。两次及正式场景的 10 项 [字节复核](evidence/fr1_repeat.json) 一致。物理只计一例。
+- fr3/run_001（1997840）启动至 A 72.924 s，2,485 对有效观测，地图可见 1,919 对，训练 362。动捕 +Z、实测地面定向，重力大小假设 9.81 m/s²，原始加速度表只有表头。规划可用直段仅 0.250 m。2001023 因物理 CLI 更新，verify 拒用旧 queries；2001152 仅重签 queries，旧新路径 SHA 相同。2001237 A 独立重开通过。icl/run_001 分两次命令 9.468 s 及 41.253 s 完成，规划 1.414 m，A 独立重开通过。两场均未驾驶。
+- vr/fr1_001 官方改动后组件新 PLY 已回放 602/602，habitat/run_001 已在三个空间接入 D，且新 fr1 PLY t0412、t0440、复位读取成功。physical/run_001 独立 ICL 参考曾遗漏非三角面，后发现官方 OBJ 与 POV 的 X 轴关系，按同名几何确认后通过原校验。见 [练习 05](learn/05_evaluation.md)、[复盘 06](learn/06_case_study.md)。
+- fr1 图库和查询首次检查把旧表中的开发行都当训练行，2002768 在 poses_dev 拒绝。改按 training 列过滤，保留 362 张。下一次已完成正式 20 张及 A/B 各 602 帧，motion_C 在启动前被 VR GPU 互斥锁拒绝。等对方退出后用原参数恢复，没有同时启动两个渲染器。下一条为 python3 -m scripts.phase13 resume "$W/fr3/run_001" --route ABC --through dev_C。确认段仍封存。
