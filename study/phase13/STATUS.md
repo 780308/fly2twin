@@ -66,3 +66,9 @@ python3 -m scripts.phase13 run --scene fr1 --route A --root "$W"
 - 研究分支已核对至 `0da52ba`。`ops/costs_001` 汇总[成本](cost.md)、原始时间差、训练中断下界和[传感器延迟](evidence/latency.csv)。`73ceb59` 收录两项外部接入与补充阅读。固定版 MILo 的导出脚本在 milo 子目录，已逐一查询补充卡代码路径。
 - `ops/replay_001` 使用签收影像，导出 100 份同机位对照、12 组深度抽样和三场 192 个端点对。`ops/browser_001` 的跨文件像素访问被拒，`ops/browser_002` 改由测试驱动读屏，断网的双视口和播放检查均通过。[查看练习](replay/README.md)。
 - 复核者在 `review/run_003` 独立重算三项形状侵入见证、s4-13 保持航向的间距、冷构建选件与计时。故[第 6 章](learn/06_case_study.md)已明确区分圆柱足迹和有向车体。最终手册、仓库链接和独立验收复核继续进行。
+
+## 20:18–20:36　正式核验、迁移和文档复测
+
+- `93394c9` 已在研究分支核对。`ops/final_verify_001` 重新签查两场 A 与 ABC、合成 A，5 条均成功，重新按日志核对 27 个读取跟踪文件。[38 次主入口运行](runs.json)涵盖预期的拒绝及失败。`ops/tests_001` 两组 20+25 个测试及五个随库练习均通过。`ops/mermaid_001` 在本机浏览器渲染了 5 张[流程图](../../docs/pipeline/phase13_pipeline.md)与 6 张[学习图](learn/README.md)。
+- `ops/assets_001` 抽取模型、布局、虚拟摄像机和轮驱摘要。`ops/package_001` 封装后检查读取依赖，发现少了 H2 身份和相机表，保留该版。`ops/package_002` 加齐身份、相机与 A/B 试拍证据，36 组 6,479 条记录逐一校验。`ops/relocate_001` 遮蔽原卷后 7 包 9 个独立进程检查全部成功，[取回与重开](artifacts.md)。
+- `ops/reproduce_001` 使用复跑页命令重做三场预检、单包验证与重开，重新生成逐例、运动、视觉汇总、冷批对照、离线数据和来源清单，与版本内文件逐字节一致。工作目录约 33 GiB，分区余量约 198 GiB。已更新[工程证据](engineering.md)、[研究取舍](research.md)和[学习路线](learn/README.md)。下一步复核首页、命令、离线交付、链接与远端。

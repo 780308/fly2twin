@@ -1,0 +1,2202 @@
+{
+  "fr1": {
+    "run": "fr1/run_002",
+    "surface": {
+      "triangles": 601282,
+      "colored_points": 144923,
+      "tsdf_voxel_m": 0.025,
+      "tsdf_truncation_m": 0.08,
+      "train_finite_pixel_median": 0.7650455729166666
+    },
+    "metric": "PASS",
+    "floor": {
+      "mocap_to_z_up_floor": [
+        [
+          0.9999971681891143,
+          -7.735427660060822e-06,
+          0.002379822244539166,
+          -0.37256861725493223
+        ],
+        [
+          -7.735427660060822e-06,
+          0.9999788697609068,
+          0.00650076702111557,
+          0.25118195747941396
+        ],
+        [
+          -0.002379822244539166,
+          -0.00650076702111557,
+          0.999976037950021,
+          -0.02501155728725473
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "mocap_camera_extent_m": [
+        2.54368837230147,
+        2.209572126291453,
+        0.5059644088405693
+      ],
+      "train_points": 430429,
+      "lower_point_candidates": 306624,
+      "floor_fit_support": 36355,
+      "horizontal_plane_candidates": [
+        {
+          "height_from_camera_m": 1.4559764084965923,
+          "support": 36355,
+          "plane": [
+            -0.002379822244539165,
+            -0.006500767021115568,
+            0.9999760379500208,
+            -0.025011557287254727
+          ]
+        }
+      ],
+      "floor_relative_to_mocap_vertical_deg": 0.3966436284280886,
+      "mocap_floor_plane": [
+        -0.002379822244539165,
+        -0.006500767021115568,
+        0.9999760379500208,
+        -0.025011557287254727
+      ],
+      "fit_median_camera_height_m": 1.4559764084965927,
+      "heldout_floor_band_m": 0.12,
+      "heldout_floor_samples": 8057,
+      "heldout_floor_filter": "4px local depth normals, 15 deg to up and 20cm discontinuity limit",
+      "heldout_floor_band_only_samples": 17500,
+      "heldout_floor_band_only_abs_error_m_p50_p90_p95": [
+        0.01354606385998465,
+        0.054418221438088034,
+        0.08286352656670347
+      ],
+      "heldout_floor_abs_error_m_p50_p90_p95": [
+        0.010527089461064627,
+        0.03164981268984148,
+        0.039896288320027146
+      ],
+      "gravity_observation": {
+        "accel_axis_search": "24 proper signed permutations, first time half selects, second half verifies",
+        "accelerometer_to_optical_axis_matrix": [
+          [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "selected_train_p50_deg": 5.0391632961893436,
+        "runner_up_train_p50_deg": 26.5499667611115,
+        "fit_samples": 1447,
+        "heldout_samples": 1447,
+        "heldout_angles_to_mocap_up_deg_p50_p90": [
+          4.682816321094953,
+          8.820339597771664
+        ],
+        "world_gravity_from_accel_m_s2": [
+          0.04698970574860437,
+          0.23962944438128764,
+          -9.755736547704194
+        ],
+        "gravity_floor_normal_angle_deg": 1.4338555478162827,
+        "acceptance": "PASS"
+      }
+    },
+    "survey": {
+      "actual_rgb_depth_skew_p50_p95_max_s": [
+        0.01006007194519043,
+        0.01699271202087402,
+        0.018445968627929688
+      ],
+      "actual_pose_gap_p50_p95_max_s": [
+        0.009999990463256836,
+        0.010100126266479492,
+        0.019999980926513672
+      ],
+      "heldout_projective_median_of_frame_p50_m": 0.015898585319519043,
+      "heldout_projective_median_of_frame_p90_m": 0.0731300354003906,
+      "heldout_projective_coverage": 0.9877292498970424
+    },
+    "schema": "fly2twin.phase12.rebuilt_survey.v1",
+    "map": {
+      "depth_frames_used": 1268,
+      "engineering_components": [
+        95,
+        32,
+        2,
+        1,
+        1,
+        1
+      ],
+      "engineering_state_counts": {
+        "-1": 49464,
+        "0": 2688,
+        "1": 2358
+      },
+      "strict_largest_center": 69,
+      "modeled_gap_cells": 0
+    },
+    "route": {
+      "status": "PASS",
+      "checks": {
+        "connected_center_component_with_reserve": true,
+        "all_segment_margins_pass": true,
+        "all_swept_cells_measured_floor": true,
+        "all_swept_cells_observed_free": true
+      },
+      "map": "costmap.npz",
+      "frozen_route_sha256": "b18ccd3bddc820e1718c188c57cdd8ff8519ebc025f8f6f24e2236657b676fb5",
+      "waypoints_xy_m": [
+        [
+          -1.5749999999999993,
+          -1.0249999999999995
+        ],
+        [
+          -1.2249999999999996,
+          -0.3250000000000002
+        ],
+        [
+          -0.47499999999999964,
+          -0.27499999999999947
+        ]
+      ],
+      "route_length_m": 1.534288611043571,
+      "segments_m": [
+        0.7826237921249256,
+        0.7516648189186454
+      ],
+      "waypoint_component_labels": [
+        1,
+        1,
+        1
+      ],
+      "turn_angles_deg": [
+        -59.62087398863161
+      ],
+      "turns_over_25_deg": 1,
+      "spatial_tiles_2m": 1,
+      "start_goal_separation_m": 1.3313526955694346,
+      "center_clearance_after_radius_lower_m": 0.14240284721872382,
+      "segment_clearance_m": [
+        0.14240284721872382,
+        0.15890783702801603
+      ],
+      "minimum_margin_m": 0.12071067811865475,
+      "radius_m": 0.134,
+      "swept_floor_cells": 240,
+      "minimum_swept_floor_frames": 3,
+      "swept_unknown_cells": 0,
+      "swept_occupied_cells": 0,
+      "required_floor_frames": 3,
+      "reference_traveled_m": 1.517112,
+      "reference_traveled_relative_tolerance": 0.01
+    },
+    "physical_sha256": "7f8a048ee312b830bfbd2cf8ef3be7cb3a06ae957155a3cf85ecfe89b94124ce",
+    "A": {
+      "model": null,
+      "first": {
+        "train": 0,
+        "K": [
+          [
+            525.0,
+            0.0,
+            319.5
+          ],
+          [
+            0.0,
+            525.0,
+            239.5
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "c2w": [
+          [
+            0.639972095568555,
+            -0.5239899005607053,
+            0.5620233989826183,
+            -1.237280026456379
+          ],
+          [
+            -0.7677885683589882,
+            -0.40693814517399884,
+            0.49487580290372,
+            0.8628683883669988
+          ],
+          [
+            -0.0306011632270463,
+            -0.7482218455195817,
+            -0.662742513119857,
+            1.5356794092996988
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "backend": "Open3D CPU, USD emissive sRGB, bilinear in linear light",
+        "valid": 305766,
+        "pixels": 307200,
+        "load_s": 0.8629363430663943,
+        "first_s": 0.2965324083343148
+      },
+      "axes": "Z up, right handed",
+      "engine_from_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "meters_per_unit": 1,
+      "geometry": "d458d60651ba3684fec98a2b730be7d0d0c3ab7833905f431fc682937401de9c",
+      "material": "/World/Looks/SurveyTexture",
+      "layout": "ce8eb8d3b0f7471ff388281f32bbf0efd397e3412e66d741476b34dc97f4165c",
+      "atlas": "4d19337ccc64d401e40ca56f4fc91238daa305869a9dd345ef79e43e2dc79c85",
+      "collision": {
+        "/World/Collision/Floor": {
+          "vertices": 5664,
+          "triangles": 9736,
+          "local_to_world": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "collision_enabled": true,
+          "visibility": "invisible"
+        },
+        "/World/Collision/MeasuredObstacles": {
+          "vertices": 25385,
+          "triangles": 39722,
+          "local_to_world": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "collision_enabled": true,
+          "visibility": "invisible"
+        }
+      },
+      "robot": {
+        "radius_m": 0.134,
+        "height_m": 0.19125
+      },
+      "costmap": "ec8f499d4dfacbe31ad7ad18a4d52e8dffa290ad3d7fa2e76d5e69a60a4517c0",
+      "vertices": 345681,
+      "faces": 601282,
+      "sources_count": 102,
+      "sources_train_ids": [
+        251,
+        64,
+        190,
+        255,
+        303,
+        94,
+        198,
+        269,
+        146,
+        166,
+        259,
+        70,
+        206,
+        348,
+        293,
+        250,
+        444,
+        156,
+        181,
+        123,
+        193,
+        65,
+        254,
+        374,
+        263,
+        101,
+        249,
+        288,
+        313,
+        244,
+        428,
+        260,
+        188,
+        226,
+        88,
+        129,
+        398,
+        175,
+        340,
+        278,
+        196,
+        108,
+        163,
+        81,
+        253,
+        74,
+        266,
+        191,
+        393,
+        256,
+        45,
+        66,
+        435,
+        230,
+        264,
+        139,
+        386,
+        184,
+        58,
+        261,
+        113,
+        321,
+        248,
+        149,
+        285,
+        10,
+        98,
+        214,
+        199,
+        85,
+        343,
+        69,
+        411,
+        258,
+        33,
+        295,
+        194,
+        239,
+        121,
+        161,
+        364,
+        273,
+        265,
+        228,
+        106,
+        280,
+        291,
+        186,
+        153,
+        29,
+        99,
+        243,
+        396,
+        21,
+        379,
+        268,
+        221,
+        419,
+        71,
+        346,
+        171,
+        314
+      ],
+      "first_png_sha256": "28ffc3362b05de2754f6327a27ad0ae9468c0fda49d058702dff6da9c9608b8d",
+      "first_depth_sha256": "6393ec50ca774b7ca5502c268e4d5599bf5627edda520f4c21e708c3cb7e7790"
+    },
+    "recipe": {
+      "arm": "H2",
+      "seed": 42,
+      "sh_interval": 1000,
+      "sh_degree": 3,
+      "planned_iterations": 30000,
+      "optimizer": "Adam fused",
+      "lr_means_exp_factor": 0.01,
+      "resolution": [
+        640,
+        480
+      ],
+      "source_commit": "8517c1d3ace3fcb0b608ed0990116fbbeec9282b",
+      "fit_sha256": "159566bf83e277fbe81fc436a1cd269c78b4e570244168e7be4d3931faa91fc2",
+      "init": "seed/H2.npz",
+      "init_sha256": "c0a24d418d81c4ca160d0c4cf95dd787e5311eaab3c7614d3a7e1fd5b9d9cf1a",
+      "cache_receipt_sha256": "973be012b0f401bf923c59e3404c4d9723202fafc7d97c2294defa34d7727668",
+      "source_cameras": "survey/survey.npz",
+      "metric_smooth_l1_weight": 0.2,
+      "pearson_weight": 0.1,
+      "metric_smooth_l1_beta_m": 0.05,
+      "strategy": {
+        "refine_start_iter": 500,
+        "refine_stop_iter": 15000,
+        "reset_every": 3000,
+        "refine_every": 100
+      },
+      "max_gaussians": 1500000,
+      "opacity_reset_indexing": "0-based positive multiples, before refine stop",
+      "torch_version": "2.7.0+cu128",
+      "gsplat_version": "1.5.3",
+      "fixed_pose": true,
+      "fixed_exposure": true,
+      "fixed_intrinsics": true,
+      "source_cameras_sha256": "a82582a9032de8676b5d3d8b97a7203ef5fb3150d88104f5000dab6ce08969ef",
+      "rasterize_mode": "classic",
+      "geometry_source_sha256": {
+        "recon/gaussian/__init__.py": "6c6ec57de9f82ef42d82760f144a4571cb16b3cd6de33aaa7aa9fd65e8ab1fa1",
+        "recon/gaussian/camera.py": "241c49f8325ebf108b5bcf0eafc2252abcbecd054f9eaee53f0e4995cc0bd98a",
+        "recon/gaussian/losses.py": "bbfb8ed0befd6486f2ce83e2a63da9cb8692ccb0f031499fb57d980ec0c4af65",
+        "recon/gaussian/render.py": "681dc5a40889a0ed9196204d8ff050d6bfabdd86cad8efef1132c3adb62d0e7b",
+        "recon/gaussian/schedule.py": "085faa78b6c030f736abd4e372c71735a144d43a429e15bde2531290694c3952",
+        "recon/gaussian/strategy.py": "e111f8297975d9e94868876ee14c7c1ba6e6c4b4033e3ab8af0580c3e3756f65",
+        "recon/gaussian/train.py": "7f8e54d9934749b448d116d56ec8a86fb209b9fa87cf480d66bb5c2dc9dc48a7"
+      }
+    },
+    "C": {
+      "id": "g000",
+      "backend": "gsplat expected optical-z (RGB+ED), full INRIA PLY SH3",
+      "depth_source": "3DGS alpha-normalised expected optical z",
+      "valid": 305848,
+      "pixels": 307200,
+      "sha256": "91317bafff413b08bdde3f77afda4f97cde3fbd1bdbf9e66e7c5a0aed0608eaf",
+      "export_sha256": {
+        "cameras.npz": "7a585ac3beb402c3fc5e3e195a380bde48ac53fcb5243543efedfcd4d52b7322",
+        "cloud.ply": "c97c4501545930c0a10879663c3d632afa60dbc7e95d405db361cf2ed6248eb2",
+        "gaussians.ply": "8a71db72e0211909595ffce1689729bfbabb54c242fb7b1d5453acb3841cc711",
+        "preview.splat": "709e8682dcd1739eb3717425ec20fa3812978eebb513912d35dbed2f5b77a1c4",
+        "scene.json": "afca5631e8cccb94d00f1818f40142302acdeaefb5bb13f599299a8cd8792a71"
+      },
+      "iteration": 50000
+    },
+    "B": {
+      "model": "8a71db72e0211909595ffce1689729bfbabb54c242fb7b1d5453acb3841cc711",
+      "first": {
+        "train": 0,
+        "K": [
+          [
+            525.0,
+            0.0,
+            319.5
+          ],
+          [
+            0.0,
+            525.0,
+            239.5
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "c2w": [
+          [
+            0.639972095568555,
+            -0.5239899005607053,
+            0.5620233989826183,
+            -1.237280026456379
+          ],
+          [
+            -0.7677885683589882,
+            -0.40693814517399884,
+            0.49487580290372,
+            0.8628683883669988
+          ],
+          [
+            -0.0306011632270463,
+            -0.7482218455195817,
+            -0.662742513119857,
+            1.5356794092996988
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "backend": "Open3D CPU, USD emissive sRGB, bilinear in linear light",
+        "valid": 305766,
+        "pixels": 307200,
+        "load_s": 0.7004601815715432,
+        "first_s": 0.18128240574151278
+      },
+      "axes": "Z up, right handed",
+      "engine_from_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "meters_per_unit": 1,
+      "geometry": "d458d60651ba3684fec98a2b730be7d0d0c3ab7833905f431fc682937401de9c",
+      "material": "/World/Looks/SurveyTexture",
+      "layout": "ce8eb8d3b0f7471ff388281f32bbf0efd397e3412e66d741476b34dc97f4165c",
+      "atlas": "9c38a65eb577b3de61c2b6d27fa88df6630857d66a0ed4eaf6ba5d0cfd5ca91a",
+      "collision": {
+        "/World/Collision/Floor": {
+          "vertices": 5664,
+          "triangles": 9736,
+          "local_to_world": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "collision_enabled": true,
+          "visibility": "invisible"
+        },
+        "/World/Collision/MeasuredObstacles": {
+          "vertices": 25385,
+          "triangles": 39722,
+          "local_to_world": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "collision_enabled": true,
+          "visibility": "invisible"
+        }
+      },
+      "robot": {
+        "radius_m": 0.134,
+        "height_m": 0.19125
+      },
+      "costmap": "ec8f499d4dfacbe31ad7ad18a4d52e8dffa290ad3d7fa2e76d5e69a60a4517c0",
+      "vertices": 345681,
+      "faces": 601282,
+      "sources_count": 102,
+      "sources_train_ids": [
+        251,
+        64,
+        190,
+        255,
+        303,
+        94,
+        198,
+        269,
+        146,
+        166,
+        259,
+        70,
+        206,
+        348,
+        293,
+        250,
+        444,
+        156,
+        181,
+        123,
+        193,
+        65,
+        254,
+        374,
+        263,
+        101,
+        249,
+        288,
+        313,
+        244,
+        428,
+        260,
+        188,
+        226,
+        88,
+        129,
+        398,
+        175,
+        340,
+        278,
+        196,
+        108,
+        163,
+        81,
+        253,
+        74,
+        266,
+        191,
+        393,
+        256,
+        45,
+        66,
+        435,
+        230,
+        264,
+        139,
+        386,
+        184,
+        58,
+        261,
+        113,
+        321,
+        248,
+        149,
+        285,
+        10,
+        98,
+        214,
+        199,
+        85,
+        343,
+        69,
+        411,
+        258,
+        33,
+        295,
+        194,
+        239,
+        121,
+        161,
+        364,
+        273,
+        265,
+        228,
+        106,
+        280,
+        291,
+        186,
+        153,
+        29,
+        99,
+        243,
+        396,
+        21,
+        379,
+        268,
+        221,
+        419,
+        71,
+        346,
+        171,
+        314
+      ],
+      "first_png_sha256": "ed8fb5ff54cc247206fe2e262f81eb07dbdb2686f9f4302ba10e628698c4123e",
+      "first_depth_sha256": "6393ec50ca774b7ca5502c268e4d5599bf5627edda520f4c21e708c3cb7e7790"
+    },
+    "receipts": {
+      "survey/survey.json": "d46cea78d96afb1bb997f4c80906d2e35361fcfe5ef06150c623f613cac7848b",
+      "survey/protocol.json": "0d42171e32276d57e41b3c08424c546db6c9f676e4fba1a57db8b20e20fc2d80",
+      "navigation/map/map_summary.json": "12c5074e64489590b6a136aeec9ccda7369a345f3ccaebecdc3d88581fcfc822",
+      "A/scene/route.json": "6818cc239fdd5c96a5ff823016f3ba2f327edab9e63a47375c6542fbf9eb3f77",
+      "A/readback.json": "df88274a60dfc90b9eb51dfad21bf2636d87dc0a7133aecb9f0f87b7dd143346",
+      "A/scene/package_receipt.json": "1224383c8b59ad09316ed8f387bd9978bfca53076cf4489c12319ed4e50c5287",
+      "B/readback.json": "f95d48b9289b96983e5594727170d84e4d12de38b4840e79b5a2ed020d07fea9",
+      "B/scene/package_receipt.json": "a959a896d3f1af9f69bd0063b87913e3dc525fbda9af8814f67d0057f6ee9274",
+      "train/model/identity.json": "83e6417de50b49d266896af34adb9395f24ed25452bd3ac50a9110368249d613",
+      "train/fit/config.json": "9672fb0f8816b6de53d064c110cf8f2184c93d52375988a3815943c0c7e26120",
+      "gallery_C/render_manifest.json": "cc5ba6a03564c677a1dfde912e999a97dbf2da3cae9281256b9d1420d6ace16d",
+      "gallery_C/frames/g000.png": "91317bafff413b08bdde3f77afda4f97cde3fbd1bdbf9e66e7c5a0aed0608eaf"
+    }
+  },
+  "fr3": {
+    "run": "fr3/run_001",
+    "surface": {
+      "triangles": 616019,
+      "colored_points": 154664,
+      "tsdf_voxel_m": 0.025,
+      "tsdf_truncation_m": 0.08,
+      "inspection": "20 building cameras, self-consistency only",
+      "coverage": 0.9963717163543581,
+      "p50_m": 0.01300840532779693,
+      "p90_m": 0.050474572181701705,
+      "gate": "PASS"
+    },
+    "metric": "PASS",
+    "floor": {
+      "mocap_to_z_up_floor": [
+        [
+          0.9999998264315806,
+          1.0144253330920738e-06,
+          -0.0005891822976395446,
+          0.0
+        ],
+        [
+          1.0144253330920738e-06,
+          0.999994071163641,
+          0.003443491910531522,
+          0.0
+        ],
+        [
+          0.0005891822976395446,
+          -0.003443491910531522,
+          0.9999938975952215,
+          -0.00139841543094307
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "normal": [
+        0.0005891822976395447,
+        -0.0034434919105315225,
+        0.9999938975952215
+      ],
+      "offset_m": -0.00139841543094307,
+      "prefit_peak_m": 0.005,
+      "peak_supports": [
+        [
+          0.005,
+          21413
+        ],
+        [
+          0.705,
+          35101
+        ]
+      ],
+      "supported_frames": 95,
+      "all_horizontal_samples": 68030,
+      "selected_samples": 21785,
+      "angle_deg": 0.20016509951611836,
+      "gravity_observation": {
+        "acceptance": "PASS",
+        "world_gravity_from_accel_m_s2": [
+          0.0,
+          0.0,
+          -9.81
+        ],
+        "source": "gravity convention after floor leveling, assumed 9.81 m/s^2, not an accelerometer estimate"
+      }
+    },
+    "survey": {},
+    "schema": "fly2twin.phase13.build.v1",
+    "map": {
+      "depth_frames_used": 1919,
+      "engineering_components": [
+        14,
+        4
+      ],
+      "engineering_state_counts": {
+        "-1": 43704,
+        "0": 3280,
+        "1": 11156
+      },
+      "strict_largest_center": 4,
+      "modeled_gap_cells": 0
+    },
+    "route": {
+      "map": "costmap.npz",
+      "waypoints_xy_m": [
+        [
+          1.9749999999999996,
+          -1.125
+        ],
+        [
+          2.125,
+          -1.3250000000000002
+        ]
+      ],
+      "graph_path_xy_m": [
+        [
+          1.9749999999999996,
+          -1.125
+        ],
+        [
+          2.0250000000000004,
+          -1.125
+        ],
+        [
+          2.0250000000000004,
+          -1.1749999999999998
+        ],
+        [
+          2.075000000000001,
+          -1.1749999999999998
+        ],
+        [
+          2.075000000000001,
+          -1.2249999999999996
+        ],
+        [
+          2.125,
+          -1.2249999999999996
+        ],
+        [
+          2.125,
+          -1.2749999999999995
+        ],
+        [
+          2.125,
+          -1.3250000000000002
+        ]
+      ],
+      "graph_path_length_m": 0.35000000000000003,
+      "route_length_m": 0.25000000000000033,
+      "segments_m": [
+        0.25000000000000033
+      ],
+      "center_clearance_after_radius_lower_m": 0.14799507578697846,
+      "minimum_margin_m": 0.12071067811865475,
+      "radius_m": 0.134,
+      "turn_angles_deg": [],
+      "turns_over_25_deg": 0,
+      "graph_path_unique_cells": 8,
+      "spatial_tiles_2m": 2,
+      "components": [
+        {
+          "label": 2,
+          "cells": 14,
+          "area_m2": 0.035,
+          "bbox_m": [
+            0.15000000000000002,
+            0.2
+          ],
+          "diameter_geodesic_m": 0.35000000000000003,
+          "diameter_search": "exact_all_pairs",
+          "four_neighbor_no_revisited_cell_upper_m": 0.65
+        },
+        {
+          "label": 1,
+          "cells": 4,
+          "area_m2": 0.010000000000000002,
+          "bbox_m": [
+            0.05,
+            0.1
+          ],
+          "diameter_geodesic_m": 0.15000000000000002,
+          "diameter_search": "exact_all_pairs",
+          "four_neighbor_no_revisited_cell_upper_m": 0.15000000000000002
+        }
+      ],
+      "start_goal_separation_m": 0.25000000000000033,
+      "status": "PLANNED",
+      "static_only": true
+    },
+    "physical_sha256": "a0310b9dd2f6c48f600000de4a3d7193313f6e8eab686327621dcbfff91c5710",
+    "A": {
+      "model": null,
+      "first": {
+        "train": 0,
+        "K": [
+          [
+            535.4,
+            0.0,
+            320.1
+          ],
+          [
+            0.0,
+            539.2,
+            247.6
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "c2w": [
+          [
+            -0.9995536256052852,
+            -0.014463043777336447,
+            -0.026141344724868305,
+            -0.6830342813372714
+          ],
+          [
+            0.016001428361171053,
+            0.4797432881018376,
+            -0.8772629775680946,
+            2.6973938204391725
+          ],
+          [
+            0.025229027522515827,
+            -0.8772896886923565,
+            -0.4792977136231052,
+            1.726021240475575
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "backend": "Open3D CPU, USD emissive sRGB, bilinear in linear light",
+        "valid": 288364,
+        "pixels": 307200,
+        "load_s": 0.7073633642867208,
+        "first_s": 0.16329931188374758
+      },
+      "axes": "Z up, right handed",
+      "engine_from_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "meters_per_unit": 1,
+      "geometry": "70c9522ab594daec12cbe8f5cca42cdd9b3111118f4bcfc41f9cc0c1fd09ad05",
+      "material": "/World/Looks/SurveyTexture",
+      "layout": "79e56be2f0a841b9642b70c269e98dda8915e49cc4a3bd2f7c07cd214c775a4b",
+      "atlas": "59487912f2389a9eb0ba6f481925f4b7a850c1847c02468da89121164c157c8d",
+      "collision": {
+        "/World/Collision/Floor": {
+          "vertices": 14971,
+          "triangles": 26466,
+          "local_to_world": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "collision_enabled": true,
+          "visibility": "invisible"
+        },
+        "/World/Collision/MeasuredObstacles": {
+          "vertices": 69635,
+          "triangles": 98086,
+          "local_to_world": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "collision_enabled": true,
+          "visibility": "invisible"
+        }
+      },
+      "robot": {
+        "radius_m": 0.134,
+        "height_m": 0.19125
+      },
+      "costmap": "b901fe5de2c0800df85ffc60c51297c7d2365a1c41d73855b6fdc9d0c32a6084",
+      "vertices": 376012,
+      "faces": 616019,
+      "sources_count": 102,
+      "sources_train_ids": [
+        113,
+        157,
+        19,
+        285,
+        105,
+        148,
+        169,
+        243,
+        92,
+        163,
+        70,
+        330,
+        174,
+        112,
+        150,
+        102,
+        253,
+        87,
+        141,
+        58,
+        186,
+        165,
+        103,
+        271,
+        328,
+        24,
+        153,
+        283,
+        62,
+        238,
+        212,
+        249,
+        91,
+        266,
+        329,
+        149,
+        53,
+        101,
+        276,
+        168,
+        259,
+        292,
+        175,
+        3,
+        109,
+        230,
+        156,
+        147,
+        251,
+        73,
+        104,
+        269,
+        280,
+        93,
+        162,
+        86,
+        332,
+        254,
+        118,
+        64,
+        111,
+        190,
+        204,
+        151,
+        244,
+        99,
+        248,
+        142,
+        257,
+        262,
+        179,
+        265,
+        278,
+        23,
+        333,
+        155,
+        107,
+        56,
+        167,
+        250,
+        145,
+        255,
+        29,
+        43,
+        61,
+        80,
+        96,
+        154,
+        90,
+        273,
+        227,
+        240,
+        171,
+        314,
+        209,
+        68,
+        260,
+        282,
+        110,
+        161,
+        236,
+        334
+      ],
+      "first_png_sha256": "806985b19c2cc2131cf9dd72fe1349956685340e7fdb038760e717f59de63377",
+      "first_depth_sha256": "af84e986f35f141df93b4575af3c0c21acd8d3e1db952a52b189c932e5a8f545"
+    },
+    "recipe": {
+      "arm": "H2",
+      "seed": 42,
+      "sh_interval": 1000,
+      "sh_degree": 3,
+      "planned_iterations": 30000,
+      "optimizer": "Adam fused",
+      "lr_means_exp_factor": 0.01,
+      "resolution": [
+        640,
+        480
+      ],
+      "source_commit": "a2733d8089d3fddac3fe165b54f0053de39d7488",
+      "fit_sha256": "159566bf83e277fbe81fc436a1cd269c78b4e570244168e7be4d3931faa91fc2",
+      "init": "seed/H2.npz",
+      "init_sha256": "009ca62d992a453450fb6ed1758c2eb9c7525c1462486eed727604c2155cb661",
+      "cache_receipt_sha256": "4ffec28ca4808baceccf4fe63fb50e4327c7ae8b1f59db4f611da4383a9f5e29",
+      "source_cameras": "survey/survey.npz",
+      "metric_smooth_l1_weight": 0.2,
+      "pearson_weight": 0.1,
+      "metric_smooth_l1_beta_m": 0.05,
+      "strategy": {
+        "refine_start_iter": 500,
+        "refine_stop_iter": 15000,
+        "reset_every": 3000,
+        "refine_every": 100
+      },
+      "max_gaussians": 1500000,
+      "opacity_reset_indexing": "0-based positive multiples, before refine stop",
+      "torch_version": "2.7.0+cu128",
+      "gsplat_version": "1.5.3",
+      "fixed_pose": true,
+      "fixed_exposure": true,
+      "fixed_intrinsics": true,
+      "source_cameras_sha256": "0cb67ea78786bb6dab1c14ad3a851fa619c83497cd510856363b8572175cf4e0",
+      "rasterize_mode": "classic",
+      "geometry_source_sha256": {
+        "recon/gaussian/__init__.py": "6c6ec57de9f82ef42d82760f144a4571cb16b3cd6de33aaa7aa9fd65e8ab1fa1",
+        "recon/gaussian/camera.py": "241c49f8325ebf108b5bcf0eafc2252abcbecd054f9eaee53f0e4995cc0bd98a",
+        "recon/gaussian/losses.py": "bbfb8ed0befd6486f2ce83e2a63da9cb8692ccb0f031499fb57d980ec0c4af65",
+        "recon/gaussian/render.py": "681dc5a40889a0ed9196204d8ff050d6bfabdd86cad8efef1132c3adb62d0e7b",
+        "recon/gaussian/schedule.py": "085faa78b6c030f736abd4e372c71735a144d43a429e15bde2531290694c3952",
+        "recon/gaussian/strategy.py": "e111f8297975d9e94868876ee14c7c1ba6e6c4b4033e3ab8af0580c3e3756f65",
+        "recon/gaussian/train.py": "7f8e54d9934749b448d116d56ec8a86fb209b9fa87cf480d66bb5c2dc9dc48a7"
+      }
+    },
+    "C": {
+      "id": "g000",
+      "backend": "gsplat expected optical-z (RGB+ED), full INRIA PLY SH3",
+      "depth_source": "3DGS alpha-normalised expected optical z",
+      "valid": 304971,
+      "pixels": 307200,
+      "sha256": "d983a82c068ff948e07e69b90280016daaa4fce4df3f5d1588cdd838577581b9",
+      "export_sha256": {
+        "cameras.npz": "9eb26bb805692b8e5db0a9f1778919a40122faf9b03efc86f14dbb380d052441",
+        "cloud.ply": "b979d64e288788bc27aa6edf5d6efd2935b1ce338bb9d465231171ae98c9fbfe",
+        "gaussians.ply": "5d63d947b8d9563f2b932c48ed558c9f6bde15c61d1ad8bc4d04e4595e16c672",
+        "preview.splat": "8836c6615d74841e1ae8f373001c86ec590cd144c7ec4ed78cecf53637f84ba0",
+        "scene.json": "0ed2535e92f4d7d6a84e1e1cf9e10bee3466e92d49a2ab9a572c99f7e31d02be"
+      },
+      "iteration": 50000
+    },
+    "B": {
+      "model": "5d63d947b8d9563f2b932c48ed558c9f6bde15c61d1ad8bc4d04e4595e16c672",
+      "first": {
+        "train": 0,
+        "K": [
+          [
+            535.4,
+            0.0,
+            320.1
+          ],
+          [
+            0.0,
+            539.2,
+            247.6
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "c2w": [
+          [
+            -0.9995536256052852,
+            -0.014463043777336447,
+            -0.026141344724868305,
+            -0.6830342813372714
+          ],
+          [
+            0.016001428361171053,
+            0.4797432881018376,
+            -0.8772629775680946,
+            2.6973938204391725
+          ],
+          [
+            0.025229027522515827,
+            -0.8772896886923565,
+            -0.4792977136231052,
+            1.726021240475575
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "backend": "Open3D CPU, USD emissive sRGB, bilinear in linear light",
+        "valid": 288364,
+        "pixels": 307200,
+        "load_s": 0.6829160330817103,
+        "first_s": 0.16322021652013063
+      },
+      "axes": "Z up, right handed",
+      "engine_from_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "meters_per_unit": 1,
+      "geometry": "70c9522ab594daec12cbe8f5cca42cdd9b3111118f4bcfc41f9cc0c1fd09ad05",
+      "material": "/World/Looks/SurveyTexture",
+      "layout": "79e56be2f0a841b9642b70c269e98dda8915e49cc4a3bd2f7c07cd214c775a4b",
+      "atlas": "cd6f181a858f51bdbc4eb246188356a8dc80f42156cd261c03dbd8edd74930db",
+      "collision": {
+        "/World/Collision/Floor": {
+          "vertices": 14971,
+          "triangles": 26466,
+          "local_to_world": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "collision_enabled": true,
+          "visibility": "invisible"
+        },
+        "/World/Collision/MeasuredObstacles": {
+          "vertices": 69635,
+          "triangles": 98086,
+          "local_to_world": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "collision_enabled": true,
+          "visibility": "invisible"
+        }
+      },
+      "robot": {
+        "radius_m": 0.134,
+        "height_m": 0.19125
+      },
+      "costmap": "b901fe5de2c0800df85ffc60c51297c7d2365a1c41d73855b6fdc9d0c32a6084",
+      "vertices": 376012,
+      "faces": 616019,
+      "sources_count": 102,
+      "sources_train_ids": [
+        113,
+        157,
+        19,
+        285,
+        105,
+        148,
+        169,
+        243,
+        92,
+        163,
+        70,
+        330,
+        174,
+        112,
+        150,
+        102,
+        253,
+        87,
+        141,
+        58,
+        186,
+        165,
+        103,
+        271,
+        328,
+        24,
+        153,
+        283,
+        62,
+        238,
+        212,
+        249,
+        91,
+        266,
+        329,
+        149,
+        53,
+        101,
+        276,
+        168,
+        259,
+        292,
+        175,
+        3,
+        109,
+        230,
+        156,
+        147,
+        251,
+        73,
+        104,
+        269,
+        280,
+        93,
+        162,
+        86,
+        332,
+        254,
+        118,
+        64,
+        111,
+        190,
+        204,
+        151,
+        244,
+        99,
+        248,
+        142,
+        257,
+        262,
+        179,
+        265,
+        278,
+        23,
+        333,
+        155,
+        107,
+        56,
+        167,
+        250,
+        145,
+        255,
+        29,
+        43,
+        61,
+        80,
+        96,
+        154,
+        90,
+        273,
+        227,
+        240,
+        171,
+        314,
+        209,
+        68,
+        260,
+        282,
+        110,
+        161,
+        236,
+        334
+      ],
+      "first_png_sha256": "88cffe9c7bfa43ec5a5c63026995ca329c0bb2b668e3cfa02cb6172c59f54bb0",
+      "first_depth_sha256": "af84e986f35f141df93b4575af3c0c21acd8d3e1db952a52b189c932e5a8f545"
+    },
+    "receipts": {
+      "survey/survey.json": "3ae1b68ff50a93ddc2e78c44a15c5d308dc53a68198b1b8f39c9c75231142080",
+      "survey/protocol.json": "35a5d733d2de5290c6a3b58ed605db774f8fd590d9f1e3c55a081ed17e95bdb4",
+      "navigation/map/map_summary.json": "6f48f6b4d5560651f7cf1b573612a530e89333fa1a58dd707b17f931db60eb1c",
+      "A/scene/route.json": "2c4985a4fe2a74a75aa97308666a90f3069379d898320e561453984de18b9005",
+      "A/readback.json": "f1b9bd13d442b5d749ae17befd8dca4d17e36778bd46b233d112e1b844f0d336",
+      "A/scene/package_receipt.json": "a5c7164a6c8c70ae1e5b2400c69edbca50dcd87a90339ae6b05f7e84bff4aa62",
+      "B/readback.json": "cdd6f20b15dc1cb803ac289d90b3c25d0eb86f7759a2ad337b1a8146822f6866",
+      "B/scene/package_receipt.json": "22930955ffa1eb441f7feed3c9ff4bc8b9fe3d3cc2190aa752ead386d6558426",
+      "train/model/identity.json": "e21ce8210836538d061a5de3972f043feab0f20e2fabfead2e14c1ef08870685",
+      "train/fit/config.json": "f8d69171fbcaf5578785d6cbeeca0029d5ec567bc7c0af9db6c89aab5cbc8362",
+      "gallery_C/render_manifest.json": "749df68982f7e95be058bc84767ff3909c815c5b167d6a9e82d31e494a3b66c8",
+      "gallery_C/frames/g000.png": "d983a82c068ff948e07e69b90280016daaa4fce4df3f5d1588cdd838577581b9"
+    }
+  },
+  "icl": {
+    "run": "icl/run_001",
+    "surface": {
+      "triangles": 179510,
+      "colored_points": 47937,
+      "tsdf_voxel_m": 0.025,
+      "tsdf_truncation_m": 0.08,
+      "inspection": "20 building cameras, self-consistency only",
+      "coverage": 0.9968072916666667,
+      "p50_m": 0.0003690743446350675,
+      "p90_m": 0.0019515394210815281,
+      "gate": "PASS"
+    },
+    "metric": "PASS",
+    "floor": {
+      "mocap_to_z_up_floor": [
+        [
+          0.9999995435769045,
+          -2.1304820110118015e-06,
+          -0.0009554273619758775,
+          0.0
+        ],
+        [
+          -2.1304820110118015e-06,
+          0.9999900553814158,
+          -0.00445972350423327,
+          0.0
+        ],
+        [
+          0.0009554273619758775,
+          0.00445972350423327,
+          0.9999895989583202,
+          -0.13430306998590824
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "normal": [
+        0.0009554273619758772,
+        0.0044597235042332685,
+        0.9999895989583201
+      ],
+      "offset_m": -0.13430306998590824,
+      "prefit_peak_m": 0.125,
+      "peak_supports": [
+        [
+          0.125,
+          9540
+        ],
+        [
+          0.135,
+          9540
+        ],
+        [
+          0.14500000000000002,
+          9540
+        ],
+        [
+          0.155,
+          9540
+        ],
+        [
+          0.645,
+          3138
+        ],
+        [
+          0.655,
+          3138
+        ]
+      ],
+      "supported_frames": 54,
+      "all_horizontal_samples": 14364,
+      "selected_samples": 9540,
+      "angle_deg": 0.2613222717783081,
+      "gravity_observation": {
+        "acceptance": "PASS",
+        "world_gravity_from_accel_m_s2": [
+          0.0,
+          0.0,
+          -9.81
+        ],
+        "source": "gravity convention after floor leveling, assumed 9.81 m/s^2, not an accelerometer estimate"
+      }
+    },
+    "survey": {},
+    "schema": "fly2twin.phase13.build.v1",
+    "map": {
+      "depth_frames_used": 1146,
+      "engineering_components": [
+        186,
+        8
+      ],
+      "engineering_state_counts": {
+        "-1": 8833,
+        "0": 1402,
+        "1": 271
+      },
+      "strict_largest_center": 186,
+      "modeled_gap_cells": 0
+    },
+    "route": {
+      "map": "costmap.npz",
+      "waypoints_xy_m": [
+        [
+          -2.125,
+          -1.5749999999999997
+        ],
+        [
+          -1.125,
+          -0.5749999999999997
+        ]
+      ],
+      "graph_path_xy_m": [
+        [
+          -2.125,
+          -1.5749999999999997
+        ],
+        [
+          -2.125,
+          -1.525
+        ],
+        [
+          -2.075,
+          -1.525
+        ],
+        [
+          -2.025,
+          -1.525
+        ],
+        [
+          -2.025,
+          -1.4749999999999996
+        ],
+        [
+          -2.025,
+          -1.4249999999999998
+        ],
+        [
+          -2.025,
+          -1.3749999999999998
+        ],
+        [
+          -2.025,
+          -1.3249999999999997
+        ],
+        [
+          -2.025,
+          -1.275
+        ],
+        [
+          -2.025,
+          -1.2249999999999996
+        ],
+        [
+          -1.975,
+          -1.2249999999999996
+        ],
+        [
+          -1.975,
+          -1.1749999999999998
+        ],
+        [
+          -1.975,
+          -1.1249999999999998
+        ],
+        [
+          -1.925,
+          -1.1249999999999998
+        ],
+        [
+          -1.875,
+          -1.1249999999999998
+        ],
+        [
+          -1.8250000000000002,
+          -1.1249999999999998
+        ],
+        [
+          -1.8250000000000002,
+          -1.0749999999999997
+        ],
+        [
+          -1.775,
+          -1.0749999999999997
+        ],
+        [
+          -1.725,
+          -1.0749999999999997
+        ],
+        [
+          -1.725,
+          -1.0249999999999997
+        ],
+        [
+          -1.675,
+          -1.0249999999999997
+        ],
+        [
+          -1.675,
+          -0.9749999999999999
+        ],
+        [
+          -1.625,
+          -0.9749999999999999
+        ],
+        [
+          -1.575,
+          -0.9749999999999999
+        ],
+        [
+          -1.5250000000000001,
+          -0.9749999999999999
+        ],
+        [
+          -1.5250000000000001,
+          -0.9249999999999998
+        ],
+        [
+          -1.475,
+          -0.9249999999999998
+        ],
+        [
+          -1.425,
+          -0.9249999999999998
+        ],
+        [
+          -1.425,
+          -0.8749999999999998
+        ],
+        [
+          -1.425,
+          -0.8249999999999997
+        ],
+        [
+          -1.375,
+          -0.8249999999999997
+        ],
+        [
+          -1.325,
+          -0.8249999999999997
+        ],
+        [
+          -1.275,
+          -0.8249999999999997
+        ],
+        [
+          -1.275,
+          -0.7749999999999997
+        ],
+        [
+          -1.225,
+          -0.7749999999999997
+        ],
+        [
+          -1.225,
+          -0.7249999999999996
+        ],
+        [
+          -1.225,
+          -0.6749999999999998
+        ],
+        [
+          -1.225,
+          -0.6249999999999998
+        ],
+        [
+          -1.175,
+          -0.6249999999999998
+        ],
+        [
+          -1.175,
+          -0.5749999999999997
+        ],
+        [
+          -1.125,
+          -0.5749999999999997
+        ]
+      ],
+      "graph_path_length_m": 2.0,
+      "route_length_m": 1.4142135623730951,
+      "segments_m": [
+        1.4142135623730951
+      ],
+      "center_clearance_after_radius_lower_m": 0.1479288484281478,
+      "minimum_margin_m": 0.12071067811865475,
+      "radius_m": 0.134,
+      "turn_angles_deg": [],
+      "turns_over_25_deg": 0,
+      "graph_path_unique_cells": 41,
+      "spatial_tiles_2m": 2,
+      "components": [
+        {
+          "label": 1,
+          "cells": 186,
+          "area_m2": 0.4650000000000001,
+          "bbox_m": [
+            1.0,
+            1.0
+          ],
+          "diameter_geodesic_m": 2.0,
+          "diameter_search": "exact_all_pairs",
+          "four_neighbor_no_revisited_cell_upper_m": 9.25
+        },
+        {
+          "label": 2,
+          "cells": 8,
+          "area_m2": 0.020000000000000004,
+          "bbox_m": [
+            0.1,
+            0.2
+          ],
+          "diameter_geodesic_m": 0.25,
+          "diameter_search": "exact_all_pairs",
+          "four_neighbor_no_revisited_cell_upper_m": 0.35000000000000003
+        }
+      ],
+      "start_goal_separation_m": 1.4142135623730951,
+      "status": "PLANNED",
+      "static_only": true
+    },
+    "physical_sha256": "0433acd8c5286165fb8cc20dccab4b9fc3bd6342509edc22254f11a7745ca3b9",
+    "A": {
+      "model": null,
+      "first": {
+        "train": 0,
+        "K": [
+          [
+            481.2,
+            0.0,
+            319.5
+          ],
+          [
+            0.0,
+            480.0,
+            239.5
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "c2w": [
+          [
+            -0.9997619636053184,
+            0.0009554273619758773,
+            -0.021796864145882344,
+            1.3690465301367214
+          ],
+          [
+            0.021800917264174217,
+            0.0044597235042332815,
+            -0.9997523847797046,
+            1.442845524308877
+          ],
+          [
+            -0.0008579827962691945,
+            -0.9999895989583201,
+            -0.004479491120599398,
+            1.3908455097604868
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "backend": "Open3D CPU, USD emissive sRGB, bilinear in linear light",
+        "valid": 306464,
+        "pixels": 307200,
+        "load_s": 0.6102997167035937,
+        "first_s": 0.0777352238073945
+      },
+      "axes": "Z up, right handed",
+      "engine_from_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "meters_per_unit": 1,
+      "geometry": "9399dfc86c7b71f8dece3d46897252966df56e51e4315d0d7750e16af12b51b7",
+      "material": "/World/Looks/SurveyTexture",
+      "layout": "98290b85b3a422f049601e87b26d5355dfde9024e4af64726b53041e0b2e27c0",
+      "atlas": "ad62c296bdd19c0163a5f0e93abf29b8c9833908e559aa31ca96920b79b1ed1b",
+      "collision": {
+        "/World/Collision/Floor": {
+          "vertices": 2072,
+          "triangles": 3726,
+          "local_to_world": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "collision_enabled": true,
+          "visibility": "invisible"
+        },
+        "/World/Collision/MeasuredObstacles": {
+          "vertices": 4191,
+          "triangles": 7181,
+          "local_to_world": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "collision_enabled": true,
+          "visibility": "invisible"
+        }
+      },
+      "robot": {
+        "radius_m": 0.134,
+        "height_m": 0.19125
+      },
+      "costmap": "71526a9e2908e4b6992ef9d2f8347641d81002ef49914a17e5d75349eed64e17",
+      "vertices": 92264,
+      "faces": 179510,
+      "sources_count": 102,
+      "sources_train_ids": [
+        41,
+        76,
+        361,
+        15,
+        98,
+        166,
+        113,
+        26,
+        142,
+        341,
+        282,
+        175,
+        105,
+        59,
+        3,
+        234,
+        35,
+        354,
+        49,
+        67,
+        131,
+        261,
+        292,
+        346,
+        158,
+        359,
+        267,
+        257,
+        333,
+        32,
+        149,
+        278,
+        116,
+        87,
+        210,
+        184,
+        342,
+        108,
+        144,
+        171,
+        139,
+        347,
+        94,
+        288,
+        43,
+        270,
+        360,
+        51,
+        135,
+        328,
+        337,
+        125,
+        153,
+        165,
+        173,
+        344,
+        246,
+        351,
+        84,
+        259,
+        177,
+        37,
+        73,
+        45,
+        133,
+        355,
+        147,
+        33,
+        62,
+        273,
+        294,
+        331,
+        286,
+        222,
+        111,
+        155,
+        128,
+        251,
+        280,
+        150,
+        289,
+        339,
+        240,
+        161,
+        268,
+        145,
+        107,
+        276,
+        335,
+        249,
+        148,
+        349,
+        254,
+        330,
+        123,
+        92,
+        284,
+        271,
+        230,
+        225,
+        269,
+        159
+      ],
+      "first_png_sha256": "b835f666622c08290921948a2211f8136d5d44c52509c4d5e24eed878b94fc48",
+      "first_depth_sha256": "82b6258c036f512181c366488e9d0aebb51500f37339cb9901fd77c432097281"
+    },
+    "receipts": {
+      "survey/survey.json": "9eee58aa181e0d08c14bf718f62411a8b36c8ae3dbe1c314f4137b34bfa4131c",
+      "survey/protocol.json": "edca10ba8ec7f98c3cb16c030d7b96f01571fa317b0d6710863f3a98afe38333",
+      "navigation/map/map_summary.json": "46254aec0ee312bd4fe5b23eba50fe934e499dea27f9d55a5fe5dc18e69f53a5",
+      "A/scene/route.json": "5dd29996f51cdfafd6a185cdc943d25d6ee95b840a69f60a26945b84b2266585",
+      "A/readback.json": "6c606cf8b4cb7aa268f1d8fd00133d4ab441e529d74c63e51998aed908ffab79",
+      "A/scene/package_receipt.json": "7d1590fcbefb8dab01f9bb98c51162f9e2488e841ccbf43a9abd8b2bbf301589"
+    }
+  }
+}

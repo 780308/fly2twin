@@ -250,6 +250,16 @@
           "route": "ABC",
           "elapsed_s": 15.172,
           "pid": 2017281
+        },
+        {
+          "route": "A",
+          "elapsed_s": 5.914,
+          "pid": 2028304
+        },
+        {
+          "route": "ABC",
+          "elapsed_s": 14.877,
+          "pid": 2028582
         }
       ],
       "memory_threshold_wait_s": 0.0,
@@ -353,7 +363,7 @@
         "A/scene/measured_collision.usdc": 497147,
         "navigation/map": 272467,
         ".cache": 42448450,
-        "logs": 81326033,
+        "logs": 88039250,
         "superseded": 4086568757,
         "B/scene": 55538375,
         "train": 3994349527,
@@ -613,6 +623,16 @@
           "route": "ABC",
           "elapsed_s": 12.273,
           "pid": 2010216
+        },
+        {
+          "route": "A",
+          "elapsed_s": 6.366,
+          "pid": 2028399
+        },
+        {
+          "route": "ABC",
+          "elapsed_s": 12.132,
+          "pid": 2028720
         }
       ],
       "memory_threshold_wait_s": 0.0,
@@ -717,7 +737,7 @@
         "A/scene/measured_collision.usdc": 1346705,
         "navigation/map": 644307,
         ".cache": 42453160,
-        "logs": 67171872,
+        "logs": 73899769,
         "superseded": 26490,
         "B/scene": 55789688,
         "train": 1558873252,
@@ -820,6 +840,11 @@
           "route": "A",
           "elapsed_s": 5.695,
           "pid": 2001571
+        },
+        {
+          "route": "A",
+          "elapsed_s": 5.421,
+          "pid": 2028492
         }
       ],
       "memory_threshold_wait_s": 0.0,
@@ -924,7 +949,7 @@
         "A/scene/measured_collision.usdc": 89804,
         "navigation/map": 124394,
         ".cache": 0,
-        "logs": 17036329,
+        "logs": 19715683,
         "superseded": 26424
       },
       "D": {

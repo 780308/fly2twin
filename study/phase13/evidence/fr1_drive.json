@@ -1,0 +1,112 @@
+{
+  "status": "PASS",
+  "counted_physical_samples": 1,
+  "A": {
+    "checks": {
+      "wheel_joint_drive": true,
+      "length": true,
+      "clearance": true,
+      "waypoints": true,
+      "clock": true,
+      "brake": true,
+      "support": true,
+      "guard": true,
+      "contacts": true,
+      "engine_gates": true
+    },
+    "length_m": 1.5171121611580691,
+    "clearance_m": 0.14509195219299376,
+    "end_error_m": 0.01379981845050872,
+    "supported": 2287,
+    "denominator": 2287,
+    "final_speed_m_s": 0.0007778379486379003,
+    "final_yaw_rad_s": 0.007123490795493126,
+    "ticks": 2408,
+    "wheel_rotation": {
+      "left": {
+        "raw_readout_span_rad": 12.554295063018799,
+        "wrap_period_rad": 12.566370614359172,
+        "wraps": 4,
+        "signed_change_rad": 48.418980868615336,
+        "accumulated_abs_rad": 48.41945103005347,
+        "integrated_speed_signed_rad": 48.26014620592322,
+        "integrated_speed_abs_rad": 48.570630206669726,
+        "max_abs_step_minus_speed_dt_rad": 0.04933321475982262
+      },
+      "right": {
+        "raw_readout_span_rad": 12.554897785186768,
+        "wrap_period_rad": 12.566370614359172,
+        "wraps": 3,
+        "signed_change_rad": 43.467565441100035,
+        "accumulated_abs_rad": 48.30950918194492,
+        "integrated_speed_signed_rad": 43.77181795698513,
+        "integrated_speed_abs_rad": 48.54983210889233,
+        "max_abs_step_minus_speed_dt_rad": 0.06539543867110933
+      }
+    },
+    "hashes": {
+      "trajectory_tum_patrol.csv": "0a2015359411246d2213b7877062574a4a1bdd24deb097934c81a07a8d20b59a",
+      "contacts_tum_patrol.csv": "9f289d93c5f5dbd9c036c090f0fa5630044c76f54e836c88360559390ee40bc5",
+      "rigid_link_poses.jsonl": "1e24fcd80edf7a179097250ec0de22ca85febe1665ea25cc4f611ca38babc1a7"
+    },
+    "layers": {
+      "measured_collision.usdc": "7f8a048ee312b830bfbd2cf8ef3be7cb3a06ae957155a3cf85ecfe89b94124ce",
+      "costmap.npz": "ec8f499d4dfacbe31ad7ad18a4d52e8dffa290ad3d7fa2e76d5e69a60a4517c0",
+      "burger_dynamics.usda": "929e0180f277ca0950b03cad22796fbb888065157166cf93825e5430b1f732bc"
+    }
+  },
+  "B": {
+    "checks": {
+      "wheel_joint_drive": true,
+      "length": true,
+      "clearance": true,
+      "waypoints": true,
+      "clock": true,
+      "brake": true,
+      "support": true,
+      "guard": true,
+      "contacts": true,
+      "engine_gates": true
+    },
+    "length_m": 1.5171121611580691,
+    "clearance_m": 0.14509195219299376,
+    "end_error_m": 0.01379981845050872,
+    "supported": 2287,
+    "denominator": 2287,
+    "final_speed_m_s": 0.0007778379486379003,
+    "final_yaw_rad_s": 0.007123490795493126,
+    "ticks": 2408,
+    "wheel_rotation": {
+      "left": {
+        "raw_readout_span_rad": 12.554295063018799,
+        "wrap_period_rad": 12.566370614359172,
+        "wraps": 4,
+        "signed_change_rad": 48.418980868615336,
+        "accumulated_abs_rad": 48.41945103005347,
+        "integrated_speed_signed_rad": 48.26014620592322,
+        "integrated_speed_abs_rad": 48.570630206669726,
+        "max_abs_step_minus_speed_dt_rad": 0.04933321475982262
+      },
+      "right": {
+        "raw_readout_span_rad": 12.554897785186768,
+        "wrap_period_rad": 12.566370614359172,
+        "wraps": 3,
+        "signed_change_rad": 43.467565441100035,
+        "accumulated_abs_rad": 48.30950918194492,
+        "integrated_speed_signed_rad": 43.77181795698513,
+        "integrated_speed_abs_rad": 48.54983210889233,
+        "max_abs_step_minus_speed_dt_rad": 0.06539543867110933
+      }
+    },
+    "hashes": {
+      "trajectory_tum_patrol.csv": "0a2015359411246d2213b7877062574a4a1bdd24deb097934c81a07a8d20b59a",
+      "contacts_tum_patrol.csv": "9f289d93c5f5dbd9c036c090f0fa5630044c76f54e836c88360559390ee40bc5",
+      "rigid_link_poses.jsonl": "1e24fcd80edf7a179097250ec0de22ca85febe1665ea25cc4f611ca38babc1a7"
+    },
+    "layers": {
+      "measured_collision.usdc": "7f8a048ee312b830bfbd2cf8ef3be7cb3a06ae957155a3cf85ecfe89b94124ce",
+      "costmap.npz": "ec8f499d4dfacbe31ad7ad18a4d52e8dffa290ad3d7fa2e76d5e69a60a4517c0",
+      "burger_dynamics.usda": "929e0180f277ca0950b03cad22796fbb888065157166cf93825e5430b1f732bc"
+    }
+  }
+}

@@ -239,6 +239,36 @@
         "trace_sha256": "6624ef68c8769b7594e93ae44842f51ca4f03adec18e77dcac0373e92721df65",
         "raw_files": 0,
         "run_files": 3
+      },
+      "logs/1798024929943317854-verify/reopen_A.isolation.json": {
+        "forbidden_reads": [],
+        "trace_sha256": "9b0f6b9b889737f16cd3af037b74c7f9b9b2b22c67695244f48930092fbc3916",
+        "raw_files": 102,
+        "run_files": 40
+      },
+      "logs/1798024948352178593-verify/reopen_A.isolation.json": {
+        "forbidden_reads": [],
+        "trace_sha256": "19ad293be7baf097285965fce76b037578021fc6f4f9305cce098b093ebd7b53",
+        "raw_files": 102,
+        "run_files": 40
+      },
+      "logs/1798027047475727052-verify/reopen_A.isolation.json": {
+        "forbidden_reads": [],
+        "trace_sha256": "0d6197790eae25a31bd1f968bbd6fdef52abdfff7b11f31a6150582b62d2b70f",
+        "raw_files": 102,
+        "run_files": 40
+      },
+      "logs/1798028367694839936-verify/reopen_A.isolation.json": {
+        "forbidden_reads": [],
+        "trace_sha256": "ff37f30c4f0eae464cb24c5e266f543c89c83bbc1dfac0c52a4868ae2a5f6e15",
+        "raw_files": 102,
+        "run_files": 40
+      },
+      "logs/1798028385483571173-verify/reopen_A.isolation.json": {
+        "forbidden_reads": [],
+        "trace_sha256": "96117d5b2077621c467622fb7d1e851a372614a785c82739d48ad0c691cb33b3",
+        "raw_files": 102,
+        "run_files": 40
       }
     },
     "status": "PASS"
@@ -551,6 +581,30 @@
         "trace_sha256": "611ee3e17d9b5dcbfdfdbbb0d1c63eff814dc6a0ae0172e4992e0048df56c60a",
         "raw_files": 102,
         "run_files": 40
+      },
+      "logs/1798024935944115138-verify/reopen_A.isolation.json": {
+        "forbidden_reads": [],
+        "trace_sha256": "77fbd51e7f9dc037b5336e65de69960ccf4f591770cf628e8ad9e6614d252c46",
+        "raw_files": 102,
+        "run_files": 40
+      },
+      "logs/1798024963422467868-verify/reopen_A.isolation.json": {
+        "forbidden_reads": [],
+        "trace_sha256": "1653757accea7226a4fcfba5ae8f4d1c9652d8675bbce54b28ac77b9237b76f2",
+        "raw_files": 102,
+        "run_files": 40
+      },
+      "logs/1798028373638350993-verify/reopen_A.isolation.json": {
+        "forbidden_reads": [],
+        "trace_sha256": "efb293d171467f99c719f586c8c0244aa7bc7740fe0b99a248bb0b8cd263787c",
+        "raw_files": 102,
+        "run_files": 40
+      },
+      "logs/1798028400388765242-verify/reopen_A.isolation.json": {
+        "forbidden_reads": [],
+        "trace_sha256": "56e089662942dc2366a9e62764109a98f605bc71bc1c704b27c9a751fd6304b9",
+        "raw_files": 102,
+        "run_files": 40
       }
     },
     "status": "PASS"
@@ -805,6 +859,12 @@
       "logs/1798023915954591371-verify/reopen_A.isolation.json": {
         "forbidden_reads": [],
         "trace_sha256": "f1ab6e7fbd4035a7fdeb045a5ad26e8f617b071cca5d3bc537624605ac627227",
+        "raw_files": 102,
+        "run_files": 40
+      },
+      "logs/1798028380032748147-verify/reopen_A.isolation.json": {
+        "forbidden_reads": [],
+        "trace_sha256": "6e4eed3aea2352a9d1a3b6b6eb15ebcf87d1ec8bc8ed718cdaa1c4cee0416e29",
         "raw_files": 102,
         "run_files": 40
       }
