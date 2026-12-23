@@ -87,7 +87,7 @@ def container_sources(stage):
     if not stage.isaac:
         return []
     roots = ["phase6/dynamics", "phase6/scenes", "phase7/patrol", "phase7/video", "phase8/film"]
-    if stage.name == "dry":
+    if stage.name in ("dry", "dry_B"):
         roots.append("phase9/navigation")
     else:
         roots.append("phase10/film")

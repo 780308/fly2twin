@@ -151,6 +151,7 @@ class Run:
             with subprocess.Popen(timed, stdout=f, stderr=subprocess.STDOUT, cwd=REPO, env=env,
                                   pass_fds=tuple(i for i in (self.fd, fd) if i is not None)) as proc:
                 ticks = Path(f"/proc/{proc.pid}/stat").read_text().rsplit(")", 1)[1].split()[19]
+                state.update(pid=proc.pid, process_start=ticks)
                 self.update("running", stage=stage.name, pid=proc.pid, process_start=ticks,
                             command=argv, log=state["log"])
                 while proc.poll() is None:

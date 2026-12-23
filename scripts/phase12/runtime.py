@@ -152,7 +152,12 @@ def sandbox(cfg, run, raw):
     for path in inputs:
         if path.is_relative_to(work):
             cmd.extend(["--ro-bind", str(path), str(path)])
-    cmd.extend(["--bind", str(run), str(run), "--chdir", str(REPO), "--"])
+    cmd.extend(["--bind", str(run), str(run)])
+    # Additional masks are local to a child namespace, e.g. a photo-only audit.
+    for path in cfg.get("masked_directories", ()):
+        if Path(path).is_dir():
+            cmd.extend(["--tmpfs", str(path)])
+    cmd.extend(["--chdir", str(REPO), "--"])
     return cmd
 
 

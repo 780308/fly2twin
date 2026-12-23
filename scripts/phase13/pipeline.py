@@ -1,0 +1,36 @@
+"""Compose independent photo builds and explicitly requested extensions of the asset."""
+from pathlib import Path
+
+from scripts.phase12.stages import Stage, DRY, build as legacy
+
+
+def stages(run, raw, cfg, scene, route, split, settings):
+    original = {s.name: s for s in legacy(run, raw, cfg, False, enumerate_only=True)}
+
+    def py(name, parents, module, *args, gpu=False, native=False):
+        exe = cfg["native_python" if native or gpu else "cpu_python"]
+        argv = (exe, "-B", "-u", "-m", "scripts.phase13." + module, *args, "--run", run)
+        return Stage(name, parents, argv, gpu)
+
+    if scene == "fr1":
+        yield original["survey"]
+        yield original["navigation"]
+    else:
+        yield py("survey", (), "survey", "--scene", scene, "--raw", raw)
+        yield py("navigation", ("survey",), "navigation", "--raw", raw, native=True)
+    yield original["layout"]
+    yield py("A", ("layout", "navigation"), "asset", "A", "--raw", raw)
+    if scene == "fr1":
+        yield Stage("dry", ("A",), ("bash", DRY, run/"A/scene/scene.usda", "dry", run/"dry"), isaac=True)
+    yield py("queries", ("navigation",), "physical", "freeze")
+    if route == "A":
+        return
+    if scene == "icl":
+        raise ValueError("ICL has no registered Gaussian arm")
+    yield original["seed"]
+    yield original["train"]
+    yield original["sources"]
+    yield py("B", ("layout", "navigation", "sources"), "asset", "B", "--raw", raw)
+    if scene == "fr1":
+        yield Stage("dry_B", ("B",), ("bash", DRY, run/"B/scene/scene.usda", "dry", run/"dry_B"), isaac=True)
+
