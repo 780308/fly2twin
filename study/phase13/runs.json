@@ -1,0 +1,7 @@
+{
+ "base":"55a545b54e3a56cea9b88915226819f26c8ac7fc",
+ "plan_sha256":"4072ae78eb4ac54efde42df51dc31cec0f473d74a95d6542eae7272c5ded617b",
+ "root":"/home/dongxianghong/projects/fly2twin_work/phase13_real2sim",
+ "initial":{"session":65124,"log":"ops/preflight_001/host.log","exit":0,"note":"One HTTPS remote handshake failed in inventory. See retries separately."},
+ "runs":[]
+}
