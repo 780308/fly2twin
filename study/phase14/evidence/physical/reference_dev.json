@@ -1,0 +1,47 @@
+{
+  "runtime_root": "/home/dongxianghong/projects/fly2twin_work/phase14_robot_view/icl/physical_formal_001",
+  "published_registration": {
+    "status": "PASS",
+    "obj_sha256": "510a92993ee7c87bbfe829334a0655860768b6a609439b55e2588f71aa75d968",
+    "world_sha256": "aaf9034c569b522d09bdf1f6f135c8c36ee0fe325febeab714e943a5318ea00a",
+    "basis_sha256": "3001edbc47f6c07c4ed4ecefe07d301388da2fd180408a210c72843693f0fdad",
+    "obj_triangles": 48814,
+    "ground_triangles": 52,
+    "depth_images": ["depth/1.png", "depth/753.png", "depth/1508.png"],
+    "compared_pixels_each": 768,
+    "reference_valid_pixels_each": 768,
+    "depth_error_p90_m": [0.01423074150085455, 0.007927390480041652, 0.01312501754760736]
+  },
+  "dev": {
+    "path_sha256": "47ddfa74ea1f4e0e2c9462b02a1dd7185347603f879eea064139a8002551b6fb",
+    "reference_sha256": "4efd970281f59000c03cbe82cda43ba227ac7fd167829633cca52bc1d52ccb0a",
+    "candidate_audit_sha256": "db2cec745f8540b62f67f1e1018054af08cbc822fdc615d0e62bebb19377d5ad",
+    "natural": {
+      "body": {"PASS": 9, "BLOCKED": 0, "UNKNOWN": 0},
+      "with_margin": {"PASS": 8, "BLOCKED": 1, "UNKNOWN": 0}
+    },
+    "diagnostic": {
+      "candidates": 204,
+      "examined": 120,
+      "examined_classes": {"PASS": 8, "BLOCKED": 102, "AMBIGUOUS": 10},
+      "selected_both_radii": {"PASS": 8, "BLOCKED": 8, "UNKNOWN": 0}
+    },
+    "supervisor_pid": 2066641,
+    "worker_pid": 2066646,
+    "elapsed_s": 114.1642206441611,
+    "peak_rss_kib": 359324,
+    "exit": 0
+  },
+  "regression": {
+    "path_sha256": "57d2964c9139f11b764ef9da44a35ae4c89efc436b326ddd3b35de9bff0e5e93",
+    "reference_sha256": "a9201e369eec50900c4b88ce107dc8163cc52c90ed8f112dcb4e57c33a2ecd70",
+    "candidate_audit_sha256": "30ae7c0d1fcf5b70d8f9f8cefebe99ff50a969e9f2e96632112006a044e9dfa0",
+    "body": {"PASS": 22, "BLOCKED": 42, "UNKNOWN": 0},
+    "with_margin": {"PASS": 7, "BLOCKED": 57, "UNKNOWN": 0},
+    "supervisor_pid": 2066649,
+    "worker_pid": 2066654,
+    "elapsed_s": 133.26815110072494,
+    "peak_rss_kib": 358300,
+    "exit": 0
+  }
+}

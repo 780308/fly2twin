@@ -1,0 +1,33 @@
+{
+  "protocol_commit": "fc38e431618cecccac3eb1e7c6f0c00439100447",
+  "protocol_sha256": "59380d7fac3405566cdbfcf8d966d74e74562d8e7f999a6ba7565773a72b6fbf",
+  "runtime_root": "/home/dongxianghong/projects/fly2twin_work/phase14_robot_view/icl/physical_formal_001",
+  "legacy_observed_map_sha256": "3c1f7a47e9f3b25413be2204b9abaf5ee9059a976985852452a10c2bc2bdeb95",
+  "legacy_paths_sha256": "d45351cd68079ed3cceedf22305badc7088baf0f97e72c7ed79a911de6346ccd",
+  "dev": {
+    "file": "freeze/result/dev.json",
+    "sha256": "18a1be8b02070773d0072685660cfba624aabb008b693e48293254ac6bf5d17c",
+    "natural_pool": 95,
+    "natural_selected": 9,
+    "diagnostic_pool": 204
+  },
+  "confirm": {
+    "file": "freeze/result/confirm.json",
+    "sha256": "5900501ac1ae6fc18d105dc1c2f0166f7af6891434a0a5fabb6d27cc99a9df91",
+    "natural_pool": 93,
+    "natural_selected": 13,
+    "diagnostic_pool": 732
+  },
+  "regression": {
+    "file": "freeze/result/regression.json",
+    "sha256": "f343ca9e41a9484ae1a94ecc97cdde6664d75ff3a1ff32856cc595b496f7bb81",
+    "legacy_count": 64
+  },
+  "centerline_distance_m": 0.5852349955359814,
+  "body_footprint_distance_m": 0.31723499553598133,
+  "freeze_elapsed_s": 0.47413164749741554,
+  "freeze_peak_rss_kib": 66772,
+  "freeze_supervisor_pid": 2066497,
+  "freeze_worker_pid": 2066502,
+  "freeze_exit": 0
+}

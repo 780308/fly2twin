@@ -1,0 +1,599 @@
+{
+  "runtime_root": "/home/dongxianghong/projects/fly2twin_work/phase14_robot_view/icl/physical_formal_001",
+  "arms": {
+    "H": {
+      "manifest_sha256": "4a5bd9aeaf28c8551cca833494c9dc5e3e62b7b862451c28759bc7b8e11cc25c",
+      "fusion_sha256": {
+        "survey.npz": "5417654f532e3ffae3299646014bb0f472a03e020d87c8dce7a9eeec847fa63a",
+        "registered_rgbd_tsdf.ply": "0ccdf9213df52db91c6e1d9e057a32dbb26ba94403d965b14f16bfcc2adda380"
+      },
+      "build_sha256": "b7921e1772c9a1534d6faffde8540b9c591ad6ea255d363010039886fdee91ed",
+      "generated_asset_sha256": {
+        "map/observed_free_map.npz": "59dd63eedb58eca5881c26ab5b2b22fb2ab40339c68492ebc5f9ac9dc7256b04",
+        "measured_collision.usdc": "c89f8a0648901c195222bc686b1a89af1c39765c7a9b53b4431f76200382e56d"
+      },
+      "input_frame_count": 362,
+      "triangle_counts": {
+        "support": 5764,
+        "obstacle": 16546
+      },
+      "grid_state_counts": {
+        "-1": 10280,
+        "0": 2438,
+        "1": 407
+      },
+      "new_clear_columns": 0,
+      "read_only_data_mounts": 728,
+      "opened_rgb_files": 362,
+      "opened_depth_files": 362,
+      "unexpected_data_path_matches": 0,
+      "run": {
+        "elapsed_s": 15.284213380888104,
+        "peak_rss_kib": 459104,
+        "supervisor_pid": 2068925,
+        "worker_pid": 2068930,
+        "exit": 0
+      }
+    },
+    "M90": {
+      "manifest_sha256": "df2d84ad5894b7780c23f9d5c230dbbcd1b044b949fff9a90e3f7a0b54ee0285",
+      "fusion_sha256": {
+        "survey.npz": "b61dcc3cae37781aff8a35d56dd2e456c32be32832372f5f32e21f8a434eadfe",
+        "registered_rgbd_tsdf.ply": "b1cf3d7e14db9b4c555a507fed2137c577c5adb5b39e0e016f8ca41c1a6c7367"
+      },
+      "build_sha256": "54cfb76b496915c9ad0c6d314f62058c0cbdfdc9f4097a7e81523668f8881644",
+      "generated_asset_sha256": {
+        "map/observed_free_map.npz": "e2e58119b33c4dad5ed097b3e95d481d2964ee339b1b94ffb05c50ebaf440e89",
+        "measured_collision.usdc": "edb268c4b76a96e9d6fb6493f8e34c5997c86bd687e1e9b0e83de717120f4db2"
+      },
+      "input_frame_count": 362,
+      "triangle_counts": {
+        "support": 9674,
+        "obstacle": 26996
+      },
+      "grid_state_counts": {
+        "-1": 8666,
+        "0": 3800,
+        "1": 659
+      },
+      "new_clear_columns": 108,
+      "read_only_data_mounts": 728,
+      "opened_rgb_files": 362,
+      "opened_depth_files": 362,
+      "unexpected_data_path_matches": 0,
+      "run": {
+        "elapsed_s": 13.779784696176648,
+        "peak_rss_kib": 464668,
+        "supervisor_pid": 2068918,
+        "worker_pid": 2068923,
+        "exit": 0
+      }
+    }
+  },
+  "predictions": {
+    "dev_H": {
+      "paths_sha256": "47ddfa74ea1f4e0e2c9462b02a1dd7185347603f879eea064139a8002551b6fb",
+      "predictions_sha256": "35a6bb9557e271aa5ea756b1efff70ffea88f6c11da325a7be1be67d9eff4956",
+      "loaded_collision": {
+        "stage": "/asset/measured_collision.usdc",
+        "layers": [
+          {
+            "path": "/asset/measured_collision.usdc",
+            "sha256": "c89f8a0648901c195222bc686b1a89af1c39765c7a9b53b4431f76200382e56d"
+          }
+        ],
+        "scene_colliders": [
+          {
+            "prim": "/World/Collision/Floor",
+            "role": "support",
+            "layer": "/asset/measured_collision.usdc",
+            "vertices": 3438,
+            "triangles": 5764,
+            "world_from_mesh": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "bounds_m": [
+              [
+                -2.0999999046325684,
+                -0.8500000238418579,
+                0.0
+              ],
+              [
+                2.4000000953674316,
+                4.0,
+                0.0
+              ]
+            ],
+            "triangle_sha256": "9cd1c9c386ed42eebb669e5958b94a39617ae1b2b1be132db579fbeee438c458"
+          },
+          {
+            "prim": "/World/Collision/MeasuredObstacles",
+            "role": "obstacle",
+            "layer": "/asset/measured_collision.usdc",
+            "vertices": 9833,
+            "triangles": 16546,
+            "world_from_mesh": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "bounds_m": [
+              [
+                -2.512946844100952,
+                -1.912500023841858,
+                0.012500000186264515
+              ],
+              [
+                2.5625,
+                4.007026672363281,
+                0.26249998807907104
+              ]
+            ],
+            "triangle_sha256": "89e129681cb8d5728fc26654bd4123cc72c5eb89d3edf7fa055fd5b5476471ad"
+          }
+        ],
+        "robot_colliders_excluded": []
+      },
+      "data_mounts": 4,
+      "run": {
+        "elapsed_s": 1.0933777252212167,
+        "peak_rss_kib": 166308,
+        "supervisor_pid": 2069879,
+        "worker_pid": 2069887,
+        "exit": 0
+      }
+    },
+    "regression_H": {
+      "paths_sha256": "57d2964c9139f11b764ef9da44a35ae4c89efc436b326ddd3b35de9bff0e5e93",
+      "predictions_sha256": "dd0685225a38aca58c630d72e49d3b6439d20e051004b31add3110830d2d4aac",
+      "loaded_collision": {
+        "stage": "/asset/measured_collision.usdc",
+        "layers": [
+          {
+            "path": "/asset/measured_collision.usdc",
+            "sha256": "c89f8a0648901c195222bc686b1a89af1c39765c7a9b53b4431f76200382e56d"
+          }
+        ],
+        "scene_colliders": [
+          {
+            "prim": "/World/Collision/Floor",
+            "role": "support",
+            "layer": "/asset/measured_collision.usdc",
+            "vertices": 3438,
+            "triangles": 5764,
+            "world_from_mesh": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "bounds_m": [
+              [
+                -2.0999999046325684,
+                -0.8500000238418579,
+                0.0
+              ],
+              [
+                2.4000000953674316,
+                4.0,
+                0.0
+              ]
+            ],
+            "triangle_sha256": "9cd1c9c386ed42eebb669e5958b94a39617ae1b2b1be132db579fbeee438c458"
+          },
+          {
+            "prim": "/World/Collision/MeasuredObstacles",
+            "role": "obstacle",
+            "layer": "/asset/measured_collision.usdc",
+            "vertices": 9833,
+            "triangles": 16546,
+            "world_from_mesh": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "bounds_m": [
+              [
+                -2.512946844100952,
+                -1.912500023841858,
+                0.012500000186264515
+              ],
+              [
+                2.5625,
+                4.007026672363281,
+                0.26249998807907104
+              ]
+            ],
+            "triangle_sha256": "89e129681cb8d5728fc26654bd4123cc72c5eb89d3edf7fa055fd5b5476471ad"
+          }
+        ],
+        "robot_colliders_excluded": []
+      },
+      "data_mounts": 4,
+      "run": {
+        "elapsed_s": 2.5001090932637453,
+        "peak_rss_kib": 168148,
+        "supervisor_pid": 2069872,
+        "worker_pid": 2069877,
+        "exit": 0
+      }
+    },
+    "dev_M90": {
+      "paths_sha256": "47ddfa74ea1f4e0e2c9462b02a1dd7185347603f879eea064139a8002551b6fb",
+      "predictions_sha256": "771e24f664df194d7d5d690b05f30ab8bd1b23e04807cddff5822fba89d88155",
+      "loaded_collision": {
+        "stage": "/asset/measured_collision.usdc",
+        "layers": [
+          {
+            "path": "/asset/measured_collision.usdc",
+            "sha256": "edb268c4b76a96e9d6fb6493f8e34c5997c86bd687e1e9b0e83de717120f4db2"
+          }
+        ],
+        "scene_colliders": [
+          {
+            "prim": "/World/Collision/Floor",
+            "role": "support",
+            "layer": "/asset/measured_collision.usdc",
+            "vertices": 5425,
+            "triangles": 9674,
+            "world_from_mesh": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "bounds_m": [
+              [
+                -2.5,
+                -1.9500000476837158,
+                0.0
+              ],
+              [
+                2.4000000953674316,
+                4.0,
+                0.0
+              ]
+            ],
+            "triangle_sha256": "97d8077e036c7d49ba9d3b267bcd5bdc491d8ce29c417090d82b696f9a4805a5"
+          },
+          {
+            "prim": "/World/Collision/MeasuredObstacles",
+            "role": "obstacle",
+            "layer": "/asset/measured_collision.usdc",
+            "vertices": 15898,
+            "triangles": 26996,
+            "world_from_mesh": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "bounds_m": [
+              [
+                -2.5137674808502197,
+                -1.9326876401901245,
+                0.012500000186264515
+              ],
+              [
+                2.5625,
+                4.007174491882324,
+                0.26249998807907104
+              ]
+            ],
+            "triangle_sha256": "bcf173ade71efcd8007f5dc7ed7430f0c8a9e22e814c1270fcd32ad09fe6393d"
+          }
+        ],
+        "robot_colliders_excluded": []
+      },
+      "data_mounts": 4,
+      "run": {
+        "elapsed_s": 3.403099778108299,
+        "peak_rss_kib": 176364,
+        "supervisor_pid": 2069885,
+        "worker_pid": 2069892,
+        "exit": 0
+      }
+    },
+    "regression_M90": {
+      "paths_sha256": "57d2964c9139f11b764ef9da44a35ae4c89efc436b326ddd3b35de9bff0e5e93",
+      "predictions_sha256": "2b4e122a704e6e6059120840a83217e331172a757fff9d882e2765580100df79",
+      "loaded_collision": {
+        "stage": "/asset/measured_collision.usdc",
+        "layers": [
+          {
+            "path": "/asset/measured_collision.usdc",
+            "sha256": "edb268c4b76a96e9d6fb6493f8e34c5997c86bd687e1e9b0e83de717120f4db2"
+          }
+        ],
+        "scene_colliders": [
+          {
+            "prim": "/World/Collision/Floor",
+            "role": "support",
+            "layer": "/asset/measured_collision.usdc",
+            "vertices": 5425,
+            "triangles": 9674,
+            "world_from_mesh": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "bounds_m": [
+              [
+                -2.5,
+                -1.9500000476837158,
+                0.0
+              ],
+              [
+                2.4000000953674316,
+                4.0,
+                0.0
+              ]
+            ],
+            "triangle_sha256": "97d8077e036c7d49ba9d3b267bcd5bdc491d8ce29c417090d82b696f9a4805a5"
+          },
+          {
+            "prim": "/World/Collision/MeasuredObstacles",
+            "role": "obstacle",
+            "layer": "/asset/measured_collision.usdc",
+            "vertices": 15898,
+            "triangles": 26996,
+            "world_from_mesh": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "bounds_m": [
+              [
+                -2.5137674808502197,
+                -1.9326876401901245,
+                0.012500000186264515
+              ],
+              [
+                2.5625,
+                4.007174491882324,
+                0.26249998807907104
+              ]
+            ],
+            "triangle_sha256": "bcf173ade71efcd8007f5dc7ed7430f0c8a9e22e814c1270fcd32ad09fe6393d"
+          }
+        ],
+        "robot_colliders_excluded": []
+      },
+      "data_mounts": 4,
+      "run": {
+        "elapsed_s": 6.060189059004188,
+        "peak_rss_kib": 177356,
+        "supervisor_pid": 2069893,
+        "worker_pid": 2069898,
+        "exit": 0
+      }
+    }
+  },
+  "scores": {
+    "dev": {
+      "paths_csv_sha256": "7c0926a961eeab22602ed4727b1e9972dbb4c4505c844fc8eb680ceb2813215c",
+      "summary_sha256": "9c5cc0b38fcc6a6d9fe20a6f479e5be43a39a384b9e7a73efa4c45523dae3cc5",
+      "path_count": 25,
+      "pairing": {
+        "same_xy_orientation_ordered_sites": true,
+        "H_high": 362,
+        "M90_high": 272,
+        "unchanged_high_rgbd": 272
+      },
+      "run": {
+        "elapsed_s": 0.16811048798263073,
+        "peak_rss_kib": 61008,
+        "supervisor_pid": 2070224,
+        "worker_pid": 2070229,
+        "exit": 0
+      }
+    },
+    "regression": {
+      "paths_csv_sha256": "aa87858283078ff5155fc2b46506814c8acae89b5727c2d3e805a9eadf0bf348",
+      "summary_sha256": "9181740517e57b8d699aa45506c795c5bde43bdf4a892e3243fbecf149036988",
+      "path_count": 64,
+      "pairing": {
+        "same_xy_orientation_ordered_sites": true,
+        "H_high": 362,
+        "M90_high": 272,
+        "unchanged_high_rgbd": 272
+      },
+      "run": {
+        "elapsed_s": 0.26057857275009155,
+        "peak_rss_kib": 59040,
+        "supervisor_pid": 2070217,
+        "worker_pid": 2070222,
+        "exit": 0
+      }
+    }
+  },
+  "dev_relocated": {
+    "H": {
+      "same_reopened_geometry_and_25_path_decisions": true,
+      "original_result_sha256": "35a6bb9557e271aa5ea756b1efff70ffea88f6c11da325a7be1be67d9eff4956",
+      "relocated_result_sha256": "21e95bc580ae1c9f21a3b51857a865a9daa6f1545c1ef59cbd9a6a5c73ae910c",
+      "elapsed_s": 1.0038704685866833,
+      "peak_rss_kib": 168316,
+      "supervisor_pid": 2074229,
+      "worker_pid": 2074234,
+      "exit": 0
+    },
+    "M90": {
+      "same_reopened_geometry_and_25_path_decisions": true,
+      "original_result_sha256": "771e24f664df194d7d5d690b05f30ab8bd1b23e04807cddff5822fba89d88155",
+      "relocated_result_sha256": "0da1d8c28ac88b0be4894bde47e1983ed5aeb57af4ba81c080f1c6741d001e07",
+      "elapsed_s": 3.1609020363539457,
+      "peak_rss_kib": 176592,
+      "supervisor_pid": 2074222,
+      "worker_pid": 2074227,
+      "exit": 0
+    }
+  }
+}
