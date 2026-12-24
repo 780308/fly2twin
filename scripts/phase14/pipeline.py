@@ -12,7 +12,15 @@ class Study:
     def __init__(self, lab, drive):
         self.lab, self.run, self.drive = lab, lab.run, drive
         self.lists = freeze(lab)
-        if files(self.lists) != files(REPO/"study/phase14/lists"):
+        # Check every list byte. The new preflight certificate itself has a fresh clock and PID.
+        frozen = REPO/"study/phase14/lists"
+        def comparable(path):
+            values = files(path)
+            values.pop("lock.json")
+            receipt = read(path/"lock.json")
+            receipt.pop("geometry_checks_sha256")
+            return values, receipt
+        if comparable(self.lists) != comparable(frozen):
             raise RuntimeError("Formal lists disagree with published freeze")
         self.stage = lab.stage
 
@@ -34,12 +42,12 @@ class Study:
         self.rig = self.stage("rig", ["scripts.phase14.package", "scaffold", *parents, self.run/"rig"], parents)
         return self.rig
 
-    def build(self, group):
+    def build(self, group, assignment=None):
         run = self.run
         source = group.removesuffix("_r")
         raw = run/"inputs"/source
         model = run/"build"/group
-        paths = [self.pool, self.lists/"build.json", self.lists/"groups.json"]
+        paths = [self.pool, self.lists/"build.json", assignment or self.lists/"groups.json"]
         self.stage("inputs/"+source, ["scripts.phase14.construct", "deliver", *paths, source, raw], paths)
         self.stage("build/"+group, ["scripts.phase14.construct", "fuse", raw, model], [raw])
         pkg = self.stage("package/"+group, ["scripts.phase14.package","mount",model,self.rig,run/"package"/group],
@@ -70,7 +78,7 @@ class Study:
         return self.stage(name,cmd,[*source.values(),*requests.values()],cuda=gauss)
 
     def score(self, tag, split, target, *, repeat=False):
-        base = tag[:2]+"H"
+        base = "A_M36" if split == "explore" else tag[:2]+"H"
         view = ("reload/" if repeat else "observe/")+split
         reads = [self.lists/(split+".json"), target, self.run/view/tag/split]
         name = ("rescore/" if repeat else "score/")+split+"/"+tag
@@ -118,3 +126,98 @@ class Study:
         for group in groups:
             self.build(group)
             self.measure("A_"+group,"dev",self.dev,queries)
+
+    def gate(self):
+        from .counts import REQUIRED
+        reference = REPO/"study/phase14"
+        paths = [reference/"evidence/sensor/calibration.json",reference/"protocol.md",reference/"explore-lock.md"]
+        base = self.run/"score/dev"
+        code = ["scripts.phase14.decision",base,*paths,self.run/"decision"]
+        out = self.stage("decision",code,[*(base/tag/"frames.csv" for tag in REQUIRED),*paths])
+        return read(out/"trigger.json")
+
+    def gaussian(self, group, *, pilot):
+        if group not in ("H","M90") or (pilot and group != "H"):
+            raise ValueError("Only the registered Gaussian comparison is allowed")
+        root = self.run
+        build, raw = root/"build"/group, root/"inputs"/group
+        seed = root/"seed"/group
+        args = ["--build",build,"--raw",raw]
+        reads = [build/"survey",raw]
+        module = "scripts.phase14.gaussian"
+        self.stage("seed/"+group,[module,"seed",*args,"--out",seed],reads)
+        stage = "pilot_C/"+group if pilot else "train/"+group
+        budget = ["--seed",seed,"--steps","2000" if pilot else "50000"]
+        train = self.stage(stage,[module,"train",*args,*budget,"--out",root/stage],
+                           [*reads,seed],cuda=True,persist=True)
+        verify = "witness/"+("pilot_" if pilot else "")+group
+        witness = self.stage(verify,[module,"verify",*args,*budget,"--train",train,"--render-check",
+                            "--near",".05","--far","10","--out",root/verify],[*reads,seed,train],cuda=True)
+        report = read(witness/"receipt.json")
+        if (report["status"] != "PASS" or report["iteration"] != int(budget[-1])
+                or not any(r["paired_pixels"] for r in report["witnesses"])):
+            raise RuntimeError("C readback failed")
+
+    def develop_c(self, pilot_only=False):
+        gate = self.gate()
+        if gate["E2"] != "GO_AFTER_RESOURCE_CHECK":
+            raise RuntimeError("No growth above repeat noise, adjudicate the independent support alternative")
+        self.gaussian("H",pilot=True)
+        if pilot_only:
+            return
+        queries = self.task_data("dev",self.dev)
+        for group in ("H","M90"):
+            self.gaussian(group,pilot=False)
+            self.measure("C_"+group,"dev",self.dev,queries)
+
+    def explore(self):
+        if not self.gate()["explore"]:
+            print("No prespecified gap. Skip exploration.")
+            return
+        ids = [a for a in read(self.lists/"groups.json")["M36"] if a.endswith("_h140")]
+        assert len(ids) == 326
+        depth = self.run/"inputs/M36/depth"
+        scouts = [depth/(ids[round(i*325/71)]+".png") for i in range(72)]
+        roster = self.lists/"build.json"
+        rule = REPO/"study/phase14/explore-lock.md"
+        selected = self.stage("guide",["scripts.phase14.guided",roster,depth,rule,self.run/"guide"],
+                              [roster,rule,*scouts])
+        seen = read(self.run/"_state/guide.json")
+        actual = read(self.run/"_attempts"/seen["attempt"]/"guide/reads.json")
+        if {k for k in actual if k.endswith(".png")} != set(map(str,scouts)):
+            raise RuntimeError("Unexpected scout inputs")
+        self.build("G36",assignment=selected/"groups.json")
+        target = sense(self.lab,self.lists/"explore.json","capture/explore")
+        for label in ("A_M36","A_G36"):
+            self.observe(label,"explore")
+            self.score(label,"explore",target)
+
+    def confirm(self, *, reload):
+        """Require the committed second lock *before* exposing independent confirmation images."""
+        import subprocess
+        from .acquire import HASH
+        doc = REPO/"study/phase14/confirmation.json"
+        path = str(doc.relative_to(REPO))
+        if subprocess.check_output(["git","show","HEAD:"+path],cwd=REPO) != doc.read_bytes():
+            raise ValueError("The confirmation lock has not been committed")
+        seal = read(doc)
+        order = ["A_"+g for g in A]+["C_H","C_M90"]
+        if (seal["arms"] != order or seal["protocol"] != HASH or seal["labels_released_before_lock"]
+                or seal["lists"] != read(self.lists/"lock.json")["products"]):
+            raise ValueError("Incompatible group or pose lock")
+        for key, value in seal["code"].items():
+            if sha(REPO/key) != value:
+                raise ValueError(f"Locked implementation changed: {key}")
+        if seal["development_root"] == str(self.run):
+            for key, value in seal["parents"].items():
+                record = read(self.run/"_state"/(key+".json"))
+                if record["status"] != "complete" or record["product"] != value:
+                    raise ValueError(f"Parent changed after development: {key}")
+        target = sense(self.lab,self.lists/"confirm.json","capture/confirm")
+        queries = self.task_data("confirm",target)
+        for label in order:
+            self.measure(label,"confirm",target,queries)
+        if reload:
+            for label in ("A_H","A_M90","C_H","C_M90"):
+                self.observe(label,"confirm",repeat=True)
+                self.score(label,"confirm",target,repeat=True)

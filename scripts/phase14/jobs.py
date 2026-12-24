@@ -106,8 +106,12 @@ class Lab:
         resources.touch()
         cmd[cmd.index("TRACE")] = str(trace)
         cmd[cmd.index("--chdir"):cmd.index("--chdir")] = ["--bind", str(resources), "/tmp/resources"]
+        if persist:
+            entry = REPO/argv[0].replace(".", "/")
+            implementation = (fingerprint({p.name:sha(p) for p in sorted(entry.glob("*.py"))})
+                              if entry.is_dir() else sha(entry.with_suffix(".py")))
         resume = (persist and old.get("status") in ("running", "failed") and old.get("identity") == identity
-                  and (out/"fit/restart.pt").is_file() and old.get("entry_sha") == sha(REPO/(argv[0].replace(".", "/")+".py")))
+                  and (out/"fit/restart.pt").is_file() and old.get("entry_sha") == implementation)
         guard = lock(self.work/".phase12-gpu0.lock") if cuda else nullcontext()
         with guard:
             before = gpu() if cuda else None
@@ -137,7 +141,7 @@ class Lab:
                        status="running", source=revision(), pid=os.getpid(), gpu=before, disk_gib=available,
                        why=reason, start=now(), environment=env, cwd=str(REPO), log=str(logdir/"log"))
             if persist:
-                job["entry_sha"] = sha(REPO/(argv[0].replace(".", "/")+".py"))
+                job["entry_sha"] = implementation
             def flush():
                 write(state, job)
                 write(logdir/"receipt.json", job)

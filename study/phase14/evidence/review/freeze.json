@@ -1,0 +1,492 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-12-24T02:14:00.920546+00:00",
+  "process_python": "/home/dongxianghong/projects/fly2twin_phase14_20261224/../s20_work/method_baselines/environments/pgsr_r0/bin/python",
+  "python_version": "3.11.16",
+  "numpy_version": "1.26.4",
+  "run": "review_freeze_001",
+  "command": "/home/dongxianghong/projects/fly2twin_phase14_20261224/../s20_work/method_baselines/environments/pgsr_r0/bin/python -B -m scripts.phase14.review.freeze ../fly2twin_work/phase14_robot_view/icl/review_freeze_001/receipt.json",
+  "cwd": "/home/dongxianghong/projects/fly2twin_phase14_20261224",
+  "protocol_commit": "fc38e431618cecccac3eb1e7c6f0c00439100447",
+  "list_commit": "ad2e8f1575e945f5dbc33480733384066df66020",
+  "protocol_sha256": "59380d7fac3405566cdbfcf8d966d74e74562d8e7f999a6ba7565773a72b6fbf",
+  "reviewer_code": {
+    "freeze.py": "8f9861af1826a8ade3f45ae63eccce8f47d5e6b21918f33e37ec3ba4900eff77",
+    "published.py": "9ff99db6ac1c542b881f36f2dce81dc1bc4e042a5a4f5f1c662b08759c482a49"
+  },
+  "selected": {
+    "eligible_cells": 194,
+    "build_cells": 181,
+    "sites": 362,
+    "low": {
+      "H": 0,
+      "M36": 36,
+      "M90": 90,
+      "M90_b": 90,
+      "L": 362
+    },
+    "primary_alt_overlap": 25,
+    "gallery_anchors": [
+      65,
+      189,
+      184,
+      168,
+      3,
+      82,
+      154,
+      9,
+      124,
+      30,
+      95,
+      39
+    ]
+  },
+  "old_map_geometry": {
+    "grid_sha256": "71526a9e2908e4b6992ef9d2f8347641d81002ef49914a17e5d75349eed64e17",
+    "footprint_radius_m": 0.134,
+    "margin_m": 0.12071067811865475,
+    "eligible_cells": 194,
+    "lowest_cell_clearance_m": 0.15104385627478406,
+    "transfer_edges": 190,
+    "transfer_distance_m": 10.100609665440999,
+    "exact_worst_transfer_clearance_m": 0.14884271247461878,
+    "exact_route_clearances_m": {
+      "dev0": 0.21599999999999975,
+      "dev1": 0.17748836254345068,
+      "dev2": 0.1670398644698073,
+      "dev3": 0.1630269348055831,
+      "confirm0": 0.15104385627478434,
+      "confirm1": 0.19100000000000017,
+      "confirm2": 0.15729023327258995,
+      "confirm3": 0.15535272592460558,
+      "explore0": 0.1496370920736565,
+      "explore1": 0.24552075042084298
+    }
+  },
+  "geometry": {
+    "bottom_gap_m": 0.2766315238724612,
+    "dev_confirm_gap_m": 0.290946730519523,
+    "dev_confirm_camera_gap_m": 0.3290128519142335,
+    "footprints_overlapping_main": 0,
+    "all_main_pairs": 28,
+    "across_pairs": 16,
+    "unique_xy_rotation_combinations": 558,
+    "nearest_build": {
+      "dev": {
+        "nearest_build_xy_min_median_max_m": [
+          0.0033860512036284944,
+          0.019677429892917223,
+          0.05562451684473102
+        ],
+        "corresponding_rotation_min_median_max_deg": [
+          4.499999999999928,
+          67.5,
+          148.50000000000003
+        ]
+      },
+      "confirm": {
+        "nearest_build_xy_min_median_max_m": [
+          0.0037631461903926775,
+          0.028581095889697865,
+          0.04617875376540956
+        ],
+        "corresponding_rotation_min_median_max_deg": [
+          4.499999999999928,
+          40.49999999999999,
+          112.49999999999997
+        ]
+      }
+    },
+    "by_pair": [
+      {
+        "first": "dev0",
+        "second": "dev1",
+        "base_m": 0.30000000000000004,
+        "camera_m": 0.3154001754238236,
+        "footprint_overlap": false
+      },
+      {
+        "first": "dev0",
+        "second": "dev2",
+        "base_m": 0.2766315238724612,
+        "camera_m": 0.1856605426149863,
+        "footprint_overlap": false
+      },
+      {
+        "first": "dev0",
+        "second": "dev3",
+        "base_m": 0.5273755777432246,
+        "camera_m": 0.42725932137652534,
+        "footprint_overlap": false
+      },
+      {
+        "first": "dev0",
+        "second": "confirm0",
+        "base_m": 0.6546182093403757,
+        "camera_m": 0.6363606572605884,
+        "footprint_overlap": false
+      },
+      {
+        "first": "dev0",
+        "second": "confirm1",
+        "base_m": 0.8941616185008167,
+        "camera_m": 0.8844537537700464,
+        "footprint_overlap": false
+      },
+      {
+        "first": "dev0",
+        "second": "confirm2",
+        "base_m": 1.200354114417908,
+        "camera_m": 1.1376930705111163,
+        "footprint_overlap": false
+      },
+      {
+        "first": "dev0",
+        "second": "confirm3",
+        "base_m": 3.884050720575106,
+        "camera_m": 3.802240032959611,
+        "footprint_overlap": false
+      },
+      {
+        "first": "dev0",
+        "second": "explore0",
+        "base_m": 0.9256003457216294,
+        "camera_m": 0.9032414859976557,
+        "footprint_overlap": false
+      },
+      {
+        "first": "dev0",
+        "second": "explore1",
+        "base_m": 0.4513590588434002,
+        "camera_m": 0.45527010198336637,
+        "footprint_overlap": false
+      },
+      {
+        "first": "dev1",
+        "second": "dev2",
+        "base_m": 0.3233032632065444,
+        "camera_m": 0.33911274611564823,
+        "footprint_overlap": false
+      },
+      {
+        "first": "dev1",
+        "second": "dev3",
+        "base_m": 0.28257742301889593,
+        "camera_m": 0.2247329052496778,
+        "footprint_overlap": false
+      },
+      {
+        "first": "dev1",
+        "second": "confirm0",
+        "base_m": 0.55,
+        "camera_m": 0.5723456124427185,
+        "footprint_overlap": false
+      },
+      {
+        "first": "dev1",
+        "second": "confirm1",
+        "base_m": 0.6363175307973213,
+        "camera_m": 0.665970116752816,
+        "footprint_overlap": false
+      },
+      {
+        "first": "dev1",
+        "second": "confirm2",
+        "base_m": 1.000012499921876,
+        "camera_m": 0.9618329479380129,
+        "footprint_overlap": false
+      },
+      {
+        "first": "dev1",
+        "second": "confirm3",
+        "base_m": 3.875,
+        "camera_m": 3.819547936481812,
+        "footprint_overlap": false
+      },
+      {
+        "first": "dev1",
+        "second": "explore0",
+        "base_m": 0.7595004937457249,
+        "camera_m": 0.7836411269988325,
+        "footprint_overlap": false
+      },
+      {
+        "first": "dev1",
+        "second": "explore1",
+        "base_m": 0.3503212811120673,
+        "camera_m": 0.33265224168680363,
+        "footprint_overlap": false
+      },
+      {
+        "first": "dev2",
+        "second": "dev3",
+        "base_m": 0.32000000000000006,
+        "camera_m": 0.32450224499309493,
+        "footprint_overlap": false
+      },
+      {
+        "first": "dev2",
+        "second": "confirm0",
+        "base_m": 0.35531676008879737,
+        "camera_m": 0.4369170431701369,
+        "footprint_overlap": false
+      },
+      {
+        "first": "dev2",
+        "second": "confirm1",
+        "base_m": 0.6373774391990981,
+        "camera_m": 0.7359953056496213,
+        "footprint_overlap": false
+      },
+      {
+        "first": "dev2",
+        "second": "confirm2",
+        "base_m": 0.90869411795169,
+        "camera_m": 0.9601524172163889,
+        "footprint_overlap": false
+      },
+      {
+        "first": "dev2",
+        "second": "confirm3",
+        "base_m": 3.602530360732578,
+        "camera_m": 3.6098426366634766,
+        "footprint_overlap": false
+      },
+      {
+        "first": "dev2",
+        "second": "explore0",
+        "base_m": 0.6306353938687551,
+        "camera_m": 0.7105963252866727,
+        "footprint_overlap": false
+      },
+      {
+        "first": "dev2",
+        "second": "explore1",
+        "base_m": 0.17219175357722566,
+        "camera_m": 0.28804697419389436,
+        "footprint_overlap": true
+      },
+      {
+        "first": "dev3",
+        "second": "confirm0",
+        "base_m": 0.290946730519523,
+        "camera_m": 0.3290128519142335,
+        "footprint_overlap": false
+      },
+      {
+        "first": "dev3",
+        "second": "confirm1",
+        "base_m": 0.32070235421649146,
+        "camera_m": 0.34944821398993337,
+        "footprint_overlap": false
+      },
+      {
+        "first": "dev3",
+        "second": "confirm2",
+        "base_m": 0.6878408246098802,
+        "camera_m": 0.6376747425131666,
+        "footprint_overlap": false
+      },
+      {
+        "first": "dev3",
+        "second": "confirm3",
+        "base_m": 3.600013888862097,
+        "camera_m": 3.5399769559959,
+        "footprint_overlap": false
+      },
+      {
+        "first": "dev3",
+        "second": "explore0",
+        "base_m": 0.4652751873891406,
+        "camera_m": 0.47579710840599,
+        "footprint_overlap": false
+      },
+      {
+        "first": "dev3",
+        "second": "explore1",
+        "base_m": 0.17966964066107807,
+        "camera_m": 0.11426800476464656,
+        "footprint_overlap": true
+      },
+      {
+        "first": "confirm0",
+        "second": "confirm1",
+        "base_m": 0.3001666203960726,
+        "camera_m": 0.30891369789538764,
+        "footprint_overlap": false
+      },
+      {
+        "first": "confirm0",
+        "second": "confirm2",
+        "base_m": 0.4686149805543992,
+        "camera_m": 0.4182282958888004,
+        "footprint_overlap": false
+      },
+      {
+        "first": "confirm0",
+        "second": "confirm3",
+        "base_m": 3.25,
+        "camera_m": 3.1966985411724704,
+        "footprint_overlap": false
+      },
+      {
+        "first": "confirm0",
+        "second": "explore0",
+        "base_m": 0.18980516325959096,
+        "camera_m": 0.15973303781064985,
+        "footprint_overlap": true
+      },
+      {
+        "first": "confirm0",
+        "second": "explore1",
+        "base_m": 0.14819244245237334,
+        "camera_m": 0.21916218385071293,
+        "footprint_overlap": true
+      },
+      {
+        "first": "confirm1",
+        "second": "confirm2",
+        "base_m": 0.3157530680769389,
+        "camera_m": 0.30211561033742795,
+        "footprint_overlap": false
+      },
+      {
+        "first": "confirm1",
+        "second": "confirm3",
+        "base_m": 3.2707529714119348,
+        "camera_m": 3.3062304437194254,
+        "footprint_overlap": false
+      },
+      {
+        "first": "confirm1",
+        "second": "explore0",
+        "base_m": 0.19448907424325923,
+        "camera_m": 0.30042367977622225,
+        "footprint_overlap": true
+      },
+      {
+        "first": "confirm1",
+        "second": "explore1",
+        "base_m": 0.41104865892008463,
+        "camera_m": 0.4329798357332679,
+        "footprint_overlap": false
+      },
+      {
+        "first": "confirm2",
+        "second": "confirm3",
+        "base_m": 2.9281436098661557,
+        "camera_m": 2.9652386544487594,
+        "footprint_overlap": false
+      },
+      {
+        "first": "confirm2",
+        "second": "explore0",
+        "base_m": 0.17492855684535888,
+        "camera_m": 0.14460758118349154,
+        "footprint_overlap": true
+      },
+      {
+        "first": "confirm2",
+        "second": "explore1",
+        "base_m": 0.683656346419749,
+        "camera_m": 0.6747720389259083,
+        "footprint_overlap": false
+      },
+      {
+        "first": "confirm3",
+        "second": "explore0",
+        "base_m": 3.0450328405454017,
+        "camera_m": 3.0107291414351174,
+        "footprint_overlap": false
+      },
+      {
+        "first": "confirm3",
+        "second": "explore1",
+        "base_m": 3.469,
+        "camera_m": 3.466370524489368,
+        "footprint_overlap": false
+      },
+      {
+        "first": "explore0",
+        "second": "explore1",
+        "base_m": 0.4089645461406159,
+        "camera_m": 0.4533721187943729,
+        "footprint_overlap": false
+      }
+    ]
+  },
+  "process_reads": {
+    "proposal": {
+      "successful_input_opens": [
+        "/home/dongxianghong/projects/fly2twin_phase14_20261224/study/phase14/protocol.md",
+        "/home/dongxianghong/projects/fly2twin_work/phase13_real2sim/icl/run_001/A/scene/costmap.npz",
+        "/home/dongxianghong/projects/fly2twin_work/phase13_real2sim/icl/run_001/A/scene/model.json"
+      ],
+      "trace_sha256": "b94368a55661575e453c7cd45d6343fc3c5b7454d26e7d5dd85a430fa063a900",
+      "opened_code_files": 25,
+      "started": "2026-12-24T02:08:02+00:00",
+      "ended": "2026-12-24T02:08:04+00:00",
+      "matches_frozen_code": true,
+      "elapsed_s": 1.8394386330619454,
+      "rss_kib": 461872
+    },
+    "check": {
+      "successful_input_opens": [
+        "/home/dongxianghong/projects/fly2twin_work/phase13_real2sim/icl/reference_001/raw/living-room.mtl",
+        "/home/dongxianghong/projects/fly2twin_work/phase13_real2sim/icl/reference_001/raw/living-room.obj",
+        "/home/dongxianghong/projects/fly2twin_work/phase13_real2sim/icl/run_001/survey/world.json",
+        "/home/dongxianghong/projects/fly2twin_work/phase13_real2sim/physical/run_001/official_pov_001/living_room_code.tgz",
+        "/home/dongxianghong/projects/fly2twin_work/phase14_robot_view/icl/main_001/proposal/candidates.json"
+      ],
+      "trace_sha256": "32a1f4548d6ff0ae77180f43102cf610297872658aa143358317a7886d2bc246",
+      "opened_code_files": 4,
+      "started": "2026-12-24T02:08:04+00:00",
+      "ended": "2026-12-24T02:08:10+00:00",
+      "matches_frozen_code": true,
+      "elapsed_s": 6.131732151843607,
+      "rss_kib": 412444
+    },
+    "lists": {
+      "successful_input_opens": [
+        "/home/dongxianghong/projects/fly2twin_work/phase13_real2sim/icl/run_001/A/scene/costmap.npz",
+        "/home/dongxianghong/projects/fly2twin_work/phase13_real2sim/icl/run_001/A/scene/model.json",
+        "/home/dongxianghong/projects/fly2twin_work/phase14_robot_view/icl/main_001/check/data/manifest.json",
+        "/home/dongxianghong/projects/fly2twin_work/phase14_robot_view/icl/main_001/proposal/candidates.json",
+        "/home/dongxianghong/projects/fly2twin_work/phase14_robot_view/icl/main_001/proposal/proposal.json"
+      ],
+      "trace_sha256": "7a7048ccf450d91fdc9d67087ad86fa7339d19d786ccab0b07ae5e74a52dea52",
+      "opened_code_files": 25,
+      "started": "2026-12-24T02:09:19+00:00",
+      "ended": "2026-12-24T02:09:21+00:00",
+      "matches_frozen_code": true,
+      "elapsed_s": 1.7069852091372013,
+      "rss_kib": 458868
+    }
+  },
+  "ray": {
+    "frame": "published_1",
+    "pixel_uv": [
+      157,
+      361
+    ],
+    "xyz_obj_m": [
+      -2.42507205,
+      0.6721613960231909,
+      -1.9133324858429508
+    ],
+    "obj_z_m": 3.3391747317602336,
+    "sensor_z_m": 3.339174509048462,
+    "published_z_m": 3.347,
+    "obj_range_m": 3.6243689495978173,
+    "origin_residual_m": 0.0,
+    "ray_direction_residual": 4.2970781954442685e-09,
+    "source": "depth/1.png",
+    "obj_line": 103856,
+    "material": "room_wall1",
+    "hit_polygon_vertices": 4,
+    "fan_u": 0.7811195421240719,
+    "fan_v": 0.21562693040927636,
+    "interpretation": "One off-axis pixel, first published camera. OBJ polygons use fan triangulation."
+  },
+  "ended_utc": "2026-12-24T02:14:01.454968+00:00"
+}

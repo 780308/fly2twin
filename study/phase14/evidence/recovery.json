@@ -1,0 +1,79 @@
+{
+  "status": "PASS",
+  "source": "/home/dongxianghong/projects/fly2twin_work/phase14_robot_view/icl/main_001",
+  "copy": "/home/dongxianghong/projects/fly2twin_work/phase14_robot_view/icl/recovery_001",
+  "copied_hashes": {
+    "inputs/H": "e375e78b6114af13ae4ebeb80ecfb910a2cc59a97a313987bf063de63fa85824",
+    "rig": "67b65640634274cecf4746d3b9ae5db25f1f4ae679e7eed6511e76858bcbd27e",
+    "lists/dev_low.json": "2a98b12a807a55e8e4c891a165826b789d7cccd27e5b907dfcc4a351d4b2a2e4",
+    "capture/dev/data": "aabb0daec9a5902e1e360839f2696f79c57ccff453396cb333ac6f2cc0fa156b"
+  },
+  "wall_s": 81.22760874405503,
+  "parent_pid": 2072519,
+  "worker_pid": 2073135,
+  "parent_exit": 1,
+  "termination": "SIGTERM after 20 of 40 private low dev views",
+  "first_attempt": "1798078756052331916",
+  "score_exit": 143,
+  "prior_stages": {
+    "build/H": {
+      "product": "664ad5a94a3a9070378839610618690c6a2c9a04a4069e1fb65f8290611aea7a",
+      "state": "84175aff1db680dc3f15c8ce1fe8b15ffc886a8b28a6eb2f1a89ad5dff2c8f8e",
+      "mtime_ns": 1798078793293590074
+    },
+    "package/H": {
+      "product": "c35873710176d7f42e1d03cb8cea2f41e8e09211a5431ae6ea094e6814339b3a",
+      "state": "5aed5eb92823d099b47231c1436f35bdd89f4907b142156ab60bbef32596b59c",
+      "mtime_ns": 1798078794939845848
+    },
+    "validate/H": {
+      "product": "620b8041bdacaebd38ac1c9ff8b4ee557810d872c74915a25a8e9c4067c72ab3",
+      "state": "244111374a121aa8a9ec9071a64e1c308e811d8b432dfbf040345db5e5edfe37",
+      "mtime_ns": 1798078798471320934
+    },
+    "observe/H": {
+      "product": "65d3b30ff871124c46075810f907e41f11fcfd7fe7ab9959605b70d68ce2203b",
+      "state": "f0c2a8bc8bb18f1318c039269fd8fa94a306f48b7417e309f9c37c92b2ff8e3c",
+      "mtime_ns": 1798078801665698106
+    }
+  },
+  "interrupted_verify": "score/H: incomplete",
+  "resumed": {
+    "reused": [
+      "build/H",
+      "package/H",
+      "validate/H",
+      "observe/H"
+    ],
+    "computed": [
+      "score/H"
+    ],
+    "attempt": "1798078812300252888"
+  },
+  "corrupted_verify": "score/H: output changed: frames.csv",
+  "byte_restored": {
+    "reused": [
+      "build/H",
+      "package/H",
+      "validate/H",
+      "observe/H"
+    ],
+    "computed": [
+      "score/H"
+    ],
+    "attempt": "1798078824972274282"
+  },
+  "final_verify": {
+    "reused": [
+      "build/H",
+      "package/H",
+      "validate/H",
+      "observe/H",
+      "score/H"
+    ],
+    "computed": [],
+    "attempt": "1798078836268261037"
+  },
+  "independent_score_sha256": "928be82d33de3ca9b84af927636db853b691d217bac797a0ad9adf66b348219d",
+  "original_unchanged": true
+}

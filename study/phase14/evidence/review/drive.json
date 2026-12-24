@@ -1,0 +1,41 @@
+{
+  "status": "PASS",
+  "run": "drive_001",
+  "checked_utc": "2026-12-24T02:18:03.057220+00:00",
+  "cwd": "/home/dongxianghong/projects/fly2twin_phase14_20261224",
+  "command": "/home/dongxianghong/projects/fly2twin_phase14_20261224/../s20_work/method_baselines/environments/pgsr_r0/bin/python -B -m scripts.phase14.review.drive ../fly2twin_work/phase14_robot_view/icl/review_dev_001/drive.json",
+  "python": "3.11.16",
+  "repo_revision": "df6ff40d99681c3dacaa0a5a999b3e273f42fc9c",
+  "reviewer_sha256": "d5338092cb32b711d0cf1adbdb0d4135b66b72193a521de33867f066eca5a5d5",
+  "original_world": "/home/dongxianghong/projects/fly2twin_work/phase13_real2sim/icl/run_001/A/scene",
+  "physical_report_scene_label": "tum",
+  "case_id": "tum_patrol",
+  "provenance_note": "Legacy tum/tum_patrol labels. All loaded dependency identities verify against the ICL package.",
+  "asset_hash_checks": 14,
+  "hashes": {
+    "trajectory_tum_patrol.csv": "ceaa6e4144232cdd3fc6ce084a7cffeeeae4b4c07fca3c7c711bbba291170260",
+    "contacts_tum_patrol.csv": "42cb6f88ec7444dcfd3fcd57eef6b2aefa6651792311c0d4145e752a035b52d9",
+    "rigid_link_poses.jsonl": "ff3fb1171fef119ffb34d182af12eba2de43a2b6aecfe906a671d83a8c4430c1",
+    "events.json": "8d60064c1067ff32d3fbea106fba65d17fa90c249822593ec88ec92e47e073a4",
+    "case_spec.json": "23af167298749dc44f4318c2e61b9528e04b4cfba21bcbc05b5395bf295e2a9d"
+  },
+  "drives": 1,
+  "clock_hz": 120,
+  "sampled_ticks": 2094,
+  "supported_nonsettling": 1973,
+  "nonsettling": 1973,
+  "contact_kind": {
+    "ground": 27538
+  },
+  "events": [
+    "waypoint_reached",
+    "final_stop"
+  ],
+  "travelled_xy_m": 1.4011198207722546,
+  "end_error_m": 0.01596307319858632,
+  "observed_min_guard_clearance_m": 0.16378329115215207,
+  "last_half_second_peak_planar_speed_m_s": 0.002183927371432318,
+  "last_half_second_peak_yaw_rad_s": 0.011762158945202827,
+  "camera_replays": 9,
+  "maximum_camera_matrix_residual": 0.0
+}

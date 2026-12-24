@@ -1,0 +1,275 @@
+{
+  "status": "PASS",
+  "run": "review_dev_001",
+  "started_utc": "2026-12-24T02:16:29.927604+00:00",
+  "cpu_only": true,
+  "source_revision": "8ea42bd15d3aecbaa22571daaf4cc5482b90a29a",
+  "command": "/home/dongxianghong/projects/fly2twin_phase14_20261224/../s20_work/method_baselines/environments/pgsr_r0/bin/python -B -m scripts.phase14.review.development ../fly2twin_work/phase14_robot_view/icl/review_dev_001/receipt.json",
+  "reviewer_sha256": "16dbcd509fea640cbb67db21060caa0d1daba26b6569d6c92a01a83ba1150bfe",
+  "python": "3.11.16",
+  "usd": [
+    0,
+    25,
+    11
+  ],
+  "cwd": "/home/dongxianghong/projects/fly2twin_phase14_20261224",
+  "H": {
+    "valid": 99885983,
+    "integrated": 99885902,
+    "effective_frames": 347,
+    "atlas_slots": 102,
+    "low_slots": 0,
+    "physical_prims": 20,
+    "scaffold_files": 11,
+    "atlas_sha256": "120fd8b4bee209a4c483419d2f717a82bf7457790c421c6ae87182d7023fefb3",
+    "mesh_sha256": "0ccdf9213df52db91c6e1d9e057a32dbb26ba94403d965b14f16bfcc2adda380",
+    "compose_layers": [
+      "burger_dynamics.usda",
+      "dynamic_scene.usdc",
+      "measured_collision.usdc",
+      "robot_visual.usdc",
+      "route_overlay.usdc",
+      "scene.usda",
+      "survey_visual.usdc"
+    ],
+    "streams": {
+      "dev": {
+        "length": 160,
+        "requests_sha256": "7e0d4711eac9e70958e0d36d42e8f993633cc63e316b76b7a6187baf6a818377"
+      },
+      "gallery": {
+        "length": 96,
+        "requests_sha256": "cb6a7e05dc02c9c1a283e4fdd16753501dcc072a3cd7d3d546a0ce1661333ed1"
+      },
+      "motion": {
+        "length": 9,
+        "requests_sha256": "92857d63cd1d123f8cfaf5d91214cd65e722c0d3f1013cde831512d4da826fdf"
+      }
+    },
+    "stages": {
+      "inputs/H": {
+        "trace_sha256": "d05cde2cd5a0b88926e693a92b9e4abb673975eff4b2b9039637c4bd9be07b3f",
+        "opened_inputs": 727,
+        "seconds": 0.3860304830595851,
+        "peak_rss_kib": 26888,
+        "source_revision": "05a307a5e317bcdf712180fe9fdd35bd85a5da22",
+        "actual_code_sha256": "48cbf7f9b40a2c6fdccf82c67f23fa0c7b0017437206813befbbee47f5e2d83e",
+        "input_mounts": [
+          "capture/build/data",
+          "lists/build.json",
+          "lists/groups.json"
+        ],
+        "end": "2026-12-24T02:11:26+00:00"
+      },
+      "build/H": {
+        "trace_sha256": "cb9f8e616282b8c577fd55edea94bb852ba949c3ce7d8a1650959bd1a02ccbd4",
+        "opened_inputs": 725,
+        "seconds": 32.632727371528745,
+        "peak_rss_kib": 1029188,
+        "source_revision": "05a307a5e317bcdf712180fe9fdd35bd85a5da22",
+        "actual_code_sha256": "b9977b87b97d0bd8e213ef022e492135bc5659c03dbce6937567ca4b0e401ac0",
+        "input_mounts": [
+          "inputs/H"
+        ],
+        "end": "2026-12-24T02:11:59+00:00"
+      },
+      "package/H": {
+        "trace_sha256": "b0da9d341b60f3d4a66651a829385f11a771605e867139d53b3690415c83569e",
+        "opened_inputs": 16,
+        "seconds": 1.4738975428044796,
+        "peak_rss_kib": 450076,
+        "source_revision": "05a307a5e317bcdf712180fe9fdd35bd85a5da22",
+        "actual_code_sha256": "8cce4a3d8f449e0d3df6a43285591c55dda79827b83191634a783d9047c30205",
+        "input_mounts": [
+          "build/H",
+          "rig"
+        ],
+        "end": "2026-12-24T02:12:00+00:00"
+      },
+      "validate/H": {
+        "trace_sha256": "e41fc4b95940d8b016ccebe8ee6d50b416efe54e9ade8fc541a6959b4189fd2c",
+        "opened_inputs": 126,
+        "seconds": 3.382354725152254,
+        "peak_rss_kib": 779704,
+        "source_revision": "05a307a5e317bcdf712180fe9fdd35bd85a5da22",
+        "actual_code_sha256": "8cce4a3d8f449e0d3df6a43285591c55dda79827b83191634a783d9047c30205",
+        "input_mounts": [
+          "build/H",
+          "inputs/H",
+          "package/H/scene",
+          "rig"
+        ],
+        "end": "2026-12-24T02:12:04+00:00"
+      },
+      "observe/dev/A_H": {
+        "trace_sha256": "97d326208047f393b4d9e6f1fa5af7d061baff053d208b5da4907440abbe23c5",
+        "opened_inputs": 13,
+        "seconds": 15.642079895362258,
+        "peak_rss_kib": 712128,
+        "source_revision": "05a307a5e317bcdf712180fe9fdd35bd85a5da22",
+        "actual_code_sha256": "3fdab9b1dc3af0d04adfe928576db9aad56b3e1cf985dfa22931bc4d56046ce6",
+        "input_mounts": [
+          "package/H/scene",
+          "lists/dev.json",
+          "lists/gallery_low.json",
+          "rig/motion.json",
+          "lists/gallery_high.json"
+        ],
+        "end": "2026-12-24T02:12:19+00:00"
+      }
+    }
+  },
+  "M90": {
+    "valid": 94627385,
+    "integrated": 94627307,
+    "effective_frames": 347,
+    "atlas_slots": 102,
+    "low_slots": 43,
+    "physical_prims": 20,
+    "scaffold_files": 11,
+    "atlas_sha256": "aa2d2ba36f0c4fcac5d5421e63db86d89d746dc5cd9948e3241c525ef14840e6",
+    "mesh_sha256": "b1cf3d7e14db9b4c555a507fed2137c577c5adb5b39e0e016f8ca41c1a6c7367",
+    "compose_layers": [
+      "burger_dynamics.usda",
+      "dynamic_scene.usdc",
+      "measured_collision.usdc",
+      "robot_visual.usdc",
+      "route_overlay.usdc",
+      "scene.usda",
+      "survey_visual.usdc"
+    ],
+    "streams": {
+      "dev": {
+        "length": 160,
+        "requests_sha256": "7e0d4711eac9e70958e0d36d42e8f993633cc63e316b76b7a6187baf6a818377"
+      },
+      "gallery": {
+        "length": 96,
+        "requests_sha256": "cb6a7e05dc02c9c1a283e4fdd16753501dcc072a3cd7d3d546a0ce1661333ed1"
+      },
+      "motion": {
+        "length": 9,
+        "requests_sha256": "92857d63cd1d123f8cfaf5d91214cd65e722c0d3f1013cde831512d4da826fdf"
+      }
+    },
+    "stages": {
+      "inputs/M90": {
+        "trace_sha256": "b91c4eb1afe6de09430745d3347f5285114ba4289acb724e43256127254f7401",
+        "opened_inputs": 727,
+        "seconds": 0.4030644427984953,
+        "peak_rss_kib": 26568,
+        "source_revision": "05a307a5e317bcdf712180fe9fdd35bd85a5da22",
+        "actual_code_sha256": "48cbf7f9b40a2c6fdccf82c67f23fa0c7b0017437206813befbbee47f5e2d83e",
+        "input_mounts": [
+          "capture/build/data",
+          "lists/build.json",
+          "lists/groups.json"
+        ],
+        "end": "2026-12-24T02:13:05+00:00"
+      },
+      "build/M90": {
+        "trace_sha256": "a57b4d853c16773ac82e87c396f0423efa19e8a3f409a22f0521c9edcbcd2cb4",
+        "opened_inputs": 725,
+        "seconds": 26.688730747438967,
+        "peak_rss_kib": 1117492,
+        "source_revision": "05a307a5e317bcdf712180fe9fdd35bd85a5da22",
+        "actual_code_sha256": "b9977b87b97d0bd8e213ef022e492135bc5659c03dbce6937567ca4b0e401ac0",
+        "input_mounts": [
+          "inputs/M90"
+        ],
+        "end": "2026-12-24T02:13:32+00:00"
+      },
+      "package/M90": {
+        "trace_sha256": "26dc8f90d9e2586506972d2985c5fedbea1b13d8495e92c89c383d8d77f6ccba",
+        "opened_inputs": 16,
+        "seconds": 1.4897320428863168,
+        "peak_rss_kib": 454696,
+        "source_revision": "05a307a5e317bcdf712180fe9fdd35bd85a5da22",
+        "actual_code_sha256": "8cce4a3d8f449e0d3df6a43285591c55dda79827b83191634a783d9047c30205",
+        "input_mounts": [
+          "build/M90",
+          "rig"
+        ],
+        "end": "2026-12-24T02:13:33+00:00"
+      },
+      "validate/M90": {
+        "trace_sha256": "7194e3731e657663a915394fd1344bf150c55974254d0becca0395b8c5211b89",
+        "opened_inputs": 126,
+        "seconds": 3.476809287443757,
+        "peak_rss_kib": 787584,
+        "source_revision": "05a307a5e317bcdf712180fe9fdd35bd85a5da22",
+        "actual_code_sha256": "8cce4a3d8f449e0d3df6a43285591c55dda79827b83191634a783d9047c30205",
+        "input_mounts": [
+          "build/M90",
+          "inputs/M90",
+          "package/M90/scene",
+          "rig"
+        ],
+        "end": "2026-12-24T02:13:37+00:00"
+      },
+      "observe/dev/A_M90": {
+        "trace_sha256": "2a5016c69161b5d9112c65dffb56c946f1b580986c04aa42496364ac8eadda9b",
+        "opened_inputs": 12,
+        "seconds": 23.209719692356884,
+        "peak_rss_kib": 716480,
+        "source_revision": "05a307a5e317bcdf712180fe9fdd35bd85a5da22",
+        "actual_code_sha256": "3fdab9b1dc3af0d04adfe928576db9aad56b3e1cf985dfa22931bc4d56046ce6",
+        "input_mounts": [
+          "package/M90/scene",
+          "lists/dev.json",
+          "lists/gallery_low.json",
+          "rig/motion.json"
+        ],
+        "end": "2026-12-24T02:14:00+00:00"
+      }
+    }
+  },
+  "common_rgbd_pairs_byte_identical": 272,
+  "sample": {
+    "id": "dev0_00_h018",
+    "query_sha256": "e1fc7a72e784bbe496b7552bcb70c797d6f988a19e5425ba6f4c30de201587d6",
+    "weights_sha256": "7be5be791159472b1fbf3c69796f7cb30dca7ad8466c2df70058c37116cdee02",
+    "released_candidates": 96,
+    "available": 93,
+    "eligible": [
+      "g007_h018",
+      "g039_h018",
+      "g063_h018",
+      "g079_h018"
+    ],
+    "top5": [
+      "g027_h018",
+      "g051_h018",
+      "g090_h018",
+      "g002_h018",
+      "g066_h018"
+    ],
+    "top1_m_deg": [
+      0.9471727437043446,
+      171.00000000000003
+    ],
+    "top5_scores": [
+      0.5435172319412231,
+      0.5063144564628601,
+      0.5017136335372925,
+      0.4900307059288025,
+      0.4842139184474945
+    ],
+    "max_cosine_delta": 5.960464477539063e-08,
+    "top1": false,
+    "top5_hit": false,
+    "mutual_sift_matches": [
+      1,
+      2,
+      1,
+      0,
+      1
+    ],
+    "pnp": "NO_VERIFIED_POSE",
+    "sealed_before_pose_lookup": true,
+    "torch": "2.7.0+cu128",
+    "opencv": "4.11.0"
+  },
+  "ended_utc": "2026-12-24T02:16:35.801062+00:00",
+  "elapsed_s": 5.873634051531553
+}
