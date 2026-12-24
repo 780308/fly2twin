@@ -1,0 +1,33 @@
+{
+  "scene": "icl",
+  "group": "P",
+  "seconds": {
+    "inspect": 0.04832859057933092,
+    "fuse": 0.6288371728733182,
+    "layout": 1.8624610686674714
+  },
+  "input_sha256": "d1824e338cf38a52e6fe74621bec13fd2b1998e4c69ec295ae54b44f1ed9df8e",
+  "geometry": {
+    "triangles": 255006,
+    "colored_points": 61613,
+    "tsdf_voxel_m": 0.025,
+    "tsdf_truncation_m": 0.08,
+    "inspection": "all cameras, self-consistency only",
+    "integrated_calls": 24,
+    "self_check_frames": 23,
+    "coverage": 0.9542599820879032,
+    "p50_m": 0.0003479699134826819,
+    "p90_m": 0.005284667663574452,
+    "gate": "PASS"
+  },
+  "total_m2": 69.02756404865642,
+  "observed_m2": 64.72695736347252,
+  "assigned_m2": 64.72695736347252,
+  "atlas_slots": 24,
+  "low_slots": 12,
+  "low_area_m2": 19.212328164652227,
+  "effective_frames": 23,
+  "input_frames": 24,
+  "valid_pixels": 5734737,
+  "effective_pixels": 5734737
+}

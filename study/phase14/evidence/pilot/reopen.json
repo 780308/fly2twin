@@ -1,0 +1,29 @@
+{
+  "status": "PASS",
+  "group": "P",
+  "model": "0618ee298107acecc0d9a6f7ad48c50aaf56edc961868f1be280758eca00009c",
+  "atlas": "fb0a74f51e038f4062c5f0669bd7cbc0b5b70a398d62cb3fa6a4b4214995c5ed",
+  "slots": 24,
+  "layout": "1ef10fa7ee44d3b719b1096ec7a24a0673c5b1cbfb7479f01d28746a6b59cfeb",
+  "shader": "/World/Looks/SurveyTexture",
+  "rig_sha256": "ad63538628f3ebddf6942a951bbdf96060760279ce1d9c34295e38b993b7b83d",
+  "physics": "97a297cfd1c0979148bb2a9077f7919a5836cd90a742078b2cc5e6f964e6eea8",
+  "dependencies": {
+    "scene.usda": "12948010caaaa175e7033a11d35d3c15c64a138e224bdb8a74ee359e7ad4d2cd",
+    "burger_dynamics.usda": "929e0180f277ca0950b03cad22796fbb888065157166cf93825e5430b1f732bc",
+    "dynamic_scene.usdc": "985f8f9d8e074d972f96e91906db1d84c257ac21906bce51dd2978baf827eded",
+    "measured_collision.usdc": "0433acd8c5286165fb8cc20dccab4b9fc3bd6342509edc22254f11a7745ca3b9",
+    "robot_visual.usdc": "43293991069e044b165997efc91b195f5e16eb621ddfea885ba9e4f4db4df6cc",
+    "route_overlay.usdc": "341aa4818e041324ccd1f16bc6c7797e15d907957d30f5b24e2ed9fca0e076dd",
+    "survey_visual.usdc": "1cf1908c7bb2e18958723333a7d59ffd06c6670a6b75164d580b2b938c78560e",
+    "appearance.png": "fb0a74f51e038f4062c5f0669bd7cbc0b5b70a398d62cb3fa6a4b4214995c5ed"
+  },
+  "physical_prims": 20,
+  "trajectory": "ceaa6e4144232cdd3fc6ce084a7cffeeeae4b4c07fca3c7c711bbba291170260",
+  "motion": "92857d63cd1d123f8cfaf5d91214cd65e722c0d3f1013cde831512d4da826fdf",
+  "world": "aaf9034c569b522d09bdf1f6f135c8c36ee0fe325febeab714e943a5318ea00a",
+  "elapsed_s": 12.984079354442656,
+  "load_s": 12.335574987344444,
+  "first_s": 0.09247310645878315,
+  "valid": 275056
+}

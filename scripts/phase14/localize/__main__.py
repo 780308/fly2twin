@@ -245,7 +245,7 @@ def evaluate(args):
     out.mkdir(parents=True)
     audit = {
         "schema": SCHEMA, "command": [sys.executable, "-B", "-m", "scripts.phase14.localize", *sys.argv[1:]],
-        "revision": revision(), "pid": os.getpid(), "start_utc": now(), "cwd": str(Path.cwd()),
+        "revision": ({"head": os.environ["PHASE14_COMMIT"]} if "PHASE14_COMMIT" in os.environ else revision()), "pid": os.getpid(), "start_utc": now(), "cwd": str(Path.cwd()),
         "parent_package_versions": package_versions(),
         "inputs": {key: str(getattr(args, key).resolve())
                    for key in ("gallery", "query", "gallery_poses", "query_poses")},

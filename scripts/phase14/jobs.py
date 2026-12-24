@@ -127,10 +127,9 @@ class Lab:
                             "XDG_CACHE_HOME", "MPLCONFIGDIR", "CUDA_CACHE_PATH", "TORCH_HOME",
                             "TORCH_EXTENSIONS_DIR", "TORCH_CUDA_ARCH_LIST", "PYTORCH_CUDA_ALLOC_CONF",
                             "MAX_JOBS", "CUDA_HOME", "CUDA_VISIBLE_DEVICES", "CPATH", "LD_LIBRARY_PATH", "LIBRARY_PATH")}
-            env.update(HOME="/tmp", TMPDIR="/tmp", PYTHONNOUSERSITE="1", LC_ALL="C.UTF-8",
+            env.update(PHASE14_COMMIT=revision()["head"], HOME="/tmp", TMPDIR="/tmp", PYTHONNOUSERSITE="1", LC_ALL="C.UTF-8",
                        PXR_WORK_THREAD_LIMIT="3", PYTHONDONTWRITEBYTECODE="1", OPENCV_IO_ENABLE_OPENEXR="1")
             if cuda:
-                env["PHASE14_COMMIT"] = revision()["head"]
                 ext = logdir/"extensions"
                 shutil.copytree(cfg["extensions"], ext)
                 cmd[cmd.index("--chdir"):cmd.index("--chdir")] = ["--bind", str(ext), "/tmp/extensions"]

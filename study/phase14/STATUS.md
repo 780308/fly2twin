@@ -11,3 +11,7 @@
 - `preflight_001` 取得四条远端分支基线。核实 server.json、容器、本地 VR-Robo 与 ICL 的对象、材质和发布包。无克隆。
 - `regression_001/002` 的旧分数与候选见 [历史复算](evidence/baseline.json)。fr3 的车载九帧分别有 0、4、9 个机位满足三维距离、XY 距离、旋转单项，两种距离各自合取旋转均为 0。无车载实拍定位得分。
 - `drive_001` 同一受保护路线真实执行一次，[重读记录](evidence/drive.json)。真值位姿闭环，视觉为离线请求。`pilot_sensor_001` 专用高低小样共 62 帧，均通过机位检查。
+
+- [高低配对校准](evidence/sensor/README.md)与[RGB、光轴深度图](evidence/sensor/high_low_calibration.jpg)复核完成。旧 EXR 版本差异、V 翻转负控、地面点及 198 条独立射线均有记录。[实拍可行性](evidence/real.json)另记。
+- `pilot_001` 从 24 个配对点各选一档，另有 6 张查询、8 张图库。首次 `pilot_build_001` 遇整帧在 0.5 m 内，旧检查因缺比较点中止。两高度 p004 均是 307,200 个近点。保留全部输入，将第十四阶段训练侧检查扩至全部相机并列出零贡献，原程序和数值门保留。`pilot_build_002` 通过。初版外层计时只得到沙盒启动器的 RSS，`003` 改为同时记录内部工作进程后复跑。
+- [小样计时与任务](evidence/pilot/times.json) · [实际融合](evidence/pilot/audit.json) · [挂载核验](evidence/pilot/reopen.json) · [逐帧评分](evidence/pilot/frames.csv)。`pilot_pack_001/render_001/task_001/score_001` 均完成。以下正式结果不合并该批或此前任一回归。

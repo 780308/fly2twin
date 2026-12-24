@@ -1,0 +1,170 @@
+{
+  "build/P.json": {
+    "attempt": "1798077605089146967",
+    "product": "4812bf34df0d76e97c50a43a764400a3061a7e4fcfe098b601993cdcaa794bcd",
+    "start": "2026-12-24T02:00:05+00:00",
+    "seconds": 3.7953052036464214,
+    "peak_rss_kib": 716088,
+    "worker_cpu_s": 4.03,
+    "read_count": 49,
+    "exit": 0
+  },
+  "inputs/P.json": {
+    "attempt": "1798077605089146967",
+    "product": "8e52065549bb8a10365062c54ecbff4f6561fba324e095bdb8ea4f8971505eff",
+    "start": "2026-12-24T02:00:05+00:00",
+    "seconds": 0.07929669599980116,
+    "peak_rss_kib": 18176,
+    "worker_cpu_s": 0.03,
+    "read_count": 51,
+    "exit": 0
+  },
+  "local/A_P.json": {
+    "attempt": "1798077747226599799",
+    "product": "5b2bf8410cfe38a81b241d79ddae0109f3436d31cb49c94d93b22389a4373939",
+    "start": "2026-12-24T02:02:27+00:00",
+    "seconds": 2.7214486775919795,
+    "peak_rss_kib": 1099792,
+    "worker_cpu_s": 3.09,
+    "read_count": 21,
+    "exit": 0
+  },
+  "observe/A_P.json": {
+    "attempt": "1798077723574137380",
+    "product": "27a198ad8a7af9c3bdb48f8c81d631c99a9067497802bf6e64e8f4acdff70173",
+    "start": "2026-12-24T02:02:03+00:00",
+    "seconds": 5.952101484872401,
+    "peak_rss_kib": 698292,
+    "worker_cpu_s": 6.140000000000001,
+    "read_count": 12,
+    "exit": 0
+  },
+  "package/P.json": {
+    "attempt": "1798077667542630704",
+    "product": "b10b26e33d062fbc36fc8bbd3178c4babbf82d70033903c86398337fe97f3960",
+    "start": "2026-12-24T02:01:09+00:00",
+    "seconds": 1.4526246134191751,
+    "peak_rss_kib": 443160,
+    "worker_cpu_s": 1.1400000000000001,
+    "read_count": 16,
+    "exit": 0
+  },
+  "rig.json": {
+    "attempt": "1798077667542630704",
+    "product": "8527ee6b716d8661394e1c5f1f456228a0c5e6bfaba3ac7ec4001609642b9dd1",
+    "start": "2026-12-24T02:01:07+00:00",
+    "seconds": 1.8143734745681286,
+    "peak_rss_kib": 521856,
+    "worker_cpu_s": 1.48,
+    "read_count": 24,
+    "exit": 0
+  },
+  "score/A_P.json": {
+    "attempt": "1798077822454803128",
+    "product": "fbca6651993f858a077fac73b25b44bfcaeb3572fad6820ee170618c6e841a44",
+    "start": "2026-12-24T02:03:42+00:00",
+    "seconds": 9.306075266562402,
+    "peak_rss_kib": 1203676,
+    "worker_cpu_s": 7.18,
+    "read_count": 27,
+    "exit": 0
+  },
+  "validate/P.json": {
+    "attempt": "1798077667542630704",
+    "product": "e7fc294685d699efd6056f4af55e9a14017cd7d77b4db127adcd756e538b49ca",
+    "start": "2026-12-24T02:01:10+00:00",
+    "seconds": 14.30783767811954,
+    "peak_rss_kib": 762760,
+    "worker_cpu_s": 14.03,
+    "read_count": 48,
+    "exit": 0
+  },
+  "coarse": {
+    "top1": {
+      "hits": 2,
+      "n": 3,
+      "rate": 0.6666666666666666
+    },
+    "top5": {
+      "hits": 3,
+      "n": 3,
+      "rate": 1.0
+    },
+    "failures": 1,
+    "no_result": 0,
+    "translation_m": {
+      "n": 3,
+      "p50": 0.05908747002734424,
+      "p90": 0.08212837653541354
+    },
+    "rotation_deg": {
+      "n": 3,
+      "p50": 16.99999999999999,
+      "p90": 66.60000000000001
+    },
+    "no_geometric_candidate": 0,
+    "no_available_geometric_candidate": 0,
+    "query_rgb_status": {
+      "PASS": 3
+    },
+    "randomized_top1": {
+      "hits": 2,
+      "n": 3,
+      "rate": 0.6666666666666666
+    },
+    "randomized_top5": {
+      "hits": 3,
+      "n": 3,
+      "rate": 1.0
+    },
+    "randomized_expected_top1_hits": 0.625,
+    "randomized_expected_top5_hits": 2.4107142857142856
+  },
+  "pnp": {
+    "hit": {
+      "hits": 1,
+      "n": 3,
+      "rate": 0.3333333333333333
+    },
+    "solved": {
+      "hits": 1,
+      "n": 3,
+      "rate": 0.3333333333333333
+    },
+    "status": {
+      "SOLVED": 1,
+      "NO_VERIFIED_POSE": 2
+    },
+    "attempt_status": {
+      "SOLVED": 2,
+      "INSUFFICIENT_MATCHES": 13
+    },
+    "translation_m": {
+      "n": 1,
+      "p50": 0.03516569947319331,
+      "p90": 0.03516569947319331
+    },
+    "rotation_deg": {
+      "n": 1,
+      "p50": 0.3557435234873043,
+      "p90": 0.3557435234873043
+    }
+  },
+  "sensor": {
+    "seconds": 6.3097141003236175,
+    "peak_rss_kib": 527780,
+    "pid": 2062897,
+    "started_utc": "2026-12-24T01:55:24.825373+00:00",
+    "source_sha256": {
+      "living-room.obj": "510a92993ee7c87bbfe829334a0655860768b6a609439b55e2588f71aa75d968",
+      "living-room.mtl": "d8fb3bee1f554e80603c41d70a228f4765bf8ce298642f540b0e7c48e4dc6d68",
+      "living_room_code.tgz": "62f7ccf45ad1605c44eeae0144d0b9a40866474a86fff1cf26bb15ea7651d00b",
+      "world.json": "aaf9034c569b522d09bdf1f6f135c8c36ee0fe325febeab714e943a5318ea00a"
+    },
+    "entrypoint_sha256": {
+      "__main__.py": "e585f6d0793af05c239ec5a2119bc11be48e28411e889fca86e18b9111f59b33",
+      "materials.py": "fbfca58a5ad49493bbccf50a5ceb42c68ea475fde834fe2a980870841620419a",
+      "scene.py": "195528fe12c422ff9a6be6bb8313fc0e224c564ae26784133344153369d92b97"
+    }
+  }
+}
