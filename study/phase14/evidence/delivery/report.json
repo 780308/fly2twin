@@ -1,0 +1,254 @@
+{
+  "files": 4655,
+  "bytes": 5156151962,
+  "base": "/home/dongxianghong/projects/fly2twin_work/phase14_robot_view/icl",
+  "main": "main_001",
+  "physical": "physical_formal_001",
+  "cases": "cases_002",
+  "manifest_sha256": "78c2fbcae45435d30acfbc74f00c3e275101976a7a802ae926e5fc3b7012957f",
+  "file_list_sha256": "60a7471e6304bf57ea596d696faeca99fb96333280b84b4647fdcb4f89ebdb86",
+  "destination": "/home/dongxianghong/projects/fly2twin_work/phase14_robot_view/icl/delivery_002/payload",
+  "source": "/home/dongxianghong/projects/fly2twin_work/phase14_robot_view/icl/main_001",
+  "isolation": "fresh read-only mount namespace per stage, original tree absent",
+  "status": "PASS",
+  "reopen": {
+    "A_H": {
+      "status": "PASS",
+      "model": "0ccdf9213df52db91c6e1d9e057a32dbb26ba94403d965b14f16bfcc2adda380",
+      "physics": "97a297cfd1c0979148bb2a9077f7919a5836cd90a742078b2cc5e6f964e6eea8",
+      "shader": "/World/Looks/SurveyTexture",
+      "slots": 102,
+      "atlas": "120fd8b4bee209a4c483419d2f717a82bf7457790c421c6ae87182d7023fefb3",
+      "trajectory": "ceaa6e4144232cdd3fc6ce084a7cffeeeae4b4c07fca3c7c711bbba291170260",
+      "motion": "92857d63cd1d123f8cfaf5d91214cd65e722c0d3f1013cde831512d4da826fdf",
+      "dataset": {
+        "original_absent": true,
+        "ephemeral_root": "tmpfs",
+        "recorded": "/home/dongxianghong/projects/fly2twin_work/phase14_robot_view/icl/main_001/inputs/H",
+        "resolves_to": "/home/dongxianghong/projects/fly2twin_work/phase14_robot_view/icl/delivery_002/payload/main_001/inputs/H",
+        "verified_files": 724,
+        "raw_index_sha256": "535638f4dec90adf07ed31a1028da5bccb33ba617c17151a7bd0e13d30720e1e"
+      }
+    },
+    "A_M90": {
+      "status": "PASS",
+      "model": "b1cf3d7e14db9b4c555a507fed2137c577c5adb5b39e0e016f8ca41c1a6c7367",
+      "physics": "97a297cfd1c0979148bb2a9077f7919a5836cd90a742078b2cc5e6f964e6eea8",
+      "shader": "/World/Looks/SurveyTexture",
+      "slots": 102,
+      "atlas": "aa2d2ba36f0c4fcac5d5421e63db86d89d746dc5cd9948e3241c525ef14840e6",
+      "trajectory": "ceaa6e4144232cdd3fc6ce084a7cffeeeae4b4c07fca3c7c711bbba291170260",
+      "motion": "92857d63cd1d123f8cfaf5d91214cd65e722c0d3f1013cde831512d4da826fdf",
+      "dataset": {
+        "original_absent": true,
+        "ephemeral_root": "tmpfs",
+        "recorded": "/home/dongxianghong/projects/fly2twin_work/phase14_robot_view/icl/main_001/inputs/M90",
+        "resolves_to": "/home/dongxianghong/projects/fly2twin_work/phase14_robot_view/icl/delivery_002/payload/main_001/inputs/M90",
+        "verified_files": 724,
+        "raw_index_sha256": "95536f39e7f1770be752a9681a7e5d2f868e787c151a28ae0d88e4095b2a89dc"
+      }
+    },
+    "A_M36": {
+      "status": "PASS",
+      "model": "17b93219de0885f810420f9afa4df942c04ad027d1963ece9c2dc4e7ab59f178",
+      "physics": "97a297cfd1c0979148bb2a9077f7919a5836cd90a742078b2cc5e6f964e6eea8",
+      "shader": "/World/Looks/SurveyTexture",
+      "slots": 102,
+      "atlas": "e50782055cb23daca7b440c3a4f8cbe4e916fe6265a75434ac6245786960abf3",
+      "trajectory": "ceaa6e4144232cdd3fc6ce084a7cffeeeae4b4c07fca3c7c711bbba291170260",
+      "motion": "92857d63cd1d123f8cfaf5d91214cd65e722c0d3f1013cde831512d4da826fdf",
+      "dataset": {
+        "original_absent": true,
+        "ephemeral_root": "tmpfs",
+        "recorded": "/home/dongxianghong/projects/fly2twin_work/phase14_robot_view/icl/main_001/inputs/M36",
+        "resolves_to": "/home/dongxianghong/projects/fly2twin_work/phase14_robot_view/icl/delivery_002/payload/main_001/inputs/M36",
+        "verified_files": 724,
+        "raw_index_sha256": "e4e0eaa6586960f43be85dc761c25a00e549c992325e145473a6bd16ac973843"
+      }
+    },
+    "A_L": {
+      "status": "PASS",
+      "model": "e0ca9e3ac27d00873526f1df4299b15f5025a72684a0d9ad6af9fca5ab9b4c09",
+      "physics": "97a297cfd1c0979148bb2a9077f7919a5836cd90a742078b2cc5e6f964e6eea8",
+      "shader": "/World/Looks/SurveyTexture",
+      "slots": 102,
+      "atlas": "425b4eae9fa922508b76919e282b7c5332ca378dc77155c9104e07e27abc507b",
+      "trajectory": "ceaa6e4144232cdd3fc6ce084a7cffeeeae4b4c07fca3c7c711bbba291170260",
+      "motion": "92857d63cd1d123f8cfaf5d91214cd65e722c0d3f1013cde831512d4da826fdf",
+      "dataset": {
+        "original_absent": true,
+        "ephemeral_root": "tmpfs",
+        "recorded": "/home/dongxianghong/projects/fly2twin_work/phase14_robot_view/icl/main_001/inputs/L",
+        "resolves_to": "/home/dongxianghong/projects/fly2twin_work/phase14_robot_view/icl/delivery_002/payload/main_001/inputs/L",
+        "verified_files": 724,
+        "raw_index_sha256": "edf4522426c174eb9bbf12968c4fae0dabb205019d396ddc1685f64fd2ac7e5a"
+      }
+    },
+    "A_H_r": {
+      "status": "PASS",
+      "model": "0ccdf9213df52db91c6e1d9e057a32dbb26ba94403d965b14f16bfcc2adda380",
+      "physics": "97a297cfd1c0979148bb2a9077f7919a5836cd90a742078b2cc5e6f964e6eea8",
+      "shader": "/World/Looks/SurveyTexture",
+      "slots": 102,
+      "atlas": "120fd8b4bee209a4c483419d2f717a82bf7457790c421c6ae87182d7023fefb3",
+      "trajectory": "ceaa6e4144232cdd3fc6ce084a7cffeeeae4b4c07fca3c7c711bbba291170260",
+      "motion": "92857d63cd1d123f8cfaf5d91214cd65e722c0d3f1013cde831512d4da826fdf",
+      "dataset": {
+        "original_absent": true,
+        "ephemeral_root": "tmpfs",
+        "recorded": "/home/dongxianghong/projects/fly2twin_work/phase14_robot_view/icl/main_001/inputs/H",
+        "resolves_to": "/home/dongxianghong/projects/fly2twin_work/phase14_robot_view/icl/delivery_002/payload/main_001/inputs/H",
+        "verified_files": 724,
+        "raw_index_sha256": "535638f4dec90adf07ed31a1028da5bccb33ba617c17151a7bd0e13d30720e1e"
+      }
+    },
+    "A_M90_r": {
+      "status": "PASS",
+      "model": "b1cf3d7e14db9b4c555a507fed2137c577c5adb5b39e0e016f8ca41c1a6c7367",
+      "physics": "97a297cfd1c0979148bb2a9077f7919a5836cd90a742078b2cc5e6f964e6eea8",
+      "shader": "/World/Looks/SurveyTexture",
+      "slots": 102,
+      "atlas": "aa2d2ba36f0c4fcac5d5421e63db86d89d746dc5cd9948e3241c525ef14840e6",
+      "trajectory": "ceaa6e4144232cdd3fc6ce084a7cffeeeae4b4c07fca3c7c711bbba291170260",
+      "motion": "92857d63cd1d123f8cfaf5d91214cd65e722c0d3f1013cde831512d4da826fdf",
+      "dataset": {
+        "original_absent": true,
+        "ephemeral_root": "tmpfs",
+        "recorded": "/home/dongxianghong/projects/fly2twin_work/phase14_robot_view/icl/main_001/inputs/M90",
+        "resolves_to": "/home/dongxianghong/projects/fly2twin_work/phase14_robot_view/icl/delivery_002/payload/main_001/inputs/M90",
+        "verified_files": 724,
+        "raw_index_sha256": "95536f39e7f1770be752a9681a7e5d2f868e787c151a28ae0d88e4095b2a89dc"
+      }
+    },
+    "A_M90_b": {
+      "status": "PASS",
+      "model": "41230414b4434a7bd69696a4c4d4571c6309b66cdf81cad2412a48e078f2f1f2",
+      "physics": "97a297cfd1c0979148bb2a9077f7919a5836cd90a742078b2cc5e6f964e6eea8",
+      "shader": "/World/Looks/SurveyTexture",
+      "slots": 102,
+      "atlas": "c32ef09a34e5a14decef4e439b53794c5e95ff2098ee498c53f15f8bdef3d651",
+      "trajectory": "ceaa6e4144232cdd3fc6ce084a7cffeeeae4b4c07fca3c7c711bbba291170260",
+      "motion": "92857d63cd1d123f8cfaf5d91214cd65e722c0d3f1013cde831512d4da826fdf",
+      "dataset": {
+        "original_absent": true,
+        "ephemeral_root": "tmpfs",
+        "recorded": "/home/dongxianghong/projects/fly2twin_work/phase14_robot_view/icl/main_001/inputs/M90_b",
+        "resolves_to": "/home/dongxianghong/projects/fly2twin_work/phase14_robot_view/icl/delivery_002/payload/main_001/inputs/M90_b",
+        "verified_files": 724,
+        "raw_index_sha256": "82ec7ca5e8f9f8ca09d1de27f505718c0a203faf4843293e3c297f4897cd4d48"
+      }
+    },
+    "A_G36": {
+      "status": "PASS",
+      "model": "7c2f6df38f7bad35486f33c62f223ce537d122773dce51e7ccb6ed7ae04cddd2",
+      "physics": "97a297cfd1c0979148bb2a9077f7919a5836cd90a742078b2cc5e6f964e6eea8",
+      "shader": "/World/Looks/SurveyTexture",
+      "slots": 102,
+      "atlas": "0ef869260174527ed0ca6f36ff23e27d6d3a3943f3a4bd648077d7f4e2ae5640",
+      "trajectory": "ceaa6e4144232cdd3fc6ce084a7cffeeeae4b4c07fca3c7c711bbba291170260",
+      "motion": "92857d63cd1d123f8cfaf5d91214cd65e722c0d3f1013cde831512d4da826fdf",
+      "dataset": {
+        "original_absent": true,
+        "ephemeral_root": "tmpfs",
+        "recorded": "/home/dongxianghong/projects/fly2twin_work/phase14_robot_view/icl/main_001/inputs/G36",
+        "resolves_to": "/home/dongxianghong/projects/fly2twin_work/phase14_robot_view/icl/delivery_002/payload/main_001/inputs/G36",
+        "verified_files": 724,
+        "raw_index_sha256": "3300e325fceae73506a261259e246628a22f464b0f27566baba18678482cbe87"
+      }
+    },
+    "C_H": {
+      "t0000": {
+        "rgb_sha256": "0f373457e2a25a76cbda02717bc4fc68b64474d09885cf4bd28c38260612fffa",
+        "z_sha256": "b2e2490f0ab542b384600fd2a6657509d079d137b393fe86d145440eafe03030",
+        "alpha_sha256": "c88e7f1f68f0849a1a6a44b709d7f8ced9e5b9ec6f4e67338377026a084c6211"
+      },
+      "t0260": {
+        "rgb_sha256": "cdb41c345080eb69834fb8976672bab9cac62a83abcc4e37af98bb3afeeef100",
+        "z_sha256": "bb6ed2f277269102da38f013ceca7559c49050d207395032ab59532a6c69d01b",
+        "alpha_sha256": "031ce1e3c997bb2a3ef1fe89eaa45ac112ca3b33369a2d5374427d268e9c4459"
+      },
+      "t0524": {
+        "rgb_sha256": "09acc2776f23754a98aee08606ed61124529cbeacb53c9efde2502df935227e8",
+        "z_sha256": "64a91a6473b19b707448f47299be2fed8ada3a50ed21c1f7c018b3a7719d8542",
+        "alpha_sha256": "c5d5f09e12623b3a90168f06f5d4fd586a228758b9d32613d2dabeed5edb418d"
+      },
+      "t0784": {
+        "rgb_sha256": "598a6b08c41838bc8692cacdc70c0d85dbe4f2fced8b4ba89329357e8a36b14b",
+        "z_sha256": "1fbac649de177bac11a9b5776b43ef3b56a122c632279569e5c6bcaadb355c37",
+        "alpha_sha256": "6449cd013f88a13c633a1715c5bc6538e1ac4f89aa9dc25bd2a89096d1206149"
+      },
+      "t1048": {
+        "rgb_sha256": "bd9f0ba062452bf2b2000cc49247e70ae4c03ae10441c384fbbe8d74b6db31ad",
+        "z_sha256": "b90c3b04ac52ea422288526c6da986fef4d4a478053ee36560455f0cb5254f49",
+        "alpha_sha256": "290471598c51351fc13b844d130872a16a814265fb278203de3ed5cc3b44ea71"
+      },
+      "t1308": {
+        "rgb_sha256": "a67c7ed3c5b668e55a94f18ec32b75a6f9c2aa43f78ca8cc3c6e9def02ca3a63",
+        "z_sha256": "61c8b16a1420de8d1dfb42b3929f7bca17649679b52ae0497925cec3496dc903",
+        "alpha_sha256": "c915c2c8e7a3eef4097cf4288837471bf33343db66fd84f07acda2560827ec5d"
+      },
+      "t1568": {
+        "rgb_sha256": "cbd7ed8218e6c7d15a6429b476dc64af13c60bbca4a48bc01b5ff2404e15da01",
+        "z_sha256": "d21363716fee3a364b3edd4e02bc824f7056326229b1de43939e20bd74b5ff6f",
+        "alpha_sha256": "d4b5206ae9bccbbca96f65bcaff69e14c8371eb6249e7464cba7a813a0cb56f4"
+      },
+      "t1832": {
+        "rgb_sha256": "3ef6eeab29a4bf4c57caa9baf0cb2b0e18c4dcf3981fd9bacc834aa68fd39c41",
+        "z_sha256": "bc363a6b9c99d3536b2f3c15cd89f6fb90de599789c49578607911754ba35346",
+        "alpha_sha256": "89c1ac0498a1c5482e0d86bf779a8bd03309c229306caf01d61fedc16ed6339b"
+      },
+      "t2092": {
+        "rgb_sha256": "993dcad85db13a16f5d525742c38f954d45df823eda4412a0158bd122dc15967",
+        "z_sha256": "232422abc1cf050ff6964ff28307bb2fb1eb6199edb0e3533f06fbadd6648632",
+        "alpha_sha256": "04aa16d6b9f7ce056ffead615cad6770cff19f20cb32340b8b7aba64bc6356d8"
+      }
+    },
+    "C_M90": {
+      "t0000": {
+        "rgb_sha256": "aea86dd023091e95f6e01a3fcef2ecde245187f9b108fccdf597b5472d765dba",
+        "z_sha256": "5626f9c4a9ace4beaa7903120bb828336548bc26d8f84be24a227c071fc8d6d9",
+        "alpha_sha256": "8d25349d1fee6512c3e46bc25f78c017ca7414375cc3a12e94f789ac81fbb5c7"
+      },
+      "t0260": {
+        "rgb_sha256": "5f2fe7e7768b1cf61db4edd07a1fb76a9595c0ed713abc3d92472952fdd8c82f",
+        "z_sha256": "e6ec51f0bd8d3f9f615a9d09033a5b361185dd742e38e5799b00b739593307f1",
+        "alpha_sha256": "fa53044a04fc5ca229a614cd2909fb2a8a26dfb84dbae3d97820a3b4ab4aba83"
+      },
+      "t0524": {
+        "rgb_sha256": "3a4baa12b7e2159c7f23d6cb035389111a81d3c2710de265b6cb248e5f099c45",
+        "z_sha256": "e0d4f4d1ae1a5cbb2a7fd770b7ffd2e18c66ee5a55694f4042609191668f5320",
+        "alpha_sha256": "4f6525146bab79f2b7ab73ff3bdb999e061000a7dccfa59e63581dbcbcb5771a"
+      },
+      "t0784": {
+        "rgb_sha256": "bb8c404559a01d67d7cf8a06b37433259b77ceadfde182f5f20d0e091b26f3b6",
+        "z_sha256": "60098ff786d8c4dfdcc0f697b5e08e03fe78bcea43a4d7ee90232a0cc5a5b7f6",
+        "alpha_sha256": "c990fd7bb2fec77d0d1704f96a1294d3f3b3d4494368b2e2382be427e01f39bb"
+      },
+      "t1048": {
+        "rgb_sha256": "823358ff429aa5ab34f205873dd17e52a6a491d4ec4bb077e25641c32db9db2e",
+        "z_sha256": "f3e50ad8446fbba4d4513039b8a2ef5f09c9dfb9a6c07ece72a20b401f3aad7b",
+        "alpha_sha256": "f9be4f9cce8a787be624af0e372a80b05ad543ce31a98389c38d7003d62e474b"
+      },
+      "t1308": {
+        "rgb_sha256": "aa5abd79dd213306233583f584bfd7ad6bed7090de824421193631dff1cbf379",
+        "z_sha256": "b3271d3426992a7c53e05f5de246f2a0f87f4b3f6d5b578056cfc1bfeabaa0a2",
+        "alpha_sha256": "9daa4e57571cdf08b2d840a1d8a9f7516948461a63ce00c11d9890c3592efaf8"
+      },
+      "t1568": {
+        "rgb_sha256": "6aef5bd3c1585b2a58cc477341251d908a754a8111ec3aada25554e43f9cd0ac",
+        "z_sha256": "82c27cf0e1855a59543565e93cbf30d97383fcce903d1c89563fc82517159e53",
+        "alpha_sha256": "c9bd50b01b366a88bba797e376c5ee9a3c49416df5ee27fc44d711d55081d420"
+      },
+      "t1832": {
+        "rgb_sha256": "62f5c4ca8bf6660f5c4e65a7e849f4a97342d875b6f4267de34114c8626682f7",
+        "z_sha256": "ae738e3c1276fa7937d61757edb94e0e669622fbb38b2943bfadd429973f1fb5",
+        "alpha_sha256": "32077736114fff3b03635b39557310977f6c07f80ff79b687a8c1e7380490187"
+      },
+      "t2092": {
+        "rgb_sha256": "96e263575ac8933e073d273c558584484d78c3fa8a9804f398e9cd3bac65ea36",
+        "z_sha256": "f5106d92730841f776fb75d8b062a6b5944e8cd4af209c3082f83639f692ec61",
+        "alpha_sha256": "3b481cb6759b474cfef4dbdb397fd80ed9bfff1962df59b13bf4008acc2b51ca"
+      }
+    }
+  }
+}

@@ -1,0 +1,295 @@
+{
+  "selection": "development example, closest qualifying grid ray to (319.5,239.5)",
+  "roles": {
+    "failure": "dev0_00_h018",
+    "normal": "dev1_05_h018"
+  },
+  "observations": {
+    "dev0_00_h018": {
+      "id": "dev0_00_h018",
+      "xy_pixel": [
+        316,
+        236
+      ],
+      "camera": [
+        [
+          -0.5224985647159488,
+          0.0,
+          0.8526401643540922,
+          -2.053104790960525
+        ],
+        [
+          -0.8526401643540922,
+          0.0,
+          -0.5224985647159488,
+          -1.5727374210593772
+        ],
+        [
+          0.0,
+          -1.0,
+          0.0,
+          0.18
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "xyz_m": [
+        -1.4574121181580297,
+        -1.9309848025210017,
+        0.18579246034224828
+      ],
+      "reference_z_m": 0.6950952410697937,
+      "inputs": {
+        "H": {
+          "votes": {
+            "outside_fov": 360,
+            "outside_range": 0,
+            "no_depth": 0,
+            "occluded": 2,
+            "conflict": 0,
+            "support": 0,
+            "within_25mm": 0,
+            "within_100mm": 0,
+            "supported_low": 0
+          },
+          "distance_to_TSDF_m": 0.5017125606536865
+        },
+        "M90": {
+          "votes": {
+            "outside_fov": 345,
+            "outside_range": 0,
+            "no_depth": 0,
+            "occluded": 2,
+            "conflict": 0,
+            "support": 15,
+            "within_25mm": 15,
+            "within_100mm": 15,
+            "supported_low": 15
+          },
+          "distance_to_TSDF_m": 0.00010574112820904702
+        }
+      },
+      "models": {
+        "A_H": {
+          "z_m": 0.0,
+          "accepted": false,
+          "alpha": null,
+          "good": false,
+          "q20_frame": 0.0273046875,
+          "good_frame": 8388,
+          "n_frame": 307200,
+          "missing_frame": 270660,
+          "excess_frame": 28152,
+          "best": "g027_h018",
+          "top1": false,
+          "top5": false,
+          "t_m": 0.9471727437043446,
+          "angle": 170.99999999999997,
+          "local_status": "NO_VERIFIED_POSE",
+          "matches": 2
+        },
+        "A_M90": {
+          "z_m": 0.6953010559082031,
+          "accepted": true,
+          "alpha": null,
+          "good": true,
+          "q20_frame": 0.9876432291666667,
+          "good_frame": 303404,
+          "n_frame": 307200,
+          "missing_frame": 1603,
+          "excess_frame": 2193,
+          "best": "g039_h018",
+          "top1": true,
+          "top5": true,
+          "t_m": 0.031429407815781206,
+          "angle": 8.999999999999984,
+          "local_status": "NO_VERIFIED_POSE",
+          "matches": 5
+        },
+        "C_H": {
+          "z_m": 0.6334131360054016,
+          "accepted": true,
+          "alpha": 0.9998596906661987,
+          "good": true,
+          "q20_frame": 0.39733723958333333,
+          "good_frame": 122062,
+          "n_frame": 307200,
+          "missing_frame": 148466,
+          "excess_frame": 36672,
+          "best": "g028_h018",
+          "top1": false,
+          "top5": false,
+          "t_m": 0.9087160678059142,
+          "angle": 126.00000000000003,
+          "local_status": null,
+          "matches": null
+        },
+        "C_M90": {
+          "z_m": 0.6813560128211975,
+          "accepted": true,
+          "alpha": 0.999879002571106,
+          "good": true,
+          "q20_frame": 0.995771484375,
+          "good_frame": 305901,
+          "n_frame": 307200,
+          "missing_frame": 192,
+          "excess_frame": 1107,
+          "best": "g039_h018",
+          "top1": true,
+          "top5": true,
+          "t_m": 0.031429407815781206,
+          "angle": 8.999999999999984,
+          "local_status": null,
+          "matches": null
+        }
+      }
+    },
+    "dev1_05_h018": {
+      "id": "dev1_05_h018",
+      "xy_pixel": [
+        316,
+        236
+      ],
+      "camera": [
+        [
+          0.9723699203976767,
+          0.0,
+          -0.23344536385590534,
+          -2.112839495012075
+        ],
+        [
+          0.23344536385590534,
+          0.0,
+          0.9723699203976767,
+          -1.0297696543781276
+        ],
+        [
+          0.0,
+          -1.0,
+          0.0,
+          0.18
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "xyz_m": [
+        -2.271409135023018,
+        -0.39271372396792015,
+        0.1854705947637558
+      ],
+      "reference_z_m": 0.6564713716506958,
+      "inputs": {
+        "H": {
+          "votes": {
+            "outside_fov": 358,
+            "outside_range": 0,
+            "no_depth": 0,
+            "occluded": 0,
+            "conflict": 0,
+            "support": 4,
+            "within_25mm": 4,
+            "within_100mm": 4,
+            "supported_low": 0
+          },
+          "distance_to_TSDF_m": 0.0011269166134297848
+        },
+        "M90": {
+          "votes": {
+            "outside_fov": 341,
+            "outside_range": 0,
+            "no_depth": 1,
+            "occluded": 0,
+            "conflict": 0,
+            "support": 20,
+            "within_25mm": 20,
+            "within_100mm": 20,
+            "supported_low": 17
+          },
+          "distance_to_TSDF_m": 0.00018920309958048165
+        }
+      },
+      "models": {
+        "A_H": {
+          "z_m": 0.6553187966346741,
+          "accepted": true,
+          "alpha": null,
+          "good": true,
+          "q20_frame": 0.8622330729166666,
+          "good_frame": 264878,
+          "n_frame": 307200,
+          "missing_frame": 40622,
+          "excess_frame": 1700,
+          "best": "g082_h018",
+          "top1": true,
+          "top5": true,
+          "t_m": 0.06474759120938503,
+          "angle": 8.999999999999984,
+          "local_status": "NO_VERIFIED_POSE",
+          "matches": 1
+        },
+        "A_M90": {
+          "z_m": 0.656277060508728,
+          "accepted": true,
+          "alpha": null,
+          "good": true,
+          "q20_frame": 0.97376953125,
+          "good_frame": 299142,
+          "n_frame": 307200,
+          "missing_frame": 6481,
+          "excess_frame": 1577,
+          "best": "g002_h018",
+          "top1": true,
+          "top5": true,
+          "t_m": 0.19166143185404075,
+          "angle": 8.999999999999984,
+          "local_status": "NO_VERIFIED_POSE",
+          "matches": 5
+        },
+        "C_H": {
+          "z_m": 1.15842604637146,
+          "accepted": false,
+          "alpha": 0.2178746461868286,
+          "good": false,
+          "q20_frame": 0.6234212239583333,
+          "good_frame": 191515,
+          "n_frame": 307200,
+          "missing_frame": 32077,
+          "excess_frame": 83608,
+          "best": "g082_h018",
+          "top1": true,
+          "top5": true,
+          "t_m": 0.06474759120938503,
+          "angle": 8.999999999999984,
+          "local_status": null,
+          "matches": null
+        },
+        "C_M90": {
+          "z_m": 0.6573255658149719,
+          "accepted": true,
+          "alpha": 0.9998771548271179,
+          "good": true,
+          "q20_frame": 0.9989485677083333,
+          "good_frame": 306877,
+          "n_frame": 307200,
+          "missing_frame": 0,
+          "excess_frame": 323,
+          "best": "g002_h018",
+          "top1": true,
+          "top5": true,
+          "t_m": 0.19166143185404075,
+          "angle": 8.999999999999984,
+          "local_status": null,
+          "matches": null
+        }
+      }
+    }
+  }
+}

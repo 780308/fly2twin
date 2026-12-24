@@ -9,6 +9,19 @@ from scripts.phase12.runner import lock
 from .acquire import FIRST, PROTOCOL
 
 
+def receipts(official, agreement, out):
+    # Both sources must match the same pre-confirmation hashes, including the original timings.
+    (out/"sealed_builds").mkdir(parents=True)
+    for arm in ("H","M90"):
+        target = out/"sealed_builds"/(arm+".json")
+        source = official/f"build_{arm}/result/build.json"
+        if not source.exists():
+            source = REPO/"study/phase14/evidence/sealed_builds"/(arm+".json")
+        shutil.copyfile(source,target)
+        if sha(target) != agreement["physical_builds"][arm]:
+            raise ValueError("Unrecognized original physical build")
+
+
 def replay(main, out, cfg):
     old = Path(cfg["work"])/"phase13_real2sim/icl"
     sim = old/"run_001"
@@ -23,13 +36,7 @@ def replay(main, out, cfg):
                 main/f"build/{arm}/audit.json")["input_sha256"]:
             raise ValueError("Expected completed, matching mesh builds")
     storage(cfg,out.parent)
-    (out/"sealed_builds").mkdir(parents=True)
-    # Only two small receipts are transferred from the original physical run.
-    for arm in ("H","M90"):
-        target = out/"sealed_builds"/(arm+".json")
-        shutil.copyfile(official/f"build_{arm}/result/build.json",target)
-        if sha(target) != agreement["physical_builds"][arm]:
-            raise ValueError("Unrecognized original physical build")
+    receipts(official,agreement,out)
     with lock(out/".lock"):
         execute(old,sim,main,out,cfg)
 

@@ -156,6 +156,19 @@ def changes(base, treatment):
     return out
 
 
+def shared_pnp(first, second):
+    # Conditional diagnostic. The all-query denominator above is retained unchanged.
+    a,b = [{r["id"]:r for r in items if r["status"]=="SOLVED"} for items in (first,second)]
+    common = sorted(a.keys() & b.keys())
+    result = dict(ids=common,n=len(common))
+    for field in ("t_m","r_deg"):
+        before,after = [[float(rows[k][field]) for k in common] for rows in (a,b)]
+        result[field] = dict(base=[quantile(before,q) for q in (.5,.9)],
+            arm=[quantile(after,q) for q in (.5,.9)],
+            decreased=sum(y<x for x,y in zip(before,after)))
+    return result
+
+
 def validate_controls(lists, split, tag, samples, query, gallery, prepared, entry, scored):
     from hashlib import sha256
     permutation = read(lists.parent/"evidence/shuffle.json")["mapping"]
@@ -282,6 +295,7 @@ def recheck_tasks(path, lists, split, tags):
             common=[report([rows[i] for i in allowed]) for rows in (left,right)],
             common_matchable=[report([rows[i] for i in eligible]) for rows in (left,right)])
         if tag in PNP:
-            summary[tag]["pnp"].update(gains=sorted(successes[tag]-successes[anchor]),
+            summary[tag]["pnp"].update(shared_solutions=shared_pnp(local[anchor],local[tag]),
+                                       gains=sorted(successes[tag]-successes[anchor]),
                                        losses=sorted(successes[anchor]-successes[tag]))
     return summary

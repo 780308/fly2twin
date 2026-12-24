@@ -1,0 +1,37 @@
+{
+  "root": "/home/dongxianghong/projects/fly2twin_work/phase14_robot_view/icl/main_001",
+  "stage": "complete",
+  "rows": {
+    "inputs": 2172,
+    "meshes": 8,
+    "motion": 81,
+    "gaussians": 2,
+    "frames": 2920,
+    "bands": 17520,
+    "gallery": 2112,
+    "controls": 22,
+    "ranks": 880,
+    "attempts": 1600,
+    "pnp": 320,
+    "distances": 1760,
+    "rescore": 640,
+    "costs": 137
+  },
+  "tables": {
+    "attempts.csv": "5d39bcac83d57193de269007d9d921d4a898fb8ea8ab4ec7e7fcdf756554c8b9",
+    "bands.csv": "085606f1d0fc2c64744b434dfb6ad918d87294a29d56fcdd3a3e9d3d5920c200",
+    "controls.csv": "157930717d22b27241746316773f96bcc86823251157f3b8dea93d2224c3e1ed",
+    "costs.csv": "c627837bd7d7b06bd3cd7c341e3f7e8ce5ded2779e9a530212e45c69e4602b9a",
+    "distances.csv": "f6e246a2594d6ee553260daf65f5fb2dc80aab03e30f535aa4483b44a4d01192",
+    "frames.csv": "934b0791b9fc978debef4951eaf86dd763e1f70a3bfc991f402166dde383fc08",
+    "gallery.csv": "14b531b8a65ff0ed0eb844932dbbe1af5ecf62fdf38aa20abd0c08a4b4904ec8",
+    "gaussians.csv": "05b29d7bd302ee4c91216d22ffc10fa9c5bb6a0f1241f8543af79177cd5f690d",
+    "inputs.csv": "458215e3e702ae7fae3d824d4d655d9643ed465bda1e3b6a12f1a2325534faea",
+    "lineage.json": "568d008ff63fd3b11ad9fc26ab2257594adcd170c36116adf90699d6f21ea459",
+    "meshes.csv": "e9fdbab2c0fe837cc9353392bb1ab9bb39b5b75b7ace21dc7fb13cadfeb5f8b2",
+    "motion.csv": "59435eae9c269588ffa036928a01363673af918cabf7f2b3377d14db892fdacb",
+    "pnp.csv": "51e1b15846298a6f0107cfd452124e531404e7fa6b26bd80b05480449cbbf3ab",
+    "ranks.csv": "9628165818829f514cde00814701752cc08b407fb931699b13230ba57c4177bb",
+    "rescore.csv": "87ab9119f80fce459f45e325f65c8b0b7b4d876296f777e29634bd53d89555f0"
+  }
+}

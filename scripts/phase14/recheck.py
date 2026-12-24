@@ -308,7 +308,8 @@ def main():
             if tag not in task:
                 continue
             block, t = q["arms"][tag]["18"],task[tag]["all"]
-            print(f"  {tag:5}  {block['good']:,}/{block['reference']:,} pooled  Q20 {block['q20']:.4%}"
+            print(f"  {tag:5}  pooled Q20 {block['good']:,}/{block['reference']:,} = {block['pixel_q20']:.4%}"
+                  f"  segment-mean Q20 {block['q20']:.4%}"
                   f"  Top1 {t['top1']}/{t['n']}  Top5 {t['top5']}/{t['n']}")
     if "quality_checks" in result:
         misses = sorted({f"{r['split']}/{p}" for r in result.get("paths",[]) for p in r["newly_allowed_errors"].split()})
