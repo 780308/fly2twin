@@ -4,7 +4,7 @@ from pathlib import Path
 
 from scripts.phase12.runtime import read,sha,write
 from .counts import groupby,paired,read_rows,summary
-from .recheck import ARMS,calculate
+from .recheck import ARMS,ROOT,calculate
 from .task_table import rows
 
 
@@ -31,36 +31,120 @@ def compare(a,b,split):
     return result
 
 
-def independent(main,second,one,two):
-    metrics=[calculate(p,False) for p in (one,two)]
-    result=dict(base=str(main),repeated=str(second),software={},visual={},localization={})
+def verify_server(main, second):
+    """This part needs the original runs. The numeric comparison below only needs the small tables."""
+    record = {}
     for group in ("build","dev","gallery_low","explore","confirm"):
-        name=f"capture/{group}/data/manifest.json"
+        name = f"capture/{group}/data/manifest.json"
         def identities(run):
-            source=read(run/name)
-            return [(r["id"],r["c2w"],r["sha256"]) for r in source["frames"]]
-        if identities(main) != identities(second):
+            items = read(run/name)["frames"]
+            for item in items:
+                item.pop("seconds")
+            return items
+        first = identities(main)
+        if first != identities(second):
             raise ValueError(f"RGB-D observation drift for {group}")
-    for name in ("lists/groups.json","lists/gallery_low.json","lists/confirm.json",
-                 "lists/dev.json","guide/groups.json","rig/motion.json"):
+        record[group] = len(first)
+    for name,digest in read(ROOT/"confirmation.json")["lists"].items():
+        if not sha(main/"lists"/name) == digest == sha(second/"lists"/name):
+            raise ValueError(f"Unrecognized allocation: {name}")
+    for name in ("guide/groups.json","rig/motion.json"):
         if sha(main/name) != sha(second/name):
             raise ValueError(f"Different camera or roster {name}")
-    result["acquisitions_and_assignments_equal"]=True
-    lineage=[read(t/"lineage.json")["stages"] for t in (one,two)]
+    for arm in ("H","M90"):
+        def training(run):
+            model = read(run/f"train/{arm}/training_spec.json")
+            references = model["inputs"]
+            cache_file = run/f"seed/{arm}/cache/receipt.json"
+            init_file = run/f"seed/{arm}/H2.json"
+            protocol = run/f"build/{arm}/survey/protocol.json"
+            init,cache = read(init_file),read(cache_file)
+            if not (references.pop("initializer_receipt_sha256") == sha(init_file)
+                    and references.pop("cache_receipt_sha256") == sha(cache_file) == init.pop("cache_receipt_sha256")
+                    and references.pop("survey_protocol_sha256") == sha(protocol) == cache.pop("survey_protocol_sha256")):
+                raise ValueError(f"Broken initialization chain: {arm}")
+            init.pop("seconds")
+            cache.pop("seconds")
+            return model,init,cache
+        if training(main) != training(second):
+            raise ValueError(f"Training parameters or initialization differ: {arm}")
+    return dict(acquisitions_and_assignments_equal=True,frames=record,
+                training_recipe_cache_and_initialization_equal=True)
+
+
+def paired_repetition(values):
+    """From two (H, M90) pairs, expose arm drift as well as effect drift."""
+    (h,m),(h2,m2) = values
+    return dict(H=[h,h2],M90=[m,m2],effects=[m-h,m2-h2],
+                repeat_noise=max(abs(h-h2),abs(m-m2),abs((m-h)-(m2-h2))))
+
+
+def stability(metrics,split,method):
+    h,m = method+"_H",method+"_M90"
+    arms = [v["quality"][split]["arms"] for v in metrics]
+    tasks = [v["tasks"][split] for v in metrics]
+    out = {"q20":paired_repetition([(v[h]["18"]["q20"],v[m]["18"]["q20"]) for v in arms])}
+    for field in ("top1_45","top1","top1_55","top5"):
+        out[field] = paired_repetition([(task[h]["all"][field],task[m]["all"][field]) for task in tasks])
+    for tag in ("hits50","five50"):
+        changes = [task[m]["delta"][tag] for task in tasks]
+        out[tag] = dict(shared_gains=sorted(set(changes[0]["gains"]) & set(changes[1]["gains"])),
+                        shared_losses=sorted(set(changes[0]["losses"]) & set(changes[1]["losses"])),
+                        distinct_galleries=[len(r["winning_gallery"]) for r in changes],
+                        max_wins_from_one_image=[max(r["winning_gallery"].values(),default=0) for r in changes])
+    for tag in ("top1","q20"):
+        def segment(i,g):
+            if tag=="top1":
+                return {s:row["top1"] for s,row in tasks[i][g]["by_segment"].items()}
+            return arms[i][g]["18"]["q20_by_segment"]
+        ids = segment(0,h)
+        out[tag]["segment_effects"] = {s:[segment(i,m)[s]-segment(i,h)[s] for i in (0,1)] for s in ids}
+    return out
+
+
+def same_sources(one,two):
+    for filename,fields in (
+        ("inputs",("group","id","site","rgb_sha256","depth_sha256","measured")),
+        ("meshes",("asset","group","input_sha256","tsdf_voxel_m","tsdf_truncation_m","atlas_slots",
+                   "physics","motion","trajectory","world")),
+        ("gaussians",("asset","input_sha256","raw_manifest_sha256","seed","resolution","steps","sh")),
+        ("ranks",("scene","asset","split","id","segment","query_status","query_sha256","eligible")),
+        ("motion",("asset","backend","motion","id"))):
+        def selected(folder):
+            return [tuple(row[k] for k in fields) for row in rows(folder/(filename+".csv"))]
+        if selected(one) != selected(two):
+            raise ValueError(f"Unpaired comparison in {filename}")
+
+
+def independent(main,second,one,two,*,tables_only=False):
+    metrics = [calculate(p,False) for p in (one,two)]
+    same_sources(one,two)
+    result = dict(base=str(main),repeated=str(second),software={},visual={},localization={},stability={},
+                  inventory=[sha(p/"inventory.json") for p in (one,two)])
+    if not tables_only:
+        result["server"] = verify_server(main, second)
+    lineage = [read(t/"lineage.json")["stages"] for t in (one,two)]
     if set(lineage[0]) != set(lineage[1]):
         raise ValueError("Cold attempt did not run the same stages")
+    if any(lineage[0][s]["receipt"]==lineage[1][s]["receipt"] for s in lineage[0]):
+        raise ValueError("Unexpected reuse of a stage receipt")
     result["software"] = dict(stages=len(lineage[0]),different_opened_code=sorted(
         s for s in lineage[0] if lineage[0][s]["code"]!=lineage[1][s]["code"]))
+    rank_tables = [rows(p/"ranks.csv") for p in (one,two)]
     for split in ("dev","confirm","explore"):
         result["visual"][split]=compare(one,two,split)
         if split=="explore":
             continue
+        result["stability"][split] = {method:stability(metrics,split,method) for method in ("A","C")}
         result["localization"][split]={}
         for label in (*ARMS,"A_H_high","world"):
             views=[v["tasks"][split][label] for v in metrics]
             comparison={k:[m["all"][k] for m in views] for k in ("top1","top5","failures")}
             if "pnp" in views[0]:
                 comparison["pnp"]=[m["pnp"]["hits"] for m in views]
+            ranks = [[r for r in table if r["split"]==split and r["asset"]==label] for table in rank_tables]
+            comparison["changed"] = {k:[a["id"] for a,b in zip(*ranks,strict=True) if a[k]!=b[k]]
+                                     for k in ("best","top1","top5")}
             result["localization"][split][label]=comparison
     result["effects"]={}
     for name,v in zip(("first","repeat"),metrics):
@@ -75,15 +159,21 @@ def main():
     cli=argparse.ArgumentParser(description=__doc__)
     for field in ("tables","fresh_tables","out"):
         cli.add_argument(field,type=Path)
+    cli.add_argument("--tables-only",action="store_true",help="Recount the two releases without the server assets")
     args=cli.parse_args()
     if args.out.exists():
         raise ValueError("Use an independent receipt path")
     root,replica=[Path(read(t/"inventory.json")["root"]) for t in (args.tables,args.fresh_tables)]
     if root.resolve()==replica.resolve():
         raise ValueError("Cold test cannot refer to the same run")
-    report=independent(root,replica,args.tables,args.fresh_tables)
+    report=independent(root,replica,args.tables,args.fresh_tables,tables_only=args.tables_only)
     write(args.out,report)
-    print(report["software"],report["effects"])
+    print("Server source manifests", "NOT CHECKED" if args.tables_only else "verified")
+    print(report["software"])
+    for method,row in report["stability"]["confirm"].items():
+        print(method,"Q20 effects (pp)",[round(100*x,4) for x in row["q20"]["effects"]],
+              "repeat noise (pp)",round(100*row["q20"]["repeat_noise"],4),
+              "Top1 gains",row["top1"]["effects"],"repeat noise",row["top1"]["repeat_noise"])
 
 
 if __name__ == "__main__":

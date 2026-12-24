@@ -5,12 +5,24 @@ from shutil import copytree
 from tempfile import TemporaryDirectory
 import unittest
 
-from . import check_copy, recheck
+from . import check_copy, recheck, replicate
 from .task_table import changes, error, read, rows, score_one, validate_attempts, write
 
 
 def pose(x):
     return [[1.,0.,0.,x],[0.,1.,0.,0.],[0.,0.,1.,0.],[0.,0.,0.,1.]]
+
+
+class ColdComparison(unittest.TestCase):
+    def test_repeat_noise_accounts_for_common_mode_shift(self):
+        result = replicate.paired_repetition([(3,7),(5,9)])
+        self.assertEqual(result["effects"],[4,4])
+        self.assertEqual(result["repeat_noise"],2)
+
+    def test_repeat_noise_accounts_for_opposing_arm_shifts(self):
+        result = replicate.paired_repetition([(3,7),(5,6)])
+        self.assertEqual(result["effects"],[4,1])
+        self.assertEqual(result["repeat_noise"],3)
 
 
 class Localization(unittest.TestCase):
@@ -69,6 +81,16 @@ class Evidence(unittest.TestCase):
             stream.write("\n")
         with self.assertRaisesRegex(ValueError,"frames.csv"):
             recheck.verify_inventory(self.folder)
+
+    def test_inconsistent_initialization(self):
+        self.copy()
+        source = self.folder/"gaussians.csv"
+        data = rows(source)
+        data[1]["seed"] = data[0]["seed"]
+        source.unlink()
+        write(source,data)
+        with self.assertRaisesRegex(ValueError,"gaussians"):
+            replicate.same_sources(recheck.EVIDENCE/"tables",self.folder)
 
     def test_mixed_run_even_if_rehashed(self):
         listing = self.copy()
