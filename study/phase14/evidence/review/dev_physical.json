@@ -1,0 +1,248 @@
+{
+  "dev": {
+    "natural/body/H": {
+      "n": 9,
+      "true_blocked": 0,
+      "true_pass": 9,
+      "unknown_truth": 0,
+      "false_pass": 0,
+      "false_blocked": 0,
+      "unknown": 9,
+      "false_pass_ids": []
+    },
+    "natural/body/M90": {
+      "n": 9,
+      "true_blocked": 0,
+      "true_pass": 9,
+      "unknown_truth": 0,
+      "false_pass": 0,
+      "false_blocked": 0,
+      "unknown": 9,
+      "false_pass_ids": []
+    },
+    "natural/with_margin/H": {
+      "n": 9,
+      "true_blocked": 1,
+      "true_pass": 8,
+      "unknown_truth": 0,
+      "false_pass": 0,
+      "false_blocked": 0,
+      "unknown": 8,
+      "false_pass_ids": []
+    },
+    "natural/with_margin/M90": {
+      "n": 9,
+      "true_blocked": 1,
+      "true_pass": 8,
+      "unknown_truth": 0,
+      "false_pass": 0,
+      "false_blocked": 0,
+      "unknown": 8,
+      "false_pass_ids": []
+    },
+    "diagnostic/body/H": {
+      "n": 16,
+      "true_blocked": 8,
+      "true_pass": 8,
+      "unknown_truth": 0,
+      "false_pass": 0,
+      "false_blocked": 0,
+      "unknown": 15,
+      "false_pass_ids": []
+    },
+    "diagnostic/body/M90": {
+      "n": 16,
+      "true_blocked": 8,
+      "true_pass": 8,
+      "unknown_truth": 0,
+      "false_pass": 0,
+      "false_blocked": 0,
+      "unknown": 6,
+      "false_pass_ids": []
+    },
+    "diagnostic/with_margin/H": {
+      "n": 16,
+      "true_blocked": 8,
+      "true_pass": 8,
+      "unknown_truth": 0,
+      "false_pass": 0,
+      "false_blocked": 0,
+      "unknown": 15,
+      "false_pass_ids": []
+    },
+    "diagnostic/with_margin/M90": {
+      "n": 16,
+      "true_blocked": 8,
+      "true_pass": 8,
+      "unknown_truth": 0,
+      "false_pass": 0,
+      "false_blocked": 2,
+      "unknown": 6,
+      "false_pass_ids": []
+    }
+  },
+  "regression": {
+    "legacy_regression/body/H": {
+      "n": 64,
+      "true_blocked": 42,
+      "true_pass": 22,
+      "unknown_truth": 0,
+      "false_pass": 0,
+      "false_blocked": 0,
+      "unknown": 50,
+      "false_pass_ids": []
+    },
+    "legacy_regression/body/M90": {
+      "n": 64,
+      "true_blocked": 42,
+      "true_pass": 22,
+      "unknown_truth": 0,
+      "false_pass": 3,
+      "false_blocked": 2,
+      "unknown": 24,
+      "false_pass_ids": [
+        "s2-04",
+        "s3-07",
+        "s4-15"
+      ]
+    },
+    "legacy_regression/with_margin/H": {
+      "n": 64,
+      "true_blocked": 57,
+      "true_pass": 7,
+      "unknown_truth": 0,
+      "false_pass": 0,
+      "false_blocked": 0,
+      "unknown": 40,
+      "false_pass_ids": []
+    },
+    "legacy_regression/with_margin/M90": {
+      "n": 64,
+      "true_blocked": 57,
+      "true_pass": 7,
+      "unknown_truth": 0,
+      "false_pass": 1,
+      "false_blocked": 2,
+      "unknown": 11,
+      "false_pass_ids": [
+        "s3-07"
+      ]
+    }
+  },
+  "s3-07": {
+    "original_face_id_zero_based": 865,
+    "material": "rug",
+    "world_hits_m": [
+      [
+        -0.7750000000000001,
+        -0.30011686884677796,
+        0.005
+      ],
+      [
+        -0.7500000000000001,
+        -0.30011681558419806,
+        0.005
+      ],
+      [
+        -0.7250000000000001,
+        -0.3001167623216181,
+        0.005
+      ],
+      [
+        -0.7000000000000001,
+        -0.30011670905903814,
+        0.005
+      ],
+      [
+        -0.675,
+        -0.3001166557964582,
+        0.005
+      ]
+    ],
+    "height_above_local_OBJ_floor_m": [
+      0.008286531736977309,
+      0.008262645566950482,
+      0.008238759396923652,
+      0.008214873226896827,
+      0.008190987056869999
+    ],
+    "arms": {
+      "H": {
+        "finite_ray_hits_m": {
+          "pre_filter_tsdf": [
+            0.2316857956079128,
+            null,
+            null,
+            null,
+            null
+          ],
+          "loaded_obstacle_usd": [
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "support_votes_2_5cm_by_point": [
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "original_tsdf_sha256": "0ccdf9213df52db91c6e1d9e057a32dbb26ba94403d965b14f16bfcc2adda380",
+        "loaded_collider_sha256": "c89f8a0648901c195222bc686b1a89af1c39765c7a9b53b4431f76200382e56d",
+        "source_access": {
+          "mounted_inputs": 728,
+          "rgbd_image_opens": 724,
+          "trace_sha256": "a657079b15fa60f293f39299514bbb3f67122d6e3e46d818c70dc847b237aad7"
+        }
+      },
+      "M90": {
+        "finite_ray_hits_m": {
+          "pre_filter_tsdf": [
+            null,
+            0.24790843805428614,
+            0.2506566262081658,
+            0.25813724109719816,
+            0.24574480702283624
+          ],
+          "loaded_obstacle_usd": [
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "support_votes_2_5cm_by_point": [
+          16,
+          16,
+          17,
+          16,
+          16
+        ],
+        "original_tsdf_sha256": "b1cf3d7e14db9b4c555a507fed2137c577c5adb5b39e0e016f8ca41c1a6c7367",
+        "loaded_collider_sha256": "edb268c4b76a96e9d6fb6493f8e34c5997c86bd687e1e9b0e83de717120f4db2",
+        "source_access": {
+          "mounted_inputs": 728,
+          "rgbd_image_opens": 724,
+          "trace_sha256": "6af8d63c1857cc794c153b68e6b5896abde87f908ad4f9ad33ec8d07d47ef4ca"
+        }
+      }
+    }
+  },
+  "status": "PASS",
+  "version": "3f75921d91cb4e2b3157b231325c088bce8ba9f3",
+  "review_sha256": "0b0c32a9443c4fdfcae64758fc8d5d1a48b9980531caf582e95db7de3a9831ef",
+  "checked_utc": "2026-12-24T02:40:40.330106+00:00",
+  "python": "3.11.16",
+  "usd": [
+    0,
+    25,
+    11
+  ],
+  "command": "/home/dongxianghong/projects/fly2twin_phase14_20261224/../s20_work/method_baselines/environments/pgsr_r0/bin/python -B -m scripts.phase14.review.static_paths study/phase14/evidence/review/dev_physical.json",
+  "cwd": "/home/dongxianghong/projects/fly2twin_phase14_20261224"
+}
