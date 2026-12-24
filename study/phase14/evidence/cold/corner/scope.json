@@ -1,0 +1,9 @@
+{
+  "selection": "post-hoc misretrieval with one eligible same-yaw gallery view",
+  "query": "confirm3_06_h018",
+  "gallery": "g014_h018",
+  "source": "70aa2e9bb2bf0d80fd8a20c801edb35e816cb613910d975dda6079395223ca28",
+  "note": "Samples are surface diagnostics only. Input votes and TSDF distances refer to the mesh branch.",
+  "parts": "f2f63c0ed55715ef83f4b768adb43678630803e910f6f9e159649359b769a3e5",
+  "inputs": "a06112de54f38a2f2ee933185aabebd50266820425f85deaa0e367bf70e63192"
+}

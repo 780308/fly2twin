@@ -1,0 +1,63 @@
+{
+  "root": "/home/dongxianghong/projects/fly2twin_work/phase14_robot_view/icl/cold_001",
+  "drive": "/home/dongxianghong/projects/fly2twin_work/phase14_robot_view/icl/drive_002",
+  "interruption": {
+    "attempt": "1798081377208709352",
+    "process": 2084671,
+    "wrapper": 2099947,
+    "started": "2026-12-24T03:02:57+00:00",
+    "stage": "score/confirm/A_M90_r",
+    "last_stage_start": "2026-12-24T03:53:50+00:00",
+    "last_recorded_status": "running",
+    "exit_code": null,
+    "wrapper_exit_recorded": false,
+    "job_absent_and_lock_free_before_resume": true,
+    "saved_state_sha256": "5745bf4d147236b96de444505bfe0f3107cedb44488321209856e7e7d7fd9c7c",
+    "completed_list_sha256": "8e282f07236c3132106e7e9e86f9826720cc52803811d441cc0c505d789208b9"
+  },
+  "resumed": {
+    "attempt": "1798084631577951715",
+    "process": 2101718,
+    "started": "2026-12-24T03:57:11+00:00",
+    "ended": "2026-12-24T04:03:42+00:00",
+    "exit_code": 0,
+    "verified_calls": 121,
+    "preserved_receipts": 115,
+    "both_fits_preserved": true,
+    "resumed_stages": [
+      "score/confirm/A_M90_r",
+      "local/confirm/A_M90_r",
+      "compare/confirm/A_M90_r",
+      "observe/confirm/A_M90_b",
+      "score/confirm/A_M90_b",
+      "local/confirm/A_M90_b",
+      "compare/confirm/A_M90_b",
+      "observe/confirm/C_H",
+      "score/confirm/C_H",
+      "local/confirm/C_H",
+      "observe/confirm/C_M90",
+      "score/confirm/C_M90",
+      "local/confirm/C_M90",
+      "compare/confirm/C_M90",
+      "reload/confirm/A_H",
+      "rescore/confirm/A_H",
+      "reload/confirm/A_M90",
+      "rescore/confirm/A_M90",
+      "reload/confirm/C_H",
+      "rescore/confirm/C_H",
+      "reload/confirm/C_M90",
+      "rescore/confirm/C_M90"
+    ],
+    "recomputed_unfinished": 1,
+    "previously_not_started": 21,
+    "incomplete_output_retained": "/home/dongxianghong/projects/fly2twin_work/phase14_robot_view/icl/cold_001/_superseded/1798084631577951715/score/confirm/A_M90_r",
+    "unchanged_identity": "b49714d48f7f9288e852ff1ee249253cd5e73e25120cac1e0a01ac739828a817",
+    "fresh_score_s": 40.93397675920278,
+    "identical_results": {
+      "audit.json": "c0d90374e582fcbbc0edd875f5abddc09aa4c8cac301e032119bb5397faf934d",
+      "bands.csv": "dfbcd1f9ca7a5723e9cea76e087417b73e77327ec599435ac6fc7809e410ab00",
+      "frames.csv": "6d8c815d464a31a335416e43e5489fe1c71a6b2d83cb9e4c4a1975b9cb373292"
+    }
+  },
+  "cost_scope": "Worker times cover 137 signed successes only. The interrupted attempt has no final runtime or exit receipt."
+}

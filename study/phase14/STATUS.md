@@ -48,8 +48,30 @@
 - `recount_full_002` 更正了 `five50.winning_gallery`。初版在前五新增命中时总是记第一张图，现记前五里首个合格项。两版 JSON 只变了这个字段，所有 CSV、首位分布、得失及判定保持不变。`tests_002` 的 20+25+19+10 项通过，另从两份开发小表重算。补充检查缺少表摘要、串用运行号、错配时间步、伪造内点和交付件依赖原目录等情况。
 - `readme_check_001` 按独立复核意见修订后复验六组质量、定位与成本行和物理分母。全高高斯确认定位阶段 4.39488 s，表中保留两位小数为 4.39 s。`tests_003` 的 77 项通过，新增跨运行初始点和两种重复波动的检查。
 - `training_trace_001` 用 CPU 只读映射四份完整断点。每份从第 0 步开始，按种子 42 独立重建每轮排列，逐个比较 50,000 个实际访问下标。每组两次的配置、初始点和训练实现相同，第 100 步的第一个记录窗口已有损失分项差异。第 601 步 H 的高斯数为 66,344 / 66,347，M90 为 68,237 / 68,236。原始检查在[访问次序](evidence/cold/training_order.json)和[复跑配方](evidence/cold/recipe.json)。未把差异归到某个具体算子。
-- `icl/review_cold_001` 对 [H](evidence/review/cold_gaussian_H.json) 和 [M90](evidence/review/cold_gaussian_M90.json) 的初始点、相机索引、各 724 个训练文件及缓存、完整 SH3 模型另行复核。首次把导出旋转与未归一化参数直接比较，第二次混淆了组清单与逐文件摘要。保留 `H.log` 和两份 `*_r02.log`。修正审查程序后，分别检查源文件清单和组清单，各抽 127 个高斯，同向单位四元数逐分量相同。三台重开相机各组抽 5 个像素直接从 PLY 合成，10 个 RGB 与重开的值完全相同，最大轴向深度差约 1.43 微米。只说明导出和观察器一致。
+- `icl/review_cold_001` 对 [H](evidence/review/cold_gaussian_H.json) 和 [M90](evidence/review/cold_gaussian_M90.json) 的初始点、相机索引、各 724 个训练文件及缓存、完整 SH3 模型另行复核。首次把导出旋转与未归一化参数直接比较，第二次混淆了组清单与逐文件摘要。保留 `H.log` 和两份 `*_r02.log`。修正审查程序后，分别检查源文件清单和组清单，各抽 127 个高斯，同向单位四元数逐分量相同。在三个重开机位中每组抽 5 个像素直接从 PLY 合成，10 个 RGB 与重开的值完全相同，最大轴向深度差约 1.43 微米。只说明导出和观察器一致。
 - `physical_replay_001` 用新输入和新 TSDF 构建支撑、栅格与碰撞，独立重扫原始 OBJ，确认扫描用时 1,196.60 s。`physical_compare_001` 核对两次各 15 个独立进程、两次驾驶、候选集合、真值、预测及路径表。逐路径文件全部相同。建图早期入口与封存前挂载检查的版本差异见[复跑回执](evidence/cold/physics.json)，四个确认进程的源文件一致。核实各自实际输入路径后剔除 `dataset_root` 才比较融合配置。时间戳、耗时、绝对路径和关联摘要不要求相同。
+
+### 冷复跑过程中的实际中断
+
+`ops/cold_001` 以 `648fbb8` 启动，PID 2084671，attempt `1798081377208709352`。上海 11:56 检查时原进程及子进程已不存在，锁空闲。原 `run.json` 和 `score/confirm/A_M90_r` 回执仍标为 running，外层无退出码。尽管日志已打印第 160 帧，也不能据此签收。先快照状态、确认 115 份完成回执及 106 项锁内文件，再用原目录、原 `drive_002` 恢复。
+
+`ops/resume_cold_001` 在 `0ea09be` 上启动，PID 2101718，attempt `1798084631577951715`。未签收的评分目录移入 `cold_001/_superseded/1798084631577951715/score/confirm/A_M90_r`。按同一输入和配方重新评分耗时 40.93 s，帧表、各分区表与 `audit.json` 均逐字节一致，115 份既有回执未变，两组训练未重算。中断前未签收的一次评分缺少完整计时，单独保留日志，未加进成功阶段的耗时合计。
+
+上海 12:03:42 恢复正常退出，核验 121 次，复用 115 个不同阶段，计算 22 个阶段。其中仅上述一项为重算，另外 21 项之前尚未开始。[真实中断恢复回执](evidence/cold/resumed.json)保留两次 attempt、原进程缺失的退出状态和逐项摘要。`ops/verify_cold_001` 在 `1798085022387863493` 再次核验 143 次，零重算，12:04:38 退出 0。
+
+`ops/cold_tables_001` 导出 `icl/cold_tables_001` 和 `icl/cold_derived_001`。`ops/cold_pixels_001` 单列 320 行同像素转移。[独立审查程序](../../scripts/phase14/review/cold_results.py)复核两次各 2,920 条逐帧分、640 条重开分、880 条封存排名和 320 条 PnP 记录。两次各 137 个阶段，实际读取记录在统一运行根与行驶根后均为 42,419 对阶段与路径，已打开代码及父依赖相符。[独立回执](evidence/review/cold_results.json)同时记录总耗时和复训差异。[冷跑逐帧表](evidence/cold/tables/frames.csv) · [17,520 条分区记录](evidence/cold/tables/bands.csv) · [并排对照](evidence/cold/comparison.json)
+
+`ops/cold_diagnostics_001` 在 `icl/cold_diagnostics_001` 独立计算并再核验 15 个诊断节点，生成 `icl/cold_{mechanism,gallery_trace,corner,figures,cases}_001`。`ops/cold_cases_check_001` 将 14 份投票档案的 2,240 个数组和全部 10 个同位案例的 90 个数组与原运行逐一比较，摘要、类型、形状及值一致。学习页插图逐字节相同。高斯的统计与图像随复训波动，报告保留首轮图，两次数字分列。
+
+### 在任意机器用两套小表复算
+
+仓库根目录，Python 3.10 以上，无需原始资产。对照脚本检查两套表的输入、初始点、查询、动作请求和独立阶段回执。这里的 `Server source manifests NOT CHECKED` 表示未打开服务器卷。两套逐帧表和数值结论仍会完整核对。下方服务器命令另外核对原始输入和实际打开路径。
+
+```bash
+e=study/phase14/evidence
+out=$(mktemp -d)
+python3 -B -S -m scripts.phase14.replicate "$e/tables" "$e/cold/tables" "$out/compare.json" --tables-only
+```
 
 ## 在原服务器重跑
 
