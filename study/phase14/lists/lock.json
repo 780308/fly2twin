@@ -1,0 +1,357 @@
+{
+  "phase": "14",
+  "scene": "icl",
+  "protocol_sha256": "59380d7fac3405566cdbfcf8d966d74e74562d8e7f999a6ba7565773a72b6fbf",
+  "protocol_commit": "fc38e431618cecccac3eb1e7c6f0c00439100447",
+  "proposal_sha256": "7590712e6ab9e78f79ca53056f90b46c416c85706dcb7c7d353775e4c9c59797",
+  "geometry_checks_sha256": "dc2c76a79854f370e11553a5ad6ef6c280435b36c507a19968b56c1a6d481396",
+  "check_count": 6548,
+  "rejected": 0,
+  "min_clearance_m": 0.18361133337020874,
+  "counts": {
+    "build": 724,
+    "gallery": 192,
+    "dev": 160,
+    "confirm": 160,
+    "explore": 20
+  },
+  "spatial": {
+    "unique_stations": 558,
+    "bottom_gap_m": 0.2766315238724612,
+    "dev_confirm_gap_m": 0.290946730519523,
+    "dev_confirm_camera_gap_m": 0.32901285182065365,
+    "distances": [
+      {
+        "first": "dev0",
+        "second": "dev1",
+        "centerline_m": 0.30000000000000004,
+        "camera_trace_m": 0.3154001755012155,
+        "footprint_overlap": false
+      },
+      {
+        "first": "dev0",
+        "second": "dev2",
+        "centerline_m": 0.2766315238724612,
+        "camera_trace_m": 0.18566054289140788,
+        "footprint_overlap": false
+      },
+      {
+        "first": "dev0",
+        "second": "dev3",
+        "centerline_m": 0.5273755777432246,
+        "camera_trace_m": 0.42725932136566264,
+        "footprint_overlap": false
+      },
+      {
+        "first": "dev0",
+        "second": "confirm0",
+        "centerline_m": 0.6546182093403757,
+        "camera_trace_m": 0.6363606569991291,
+        "footprint_overlap": false
+      },
+      {
+        "first": "dev0",
+        "second": "confirm1",
+        "centerline_m": 0.8941616185008167,
+        "camera_trace_m": 0.8844537539873264,
+        "footprint_overlap": false
+      },
+      {
+        "first": "dev0",
+        "second": "confirm2",
+        "centerline_m": 1.200354114417908,
+        "camera_trace_m": 1.137693070319135,
+        "footprint_overlap": false
+      },
+      {
+        "first": "dev0",
+        "second": "confirm3",
+        "centerline_m": 3.884050720575106,
+        "camera_trace_m": 3.8022400326452868,
+        "footprint_overlap": false
+      },
+      {
+        "first": "dev0",
+        "second": "explore0",
+        "centerline_m": 0.9256003457216294,
+        "camera_trace_m": 0.9032414857701474,
+        "footprint_overlap": false
+      },
+      {
+        "first": "dev0",
+        "second": "explore1",
+        "centerline_m": 0.4513590588434002,
+        "camera_trace_m": 0.45527010213045405,
+        "footprint_overlap": false
+      },
+      {
+        "first": "dev1",
+        "second": "dev2",
+        "centerline_m": 0.3233032632065444,
+        "camera_trace_m": 0.339112745892032,
+        "footprint_overlap": false
+      },
+      {
+        "first": "dev1",
+        "second": "dev3",
+        "centerline_m": 0.28257742301889593,
+        "camera_trace_m": 0.2247329053844578,
+        "footprint_overlap": false
+      },
+      {
+        "first": "dev1",
+        "second": "confirm0",
+        "centerline_m": 0.55,
+        "camera_trace_m": 0.5723456124587396,
+        "footprint_overlap": false
+      },
+      {
+        "first": "dev1",
+        "second": "confirm1",
+        "centerline_m": 0.6363175307973213,
+        "camera_trace_m": 0.6659701170173383,
+        "footprint_overlap": false
+      },
+      {
+        "first": "dev1",
+        "second": "confirm2",
+        "centerline_m": 1.000012499921876,
+        "camera_trace_m": 0.9618329480163224,
+        "footprint_overlap": false
+      },
+      {
+        "first": "dev1",
+        "second": "confirm3",
+        "centerline_m": 3.875,
+        "camera_trace_m": 3.8195479365979343,
+        "footprint_overlap": false
+      },
+      {
+        "first": "dev1",
+        "second": "explore0",
+        "centerline_m": 0.7595004937457249,
+        "camera_trace_m": 0.7836411270407965,
+        "footprint_overlap": false
+      },
+      {
+        "first": "dev1",
+        "second": "explore1",
+        "centerline_m": 0.3503212811120673,
+        "camera_trace_m": 0.33265224185741377,
+        "footprint_overlap": false
+      },
+      {
+        "first": "dev2",
+        "second": "dev3",
+        "centerline_m": 0.32000000000000006,
+        "camera_trace_m": 0.32450224493321694,
+        "footprint_overlap": false
+      },
+      {
+        "first": "dev2",
+        "second": "confirm0",
+        "centerline_m": 0.35531676008879737,
+        "camera_trace_m": 0.4369170433928854,
+        "footprint_overlap": false
+      },
+      {
+        "first": "dev2",
+        "second": "confirm1",
+        "centerline_m": 0.6373774391990981,
+        "camera_trace_m": 0.7359953060606257,
+        "footprint_overlap": false
+      },
+      {
+        "first": "dev2",
+        "second": "confirm2",
+        "centerline_m": 0.90869411795169,
+        "camera_trace_m": 0.9601524173465186,
+        "footprint_overlap": false
+      },
+      {
+        "first": "dev2",
+        "second": "confirm3",
+        "centerline_m": 3.602530360732578,
+        "camera_trace_m": 3.6098426370616483,
+        "footprint_overlap": false
+      },
+      {
+        "first": "dev2",
+        "second": "explore0",
+        "centerline_m": 0.6306353938687551,
+        "camera_trace_m": 0.7105963254911192,
+        "footprint_overlap": false
+      },
+      {
+        "first": "dev2",
+        "second": "explore1",
+        "centerline_m": 0.17219175357722566,
+        "camera_trace_m": 0.28804697420515707,
+        "footprint_overlap": true
+      },
+      {
+        "first": "dev3",
+        "second": "confirm0",
+        "centerline_m": 0.290946730519523,
+        "camera_trace_m": 0.32901285182065365,
+        "footprint_overlap": false
+      },
+      {
+        "first": "dev3",
+        "second": "confirm1",
+        "centerline_m": 0.32070235421649146,
+        "camera_trace_m": 0.3494482146177717,
+        "footprint_overlap": false
+      },
+      {
+        "first": "dev3",
+        "second": "confirm2",
+        "centerline_m": 0.6878408246098802,
+        "camera_trace_m": 0.6376747427755365,
+        "footprint_overlap": false
+      },
+      {
+        "first": "dev3",
+        "second": "confirm3",
+        "centerline_m": 3.600013888862097,
+        "camera_trace_m": 3.5399769561333816,
+        "footprint_overlap": false
+      },
+      {
+        "first": "dev3",
+        "second": "explore0",
+        "centerline_m": 0.4652751873891406,
+        "camera_trace_m": 0.4757971085000387,
+        "footprint_overlap": false
+      },
+      {
+        "first": "dev3",
+        "second": "explore1",
+        "centerline_m": 0.17966964066107807,
+        "camera_trace_m": 0.1142680052708216,
+        "footprint_overlap": true
+      },
+      {
+        "first": "confirm0",
+        "second": "confirm1",
+        "centerline_m": 0.3001666203960726,
+        "camera_trace_m": 0.308913698392891,
+        "footprint_overlap": false
+      },
+      {
+        "first": "confirm0",
+        "second": "confirm2",
+        "centerline_m": 0.4686149805543992,
+        "camera_trace_m": 0.418228295768209,
+        "footprint_overlap": false
+      },
+      {
+        "first": "confirm0",
+        "second": "confirm3",
+        "centerline_m": 3.25,
+        "camera_trace_m": 3.19669854088063,
+        "footprint_overlap": false
+      },
+      {
+        "first": "confirm0",
+        "second": "explore0",
+        "centerline_m": 0.18980516325959096,
+        "camera_trace_m": 0.15973303757915386,
+        "footprint_overlap": true
+      },
+      {
+        "first": "confirm0",
+        "second": "explore1",
+        "centerline_m": 0.14819244245237334,
+        "camera_trace_m": 0.21916218386840802,
+        "footprint_overlap": true
+      },
+      {
+        "first": "confirm1",
+        "second": "confirm2",
+        "centerline_m": 0.3157530680769389,
+        "camera_trace_m": 0.3021156104321157,
+        "footprint_overlap": false
+      },
+      {
+        "first": "confirm1",
+        "second": "confirm3",
+        "centerline_m": 3.2707529714119348,
+        "camera_trace_m": 3.306230443824136,
+        "footprint_overlap": false
+      },
+      {
+        "first": "confirm1",
+        "second": "explore0",
+        "centerline_m": 0.19448907424325923,
+        "camera_trace_m": 0.3004236801778407,
+        "footprint_overlap": true
+      },
+      {
+        "first": "confirm1",
+        "second": "explore1",
+        "centerline_m": 0.41104865892008463,
+        "camera_trace_m": 0.43297983574591575,
+        "footprint_overlap": false
+      },
+      {
+        "first": "confirm2",
+        "second": "confirm3",
+        "centerline_m": 2.9281436098661557,
+        "camera_trace_m": 2.965238654855659,
+        "footprint_overlap": false
+      },
+      {
+        "first": "confirm2",
+        "second": "explore0",
+        "centerline_m": 0.17492855684535888,
+        "camera_trace_m": 0.1446075812012653,
+        "footprint_overlap": true
+      },
+      {
+        "first": "confirm2",
+        "second": "explore1",
+        "centerline_m": 0.683656346419749,
+        "camera_trace_m": 0.6747720389494475,
+        "footprint_overlap": false
+      },
+      {
+        "first": "confirm3",
+        "second": "explore0",
+        "centerline_m": 3.0450328405454017,
+        "camera_trace_m": 3.010729141134593,
+        "footprint_overlap": false
+      },
+      {
+        "first": "confirm3",
+        "second": "explore1",
+        "centerline_m": 3.469,
+        "camera_trace_m": 3.4663705246056344,
+        "footprint_overlap": false
+      },
+      {
+        "first": "explore0",
+        "second": "explore1",
+        "centerline_m": 0.4089645461406159,
+        "camera_trace_m": 0.4533721186406551,
+        "footprint_overlap": false
+      }
+    ]
+  },
+  "build_map": "71526a9e2908e4b6992ef9d2f8347641d81002ef49914a17e5d75349eed64e17",
+  "repeat_overlap": 25,
+  "products": {
+    "build.json": "b65d099f9a8f9b71b69fde27f402da9b4285f9c43613d68084a62f0ef283f8ca",
+    "confirm.json": "71a1d30ea3f3e85e3b6729708eae3ef0fad2e1ec1d859df4bd5d83a829936906",
+    "confirm_low.json": "8972aa2d8db229d6f574ac7f7e248e3b3a31525396bee912934faef282d63d61",
+    "dev.json": "7e0d4711eac9e70958e0d36d42e8f993633cc63e316b76b7a6187baf6a818377",
+    "dev_low.json": "2a98b12a807a55e8e4c891a165826b789d7cccd27e5b907dfcc4a351d4b2a2e4",
+    "explore.json": "2b877a504d80091d358063a2fa02cf51297f846ab6f3a10a9954eb75e0f48c25",
+    "gallery.json": "50b77199b79815b811149907ebbbde210ffc49be9b62249da06a6bc2116cd785",
+    "gallery_high.json": "356dd77f351254142d14f09e679f033a30716a1a75ef2bc05477a1e3cad30398",
+    "gallery_low.json": "cb6a7e05dc02c9c1a283e4fdd16753501dcc072a3cd7d3d546a0ce1661333ed1",
+    "groups.json": "ca44da38e5874a8c5c87f0859a4671469dbf5796fbe907387aa686113bd033e6",
+    "replacement.json": "e44fbc4d174c12d9edaf1f49ee3591e7b121ae553b459cb2faccb3e569905b63",
+    "selection.json": "0822df4521a84d0215dc7a113937f0c0e34f2bdf88e3d889fa8f9debba59423a"
+  }
+}
