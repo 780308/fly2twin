@@ -93,6 +93,7 @@ def validate_frames(views, bands, split, tags):
         zones[key][item["band"]] = item
     if len(zones) != len(views):
         raise ValueError("Frame and band tables do not cover the same views")
+    shared = {}
     for label, frames in arms.items():
         if [f["id"] for f in frames] != list(roster):
             raise ValueError("Missing or reordered frame")
@@ -104,6 +105,9 @@ def validate_frames(views, bands, split, tags):
             block = zones[label,row["id"]]
             if set(block) != set(BANDS):
                 raise ValueError("Incomplete spatial attribution")
+            signature = (row["reference"],row["target_sha256"],*[block[b]["reference"] for b in BANDS])
+            if shared.setdefault(row["id"],signature) != signature:
+                raise ValueError("Different target or regional denominator across representations")
             for item in block.values():
                 if any(row[k] != item[k] for k in ("height_cm","site","segment","run","scene","split")):
                     raise ValueError("Band belongs to another pose")
@@ -261,6 +265,9 @@ def derive(folder, out, result):
                       ("changes",changes),("safety",result.get("paths"))):
         if items:
             write(out/(key+".csv"),items)
+    if "quality_checks" in result:
+        from .expenses import costs
+        costs(folder,out)
     (out/"recount.json").write_text(json.dumps(result,ensure_ascii=False,indent=2,allow_nan=False)+"\n")
 
 
