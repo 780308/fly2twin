@@ -33,6 +33,7 @@ def parser():
             stage.add_argument("--" + path, type=Path, required=True)
     for stage in (reference, predict, score):
         stage.add_argument("--split", choices=SPLITS, required=True)
+        stage.add_argument("--replay-root", type=Path, help="Separate physical root for an audited confirmation replay")
     return command
 
 
@@ -44,7 +45,13 @@ def main():
         return
     if not args.worker:
         from .isolation import run
-        run(args)
+        authorization = None
+        if getattr(args, "split", None) == "confirm":
+            from .confirmation import authorize
+            authorization = authorize(args)
+        elif getattr(args, "replay_root", None) is not None:
+            raise ValueError("--replay-root applies to confirmation")
+        run(args, authorization=authorization)
         return
     if args.action == "build":
         from .assets import build

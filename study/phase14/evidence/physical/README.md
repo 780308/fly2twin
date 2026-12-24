@@ -83,6 +83,22 @@ done
   --paths "$out/score_$split/result/paths.csv" --summary "$out/score_$split/result/summary.json"
 ```
 
-开发完成并复核后可将 `split` 设为 `confirm`。将 `split` 设为 `regression` 可独立复跑旧 64 条路径。恢复时先核对日志和已有输出摘要，将失败阶段重跑至另一个新目录，后续命令引用实际成功的运行目录。预测可将完成的 `build.json`、`map/observed_free_map.npz` 和 `measured_collision.usdc` 拷贝到新目录再重开。
+将 `split` 设为 `regression` 可独立复跑旧 64 条路径。开发和回归可将失败阶段重跑至新目录，后续命令引用实际成功的运行目录。预测可将完成的 `build.json`、`map/observed_free_map.npz` 和 `measured_collision.usdc` 拷贝到新目录再重开。
+
+### 确认锁和异目录冷复跑
+
+确认阶段读取 HEAD 已提交的 `study/phase14/confirmation.json`。开始前核验工作树协议、实现、候选清单、已校准的独立几何和两组物理资产的摘要。正式运行采用锁中 `physical_root`，将上面命令的 `out` 改为该路径、`split` 改为 `confirm`，执行参考、两组预测、汇总和复算。三个阶段各保存同一执行签名，并在后续入口核对实际父路径、阶段回执和输出摘要。正式运行目录的候选及两组构建来自第二次锁定前的运行。
+
+冷复跑使用一个独立目录，按上面命令重新冻结候选并构建两组资产。预先复制锁中两个 `build.json` 原始回执作为审核依据，正式原卷可在复制后隐藏。
+
+```bash
+formal=$work/physical_formal_001
+mkdir -p "$out/sealed_builds"
+for arm in H M90; do
+  cp "$formal/build_$arm/result/build.json" "$out/sealed_builds/$arm.json"
+done
+```
+
+将 `split` 改为 `confirm`，在 `reference`、两条 `predict` 和 `score` 命令各加 `--replay-root "$out"`。冷跑核验原始回执的锁定 SHA，并要求候选字节、所选 RGB-D 清单、同组 survey 与 TSDF、地图、碰撞体和配置与锁定组一致。运行计时、目录名以及含路径的父融合回执摘要可与正式运行不同，审计保留两份回执摘要。冷跑各阶段共享独立执行签名，分开保存正式和冷跑的阶段产物。复算 `verify-table` 可直接使用可移交的 CSV 和汇总 JSON。
 
 旧回归反例可先用 `witness-reference` 的 `--path-id s3-07` 重新获得几何，再对两组分别运行 `trace-witness`。已执行的完整命令在正式运行目录下的 `witness_s3-07_r02/launch.json` 和 `trace_s3-07_{H,M90}_r02/launch.json`。

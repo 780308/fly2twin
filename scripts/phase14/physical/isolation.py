@@ -184,7 +184,7 @@ def inputs(args, out):
     return mounts, argv
 
 
-def run(args):
+def run(args, *, authorization=None):
     sandbox = shutil.which("bwrap")
     tracer = shutil.which("strace")
     if not sandbox or not tracer:
@@ -195,6 +195,9 @@ def run(args):
     output.mkdir()
     data_mounts, argv = inputs(args, out)
     mounts, python, code_hashes = software(args.action)
+    if authorization is not None:
+        from .confirmation import verify_mounts
+        verify_mounts(authorization, data_mounts, code_hashes)
     environment = {"PATH": "/usr/bin", "LC_ALL": "C.UTF-8", "PYTHONPATH": ":".join(python), "HOME": "/tmp",
                    "OMP_NUM_THREADS": "3", "OPENBLAS_NUM_THREADS": "1", "MKL_NUM_THREADS": "1",
                    "NUMBA_NUM_THREADS": "3", "PXR_WORK_THREAD_LIMIT": "2", "CUDA_VISIBLE_DEVICES": ""}
@@ -214,6 +217,8 @@ def run(args):
                  "source_sha256": code_hashes, "environment": environment, "writable_host_paths": [str(output)],
                  "git_HEAD": subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=REPO, text=True).strip(),
                  "start_utc": datetime.now(timezone.utc).isoformat()}
+        if authorization is not None:
+            audit["confirmation"] = authorization
         began = perf_counter()
         with subprocess.Popen(launch, stdout=log, stderr=subprocess.STDOUT, close_fds=True,
                               pass_fds=(info.fileno(),)) as process:
@@ -228,7 +233,12 @@ def run(args):
     if args.action == "reference" and (output / "reference.json").is_file():
         stage_status = load(output / "reference.json")["status"]
     audit["stage_status"] = stage_status
-    write_frozen(out / "audit.json", audit)
+    try:
+        if authorization is not None and code == 0 and audit["bubblewrap"]:
+            from .confirmation import confirm_outputs
+            audit["confirmation_outputs"] = confirm_outputs(authorization, output)
+    finally:
+        write_frozen(out / "audit.json", audit)
     if code or not audit["bubblewrap"]:
         raise RuntimeError(f"{args.action} worker failed; {out / 'worker.log'}")
     print(json.dumps({"action": args.action, "status": stage_status, "output": str(output),
