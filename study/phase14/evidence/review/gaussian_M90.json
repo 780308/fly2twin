@@ -1,0 +1,155 @@
+{
+  "status": "PASS",
+  "run": "main_001",
+  "arm": "M90",
+  "checked_utc": "2026-12-24T02:49:21.982473+00:00",
+  "cpu_only": true,
+  "python": "3.11.16",
+  "cwd": "/home/dongxianghong/projects/fly2twin_phase14_20261224",
+  "command": "/home/dongxianghong/projects/fly2twin_phase14_20261224/../s20_work/method_baselines/environments/pgsr_r0/bin/python -B -m scripts.phase14.review.gaussian M90 study/phase14/evidence/review/gaussian_M90.json",
+  "review_sha256": "4fa067c09e6e01fbee8b1c6a2275ce6dc0d3136cf01167de0e964cbe252024a9",
+  "repo_revision": "4a027a1ed848c8ea70a7f2f4b8f0059f112d5bfa",
+  "count": 1498879,
+  "iterations": 50000,
+  "full_sh_degree": 3,
+  "ply_sha256": "d5a5bd2725a9bec860b82b4769d6251c4ba901f5f7838c8213b29e762644f055",
+  "stages": {
+    "seed/M90": {
+      "trace_sha256": "4043efb4423c369bb1c65a90732cefe89d6b0bbb37e0db2f09d14ec299bdc1f9",
+      "selected_image_reads": 724,
+      "total_distinct_parent_files": 729,
+      "code_commit": "3f75921d91cb4e2b3157b231325c088bce8ba9f3",
+      "seconds": 12.103686356917024,
+      "parents": [
+        "build/M90/survey",
+        "inputs/M90"
+      ]
+    },
+    "train/M90": {
+      "trace_sha256": "bd800f779f0302e9184f041118be9a3d9eb88db3b57519b09580e75e142b8067",
+      "selected_image_reads": 724,
+      "total_distinct_parent_files": 735,
+      "code_commit": "3f75921d91cb4e2b3157b231325c088bce8ba9f3",
+      "seconds": 743.9194068480283,
+      "parents": [
+        "build/M90/survey",
+        "inputs/M90",
+        "seed/M90"
+      ]
+    },
+    "witness/M90": {
+      "trace_sha256": "33f88a964e8c298d3b9f6709e3b895f0119c6a1d79464da269d36c7ea4887de7",
+      "selected_image_reads": 724,
+      "total_distinct_parent_files": 745,
+      "code_commit": "4a027a1ed848c8ea70a7f2f4b8f0059f112d5bfa",
+      "seconds": 6.380213740281761,
+      "parents": [
+        "build/M90/survey",
+        "inputs/M90",
+        "seed/M90",
+        "train/M90"
+      ]
+    }
+  },
+  "rgbd_frames": 362,
+  "rgb_only": 15,
+  "cache_depth_pixels": 94627385,
+  "integer_pixel_K": [
+    [
+      420.0,
+      0.0,
+      319.5
+    ],
+    [
+      0.0,
+      420.0,
+      239.5
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "gsplat_pixel_center_K": [
+    [
+      420.0,
+      0.0,
+      320.0
+    ],
+    [
+      0.0,
+      420.0,
+      240.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "witness": [
+    {
+      "frame": 0,
+      "alpha_rejected": 7775,
+      "valid": 299425,
+      "paired": 288059,
+      "mae_m": 0.01140280719846487
+    },
+    {
+      "frame": 181,
+      "alpha_rejected": 0,
+      "valid": 307200,
+      "paired": 307200,
+      "mae_m": 0.002818584907799959
+    },
+    {
+      "frame": 361,
+      "alpha_rejected": 792,
+      "valid": 306408,
+      "paired": 306408,
+      "mae_m": 0.016459429636597633
+    }
+  ],
+  "compositing": [
+    {
+      "uv": [
+        319,
+        239
+      ],
+      "composited": 36,
+      "alpha_cpu": 0.9993571144854414,
+      "z_cpu": 6.173185910818812,
+      "alpha_reopened": 0.9993571639060974,
+      "z_reopened": 6.173184394836426,
+      "alpha_abs_delta": 4.9420656011989195e-08,
+      "z_abs_delta_m": 1.5159823858468258e-06
+    },
+    {
+      "uv": [
+        157,
+        361
+      ],
+      "composited": 26,
+      "alpha_cpu": 0.9780417243597115,
+      "z_cpu": 4.603405946302517,
+      "alpha_reopened": 0.9780421257019043,
+      "z_reopened": 4.6034064292907715,
+      "alpha_abs_delta": 4.01342192812848e-07,
+      "z_abs_delta_m": 4.829882547241482e-07
+    },
+    {
+      "uv": [
+        37,
+        44
+      ],
+      "composited": 34,
+      "alpha_cpu": 0.9998376285380972,
+      "z_cpu": 2.3727086076152695,
+      "alpha_reopened": 0.9998376369476318,
+      "z_reopened": 2.372708320617676,
+      "alpha_abs_delta": 8.409534624220782e-09,
+      "z_abs_delta_m": 2.869975936903302e-07
+    }
+  ]
+}
