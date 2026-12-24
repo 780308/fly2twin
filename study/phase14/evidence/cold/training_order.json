@@ -1,0 +1,130 @@
+{
+  "H": {
+    "first": {
+      "run": "main_001",
+      "checkpoint": "4a3e109a8a3a5ac72d7494fe4ed9a1fc9408b63d37c5a8ba5900c1f3cc66fccb",
+      "steps": 50000,
+      "index_sequence": "3af69af13ad972796748a23800663367132abfe15dc5940668c8fe0275db4591",
+      "visits": "c44c7035069d4a117598d1aa388aca3976d65f9747b554235ab08304ad9962d2",
+      "initial_points": "42f07198c2928b7ee30347e76a94180c144bc4af96528992277e4ead426ef23e",
+      "recipe": "ce68f421c18f72cfcc6ff1989d2bb207328e00020ee2ef17eeb170f10c82a974",
+      "implementation": "0864dcaa3e3ffd5e84e6d7a92f42d479c6da7f02f11193546969bee8923d1780",
+      "curve": "dc3b57eeac12ef970347b357a0db06ebb5082d8acb46c97a6e056a7669dba018",
+      "topology": "591d82f81f4b3e81397e4c52eb1599129d599b5ee9950046a72e65398f7fce8d",
+      "gaussians": 1409696,
+      "updates_limited": 0
+    },
+    "second": {
+      "run": "cold_001",
+      "checkpoint": "bf3fdf26ae4e554c1b84383b6c9fdf3b28ef3801041ae537dab2fc8970da5114",
+      "steps": 50000,
+      "index_sequence": "3af69af13ad972796748a23800663367132abfe15dc5940668c8fe0275db4591",
+      "visits": "c44c7035069d4a117598d1aa388aca3976d65f9747b554235ab08304ad9962d2",
+      "initial_points": "42f07198c2928b7ee30347e76a94180c144bc4af96528992277e4ead426ef23e",
+      "recipe": "ce68f421c18f72cfcc6ff1989d2bb207328e00020ee2ef17eeb170f10c82a974",
+      "implementation": "0864dcaa3e3ffd5e84e6d7a92f42d479c6da7f02f11193546969bee8923d1780",
+      "curve": "7895e8175d313d0341cf5fc81f43e10608f69689ed9e85cc1477a2d56e73f91f",
+      "topology": "5799cd91bb24a9d616ede4dd761e067b8f2f98c2ebd8656da62706a3b007cd19",
+      "gaussians": 1397460,
+      "updates_limited": 0
+    },
+    "first_different_loss_record": {
+      "iteration": 100,
+      "differences": {
+        "loss": [
+          0.14680112898349762,
+          0.14680157601833344
+        ],
+        "rgb_loss": [
+          0.13416273891925812,
+          0.13416293263435364
+        ],
+        "metric_loss": [
+          0.026980852708220482,
+          0.026980336755514145
+        ],
+        "pearson_loss": [
+          0.07242226600646973,
+          0.07242591679096222
+        ]
+      }
+    },
+    "first_different_topology_record": {
+      "iteration": 601,
+      "differences": {
+        "gaussians": [
+          66344,
+          66347
+        ],
+        "split": [
+          6567,
+          6570
+        ]
+      }
+    }
+  },
+  "M90": {
+    "first": {
+      "run": "main_001",
+      "checkpoint": "0a4b3ca4f6a7f19c814eb04a70c7cc6567bd0a9885289cd41cc6ffb624d294cf",
+      "steps": 50000,
+      "index_sequence": "3af69af13ad972796748a23800663367132abfe15dc5940668c8fe0275db4591",
+      "visits": "c44c7035069d4a117598d1aa388aca3976d65f9747b554235ab08304ad9962d2",
+      "initial_points": "7b24f206ed516e0c91e633fa01575b3e2a26c39a5990259637cb6998b6494f91",
+      "recipe": "ce68f421c18f72cfcc6ff1989d2bb207328e00020ee2ef17eeb170f10c82a974",
+      "implementation": "0864dcaa3e3ffd5e84e6d7a92f42d479c6da7f02f11193546969bee8923d1780",
+      "curve": "5b80663778d76bc776c11ffa5530c20bfd682716adaa4e9aae1d024211b1d326",
+      "topology": "8ea2ddfc29cf81bab2c5c0a456f97361e4c85dfbc34aeccfeee7b37a50229a54",
+      "gaussians": 1498879,
+      "updates_limited": 37
+    },
+    "second": {
+      "run": "cold_001",
+      "checkpoint": "f47a5c877a8d9476823714f5faf32925420314028e18a47ae0cfcd4a2d5eddaa",
+      "steps": 50000,
+      "index_sequence": "3af69af13ad972796748a23800663367132abfe15dc5940668c8fe0275db4591",
+      "visits": "c44c7035069d4a117598d1aa388aca3976d65f9747b554235ab08304ad9962d2",
+      "initial_points": "7b24f206ed516e0c91e633fa01575b3e2a26c39a5990259637cb6998b6494f91",
+      "recipe": "ce68f421c18f72cfcc6ff1989d2bb207328e00020ee2ef17eeb170f10c82a974",
+      "implementation": "0864dcaa3e3ffd5e84e6d7a92f42d479c6da7f02f11193546969bee8923d1780",
+      "curve": "b6499c3008776ec73a6603fe897f81926e16e7d7bac48cb545cf98edce516e0a",
+      "topology": "f7b943177b650d91e24dae6f20462a16ab05be81d8a56396b64846c6d4f1e1cc",
+      "gaussians": 1498916,
+      "updates_limited": 34
+    },
+    "first_different_loss_record": {
+      "iteration": 100,
+      "differences": {
+        "rgb_loss": [
+          0.145864337682724,
+          0.1458643525838852
+        ],
+        "metric_loss": [
+          0.05895692855119705,
+          0.058957260102033615
+        ],
+        "pearson_loss": [
+          0.10196182131767273,
+          0.10196074098348618
+        ]
+      }
+    },
+    "first_different_topology_record": {
+      "iteration": 601,
+      "differences": {
+        "gaussians": [
+          68237,
+          68236
+        ],
+        "split": [
+          8309,
+          8307
+        ],
+        "pruned": [
+          73,
+          72
+        ]
+      }
+    }
+  }
+}
