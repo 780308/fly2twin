@@ -34,3 +34,110 @@
 - `verify_lock_001` 核验 90 个不同开发节点，共 96 次，重算 0。`seal_001` 于上海 10:56:40 记录 [第二锁](confirmation.json)，`525e17f` 先提交再启动 `confirm_001`。九组资产、四组二次渲染、第二份 90 帧分配、各物理候选和 106 项代码或配置均有摘要。`push_005` 已回查锁定提交。原始确认图、候选资格和通行标签在第二锁之后才生成。
 - `confirm_001` 的 H / M90 确认四高度同输入复建差均为 0。另一批 90 个低位机位与第一份重合 25 个，仍改善 45.0181 个百分点。发布后复核脚本增加种子 13 的标签置换、前五尝试回查、图库表面追踪及分摊成本，未改锁内代码。
 - `cold_001` 由 `648fbb8` 在独立目录启动，使用 `drive_002`。采样和网格起步与 `confirm_001` 的后段在 CPU 并行，重型 GPU 工序由共享文件锁串行。两次运行同一组机位，不能增加空间统计量。
+
+## 正式输出和复查
+
+- `ops/confirm_001` 在 `525e17f` 上开始，PID 2082587，`main_001/_attempts/1798081005721867551`。47 个新节点，上海 11:08:35 退出 0。`verify_full_001` 在 `_attempts/1798081719316760739` 复核 143 次，137 个不同阶段，零重算。`support_full_001` 在 `diagnostics_001` 验证 15 项。`gallery_full_001` 在 `gallery_trace_001` 追 864 个图库视角和 800 个固定排名。`corner_001` 只读追查 `g014` 与确认反例。独立确认复核在 `review_confirm_001`，第一次图库路径猜测有误，改按原运行回执定位，失败日志保留。
+- `tables_002` 相对 `tables_001` 只将 A 的空 alpha 比较列留空，更新表摘要。`figures_002` 解决两条混合曲线遮挡，`cases_002` 仅索引目录改变。`recount_full_001` 在 `derived_001` 形成含独立物理的分组表。终端打印分别注明 pooled 和 segment-mean。无锁内源码变化。代码、摘要、106 个锁定依赖均在本分支。
+- `physical_formal_001` 的 `reference_confirm` 进程 2082820 扫完诊断候选，耗时 1,167.48 s。`confirm_H`、`confirm_M90`、`score_confirm` 均退出 0。首次查因目录 `inspect_confirm_misses` 无可用回执，按[物理记录](evidence/physical/README.md)使用 `inspect_confirm_misses_r02` 的独立重读。四阶段审计与两个反例分别见 [confirm_audit.json](evidence/physical/confirm_audit.json)、[confirm_misses.json](evidence/physical/confirm_misses.json)。审计通过只说明可复算。
+- `delivery_001` 文件复制和逐文件摘要通过，旧校验器按 `dataset_root` 绝对路径拒绝副本。`relocation_test_001` 确认在私有 tmpfs 内才能创建临时别名，原输入目录不可见。每组均先核对 724 个文件，再按原校验器重开，不改历史或原始回执。`delivery_002` 正式重开 8 个 A 与 2 个 C。`delivery_check_001` 使用 Git 内的清单再次比对全部内容及重开结果，`rsync -acni` 差集为空。`portable_receipts_001` 在原物理目录不可用的情况下核实两份随仓库提供的锁定建图回执，并拒绝损坏副本。
+
+## 在原服务器重跑
+
+原服务器 x86-64、Linux 6.8、i9-14900K、125 GiB RAM，RTX PRO 6000 Blackwell 97,887 MiB，驱动 580.142。配置来自 [server.json](../../scripts/phase12/server.json)，含固定解释器、USD、原生扩展、Torch 权重、机器人和已有 Isaac 镜像。预检时另有作业占显存，轮到训练时实际可用 4,425 MiB。每次 GPU 任务持全局锁并检查 4,100 MiB 门限，磁盘保留 50 GiB。固定 CPU 线程并隔离 CUDA。主机需原有容器、bwrap 和 strace 权限，不安装或更新系统包。
+
+先在本分支根目录的 Bash 终端设置路径。`main_001`、`drive_001/002`、`cold_001` 与以下已登记的目录均保留。
+
+```bash
+set -euo pipefail
+BASE=/home/dongxianghong/projects
+cd "$BASE/fly2twin_phase14_20261224"
+W="$BASE/fly2twin_work/phase14_robot_view"
+I="$W/icl"
+P12="$BASE/fly2twin_work/phase12_tum_real2sim_20261217"
+P13="$BASE/fly2twin_work/phase13_real2sim"
+CPU="$BASE/s20_work/method_baselines/environments/pgsr_r0/bin/python"
+export PYTHONPATH="$P12/fixed/software/usd_python:$P13/physical/run_001/site:$BASE/fly2twin_work/environment/truck/metrics"
+export TORCH_HOME="$BASE/fly2twin_work/models/torch"
+export CUDA_VISIBLE_DEVICES= OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=4 PXR_WORK_THREAD_LIMIT=3 OPENCV_IO_ENABLE_OPENEXR=1
+df -h "$W"
+nvidia-smi --query-gpu=name,memory.free,utilization.gpu --format=csv
+python3 -B -m scripts.phase14.baseline
+python3 -B -m scripts.phase14 verify "$I/main_001" --through complete
+```
+
+**新目录全量。** 已跑过的实例是 `drive_002`、`cold_001` 和 `physical_replay_001`，下面仅将运行号换成未用的时间戳。先保存终端打印的变量。一次全量含小规模高斯试跑、两组 50k、独立复建、探索、确认、二次重开和独立通行复跑。重用的是提交前已锁的试验条件。无需再执行 `seal`。
+
+```bash
+id=$(date +%Y%m%d_%H%M%S)
+D="$I/drive_$id"
+R="$I/cold_$id"
+P="$I/physical_replay_$id"
+printf '%s\n' "$D" "$R" "$P"
+python3 -B -m scripts.phase14 drive "$D"
+python3 -B -m scripts.phase14 run "$R" --drive "$D" --through complete
+python3 -B -m scripts.phase14 verify "$R" --drive "$D" --through complete
+python3 -B -m scripts.phase14.replay_physical "$R" "$P"
+for split in dev confirm regression
+do
+  cmp "$P/score_$split/result/paths.csv" "study/phase14/evidence/physical/${split}_paths.csv"
+done
+```
+
+**中断与恢复。** 从 `$W/STATUS.md` 和 `$R/_attempts/*/run.json` 取 PID、命令、根目录和实际 `--drive`。先用 `ps` 与 `flock -n "$R/.lock" true` 判断是否仍有进程，原任务运行时不要启动第二个。检查空间、GPU 和阶段错误后，保持上面同一 `R`、`D`，运行以下命令。`verify` 只检验，遇失败先查日志。`resume` 复核输入、实际打开的源码和输出摘要，保留被替代目录。同一训练的断点必须匹配配方和源码。独立物理全量入口要求新目录。
+
+```bash
+python3 -B -m scripts.phase14 resume "$R" --drive "$D" --through complete
+python3 -B -m scripts.phase14 verify "$R" --drive "$D" --through complete
+```
+
+正式主根省略 `--drive` 即使用 `drive_001`。`ops/recovery_001` 在独立副本评分到第 20/40 张后给该子进程发送 SIGTERM，故意破坏一次派生文件。两次均只重算 `score/H`，复用前四个节点，最后 5/5 通过，原件不变。[恢复回执](evidence/recovery.json)
+
+## 小表、图和原始证据
+
+上面新运行完成后，同一组变量可用来导表、检查复建差别和重画图。原始命令见 `ops/{tables_002,recount_full_001,support_full_001,figures_002,gallery_full_001,corner_001}/command.sh`。新导出的视觉表用 `--visual-only`，避免误配仓库内的原运行物理表。完整物理复核使用上面逐分区的 `cmp` 和隔离程序自动执行的 `verify-table`。
+
+```bash
+T="$I/tables_$id"
+U="$I/derived_$id"
+S="$I/diagnostics_$id"
+python3 -B -m scripts.phase14.export_tables "$R" "$T"
+python3 -B -m scripts.phase14.recheck --tables "$T" --visual-only --out "$U"
+python3 -B -m scripts.phase14.replicate study/phase14/evidence/tables "$T" "$U/cold.json"
+python3 -B -m scripts.phase14.diagnostics "$R" "$S"
+python3 -B -m scripts.phase14.diagnostics "$R" "$S" --verify
+"$CPU" -B -m scripts.phase14.mechanism "$R" "$S" "$T" "$I/mechanism_$id"
+"$CPU" -B -m scripts.phase14.gallery_trace "$R" "$T" "$I/gallery_trace_$id"
+"$CPU" -B -m scripts.phase14.corner "$R" "$P13" "$I/corner_$id"
+MPLCONFIGDIR="$U/mpl" "$CPU" -B -m scripts.phase14.figures "$R" "$S" "$T" "$U" "$I/figures_$id" --archive "$I/cases_$id"
+```
+
+### 查原件
+
+以下相对路径均在 `/home/dongxianghong/projects/fly2twin_work/phase14_robot_view/icl/` 下。服务器 `../STATUS.md` 和 `../ops/` 记录进程、命令、时间、退出与失败。审阅 GPU 日志时用实际进程 PID 和目录内锁，不能仅看终端最后一行。
+
+| 原件 | 路径或定位方法 |
+|---|---|
+| 主运行与逐文件签名 | `main_001/_state/<阶段>.json` 记录文件 SHA、输入、启动命令和进程。[血缘表](evidence/tables/lineage.json) 的阶段名、提交、attempt 和 receipt 对应 `main_001/_attempts/<attempt>/<阶段>/{receipt.json,log,worker.time,reads.json,open.trace}` |
+| 图像和位姿 | `main_001/{lists,capture,inputs,observe,local,score,reload,rescore}`。行键用 `run/split/asset/id`，位姿见同名清单，`asset` 的 A/C 表示网格/高斯，`_r` 沿用同一输入，`_b` 只换选帧。`A_H_high` 用高位图库，`world` 为原始场景图库。开发的 `observe/dev/<资产>/gallery` 在两划分中共享。每个 `motion` 只对应九次回放 |
+| 视觉产物 | `main_001/package/<组>/scene/scene.usda`、`main_001/train/<组>/model/export/gaussians.ply`、`main_001/train/<组>/fit/restart.pt`。固定高斯配置见 `training_spec.json`。`diagnostics_001/support/<划分>/<组>/votes.npz` 为每个样点的投票 |
+| 物理 | `drive_001/drive`、`drive_002/drive`、`physical_formal_001` 和 `physical_replay_001`。逐行键为划分加路径 ID，分组列为地图、实载碰撞与合取的 H/M90。`audit.json`、`launch.json` 和 `opens.log` 绑定所属独立进程、真值和实际文件 |
+| 衍生表与反例 | `tables_002`、`derived_001`、`mechanism_001`、`corner_001`、`gallery_trace_001`、`cases_002`。NPZ 保存同位原始 RGB、深度和整帧误差分类。按 [index](evidence/cases.json) 取出，0 无真值、1 缺测、2 超差、3 达标 |
+
+### 从服务器取回交付件
+
+[交付回执](evidence/delivery/report.json) 对应 `delivery_002/payload`，4,655 个文件，5,156,151,962 字节。包含 8 套网格、2 套完整高斯及断点、两套通行资产、构建输入和 10 个机位的对照数组。仓库只提供[相对路径](evidence/delivery/files.txt)、[摘要](evidence/delivery/SHA256SUMS)、轻量证据和报告图。原始模型、纹理和日志不在 Git。仅在已有访问权限且满足[来源许可](../phase13/external.md)的设备取回。
+
+```bash
+python3 -B -S -m scripts.phase14.check_copy "$I/delivery_002/payload"
+python3 -B -S -m scripts.phase14.check_copy "$I/delivery_002/payload" --reopen "$I/check_$id"
+```
+
+第一条只做 SHA-256 校验，第二条使用原服务器的隔离环境与 GPU。两条在 `delivery_check_001` 里联合验证，另有 `rsync -acni` 回查。若在授权的接收机已有本研究分支，在其仓库根设置 `SERVER` 为 SSH 别名，再用以下命令。未代为向外部传输。
+
+```bash
+src=/home/dongxianghong/projects/fly2twin_work/phase14_robot_view/icl
+dest=$(mktemp -d)
+rsync -a --partial --files-from=study/phase14/evidence/delivery/files.txt "$SERVER:$src/delivery_002/payload/" "$dest/"
+python3 -B -S -m scripts.phase14.check_copy "$dest"
+```

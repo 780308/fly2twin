@@ -61,11 +61,12 @@ H 和 M90 分别把 362 帧光轴深度投进严格观测栅格，再用同组�
 从 Phase XIV 研究树根运行。将 `PROTOCOL` 设为冻结候选清单时的协议提交 SHA。构建只需完成对应组的 RGB-D 和融合，路径冻结只需旧地图与已提交的协议。`OUT` 使用一个新的运行目录。
 
 ```bash
+PROTOCOL=fc38e431618cecccac3eb1e7c6f0c00439100447
 py=../s20_work/method_baselines/environments/pgsr_r0/bin/python
 old=../fly2twin_work/phase13_real2sim/icl
 work=../fly2twin_work/phase14_robot_view/icl
 main="$work/main_001"
-out="$work/physical_replay_001"
+out="$work/physical_manual_$(date +%Y%m%d_%H%M%S)"
 old_run="$old/run_001"
 
 "$py" -B -m scripts.phase14.physical freeze \

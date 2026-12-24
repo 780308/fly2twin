@@ -12,6 +12,12 @@ Incremental drone reconstruction · Interactive digital twin · Differentiable v
 
 </div>
 
+## Phase XIV · [Reconstruction at robot camera height](study/phase14/README.md)
+
+In one synthetic living room, replacing 90 of 362 high views with 18 cm views raised mesh Q20 from 47.17% to 92.76% and top-1 retrieval from 16/40 to 25/40. Local pose success fell by one query. New static false passes rule out replacing the collision layer.
+
+[Five-minute walkthrough in Chinese](study/phase14/LEARN.md) · [Frozen protocol](study/phase14/protocol.md) · [Reproduction and evidence](study/phase14/STATUS.md)
+
 ## Phase XIII · [Real2Sim assets, tests and hands-on lessons](study/phase13/README.md)
 
 Three rooms, two real-world image retrieval tests and a separate synthetic geometry reference. Start with the photo mesh and measured collision surfaces. Add a Gaussian camera for RGB when the budget permits.
