@@ -312,13 +312,18 @@ def main():
                   f"  segment-mean Q20 {block['q20']:.4%}"
                   f"  Top1 {t['top1']}/{t['n']}  Top5 {t['top5']}/{t['n']}")
     if "quality_checks" in result:
-        misses = sorted({f"{r['split']}/{p}" for r in result.get("paths",[]) for p in r["newly_allowed_errors"].split()})
-        print("A performance gate", "PASS" if all(result["quality_checks"].values()) else "REVIEW",
-              "| added static false passes", misses if "paths" in result else "NOT CHECKED")
+        print("A visual quality gate", "PASS" if all(result["quality_checks"].values()) else "REVIEW")
+        if "paths" in result:
+            misses = {radius:sorted(f"{r['split']}/{p}" for r in result["paths"] if r["radius"]==radius
+                                     for p in r["newly_allowed_errors"].split()) for radius in ("with_margin","body")}
+            print("No-new-static-false-pass gate", "FAIL" if any(misses.values()) else "PASS",
+                  "| added false passes",misses)
+        else:
+            print("Static false-pass gate NOT CHECKED")
         print("Independent rescore ΔQ20", {k:v["score_delta"] for k,v in result["independent_reload"].items()})
     if args.out:
         derive(args.tables,args.out,result)
-    print("Evidence checks PASS")
+    print("Evidence integrity checks PASS")
 
 
 if __name__ == "__main__":

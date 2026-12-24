@@ -1,0 +1,21 @@
+split,kind,radius,arm,n,clear,obstructed,unlabelled,false_pass,false_block,unknown,newly_allowed_errors,false_pass_ids,false_block_ids
+dev,diagnostic,body,H,16,8,8,0,0,0,15,,,
+dev,diagnostic,body,M90,16,8,8,0,0,0,6,,,
+dev,diagnostic,with_margin,H,16,8,8,0,0,0,15,,,
+dev,diagnostic,with_margin,M90,16,8,8,0,0,2,6,,,diagnostic-0011 diagnostic-0120
+dev,natural,body,H,9,9,0,0,0,0,9,,,
+dev,natural,body,M90,9,9,0,0,0,0,9,,,
+dev,natural,with_margin,H,9,8,1,0,0,0,8,,,
+dev,natural,with_margin,M90,9,8,1,0,0,0,8,,,
+confirm,diagnostic,body,H,8,0,8,0,0,0,6,,,
+confirm,diagnostic,body,M90,8,0,8,0,1,0,4,diagnostic-0009,diagnostic-0009,
+confirm,diagnostic,with_margin,H,8,0,8,0,0,0,5,,,
+confirm,diagnostic,with_margin,M90,8,0,8,0,1,0,3,diagnostic-0009,diagnostic-0009,
+confirm,natural,body,H,13,12,0,1,0,0,13,,,
+confirm,natural,body,M90,13,12,0,1,0,0,11,,,
+confirm,natural,with_margin,H,13,1,12,0,0,0,12,,,
+confirm,natural,with_margin,M90,13,1,12,0,1,0,1,natural-0010,natural-0010,
+regression,legacy_regression,body,H,64,22,42,0,0,0,50,,,
+regression,legacy_regression,body,M90,64,22,42,0,3,2,24,s2-04 s3-07 s4-15,s2-04 s3-07 s4-15,s1-07 s1-10
+regression,legacy_regression,with_margin,H,64,7,57,0,0,0,40,,,
+regression,legacy_regression,with_margin,M90,64,7,57,0,1,2,11,s3-07,s3-07,s2-07 s3-08

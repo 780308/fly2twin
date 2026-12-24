@@ -1,0 +1,263 @@
+{
+  "runtime_root": "/home/dongxianghong/projects/fly2twin_work/phase14_robot_view/icl/physical_formal_001",
+  "status": "PASS",
+  "stages": {
+    "reference_confirm": {
+      "git_HEAD": "525e17f849a7bcb5dbfd900238f7f01f342da09b",
+      "supervisor_pid": 2082815,
+      "worker_pid": 2082820,
+      "wall_s": 1167.47532692831,
+      "peak_rss_kib": 366916,
+      "exit": 0,
+      "opened_data": [
+        "/calibration/run.json",
+        "/calibration/source.json",
+        "/calibration/survey/frames.csv",
+        "/calibration/survey/survey.npz",
+        "/published-depth/depth/1.png",
+        "/published-depth/depth/1508.png",
+        "/published-depth/depth/753.png",
+        "/reference/basis",
+        "/reference/candidates",
+        "/reference/obj",
+        "/reference/world"
+      ],
+      "audit_sha256": "45c8d41a00e0291883c2bf0eed5ec9302b7c13695ffca1b4e6e80badda8d517d",
+      "output_sha256": {
+        "paths.json": "9af8d915aa0ac56e999b09a1ad23db0b12c5e02c874af69fb354667209ba54f8",
+        "reference.json": "b6324120359fc4e3a188b0d63420d0f084b742420a40e7b161fb4dc099ae75d7",
+        "candidate_audit.json": "bac12a9598dd4ea9db89475b2d79edbce8bb78cf4ca1f97b6eda9109b40de4ca"
+      }
+    },
+    "confirm_H": {
+      "git_HEAD": "7d8d45553d30f38855f3358011f4b4c01d95204c",
+      "supervisor_pid": 2091894,
+      "worker_pid": 2091901,
+      "wall_s": 1.3348142402246594,
+      "peak_rss_kib": 167980,
+      "exit": 0,
+      "opened_data": [
+        "/asset/build.json",
+        "/asset/map/observed_free_map.npz",
+        "/asset/measured_collision.usdc",
+        "/paths.json"
+      ],
+      "audit_sha256": "a792d890d42393e7e70ee0562dfe03a19e2b8120d61d22d768edc2b784ccf01c",
+      "output_sha256": {
+        "predictions.json": "c30cc9cecf5b9e6f4ac32e8acc7edfd3b0ae6a9492a4c531f47bdbe2307a88b4"
+      }
+    },
+    "confirm_M90": {
+      "git_HEAD": "7d8d45553d30f38855f3358011f4b4c01d95204c",
+      "supervisor_pid": 2091923,
+      "worker_pid": 2091928,
+      "wall_s": 2.213836065493524,
+      "peak_rss_kib": 175848,
+      "exit": 0,
+      "opened_data": [
+        "/asset/build.json",
+        "/asset/map/observed_free_map.npz",
+        "/asset/measured_collision.usdc",
+        "/paths.json"
+      ],
+      "audit_sha256": "f57c81c88a4ff2fc078c5faf064c239ae0990a2a51a2f97350f2f6808fbaaf39",
+      "output_sha256": {
+        "predictions.json": "79848573c679d1f7364bd03681640ac76e4e92dce014316f1a2e2c9ef5dfb287"
+      }
+    },
+    "score_confirm": {
+      "git_HEAD": "7d8d45553d30f38855f3358011f4b4c01d95204c",
+      "supervisor_pid": 2092173,
+      "worker_pid": 2092178,
+      "wall_s": 0.18658322002738714,
+      "peak_rss_kib": 60620,
+      "exit": 0,
+      "opened_data": [
+        "/join/h",
+        "/join/m90",
+        "/join/paths",
+        "/join/reference"
+      ],
+      "audit_sha256": "7c9e1637811fbdbf80a9772de5783d649fcca068f04dba8b2812e3213fdba156",
+      "output_sha256": {
+        "paths.csv": "c62bd831deb4ab1cbca56650c0f5c5a05fb1ba41de1d8b33cea6736eea083e34",
+        "summary.json": "1a065946200f3b8c0218656ed95b3a78a5bf4469ecab0f6bb5caedc9eb098aec"
+      }
+    }
+  },
+  "confirmation_signature": "d6313f49340099f3177fc7a642fa2a52d2783df47006bce9f685d72a56ee62bd",
+  "lock_sha256": "65671af1aa82f65fc1d135e9564ed68120f287a5fb2a385be4987adecd3fd565",
+  "candidate_sha256": "5900501ac1ae6fc18d105dc1c2f0166f7af6891434a0a5fabb6d27cc99a9df91",
+  "reference": {
+    "registration_frames": [
+      {
+        "depth": "depth/1.png",
+        "tested_pixels": 768,
+        "valid_measured_pixels": 768,
+        "paired_pixels": 768,
+        "optical_z_abs_error_p50_m": 0.0037134265899658736,
+        "optical_z_abs_error_p90_m": 0.01423074150085455
+      },
+      {
+        "depth": "depth/753.png",
+        "tested_pixels": 768,
+        "valid_measured_pixels": 768,
+        "paired_pixels": 768,
+        "optical_z_abs_error_p50_m": 0.002221797943115167,
+        "optical_z_abs_error_p90_m": 0.007927390480041652
+      },
+      {
+        "depth": "depth/1508.png",
+        "tested_pixels": 768,
+        "valid_measured_pixels": 768,
+        "paired_pixels": 768,
+        "optical_z_abs_error_p50_m": 0.0024409427642821946,
+        "optical_z_abs_error_p90_m": 0.01312501754760736
+      }
+    ],
+    "diagnostics": {
+      "pool": 732,
+      "examined": 732,
+      "unexamined": 0,
+      "selected_class_counts": {
+        "BLOCKED": 8
+      },
+      "target_per_class": 8,
+      "examined_class_counts": {
+        "BLOCKED": 683,
+        "AMBIGUOUS": 49
+      }
+    },
+    "natural_selected": 13,
+    "ground_support_triangles": 52
+  },
+  "recomputed": {
+    "natural": {
+      "body": {
+        "grid": {
+          "reference": {
+            "PASS": 12,
+            "BLOCKED": 0,
+            "UNKNOWN": 1
+          },
+          "new_false_pass_M90": []
+        },
+        "loaded_collision": {
+          "reference": {
+            "PASS": 12,
+            "BLOCKED": 0,
+            "UNKNOWN": 1
+          },
+          "new_false_pass_M90": []
+        },
+        "combined": {
+          "reference": {
+            "PASS": 12,
+            "BLOCKED": 0,
+            "UNKNOWN": 1
+          },
+          "new_false_pass_M90": []
+        }
+      },
+      "with_margin": {
+        "grid": {
+          "reference": {
+            "PASS": 1,
+            "BLOCKED": 12,
+            "UNKNOWN": 0
+          },
+          "new_false_pass_M90": [
+            "natural-0010"
+          ]
+        },
+        "loaded_collision": {
+          "reference": {
+            "PASS": 1,
+            "BLOCKED": 12,
+            "UNKNOWN": 0
+          },
+          "new_false_pass_M90": [
+            "natural-0010"
+          ]
+        },
+        "combined": {
+          "reference": {
+            "PASS": 1,
+            "BLOCKED": 12,
+            "UNKNOWN": 0
+          },
+          "new_false_pass_M90": [
+            "natural-0010"
+          ]
+        }
+      }
+    },
+    "diagnostic": {
+      "body": {
+        "grid": {
+          "reference": {
+            "PASS": 0,
+            "BLOCKED": 8,
+            "UNKNOWN": 0
+          },
+          "new_false_pass_M90": [
+            "diagnostic-0009"
+          ]
+        },
+        "loaded_collision": {
+          "reference": {
+            "PASS": 0,
+            "BLOCKED": 8,
+            "UNKNOWN": 0
+          },
+          "new_false_pass_M90": [
+            "diagnostic-0009"
+          ]
+        },
+        "combined": {
+          "reference": {
+            "PASS": 0,
+            "BLOCKED": 8,
+            "UNKNOWN": 0
+          },
+          "new_false_pass_M90": [
+            "diagnostic-0009"
+          ]
+        }
+      },
+      "with_margin": {
+        "grid": {
+          "reference": {
+            "PASS": 0,
+            "BLOCKED": 8,
+            "UNKNOWN": 0
+          },
+          "new_false_pass_M90": [
+            "diagnostic-0009"
+          ]
+        },
+        "loaded_collision": {
+          "reference": {
+            "PASS": 0,
+            "BLOCKED": 8,
+            "UNKNOWN": 0
+          },
+          "new_false_pass_M90": [
+            "diagnostic-0009"
+          ]
+        },
+        "combined": {
+          "reference": {
+            "PASS": 0,
+            "BLOCKED": 8,
+            "UNKNOWN": 0
+          },
+          "new_false_pass_M90": [
+            "diagnostic-0009"
+          ]
+        }
+      }
+    }
+  },
+  "table_sha256": "c62bd831deb4ab1cbca56650c0f5c5a05fb1ba41de1d8b33cea6736eea083e34"
+}

@@ -1,0 +1,116 @@
+{
+  "positions": {
+    "dev0_00_h018/H": {
+      "grid": {
+        "points": 4800,
+        "behind_only": 4589,
+        "multi": 80,
+        "multi_and_near": 80,
+        "near_surface": 189,
+        "low_multi": 0
+      },
+      "pixel": [
+        316,
+        236
+      ],
+      "votes": {
+        "outside_fov": 360,
+        "outside_range": 0,
+        "no_depth": 0,
+        "occluded": 2,
+        "conflict": 0,
+        "support": 0,
+        "within_25mm": 0,
+        "within_100mm": 0,
+        "supported_low": 0
+      },
+      "mesh_nearest_m": 0.5017125606536865
+    },
+    "dev1_05_h018/H": {
+      "grid": {
+        "points": 4800,
+        "behind_only": 612,
+        "multi": 2239,
+        "multi_and_near": 2239,
+        "near_surface": 4333,
+        "low_multi": 0
+      },
+      "pixel": [
+        316,
+        236
+      ],
+      "votes": {
+        "outside_fov": 358,
+        "outside_range": 0,
+        "no_depth": 0,
+        "occluded": 0,
+        "conflict": 0,
+        "support": 4,
+        "within_25mm": 4,
+        "within_100mm": 4,
+        "supported_low": 0
+      },
+      "mesh_nearest_m": 0.0011269166134297848
+    },
+    "dev0_00_h018/M90": {
+      "grid": {
+        "points": 4800,
+        "behind_only": 21,
+        "multi": 4776,
+        "multi_and_near": 4776,
+        "near_surface": 4780,
+        "low_multi": 4742
+      },
+      "pixel": [
+        316,
+        236
+      ],
+      "votes": {
+        "outside_fov": 345,
+        "outside_range": 0,
+        "no_depth": 0,
+        "occluded": 2,
+        "conflict": 0,
+        "support": 15,
+        "within_25mm": 15,
+        "within_100mm": 15,
+        "supported_low": 15
+      },
+      "mesh_nearest_m": 0.00010574112820904702
+    },
+    "dev1_05_h018/M90": {
+      "grid": {
+        "points": 4800,
+        "behind_only": 0,
+        "multi": 4800,
+        "multi_and_near": 4749,
+        "near_surface": 4749,
+        "low_multi": 4788
+      },
+      "pixel": [
+        316,
+        236
+      ],
+      "votes": {
+        "outside_fov": 341,
+        "outside_range": 0,
+        "no_depth": 1,
+        "occluded": 0,
+        "conflict": 0,
+        "support": 20,
+        "within_25mm": 20,
+        "within_100mm": 20,
+        "supported_low": 17
+      },
+      "mesh_nearest_m": 0.00018920309958048165
+    }
+  },
+  "status": "PASS",
+  "checked_utc": "2026-12-24T03:17:47.781242+00:00",
+  "numpy": "1.26.4",
+  "open3d": "0.19.0",
+  "python": "3.11.16",
+  "cwd": "/home/dongxianghong/projects/fly2twin_phase14_20261224",
+  "reviewer_sha256": "86602ad12aed1e2b6dc68f0a3ce8ee55a67b072b8bcb457d1b3089d3f8c651ac",
+  "command": "/home/dongxianghong/projects/fly2twin_phase14_20261224/../s20_work/method_baselines/environments/pgsr_r0/bin/python -B -m scripts.phase14.review.lesson_support ../fly2twin_work/phase14_robot_view/icl/review_confirm_001/lesson_support.json"
+}

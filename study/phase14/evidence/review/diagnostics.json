@@ -1,0 +1,193 @@
+{
+  "gallery_views": 864,
+  "traces": {
+    "queries": 800,
+    "corner": {
+      "A_H": {
+        "first": "g002_h018",
+        "eligible": [
+          [
+            83,
+            "g014_h018"
+          ]
+        ]
+      },
+      "A_M90": {
+        "first": "g060_h018",
+        "eligible": [
+          [
+            7,
+            "g014_h018"
+          ]
+        ]
+      },
+      "A_M36": {
+        "first": "g070_h018",
+        "eligible": [
+          [
+            12,
+            "g014_h018"
+          ]
+        ]
+      },
+      "A_L": {
+        "first": "g060_h018",
+        "eligible": [
+          [
+            8,
+            "g014_h018"
+          ]
+        ]
+      },
+      "A_H_r": {
+        "first": "g002_h018",
+        "eligible": [
+          [
+            83,
+            "g014_h018"
+          ]
+        ]
+      },
+      "A_M90_r": {
+        "first": "g060_h018",
+        "eligible": [
+          [
+            7,
+            "g014_h018"
+          ]
+        ]
+      },
+      "A_M90_b": {
+        "first": "g060_h018",
+        "eligible": [
+          [
+            4,
+            "g014_h018"
+          ]
+        ]
+      },
+      "C_H": {
+        "first": "g028_h018",
+        "eligible": [
+          [
+            82,
+            "g014_h018"
+          ]
+        ]
+      },
+      "C_M90": {
+        "first": "g092_h018",
+        "eligible": [
+          [
+            66,
+            "g014_h018"
+          ]
+        ]
+      },
+      "world": {
+        "first": "g014_h018",
+        "eligible": [
+          [
+            1,
+            "g014_h018"
+          ]
+        ]
+      }
+    }
+  },
+  "corner": {
+    "confirm3_06_h018/A_H": {
+      "reference": 49426,
+      "good": 236,
+      "under_05m": 44574
+    },
+    "confirm3_06_h018/C_H": {
+      "reference": 49426,
+      "good": 250,
+      "under_05m": 44574
+    },
+    "confirm3_06_h018/A_M90": {
+      "reference": 49426,
+      "good": 25126,
+      "under_05m": 44574
+    },
+    "confirm3_06_h018/C_M90": {
+      "reference": 49426,
+      "good": 32489,
+      "under_05m": 44574
+    },
+    "g014_h018/A_H": {
+      "reference": 61461,
+      "good": 0,
+      "under_05m": 60349
+    },
+    "g014_h018/C_H": {
+      "reference": 61461,
+      "good": 0,
+      "under_05m": 60349
+    },
+    "g014_h018/A_M90": {
+      "reference": 61461,
+      "good": 24284,
+      "under_05m": 60349
+    },
+    "g014_h018/C_M90": {
+      "reference": 61461,
+      "good": 37988,
+      "under_05m": 60349
+    }
+  },
+  "costs_and_exploration": {
+    "portable_stages": 137,
+    "asset_charged_s": {
+      "A_G36": 48.892864141613245,
+      "A_H": 152.8761916393414,
+      "A_H_high": 8.758951617404819,
+      "A_H_r": 165.57942955102772,
+      "A_L": 141.67133086547256,
+      "A_M36": 165.435815137811,
+      "A_M90": 215.56796854361892,
+      "A_M90_b": 156.4735576948151,
+      "A_M90_r": 156.3505418933928,
+      "C_H": 706.8177231354639,
+      "C_M90": 927.3179482808337,
+      "pilot": 17.619883748702705,
+      "shared": 130.85719515942037,
+      "world": 9.362027837894857
+    },
+    "summed_stage_wall_s": 3003.581429246813,
+    "exploration": {
+      "A_G36": {
+        "explore0": 0.9520139974419204,
+        "explore1": 0.9682082678435289
+      },
+      "A_M36": {
+        "explore0": 0.9469443973851785,
+        "explore1": 0.9588180251955358
+      }
+    },
+    "exploration_equal_segment_delta": 0.007229921352367441
+  },
+  "learning_commands": {
+    "--lesson": {
+      "command": "python3 -B -m scripts.phase14.recheck --lesson",
+      "exit": 0,
+      "stdout": "dev0_00_h018 A_H  Q20 = (36,540 - 28,152) / 307,200 = 2.73%  missing=270,660  top1=0  PnP=NO_VERIFIED_POSE  max_matches=2\ndev0_00_h018 A_M90  Q20 = (305,597 - 2,193) / 307,200 = 98.76%  missing=1,603  top1=1  PnP=NO_VERIFIED_POSE  max_matches=5\n",
+      "stderr": ""
+    },
+    "--visual-only": {
+      "command": "python3 -B -m scripts.phase14.recheck --visual-only",
+      "exit": 0,
+      "stdout": "dev      A@18cm  Q20 H 38.1631%  M90 98.4413%  delta +60.2782 pp  repeat 0.0000 pp  alternate +60.6341 pp\n  A_H    pooled Q20 4,677,772/12,260,244 = 38.1540%  segment-mean Q20 38.1631%  Top1 9/40  Top5 20/40\n  A_M90  pooled Q20 12,069,987/12,260,244 = 98.4482%  segment-mean Q20 98.4413%  Top1 40/40  Top5 40/40\n  C_H    pooled Q20 5,277,533/12,260,244 = 43.0459%  segment-mean Q20 43.0067%  Top1 15/40  Top5 20/40\n  C_M90  pooled Q20 12,229,110/12,260,244 = 99.7461%  segment-mean Q20 99.7443%  Top1 39/40  Top5 40/40\nconfirm  A@18cm  Q20 H 47.1673%  M90 92.7584%  delta +45.5911 pp  repeat 0.0000 pp  alternate +45.0181 pp\n  A_H    pooled Q20 5,731,616/12,202,120 = 46.9723%  segment-mean Q20 47.1673%  Top1 16/40  Top5 23/40\n  A_M90  pooled Q20 11,316,365/12,202,120 = 92.7410%  segment-mean Q20 92.7584%  Top1 25/40  Top5 30/40\n  C_H    pooled Q20 5,292,669/12,202,120 = 43.3750%  segment-mean Q20 43.4913%  Top1 13/40  Top5 23/40\n  C_M90  pooled Q20 11,314,117/12,202,120 = 92.7226%  segment-mean Q20 92.7664%  Top1 26/40  Top5 30/40\nA performance gate PASS | added static false passes NOT CHECKED\nIndependent rescore \u0394Q20 {'A_H': 0.0, 'A_M90': 0.0, 'C_H': 0.0, 'C_M90': 0.0}\nEvidence checks PASS\n",
+      "stderr": ""
+    }
+  },
+  "status": "PASS",
+  "checked_utc": "2026-12-24T03:16:56.359750+00:00",
+  "cpu_only": true,
+  "command": "/home/dongxianghong/projects/fly2twin_phase14_20261224/../s20_work/method_baselines/environments/pgsr_r0/bin/python -B -m scripts.phase14.review.diagnostics ../fly2twin_work/phase14_robot_view/icl/review_confirm_001/diagnostics.json",
+  "python": "3.11.16",
+  "numpy": "1.26.4",
+  "source_sha256": "be6e8bcce353c98f2d6291495802f03261b16abb867c2537a5baff30008b38eb",
+  "cwd": "/home/dongxianghong/projects/fly2twin_phase14_20261224"
+}

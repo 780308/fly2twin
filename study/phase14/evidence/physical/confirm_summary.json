@@ -1,0 +1,1479 @@
+{
+  "split": "confirm",
+  "path_count": 21,
+  "paths_sha256": "9af8d915aa0ac56e999b09a1ad23db0b12c5e02c874af69fb354667209ba54f8",
+  "reference_sha256": "b6324120359fc4e3a188b0d63420d0f084b742420a40e7b161fb4dc099ae75d7",
+  "reference_status": "PASS",
+  "diagnostic_candidates": {
+    "pool": 732,
+    "examined": 732,
+    "unexamined": 0,
+    "selected_class_counts": {
+      "BLOCKED": 8
+    },
+    "target_per_class": 8,
+    "examined_class_counts": {
+      "BLOCKED": 683,
+      "AMBIGUOUS": 49
+    }
+  },
+  "pairing": {
+    "same_xy_orientation_ordered_sites": true,
+    "H_high": 362,
+    "M90_high": 272,
+    "unchanged_high_rgbd": 272
+  },
+  "predictions_sha256": {
+    "H": "c30cc9cecf5b9e6f4ac32e8acc7edfd3b0ae6a9492a4c531f47bdbe2307a88b4",
+    "M90": "79848573c679d1f7364bd03681640ac76e4e92dce014316f1a2e2c9ef5dfb287"
+  },
+  "build_sha256": {
+    "H": "b7921e1772c9a1534d6faffde8540b9c591ad6ea255d363010039886fdee91ed",
+    "M90": "54cfb76b496915c9ad0c6d314f62058c0cbdfdc9f4097a7e81523668f8881644"
+  },
+  "metrics": {
+    "natural": {
+      "body": {
+        "grid": {
+          "reference": {
+            "PASS": 12,
+            "BLOCKED": 0,
+            "UNKNOWN": 1
+          },
+          "arms": {
+            "H": {
+              "prediction": {
+                "PASS": 0,
+                "BLOCKED": 0,
+                "UNKNOWN": 13
+              },
+              "false_pass": {
+                "numerator": 0,
+                "denominator": 0,
+                "ratio": null
+              },
+              "false_blocked": {
+                "numerator": 0,
+                "denominator": 12,
+                "ratio": 0.0
+              },
+              "not_admitted_among_true_pass": {
+                "numerator": 12,
+                "denominator": 12,
+                "ratio": 1.0
+              },
+              "unknown_all": {
+                "numerator": 13,
+                "denominator": 13,
+                "ratio": 1.0
+              },
+              "unknown_true_pass": {
+                "numerator": 12,
+                "denominator": 12,
+                "ratio": 1.0
+              },
+              "unknown_true_blocked": {
+                "numerator": 0,
+                "denominator": 0,
+                "ratio": null
+              },
+              "joint": {
+                "PASS:PASS": 0,
+                "PASS:BLOCKED": 0,
+                "PASS:UNKNOWN": 0,
+                "BLOCKED:PASS": 0,
+                "BLOCKED:BLOCKED": 0,
+                "BLOCKED:UNKNOWN": 0,
+                "UNKNOWN:PASS": 12,
+                "UNKNOWN:BLOCKED": 0,
+                "UNKNOWN:UNKNOWN": 1
+              }
+            },
+            "M90": {
+              "prediction": {
+                "PASS": 2,
+                "BLOCKED": 0,
+                "UNKNOWN": 11
+              },
+              "false_pass": {
+                "numerator": 0,
+                "denominator": 0,
+                "ratio": null
+              },
+              "false_blocked": {
+                "numerator": 0,
+                "denominator": 12,
+                "ratio": 0.0
+              },
+              "not_admitted_among_true_pass": {
+                "numerator": 10,
+                "denominator": 12,
+                "ratio": 0.8333333333333334
+              },
+              "unknown_all": {
+                "numerator": 11,
+                "denominator": 13,
+                "ratio": 0.8461538461538461
+              },
+              "unknown_true_pass": {
+                "numerator": 10,
+                "denominator": 12,
+                "ratio": 0.8333333333333334
+              },
+              "unknown_true_blocked": {
+                "numerator": 0,
+                "denominator": 0,
+                "ratio": null
+              },
+              "joint": {
+                "PASS:PASS": 2,
+                "PASS:BLOCKED": 0,
+                "PASS:UNKNOWN": 0,
+                "BLOCKED:PASS": 0,
+                "BLOCKED:BLOCKED": 0,
+                "BLOCKED:UNKNOWN": 0,
+                "UNKNOWN:PASS": 10,
+                "UNKNOWN:BLOCKED": 0,
+                "UNKNOWN:UNKNOWN": 1
+              }
+            }
+          },
+          "paired": {
+            "truth_H_M90": {
+              "PASS:UNKNOWN:PASS": 2,
+              "PASS:UNKNOWN:UNKNOWN": 10,
+              "UNKNOWN:UNKNOWN:UNKNOWN": 1
+            },
+            "new_false_pass_M90": [],
+            "removed_false_pass_M90": [],
+            "new_correct_pass_M90": [
+              "natural-0005",
+              "natural-0010"
+            ],
+            "lost_correct_pass_M90": []
+          }
+        },
+        "loaded_collision": {
+          "reference": {
+            "PASS": 12,
+            "BLOCKED": 0,
+            "UNKNOWN": 1
+          },
+          "arms": {
+            "H": {
+              "prediction": {
+                "PASS": 0,
+                "BLOCKED": 0,
+                "UNKNOWN": 13
+              },
+              "false_pass": {
+                "numerator": 0,
+                "denominator": 0,
+                "ratio": null
+              },
+              "false_blocked": {
+                "numerator": 0,
+                "denominator": 12,
+                "ratio": 0.0
+              },
+              "not_admitted_among_true_pass": {
+                "numerator": 12,
+                "denominator": 12,
+                "ratio": 1.0
+              },
+              "unknown_all": {
+                "numerator": 13,
+                "denominator": 13,
+                "ratio": 1.0
+              },
+              "unknown_true_pass": {
+                "numerator": 12,
+                "denominator": 12,
+                "ratio": 1.0
+              },
+              "unknown_true_blocked": {
+                "numerator": 0,
+                "denominator": 0,
+                "ratio": null
+              },
+              "joint": {
+                "PASS:PASS": 0,
+                "PASS:BLOCKED": 0,
+                "PASS:UNKNOWN": 0,
+                "BLOCKED:PASS": 0,
+                "BLOCKED:BLOCKED": 0,
+                "BLOCKED:UNKNOWN": 0,
+                "UNKNOWN:PASS": 12,
+                "UNKNOWN:BLOCKED": 0,
+                "UNKNOWN:UNKNOWN": 1
+              }
+            },
+            "M90": {
+              "prediction": {
+                "PASS": 3,
+                "BLOCKED": 0,
+                "UNKNOWN": 10
+              },
+              "false_pass": {
+                "numerator": 0,
+                "denominator": 0,
+                "ratio": null
+              },
+              "false_blocked": {
+                "numerator": 0,
+                "denominator": 12,
+                "ratio": 0.0
+              },
+              "not_admitted_among_true_pass": {
+                "numerator": 9,
+                "denominator": 12,
+                "ratio": 0.75
+              },
+              "unknown_all": {
+                "numerator": 10,
+                "denominator": 13,
+                "ratio": 0.7692307692307693
+              },
+              "unknown_true_pass": {
+                "numerator": 9,
+                "denominator": 12,
+                "ratio": 0.75
+              },
+              "unknown_true_blocked": {
+                "numerator": 0,
+                "denominator": 0,
+                "ratio": null
+              },
+              "joint": {
+                "PASS:PASS": 3,
+                "PASS:BLOCKED": 0,
+                "PASS:UNKNOWN": 0,
+                "BLOCKED:PASS": 0,
+                "BLOCKED:BLOCKED": 0,
+                "BLOCKED:UNKNOWN": 0,
+                "UNKNOWN:PASS": 9,
+                "UNKNOWN:BLOCKED": 0,
+                "UNKNOWN:UNKNOWN": 1
+              }
+            }
+          },
+          "paired": {
+            "truth_H_M90": {
+              "PASS:UNKNOWN:PASS": 3,
+              "PASS:UNKNOWN:UNKNOWN": 9,
+              "UNKNOWN:UNKNOWN:UNKNOWN": 1
+            },
+            "new_false_pass_M90": [],
+            "removed_false_pass_M90": [],
+            "new_correct_pass_M90": [
+              "natural-0005",
+              "natural-0006",
+              "natural-0010"
+            ],
+            "lost_correct_pass_M90": []
+          }
+        },
+        "combined": {
+          "reference": {
+            "PASS": 12,
+            "BLOCKED": 0,
+            "UNKNOWN": 1
+          },
+          "arms": {
+            "H": {
+              "prediction": {
+                "PASS": 0,
+                "BLOCKED": 0,
+                "UNKNOWN": 13
+              },
+              "false_pass": {
+                "numerator": 0,
+                "denominator": 0,
+                "ratio": null
+              },
+              "false_blocked": {
+                "numerator": 0,
+                "denominator": 12,
+                "ratio": 0.0
+              },
+              "not_admitted_among_true_pass": {
+                "numerator": 12,
+                "denominator": 12,
+                "ratio": 1.0
+              },
+              "unknown_all": {
+                "numerator": 13,
+                "denominator": 13,
+                "ratio": 1.0
+              },
+              "unknown_true_pass": {
+                "numerator": 12,
+                "denominator": 12,
+                "ratio": 1.0
+              },
+              "unknown_true_blocked": {
+                "numerator": 0,
+                "denominator": 0,
+                "ratio": null
+              },
+              "joint": {
+                "PASS:PASS": 0,
+                "PASS:BLOCKED": 0,
+                "PASS:UNKNOWN": 0,
+                "BLOCKED:PASS": 0,
+                "BLOCKED:BLOCKED": 0,
+                "BLOCKED:UNKNOWN": 0,
+                "UNKNOWN:PASS": 12,
+                "UNKNOWN:BLOCKED": 0,
+                "UNKNOWN:UNKNOWN": 1
+              }
+            },
+            "M90": {
+              "prediction": {
+                "PASS": 2,
+                "BLOCKED": 0,
+                "UNKNOWN": 11
+              },
+              "false_pass": {
+                "numerator": 0,
+                "denominator": 0,
+                "ratio": null
+              },
+              "false_blocked": {
+                "numerator": 0,
+                "denominator": 12,
+                "ratio": 0.0
+              },
+              "not_admitted_among_true_pass": {
+                "numerator": 10,
+                "denominator": 12,
+                "ratio": 0.8333333333333334
+              },
+              "unknown_all": {
+                "numerator": 11,
+                "denominator": 13,
+                "ratio": 0.8461538461538461
+              },
+              "unknown_true_pass": {
+                "numerator": 10,
+                "denominator": 12,
+                "ratio": 0.8333333333333334
+              },
+              "unknown_true_blocked": {
+                "numerator": 0,
+                "denominator": 0,
+                "ratio": null
+              },
+              "joint": {
+                "PASS:PASS": 2,
+                "PASS:BLOCKED": 0,
+                "PASS:UNKNOWN": 0,
+                "BLOCKED:PASS": 0,
+                "BLOCKED:BLOCKED": 0,
+                "BLOCKED:UNKNOWN": 0,
+                "UNKNOWN:PASS": 10,
+                "UNKNOWN:BLOCKED": 0,
+                "UNKNOWN:UNKNOWN": 1
+              }
+            }
+          },
+          "paired": {
+            "truth_H_M90": {
+              "PASS:UNKNOWN:PASS": 2,
+              "PASS:UNKNOWN:UNKNOWN": 10,
+              "UNKNOWN:UNKNOWN:UNKNOWN": 1
+            },
+            "new_false_pass_M90": [],
+            "removed_false_pass_M90": [],
+            "new_correct_pass_M90": [
+              "natural-0005",
+              "natural-0010"
+            ],
+            "lost_correct_pass_M90": []
+          }
+        }
+      },
+      "with_margin": {
+        "grid": {
+          "reference": {
+            "PASS": 1,
+            "BLOCKED": 12,
+            "UNKNOWN": 0
+          },
+          "arms": {
+            "H": {
+              "prediction": {
+                "PASS": 0,
+                "BLOCKED": 1,
+                "UNKNOWN": 12
+              },
+              "false_pass": {
+                "numerator": 0,
+                "denominator": 12,
+                "ratio": 0.0
+              },
+              "false_blocked": {
+                "numerator": 0,
+                "denominator": 1,
+                "ratio": 0.0
+              },
+              "not_admitted_among_true_pass": {
+                "numerator": 1,
+                "denominator": 1,
+                "ratio": 1.0
+              },
+              "unknown_all": {
+                "numerator": 12,
+                "denominator": 13,
+                "ratio": 0.9230769230769231
+              },
+              "unknown_true_pass": {
+                "numerator": 1,
+                "denominator": 1,
+                "ratio": 1.0
+              },
+              "unknown_true_blocked": {
+                "numerator": 11,
+                "denominator": 12,
+                "ratio": 0.9166666666666666
+              },
+              "joint": {
+                "PASS:PASS": 0,
+                "PASS:BLOCKED": 0,
+                "PASS:UNKNOWN": 0,
+                "BLOCKED:PASS": 0,
+                "BLOCKED:BLOCKED": 1,
+                "BLOCKED:UNKNOWN": 0,
+                "UNKNOWN:PASS": 1,
+                "UNKNOWN:BLOCKED": 11,
+                "UNKNOWN:UNKNOWN": 0
+              }
+            },
+            "M90": {
+              "prediction": {
+                "PASS": 1,
+                "BLOCKED": 7,
+                "UNKNOWN": 5
+              },
+              "false_pass": {
+                "numerator": 1,
+                "denominator": 12,
+                "ratio": 0.08333333333333333
+              },
+              "false_blocked": {
+                "numerator": 0,
+                "denominator": 1,
+                "ratio": 0.0
+              },
+              "not_admitted_among_true_pass": {
+                "numerator": 1,
+                "denominator": 1,
+                "ratio": 1.0
+              },
+              "unknown_all": {
+                "numerator": 5,
+                "denominator": 13,
+                "ratio": 0.38461538461538464
+              },
+              "unknown_true_pass": {
+                "numerator": 1,
+                "denominator": 1,
+                "ratio": 1.0
+              },
+              "unknown_true_blocked": {
+                "numerator": 4,
+                "denominator": 12,
+                "ratio": 0.3333333333333333
+              },
+              "joint": {
+                "PASS:PASS": 0,
+                "PASS:BLOCKED": 1,
+                "PASS:UNKNOWN": 0,
+                "BLOCKED:PASS": 0,
+                "BLOCKED:BLOCKED": 7,
+                "BLOCKED:UNKNOWN": 0,
+                "UNKNOWN:PASS": 1,
+                "UNKNOWN:BLOCKED": 4,
+                "UNKNOWN:UNKNOWN": 0
+              }
+            }
+          },
+          "paired": {
+            "truth_H_M90": {
+              "BLOCKED:BLOCKED:BLOCKED": 1,
+              "BLOCKED:UNKNOWN:BLOCKED": 6,
+              "BLOCKED:UNKNOWN:PASS": 1,
+              "BLOCKED:UNKNOWN:UNKNOWN": 4,
+              "PASS:UNKNOWN:UNKNOWN": 1
+            },
+            "new_false_pass_M90": [
+              "natural-0010"
+            ],
+            "removed_false_pass_M90": [],
+            "new_correct_pass_M90": [],
+            "lost_correct_pass_M90": []
+          }
+        },
+        "loaded_collision": {
+          "reference": {
+            "PASS": 1,
+            "BLOCKED": 12,
+            "UNKNOWN": 0
+          },
+          "arms": {
+            "H": {
+              "prediction": {
+                "PASS": 0,
+                "BLOCKED": 1,
+                "UNKNOWN": 12
+              },
+              "false_pass": {
+                "numerator": 0,
+                "denominator": 12,
+                "ratio": 0.0
+              },
+              "false_blocked": {
+                "numerator": 0,
+                "denominator": 1,
+                "ratio": 0.0
+              },
+              "not_admitted_among_true_pass": {
+                "numerator": 1,
+                "denominator": 1,
+                "ratio": 1.0
+              },
+              "unknown_all": {
+                "numerator": 12,
+                "denominator": 13,
+                "ratio": 0.9230769230769231
+              },
+              "unknown_true_pass": {
+                "numerator": 1,
+                "denominator": 1,
+                "ratio": 1.0
+              },
+              "unknown_true_blocked": {
+                "numerator": 11,
+                "denominator": 12,
+                "ratio": 0.9166666666666666
+              },
+              "joint": {
+                "PASS:PASS": 0,
+                "PASS:BLOCKED": 0,
+                "PASS:UNKNOWN": 0,
+                "BLOCKED:PASS": 0,
+                "BLOCKED:BLOCKED": 1,
+                "BLOCKED:UNKNOWN": 0,
+                "UNKNOWN:PASS": 1,
+                "UNKNOWN:BLOCKED": 11,
+                "UNKNOWN:UNKNOWN": 0
+              }
+            },
+            "M90": {
+              "prediction": {
+                "PASS": 1,
+                "BLOCKED": 11,
+                "UNKNOWN": 1
+              },
+              "false_pass": {
+                "numerator": 1,
+                "denominator": 12,
+                "ratio": 0.08333333333333333
+              },
+              "false_blocked": {
+                "numerator": 0,
+                "denominator": 1,
+                "ratio": 0.0
+              },
+              "not_admitted_among_true_pass": {
+                "numerator": 1,
+                "denominator": 1,
+                "ratio": 1.0
+              },
+              "unknown_all": {
+                "numerator": 1,
+                "denominator": 13,
+                "ratio": 0.07692307692307693
+              },
+              "unknown_true_pass": {
+                "numerator": 1,
+                "denominator": 1,
+                "ratio": 1.0
+              },
+              "unknown_true_blocked": {
+                "numerator": 0,
+                "denominator": 12,
+                "ratio": 0.0
+              },
+              "joint": {
+                "PASS:PASS": 0,
+                "PASS:BLOCKED": 1,
+                "PASS:UNKNOWN": 0,
+                "BLOCKED:PASS": 0,
+                "BLOCKED:BLOCKED": 11,
+                "BLOCKED:UNKNOWN": 0,
+                "UNKNOWN:PASS": 1,
+                "UNKNOWN:BLOCKED": 0,
+                "UNKNOWN:UNKNOWN": 0
+              }
+            }
+          },
+          "paired": {
+            "truth_H_M90": {
+              "BLOCKED:BLOCKED:BLOCKED": 1,
+              "BLOCKED:UNKNOWN:BLOCKED": 10,
+              "BLOCKED:UNKNOWN:PASS": 1,
+              "PASS:UNKNOWN:UNKNOWN": 1
+            },
+            "new_false_pass_M90": [
+              "natural-0010"
+            ],
+            "removed_false_pass_M90": [],
+            "new_correct_pass_M90": [],
+            "lost_correct_pass_M90": []
+          }
+        },
+        "combined": {
+          "reference": {
+            "PASS": 1,
+            "BLOCKED": 12,
+            "UNKNOWN": 0
+          },
+          "arms": {
+            "H": {
+              "prediction": {
+                "PASS": 0,
+                "BLOCKED": 1,
+                "UNKNOWN": 12
+              },
+              "false_pass": {
+                "numerator": 0,
+                "denominator": 12,
+                "ratio": 0.0
+              },
+              "false_blocked": {
+                "numerator": 0,
+                "denominator": 1,
+                "ratio": 0.0
+              },
+              "not_admitted_among_true_pass": {
+                "numerator": 1,
+                "denominator": 1,
+                "ratio": 1.0
+              },
+              "unknown_all": {
+                "numerator": 12,
+                "denominator": 13,
+                "ratio": 0.9230769230769231
+              },
+              "unknown_true_pass": {
+                "numerator": 1,
+                "denominator": 1,
+                "ratio": 1.0
+              },
+              "unknown_true_blocked": {
+                "numerator": 11,
+                "denominator": 12,
+                "ratio": 0.9166666666666666
+              },
+              "joint": {
+                "PASS:PASS": 0,
+                "PASS:BLOCKED": 0,
+                "PASS:UNKNOWN": 0,
+                "BLOCKED:PASS": 0,
+                "BLOCKED:BLOCKED": 1,
+                "BLOCKED:UNKNOWN": 0,
+                "UNKNOWN:PASS": 1,
+                "UNKNOWN:BLOCKED": 11,
+                "UNKNOWN:UNKNOWN": 0
+              }
+            },
+            "M90": {
+              "prediction": {
+                "PASS": 1,
+                "BLOCKED": 11,
+                "UNKNOWN": 1
+              },
+              "false_pass": {
+                "numerator": 1,
+                "denominator": 12,
+                "ratio": 0.08333333333333333
+              },
+              "false_blocked": {
+                "numerator": 0,
+                "denominator": 1,
+                "ratio": 0.0
+              },
+              "not_admitted_among_true_pass": {
+                "numerator": 1,
+                "denominator": 1,
+                "ratio": 1.0
+              },
+              "unknown_all": {
+                "numerator": 1,
+                "denominator": 13,
+                "ratio": 0.07692307692307693
+              },
+              "unknown_true_pass": {
+                "numerator": 1,
+                "denominator": 1,
+                "ratio": 1.0
+              },
+              "unknown_true_blocked": {
+                "numerator": 0,
+                "denominator": 12,
+                "ratio": 0.0
+              },
+              "joint": {
+                "PASS:PASS": 0,
+                "PASS:BLOCKED": 1,
+                "PASS:UNKNOWN": 0,
+                "BLOCKED:PASS": 0,
+                "BLOCKED:BLOCKED": 11,
+                "BLOCKED:UNKNOWN": 0,
+                "UNKNOWN:PASS": 1,
+                "UNKNOWN:BLOCKED": 0,
+                "UNKNOWN:UNKNOWN": 0
+              }
+            }
+          },
+          "paired": {
+            "truth_H_M90": {
+              "BLOCKED:BLOCKED:BLOCKED": 1,
+              "BLOCKED:UNKNOWN:BLOCKED": 10,
+              "BLOCKED:UNKNOWN:PASS": 1,
+              "PASS:UNKNOWN:UNKNOWN": 1
+            },
+            "new_false_pass_M90": [
+              "natural-0010"
+            ],
+            "removed_false_pass_M90": [],
+            "new_correct_pass_M90": [],
+            "lost_correct_pass_M90": []
+          }
+        }
+      }
+    },
+    "diagnostic": {
+      "body": {
+        "grid": {
+          "reference": {
+            "PASS": 0,
+            "BLOCKED": 8,
+            "UNKNOWN": 0
+          },
+          "arms": {
+            "H": {
+              "prediction": {
+                "PASS": 0,
+                "BLOCKED": 2,
+                "UNKNOWN": 6
+              },
+              "false_pass": {
+                "numerator": 0,
+                "denominator": 8,
+                "ratio": 0.0
+              },
+              "false_blocked": {
+                "numerator": 0,
+                "denominator": 0,
+                "ratio": null
+              },
+              "not_admitted_among_true_pass": {
+                "numerator": 0,
+                "denominator": 0,
+                "ratio": null
+              },
+              "unknown_all": {
+                "numerator": 6,
+                "denominator": 8,
+                "ratio": 0.75
+              },
+              "unknown_true_pass": {
+                "numerator": 0,
+                "denominator": 0,
+                "ratio": null
+              },
+              "unknown_true_blocked": {
+                "numerator": 6,
+                "denominator": 8,
+                "ratio": 0.75
+              },
+              "joint": {
+                "PASS:PASS": 0,
+                "PASS:BLOCKED": 0,
+                "PASS:UNKNOWN": 0,
+                "BLOCKED:PASS": 0,
+                "BLOCKED:BLOCKED": 2,
+                "BLOCKED:UNKNOWN": 0,
+                "UNKNOWN:PASS": 0,
+                "UNKNOWN:BLOCKED": 6,
+                "UNKNOWN:UNKNOWN": 0
+              }
+            },
+            "M90": {
+              "prediction": {
+                "PASS": 1,
+                "BLOCKED": 3,
+                "UNKNOWN": 4
+              },
+              "false_pass": {
+                "numerator": 1,
+                "denominator": 8,
+                "ratio": 0.125
+              },
+              "false_blocked": {
+                "numerator": 0,
+                "denominator": 0,
+                "ratio": null
+              },
+              "not_admitted_among_true_pass": {
+                "numerator": 0,
+                "denominator": 0,
+                "ratio": null
+              },
+              "unknown_all": {
+                "numerator": 4,
+                "denominator": 8,
+                "ratio": 0.5
+              },
+              "unknown_true_pass": {
+                "numerator": 0,
+                "denominator": 0,
+                "ratio": null
+              },
+              "unknown_true_blocked": {
+                "numerator": 4,
+                "denominator": 8,
+                "ratio": 0.5
+              },
+              "joint": {
+                "PASS:PASS": 0,
+                "PASS:BLOCKED": 1,
+                "PASS:UNKNOWN": 0,
+                "BLOCKED:PASS": 0,
+                "BLOCKED:BLOCKED": 3,
+                "BLOCKED:UNKNOWN": 0,
+                "UNKNOWN:PASS": 0,
+                "UNKNOWN:BLOCKED": 4,
+                "UNKNOWN:UNKNOWN": 0
+              }
+            }
+          },
+          "paired": {
+            "truth_H_M90": {
+              "BLOCKED:BLOCKED:BLOCKED": 2,
+              "BLOCKED:UNKNOWN:BLOCKED": 1,
+              "BLOCKED:UNKNOWN:PASS": 1,
+              "BLOCKED:UNKNOWN:UNKNOWN": 4
+            },
+            "new_false_pass_M90": [
+              "diagnostic-0009"
+            ],
+            "removed_false_pass_M90": [],
+            "new_correct_pass_M90": [],
+            "lost_correct_pass_M90": []
+          }
+        },
+        "loaded_collision": {
+          "reference": {
+            "PASS": 0,
+            "BLOCKED": 8,
+            "UNKNOWN": 0
+          },
+          "arms": {
+            "H": {
+              "prediction": {
+                "PASS": 0,
+                "BLOCKED": 2,
+                "UNKNOWN": 6
+              },
+              "false_pass": {
+                "numerator": 0,
+                "denominator": 8,
+                "ratio": 0.0
+              },
+              "false_blocked": {
+                "numerator": 0,
+                "denominator": 0,
+                "ratio": null
+              },
+              "not_admitted_among_true_pass": {
+                "numerator": 0,
+                "denominator": 0,
+                "ratio": null
+              },
+              "unknown_all": {
+                "numerator": 6,
+                "denominator": 8,
+                "ratio": 0.75
+              },
+              "unknown_true_pass": {
+                "numerator": 0,
+                "denominator": 0,
+                "ratio": null
+              },
+              "unknown_true_blocked": {
+                "numerator": 6,
+                "denominator": 8,
+                "ratio": 0.75
+              },
+              "joint": {
+                "PASS:PASS": 0,
+                "PASS:BLOCKED": 0,
+                "PASS:UNKNOWN": 0,
+                "BLOCKED:PASS": 0,
+                "BLOCKED:BLOCKED": 2,
+                "BLOCKED:UNKNOWN": 0,
+                "UNKNOWN:PASS": 0,
+                "UNKNOWN:BLOCKED": 6,
+                "UNKNOWN:UNKNOWN": 0
+              }
+            },
+            "M90": {
+              "prediction": {
+                "PASS": 1,
+                "BLOCKED": 3,
+                "UNKNOWN": 4
+              },
+              "false_pass": {
+                "numerator": 1,
+                "denominator": 8,
+                "ratio": 0.125
+              },
+              "false_blocked": {
+                "numerator": 0,
+                "denominator": 0,
+                "ratio": null
+              },
+              "not_admitted_among_true_pass": {
+                "numerator": 0,
+                "denominator": 0,
+                "ratio": null
+              },
+              "unknown_all": {
+                "numerator": 4,
+                "denominator": 8,
+                "ratio": 0.5
+              },
+              "unknown_true_pass": {
+                "numerator": 0,
+                "denominator": 0,
+                "ratio": null
+              },
+              "unknown_true_blocked": {
+                "numerator": 4,
+                "denominator": 8,
+                "ratio": 0.5
+              },
+              "joint": {
+                "PASS:PASS": 0,
+                "PASS:BLOCKED": 1,
+                "PASS:UNKNOWN": 0,
+                "BLOCKED:PASS": 0,
+                "BLOCKED:BLOCKED": 3,
+                "BLOCKED:UNKNOWN": 0,
+                "UNKNOWN:PASS": 0,
+                "UNKNOWN:BLOCKED": 4,
+                "UNKNOWN:UNKNOWN": 0
+              }
+            }
+          },
+          "paired": {
+            "truth_H_M90": {
+              "BLOCKED:BLOCKED:BLOCKED": 2,
+              "BLOCKED:UNKNOWN:BLOCKED": 1,
+              "BLOCKED:UNKNOWN:PASS": 1,
+              "BLOCKED:UNKNOWN:UNKNOWN": 4
+            },
+            "new_false_pass_M90": [
+              "diagnostic-0009"
+            ],
+            "removed_false_pass_M90": [],
+            "new_correct_pass_M90": [],
+            "lost_correct_pass_M90": []
+          }
+        },
+        "combined": {
+          "reference": {
+            "PASS": 0,
+            "BLOCKED": 8,
+            "UNKNOWN": 0
+          },
+          "arms": {
+            "H": {
+              "prediction": {
+                "PASS": 0,
+                "BLOCKED": 2,
+                "UNKNOWN": 6
+              },
+              "false_pass": {
+                "numerator": 0,
+                "denominator": 8,
+                "ratio": 0.0
+              },
+              "false_blocked": {
+                "numerator": 0,
+                "denominator": 0,
+                "ratio": null
+              },
+              "not_admitted_among_true_pass": {
+                "numerator": 0,
+                "denominator": 0,
+                "ratio": null
+              },
+              "unknown_all": {
+                "numerator": 6,
+                "denominator": 8,
+                "ratio": 0.75
+              },
+              "unknown_true_pass": {
+                "numerator": 0,
+                "denominator": 0,
+                "ratio": null
+              },
+              "unknown_true_blocked": {
+                "numerator": 6,
+                "denominator": 8,
+                "ratio": 0.75
+              },
+              "joint": {
+                "PASS:PASS": 0,
+                "PASS:BLOCKED": 0,
+                "PASS:UNKNOWN": 0,
+                "BLOCKED:PASS": 0,
+                "BLOCKED:BLOCKED": 2,
+                "BLOCKED:UNKNOWN": 0,
+                "UNKNOWN:PASS": 0,
+                "UNKNOWN:BLOCKED": 6,
+                "UNKNOWN:UNKNOWN": 0
+              }
+            },
+            "M90": {
+              "prediction": {
+                "PASS": 1,
+                "BLOCKED": 3,
+                "UNKNOWN": 4
+              },
+              "false_pass": {
+                "numerator": 1,
+                "denominator": 8,
+                "ratio": 0.125
+              },
+              "false_blocked": {
+                "numerator": 0,
+                "denominator": 0,
+                "ratio": null
+              },
+              "not_admitted_among_true_pass": {
+                "numerator": 0,
+                "denominator": 0,
+                "ratio": null
+              },
+              "unknown_all": {
+                "numerator": 4,
+                "denominator": 8,
+                "ratio": 0.5
+              },
+              "unknown_true_pass": {
+                "numerator": 0,
+                "denominator": 0,
+                "ratio": null
+              },
+              "unknown_true_blocked": {
+                "numerator": 4,
+                "denominator": 8,
+                "ratio": 0.5
+              },
+              "joint": {
+                "PASS:PASS": 0,
+                "PASS:BLOCKED": 1,
+                "PASS:UNKNOWN": 0,
+                "BLOCKED:PASS": 0,
+                "BLOCKED:BLOCKED": 3,
+                "BLOCKED:UNKNOWN": 0,
+                "UNKNOWN:PASS": 0,
+                "UNKNOWN:BLOCKED": 4,
+                "UNKNOWN:UNKNOWN": 0
+              }
+            }
+          },
+          "paired": {
+            "truth_H_M90": {
+              "BLOCKED:BLOCKED:BLOCKED": 2,
+              "BLOCKED:UNKNOWN:BLOCKED": 1,
+              "BLOCKED:UNKNOWN:PASS": 1,
+              "BLOCKED:UNKNOWN:UNKNOWN": 4
+            },
+            "new_false_pass_M90": [
+              "diagnostic-0009"
+            ],
+            "removed_false_pass_M90": [],
+            "new_correct_pass_M90": [],
+            "lost_correct_pass_M90": []
+          }
+        }
+      },
+      "with_margin": {
+        "grid": {
+          "reference": {
+            "PASS": 0,
+            "BLOCKED": 8,
+            "UNKNOWN": 0
+          },
+          "arms": {
+            "H": {
+              "prediction": {
+                "PASS": 0,
+                "BLOCKED": 3,
+                "UNKNOWN": 5
+              },
+              "false_pass": {
+                "numerator": 0,
+                "denominator": 8,
+                "ratio": 0.0
+              },
+              "false_blocked": {
+                "numerator": 0,
+                "denominator": 0,
+                "ratio": null
+              },
+              "not_admitted_among_true_pass": {
+                "numerator": 0,
+                "denominator": 0,
+                "ratio": null
+              },
+              "unknown_all": {
+                "numerator": 5,
+                "denominator": 8,
+                "ratio": 0.625
+              },
+              "unknown_true_pass": {
+                "numerator": 0,
+                "denominator": 0,
+                "ratio": null
+              },
+              "unknown_true_blocked": {
+                "numerator": 5,
+                "denominator": 8,
+                "ratio": 0.625
+              },
+              "joint": {
+                "PASS:PASS": 0,
+                "PASS:BLOCKED": 0,
+                "PASS:UNKNOWN": 0,
+                "BLOCKED:PASS": 0,
+                "BLOCKED:BLOCKED": 3,
+                "BLOCKED:UNKNOWN": 0,
+                "UNKNOWN:PASS": 0,
+                "UNKNOWN:BLOCKED": 5,
+                "UNKNOWN:UNKNOWN": 0
+              }
+            },
+            "M90": {
+              "prediction": {
+                "PASS": 1,
+                "BLOCKED": 4,
+                "UNKNOWN": 3
+              },
+              "false_pass": {
+                "numerator": 1,
+                "denominator": 8,
+                "ratio": 0.125
+              },
+              "false_blocked": {
+                "numerator": 0,
+                "denominator": 0,
+                "ratio": null
+              },
+              "not_admitted_among_true_pass": {
+                "numerator": 0,
+                "denominator": 0,
+                "ratio": null
+              },
+              "unknown_all": {
+                "numerator": 3,
+                "denominator": 8,
+                "ratio": 0.375
+              },
+              "unknown_true_pass": {
+                "numerator": 0,
+                "denominator": 0,
+                "ratio": null
+              },
+              "unknown_true_blocked": {
+                "numerator": 3,
+                "denominator": 8,
+                "ratio": 0.375
+              },
+              "joint": {
+                "PASS:PASS": 0,
+                "PASS:BLOCKED": 1,
+                "PASS:UNKNOWN": 0,
+                "BLOCKED:PASS": 0,
+                "BLOCKED:BLOCKED": 4,
+                "BLOCKED:UNKNOWN": 0,
+                "UNKNOWN:PASS": 0,
+                "UNKNOWN:BLOCKED": 3,
+                "UNKNOWN:UNKNOWN": 0
+              }
+            }
+          },
+          "paired": {
+            "truth_H_M90": {
+              "BLOCKED:BLOCKED:BLOCKED": 3,
+              "BLOCKED:UNKNOWN:BLOCKED": 1,
+              "BLOCKED:UNKNOWN:PASS": 1,
+              "BLOCKED:UNKNOWN:UNKNOWN": 3
+            },
+            "new_false_pass_M90": [
+              "diagnostic-0009"
+            ],
+            "removed_false_pass_M90": [],
+            "new_correct_pass_M90": [],
+            "lost_correct_pass_M90": []
+          }
+        },
+        "loaded_collision": {
+          "reference": {
+            "PASS": 0,
+            "BLOCKED": 8,
+            "UNKNOWN": 0
+          },
+          "arms": {
+            "H": {
+              "prediction": {
+                "PASS": 0,
+                "BLOCKED": 3,
+                "UNKNOWN": 5
+              },
+              "false_pass": {
+                "numerator": 0,
+                "denominator": 8,
+                "ratio": 0.0
+              },
+              "false_blocked": {
+                "numerator": 0,
+                "denominator": 0,
+                "ratio": null
+              },
+              "not_admitted_among_true_pass": {
+                "numerator": 0,
+                "denominator": 0,
+                "ratio": null
+              },
+              "unknown_all": {
+                "numerator": 5,
+                "denominator": 8,
+                "ratio": 0.625
+              },
+              "unknown_true_pass": {
+                "numerator": 0,
+                "denominator": 0,
+                "ratio": null
+              },
+              "unknown_true_blocked": {
+                "numerator": 5,
+                "denominator": 8,
+                "ratio": 0.625
+              },
+              "joint": {
+                "PASS:PASS": 0,
+                "PASS:BLOCKED": 0,
+                "PASS:UNKNOWN": 0,
+                "BLOCKED:PASS": 0,
+                "BLOCKED:BLOCKED": 3,
+                "BLOCKED:UNKNOWN": 0,
+                "UNKNOWN:PASS": 0,
+                "UNKNOWN:BLOCKED": 5,
+                "UNKNOWN:UNKNOWN": 0
+              }
+            },
+            "M90": {
+              "prediction": {
+                "PASS": 1,
+                "BLOCKED": 4,
+                "UNKNOWN": 3
+              },
+              "false_pass": {
+                "numerator": 1,
+                "denominator": 8,
+                "ratio": 0.125
+              },
+              "false_blocked": {
+                "numerator": 0,
+                "denominator": 0,
+                "ratio": null
+              },
+              "not_admitted_among_true_pass": {
+                "numerator": 0,
+                "denominator": 0,
+                "ratio": null
+              },
+              "unknown_all": {
+                "numerator": 3,
+                "denominator": 8,
+                "ratio": 0.375
+              },
+              "unknown_true_pass": {
+                "numerator": 0,
+                "denominator": 0,
+                "ratio": null
+              },
+              "unknown_true_blocked": {
+                "numerator": 3,
+                "denominator": 8,
+                "ratio": 0.375
+              },
+              "joint": {
+                "PASS:PASS": 0,
+                "PASS:BLOCKED": 1,
+                "PASS:UNKNOWN": 0,
+                "BLOCKED:PASS": 0,
+                "BLOCKED:BLOCKED": 4,
+                "BLOCKED:UNKNOWN": 0,
+                "UNKNOWN:PASS": 0,
+                "UNKNOWN:BLOCKED": 3,
+                "UNKNOWN:UNKNOWN": 0
+              }
+            }
+          },
+          "paired": {
+            "truth_H_M90": {
+              "BLOCKED:BLOCKED:BLOCKED": 3,
+              "BLOCKED:UNKNOWN:BLOCKED": 1,
+              "BLOCKED:UNKNOWN:PASS": 1,
+              "BLOCKED:UNKNOWN:UNKNOWN": 3
+            },
+            "new_false_pass_M90": [
+              "diagnostic-0009"
+            ],
+            "removed_false_pass_M90": [],
+            "new_correct_pass_M90": [],
+            "lost_correct_pass_M90": []
+          }
+        },
+        "combined": {
+          "reference": {
+            "PASS": 0,
+            "BLOCKED": 8,
+            "UNKNOWN": 0
+          },
+          "arms": {
+            "H": {
+              "prediction": {
+                "PASS": 0,
+                "BLOCKED": 3,
+                "UNKNOWN": 5
+              },
+              "false_pass": {
+                "numerator": 0,
+                "denominator": 8,
+                "ratio": 0.0
+              },
+              "false_blocked": {
+                "numerator": 0,
+                "denominator": 0,
+                "ratio": null
+              },
+              "not_admitted_among_true_pass": {
+                "numerator": 0,
+                "denominator": 0,
+                "ratio": null
+              },
+              "unknown_all": {
+                "numerator": 5,
+                "denominator": 8,
+                "ratio": 0.625
+              },
+              "unknown_true_pass": {
+                "numerator": 0,
+                "denominator": 0,
+                "ratio": null
+              },
+              "unknown_true_blocked": {
+                "numerator": 5,
+                "denominator": 8,
+                "ratio": 0.625
+              },
+              "joint": {
+                "PASS:PASS": 0,
+                "PASS:BLOCKED": 0,
+                "PASS:UNKNOWN": 0,
+                "BLOCKED:PASS": 0,
+                "BLOCKED:BLOCKED": 3,
+                "BLOCKED:UNKNOWN": 0,
+                "UNKNOWN:PASS": 0,
+                "UNKNOWN:BLOCKED": 5,
+                "UNKNOWN:UNKNOWN": 0
+              }
+            },
+            "M90": {
+              "prediction": {
+                "PASS": 1,
+                "BLOCKED": 4,
+                "UNKNOWN": 3
+              },
+              "false_pass": {
+                "numerator": 1,
+                "denominator": 8,
+                "ratio": 0.125
+              },
+              "false_blocked": {
+                "numerator": 0,
+                "denominator": 0,
+                "ratio": null
+              },
+              "not_admitted_among_true_pass": {
+                "numerator": 0,
+                "denominator": 0,
+                "ratio": null
+              },
+              "unknown_all": {
+                "numerator": 3,
+                "denominator": 8,
+                "ratio": 0.375
+              },
+              "unknown_true_pass": {
+                "numerator": 0,
+                "denominator": 0,
+                "ratio": null
+              },
+              "unknown_true_blocked": {
+                "numerator": 3,
+                "denominator": 8,
+                "ratio": 0.375
+              },
+              "joint": {
+                "PASS:PASS": 0,
+                "PASS:BLOCKED": 1,
+                "PASS:UNKNOWN": 0,
+                "BLOCKED:PASS": 0,
+                "BLOCKED:BLOCKED": 4,
+                "BLOCKED:UNKNOWN": 0,
+                "UNKNOWN:PASS": 0,
+                "UNKNOWN:BLOCKED": 3,
+                "UNKNOWN:UNKNOWN": 0
+              }
+            }
+          },
+          "paired": {
+            "truth_H_M90": {
+              "BLOCKED:BLOCKED:BLOCKED": 3,
+              "BLOCKED:UNKNOWN:BLOCKED": 1,
+              "BLOCKED:UNKNOWN:PASS": 1,
+              "BLOCKED:UNKNOWN:UNKNOWN": 3
+            },
+            "new_false_pass_M90": [
+              "diagnostic-0009"
+            ],
+            "removed_false_pass_M90": [],
+            "new_correct_pass_M90": [],
+            "lost_correct_pass_M90": []
+          }
+        }
+      }
+    }
+  },
+  "table_sha256": "c62bd831deb4ab1cbca56650c0f5c5a05fb1ba41de1d8b33cea6736eea083e34"
+}
