@@ -32,6 +32,9 @@ def cameras(path):
 
 
 def error(a, b):
+    if any(len(camera) != 4 or any(len(row) != 4 or not all(map(math.isfinite,row)) for row in camera)
+           for camera in (a,b)):
+        raise ValueError("Invalid pose matrix")
     translation = math.dist([row[3] for row in a[:3]], [row[3] for row in b[:3]])
     trace = math.fsum(a[i][j]*b[i][j] for i in range(3) for j in range(3))
     return translation, math.degrees(math.acos(min(1., max(-1., (trace-1)/2))))
@@ -123,12 +126,13 @@ def score_one(query, gallery, row, available, *, check):
         out["hits"+str(gate)] = int(first in ok)
         out["five"+str(gate)] = int(bool(ok.intersection(ids[:5])))
         if gate == 50:
-            out.update(eligible=len(ok), available=len(available & ok))
+            out.update(eligible=len(ok), available=len(available & ok),
+                       first_eligible_in_five=next((key for key in ids[:5] if key in ok), None))
     if check:
         if (row["best"] != first or row["segment"] != query["segment"] or
                 any(int(row[a]) != out[b] for a,b in (("eligible","eligible"), ("available","available"),
                 ("top1","hits50"), ("top5","five50"), ("top1_45","hits45"), ("top1_55","hits55"))) or
-                (first and (abs(float(row["t_m"])-t) > 1e-7 or abs(float(row["r_deg"])-a) > 1e-5))):
+                (first and not (abs(float(row["t_m"])-t) <= 1e-7 and abs(float(row["r_deg"])-a) <= 1e-5))):
             raise ValueError(f"Independent gate mismatch {row['asset']} {query['id']}")
     return out
 
@@ -151,8 +155,9 @@ def changes(base, treatment):
     for k in ("hits45","hits50","hits55","five50"):
         wins = [r for b,r in zip(base,treatment) if r[k] and not b[k]]
         lost = [b["id"] for b,r in zip(base,treatment) if b[k] and not r[k]]
+        field = "first_eligible_in_five" if k == "five50" else "best"
         out[k] = dict(net=len(wins)-len(lost), gains=[r["id"] for r in wins], losses=lost,
-                      winning_gallery=Counter(r["best"] for r in wins))
+                      winning_gallery=Counter(r[field] for r in wins))
     return out
 
 
@@ -271,7 +276,7 @@ def recheck_tasks(path, lists, split, tags):
                 raise ValueError("Incomplete PnP trace")
             if yes:
                 t,a = error(query[p["id"]]["c2w"], json.loads(p["estimated_c2w"]))
-                if abs(t-float(p["t_m"])) > 1e-7 or abs(a-float(p["r_deg"])) > 1e-5:
+                if not (abs(t-float(p["t_m"])) <= 1e-7 and abs(a-float(p["r_deg"])) <= 1e-5):
                     raise ValueError("PnP rotation or translation mismatch")
                 solved.append((t,a))
             if int(p["hit"]) != (yes and t <= .50 and a <= 30.):

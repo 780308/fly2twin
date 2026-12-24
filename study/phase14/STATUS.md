@@ -42,6 +42,12 @@
 - `physical_formal_001` 的 `reference_confirm` 进程 2082820 扫完诊断候选，耗时 1,167.48 s。`confirm_H`、`confirm_M90`、`score_confirm` 均退出 0。首次查因目录 `inspect_confirm_misses` 无可用回执，按[物理记录](evidence/physical/README.md)使用 `inspect_confirm_misses_r02` 的独立重读。四阶段审计与两个反例分别见 [confirm_audit.json](evidence/physical/confirm_audit.json)、[confirm_misses.json](evidence/physical/confirm_misses.json)。审计通过只说明可复算。
 - `delivery_001` 文件复制和逐文件摘要通过，旧校验器按 `dataset_root` 绝对路径拒绝副本。`relocation_test_001` 确认在私有 tmpfs 内才能创建临时别名，原输入目录不可见。每组均先核对 724 个文件，再按原校验器重开，不改历史或原始回执。`delivery_002` 正式重开 8 个 A 与 2 个 C。`delivery_check_001` 使用 Git 内的清单再次比对全部内容及重开结果，`rsync -acni` 差集为空。`portable_receipts_001` 在原物理目录不可用的情况下核实两份随仓库提供的锁定建图回执，并拒绝损坏副本。
 
+## 独立复跑和审计
+
+- `ops/resume_001` 在正式根完整执行恢复命令，143 次核验，零重算。`portable_audit_001` 在只读 Git 归档内运行两条 CPU 命令，未挂载原工作树、数据卷、网络或显卡，历史基线、主表与派生数据逐字节一致。
+- `recount_full_002` 更正了 `five50.winning_gallery`。初版在前五新增命中时总是记第一张图，现记前五里首个合格项。两版 JSON 只变了这个字段，所有 CSV、首位分布、得失及判定保持不变。`tests_002` 的 20+25+19+10 项通过，另从两份开发小表重算。补充检查缺少表摘要、串用运行号、错配时间步、伪造内点和交付件依赖原目录等情况。
+- `physical_replay_001` 用新输入和新 TSDF 构建支撑、栅格与碰撞，独立重扫原始 OBJ，确认扫描用时 1,196.60 s。`physical_compare_001` 核对两次各 15 个独立进程、两次驾驶、候选集合、真值、预测及路径表。逐路径文件全部相同。建图早期入口与封存前挂载检查的版本差异见[复跑回执](evidence/cold/physics.json)，四个确认进程的源文件一致。核实各自实际输入路径后剔除 `dataset_root` 才比较融合配置。时间戳、耗时、绝对路径和关联摘要不要求相同。
+
 ## 在原服务器重跑
 
 原服务器 x86-64、Linux 6.8、i9-14900K、125 GiB RAM，RTX PRO 6000 Blackwell 97,887 MiB，驱动 580.142。配置来自 [server.json](../../scripts/phase12/server.json)，含固定解释器、USD、原生扩展、Torch 权重、机器人和已有 Isaac 镜像。预检时另有作业占显存，轮到训练时实际可用 4,425 MiB。每次 GPU 任务持全局锁并检查 4,100 MiB 门限，磁盘保留 50 GiB。固定 CPU 线程并隔离 CUDA。主机需原有容器、bwrap 和 strace 权限，不安装或更新系统包。
@@ -82,6 +88,7 @@ for split in dev confirm regression
 do
   cmp "$P/score_$split/result/paths.csv" "study/phase14/evidence/physical/${split}_paths.csv"
 done
+python3 -B -S -m scripts.phase14.compare_physical "$R" "$P" "$D" "$I/physical_check_$id.json"
 ```
 
 **中断与恢复。** 从 `$W/STATUS.md` 和 `$R/_attempts/*/run.json` 取 PID、命令、根目录和实际 `--drive`。先用 `ps` 与 `flock -n "$R/.lock" true` 判断是否仍有进程，原任务运行时不要启动第二个。检查空间、GPU 和阶段错误后，保持上面同一 `R`、`D`，运行以下命令。`verify` 只检验，遇失败先查日志。`resume` 复核输入、实际打开的源码和输出摘要，保留被替代目录。同一训练的断点必须匹配配方和源码。独立物理全量入口要求新目录。
@@ -95,7 +102,7 @@ python3 -B -m scripts.phase14 verify "$R" --drive "$D" --through complete
 
 ## 小表、图和原始证据
 
-上面新运行完成后，同一组变量可用来导表、检查复建差别和重画图。原始命令见 `ops/{tables_002,recount_full_001,support_full_001,figures_002,gallery_full_001,corner_001}/command.sh`。新导出的视觉表用 `--visual-only`，避免误配仓库内的原运行物理表。完整物理复核使用上面逐分区的 `cmp` 和隔离程序自动执行的 `verify-table`。
+上面新运行完成后，同一组变量可用来导表、检查复建差别和重画图。原始命令见 `ops/{tables_002,recount_full_002,support_full_001,figures_002,gallery_full_001,corner_001}/command.sh`。新导出的视觉表用 `--visual-only`，避免误配仓库内的原运行物理表。完整物理复核使用上面逐分区的 `cmp` 和隔离程序自动执行的 `verify-table`。
 
 ```bash
 T="$I/tables_$id"
@@ -122,7 +129,7 @@ MPLCONFIGDIR="$U/mpl" "$CPU" -B -m scripts.phase14.figures "$R" "$S" "$T" "$U" "
 | 图像和位姿 | `main_001/{lists,capture,inputs,observe,local,score,reload,rescore}`。行键用 `run/split/asset/id`，位姿见同名清单，`asset` 的 A/C 表示网格/高斯，`_r` 沿用同一输入，`_b` 只换选帧。`A_H_high` 用高位图库，`world` 为原始场景图库。开发的 `observe/dev/<资产>/gallery` 在两划分中共享。每个 `motion` 只对应九次回放 |
 | 视觉产物 | `main_001/package/<组>/scene/scene.usda`、`main_001/train/<组>/model/export/gaussians.ply`、`main_001/train/<组>/fit/restart.pt`。固定高斯配置见 `training_spec.json`。`diagnostics_001/support/<划分>/<组>/votes.npz` 为每个样点的投票 |
 | 物理 | `drive_001/drive`、`drive_002/drive`、`physical_formal_001` 和 `physical_replay_001`。逐行键为划分加路径 ID，分组列为地图、实载碰撞与合取的 H/M90。`audit.json`、`launch.json` 和 `opens.log` 绑定所属独立进程、真值和实际文件 |
-| 衍生表与反例 | `tables_002`、`derived_001`、`mechanism_001`、`corner_001`、`gallery_trace_001`、`cases_002`。NPZ 保存同位原始 RGB、深度和整帧误差分类。按 [index](evidence/cases.json) 取出，0 无真值、1 缺测、2 超差、3 达标 |
+| 衍生表与反例 | `tables_002`、`derived_002`、`mechanism_001`、`corner_001`、`gallery_trace_001`、`cases_002`。NPZ 保存同位原始 RGB、深度和整帧误差分类。按 [index](evidence/cases.json) 取出，0 无真值、1 缺测、2 超差、3 达标 |
 
 ### 从服务器取回交付件
 

@@ -22,9 +22,26 @@ def hashfile(path):
 
 def verify_inventory(folder):
     listing = read(folder/"inventory.json")
+    if listing["stage"] not in ("mesh","gaussian","complete"):
+        raise ValueError("Unknown evidence stage")
+    complete = listing["stage"] == "complete"
+    expected = {"inputs","meshes","motion","frames","bands","gallery","controls","ranks",
+                "attempts","pnp","distances"}
+    if listing["stage"] != "mesh":
+        expected.add("gaussians")
+    if complete:
+        expected.update(("costs","rescore"))
+    required = {name+".csv" for name in expected} | ({"lineage.json"} if complete else set())
+    if set(listing["rows"]) != expected or set(listing["tables"]) != required:
+        raise ValueError("Incomplete table inventory")
     for key,digest in listing["tables"].items():
         if Path(key).name != key or hashfile(folder/key) != digest:
             raise ValueError(f"Invalid evidence: {key}")
+    run = Path(listing["root"]).name
+    for key,n in listing["rows"].items():
+        data = rows(folder/(key+".csv"))
+        if len(data) != n or any(row["run"] != run for row in data):
+            raise ValueError(f"Incorrect run or row count in {key}")
     poses = read(ROOT/"lists/lock.json")
     if hashfile(ROOT/"protocol.md") != poses["protocol_sha256"]:
         raise ValueError("Protocol changed")
@@ -37,6 +54,17 @@ def verify_inventory(folder):
         if (seal["lists"] != poses["products"] or seal["protocol"] != poses["protocol_sha256"]
                 or seal["arms"] != list(ARMS) or seal["labels_released_before_lock"]):
             raise ValueError("Second lock disagrees with data")
+        if (lineage["root"] != listing["root"] or lineage["run"] != run or
+                lineage["protocol"] != seal["protocol"]):
+            raise ValueError("Inconsistent run provenance")
+        costs = rows(folder/"costs.csv")
+        if sorted(c["stage"] for c in costs) != sorted(lineage["stages"]):
+            raise ValueError("Missing stage or duplicate cost")
+        for record in costs:
+            stage = lineage["stages"][record["stage"]]
+            if (record["exit"] != "0" or record["attempt"] != stage["attempt"] or
+                    record["source"] != stage["head"] or record["product"] != stage["product"]):
+                raise ValueError("Unverified worker provenance")
         if lineage["root"] == seal["development_root"]:
             for key,digest in seal["parents"].items():
                 if lineage["stages"][key]["product"] != digest:
@@ -70,11 +98,30 @@ def verify_inputs(path, stage):
             any(len(low[k]) != n for k,n in [("M36",36),("M90",90),("H",0),("L",362),("M90_b",90)])):
         raise ValueError("Low membership drift")
     meshes = rows(path/"meshes.csv")
+    expected = (*REQUIRED,"A_G36") if stage == "complete" else REQUIRED
+    if sorted(m["asset"] for m in meshes) != sorted(expected):
+        raise ValueError("Missing or duplicate mesh")
+    inputs = {m["asset"]:m["input_sha256"] for m in meshes}
+    for m in meshes:
+        if (int(m["input_frames"]) != 362 or m["group"] != m["asset"][2:].removesuffix("_r")
+                or inputs["A_"+m["group"]] != m["input_sha256"]):
+            raise ValueError("Changed mesh inputs")
+    if stage != "mesh":
+        gs = rows(path/"gaussians.csv")
+        if (sorted(item["asset"] for item in gs) != ["C_H","C_M90"] or
+                any(row["input_sha256"] != inputs["A_"+row["asset"][2:]] or
+                    (row["steps"],row["sh"],row["resolution"]) != ("50000","3","640x480") for row in gs)):
+            raise ValueError("Incomplete Gaussian pair or mismatched inputs")
     for key in ("rig","physics","motion","trajectory","world","tsdf_voxel_m","tsdf_truncation_m","atlas_slots"):
         if len({m[key] for m in meshes}) != 1:
             raise ValueError(f"Uncontrolled {key}")
-    for arm,requests in groupby(rows(path/"motion.csv"),"asset").items():
-        if len(requests) != 9 or any(r["motion"] != meshes[0]["motion"] for r in requests):
+    replay = groupby(rows(path/"motion.csv"),"asset")
+    if set(replay) != set(REQUIRED if stage == "mesh" else ARMS):
+        raise ValueError("Incomplete motion replay")
+    ids = [r["id"] for r in replay["A_H"]]
+    for arm,requests in replay.items():
+        if (len(set(ids)) != 9 or [r["id"] for r in requests] != ids
+                or any(r["motion"] != meshes[0]["motion"] for r in requests)):
             raise ValueError(f"{arm} used a different route")
     return dict(budget=362,distinct_frames=len(seen),shared=len(set(groups["M90"]) & set(groups["H"])),
                 second_overlap=len(low["M90"] & low["M90_b"]))
@@ -151,6 +198,8 @@ def physical_check(path):
         summary = read(path/(split+"_summary.json"))
         items = rows(table)
         if (hashfile(table) != summary["table_sha256"] or len(items) != summary["path_count"]
+                or summary["split"] != split or any(r["split"] != split for r in items)
+                or {r["kind"] for r in items} != set(summary["metrics"])
                 or len({r["id"] for r in items}) != len(items)):
             raise ValueError("Physical evidence drift")
         for kind,block in groupby(items,"kind").items():
@@ -158,14 +207,15 @@ def physical_check(path):
                 truth = "reference_"+radius
                 counts = Counter(r[truth] for r in block)
                 reported = summary["metrics"][kind][radius]["combined"]
-                if any(counts[k] != reported["reference"][k] for k in ("PASS","BLOCKED","UNKNOWN")):
+                labels = {"PASS","BLOCKED","UNKNOWN"}
+                if set(counts) - labels or any(counts[k] != reported["reference"][k] for k in labels):
                     raise ValueError("Physical reference denominator changed")
                 for arm in ("H","M90"):
                     key = arm+"_combined_"+radius
                     for r in block:
                         pair = {r[arm+"_"+k+"_"+radius] for k in ("grid","loaded_collision")}
                         expected = "BLOCKED" if "BLOCKED" in pair else ("PASS" if pair == {"PASS"} else "UNKNOWN")
-                        if r[key] != expected:
+                        if pair - labels or r[key] != expected:
                             raise ValueError("Physical conjunction failed")
                     misses = [r["id"] for r in block if r[truth] == "BLOCKED" and r[key] == "PASS"]
                     stops = [r["id"] for r in block if r[truth] == "PASS" and r[key] == "BLOCKED"]
@@ -189,6 +239,8 @@ def calculate(folder, with_physics=True):
     meta = verify_inventory(folder)
     stage = meta["stage"]
     full = stage=="complete"
+    if full and with_physics and meta["root"] != read(ROOT/"confirmation.json")["development_root"]:
+        raise ValueError("Use --visual-only for an independent run and compare its physical replay separately")
     labels = ARMS if stage != "mesh" else REQUIRED
     by_split = groupby(read_rows(folder/"frames.csv"),"split")
     bands = groupby(read_rows(folder/"bands.csv"),"split")
