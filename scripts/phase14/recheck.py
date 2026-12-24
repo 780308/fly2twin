@@ -177,7 +177,7 @@ def physical_check(path):
                         false_pass=len(misses),false_block=len(stops),unknown=unknown,
                         newly_allowed_errors=" ".join(r["id"] for r in block
                             if arm=="M90" and r["id"] in misses and r["H_combined_"+radius] != "PASS"),
-                        pass_ids=" ".join(misses),block_ids=" ".join(stops)))
+                        false_pass_ids=" ".join(misses),false_block_ids=" ".join(stops)))
     return outcomes
 
 

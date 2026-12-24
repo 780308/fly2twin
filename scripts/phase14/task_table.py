@@ -156,6 +156,60 @@ def changes(base, treatment):
     return out
 
 
+def validate_controls(lists, split, tag, samples, query, gallery, prepared, entry, scored):
+    from hashlib import sha256
+    permutation = read(lists.parent/"evidence/shuffle.json")["mapping"]
+    n = len(gallery)
+    if sorted(permutation) != list(range(n)):
+        raise ValueError("Bad label permutation")
+    names = list(gallery)
+    shuffled = {k:names[i] for k,i in zip(names,permutation)}
+    file = lists/("gallery_high.json" if tag == "A_H_high" else "gallery_low.json")
+    if (entry["gallery_sha256"] != sha256(file.read_bytes()).hexdigest() or
+            entry["query_sha256"] != sha256((lists/(split+"_low.json")).read_bytes()).hexdigest() or
+            int(entry["self_n"]) != len(prepared) or not 0 <= int(entry["self_hits"]) <= len(prepared)):
+        raise ValueError("Control pose or self-query denominator mismatch")
+    e1 = e5 = total1 = total5 = 0
+    for result in scored:
+        key = result["id"]
+        r = samples[key]
+        candidates = r["ranking"].split()[:5]
+        m = len(candidates)
+        facts = [error(query[key]["c2w"],gallery[shuffled[name]]["c2w"]) for name in candidates]
+        matches = [t <= .50 and a <= 30 for t,a in facts]
+        y1, y5 = int(any(matches[:1])), int(any(matches))
+        if (y1,y5) != (int(r["random1"]),int(r["random5"])):
+            raise ValueError("Incorrect label-permuted hit")
+        total1 += y1
+        total5 += y5
+        if m:
+            e1 += result["eligible"]/n
+            e5 += 1-math.comb(n-result["eligible"],m)/math.comb(n,m)
+    if (total1 != int(entry["random_hits"]) or total5 != int(entry["random_hits5"]) or
+            not math.isclose(e1,float(entry["expected_hits"])) or
+            not math.isclose(e5,float(entry["expected_hits5"]))):
+        raise ValueError("Randomized control count or expectation changed")
+
+
+def validate_attempts(p, order, attempts):
+    expected = list(enumerate(order["ranking"].split()[:5],1))
+    if [(int(a["rank"]),a["gallery"]) for a in attempts] != expected:
+        raise ValueError("PnP attempts must use the blind top five, in order")
+    if max((int(a["matches"] or 0) for a in attempts),default=0) != int(p["max_matches"]):
+        raise ValueError("Incorrect match count")
+    qualified = [a for a in attempts if a["status"]=="SOLVED"]
+    for a in qualified:
+        if (int(a["depth"]) > int(a["matches"]) or not 0 <= float(a["median_px"]) <= 3 or
+                any(not max(12,int(a["depth"])*.25) <= int(a[k]) <= int(a["depth"])
+                    for k in ("inliers","ransac"))):
+            raise ValueError("Invalid final inlier set")
+    chosen = min(qualified, key=lambda a:(-int(a["inliers"]),float(a["median_px"]),int(a["rank"])),
+                 default=None)
+    if (p["selected"] != (chosen["gallery"] if chosen else "") or
+            (p["status"]=="SOLVED") != bool(chosen)):
+        raise ValueError("Wrong PnP candidate selected")
+
+
 def recheck_tasks(path, lists, split, tags):
     def data(name):
         return groupby([r for r in rows(path/(name+".csv")) if r["split"] == split], "asset")
@@ -166,8 +220,13 @@ def recheck_tasks(path, lists, split, tags):
         raise ValueError("Incomplete task comparison")
     order = {}
     raw, prepared, summary, successes = {}, {}, {}, {}
+    pixels = {}
     for tag in tags:
-        entry = controls[tag][0]
+        entry, = controls[tag]
+        for r in ranks[tag]:
+            value = r['query_status'],r['query_sha256']
+            if pixels.setdefault(r['id'],value) != value:
+                raise ValueError('Nonidentical query pixels across arms')
         gallery = high if tag == "A_H_high" else low
         order[tag] = {row["id"]:row for row in ranks[tag]}
         if (list(order[tag]) != list(query) or len(ranks[tag]) != len(query) or
@@ -177,6 +236,7 @@ def recheck_tasks(path, lists, split, tags):
         prepared[tag] = available
         raw[tag] = [score_one(q,gallery,order[tag][k],available,check=True) for k,q in query.items()]
         block = raw[tag]
+        validate_controls(lists,split,tag,order[tag],query,gallery,available,entry,block)
         summary[tag] = dict(all=report(block), matchable=report([r for r in block if r["eligible"]]),
             available_matchable=report([r for r in block if r["available"]]),
             by_segment={k:report(v) for k,v in groupby(block,"segment").items()},
@@ -188,7 +248,11 @@ def recheck_tasks(path, lists, split, tags):
         if [p["id"] for p in local[tag]] != list(query):
             raise ValueError("Missing PnP failures")
         solved = []
+        attempts = groupby(tries[tag], 'id')
+        if set(attempts)-set(query):
+            raise ValueError('Unknown PnP request')
         for p in local[tag]:
+            validate_attempts(p,order[tag][p['id']],attempts.get(p['id'],[]))
             yes = p["status"] == "SOLVED"
             if yes != bool(p["estimated_c2w"]):
                 raise ValueError("Incomplete PnP trace")
