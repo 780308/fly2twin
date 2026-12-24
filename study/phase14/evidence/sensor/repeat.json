@@ -1,0 +1,94 @@
+{
+  "status": "PASS",
+  "identical_files": 18,
+  "batches": [
+    {
+      "path": "/home/dongxianghong/projects/fly2twin_work/phase14_robot_view/icl/sensor_calibration_002/pair/manifest.json",
+      "manifest_sha256": "2df8006da42d6c0a574377bb958a81a39bc5a4c259b9e53ba109efdb43f722f9",
+      "entrypoint_sha256": {
+        "__main__.py": "e585f6d0793af05c239ec5a2119bc11be48e28411e889fca86e18b9111f59b33",
+        "materials.py": "fbfca58a5ad49493bbccf50a5ceb42c68ea475fde834fe2a980870841620419a",
+        "scene.py": "195528fe12c422ff9a6be6bb8313fc0e224c564ae26784133344153369d92b97"
+      },
+      "threads": 2,
+      "peak_rss_kib": 499744,
+      "seconds": 1.3655104553326964,
+      "frames": {
+        "t0000_high": {
+          "rgb": "4be85b6804ed43d345cfcbbe7ebb5c4dc6534668408deed107a9b2b08db4df4f",
+          "z": "30eb372730ca22c4a23976f81096042d750db2c9b98567cafadbf0b433262e6e",
+          "depth": "cb8c58eddee000560a538de5f6cf6a947ded17fa801c5eda948ca82b603eac8a"
+        },
+        "t0000_low": {
+          "rgb": "8b8de24a4fbe0318449540a9012226498a2448e6059c0066947384d7228e71d4",
+          "z": "3a641596027499610b6290f3c1ec88c1bf4f006ab63b339b6b87698c5c7514ae",
+          "depth": "03a2faf58712d7a08311b4a315da6aa80671ed7a1bf986bfdaf561f2752165fc"
+        },
+        "t1048_high": {
+          "rgb": "da1cda08a4c9ff9d999e9e3e42fe8f0e01814dfe7f0aaa667492b92fefffdde3",
+          "z": "515e59d2aacc3028e470fcf88db8310f6c9c4d52fd7624dc6532e8e5f2c930d2",
+          "depth": "777a2207f917ad6947b928d0c66f0304c370b322ec27625bc43cd6b2a8367141"
+        },
+        "t1048_low": {
+          "rgb": "2ebe382a3cf29f53cb4f99d388723d174bfa57a20a8db8e2357f347e6fd8260c",
+          "z": "7f909cde151c02f231ff7b2e8cbe8e725cbefee7cdd756609273e4e4ef8108c3",
+          "depth": "9adc2d18452ae3ad6ffabbab2cb597dc596759c48da54c0746ae8d203a4aaf41"
+        },
+        "t2092_high": {
+          "rgb": "e1fe714dcd587925529251921d7c4aeca0515a5ce56536801316fcaf37868772",
+          "z": "5ce69388499b6676211c066c4c860ef952e43a33881b518ad7a763d5a6bb46c3",
+          "depth": "098be0e4f1a9c626828a99f95bdcaed8afec34871e635264d84a60105f816d1d"
+        },
+        "t2092_low": {
+          "rgb": "b9ba2d565546b473b63cc5ec63142400fef7174c652e2a08f51842e320196dc2",
+          "z": "82226cb5ca2a38d1e9fe6486fa50857d99f3d1347b2c681f823e16487bc41d95",
+          "depth": "0c3119b2499662c92009c2d87a121e68e4c25fe54602067c1f16c8c38ce7f91d"
+        }
+      }
+    },
+    {
+      "path": "/home/dongxianghong/projects/fly2twin_work/phase14_robot_view/icl/sensor_calibration_002/pair_repeat/manifest.json",
+      "manifest_sha256": "399fead0b42d0a377831cc0b7eb428fcd95c3717a778cfd19295cddf6cce9764",
+      "entrypoint_sha256": {
+        "__main__.py": "e585f6d0793af05c239ec5a2119bc11be48e28411e889fca86e18b9111f59b33",
+        "materials.py": "fbfca58a5ad49493bbccf50a5ceb42c68ea475fde834fe2a980870841620419a",
+        "scene.py": "195528fe12c422ff9a6be6bb8313fc0e224c564ae26784133344153369d92b97"
+      },
+      "threads": 4,
+      "peak_rss_kib": 497080,
+      "seconds": 1.3010807065293193,
+      "frames": {
+        "t0000_high": {
+          "rgb": "4be85b6804ed43d345cfcbbe7ebb5c4dc6534668408deed107a9b2b08db4df4f",
+          "z": "30eb372730ca22c4a23976f81096042d750db2c9b98567cafadbf0b433262e6e",
+          "depth": "cb8c58eddee000560a538de5f6cf6a947ded17fa801c5eda948ca82b603eac8a"
+        },
+        "t0000_low": {
+          "rgb": "8b8de24a4fbe0318449540a9012226498a2448e6059c0066947384d7228e71d4",
+          "z": "3a641596027499610b6290f3c1ec88c1bf4f006ab63b339b6b87698c5c7514ae",
+          "depth": "03a2faf58712d7a08311b4a315da6aa80671ed7a1bf986bfdaf561f2752165fc"
+        },
+        "t1048_high": {
+          "rgb": "da1cda08a4c9ff9d999e9e3e42fe8f0e01814dfe7f0aaa667492b92fefffdde3",
+          "z": "515e59d2aacc3028e470fcf88db8310f6c9c4d52fd7624dc6532e8e5f2c930d2",
+          "depth": "777a2207f917ad6947b928d0c66f0304c370b322ec27625bc43cd6b2a8367141"
+        },
+        "t1048_low": {
+          "rgb": "2ebe382a3cf29f53cb4f99d388723d174bfa57a20a8db8e2357f347e6fd8260c",
+          "z": "7f909cde151c02f231ff7b2e8cbe8e725cbefee7cdd756609273e4e4ef8108c3",
+          "depth": "9adc2d18452ae3ad6ffabbab2cb597dc596759c48da54c0746ae8d203a4aaf41"
+        },
+        "t2092_high": {
+          "rgb": "e1fe714dcd587925529251921d7c4aeca0515a5ce56536801316fcaf37868772",
+          "z": "5ce69388499b6676211c066c4c860ef952e43a33881b518ad7a763d5a6bb46c3",
+          "depth": "098be0e4f1a9c626828a99f95bdcaed8afec34871e635264d84a60105f816d1d"
+        },
+        "t2092_low": {
+          "rgb": "b9ba2d565546b473b63cc5ec63142400fef7174c652e2a08f51842e320196dc2",
+          "z": "82226cb5ca2a38d1e9fe6486fa50857d99f3d1347b2c681f823e16487bc41d95",
+          "depth": "0c3119b2499662c92009c2d87a121e68e4c25fe54602067c1f16c8c38ce7f91d"
+        }
+      }
+    }
+  ]
+}
