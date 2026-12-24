@@ -1,0 +1,225 @@
+{
+  "training": {
+    "seed_points": 60000,
+    "seed_sha256": "7b24f206ed516e0c91e633fa01575b3e2a26c39a5990259637cb6998b6494f91",
+    "checkpoint": "f47a5c877a8d9476823714f5faf32925420314028e18a47ae0cfcd4a2d5eddaa",
+    "checked_parameters": 127,
+    "quaternion": {
+      "max_unit_length_error": 8.510827731456061e-08,
+      "max_signed_component_delta": 0.0,
+      "checkpoint_norm_range": [
+        0.5255653858184814,
+        2.727203130722046
+      ]
+    },
+    "visits_min": 138,
+    "visits_max": 139,
+    "visits_139": 44,
+    "visits_138": 318,
+    "sequence_sha256_int32": "c05711eab1bb246963b014285dade5d0d360649161f42f3417e16c1b40cf2a11",
+    "camera_count": 362,
+    "training_steps": 50000,
+    "first_step": 0,
+    "gaussians": 1498916,
+    "cap_events": 34
+  },
+  "inputs": {
+    "group_manifest_sha256": "df2d84ad5894b7780c23f9d5c230dbbcd1b044b949fff9a90e3f7a0b54ee0285",
+    "raw_files_manifest_sha256": "95536f39e7f1770be752a9681a7e5d2f868e787c151a28ae0d88e4095b2a89dc",
+    "registered_depth_pixels": 94627385,
+    "zero_depth_frames": 15,
+    "checked_rgb_pngs": 362,
+    "checked_depth_pngs": 362
+  },
+  "opens": {
+    "seed/M90": {
+      "trace_sha256": "3d68c3051080bd7cb9a3b9f395b177ec51aa6e1a78f280e982c212f425018d3a",
+      "selected_image_reads": 724,
+      "total_distinct_parent_files": 729,
+      "code_commit": "1b44ee7cef3c00d34ce4683680731ef56a7a74d0",
+      "seconds": 28.657751547172666,
+      "parents": [
+        "build/M90/survey",
+        "inputs/M90"
+      ]
+    },
+    "train/M90": {
+      "trace_sha256": "f6735fb55fc9b7130c2d0566bb22e1731e047fc91438930b2630159e4a951ab9",
+      "selected_image_reads": 724,
+      "total_distinct_parent_files": 735,
+      "code_commit": "1b44ee7cef3c00d34ce4683680731ef56a7a74d0",
+      "seconds": 834.9529908020049,
+      "parents": [
+        "build/M90/survey",
+        "inputs/M90",
+        "seed/M90"
+      ]
+    },
+    "witness/M90": {
+      "trace_sha256": "43369e705184a5ef85a6a026d87bdcec79d3efab8d73dac61a26c14184b5d06b",
+      "selected_image_reads": 724,
+      "total_distinct_parent_files": 745,
+      "code_commit": "90ed7aac02a46fc5129f4926b4d1f07f098de79e",
+      "seconds": 6.332946264185011,
+      "parents": [
+        "build/M90/survey",
+        "inputs/M90",
+        "seed/M90",
+        "train/M90"
+      ]
+    }
+  },
+  "views": [
+    {
+      "frame": 0,
+      "valid": 300587,
+      "paired": 289129,
+      "mae_m": 0.012474403716623783
+    },
+    {
+      "frame": 181,
+      "valid": 307200,
+      "paired": 307200,
+      "mae_m": 0.0030237208120524883
+    },
+    {
+      "frame": 361,
+      "valid": 306162,
+      "paired": 306162,
+      "mae_m": 0.016483470797538757
+    }
+  ],
+  "raw_PLY_sampled_pixels": [
+    {
+      "frame": 0,
+      "xy": [
+        319,
+        239
+      ],
+      "composited": 24,
+      "cpu_alpha": 0.9998687803050803,
+      "cpu_z_m": 6.168258856532833,
+      "cpu_rgb": [
+        154,
+        160,
+        161
+      ],
+      "recorded_rgb": [
+        154,
+        160,
+        161
+      ],
+      "alpha_abs_delta": 2.9871769058331665e-08,
+      "z_abs_delta_m": 1.8954064540110949e-07
+    },
+    {
+      "frame": 0,
+      "xy": [
+        157,
+        361
+      ],
+      "composited": 34,
+      "cpu_alpha": 0.9795740102387326,
+      "cpu_z_m": 4.613370694011185,
+      "cpu_rgb": [
+        152,
+        164,
+        171
+      ],
+      "recorded_rgb": [
+        152,
+        164,
+        171
+      ],
+      "alpha_abs_delta": 1.3257407290856449e-06,
+      "z_abs_delta_m": 7.5229975937674e-07
+    },
+    {
+      "frame": 0,
+      "xy": [
+        37,
+        44
+      ],
+      "composited": 35,
+      "cpu_alpha": 0.9998872570122528,
+      "cpu_z_m": 2.3721500434361618,
+      "cpu_rgb": [
+        140,
+        137,
+        137
+      ],
+      "recorded_rgb": [
+        140,
+        137,
+        137
+      ],
+      "alpha_abs_delta": 3.06044769526892e-08,
+      "z_abs_delta_m": 3.3754932093899015e-07
+    },
+    {
+      "frame": 181,
+      "xy": [
+        319,
+        239
+      ],
+      "composited": 33,
+      "cpu_alpha": 0.999869430921081,
+      "cpu_z_m": 0.856063809486354,
+      "cpu_rgb": [
+        112,
+        116,
+        123
+      ],
+      "recorded_rgb": [
+        112,
+        116,
+        123
+      ],
+      "alpha_abs_delta": 2.4697783929106265e-08,
+      "z_abs_delta_m": 3.3287083534006e-08
+    },
+    {
+      "frame": 361,
+      "xy": [
+        319,
+        239
+      ],
+      "composited": 37,
+      "cpu_alpha": 0.9998529170213993,
+      "cpu_z_m": 4.236875529130677,
+      "cpu_rgb": [
+        107,
+        108,
+        107
+      ],
+      "recorded_rgb": [
+        107,
+        108,
+        107
+      ],
+      "alpha_abs_delta": 2.1284704998514314e-08,
+      "z_abs_delta_m": 1.4255845348642993e-06
+    }
+  ],
+  "export_sha256": {
+    "cameras.npz": "c841b4b81f2cbe8f633d66e3d0306e8c8eff06078c7a64873f121d62aa2c178e",
+    "cloud.ply": "8e4abe637b02160cc0ce7bdf998e7c258634125dfc01826cb9f4e4c8a570642a",
+    "gaussians.ply": "756e62829f8e6f2fc3d018e17e5563aa53f7b67e2e1a2581ef95e087e38fcdc8",
+    "preview.splat": "6baef324d6883047a21cd0c4e1e4129a7aef7890737b07f17d68f7b74ab5f3d5",
+    "scene.json": "414388f6b80eeace108214cf1098be2635109f117e2276ba64c6c2294fc0c232"
+  },
+  "status": "PASS",
+  "arm": "M90",
+  "run": "cold_001",
+  "cpu_only": true,
+  "checked_utc": "2026-12-24T03:52:10.890798+00:00",
+  "python": "3.11.16",
+  "numpy": "1.26.4",
+  "torch": "2.7.0+cu128",
+  "wall_s": 7.2706403490155935,
+  "reviewer_sha256": "0236c41d363d78e87e6672c48cb9cdc9741a20a3717a15905e9b86939d12ecd0",
+  "prior_gaussian_script_sha256": "4fa067c09e6e01fbee8b1c6a2275ce6dc0d3136cf01167de0e964cbe252024a9",
+  "git": "79a70fd7ef4ce108b074b3460e52e84d487fdaa6",
+  "cwd": "/home/dongxianghong/projects/fly2twin_phase14_20261224",
+  "command": "/home/dongxianghong/projects/fly2twin_phase14_20261224/../s20_work/method_baselines/environments/pgsr_r0/bin/python -B -m scripts.phase14.review.cold_gaussian ../fly2twin_work/phase14_robot_view/icl/cold_001 M90 ../fly2twin_work/phase14_robot_view/icl/review_cold_001/M90_final.json"
+}

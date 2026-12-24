@@ -2,7 +2,7 @@
 import argparse
 from pathlib import Path
 
-from scripts.phase12.runtime import read,sha,write
+from scripts.phase12.runtime import fingerprint,read,sha,write
 from .counts import groupby,paired,read_rows,summary
 from .recheck import ARMS,ROOT,calculate
 from .task_table import rows
@@ -72,6 +72,44 @@ def verify_server(main, second):
                 training_recipe_cache_and_initialization_equal=True)
 
 
+def verify_reads(runs, lineage):
+    """Compare the logged paths after substituting only the two run roots and their own drives."""
+    drives = []
+    for run in runs:
+        parents = read(run/"_state/rig.json")["parents"]
+        drive, = [Path(s) for s in parents if Path(s).parent == run.parent]
+        drives.append(drive)
+    reports = []
+    for root,drive,stages in zip(runs,drives,lineage,strict=True):
+        def normalized(name):
+            path = Path(name)
+            for folder,label in ((root,"@run"),(drive,"@drive")):
+                if path.is_relative_to(folder):
+                    return str(Path(label)/path.relative_to(folder))
+            if any(path.is_relative_to(r) for r in runs):
+                raise ValueError(f"Cross-run data opened: {name}")
+            return name
+
+        report = {}
+        for stage,summary in stages.items():
+            folder = root/"_attempts"/summary["attempt"]/stage
+            file = folder/"reads.json"
+            if sha(file)!=summary["paths"] or sha(folder/"receipt.json")!=summary["receipt"]:
+                raise ValueError(f"Unexpected logged read set for {stage}")
+            deps = summary["parents"]
+            opened = read(file)
+            if len(set(opened))!=len(opened) or len(opened)!=read(folder/"receipt.json")["read_count"]:
+                raise ValueError(f"Bad read count for {stage}")
+            report[stage] = dict(reads=sorted(map(normalized,opened)),parents=sorted(map(normalized,deps)),
+                                 software={k:v for k,v in deps.items() if not Path(k).is_absolute()})
+        reports.append(report)
+    different = sorted(k for k in reports[0] if reports[0][k]!=reports[1][k])
+    if different:
+        raise ValueError(f"Changed parent, software or read set: {different}")
+    return dict(drives=list(map(str,drives)),stages=len(reports[0]),normalized=fingerprint(reports[0]),
+                stage_path_pairs=sum(len(r["reads"]) for r in reports[0].values()))
+
+
 def paired_repetition(values):
     """From two (H, M90) pairs, expose arm drift as well as effect drift."""
     (h,m),(h2,m2) = values
@@ -130,6 +168,8 @@ def independent(main,second,one,two,*,tables_only=False):
         raise ValueError("Unexpected reuse of a stage receipt")
     result["software"] = dict(stages=len(lineage[0]),different_opened_code=sorted(
         s for s in lineage[0] if lineage[0][s]["code"]!=lineage[1][s]["code"]))
+    if not tables_only:
+        result["server"]["reads"] = verify_reads((main,second),lineage)
     rank_tables = [rows(p/"ranks.csv") for p in (one,two)]
     for split in ("dev","confirm","explore"):
         result["visual"][split]=compare(one,two,split)

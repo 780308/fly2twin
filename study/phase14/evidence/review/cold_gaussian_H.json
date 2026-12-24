@@ -1,0 +1,225 @@
+{
+  "training": {
+    "seed_points": 60000,
+    "seed_sha256": "42f07198c2928b7ee30347e76a94180c144bc4af96528992277e4ead426ef23e",
+    "checkpoint": "bf3fdf26ae4e554c1b84383b6c9fdf3b28ef3801041ae537dab2fc8970da5114",
+    "checked_parameters": 127,
+    "quaternion": {
+      "max_unit_length_error": 1.0380837034418278e-07,
+      "max_signed_component_delta": 0.0,
+      "checkpoint_norm_range": [
+        0.5800195336341858,
+        2.7354700565338135
+      ]
+    },
+    "visits_min": 138,
+    "visits_max": 139,
+    "visits_139": 44,
+    "visits_138": 318,
+    "sequence_sha256_int32": "c05711eab1bb246963b014285dade5d0d360649161f42f3417e16c1b40cf2a11",
+    "camera_count": 362,
+    "training_steps": 50000,
+    "first_step": 0,
+    "gaussians": 1397460,
+    "cap_events": 0
+  },
+  "inputs": {
+    "group_manifest_sha256": "4a5bd9aeaf28c8551cca833494c9dc5e3e62b7b862451c28759bc7b8e11cc25c",
+    "raw_files_manifest_sha256": "535638f4dec90adf07ed31a1028da5bccb33ba617c17151a7bd0e13d30720e1e",
+    "registered_depth_pixels": 99885983,
+    "zero_depth_frames": 15,
+    "checked_rgb_pngs": 362,
+    "checked_depth_pngs": 362
+  },
+  "opens": {
+    "seed/H": {
+      "trace_sha256": "8f6955b3e63e3ec899ec6e0d444819aae9d3473fac09104eec8f604587752a82",
+      "selected_image_reads": 724,
+      "total_distinct_parent_files": 729,
+      "code_commit": "7d8d45553d30f38855f3358011f4b4c01d95204c",
+      "seconds": 50.36300974804908,
+      "parents": [
+        "build/H/survey",
+        "inputs/H"
+      ]
+    },
+    "train/H": {
+      "trace_sha256": "4da722f9dbe312cee55e91ea6cfb17803aadb99b8b1e4d38339663bf2fbb9423",
+      "selected_image_reads": 724,
+      "total_distinct_parent_files": 735,
+      "code_commit": "7d8d45553d30f38855f3358011f4b4c01d95204c",
+      "seconds": 805.3939025588334,
+      "parents": [
+        "build/H/survey",
+        "inputs/H",
+        "seed/H"
+      ]
+    },
+    "witness/H": {
+      "trace_sha256": "84b482017f21abdf50df410b870b2f225d8ee69240b7eebb60ce746b4af5405c",
+      "selected_image_reads": 724,
+      "total_distinct_parent_files": 745,
+      "code_commit": "1b44ee7cef3c00d34ce4683680731ef56a7a74d0",
+      "seconds": 6.091827063821256,
+      "parents": [
+        "build/H/survey",
+        "inputs/H",
+        "seed/H",
+        "train/H"
+      ]
+    }
+  },
+  "views": [
+    {
+      "frame": 0,
+      "valid": 301084,
+      "paired": 289443,
+      "mae_m": 0.012908590957522392
+    },
+    {
+      "frame": 181,
+      "valid": 307200,
+      "paired": 307200,
+      "mae_m": 0.004702542442828417
+    },
+    {
+      "frame": 361,
+      "valid": 305919,
+      "paired": 305919,
+      "mae_m": 0.01525153685361147
+    }
+  ],
+  "raw_PLY_sampled_pixels": [
+    {
+      "frame": 0,
+      "xy": [
+        319,
+        239
+      ],
+      "composited": 21,
+      "cpu_alpha": 0.9997827534454412,
+      "cpu_z_m": 6.166508936100199,
+      "cpu_rgb": [
+        153,
+        160,
+        161
+      ],
+      "recorded_rgb": [
+        153,
+        160,
+        161
+      ],
+      "alpha_abs_delta": 1.237564750677933e-08,
+      "z_abs_delta_m": 2.1535854166643276e-07
+    },
+    {
+      "frame": 0,
+      "xy": [
+        157,
+        361
+      ],
+      "composited": 30,
+      "cpu_alpha": 0.9790246183039658,
+      "cpu_z_m": 4.6128209216417435,
+      "cpu_rgb": [
+        147,
+        158,
+        164
+      ],
+      "recorded_rgb": [
+        147,
+        158,
+        164
+      ],
+      "alpha_abs_delta": 1.1032460219828621e-06,
+      "z_abs_delta_m": 1.8050059047425293e-07
+    },
+    {
+      "frame": 0,
+      "xy": [
+        37,
+        44
+      ],
+      "composited": 37,
+      "cpu_alpha": 0.9998831741409523,
+      "cpu_z_m": 2.368081524799685,
+      "cpu_rgb": [
+        140,
+        137,
+        136
+      ],
+      "recorded_rgb": [
+        140,
+        137,
+        136
+      ],
+      "alpha_abs_delta": 7.552879432992654e-10,
+      "z_abs_delta_m": 5.217091039178001e-07
+    },
+    {
+      "frame": 181,
+      "xy": [
+        319,
+        239
+      ],
+      "composited": 28,
+      "cpu_alpha": 0.9998835894813745,
+      "cpu_z_m": 0.8539470786058064,
+      "cpu_rgb": [
+        112,
+        116,
+        123
+      ],
+      "recorded_rgb": [
+        112,
+        116,
+        123
+      ],
+      "alpha_abs_delta": 2.647379204745448e-09,
+      "z_abs_delta_m": 9.479156692915325e-08
+    },
+    {
+      "frame": 361,
+      "xy": [
+        319,
+        239
+      ],
+      "composited": 24,
+      "cpu_alpha": 0.9929905291901973,
+      "cpu_z_m": 4.233945896436469,
+      "cpu_rgb": [
+        106,
+        107,
+        107
+      ],
+      "recorded_rgb": [
+        106,
+        107,
+        107
+      ],
+      "alpha_abs_delta": 2.418886158039868e-08,
+      "z_abs_delta_m": 9.037954642465706e-07
+    }
+  ],
+  "export_sha256": {
+    "cameras.npz": "75e1cd11d56f878ac82600b0608b928b3fc6b52591aee3740966d3a4dfb0af3b",
+    "cloud.ply": "14e15d11b8d8af345419792a5cb21900b9ab73f649022e9dc5b111f02696a74f",
+    "gaussians.ply": "3f6766e1e58d2cdf6b63509e71480e441fe1ff109c0831009cb0efeec14f9202",
+    "preview.splat": "0f24e4e8c1d5a6faf17e45210f6694dd163d3960cd4b2d072e15835302395381",
+    "scene.json": "a17531ebbe3b551a11a1ef35735018e56fb0da6cbbe0a8ce20110dc99e3e3f73"
+  },
+  "status": "PASS",
+  "arm": "H",
+  "run": "cold_001",
+  "cpu_only": true,
+  "checked_utc": "2026-12-24T03:52:10.555319+00:00",
+  "python": "3.11.16",
+  "numpy": "1.26.4",
+  "torch": "2.7.0+cu128",
+  "wall_s": 6.936100992374122,
+  "reviewer_sha256": "0236c41d363d78e87e6672c48cb9cdc9741a20a3717a15905e9b86939d12ecd0",
+  "prior_gaussian_script_sha256": "4fa067c09e6e01fbee8b1c6a2275ce6dc0d3136cf01167de0e964cbe252024a9",
+  "git": "79a70fd7ef4ce108b074b3460e52e84d487fdaa6",
+  "cwd": "/home/dongxianghong/projects/fly2twin_phase14_20261224",
+  "command": "/home/dongxianghong/projects/fly2twin_phase14_20261224/../s20_work/method_baselines/environments/pgsr_r0/bin/python -B -m scripts.phase14.review.cold_gaussian ../fly2twin_work/phase14_robot_view/icl/cold_001 H ../fly2twin_work/phase14_robot_view/icl/review_cold_001/H_final.json"
+}

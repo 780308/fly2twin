@@ -48,6 +48,7 @@
 - `recount_full_002` 更正了 `five50.winning_gallery`。初版在前五新增命中时总是记第一张图，现记前五里首个合格项。两版 JSON 只变了这个字段，所有 CSV、首位分布、得失及判定保持不变。`tests_002` 的 20+25+19+10 项通过，另从两份开发小表重算。补充检查缺少表摘要、串用运行号、错配时间步、伪造内点和交付件依赖原目录等情况。
 - `readme_check_001` 按独立复核意见修订后复验六组质量、定位与成本行和物理分母。全高高斯确认定位阶段 4.39488 s，表中保留两位小数为 4.39 s。`tests_003` 的 77 项通过，新增跨运行初始点和两种重复波动的检查。
 - `training_trace_001` 用 CPU 只读映射四份完整断点。每份从第 0 步开始，按种子 42 独立重建每轮排列，逐个比较 50,000 个实际访问下标。每组两次的配置、初始点和训练实现相同，第 100 步的第一个记录窗口已有损失分项差异。第 601 步 H 的高斯数为 66,344 / 66,347，M90 为 68,237 / 68,236。原始检查在[访问次序](evidence/cold/training_order.json)和[复跑配方](evidence/cold/recipe.json)。未把差异归到某个具体算子。
+- `icl/review_cold_001` 对 [H](evidence/review/cold_gaussian_H.json) 和 [M90](evidence/review/cold_gaussian_M90.json) 的初始点、相机索引、各 724 个训练文件及缓存、完整 SH3 模型另行复核。首次把导出旋转与未归一化参数直接比较，第二次混淆了组清单与逐文件摘要。保留 `H.log` 和两份 `*_r02.log`。修正审查程序后，分别检查源文件清单和组清单，各抽 127 个高斯，同向单位四元数逐分量相同。三台重开相机各组抽 5 个像素直接从 PLY 合成，10 个 RGB 与重开的值完全相同，最大轴向深度差约 1.43 微米。只说明导出和观察器一致。
 - `physical_replay_001` 用新输入和新 TSDF 构建支撑、栅格与碰撞，独立重扫原始 OBJ，确认扫描用时 1,196.60 s。`physical_compare_001` 核对两次各 15 个独立进程、两次驾驶、候选集合、真值、预测及路径表。逐路径文件全部相同。建图早期入口与封存前挂载检查的版本差异见[复跑回执](evidence/cold/physics.json)，四个确认进程的源文件一致。核实各自实际输入路径后剔除 `dataset_root` 才比较融合配置。时间戳、耗时、绝对路径和关联摘要不要求相同。
 
 ## 在原服务器重跑
@@ -94,7 +95,7 @@ done
 python3 -B -S -m scripts.phase14.compare_physical "$R" "$P" "$D" "$I/physical_check_$id.json"
 ```
 
-**中断与恢复。** 从 `$W/STATUS.md` 和 `$R/_attempts/*/run.json` 取 PID、命令、根目录和实际 `--drive`。先用 `ps` 与 `flock -n "$R/.lock" true` 判断是否仍有进程，原任务运行时不要启动第二个。检查空间、GPU 和阶段错误后，保持上面同一 `R`、`D`，运行以下命令。`verify` 只检验，遇失败先查日志。`resume` 复核输入、实际打开的源码和输出摘要，保留被替代目录。同一训练的断点必须匹配配方和源码。独立物理全量入口要求新目录。
+**中断与恢复。** 从 `$W/STATUS.md` 和 `$R/_attempts/*/run.json` 取 PID、命令、根目录和实际 `--drive`。正式根最初四次分段执行尚无总 `run.json`，以 `ops/<编号>/command.sh`、`_state`、各阶段 `receipt.json` 和 `rig.json` 的父目录为准。先用 `ps` 与 `flock -n "$R/.lock" true` 判断是否仍有进程，原任务运行时不要启动第二个。检查空间、GPU 和阶段错误后，保持上面同一 `R`、`D`，运行以下命令。`verify` 只检验，遇失败先查日志。`resume` 复核输入、实际打开的源码和输出摘要，保留被替代目录。同一训练的断点必须匹配配方和源码。独立物理全量入口要求新目录。
 
 ```bash
 python3 -B -m scripts.phase14 resume "$R" --drive "$D" --through complete
