@@ -1,0 +1,48 @@
+{
+  "status": "PASS",
+  "run": "main_001",
+  "second_lock": "525e17f849a7bcb5dbfd900238f7f01f342da09b",
+  "commit_utc": "2026-12-24T02:56:40+00:00",
+  "source_stages_checked": 90,
+  "kernel_trace_bytes_checked": 141163083,
+  "last_registered_development_parent_end": "2026-12-24T02:51:15+00:00",
+  "shared_exact_XY_yaw_height_between_splits": 0,
+  "captures": {
+    "dev": {
+      "start": "2026-12-24T02:10:42+00:00",
+      "end": "2026-12-24T02:10:59+00:00",
+      "seconds": 16.8756720200181,
+      "world_parent_paths": [
+        "/home/dongxianghong/projects/fly2twin_work/phase13_real2sim/icl/reference_001/raw",
+        "/home/dongxianghong/projects/fly2twin_work/phase13_real2sim/icl/run_001/survey/world.json",
+        "/home/dongxianghong/projects/fly2twin_work/phase13_real2sim/physical/run_001/official_pov_001/living_room_code.tgz"
+      ],
+      "source_files": {
+        "living-room.obj": "510a92993ee7c87bbfe829334a0655860768b6a609439b55e2588f71aa75d968",
+        "living-room.mtl": "d8fb3bee1f554e80603c41d70a228f4765bf8ce298642f540b0e7c48e4dc6d68",
+        "living_room_code.tgz": "62f7ccf45ad1605c44eeae0144d0b9a40866474a86fff1cf26bb15ea7651d00b",
+        "world.json": "aaf9034c569b522d09bdf1f6f135c8c36ee0fe325febeab714e943a5318ea00a"
+      }
+    },
+    "confirm": {
+      "start": "2026-12-24T02:57:22+00:00",
+      "end": "2026-12-24T02:57:39+00:00",
+      "seconds": 17.773229622282088,
+      "world_parent_paths": [
+        "/home/dongxianghong/projects/fly2twin_work/phase13_real2sim/icl/reference_001/raw",
+        "/home/dongxianghong/projects/fly2twin_work/phase13_real2sim/icl/run_001/survey/world.json",
+        "/home/dongxianghong/projects/fly2twin_work/phase13_real2sim/physical/run_001/official_pov_001/living_room_code.tgz"
+      ],
+      "source_files": {
+        "living-room.obj": "510a92993ee7c87bbfe829334a0655860768b6a609439b55e2588f71aa75d968",
+        "living-room.mtl": "d8fb3bee1f554e80603c41d70a228f4765bf8ce298642f540b0e7c48e4dc6d68",
+        "living_room_code.tgz": "62f7ccf45ad1605c44eeae0144d0b9a40866474a86fff1cf26bb15ea7651d00b",
+        "world.json": "aaf9034c569b522d09bdf1f6f135c8c36ee0fe325febeab714e943a5318ea00a"
+      }
+    }
+  },
+  "command": "/home/dongxianghong/projects/fly2twin_phase14_20261224/../s20_work/method_baselines/environments/pgsr_r0/bin/python -B -m scripts.phase14.review.temporal_split ../fly2twin_work/phase14_robot_view/icl/review_confirm_001/temporal.json",
+  "cwd": "/home/dongxianghong/projects/fly2twin_phase14_20261224",
+  "review_sha256": "bf0c7b2c58c54213f1c629b8a89283eb5bd2680cdb935543677a52f6b306df6d",
+  "checked_utc": "2026-12-24T03:06:23.620470+00:00"
+}

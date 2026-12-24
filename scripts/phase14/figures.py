@@ -159,6 +159,48 @@ def curves(derived,out):
     plt.close(fig)
 
 
+def corner(run, out):
+    from .corner import QUERY, GALLERY
+    from .task_table import error
+    query = cameras(run/"lists/confirm_low.json")[QUERY]
+    poses = cameras(run/"lists/gallery_low.json")
+    diffs = {k:error(query["c2w"],v["c2w"]) for k,v in poses.items()}
+    if [k for k,(d,a) in diffs.items() if d<=.5 and a<=30] != [GALLERY]:
+        raise ValueError("Counterexample must have one eligible camera")
+    plans = []
+    for tag,title in (("world","独立场景"),("A_M90","A  补 90"),("C_M90","C  补 90")):
+        data = read(run/f"local/confirm/{tag}/results/unseal.json")
+        order = [r["id"] for r in data["rankings"][QUERY]]
+        if tag=="world":
+            plans.append((QUERY,"独立查询",QUERY,run/"capture/confirm/data",data["rgb_inventory"]["query"]))
+            src = run/"capture/gallery_low/data"
+        else:
+            src = run/"observe/dev"/tag/"gallery"
+        plans.append((GALLERY,title+"  ·  g014",f"合格图排第 {order.index(GALLERY)+1}",src,
+                      data["rgb_inventory"]["gallery"]))
+        if tag=="A_M90":
+            d,a = diffs[order[0]]
+            wrong = (order[0],"A  首位  ·  "+order[0][:4],f"误差 {d:.2f} m  /  {a:.0f}°",src,
+                     data["rgb_inventory"]["gallery"])
+    fig = plt.figure(figsize=(16,4.65),dpi=125,facecolor=BG)
+    label(fig,.032,.90,"同一盏落地灯，唯一合格的图库机位却没进前五",20,INK,True)
+    d,a = diffs[GALLERY]
+    label(fig,.033,.785,f"确认段 4    /    事后反例       中间三张的图库光心、朝向完全相同，与查询相差 {d:.3f} m 和 {a:.0f}°。",12,MUTED)
+    for i,(key,title,detail,root,photos) in enumerate([*plans,wrong]):
+        path=root/"rgb"/(key+".png")
+        if sha(path)!=photos[key]["sha256"]:
+            raise ValueError("Counterexample and blind ranking disagree")
+        x=.033+.189*i
+        ax=fig.add_axes([x,.193,.178,.4594])
+        ax.imshow(cv2.cvtColor(cv2.imread(str(path)),cv2.COLOR_BGR2RGB),interpolation="antialiased")
+        ax.set_axis_off()
+        label(fig,x+.089,.698,title,12,INK,True,"center")
+        label(fig,x+.089,.145,detail,11,MUTED if i<2 else RED,False,"center")
+    label(fig,.033,.05,"ICL-NUIM Living Room   /   Jaime Vives Piqueres, A. Handa et al.   /   原始像素等比缩放，未补洞或调色。",9,MUTED)
+    fig.savefig(out/"corner.png")
+    plt.close(fig)
+
+
 def cases(run,scores,archive):
     archive.mkdir(parents=True,exist_ok=False)
     selections = {"dev_example":"dev0_00_h018","dev_control":"dev1_05_h018"}
@@ -201,3 +243,4 @@ if __name__ == "__main__":
     if args.archive:
         curves(args.derived,args.out)
         cases(args.run,scores,args.archive)
+        corner(args.run,args.out)

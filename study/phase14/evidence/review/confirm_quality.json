@@ -1,0 +1,328 @@
+{
+  "phase_lock": "525e17f849a7bcb5dbfd900238f7f01f342da09b",
+  "lock_time": "2026-12-24T10:56:40+08:00",
+  "timings": {
+    "capture/confirm": {
+      "start": "2026-12-24T02:57:22+00:00",
+      "end": "2026-12-24T02:57:39+00:00",
+      "seconds": 17.773229622282088,
+      "rss_kib": 531244
+    },
+    "score/confirm/A_H": {
+      "start": "2026-12-24T02:57:49+00:00",
+      "end": "2026-12-24T02:58:08+00:00",
+      "seconds": 19.776615587063134,
+      "rss_kib": 1201072
+    },
+    "score/confirm/A_M90": {
+      "start": "2026-12-24T02:58:34+00:00",
+      "end": "2026-12-24T02:59:16+00:00",
+      "seconds": 41.28638993576169,
+      "rss_kib": 1200008
+    },
+    "local/confirm/A_H": {
+      "start": "2026-12-24T02:58:13+00:00",
+      "end": "2026-12-24T02:58:20+00:00",
+      "seconds": 6.425550747662783,
+      "rss_kib": 1099824
+    },
+    "local/confirm/A_M90": {
+      "start": "2026-12-24T02:59:16+00:00",
+      "end": "2026-12-24T02:59:23+00:00",
+      "seconds": 6.977122479118407,
+      "rss_kib": 1100036
+    }
+  },
+  "target_manifest_sha256": "3c55b3fc1b291347e16682cb5826b989952047859172682310b4a6a808ebd9be",
+  "frames": 160,
+  "band_count_per_frame": 6,
+  "statuses": {
+    "H": {
+      "PASS": 159,
+      "EMPTY": 1
+    },
+    "M90": {
+      "PASS": 160
+    }
+  },
+  "zero_reference": 0,
+  "checked_raw_fields": "Q5/Q10/Q20/coverage/missing/excess/MAE/P90",
+  "height": {
+    "140": {
+      "equal_segment_delta": 0.0012710753499851958,
+      "by_segment_delta": {
+        "confirm0": 0.0014530100303818626,
+        "confirm1": 0.0013119554320588978,
+        "confirm2": 0.0009443359375000182,
+        "confirm3": 0.001375000000000004
+      },
+      "by_segment": {
+        "confirm0": {
+          "H": 0.9924237438854554,
+          "M90": 0.9938767539158373
+        },
+        "confirm1": {
+          "H": 0.9920965655270247,
+          "M90": 0.9934085209590835
+        },
+        "confirm2": {
+          "H": 0.9981490885416667,
+          "M90": 0.9990934244791667
+        },
+        "confirm3": {
+          "H": 0.970068359375,
+          "M90": 0.971443359375
+        }
+      }
+    },
+    "80": {
+      "equal_segment_delta": 0.12078968794949771,
+      "by_segment_delta": {
+        "confirm0": 0.1843706448633807,
+        "confirm1": 0.010445659017943476,
+        "confirm2": 0.11712858072916665,
+        "confirm3": 0.1712138671875
+      },
+      "by_segment": {
+        "confirm0": {
+          "H": 0.7827550382595745,
+          "M90": 0.9671256831229551
+        },
+        "confirm1": {
+          "H": 0.9648155969092249,
+          "M90": 0.9752612559271686
+        },
+        "confirm2": {
+          "H": 0.8793505859374999,
+          "M90": 0.9964791666666667
+        },
+        "confirm3": {
+          "H": 0.6777815755208334,
+          "M90": 0.8489954427083333
+        }
+      }
+    },
+    "40": {
+      "equal_segment_delta": 0.34404394553009476,
+      "by_segment_delta": {
+        "confirm0": 0.5653016091004561,
+        "confirm1": 0.023495266769922717,
+        "confirm2": 0.257142578125,
+        "confirm3": 0.5302363281250001
+      },
+      "by_segment": {
+        "confirm0": {
+          "H": 0.3944688040999812,
+          "M90": 0.9597704132004372
+        },
+        "confirm1": {
+          "H": 0.9459812725300812,
+          "M90": 0.9694765393000038
+        },
+        "confirm2": {
+          "H": 0.7394606119791666,
+          "M90": 0.9966031901041668
+        },
+        "confirm3": {
+          "H": 0.2061656901041667,
+          "M90": 0.7364020182291667
+        }
+      }
+    },
+    "18": {
+      "equal_segment_delta": 0.4559113933917517,
+      "by_segment_delta": {
+        "confirm0": 0.6541822754827897,
+        "confirm1": 0.11414168350088372,
+        "confirm2": 0.31957486979166666,
+        "confirm3": 0.7357467447916667
+      },
+      "by_segment": {
+        "confirm0": {
+          "H": 0.3189737565154912,
+          "M90": 0.9731560319982808
+        },
+        "confirm1": {
+          "H": 0.8402238820560921,
+          "M90": 0.9543655655569758
+        },
+        "confirm2": {
+          "H": 0.6658844401041667,
+          "M90": 0.9854593098958333
+        },
+        "confirm3": {
+          "H": 0.061609700520833324,
+          "M90": 0.7973564453125
+        }
+      }
+    }
+  },
+  "low_native_pixel_counts": {
+    "H": {
+      "all": {
+        "reference": 12202120,
+        "paired": 6506021,
+        "missing": 5696099,
+        "good05": 5683091,
+        "good10": 5710698,
+        "good": 5731616,
+        "excess": 774405
+      },
+      "lt05": {
+        "reference": 4397955,
+        "paired": 2825428,
+        "missing": 1572527,
+        "good05": 2426212,
+        "good10": 2439265,
+        "good": 2447341,
+        "excess": 378087
+      },
+      "mid": {
+        "reference": 4703838,
+        "paired": 1523619,
+        "missing": 3180219,
+        "good05": 1164149,
+        "good10": 1167249,
+        "good": 1173163,
+        "excess": 350456
+      },
+      "ge1": {
+        "reference": 3100327,
+        "paired": 2156974,
+        "missing": 943353,
+        "good05": 2092730,
+        "good10": 2104184,
+        "good": 2111112,
+        "excess": 45862
+      },
+      "sensor": {
+        "reference": 7797917,
+        "paired": 3676613,
+        "missing": 4121304,
+        "good05": 3252998,
+        "good10": 3267552,
+        "good": 3280394,
+        "excess": 396219
+      },
+      "long": {
+        "reference": 6248,
+        "paired": 3980,
+        "missing": 2268,
+        "good05": 3881,
+        "good10": 3881,
+        "good": 3881,
+        "excess": 99
+      },
+      "obstacle": {
+        "reference": 1943569,
+        "paired": 686413,
+        "missing": 1257156,
+        "good05": 595187,
+        "good10": 603373,
+        "good": 606110,
+        "excess": 80303
+      }
+    },
+    "M90": {
+      "all": {
+        "reference": 12202120,
+        "paired": 11508736,
+        "missing": 693384,
+        "good05": 11213344,
+        "good10": 11284020,
+        "good": 11316365,
+        "excess": 192371
+      },
+      "lt05": {
+        "reference": 4397955,
+        "paired": 4068375,
+        "missing": 329580,
+        "good05": 3940007,
+        "good10": 3949706,
+        "good": 3959257,
+        "excess": 109118
+      },
+      "mid": {
+        "reference": 4703838,
+        "paired": 4438735,
+        "missing": 265103,
+        "good05": 4354454,
+        "good10": 4374505,
+        "good": 4388086,
+        "excess": 50649
+      },
+      "ge1": {
+        "reference": 3100327,
+        "paired": 3001626,
+        "missing": 98701,
+        "good05": 2918883,
+        "good10": 2959809,
+        "good": 2969022,
+        "excess": 32604
+      },
+      "sensor": {
+        "reference": 7797917,
+        "paired": 7435521,
+        "missing": 362396,
+        "good05": 7268608,
+        "good10": 7329585,
+        "good": 7352379,
+        "excess": 83142
+      },
+      "long": {
+        "reference": 6248,
+        "paired": 4840,
+        "missing": 1408,
+        "good05": 4729,
+        "good10": 4729,
+        "good": 4729,
+        "excess": 111
+      },
+      "obstacle": {
+        "reference": 1943569,
+        "paired": 1747878,
+        "missing": 195691,
+        "good05": 1603686,
+        "good10": 1625954,
+        "good": 1645496,
+        "excess": 102382
+      }
+    }
+  },
+  "first_hit": {
+    "query": "confirm3_06_h018",
+    "pixel": [
+      319,
+      239
+    ],
+    "by_source": {
+      "raw_OBJ": {
+        "independent_z": 0.897629893775173,
+        "observed_z": 0.8976296186447144,
+        "absolute_error": 2.7513045863791774e-07
+      },
+      "H": {
+        "independent_z": 0.0,
+        "observed_z": 0.0,
+        "absolute_error": 0.0
+      },
+      "M90": {
+        "independent_z": 0.8977684226193804,
+        "observed_z": 0.8977684378623962,
+        "absolute_error": 1.524301584954202e-08
+      }
+    }
+  },
+  "status": "PASS",
+  "checked_utc": "2026-12-24T03:03:06.534149+00:00",
+  "wall_s": 3.136105475947261,
+  "python": "3.11.16",
+  "usd": [
+    0,
+    25,
+    11
+  ],
+  "reviewer_sha256": "7b53b4884931a917e5ad835100a8145e9660cb7d7c374db36d42494644dc11b0",
+  "cwd": "/home/dongxianghong/projects/fly2twin_phase14_20261224",
+  "command": "/home/dongxianghong/projects/fly2twin_phase14_20261224/../s20_work/method_baselines/environments/pgsr_r0/bin/python -B -m scripts.phase14.review.confirmed_quality ../fly2twin_work/phase14_robot_view/icl/review_confirm_001/quality.json"
+}

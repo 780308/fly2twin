@@ -1,0 +1,384 @@
+{
+  "galleries": [
+    93,
+    96
+  ],
+  "common_gallery": 93,
+  "common_queries": 40,
+  "thresholds": {
+    "0.45": {
+      "all": [
+        {
+          "arm": "H",
+          "n": 40,
+          "top1": 16,
+          "top5": 23
+        },
+        {
+          "arm": "M90",
+          "n": 40,
+          "top1": 25,
+          "top5": 29
+        }
+      ],
+      "matchable": [
+        {
+          "arm": "H",
+          "n": 40,
+          "top1": 16,
+          "top5": 23
+        },
+        {
+          "arm": "M90",
+          "n": 40,
+          "top1": 25,
+          "top5": 29
+        }
+      ],
+      "common_gallery_all_queries": [
+        {
+          "arm": "H",
+          "n": 40,
+          "top1": 16,
+          "top5": 23
+        },
+        {
+          "arm": "M90",
+          "n": 40,
+          "top1": 25,
+          "top5": 29
+        }
+      ],
+      "common_available": [
+        {
+          "arm": "H",
+          "n": 40,
+          "top1": 16,
+          "top5": 23
+        },
+        {
+          "arm": "M90",
+          "n": 40,
+          "top1": 25,
+          "top5": 29
+        }
+      ],
+      "common_available_matchable": [
+        {
+          "arm": "H",
+          "n": 40,
+          "top1": 16,
+          "top5": 23
+        },
+        {
+          "arm": "M90",
+          "n": 40,
+          "top1": 25,
+          "top5": 29
+        }
+      ]
+    },
+    "0.50": {
+      "all": [
+        {
+          "arm": "H",
+          "n": 40,
+          "top1": 16,
+          "top5": 23
+        },
+        {
+          "arm": "M90",
+          "n": 40,
+          "top1": 25,
+          "top5": 30
+        }
+      ],
+      "matchable": [
+        {
+          "arm": "H",
+          "n": 40,
+          "top1": 16,
+          "top5": 23
+        },
+        {
+          "arm": "M90",
+          "n": 40,
+          "top1": 25,
+          "top5": 30
+        }
+      ],
+      "common_gallery_all_queries": [
+        {
+          "arm": "H",
+          "n": 40,
+          "top1": 16,
+          "top5": 23
+        },
+        {
+          "arm": "M90",
+          "n": 40,
+          "top1": 25,
+          "top5": 30
+        }
+      ],
+      "common_available": [
+        {
+          "arm": "H",
+          "n": 40,
+          "top1": 16,
+          "top5": 23
+        },
+        {
+          "arm": "M90",
+          "n": 40,
+          "top1": 25,
+          "top5": 30
+        }
+      ],
+      "common_available_matchable": [
+        {
+          "arm": "H",
+          "n": 40,
+          "top1": 16,
+          "top5": 23
+        },
+        {
+          "arm": "M90",
+          "n": 40,
+          "top1": 25,
+          "top5": 30
+        }
+      ]
+    },
+    "0.55": {
+      "all": [
+        {
+          "arm": "H",
+          "n": 40,
+          "top1": 16,
+          "top5": 23
+        },
+        {
+          "arm": "M90",
+          "n": 40,
+          "top1": 25,
+          "top5": 31
+        }
+      ],
+      "matchable": [
+        {
+          "arm": "H",
+          "n": 40,
+          "top1": 16,
+          "top5": 23
+        },
+        {
+          "arm": "M90",
+          "n": 40,
+          "top1": 25,
+          "top5": 31
+        }
+      ],
+      "common_gallery_all_queries": [
+        {
+          "arm": "H",
+          "n": 40,
+          "top1": 16,
+          "top5": 23
+        },
+        {
+          "arm": "M90",
+          "n": 40,
+          "top1": 25,
+          "top5": 31
+        }
+      ],
+      "common_available": [
+        {
+          "arm": "H",
+          "n": 40,
+          "top1": 16,
+          "top5": 23
+        },
+        {
+          "arm": "M90",
+          "n": 40,
+          "top1": 25,
+          "top5": 31
+        }
+      ],
+      "common_available_matchable": [
+        {
+          "arm": "H",
+          "n": 40,
+          "top1": 16,
+          "top5": 23
+        },
+        {
+          "arm": "M90",
+          "n": 40,
+          "top1": 25,
+          "top5": 31
+        }
+      ]
+    }
+  },
+  "worker_inputs": {
+    "H": {
+      "rank": {
+        "packet_bytes": 122573056,
+        "readonly_mounts": [
+          "/app/worker.py",
+          "/model/hub/checkpoints/alexnet-owt-7be5be79.pth",
+          "/opt/python",
+          "/usr"
+        ],
+        "arrays": [
+          [
+            40,
+            480,
+            640,
+            3
+          ],
+          [
+            93,
+            480,
+            640,
+            3
+          ]
+        ],
+        "worker_sha256": "25e096091ba1796e331d94e02a8f4d1bf134de9a5e6b0b92e6fa359c2a5a18ce"
+      },
+      "pnp": {
+        "packet_bytes": 116436341,
+        "readonly_mounts": [
+          "/app/worker.py",
+          "/opt/python",
+          "/usr"
+        ],
+        "arrays": [
+          [
+            40,
+            480,
+            640,
+            3
+          ],
+          [
+            37,
+            480,
+            640,
+            3
+          ],
+          [
+            37,
+            480,
+            640
+          ],
+          [
+            37,
+            4,
+            4
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            40,
+            5
+          ],
+          [
+            37
+          ]
+        ],
+        "worker_sha256": "280ee613678951245c76ebe74652de48b476eb6ab02bff8dce29748827c4b550"
+      }
+    },
+    "M90": {
+      "rank": {
+        "packet_bytes": 125337856,
+        "readonly_mounts": [
+          "/app/worker.py",
+          "/model/hub/checkpoints/alexnet-owt-7be5be79.pth",
+          "/opt/python",
+          "/usr"
+        ],
+        "arrays": [
+          [
+            40,
+            480,
+            640,
+            3
+          ],
+          [
+            96,
+            480,
+            640,
+            3
+          ]
+        ],
+        "worker_sha256": "25e096091ba1796e331d94e02a8f4d1bf134de9a5e6b0b92e6fa359c2a5a18ce"
+      },
+      "pnp": {
+        "packet_bytes": 152995334,
+        "readonly_mounts": [
+          "/app/worker.py",
+          "/opt/python",
+          "/usr"
+        ],
+        "arrays": [
+          [
+            40,
+            480,
+            640,
+            3
+          ],
+          [
+            54,
+            480,
+            640,
+            3
+          ],
+          [
+            54,
+            480,
+            640
+          ],
+          [
+            54,
+            4,
+            4
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            40,
+            5
+          ],
+          [
+            54
+          ]
+        ],
+        "worker_sha256": "280ee613678951245c76ebe74652de48b476eb6ab02bff8dce29748827c4b550"
+      }
+    }
+  },
+  "status": "PASS",
+  "split": "confirm",
+  "version": "648fbb8b3fd14aa108de39051ea02463d5c16f10",
+  "review_sha256": "0eb813c7ee64ddb4be9008f965861e853a5bc0a889e1ed74a4cd0bd13f8df732",
+  "checked_utc": "2026-12-24T03:04:09.636277+00:00",
+  "python": "3.11.16",
+  "command": "/home/dongxianghong/projects/fly2twin_phase14_20261224/../s20_work/method_baselines/environments/pgsr_r0/bin/python -B -m scripts.phase14.review.task_subsets confirm ../fly2twin_work/phase14_robot_view/icl/review_confirm_001/subsets.json",
+  "cwd": "/home/dongxianghong/projects/fly2twin_phase14_20261224"
+}

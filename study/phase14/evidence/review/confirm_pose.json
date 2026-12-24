@@ -1,0 +1,210 @@
+{
+  "H": {
+    "confirm0_03_h018": {
+      "query_sha256": "5caf11cd1651740b6d0c07d121eaaa2877cfc46601eee20e3e445f18cefab6f6",
+      "eligible": [
+        "g000_h018",
+        "g007_h018",
+        "g024_h018",
+        "g031_h018",
+        "g040_h018",
+        "g047_h018",
+        "g048_h018",
+        "g055_h018",
+        "g064_h018",
+        "g071_h018",
+        "g088_h018",
+        "g095_h018"
+      ],
+      "available": 93,
+      "first_eligible_rank": 1,
+      "top1_m_deg": [
+        0.332851879933125,
+        17.999999999999986
+      ],
+      "cosine_max_error": 0.0,
+      "candidates": [
+        {
+          "id": "g031_h018",
+          "cosine": 0.4120393693447113,
+          "matches": 5
+        },
+        {
+          "id": "g088_h018",
+          "cosine": 0.38461533188819885,
+          "matches": 15,
+          "depth_matches": 15,
+          "ransac_inliers": 15,
+          "inliers": 15,
+          "median_px": 0.8361116401703982
+        },
+        {
+          "id": "g002_h018",
+          "cosine": 0.38455677032470703,
+          "matches": 2
+        },
+        {
+          "id": "g066_h018",
+          "cosine": 0.37939974665641785,
+          "matches": 3
+        },
+        {
+          "id": "g056_h018",
+          "cosine": 0.3774537742137909,
+          "matches": 10
+        }
+      ],
+      "pnp": {
+        "gallery": "g088_h018",
+        "translation_m": 0.41690838557485527,
+        "rotation_deg": 5.223092778030599,
+        "final_inliers": 15
+      }
+    },
+    "confirm3_06_h018": {
+      "query_sha256": "c01e08e5b613de9b3f4e022ab3ec9fb21556f581d88ad65a173b500d36bf0b54",
+      "eligible": [
+        "g014_h018"
+      ],
+      "available": 93,
+      "first_eligible_rank": 83,
+      "top1_m_deg": [
+        3.7421605732748247,
+        180.0
+      ],
+      "cosine_max_error": 0.0,
+      "candidates": [
+        {
+          "id": "g002_h018",
+          "cosine": 0.5542142391204834,
+          "matches": 0
+        },
+        {
+          "id": "g082_h018",
+          "cosine": 0.552058219909668,
+          "matches": 0
+        },
+        {
+          "id": "g090_h018",
+          "cosine": 0.49173933267593384,
+          "matches": 1
+        },
+        {
+          "id": "g027_h018",
+          "cosine": 0.4715123772621155,
+          "matches": 0
+        },
+        {
+          "id": "g066_h018",
+          "cosine": 0.4688695967197418,
+          "matches": 1
+        }
+      ],
+      "pnp": null
+    }
+  },
+  "M90": {
+    "confirm0_03_h018": {
+      "query_sha256": "5caf11cd1651740b6d0c07d121eaaa2877cfc46601eee20e3e445f18cefab6f6",
+      "eligible": [
+        "g000_h018",
+        "g007_h018",
+        "g024_h018",
+        "g031_h018",
+        "g040_h018",
+        "g047_h018",
+        "g048_h018",
+        "g055_h018",
+        "g064_h018",
+        "g071_h018",
+        "g088_h018",
+        "g095_h018"
+      ],
+      "available": 96,
+      "first_eligible_rank": 1,
+      "top1_m_deg": [
+        0.2906485751516844,
+        17.999999999999986
+      ],
+      "cosine_max_error": 0.0,
+      "candidates": [
+        {
+          "id": "g055_h018",
+          "cosine": 0.6119206547737122,
+          "matches": 1
+        },
+        {
+          "id": "g031_h018",
+          "cosine": 0.5295015573501587,
+          "matches": 4
+        },
+        {
+          "id": "g066_h018",
+          "cosine": 0.4869282841682434,
+          "matches": 1
+        },
+        {
+          "id": "g088_h018",
+          "cosine": 0.4851188361644745,
+          "matches": 9
+        },
+        {
+          "id": "g071_h018",
+          "cosine": 0.482092022895813,
+          "matches": 2
+        }
+      ],
+      "pnp": null
+    },
+    "confirm3_06_h018": {
+      "query_sha256": "c01e08e5b613de9b3f4e022ab3ec9fb21556f581d88ad65a173b500d36bf0b54",
+      "eligible": [
+        "g014_h018"
+      ],
+      "available": 96,
+      "first_eligible_rank": 7,
+      "top1_m_deg": [
+        3.7426558203606968,
+        90.00000000000003
+      ],
+      "cosine_max_error": 0.0,
+      "candidates": [
+        {
+          "id": "g060_h018",
+          "cosine": 0.5974988341331482,
+          "matches": 0
+        },
+        {
+          "id": "g092_h018",
+          "cosine": 0.5950086116790771,
+          "matches": 0
+        },
+        {
+          "id": "g094_h018",
+          "cosine": 0.5809656381607056,
+          "matches": 1
+        },
+        {
+          "id": "g006_h018",
+          "cosine": 0.5694839954376221,
+          "matches": 0
+        },
+        {
+          "id": "g044_h018",
+          "cosine": 0.5690576434135437,
+          "matches": 0
+        }
+      ],
+      "pnp": null
+    }
+  },
+  "status": "PASS",
+  "checked_utc": "2026-12-24T03:04:30.511083+00:00",
+  "wall_s": 2.6167285162955523,
+  "python": "3.11.16",
+  "torch": "2.7.0+cu128",
+  "opencv": "4.11.0",
+  "review_sha256": "2acc220045754a6f01b5ec1a43baf167a5bb8120d8d3db0a84a64db5160bf5b4",
+  "cwd": "/home/dongxianghong/projects/fly2twin_phase14_20261224",
+  "command": "/home/dongxianghong/projects/fly2twin_phase14_20261224/../s20_work/method_baselines/environments/pgsr_r0/bin/python -B -m scripts.phase14.review.confirmed_pose ../fly2twin_work/phase14_robot_view/icl/review_confirm_001/pose.json"
+}
