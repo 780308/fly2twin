@@ -147,7 +147,7 @@ def measure(run, split, tags, tables):
                 tables["rescore"].append(dict(**b,identical=a==b,
                     rgb_identical=orig.get("rgb_sha256")==rep.get("rgb_sha256"),
                     z_identical=orig.get("z_sha256")==rep.get("z_sha256"),
-                    alpha_identical=orig.get("alpha_sha256")==rep.get("alpha_sha256")))
+                    alpha_identical=(orig["alpha_sha256"] == rep["alpha_sha256"] if tag.startswith("C_") else None)))
     if split != "explore":
         export_tasks(run,split,(*tags,*EXTRA),tables)
         for row in rows(run/"eligibility"/split/"distances.csv"):

@@ -221,7 +221,9 @@ def calculate(folder, with_physics=True):
             again[tag] = dict(n=scores["n"],score_delta=scores["effect"]["q20"],
                 max_q20=max(abs(a["q20"]-b["q20"]) for a,b in zip(saved[tag],items) if b["reference"]),
                 **{k:sum(r[k]=="True" for r in items)
-                   for k in ("identical","rgb_identical","z_identical","alpha_identical")})
+                   for k in ("identical","rgb_identical","z_identical")})
+            if tag.startswith("C_"):
+                again[tag]["alpha_identical"] = sum(r["alpha_identical"]=="True" for r in items)
         result["independent_reload"] = again
         if with_physics:
             result["paths"] = physical_check(EVIDENCE/"physical")

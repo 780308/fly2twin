@@ -141,14 +141,19 @@ def curves(derived,out):
             x0 = [.074,.393,.711][j]
             ax=fig.add_axes([x0,y0,.245,.229],facecolor=BG)
             label(fig,x0,y0+.255,desc,11,MUTED)
-            for group,color,marker in (methods[:2] if i else methods)[::-1]:
+            # The two mixed arms can be almost coincident. Draw a finer dashed line and
+            # open triangles last, keeping every marker at its measured coordinate.
+            for group,color,marker in (methods[:2] if i else [methods[k] for k in (3,0,1,2)]):
                 values = np.array([float(selected[prefix+group,h][metric]) for h in heights])
                 if not j:
                     values *= 100
                 if values.min()<ylim[0] or values.max()>ylim[1]:
                     raise ValueError("Plot range clips a measured value")
-                ax.plot(heights,values,marker=marker,color=color,lw=2.3,ms=6.8,
-                        markeredgecolor=BG,markeredgewidth=.7,linestyle="-" if group in ("H","M90") else "--")
+                overlay = group=="M36"
+                ax.plot(heights,values,marker=marker,color=color,lw=1.6 if overlay else 2.3,
+                        ms=10 if overlay else 6.8,markerfacecolor="none" if overlay else color,
+                        markeredgecolor=color if overlay else BG,markeredgewidth=1.35 if overlay else .7,
+                        linestyle="-" if group in ("H","M90") else "--")
             ax.set(xticks=heights,xlim=(13,145),ylim=ylim)
             ax.grid(axis="y",lw=.65,color="#d3dadb")
             ax.spines[["top","left","right"]].set_visible(False)

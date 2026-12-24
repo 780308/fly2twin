@@ -55,7 +55,7 @@ def inventory(main, physical, cases, out):
                 manifest_sha256=sha(out/"SHA256SUMS"),file_list_sha256=sha(out/"files.txt"))
 
 
-def relocation(lab, source):
+def relocation(lab, source, original):
     run=lab.run
     evidence={}
     request=source/"rig/motion.json"
@@ -63,9 +63,10 @@ def relocation(lab, source):
         inputs=[source/"build"/group,source/"inputs"/group.removesuffix("_r"),
                 source/"package"/group/"scene",source/"rig"]
         name="mesh/"+group
-        verified=lab.stage(name,["scripts.phase14.package","reopen",*inputs,run/name],inputs)
+        verified=lab.stage(name,["scripts.phase14.relocated_mesh",*inputs,original,run/name],inputs)
         record=read(verified/"reopen.json")
         evidence["A_"+group]={k:record[k] for k in ("status","model","physics","shader","slots","atlas","trajectory","motion")}
+        evidence["A_"+group]["dataset"] = read(verified/"mount.json")
     for group in ("H","M90"):
         tag="C_"+group
         name="gaussian/"+group
@@ -94,7 +95,7 @@ def export(main,physical,cases,out):
         subprocess.run(["rsync","-a","--files-from="+str(out/"index/files.txt"),str(main.parent)+"/",
                         str(destination)+"/"],check=True)
         subprocess.run(["sha256sum","--quiet","-c",str(out/"index/SHA256SUMS")],cwd=destination,check=True)
-        receipt=relocation(work,destination/main.name)
+        receipt=relocation(work,destination/main.name,main)
         for g in ("H","M90"):
             tag="C_"+g
             expected=read(main/"observe/dev"/tag/"motion/manifest.json")
