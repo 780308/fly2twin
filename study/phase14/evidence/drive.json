@@ -1,0 +1,258 @@
+{
+  "scene": "icl",
+  "source": "/home/dongxianghong/projects/fly2twin_work/phase13_real2sim/icl/run_001/A/scene",
+  "input_sha256": "1bc3c90585aa3b77d13fdb7daddad5553add506ab6219afa4504a99c6db69085",
+  "started": "2026-12-24T01:53:55+00:00",
+  "pid": 2061834,
+  "gpu": {
+    "free_mib": 4425,
+    "total_mib": 97887,
+    "utilization_pct": 0
+  },
+  "free_gib": 194.039,
+  "cpu_only": true,
+  "guard": {
+    "samples_xy_m": [
+      [
+        -2.125,
+        -1.5749999999999997
+      ],
+      [
+        -1.125,
+        -0.5749999999999997
+      ]
+    ],
+    "gaps_after_radius_m": [
+      0.1479288484281478
+    ],
+    "minimum_m": 0.1479288484281478,
+    "required_m": 0.12071067811865475,
+    "radius_m": 0.134,
+    "status": "ELIGIBLE"
+  },
+  "code": {
+    "head": "96253e19e67e546b28a339267404cdf42cbaf54a",
+    "branch": "research/phase14-robot-view-real2sim-2026-12-24",
+    "changes": [
+      "?? scripts/phase14/",
+      "?? study/phase14/"
+    ]
+  },
+  "wheel_probe_sha256": "5ba7507a690e531e24a27301bda1bba48a87a2a9d9ed4a840f48f914e1cfe1df",
+  "image": "sha256:09619306e2f2ac8ab7f8ee9ebd2e4182e7cbf122148f706e9e8aa5caa3980da9",
+  "command": [
+    "bash",
+    "/home/dongxianghong/projects/fly2twin_phase14_20261224/scripts/phase9/navigation/run.sh",
+    "/home/dongxianghong/projects/fly2twin_work/phase13_real2sim/icl/run_001/A/scene/scene.usda",
+    "dry",
+    "/home/dongxianghong/projects/fly2twin_work/phase14_robot_view/icl/drive_001/drive"
+  ],
+  "driver_pid": 2061860,
+  "status": "PASS",
+  "drive_s": 7.221075687557459,
+  "exit_code": 0,
+  "physical": {
+    "gates": {
+      "native": true,
+      "wheels": true,
+      "reached": true,
+      "clearance": true,
+      "support": true,
+      "brake": true,
+      "guard": true,
+      "nonsupport": true
+    },
+    "status": "PASS",
+    "ticks": 2094,
+    "steps": 2093,
+    "rate": 120,
+    "case": "tum_patrol",
+    "planned_m": 1.4142135623730951,
+    "actual_m": 1.4011198207722546,
+    "end_error_m": 0.01596307319858632,
+    "min_clearance_m": 0.16378329115215207,
+    "supported": 1973,
+    "after_settling": 1973,
+    "support_fraction": 1.0,
+    "contacts": 27538,
+    "nonsupport": 0,
+    "guard_stops": 0,
+    "peak_final_speed_m_s": 0.002183927371432318,
+    "peak_final_yaw_rad_s": 0.011762158945202827,
+    "wheel_rotation": {
+      "left": {
+        "raw_readout_span_rad": 12.551575183868408,
+        "wrap_period_rad": 12.566370614359172,
+        "wraps": 3,
+        "signed_change_rad": 42.37662782665909,
+        "accumulated_abs_rad": 42.46562126760886,
+        "integrated_speed_signed_rad": 42.37023254691401,
+        "integrated_speed_abs_rad": 42.45297985511861,
+        "max_abs_step_minus_speed_dt_rad": 0.007792631785074
+      },
+      "right": {
+        "raw_readout_span_rad": 12.56084680557251,
+        "wrap_period_rad": 12.566370614359172,
+        "wraps": 3,
+        "signed_change_rad": 42.3783229827565,
+        "accumulated_abs_rad": 42.46613346300329,
+        "integrated_speed_signed_rad": 42.41754885291459,
+        "integrated_speed_abs_rad": 42.47858034267253,
+        "max_abs_step_minus_speed_dt_rad": 0.0044793486595137225
+      }
+    },
+    "hashes": {
+      "case_spec.json": "23af167298749dc44f4318c2e61b9528e04b4cfba21bcbc05b5395bf295e2a9d",
+      "physics_validation.json": "c9933aab70db27fc6cd1b8bd9c4c4d288a99744f6ba8a1efd9dc36e06eae4275",
+      "contacts_tum_patrol.csv": "42cb6f88ec7444dcfd3fcd57eef6b2aefa6651792311c0d4145e752a035b52d9",
+      "trajectory_tum_patrol.csv": "ceaa6e4144232cdd3fc6ce084a7cffeeeae4b4c07fca3c7c711bbba291170260",
+      "rigid_link_poses.jsonl": "ff3fb1171fef119ffb34d182af12eba2de43a2b6aecfe906a671d83a8c4430c1",
+      "code.sha256": "d5637bcbf86997068a8cfadb5cb432fef7df603b89efa3dec69206c3cb94ed5e"
+    }
+  },
+  "camera": {
+    "samples": [
+      {
+        "id": "t0000",
+        "tick": 0,
+        "timestamp_s": 0.0,
+        "image": "t0000.png",
+        "sha256": "813d1490879931d539105ab4384df8fb00584efdc6cd7cec2a082df3049e45da",
+        "depth_sha256": "366f56a53dc8bca0cb8ed382b758fabf480ce324194418bf78032ec72c5e3fd2",
+        "valid": 208775,
+        "pixels": 307200,
+        "valid_fraction": 0.6796061197916666,
+        "backend": "Open3D CPU, USD emissive sRGB, bilinear in linear light",
+        "depth_source": "visual USD triangles, first intersection optical z",
+        "latency_ms": 68.52608174085617,
+        "phase": "settle"
+      },
+      {
+        "id": "t0260",
+        "tick": 260,
+        "timestamp_s": 2.1666666666666665,
+        "image": "t0260.png",
+        "sha256": "c8b56be54bd9464190baf79d74f2b919b87e33a25305c2b01ea861b9cf68b97d",
+        "depth_sha256": "549e17944f2815fe65ff3a41756fa2f31ad24fa7e098e1a692328907350fc411",
+        "valid": 208131,
+        "pixels": 307200,
+        "valid_fraction": 0.677509765625,
+        "backend": "Open3D CPU, USD emissive sRGB, bilinear in linear light",
+        "depth_source": "visual USD triangles, first intersection optical z",
+        "latency_ms": 30.468398705124855,
+        "phase": "drive"
+      },
+      {
+        "id": "t0524",
+        "tick": 524,
+        "timestamp_s": 4.366666666666666,
+        "image": "t0524.png",
+        "sha256": "34225b7975e35df5cb292d75b13b574d78de6cff24364a5cdffcbb6a2e816522",
+        "depth_sha256": "c29f94e66a0273f2f69b448dd01a6813e489b6b4f2a0e076db69c65bf0df4402",
+        "valid": 206929,
+        "pixels": 307200,
+        "valid_fraction": 0.6735970052083333,
+        "backend": "Open3D CPU, USD emissive sRGB, bilinear in linear light",
+        "depth_source": "visual USD triangles, first intersection optical z",
+        "latency_ms": 29.875362291932106,
+        "phase": "drive"
+      },
+      {
+        "id": "t0784",
+        "tick": 784,
+        "timestamp_s": 6.533333333333333,
+        "image": "t0784.png",
+        "sha256": "9a6aede5422271e195ef5bdfa46291716785a5a29f6264e8bc4f8a77df45ff69",
+        "depth_sha256": "4d08e9623877ef63833591f9ebffafc489dfe27f9090ca488cc670052b817ee6",
+        "valid": 195013,
+        "pixels": 307200,
+        "valid_fraction": 0.6348079427083333,
+        "backend": "Open3D CPU, USD emissive sRGB, bilinear in linear light",
+        "depth_source": "visual USD triangles, first intersection optical z",
+        "latency_ms": 30.36470338702202,
+        "phase": "drive"
+      },
+      {
+        "id": "t1048",
+        "tick": 1048,
+        "timestamp_s": 8.733333333333333,
+        "image": "t1048.png",
+        "sha256": "04cee4ac09cb01a8d85ad48426b94b7e19d129fb7b36ce5f4ff84423fe2aeb22",
+        "depth_sha256": "bdb4c1d212109a06ae7db333d0617243da39c6a6828e2ef03ecf991747eeaa34",
+        "valid": 156750,
+        "pixels": 307200,
+        "valid_fraction": 0.51025390625,
+        "backend": "Open3D CPU, USD emissive sRGB, bilinear in linear light",
+        "depth_source": "visual USD triangles, first intersection optical z",
+        "latency_ms": 26.611454784870148,
+        "phase": "drive"
+      },
+      {
+        "id": "t1308",
+        "tick": 1308,
+        "timestamp_s": 10.9,
+        "image": "t1308.png",
+        "sha256": "6455d1e1a706b01ee48004b373f75e8e85ce4879fb02fb34992fd339bc9d8a04",
+        "depth_sha256": "b8a2963da008c5447924046bc0ce4d65dd457c84880559f1017fe571e0057236",
+        "valid": 130895,
+        "pixels": 307200,
+        "valid_fraction": 0.42609049479166666,
+        "backend": "Open3D CPU, USD emissive sRGB, bilinear in linear light",
+        "depth_source": "visual USD triangles, first intersection optical z",
+        "latency_ms": 21.925567649304867,
+        "phase": "drive"
+      },
+      {
+        "id": "t1568",
+        "tick": 1568,
+        "timestamp_s": 13.066666666666666,
+        "image": "t1568.png",
+        "sha256": "48515c403f0b4af5d4175c5e88bf30393abf8e63325d94f68cc37304332205d6",
+        "depth_sha256": "54367bf47dd258f4259ae0e65232541e82852c4ef061b4c24fc9fdda8b2cdc77",
+        "valid": 100034,
+        "pixels": 307200,
+        "valid_fraction": 0.32563151041666666,
+        "backend": "Open3D CPU, USD emissive sRGB, bilinear in linear light",
+        "depth_source": "visual USD triangles, first intersection optical z",
+        "latency_ms": 20.020315423607826,
+        "phase": "drive"
+      },
+      {
+        "id": "t1832",
+        "tick": 1832,
+        "timestamp_s": 15.266666666666667,
+        "image": "t1832.png",
+        "sha256": "c7c553b499fc334e81dd83d79640a8480acd8aa450b9cb125fb7a9cc79dc7f4f",
+        "depth_sha256": "8d4b78aeb018f6623615d9bacb358387c4f5b166ffc6e40312fda730e719ac47",
+        "valid": 58811,
+        "pixels": 307200,
+        "valid_fraction": 0.19144205729166666,
+        "backend": "Open3D CPU, USD emissive sRGB, bilinear in linear light",
+        "depth_source": "visual USD triangles, first intersection optical z",
+        "latency_ms": 17.703847959637642,
+        "phase": "drive"
+      },
+      {
+        "id": "t2092",
+        "tick": 2092,
+        "timestamp_s": 17.433333333333334,
+        "image": "t2092.png",
+        "sha256": "3932697ffca758a5286a1b8801bae7c9a66bbcc0880b7ee058d90a7877fc572d",
+        "depth_sha256": "7cc4234b66b8f5888c8d37cb585673146392329a7ef0b7961354961aae6b6e15",
+        "valid": 57833,
+        "pixels": 307200,
+        "valid_fraction": 0.18825846354166667,
+        "backend": "Open3D CPU, USD emissive sRGB, bilinear in linear light",
+        "depth_source": "visual USD triangles, first intersection optical z",
+        "latency_ms": 17.577247694134712,
+        "phase": "brake"
+      }
+    ],
+    "available_poses": 524,
+    "cameras_sha256": "92857d63cd1d123f8cfaf5d91214cd65e722c0d3f1013cde831512d4da826fdf",
+    "seconds": 7.092645077034831,
+    "first_seconds": 0.06852608174085617
+  },
+  "ended": "2026-12-24T01:54:10+00:00",
+  "combined_s": 15.138045367784798
+}

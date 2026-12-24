@@ -1,0 +1,173 @@
+{
+  "inputs": {
+    "visual/cameras_fr3_gallery.json": "fc3e491eab3ded37260abce34109ee785052dd363c02d07d2bce02472f998eda",
+    "evidence/wheel_fr3_cameras.json": "fbf3b745660c3970adfc5ec19543395912410ca3eb036e1baf40474f3d31e150",
+    "evidence/low_views.json": "86a42a02836764d79de0680ca656ee84b971cb493651cab7a9bcbfc1176adb72",
+    "visual/fr3_confirm.csv": "171dfe049a9f0ca4ca136b7cff6f22bb2642515a242941639e0ca872f0eb552b"
+  },
+  "fr3_confirm_top1": {
+    "A": [
+      34,
+      40
+    ],
+    "B": [
+      35,
+      40
+    ],
+    "C": [
+      37,
+      40
+    ]
+  },
+  "icl_old_9": {
+    "reference": 2687406,
+    "paired": 1323028,
+    "excess_20cm": 228472,
+    "good": 1094556,
+    "Q20": 0.4072908968722999
+  },
+  "fr3_pose_only_9_of_96": [
+    {
+      "id": "t0000",
+      "candidates": {
+        "xyz": 0,
+        "xy": 2,
+        "rotation": 3,
+        "xyz_and_rotation": 0,
+        "xy_and_rotation": 0
+      },
+      "min_xyz_xy_rotation": [
+        1.4295422471525434,
+        0.39992041627847386,
+        28.887163387452112
+      ]
+    },
+    {
+      "id": "t0088",
+      "candidates": {
+        "xyz": 0,
+        "xy": 2,
+        "rotation": 3,
+        "xyz_and_rotation": 0,
+        "xy_and_rotation": 0
+      },
+      "min_xyz_xy_rotation": [
+        1.431770027283041,
+        0.3999344224417384,
+        28.888333097003407
+      ]
+    },
+    {
+      "id": "t0172",
+      "candidates": {
+        "xyz": 0,
+        "xy": 2,
+        "rotation": 3,
+        "xyz_and_rotation": 0,
+        "xy_and_rotation": 0
+      },
+      "min_xyz_xy_rotation": [
+        1.4372434404641867,
+        0.4191366910433021,
+        28.889089437490316
+      ]
+    },
+    {
+      "id": "t0256",
+      "candidates": {
+        "xyz": 0,
+        "xy": 1,
+        "rotation": 3,
+        "xyz_and_rotation": 0,
+        "xy_and_rotation": 0
+      },
+      "min_xyz_xy_rotation": [
+        1.4523624634234034,
+        0.46833943191509797,
+        28.886667042057407
+      ]
+    },
+    {
+      "id": "t0344",
+      "candidates": {
+        "xyz": 0,
+        "xy": 0,
+        "rotation": 3,
+        "xyz_and_rotation": 0,
+        "xy_and_rotation": 0
+      },
+      "min_xyz_xy_rotation": [
+        1.4715382947983868,
+        0.5247958197403809,
+        28.888233601894363
+      ]
+    },
+    {
+      "id": "t0432",
+      "candidates": {
+        "xyz": 0,
+        "xy": 0,
+        "rotation": 3,
+        "xyz_and_rotation": 0,
+        "xy_and_rotation": 0
+      },
+      "min_xyz_xy_rotation": [
+        1.4895988913057572,
+        0.5734943297324631,
+        28.89427181732023
+      ]
+    },
+    {
+      "id": "t0516",
+      "candidates": {
+        "xyz": 0,
+        "xy": 0,
+        "rotation": 3,
+        "xyz_and_rotation": 0,
+        "xy_and_rotation": 0
+      },
+      "min_xyz_xy_rotation": [
+        1.4911077706653497,
+        0.5773947994640422,
+        28.890515284117548
+      ]
+    },
+    {
+      "id": "t0600",
+      "candidates": {
+        "xyz": 0,
+        "xy": 0,
+        "rotation": 3,
+        "xyz_and_rotation": 0,
+        "xy_and_rotation": 0
+      },
+      "min_xyz_xy_rotation": [
+        1.491111558633536,
+        0.5774042978617294,
+        28.89048475418575
+      ]
+    },
+    {
+      "id": "t0688",
+      "candidates": {
+        "xyz": 0,
+        "xy": 0,
+        "rotation": 3,
+        "xyz_and_rotation": 0,
+        "xy_and_rotation": 0
+      },
+      "min_xyz_xy_rotation": [
+        1.4911061032471262,
+        0.577390361988987,
+        28.891134469886374
+      ]
+    }
+  ],
+  "queries_with_candidate": {
+    "xyz": 0,
+    "xy": 4,
+    "rotation": 9,
+    "xyz_and_rotation": 0,
+    "xy_and_rotation": 0
+  }
+}
