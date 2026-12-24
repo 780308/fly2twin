@@ -1,0 +1,90 @@
+{
+  "iteration": 2000,
+  "active_sh_degree": 1,
+  "stored_sh_degree": 3,
+  "coefficient_count": 16,
+  "gaussian_count": 316123,
+  "training_cameras": 362,
+  "checkpoint_sha256": "a78ed815a6dfb68dce716213db5de71f62a910c72c9bb5975e7d039a2ec3ba8e",
+  "export_sha256": {
+    "cameras.npz": "75e1cd11d56f878ac82600b0608b928b3fc6b52591aee3740966d3a4dfb0af3b",
+    "cloud.ply": "14e15d11b8d8af345419792a5cb21900b9ab73f649022e9dc5b111f02696a74f",
+    "gaussians.ply": "9c18a1311b20de6bb81efc6e59e341072577114ef86269b1e93a120548be054b",
+    "preview.splat": "b234bc0a53fbd52e157dfc7bca4355a346daeac17eebd4905ff6e88ed129a41e",
+    "scene.json": "0905d728511649a90ad06a7a1caf15071b86727b75cbe53c18316bd404b9ee46"
+  },
+  "status": "PASS",
+  "training_spec_sha256": "728116b1fc7adc1cfd2acc66432e551ef8ab494f5772b272ecd7f790f986af70",
+  "verify_mode": "same_training_cameras_with_cuda_render",
+  "backend": "gsplat classic SH3 RGB+ED",
+  "depth_source": "alpha-normalized expected optical-axis z in metres",
+  "renderer": {
+    "gaussians": 316123,
+    "sh_degree": 3,
+    "renderer": "gsplat expected optical-z (RGB+ED), full INRIA PLY SH3",
+    "reopened_sha256": {
+      "cameras.npz": "75e1cd11d56f878ac82600b0608b928b3fc6b52591aee3740966d3a4dfb0af3b",
+      "cloud.ply": "14e15d11b8d8af345419792a5cb21900b9ab73f649022e9dc5b111f02696a74f",
+      "gaussians.ply": "9c18a1311b20de6bb81efc6e59e341072577114ef86269b1e93a120548be054b",
+      "preview.splat": "b234bc0a53fbd52e157dfc7bca4355a346daeac17eebd4905ff6e88ed129a41e",
+      "scene.json": "0905d728511649a90ad06a7a1caf15071b86727b75cbe53c18316bd404b9ee46"
+    },
+    "iteration": 2000,
+    "active_sh_degree": 1,
+    "native_K": [
+      [
+        420.0,
+        0.0,
+        319.5
+      ],
+      [
+        0.0,
+        420.0,
+        239.5
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "near_m": 0.05,
+    "far_m": 10.0,
+    "engineering_pilot": true
+  },
+  "witnesses": [
+    {
+      "frame_id": 0,
+      "target_valid_pixels": 289752,
+      "source_rgb": "rgb/b000_h140.png",
+      "source_depth": "depth/b000_h140.png",
+      "rendered_valid_pixels": 300579,
+      "paired_pixels": 289592,
+      "depth_mae_m": 0.0162782184779644,
+      "file": "witness_000.npz",
+      "sha256": "12806de8b80d8a1b61a82c1b87da68d60780807015fa522613f768d7f67a6572"
+    },
+    {
+      "frame_id": 181,
+      "target_valid_pixels": 307200,
+      "source_rgb": "rgb/b181_h140.png",
+      "source_depth": "depth/b181_h140.png",
+      "rendered_valid_pixels": 307200,
+      "paired_pixels": 307200,
+      "depth_mae_m": 0.0134256761521101,
+      "file": "witness_181.npz",
+      "sha256": "dffbdcefb7b9a480da643e10f405de874adeca740b5f22f51cbda21e2df694a9"
+    },
+    {
+      "frame_id": 361,
+      "target_valid_pixels": 307200,
+      "source_rgb": "rgb/b361_h140.png",
+      "source_depth": "depth/b361_h140.png",
+      "rendered_valid_pixels": 306039,
+      "paired_pixels": 306039,
+      "depth_mae_m": 0.036097340285778046,
+      "file": "witness_361.npz",
+      "sha256": "5c063adb5e533c59418f9633e5b61ba4f2eefd16f8ba667e662b0d14f74b0bc1"
+    }
+  ]
+}

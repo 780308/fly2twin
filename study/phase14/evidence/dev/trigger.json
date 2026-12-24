@@ -1,0 +1,26 @@
+{
+  "protocol": "59380d7fac3405566cdbfcf8d966d74e74562d8e7f999a6ba7565773a72b6fbf",
+  "optional": "b24499c13a9734d5cf0f8fe8d3f8e2738a227f285953c70e685133b2d59ee2e8",
+  "sensor_check": "7fc656df13998d7186f701de563ba9b3a7ba127ea9fc2c1e8aa77ce657279ca2",
+  "inputs": {
+    "A_H": "a2274d6adc9e75ff8d48df7ea5c1f87d2e171aca5bfcc6e562ff0bf49b7b4916",
+    "A_M90": "f643366dc6c0085c67dd248d632f3b4e1bb1ccf15b104849f215ec1e9b6c615f",
+    "A_M36": "b1db8934e38046fa2f002424827490c9ecbe076ca13a57808c224d040d880752",
+    "A_L": "f1aaa47240205d33970a6c32b4b801a96b8d0a8f460862f7820b33b5d8e13900",
+    "A_H_r": "469fee4ff41bf7820e4112f07e0b24708ccd2e113cbbbae8befa5abbddd7b2da",
+    "A_M90_r": "902d5060df2310e59deaa3d14964ab4b3fe6e43f84a3b2c708ed37ef4395c260",
+    "A_M90_b": "4fc98f151a42c2916af3fa99a0c997aec930d5226022d8a0f0bcff849f3d84fe"
+  },
+  "delta": 0.6027820398622161,
+  "repeat_noise": 0.0,
+  "M90_M36": 0.028608388061080015,
+  "segment_gaps": {
+    "dev0": 0.07525126057765319,
+    "dev1": 0.0003616536458335151,
+    "dev2": 0.006298828125000044,
+    "dev3": 0.03252180989583342
+  },
+  "stable": true,
+  "E2": "GO_AFTER_RESOURCE_CHECK",
+  "explore": true
+}

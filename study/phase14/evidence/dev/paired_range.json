@@ -1,0 +1,86 @@
+{
+  "acquisition": "853e4439c3c019e452dbec9df225a7d86eb106a841c67c3c4a34b40984ae70a5",
+  "by_group": {
+    "H": {
+      "raw": 110340175,
+      "below": 10247934,
+      "accepted": 99885983,
+      "above": 206258,
+      "effective": 99885902,
+      "none": 15,
+      "under_half": 27,
+      "accepted_per_image_p10_50_90": [
+        179672.0,
+        307200.0,
+        307200.0
+      ]
+    },
+    "M90": {
+      "raw": 110361650,
+      "below": 15547675,
+      "accepted": 94627385,
+      "above": 186590,
+      "effective": 94627307,
+      "none": 15,
+      "under_half": 35,
+      "accepted_per_image_p10_50_90": [
+        168349.0,
+        296107.0,
+        307200.0
+      ]
+    },
+    "M36": {
+      "raw": 110348511,
+      "below": 12373161,
+      "accepted": 97777901,
+      "above": 197449,
+      "effective": 97777822,
+      "none": 15,
+      "under_half": 31,
+      "accepted_per_image_p10_50_90": [
+        170241.0,
+        300981.0,
+        307200.0
+      ]
+    },
+    "L": {
+      "raw": 110443490,
+      "below": 32860974,
+      "accepted": 77455454,
+      "above": 127062,
+      "effective": 77455392,
+      "none": 15,
+      "under_half": 54,
+      "accepted_per_image_p10_50_90": [
+        133824.4,
+        243127.5,
+        255421.9
+      ]
+    },
+    "M90_b": {
+      "raw": 110361263,
+      "below": 16086652,
+      "accepted": 94092651,
+      "above": 181960,
+      "effective": 94092575,
+      "none": 15,
+      "under_half": 35,
+      "accepted_per_image_p10_50_90": [
+        164408.1,
+        295823.0,
+        307200.0
+      ]
+    }
+  },
+  "low_minus_high_p10_50_90": [
+    -115896.59999999999,
+    -52439.5,
+    -34829.2
+  ],
+  "paired_empty": {
+    "H0L0": 347,
+    "H1L1": 15
+  },
+  "low_more": 4,
+  "low_less": 343
+}
