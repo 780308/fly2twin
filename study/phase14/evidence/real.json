@@ -1,0 +1,317 @@
+{
+  "schema_version": 1,
+  "status": "BLOCKED_MISSING_INDEPENDENT_LOW_RGBD",
+  "scope": "Read-only local Phase II/VI/IX/XIII records and complete public TUM trajectories.",
+  "method": "All published samples. One-to-one greedy timestamp pairing before applying the pose gate.",
+  "height_screen_m": 0.5,
+  "target_0_18_m_band_m": [
+    0.13,
+    0.23
+  ],
+  "pose_gap_limit_s": 0.04,
+  "poses": {
+    "fr1": {
+      "source": "rgbd_dataset_freiburg1_room",
+      "input_sha256": {
+        "rgb.txt": "fe2f438ebe1b3d13a061e4db3b154df1136a82d95a723e4a6457b0e516c2451b",
+        "depth.txt": "86757dd3c8606f940477a353915ede7143811817b2288647414fe1459ed22c14",
+        "groundtruth.txt": "66b6770d887a5a3b69c94c3b186c3f76fe092ca25399772177f41aed984bd1b0",
+        "historical_survey.npz": "a82582a9032de8676b5d3d8b97a7203ef5fb3150d88104f5000dab6ce08969ef",
+        "historical_frames.csv": "0fe12993a31a40a589849024e4ad4d244c8e206a9c1602f4921517657ceea701"
+      },
+      "historical_pose_rows_verified_per_sensor": 453,
+      "historical_pose_matrix_max_abs_delta": {
+        "rgb": 0.0,
+        "depth": 0.0
+      },
+      "world_from_tum_mocap": [
+        [
+          0.9999971681891143,
+          -7.735427660060822e-06,
+          0.002379822244539166,
+          -0.37256861725493223
+        ],
+        [
+          -7.735427660060822e-06,
+          0.9999788697609068,
+          0.00650076702111557,
+          0.25118195747941396
+        ],
+        [
+          -0.002379822244539166,
+          -0.00650076702111557,
+          0.999976037950021,
+          -0.02501155728725473
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "mocap_span_s": 48.89910006523132,
+      "mocap_heights": {
+        "count": 4887,
+        "min_p05_median_p95_max_m": [
+          1.1640307539865307,
+          1.2757098629081032,
+          1.4668733880690177,
+          1.610511509312831,
+          1.6730360016284445
+        ],
+        "count_in_0_18_m_band": 0,
+        "count_at_or_below_0_5_m": 0,
+        "count_at_or_below_0_8_m": 0
+      },
+      "rgb_frame_count": 1362,
+      "depth_frame_count": 1360,
+      "rgb_height_at_eligible_pose": {
+        "count": 1361,
+        "min_p05_median_p95_max_m": [
+          1.164139335247901,
+          1.2744939379313784,
+          1.455273821377376,
+          1.6097983613805276,
+          1.6729111261568135
+        ],
+        "count_in_0_18_m_band": 0,
+        "count_at_or_below_0_5_m": 0,
+        "count_at_or_below_0_8_m": 0
+      },
+      "depth_height_at_eligible_pose": {
+        "count": 1359,
+        "min_p05_median_p95_max_m": [
+          1.164139064603174,
+          1.2747812714178586,
+          1.45521856275195,
+          1.6094875923856113,
+          1.6730285796910966
+        ],
+        "count_in_0_18_m_band": 0,
+        "count_at_or_below_0_5_m": 0,
+        "count_at_or_below_0_8_m": 0
+      },
+      "max_rgb_depth_skew_allowed_s": 0.025,
+      "timestamp_matched_pairs_before_pose_gate": 1352,
+      "pairs_without_pose_support": 1,
+      "matched_rgbd_pairs": 1351,
+      "matched_skew_ms_p50_p95_max": [
+        9.550094604492188,
+        16.336441040039062,
+        19.635915756225586
+      ],
+      "matched_rgb_heights": {
+        "count": 1351,
+        "min_p05_median_p95_max_m": [
+          1.164139335247901,
+          1.2739359467593037,
+          1.4548224835511014,
+          1.6095639734199367,
+          1.6729111261568135
+        ],
+        "count_in_0_18_m_band": 0,
+        "count_at_or_below_0_5_m": 0,
+        "count_at_or_below_0_8_m": 0
+      },
+      "matched_depth_heights": {
+        "count": 1351,
+        "min_p05_median_p95_max_m": [
+          1.164139064603174,
+          1.27446352603163,
+          1.454820550717008,
+          1.6094684823972536,
+          1.6730285796910966
+        ],
+        "count_in_0_18_m_band": 0,
+        "count_at_or_below_0_5_m": 0,
+        "count_at_or_below_0_8_m": 0
+      },
+      "matched_rgbd_count_both_in_0_18_m_band": 0,
+      "matched_rgbd_count_both_at_or_below_0_5_m": 0
+    },
+    "fr3": {
+      "source": "rgbd_dataset_freiburg3_long_office_household",
+      "input_sha256": {
+        "rgb.txt": "9bc53b49d65090bf7fe519123a7c1d0561c53672576d781a81b63088765c15dd",
+        "depth.txt": "7b45466238e892b8affac93f9201a75d6a679d6291f146a187fff2f3bb7e7b98",
+        "groundtruth.txt": "e255d5d9c5bab915132c7ac5ec4e23f9f1efe98f765b0c9b26ac74e40b02533f",
+        "historical_survey.npz": "0cb67ea78786bb6dab1c14ad3a851fa619c83497cd510856363b8572175cf4e0",
+        "historical_frames.csv": "c5dab6a782feca961842b2b791f8aace47db01310f1ecb160eb51e30484674b4"
+      },
+      "historical_pose_rows_verified_per_sensor": 362,
+      "historical_pose_matrix_max_abs_delta": {
+        "rgb": 0.0,
+        "depth": 0.0
+      },
+      "world_from_tum_mocap": [
+        [
+          0.9999998264315806,
+          1.0144253330920738e-06,
+          -0.0005891822976395446,
+          0.0
+        ],
+        [
+          1.0144253330920738e-06,
+          0.999994071163641,
+          0.003443491910531522,
+          0.0
+        ],
+        [
+          0.0005891822976395446,
+          -0.003443491910531522,
+          0.9999938975952215,
+          -0.00139841543094307
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "mocap_span_s": 87.08949995040894,
+      "mocap_heights": {
+        "count": 8710,
+        "min_p05_median_p95_max_m": [
+          1.2010023645735413,
+          1.2881662899580952,
+          1.441058966178109,
+          1.6293253492350563,
+          1.7328059437635286
+        ],
+        "count_in_0_18_m_band": 0,
+        "count_at_or_below_0_5_m": 0,
+        "count_at_or_below_0_8_m": 0
+      },
+      "rgb_frame_count": 2585,
+      "depth_frame_count": 2509,
+      "rgb_height_at_eligible_pose": {
+        "count": 2582,
+        "min_p05_median_p95_max_m": [
+          1.2010431254512455,
+          1.2884759379690283,
+          1.4410629239464288,
+          1.6293384809535616,
+          1.7327674987200774
+        ],
+        "count_in_0_18_m_band": 0,
+        "count_at_or_below_0_5_m": 0,
+        "count_at_or_below_0_8_m": 0
+      },
+      "depth_height_at_eligible_pose": {
+        "count": 2506,
+        "min_p05_median_p95_max_m": [
+          1.2010429866431664,
+          1.287931861395494,
+          1.4408386396523567,
+          1.6292872980783066,
+          1.7327676386090538
+        ],
+        "count_in_0_18_m_band": 0,
+        "count_at_or_below_0_5_m": 0,
+        "count_at_or_below_0_8_m": 0
+      },
+      "max_rgb_depth_skew_allowed_s": 0.02,
+      "timestamp_matched_pairs_before_pose_gate": 2488,
+      "pairs_without_pose_support": 3,
+      "matched_rgbd_pairs": 2485,
+      "matched_skew_ms_p50_p95_max": [
+        0.025987625122070312,
+        0.6857395172119138,
+        8.24117660522461
+      ],
+      "matched_rgb_heights": {
+        "count": 2485,
+        "min_p05_median_p95_max_m": [
+          1.2010431254512455,
+          1.287920535662106,
+          1.440823669799633,
+          1.6293345628084004,
+          1.7327674987200774
+        ],
+        "count_in_0_18_m_band": 0,
+        "count_at_or_below_0_5_m": 0,
+        "count_at_or_below_0_8_m": 0
+      },
+      "matched_depth_heights": {
+        "count": 2485,
+        "min_p05_median_p95_max_m": [
+          1.2010429866431664,
+          1.2879204496741312,
+          1.4408235407701782,
+          1.6293333104487369,
+          1.7327676386090538
+        ],
+        "count_in_0_18_m_band": 0,
+        "count_at_or_below_0_5_m": 0,
+        "count_at_or_below_0_8_m": 0
+      },
+      "matched_rgbd_count_both_in_0_18_m_band": 0,
+      "matched_rgbd_count_both_at_or_below_0_5_m": 0
+    }
+  },
+  "historical_candidates": {
+    "S20_floor9": {
+      "same_room_as_fr1_fr3": false,
+      "source": "study/phase9/2026-12-11/supplement/floor9/results.md",
+      "stereo_pairs_per_capture": [
+        45,
+        45
+      ],
+      "camera_pairs_with_continuous_pose_support": [
+        44,
+        44
+      ],
+      "stereo_exposure_midpoint_known": [
+        false,
+        false
+      ],
+      "vendor_depth_alignment_holdout_gates_passed": [
+        0,
+        0
+      ],
+      "vendor_depth_alignment_holdout_gates_total": [
+        4,
+        4
+      ],
+      "earlier_cam0_header_inside_vendor_pose_range": 0,
+      "earlier_cam0_vendor_timestamps": 1799,
+      "earlier_record_clock_inside_vendor_pose_range": 1797,
+      "timing_evidence_scope": "Separate historical time-domain test; later device clock reprocessing is reported above.",
+      "depth_source": "Stereo-derived depths and independent sparse LiDAR comparison in the common view."
+    },
+    "S20_outdoor1": {
+      "same_room_as_fr1_fr3": false,
+      "source": "study/phase6/2026-12-08/P3_outdoor1_readiness/outdoor1_calibration_status.md",
+      "audited_window_count": 3,
+      "topics": [
+        "/camera_agent/img_left/compressed",
+        "/camera_agent/img_right/compressed",
+        "/livox/imu",
+        "/livox/lidar",
+        "/usb_cam/image_raw/compressed"
+      ],
+      "depth_source": "LiDAR returns and calibrated camera projection candidates; no published registered RGB-D stream in audited windows."
+    },
+    "TUM_robot_record_lead": {
+      "receipt": "phase13_real2sim/ops/preflight_001/rgbd_dataset_freiburg2_pioneer_360.tgz.headers",
+      "index_scope": "Local searched work and project catalogs expose only the prior transfer header for this filename.",
+      "same_room_as_fr1_fr3_verified": false
+    },
+    "prior_low_wheel_camera_images": {
+      "renderer": "Offline rendering driven by simulated PhysX trajectories",
+      "source": "study/phase13/physical/exploration.md"
+    },
+    "Habitat_scene64": {
+      "renderer": "CPU render of supplied scene model at simulator-held poses",
+      "source": "study/phase13/habitat/STATUS.md"
+    }
+  },
+  "next_capture": {
+    "scene": "One static room. Lock distinct build and query routes, with separate contiguous development and confirmation segments.",
+    "sampling": "Fixed optical model at ~1.40 m and ~0.18 m for paired build observations. Use independent low queries and metres-calibrated poses.",
+    "sensor": "Record RGB and registered depth with verified common exposure timing and synchronous independent pose; retain extrinsics and low-range validity.",
+    "coverage": "Prioritize measured returns below 0.5 m and independent low query routes with at least 40 poses per segment group."
+  }
+}
