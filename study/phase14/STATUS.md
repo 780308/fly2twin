@@ -63,6 +63,7 @@ I="$W/icl"
 P12="$BASE/fly2twin_work/phase12_tum_real2sim_20261217"
 P13="$BASE/fly2twin_work/phase13_real2sim"
 CPU="$BASE/s20_work/method_baselines/environments/pgsr_r0/bin/python"
+NATIVE="$BASE/fly2twin_work/environment/native/bin/python"
 export PYTHONPATH="$P12/fixed/software/usd_python:$P13/physical/run_001/site:$BASE/fly2twin_work/environment/truck/metrics"
 export TORCH_HOME="$BASE/fly2twin_work/models/torch"
 export CUDA_VISIBLE_DEVICES= OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=4 PXR_WORK_THREAD_LIMIT=3 OPENCV_IO_ENABLE_OPENEXR=1
@@ -102,7 +103,7 @@ python3 -B -m scripts.phase14 verify "$R" --drive "$D" --through complete
 
 ## 小表、图和原始证据
 
-上面新运行完成后，同一组变量可用来导表、检查复建差别和重画图。原始命令见 `ops/{tables_002,recount_full_002,support_full_001,figures_002,gallery_full_001,corner_001}/command.sh`。新导出的视觉表用 `--visual-only`，避免误配仓库内的原运行物理表。完整物理复核使用上面逐分区的 `cmp` 和隔离程序自动执行的 `verify-table`。
+上面新运行完成后，同一组变量可用来导表、检查复建差别和重画图。两次运行对照、逐像素复查和训练次序检查需要保留原服务器的 `main_001`。原始命令见 `ops/{tables_002,recount_full_002,support_full_001,figures_002,gallery_full_001,corner_001}/command.sh`。新导出的视觉表用 `--visual-only`，避免误配仓库内的原运行物理表。完整物理复核使用上面逐分区的 `cmp` 和隔离程序自动执行的 `verify-table`。`compare_physical` 额外读取原服务器的 `drive_001`、`main_001` 和 `physical_formal_001`。
 
 ```bash
 T="$I/tables_$id"
@@ -111,6 +112,9 @@ S="$I/diagnostics_$id"
 python3 -B -m scripts.phase14.export_tables "$R" "$T"
 python3 -B -m scripts.phase14.recheck --tables "$T" --visual-only --out "$U"
 python3 -B -m scripts.phase14.replicate study/phase14/evidence/tables "$T" "$U/cold.json"
+"$CPU" -B -m scripts.phase14.recipe "$R" "$U/recipe.json"
+"$NATIVE" -B -m scripts.phase14.training_order "$I/main_001" "$R" "$U/training_order.json"
+"$CPU" -B -m scripts.phase14.repeat_pixels "$I/main_001" "$R" "$U/transitions.csv"
 python3 -B -m scripts.phase14.diagnostics "$R" "$S"
 python3 -B -m scripts.phase14.diagnostics "$R" "$S" --verify
 "$CPU" -B -m scripts.phase14.mechanism "$R" "$S" "$T" "$I/mechanism_$id"
