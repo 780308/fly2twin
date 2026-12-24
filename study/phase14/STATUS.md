@@ -144,7 +144,7 @@ python3 -B -S -m scripts.phase14.check_copy "$I/delivery_002/payload"
 python3 -B -S -m scripts.phase14.check_copy "$I/delivery_002/payload" --reopen "$I/check_$id"
 ```
 
-第一条只做 SHA-256 校验，第二条使用原服务器的隔离环境与 GPU。两条在 `delivery_check_001` 里联合验证，另有 `rsync -acni` 回查。若在授权的接收机已有本研究分支，在其仓库根设置 `SERVER` 为 SSH 别名，再用以下命令。未代为向外部传输。
+第一条只做 SHA-256 校验，第二条使用原服务器的隔离环境与 GPU。两条在 `delivery_check_001` 里联合验证。`local_transfer_001` 还在断网环境使用同一份 `--files-from` 清单实际传输，再隐藏源卷，只挂只读副本和 Git 中的校验脚本、摘要。4,655 个文件均独立且逐个验证通过。[本机取回回执](evidence/delivery/local_transfer.json)。如已在授权接收机上取得本研究分支，在其仓库根设置 `SERVER` 为 SSH 别名，再用以下命令。本轮没有向其他机器传输大资产。
 
 ```bash
 src=/home/dongxianghong/projects/fly2twin_work/phase14_robot_view/icl

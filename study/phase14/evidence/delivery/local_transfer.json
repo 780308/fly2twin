@@ -1,0 +1,11 @@
+{
+  "commit": "256b664a14109a6f0fb00c6565bda27e074e024c",
+  "files": 4655,
+  "bytes": 5156151962,
+  "manifest": "78c2fbcae45435d30acfbc74f00c3e275101976a7a802ae926e5fc3b7012957f",
+  "check": "isolated fresh local rsync with hidden original",
+  "distinct_files": true,
+  "verified_every_hash": true,
+  "external_transfer": false,
+  "network": false
+}
