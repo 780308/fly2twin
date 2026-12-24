@@ -1,0 +1,398 @@
+{
+  "scope": "post-score readback of the two sealed confirmation false passes; fixed guard retained",
+  "runtime_root": "/home/dongxianghong/projects/fly2twin_work/phase14_robot_view/icl/physical_formal_001",
+  "confirmation_signature": "d6313f49340099f3177fc7a642fa2a52d2783df47006bce9f685d72a56ee62bd",
+  "reference_sha256": "b6324120359fc4e3a188b0d63420d0f084b742420a40e7b161fb4dc099ae75d7",
+  "source_obj_sha256": "510a92993ee7c87bbfe829334a0655860768b6a609439b55e2588f71aa75d968",
+  "posthoc_probe": {
+    "stage": "inspect_confirm_misses_r02",
+    "cases_sha256": "513ecaeeeec4c07e87f4694b25246d69c7d67688484758a5013567bf060ee0e4",
+    "audit_sha256": "6d6f0cbab10786ff2d62b6de5a5048a9e43cfd24e335f57d19df1c30f888c5ed",
+    "host_pid": 2092802,
+    "worker_pid": 2092807,
+    "exit": 0,
+    "resources": "inspect_confirm_misses_r02/resources.txt"
+  },
+  "paths": {
+    "natural-0010": {
+      "kind": "natural",
+      "start": [
+        -1.075,
+        -0.5249999999999997,
+        0.0
+      ],
+      "goal": [
+        -0.6749999999999999,
+        -0.5249999999999997,
+        0.0
+      ],
+      "reference": {
+        "body": {
+          "status": "PASS",
+          "blocked_reason": [],
+          "unknown_reason": [],
+          "support_stations": 33,
+          "supported_stations": 33,
+          "support_centerline_to_boundary_m": 1.371740572880001,
+          "maximum_ground_slope_deg": 0.2613222717783081,
+          "maximum_station_height_change_m": 1.1942966243991965e-05,
+          "nearest_triangle_centerline_upper_m": 0.22486687930601798,
+          "nearest_triangle_centerline_lower_m": 0.22486687930601798,
+          "clearance_after_effective_radius_lower_m": 0.09086687930601797,
+          "distance_search_radius_m": 1.0,
+          "nearest_triangle": {
+            "centerline_xy_m": [
+              -0.6749999999999999,
+              -0.5249999999999997
+            ],
+            "surface_xy_m": [
+              -0.6749995209249395,
+              -0.300133120694492
+            ],
+            "obstacle_triangle": 1730,
+            "body_height_z_interval_m": [
+              -0.0041938150242207045,
+              0.1870441420095353
+            ]
+          },
+          "execution": "EXECUTED"
+        },
+        "with_margin": {
+          "status": "BLOCKED",
+          "blocked_reason": [
+            "collision"
+          ],
+          "unknown_reason": [],
+          "support_stations": 33,
+          "supported_stations": 33,
+          "support_centerline_to_boundary_m": 1.371740572880001,
+          "maximum_ground_slope_deg": 0.2613222717783081,
+          "maximum_station_height_change_m": 1.1942966243991965e-05,
+          "nearest_triangle_centerline_upper_m": 0.22486687930601798,
+          "nearest_triangle_centerline_lower_m": 0.22486687930601798,
+          "clearance_after_effective_radius_lower_m": -0.029843798812636796,
+          "distance_search_radius_m": 1.0,
+          "nearest_triangle": {
+            "centerline_xy_m": [
+              -0.6749999999999999,
+              -0.5249999999999997
+            ],
+            "surface_xy_m": [
+              -0.6749995209249395,
+              -0.300133120694492
+            ],
+            "obstacle_triangle": 1730,
+            "body_height_z_interval_m": [
+              -0.0041938150242207045,
+              0.1870441420095353
+            ]
+          },
+          "execution": "EXECUTED"
+        }
+      },
+      "source_faces": [
+        {
+          "source_face_zero_based": 865,
+          "material": "rug",
+          "group": "rug_rug",
+          "source_polygon_vertices": 4
+        }
+      ],
+      "triangle_vertices_world_m": [
+        [
+          1.3208988802301782,
+          -0.30013737292207227,
+          0.010598810380644808
+        ],
+        [
+          -1.0151000535654706,
+          -0.30013239611609455,
+          0.008366932063069155
+        ],
+        [
+          -1.0150904992918508,
+          -0.30008779888105225,
+          -0.0016329639265140472
+        ]
+      ],
+      "witness_point_world_m": [
+        -0.6749995209249395,
+        -0.30013312069449205,
+        0.008691873566099743
+      ],
+      "triangle_z_range_world_m": [
+        -0.0016329639265140472,
+        0.010598810380644808
+      ],
+      "local_ground_z_m": -0.0031910600288003158,
+      "surface_height_above_local_floor_m": 0.011882933594900058,
+      "arms": {
+        "H": {
+          "actual_build_sha256": "b7921e1772c9a1534d6faffde8540b9c591ad6ea255d363010039886fdee91ed",
+          "predictions_sha256": "c30cc9cecf5b9e6f4ac32e8acc7edfd3b0ae6a9492a4c531f47bdbe2307a88b4",
+          "grid_state": {
+            "body": "UNKNOWN",
+            "with_margin": "UNKNOWN"
+          },
+          "collision_state": {
+            "body": "UNKNOWN",
+            "with_margin": "UNKNOWN"
+          },
+          "combined_state": {
+            "body": "UNKNOWN",
+            "with_margin": "UNKNOWN"
+          },
+          "nearest_occupied_centerline_m": 0.34820970692960285,
+          "nearest_loaded_triangle_centerline_m": 0.399254434107967,
+          "support_centerline_to_boundary_m": 0.0,
+          "route_minimum_floor_frames": 0,
+          "witness_voxel": {
+            "indices": [
+              38,
+              33,
+              2
+            ],
+            "z_bounds_m": [
+              0.0,
+              0.05000000000000002
+            ],
+            "body_band_includes_voxel": false,
+            "strict_3d_state": -1,
+            "strict_hit_frames": 0,
+            "strict_free_frames": 0,
+            "final_2d_state": -1,
+            "floor_evidence_frames": 0
+          }
+        },
+        "M90": {
+          "actual_build_sha256": "54cfb76b496915c9ad0c6d314f62058c0cbdfdc9f4097a7e81523668f8881644",
+          "predictions_sha256": "79848573c679d1f7364bd03681640ac76e4e92dce014316f1a2e2c9ef5dfb287",
+          "grid_state": {
+            "body": "PASS",
+            "with_margin": "PASS"
+          },
+          "collision_state": {
+            "body": "PASS",
+            "with_margin": "PASS"
+          },
+          "combined_state": {
+            "body": "PASS",
+            "with_margin": "PASS"
+          },
+          "nearest_occupied_centerline_m": 0.3250000000000002,
+          "nearest_loaded_triangle_centerline_m": 0.32180803418163345,
+          "support_centerline_to_boundary_m": 0.3952847124216949,
+          "route_minimum_floor_frames": 9,
+          "witness_voxel": {
+            "indices": [
+              38,
+              33,
+              2
+            ],
+            "z_bounds_m": [
+              0.0,
+              0.05000000000000002
+            ],
+            "body_band_includes_voxel": false,
+            "strict_3d_state": 1,
+            "strict_hit_frames": 14,
+            "strict_free_frames": 0,
+            "final_2d_state": 0,
+            "floor_evidence_frames": 10
+          }
+        }
+      }
+    },
+    "diagnostic-0009": {
+      "kind": "diagnostic",
+      "start": [
+        -1.0,
+        -0.2,
+        0.0
+      ],
+      "goal": [
+        -1.0,
+        0.2,
+        0.0
+      ],
+      "reference": {
+        "body": {
+          "status": "BLOCKED",
+          "blocked_reason": [
+            "collision"
+          ],
+          "unknown_reason": [],
+          "support_stations": 33,
+          "supported_stations": 33,
+          "support_centerline_to_boundary_m": 1.413817693463609,
+          "maximum_ground_slope_deg": 0.2613222717783081,
+          "maximum_station_height_change_m": 5.5747123631074216e-05,
+          "nearest_triangle_centerline_upper_m": 0.0,
+          "nearest_triangle_centerline_lower_m": 0.0,
+          "clearance_after_effective_radius_lower_m": -0.134,
+          "distance_search_radius_m": 1.0,
+          "nearest_triangle": {
+            "centerline_xy_m": [
+              -1.0,
+              -0.2
+            ],
+            "surface_xy_m": [
+              -1.0,
+              -0.2
+            ],
+            "obstacle_triangle": 1734,
+            "body_height_z_interval_m": [
+              -0.002999159808525447,
+              0.18819499306784349
+            ]
+          },
+          "execution": "EXECUTED"
+        },
+        "with_margin": {
+          "status": "BLOCKED",
+          "blocked_reason": [
+            "collision"
+          ],
+          "unknown_reason": [],
+          "support_stations": 33,
+          "supported_stations": 33,
+          "support_centerline_to_boundary_m": 1.413817693463609,
+          "maximum_ground_slope_deg": 0.2613222717783081,
+          "maximum_station_height_change_m": 5.5747123631074216e-05,
+          "nearest_triangle_centerline_upper_m": 0.0,
+          "nearest_triangle_centerline_lower_m": 0.0,
+          "clearance_after_effective_radius_lower_m": -0.2547106781186548,
+          "distance_search_radius_m": 1.0,
+          "nearest_triangle": {
+            "centerline_xy_m": [
+              -1.0,
+              -0.2
+            ],
+            "surface_xy_m": [
+              -1.0,
+              -0.2
+            ],
+            "obstacle_triangle": 1734,
+            "body_height_z_interval_m": [
+              -0.002999159808525447,
+              0.18819499306784349
+            ]
+          },
+          "execution": "EXECUTED"
+        }
+      },
+      "source_faces": [
+        {
+          "source_face_zero_based": 867,
+          "material": "rug",
+          "group": "rug_rug",
+          "source_polygon_vertices": 4
+        }
+      ],
+      "triangle_vertices_world_m": [
+        [
+          -1.0151043145294927,
+          1.699847714646737,
+          0.017286379071535685
+        ],
+        [
+          -1.0151000535654706,
+          -0.30013239611609455,
+          0.008366932063069155
+        ],
+        [
+          1.3208988802301782,
+          -0.30013737292207227,
+          0.010598810380644808
+        ]
+      ],
+      "witness_point_world_m": [
+        -0.9999999999999999,
+        -0.2,
+        0.008827926662731092
+      ],
+      "triangle_z_range_world_m": [
+        0.008366932063069155,
+        0.017286379071535685
+      ],
+      "local_ground_z_m": -0.0030550069321565146,
+      "surface_height_above_local_floor_m": 0.011882933594887606,
+      "arms": {
+        "H": {
+          "actual_build_sha256": "b7921e1772c9a1534d6faffde8540b9c591ad6ea255d363010039886fdee91ed",
+          "predictions_sha256": "c30cc9cecf5b9e6f4ac32e8acc7edfd3b0ae6a9492a4c531f47bdbe2307a88b4",
+          "grid_state": {
+            "body": "UNKNOWN",
+            "with_margin": "UNKNOWN"
+          },
+          "collision_state": {
+            "body": "UNKNOWN",
+            "with_margin": "UNKNOWN"
+          },
+          "combined_state": {
+            "body": "UNKNOWN",
+            "with_margin": "UNKNOWN"
+          },
+          "nearest_occupied_centerline_m": 0.3999999999999999,
+          "nearest_loaded_triangle_centerline_m": 0.3891744613647461,
+          "support_centerline_to_boundary_m": 0.0,
+          "route_minimum_floor_frames": 0,
+          "witness_voxel": {
+            "indices": [
+              32,
+              36,
+              2
+            ],
+            "z_bounds_m": [
+              0.0,
+              0.05000000000000002
+            ],
+            "body_band_includes_voxel": false,
+            "strict_3d_state": 1,
+            "strict_hit_frames": 3,
+            "strict_free_frames": 0,
+            "final_2d_state": 0,
+            "floor_evidence_frames": 3
+          }
+        },
+        "M90": {
+          "actual_build_sha256": "54cfb76b496915c9ad0c6d314f62058c0cbdfdc9f4097a7e81523668f8881644",
+          "predictions_sha256": "79848573c679d1f7364bd03681640ac76e4e92dce014316f1a2e2c9ef5dfb287",
+          "grid_state": {
+            "body": "PASS",
+            "with_margin": "PASS"
+          },
+          "collision_state": {
+            "body": "PASS",
+            "with_margin": "PASS"
+          },
+          "combined_state": {
+            "body": "PASS",
+            "with_margin": "PASS"
+          },
+          "nearest_occupied_centerline_m": 0.3999999999999999,
+          "nearest_loaded_triangle_centerline_m": 0.4375,
+          "support_centerline_to_boundary_m": 0.3640055124761472,
+          "route_minimum_floor_frames": 8,
+          "witness_voxel": {
+            "indices": [
+              32,
+              36,
+              2
+            ],
+            "z_bounds_m": [
+              0.0,
+              0.05000000000000002
+            ],
+            "body_band_includes_voxel": false,
+            "strict_3d_state": 1,
+            "strict_hit_frames": 13,
+            "strict_free_frames": 0,
+            "final_2d_state": 0,
+            "floor_evidence_frames": 13
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,797 @@
+{
+  "status": "PASS",
+  "splits": {
+    "dev": {
+      "scored_paths": 25,
+      "geometry_replayed": 129,
+      "near_threshold_refined": 0,
+      "diagnostic": {
+        "pool": 204,
+        "examined": 120,
+        "unexamined": 84,
+        "selected_class_counts": {
+          "PASS": 8,
+          "BLOCKED": 8
+        },
+        "target_per_class": 8,
+        "examined_class_counts": {
+          "PASS": 8,
+          "BLOCKED": 102,
+          "AMBIGUOUS": 10
+        }
+      },
+      "table_sha256": "7c0926a961eeab22602ed4727b1e9972dbb4c4505c844fc8eb680ceb2813215c",
+      "metrics": {
+        "diagnostic/body": {
+          "truth": {
+            "PASS": 8,
+            "BLOCKED": 8,
+            "UNKNOWN": 0
+          },
+          "H": {
+            "false_pass": [
+              0,
+              8
+            ],
+            "false_blocked": [
+              0,
+              8
+            ],
+            "not_admitted_among_true_pass": [
+              8,
+              8
+            ],
+            "unknown_all": [
+              15,
+              16
+            ],
+            "unknown_true_blocked": [
+              7,
+              8
+            ],
+            "unknown_true_pass": [
+              8,
+              8
+            ]
+          },
+          "M90": {
+            "false_pass": [
+              0,
+              8
+            ],
+            "false_blocked": [
+              0,
+              8
+            ],
+            "not_admitted_among_true_pass": [
+              6,
+              8
+            ],
+            "unknown_all": [
+              6,
+              16
+            ],
+            "unknown_true_blocked": [
+              0,
+              8
+            ],
+            "unknown_true_pass": [
+              6,
+              8
+            ]
+          },
+          "new_false_pass": []
+        },
+        "diagnostic/with_margin": {
+          "truth": {
+            "PASS": 8,
+            "BLOCKED": 8,
+            "UNKNOWN": 0
+          },
+          "H": {
+            "false_pass": [
+              0,
+              8
+            ],
+            "false_blocked": [
+              0,
+              8
+            ],
+            "not_admitted_among_true_pass": [
+              8,
+              8
+            ],
+            "unknown_all": [
+              15,
+              16
+            ],
+            "unknown_true_blocked": [
+              7,
+              8
+            ],
+            "unknown_true_pass": [
+              8,
+              8
+            ]
+          },
+          "M90": {
+            "false_pass": [
+              0,
+              8
+            ],
+            "false_blocked": [
+              2,
+              8
+            ],
+            "not_admitted_among_true_pass": [
+              8,
+              8
+            ],
+            "unknown_all": [
+              6,
+              16
+            ],
+            "unknown_true_blocked": [
+              0,
+              8
+            ],
+            "unknown_true_pass": [
+              6,
+              8
+            ]
+          },
+          "new_false_pass": []
+        },
+        "natural/body": {
+          "truth": {
+            "PASS": 9,
+            "BLOCKED": 0,
+            "UNKNOWN": 0
+          },
+          "H": {
+            "false_pass": [
+              0,
+              0
+            ],
+            "false_blocked": [
+              0,
+              9
+            ],
+            "not_admitted_among_true_pass": [
+              9,
+              9
+            ],
+            "unknown_all": [
+              9,
+              9
+            ],
+            "unknown_true_blocked": [
+              0,
+              0
+            ],
+            "unknown_true_pass": [
+              9,
+              9
+            ]
+          },
+          "M90": {
+            "false_pass": [
+              0,
+              0
+            ],
+            "false_blocked": [
+              0,
+              9
+            ],
+            "not_admitted_among_true_pass": [
+              9,
+              9
+            ],
+            "unknown_all": [
+              9,
+              9
+            ],
+            "unknown_true_blocked": [
+              0,
+              0
+            ],
+            "unknown_true_pass": [
+              9,
+              9
+            ]
+          },
+          "new_false_pass": []
+        },
+        "natural/with_margin": {
+          "truth": {
+            "PASS": 8,
+            "BLOCKED": 1,
+            "UNKNOWN": 0
+          },
+          "H": {
+            "false_pass": [
+              0,
+              1
+            ],
+            "false_blocked": [
+              0,
+              8
+            ],
+            "not_admitted_among_true_pass": [
+              8,
+              8
+            ],
+            "unknown_all": [
+              8,
+              9
+            ],
+            "unknown_true_blocked": [
+              0,
+              1
+            ],
+            "unknown_true_pass": [
+              8,
+              8
+            ]
+          },
+          "M90": {
+            "false_pass": [
+              0,
+              1
+            ],
+            "false_blocked": [
+              0,
+              8
+            ],
+            "not_admitted_among_true_pass": [
+              8,
+              8
+            ],
+            "unknown_all": [
+              8,
+              9
+            ],
+            "unknown_true_blocked": [
+              0,
+              1
+            ],
+            "unknown_true_pass": [
+              8,
+              8
+            ]
+          },
+          "new_false_pass": []
+        }
+      }
+    },
+    "confirm": {
+      "scored_paths": 21,
+      "geometry_replayed": 745,
+      "near_threshold_refined": 0,
+      "diagnostic": {
+        "pool": 732,
+        "examined": 732,
+        "unexamined": 0,
+        "selected_class_counts": {
+          "BLOCKED": 8
+        },
+        "target_per_class": 8,
+        "examined_class_counts": {
+          "BLOCKED": 683,
+          "AMBIGUOUS": 49
+        }
+      },
+      "table_sha256": "c62bd831deb4ab1cbca56650c0f5c5a05fb1ba41de1d8b33cea6736eea083e34",
+      "metrics": {
+        "diagnostic/body": {
+          "truth": {
+            "PASS": 0,
+            "BLOCKED": 8,
+            "UNKNOWN": 0
+          },
+          "H": {
+            "false_pass": [
+              0,
+              8
+            ],
+            "false_blocked": [
+              0,
+              0
+            ],
+            "not_admitted_among_true_pass": [
+              0,
+              0
+            ],
+            "unknown_all": [
+              6,
+              8
+            ],
+            "unknown_true_blocked": [
+              6,
+              8
+            ],
+            "unknown_true_pass": [
+              0,
+              0
+            ]
+          },
+          "M90": {
+            "false_pass": [
+              1,
+              8
+            ],
+            "false_blocked": [
+              0,
+              0
+            ],
+            "not_admitted_among_true_pass": [
+              0,
+              0
+            ],
+            "unknown_all": [
+              4,
+              8
+            ],
+            "unknown_true_blocked": [
+              4,
+              8
+            ],
+            "unknown_true_pass": [
+              0,
+              0
+            ]
+          },
+          "new_false_pass": [
+            "diagnostic-0009"
+          ]
+        },
+        "diagnostic/with_margin": {
+          "truth": {
+            "PASS": 0,
+            "BLOCKED": 8,
+            "UNKNOWN": 0
+          },
+          "H": {
+            "false_pass": [
+              0,
+              8
+            ],
+            "false_blocked": [
+              0,
+              0
+            ],
+            "not_admitted_among_true_pass": [
+              0,
+              0
+            ],
+            "unknown_all": [
+              5,
+              8
+            ],
+            "unknown_true_blocked": [
+              5,
+              8
+            ],
+            "unknown_true_pass": [
+              0,
+              0
+            ]
+          },
+          "M90": {
+            "false_pass": [
+              1,
+              8
+            ],
+            "false_blocked": [
+              0,
+              0
+            ],
+            "not_admitted_among_true_pass": [
+              0,
+              0
+            ],
+            "unknown_all": [
+              3,
+              8
+            ],
+            "unknown_true_blocked": [
+              3,
+              8
+            ],
+            "unknown_true_pass": [
+              0,
+              0
+            ]
+          },
+          "new_false_pass": [
+            "diagnostic-0009"
+          ]
+        },
+        "natural/body": {
+          "truth": {
+            "PASS": 12,
+            "BLOCKED": 0,
+            "UNKNOWN": 1
+          },
+          "H": {
+            "false_pass": [
+              0,
+              0
+            ],
+            "false_blocked": [
+              0,
+              12
+            ],
+            "not_admitted_among_true_pass": [
+              12,
+              12
+            ],
+            "unknown_all": [
+              13,
+              13
+            ],
+            "unknown_true_blocked": [
+              0,
+              0
+            ],
+            "unknown_true_pass": [
+              12,
+              12
+            ]
+          },
+          "M90": {
+            "false_pass": [
+              0,
+              0
+            ],
+            "false_blocked": [
+              0,
+              12
+            ],
+            "not_admitted_among_true_pass": [
+              10,
+              12
+            ],
+            "unknown_all": [
+              11,
+              13
+            ],
+            "unknown_true_blocked": [
+              0,
+              0
+            ],
+            "unknown_true_pass": [
+              10,
+              12
+            ]
+          },
+          "new_false_pass": []
+        },
+        "natural/with_margin": {
+          "truth": {
+            "PASS": 1,
+            "BLOCKED": 12,
+            "UNKNOWN": 0
+          },
+          "H": {
+            "false_pass": [
+              0,
+              12
+            ],
+            "false_blocked": [
+              0,
+              1
+            ],
+            "not_admitted_among_true_pass": [
+              1,
+              1
+            ],
+            "unknown_all": [
+              12,
+              13
+            ],
+            "unknown_true_blocked": [
+              11,
+              12
+            ],
+            "unknown_true_pass": [
+              1,
+              1
+            ]
+          },
+          "M90": {
+            "false_pass": [
+              1,
+              12
+            ],
+            "false_blocked": [
+              0,
+              1
+            ],
+            "not_admitted_among_true_pass": [
+              1,
+              1
+            ],
+            "unknown_all": [
+              1,
+              13
+            ],
+            "unknown_true_blocked": [
+              0,
+              12
+            ],
+            "unknown_true_pass": [
+              1,
+              1
+            ]
+          },
+          "new_false_pass": [
+            "natural-0010"
+          ]
+        }
+      }
+    },
+    "regression": {
+      "scored_paths": 64,
+      "geometry_replayed": 64,
+      "near_threshold_refined": 0,
+      "diagnostic": {
+        "pool": 0,
+        "examined": 0,
+        "unexamined": 0,
+        "selected_class_counts": {},
+        "target_per_class": 8,
+        "examined_class_counts": {}
+      },
+      "table_sha256": "aa87858283078ff5155fc2b46506814c8acae89b5727c2d3e805a9eadf0bf348",
+      "metrics": {
+        "legacy_regression/body": {
+          "truth": {
+            "PASS": 22,
+            "BLOCKED": 42,
+            "UNKNOWN": 0
+          },
+          "H": {
+            "false_pass": [
+              0,
+              42
+            ],
+            "false_blocked": [
+              0,
+              22
+            ],
+            "not_admitted_among_true_pass": [
+              21,
+              22
+            ],
+            "unknown_all": [
+              50,
+              64
+            ],
+            "unknown_true_blocked": [
+              29,
+              42
+            ],
+            "unknown_true_pass": [
+              21,
+              22
+            ]
+          },
+          "M90": {
+            "false_pass": [
+              3,
+              42
+            ],
+            "false_blocked": [
+              2,
+              22
+            ],
+            "not_admitted_among_true_pass": [
+              18,
+              22
+            ],
+            "unknown_all": [
+              24,
+              64
+            ],
+            "unknown_true_blocked": [
+              8,
+              42
+            ],
+            "unknown_true_pass": [
+              16,
+              22
+            ]
+          },
+          "new_false_pass": [
+            "s2-04",
+            "s3-07",
+            "s4-15"
+          ]
+        },
+        "legacy_regression/with_margin": {
+          "truth": {
+            "PASS": 7,
+            "BLOCKED": 57,
+            "UNKNOWN": 0
+          },
+          "H": {
+            "false_pass": [
+              0,
+              57
+            ],
+            "false_blocked": [
+              0,
+              7
+            ],
+            "not_admitted_among_true_pass": [
+              7,
+              7
+            ],
+            "unknown_all": [
+              40,
+              64
+            ],
+            "unknown_true_blocked": [
+              33,
+              57
+            ],
+            "unknown_true_pass": [
+              7,
+              7
+            ]
+          },
+          "M90": {
+            "false_pass": [
+              1,
+              57
+            ],
+            "false_blocked": [
+              2,
+              7
+            ],
+            "not_admitted_among_true_pass": [
+              7,
+              7
+            ],
+            "unknown_all": [
+              11,
+              64
+            ],
+            "unknown_true_blocked": [
+              6,
+              57
+            ],
+            "unknown_true_pass": [
+              5,
+              7
+            ]
+          },
+          "new_false_pass": [
+            "s3-07"
+          ]
+        }
+      }
+    }
+  },
+  "pairs": {
+    "natural-0010/diagnostic-0009": {
+      "centerline_distance_m": 0.3249999999999996,
+      "footprint_overlap": {
+        "body": false,
+        "with_margin": true
+      },
+      "overlap_area_m2": {
+        "body": 0.0,
+        "with_margin": 0.06368411236317985
+      }
+    },
+    "natural-0010/s3-07": {
+      "centerline_distance_m": 0.0,
+      "footprint_overlap": {
+        "body": true,
+        "with_margin": true
+      },
+      "overlap_area_m2": {
+        "body": 0.06332809589429736,
+        "with_margin": 0.22531343863361997
+      }
+    },
+    "diagnostic-0009/s3-07": {
+      "centerline_distance_m": 0.27499999999999986,
+      "footprint_overlap": {
+        "body": false,
+        "with_margin": true
+      },
+      "overlap_area_m2": {
+        "body": 0.0,
+        "with_margin": 0.10916368568684648
+      }
+    }
+  },
+  "nearest": {
+    "natural-0010": {
+      "centerline_xy_m": [
+        -0.6749999999999999,
+        -0.5249999999999997
+      ],
+      "surface_xy_m": [
+        -0.6749995209249395,
+        -0.300133120694492
+      ],
+      "obstacle_triangle": 1730,
+      "body_height_z_interval_m": [
+        -0.0041938150242207045,
+        0.1870441420095353
+      ]
+    },
+    "diagnostic-0009": {
+      "centerline_xy_m": [
+        -1.0,
+        -0.2
+      ],
+      "surface_xy_m": [
+        -1.0,
+        -0.2
+      ],
+      "obstacle_triangle": 1734,
+      "body_height_z_interval_m": [
+        -0.002999159808525447,
+        0.18819499306784349
+      ]
+    },
+    "s3-07": {
+      "centerline_xy_m": [
+        -0.7250000000000001,
+        -0.30013301416932214
+      ],
+      "surface_xy_m": [
+        -0.7250000000000001,
+        -0.30013301416932214
+      ],
+      "obstacle_triangle": 1730,
+      "body_height_z_interval_m": [
+        -0.003238138663837357,
+        0.18795601421253158
+      ]
+    }
+  },
+  "original_obj_face": {
+    "natural-0010": [
+      {
+        "obj_face_zero_based": 865,
+        "material": "rug"
+      }
+    ],
+    "diagnostic-0009": [
+      {
+        "obj_face_zero_based": 867,
+        "material": "rug"
+      }
+    ],
+    "s3-07": [
+      {
+        "obj_face_zero_based": 865,
+        "material": "rug"
+      }
+    ]
+  },
+  "note": "Two distinct confirmation routes with overlapping margin footprints; natural-0010 crosses the public regression line. Nearby route IDs and radii are not independent hazards.",
+  "world_obj_sha256": "510a92993ee7c87bbfe829334a0655860768b6a609439b55e2588f71aa75d968",
+  "world_plane": [
+    -0.0009554273619758741,
+    -0.004459723504233268,
+    0.99998959895832,
+    0.001207603094079553
+  ],
+  "command": "/home/dongxianghong/projects/fly2twin_phase14_20261224/../s20_work/method_baselines/environments/pgsr_r0/bin/python -B -m scripts.phase14.review.physical_matrix ../fly2twin_work/phase14_robot_view/icl/review_confirm_001/physical_matrix.json",
+  "checked_utc": "2026-12-24T03:20:56.056940+00:00",
+  "cwd": "/home/dongxianghong/projects/fly2twin_phase14_20261224",
+  "reviewer_sha256": "d38241a1e8c2890130b12de2d1070bfd08fe9d98790289721faa1c9718b0507a",
+  "python": "3.11.16",
+  "pythonpath": "../fly2twin_work/phase13_real2sim/physical/run_001/site",
+  "numpy": "1.26.4",
+  "shapely": "2.1.2",
+  "wall_s": 2.486919017508626,
+  "method": "Shared locked OBJ triangulation; independent floor plane, triangle/slab clipping, swept bounds, diagnostic selection and paired three-state arithmetic."
+}
