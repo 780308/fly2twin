@@ -1,0 +1,196 @@
+{
+  "status": "PASS",
+  "sha256": "f669538120ea9ff0ebe6674f57638f70ee9227d9f4d18ec5846bbb692ab75fd1",
+  "duration_seconds": 23.958333,
+  "frames": 575,
+  "video": {
+    "index": 0,
+    "codec_name": "h264",
+    "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+    "profile": "High",
+    "codec_type": "video",
+    "codec_tag_string": "avc1",
+    "codec_tag": "0x31637661",
+    "mime_codec_string": "avc1.64001f",
+    "width": 1280,
+    "height": 720,
+    "coded_width": 1280,
+    "coded_height": 720,
+    "has_b_frames": 2,
+    "pix_fmt": "yuv420p",
+    "level": 31,
+    "chroma_location": "left",
+    "field_order": "progressive",
+    "is_avc": "true",
+    "nal_length_size": "4",
+    "id": "0x1",
+    "r_frame_rate": "24/1",
+    "avg_frame_rate": "24/1",
+    "time_base": "1/12288",
+    "start_pts": 0,
+    "start_time": "0.000000",
+    "duration_ts": 294400,
+    "duration": "23.958333",
+    "bit_rate": "190265",
+    "bits_per_raw_sample": "8",
+    "nb_frames": "575",
+    "extradata_size": 46,
+    "disposition": {
+      "default": 1,
+      "dub": 0,
+      "original": 0,
+      "comment": 0,
+      "lyrics": 0,
+      "karaoke": 0,
+      "forced": 0,
+      "hearing_impaired": 0,
+      "visual_impaired": 0,
+      "clean_effects": 0,
+      "attached_pic": 0,
+      "timed_thumbnails": 0,
+      "non_diegetic": 0,
+      "captions": 0,
+      "descriptions": 0,
+      "metadata": 0,
+      "dependent": 0,
+      "still_image": 0,
+      "multilayer": 0
+    },
+    "tags": {
+      "language": "und",
+      "handler_name": "VideoHandler",
+      "encoder": "Lavc61.3.100 libx264"
+    }
+  },
+  "audio_tracks": 0,
+  "full_decode_status": 0,
+  "encoding_command": [
+    "/home/dongxianghong/projects/s20_work/method_baselines/tools/ffmpeg_imageio_0_6_0/ffmpeg-linux-x86_64-v7.0.2",
+    "-hide_banner",
+    "-v",
+    "warning",
+    "-threads",
+    "1",
+    "-safe",
+    "0",
+    "-f",
+    "concat",
+    "-i",
+    "/home/dongxianghong/projects/fly2twin_work/phase17_pose_verification/inspector_checks/video_cards/playlist.txt",
+    "-an",
+    "-r",
+    "24",
+    "-t",
+    "24",
+    "-pix_fmt",
+    "yuv420p",
+    "-c:v",
+    "libx264",
+    "-threads",
+    "1",
+    "-preset",
+    "fast",
+    "-crf",
+    "18",
+    "-movflags",
+    "+faststart",
+    "-y",
+    "/home/dongxianghong/projects/fly2twin_work/phase17_pose_verification/inspector_001/review.mp4"
+  ],
+  "decode_command": [
+    "/home/dongxianghong/projects/s20_work/method_baselines/tools/ffmpeg_imageio_0_6_0/ffmpeg-linux-x86_64-v7.0.2",
+    "-v",
+    "error",
+    "-xerror",
+    "-threads",
+    "1",
+    "-i",
+    "/home/dongxianghong/projects/fly2twin_work/phase17_pose_verification/inspector_001/review.mp4",
+    "-f",
+    "null",
+    "-"
+  ],
+  "cards": [
+    {
+      "file": "card_01.png",
+      "sha256": "018966a6aea6823de469be37238edfdc4732a46befd7f3650b5abe216f264b13",
+      "batch": "confirm",
+      "query": "new2_01_h018",
+      "tag": "AlexNet_V11_X",
+      "duration": 4,
+      "images": [
+        "assets/confirm/new2_01_h018.png",
+        "assets/confirm/AlexNet_V11_X/new2_01_h018_4.webp",
+        "assets/confirm/AlexNet_V11_X/new2_01_h018_mask.webp",
+        "assets/confirm/AlexNet_V11_X/new2_01_h018_4_error.webp"
+      ]
+    },
+    {
+      "file": "card_02.png",
+      "sha256": "247d071c8c33f42275047558d0f53eaaece82aa8fbbfafba825bca75f586f1cc",
+      "batch": "icl",
+      "query": "confirm1_08_h018",
+      "tag": "AlexNet_V11_X",
+      "duration": 4,
+      "images": [
+        "assets/icl/confirm1_08_h018.png",
+        "assets/icl/AlexNet_V11_X/confirm1_08_h018_5.webp",
+        "assets/icl/AlexNet_V11_X/confirm1_08_h018_mask.webp",
+        "assets/icl/AlexNet_V11_X/confirm1_08_h018_5_error.webp"
+      ]
+    },
+    {
+      "file": "card_03.png",
+      "sha256": "31b2bf7e46a58708981d5aabc30d545b09f638d86e7d729c24a22f674545b74c",
+      "batch": "icl",
+      "query": "confirm3_08_h018",
+      "tag": "NetVLAD_V11_X",
+      "duration": 4,
+      "images": [
+        "assets/icl/confirm3_08_h018.png",
+        "assets/icl/NetVLAD_V11_X/confirm3_08_h018_5.webp",
+        "assets/icl/NetVLAD_V11_X/confirm3_08_h018_mask.webp",
+        "assets/icl/NetVLAD_V11_X/confirm3_08_h018_5_error.webp"
+      ]
+    },
+    {
+      "file": "card_04.png",
+      "sha256": "df687f34f42b0ca472a9aca45f934b3910e2e5ffb208ac0aa4cd2ebbf75093af",
+      "batch": "room17",
+      "query": "new1_00_h018",
+      "tag": "AlexNet_V11_X",
+      "duration": 4,
+      "images": [
+        "assets/room17/new1_00_h018.png",
+        "assets/room17/AlexNet_V11_X/new1_00_h018_2.webp",
+        "assets/room17/AlexNet_V11_X/new1_00_h018_mask.webp",
+        "assets/room17/AlexNet_V11_X/new1_00_h018_2_error.webp"
+      ]
+    },
+    {
+      "file": "card_05.png",
+      "sha256": "3017961b62bc9c80f85b56154466c0e82438b481b7dd1e56c0a40429a2bbef4f",
+      "batch": "route17",
+      "query": "new2_00_h018",
+      "tag": "AlexNet_V11_X",
+      "duration": 4,
+      "images": [
+        "assets/route17/new2_00_h018.png"
+      ]
+    },
+    {
+      "file": "card_06.png",
+      "sha256": "dfb68152b2b17ab3f59651406f7d5635fadc7e86e2dd19693a9882eeca46d1d7",
+      "batch": "route17",
+      "query": "new3_05_h018",
+      "tag": "AlexNet_V11_SIFT",
+      "duration": 4,
+      "images": [
+        "assets/route17/new3_05_h018.png",
+        "assets/route17/AlexNet_V11_SIFT/new3_05_h018_2.webp",
+        "assets/route17/AlexNet_V11_SIFT/new3_05_h018_mask.webp",
+        "assets/route17/AlexNet_V11_SIFT/new3_05_h018_2_error.webp"
+      ]
+    }
+  ]
+}

@@ -17,7 +17,10 @@ from .portable import (
     criterion,
     solutions,
 )
-from .seals import verify_trials
+from .seals import verify_trials, supplementary
+from .analysis.paired import extra
+from .analysis.trials import trials
+from .analysis.priced import accounting
 from .tables import tables, store, flag
 
 
@@ -285,6 +288,7 @@ def inventory():
 
 def reconstruct():
     lock = load(E / "locks/confirmation.json")
+    supplementary(lock)
     require(
         lock["tau"] == load(E / "tau.json")
         and lock["tau"]["protocol"] == sha((E / "development.json").read_bytes()),
@@ -299,6 +303,9 @@ def reconstruct():
     require(verify_trials(data, lock) == 880, "trial count")
     tau = calibrate(data)
     ts = tables(data)
+    ts.update(extra(data, ts))
+    ts["trials"] = list(trials(ts["summary"]))
+    ts["priced"] = list(accounting(ts["summary"]))
     return data, ts, gates(ts, tau)
 
 

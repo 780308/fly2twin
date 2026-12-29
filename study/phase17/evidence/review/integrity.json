@@ -1,0 +1,52 @@
+{
+  "queries": 289,
+  "primary_queries": 200,
+  "candidate_rows": 1445,
+  "rendered": 530,
+  "scope_masks": 223,
+  "zero_solve_frames": 66,
+  "batches": {
+    "dev": {
+      "condition_counts": {
+        "AlexNet_V11_X": 40
+      },
+      "public_blind": "1eaa560c31d25b21ae75e15ec864716c7c73137d1a8a8951ff5493d496a347f3",
+      "public_truth": "a77fbda159c8bd5aff9111a5d34ce13ef328a430742301f3b62589d659e9977c"
+    },
+    "confirm": {
+      "condition_counts": {
+        "AlexNet_V11_X": 40
+      },
+      "public_blind": "527525c0b3f8d9b70bd5a588e564be4d5ef27508be12721e809954725c9590de",
+      "public_truth": "6c014a01e537d7754c0a1b70a5b8ad4923d4113606ea749a22c991873dac55bc"
+    },
+    "icl": {
+      "condition_counts": {
+        "AlexNet_V11_X": 40,
+        "NetVLAD_V00_X": 40,
+        "NetVLAD_V11_X": 40
+      },
+      "public_blind": "edd676ed4fc4098aea22126a5a04e5cb0d3b632b948f08250d8fb6d88a25c314",
+      "public_truth": "9e0524f9443cb7880b72336a34b840afc34633e0ff084ddda0685923ee3d0eed"
+    },
+    "room17": {
+      "condition_counts": {
+        "AlexNet_V11_X": 40
+      },
+      "public_blind": "d4cb8fd380b69e56d6cb52a16d1d4b5c95fcbd8e5498eaebbf62f45e5b15c65c",
+      "public_truth": "df2597f898df9da1085dcdea508e7e604c74f5d75785cef7cfe3421995768c36"
+    },
+    "route17": {
+      "condition_counts": {
+        "AlexNet_V11_X": 40,
+        "AlexNet_V00_SIFT": 3,
+        "AlexNet_V11_SIFT": 3,
+        "NetVLAD_V11_SIFT": 3
+      },
+      "public_blind": "9b0eb8278135688a67483b50f1d3db2b88f1f0d74ee152fdb0191f800b1f1aa2",
+      "public_truth": "82c359e0576680d131ad9becb9fd6c1932cb869e704245c9dd28a9e5e3901010"
+    }
+  },
+  "data_js_sha256": "103b49e41b1b64da211104a924d9045e5a0f535c2f036c0e0fd499c501c171c9",
+  "elapsed_s": 49.29455514298752
+}

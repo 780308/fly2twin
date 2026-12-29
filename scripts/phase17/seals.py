@@ -152,3 +152,78 @@ def verify_trials(data, lock):
         }
         require(actual == trial["signatures"], ("blind fingerprint", batch, tag))
     return len(records) * 80
+
+
+def supplementary(lock):
+    """Confirm that all exported receipts refer to this batch and trial series."""
+    import csv
+    import shlex
+    from statistics import median
+    from .portable import MAIN
+
+    with (E / "seals/jobs.csv").open(newline="") as f:
+        events = list(csv.DictReader(f))
+    index = {(v["group"], v["run"]): v for v in events}
+    require(len(index) == len(events), "duplicate job id")
+    for cmd in lock["jobs"]:
+        name = cmd[cmd.index("--run") + 1]
+        r = index["operations", name]
+        require(
+            r["exit"] == "0"
+            and shlex.split(r["command"]) == cmd
+            and r["ended_utc"]
+            <= index["operations", "confirm_seal_001"]["started_utc"],
+            "wrong locked command or time",
+        )
+    for part in ["old", "confirmation"]:
+        for run in load(E / f"review/{part}_receipts.json")["runs"]:
+            for item, expected in run["public_evidence"].items():
+                require(
+                    file_sha(E / "review" / item) == expected,
+                    ("independent artifact", item),
+                )
+            require(
+                all(worker["exit"] == 0 for worker in run["workers"].values()),
+                "independent task failed",
+            )
+    gallery = load(E / "scene/forensic_gallery.json")
+    segments = gallery["records"]
+    primary = load(E / "blind/route17.json.gz")["groups"][MAIN]
+    require(
+        len(segments) == 4
+        and {q["id"] for f in segments.values() for q in f} == set(primary),
+        "wrong gallery sample",
+    )
+    for segment, frames in segments.items():
+        require(len(frames) == 10, "segment length")
+        for frame in frames:
+            findings = frame["ratios"]
+            require(
+                [r["g"] for r in findings]
+                == [r["g"] for r in primary[frame["id"]]["five"]],
+                "wrong top five",
+            )
+            for r in findings:
+                require(
+                    0
+                    <= r["a_surface_match_5cm"]
+                    <= r["projected_on_valid_a"]
+                    <= r["projected"]
+                    <= r["query_w_sampled"]
+                    and r["a_surface_match_5cm"] / r["query_w_sampled"]
+                    == r["a_surface_match_ratio"],
+                    "surface count",
+                )
+        require(
+            median(max(t["a_surface_match_ratio"] for t in r["ratios"]) for r in frames)
+            == gallery["summary"][segment]["best_of_5_median"],
+            "gallery coverage",
+        )
+    viewer = load(E / "review/delivery.json")
+    for k, v in viewer["parents"].items():
+        require(file_sha(E / "review" / (k + ".json")) == v, k)
+    require(
+        file_sha(E.parents[2] / "scripts/phase17/inspector/index.html")
+        == viewer["entry_sha256"]["index.html"],
+        "viewer changed",
+    )

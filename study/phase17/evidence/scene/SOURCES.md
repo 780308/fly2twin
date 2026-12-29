@@ -1,4 +1,4 @@
-# 房间、路线和资产核验
+# 场景来源和机位清单说明
 
 主确认使用 ruslans3d 的 Van Gogh Room 合成纹理模型。第 15 阶段仅将它记为备用。实际使用的 GLB 来自 Habitat 测试包固定版本 `910c783fb954da8497ea5f811b843a76590ddddc`，21,835,724 字节，发行与本地 SHA-256 一致。原作者模型标注 CC BY 4.0。本实验按 Habitat 发行包的 CC BY-NC 4.0 在服务器处理模型与像素。另一候选 `apartment_1.glb` 实际取得 50,006,356 字节并核对 SHA-256。发行卡写 `apartment_0`，文件名为 `apartment_1`，沿用第 15 阶段对该身份差异的处理。两条尝试均未访问定位结果。[Habitat 固定资产](https://huggingface.co/datasets/ai-habitat/habitat_test_scenes/resolve/910c783fb954da8497ea5f811b843a76590ddddc/van-gogh-room.glb) · [发行许可](https://huggingface.co/datasets/ai-habitat/habitat_test_scenes) · [原模型与作者](https://sketchfab.com/3d-models/van-gogh-room-311d052a9f034ba8bce55a1a8296b6f9) · [Habitat 归属声明](https://github.com/facebookresearch/habitat-sim#license)
 
@@ -23,7 +23,7 @@ Van Gogh Room 段长度 0.63 至 0.81 m，四段朝向 281°、326°、191°、2
 
 ## 复现与审计
 
-`$R17/scene` 存数据，`$R17/scene/inputs.json` 给出资产、图库与两个独立入口。真值文件位于 `$R17/scene/truth`。查询的资产感知链路仅使用各自发布目录中的 RGB。两批确认机位的 SHA-256 由主协议确认锁绑定。有效发放子进程用 bubblewrap 精确挂载本批 W、确认锁和机位文件，并审计成功打开文件。提交身份无效的负控退出非零且没有创建任何发布目录。建图、图库、三个历史 A/W 批次的实际命令、环境、开始结束、退出码和 CPU 计时见 `$R17/scene/logs`。
+`$R17/scene` 存数据，`$R17/scene/inputs.json` 给出资产、图库与两个独立入口。真值文件位于 `$R17/scene/truth`。查询的资产感知链路仅使用各自发布目录中的 RGB。两批确认机位的 SHA-256 由主协议确认锁绑定。有效发放子进程用 bubblewrap 精确挂载本批 W、确认锁和机位文件，并审计成功打开文件。最初的负控因缺失锁文件退出非零，没有创建发布目录。后续只调用授权检查，格式错误、未知提交和锁前提交均被拒绝。建图、图库、三个历史 A/W 批次的实际命令、环境、开始结束、退出码和 CPU 计时见 `$R17/scene/logs`。
 
 ```bash
 P=/home/dongxianghong/projects

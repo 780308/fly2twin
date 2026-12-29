@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "file_url": "file:///home/dongxianghong/projects/fly2twin_work/phase17_pose_verification/inspector_001/index.html",
+  "browser": "162.0",
+  "batches": {
+    "dev": 40,
+    "confirm": 40,
+    "icl": 40,
+    "room17": 40,
+    "route17": 40
+  },
+  "verified_candidates": 5,
+  "compare_button": true,
+  "zoom": true,
+  "render_images": [
+    4,
+    4
+  ],
+  "zero_solve": "new2_00_h018",
+  "alternate": "NetVLAD_V00_X",
+  "alternate_severe": "AlexNet_V11_SIFT",
+  "viewport_mobile": 500,
+  "overflow_px": 0,
+  "network_assets": []
+}

@@ -164,5 +164,173 @@ class ArchiveTests(unittest.TestCase):
         self.assertLess(s["jump"]["n"], s["same"]["n"])
 
 
+class DeployedPolicyTests(unittest.TestCase):
+    """Directly exercise the frozen online rule on hand-constructed frames."""
+
+    @staticmethod
+    def frame(n, ds=None):
+        rows = [
+            dict(
+                g=f"ref{i}",
+                rank=i,
+                status="SOLVED" if i <= n else "INSUFFICIENT_MATCHES",
+                inliers=30 + i,
+                median_px=1.0,
+                geo=11,
+                mesh=7,
+                inlier_fraction=0.6,
+            )
+            for i in range(1, 6)
+        ]
+        v = [{"scores": {"V-held": [{"d": x} for x in (ds or [])]}}]
+        return dict(five=rows, A=v, B=v, C=v)
+
+    def test_real_order_and_ties(self):
+        from .policy import rerank
+
+        frame = self.frame(3, [0.3] * 3)
+        frame["five"].reverse()
+        for method in ("V-held", "B-geo", "MeshLoc", "median", "fraction", "B0"):
+            self.assertEqual(rerank(frame, method)["rank"], 3)
+        frame["five"][3].update(inliers=33)
+        self.assertEqual(rerank(frame, "B0")["rank"], 2)
+        frame["five"][2].update(median_px=0.8)
+        self.assertEqual(rerank(frame, "B0")["rank"], 3)
+
+    def test_online_no_pose_and_missing(self):
+        from .policy import rerank, refuse
+
+        tau = {"V-held": 0.5}
+        self.assertEqual(refuse(self.frame(0), "V-held", tau)["reason"], "NO_POSE")
+        self.assertFalse(refuse(self.frame(0), "V-held", tau)["rejected"])
+        self.assertEqual(
+            refuse(self.frame(1, [0.1]), "V-held", {})["reason"], "UNCALIBRATED"
+        )
+        self.assertEqual(rerank(self.frame(2, [0.1, None]), "V-held")["rank"], 2)
+        incomplete = refuse(self.frame(1, [None]), "V-held", tau)
+        self.assertFalse(incomplete["verified"] or incomplete["rejected"])
+        self.assertEqual(incomplete["rank"], 1)
+        self.assertTrue(
+            refuse(self.frame(1, [None]), "V-held", tau, "missing")["rejected"]
+        )
+
+    def test_online_just_above_boundary_returns_nothing(self):
+        from .policy import refuse
+        import math
+
+        tau = {"V-held": 0.5}
+        self.assertFalse(refuse(self.frame(1, [0.5]), "V-held", tau)["rejected"])
+        r = refuse(self.frame(1, [math.nextafter(0.5, 1.0)]), "V-held", tau)
+        self.assertEqual((r["rank"], r["original"], r["rejected"]), (0, 1, True))
+        with self.assertRaises(ValueError):
+            refuse(self.frame(1, [math.nan]), "V-held", tau)
+
+    def test_compare_and_fallback(self):
+        from .policy import second
+
+        self.assertEqual(
+            second(self.frame(0), self.frame(2), "fallback")["tool"], "SIFT"
+        )
+        self.assertEqual(second(self.frame(1), self.frame(2), "fallback")["tool"], "X")
+        for pair, want in [
+            ([0.4, 0.4], "X"),
+            ([0.4, None], "X"),
+            ([0.4, 0.399], "SIFT"),
+        ]:
+            self.assertEqual(
+                second(self.frame(1, pair), self.frame(2), "compare")["tool"], want
+            )
+        self.assertEqual(
+            second(self.frame(2), self.frame(1), "compare")["reason"], "SIFT_UNSOLVED"
+        )
+
+    def test_held_requires_spatial_coverage(self):
+        from .policy import rerank
+
+        frame = batch_data("room17")[0]["groups"][MAIN]["new1_00_h018"]
+        scores = frame["A"][0]["scores"]["V-held"]
+        self.assertTrue(
+            all((s["n"], s["cells"], s["d"]) == (32, 2, None) for s in scores)
+        )
+        self.assertEqual(rerank(frame, "V-held")["reason"], "INSUFFICIENT_EVIDENCE")
+        self.assertEqual(rerank(frame, "V-held")["rank"], rerank(frame, "B0")["rank"])
+
+
+class ComponentAndReleaseTests(unittest.TestCase):
+    def test_native_hash_fixture(self):
+        data = load(E / "components/fixtures.json")["meshloc"]
+        examined = 0
+        for case in data["cases"].values():
+            hits = set()
+            for x, y, key, residual in case["points"]:
+                hx = min(639, max(0, int((x - 319.5) / 16 + 0.5)))
+                hy = min(479, max(0, int((y - 239.5) / 16 + 0.5)))
+                self.assertEqual(hx + 100000 * hy, key)
+                if residual < 9.0:
+                    hits.add(key)
+                examined += 1
+            self.assertEqual(len(hits), case["official_score"])
+            self.assertEqual(case["port_score"], case["official_score"])
+        self.assertEqual(examined, 45)
+        self.assertEqual(
+            (data["dispatch"]["plain_calls"], data["dispatch"]["entry_hash_calls"]),
+            (64, 0),
+        )
+
+    def test_dense_window_controls(self):
+        from statistics import median
+
+        data = load(E / "components/fixtures.json")["inloc"]["fixtures"]
+        for item in data.values():
+            ds = [v[2] for v in item["windows_xy_error"]]
+            self.assertEqual(len(ds), item["valid_centers"])
+            if ds:
+                self.assertAlmostEqual(median(ds), item["median_distance"], delta=3e-8)
+            else:
+                self.assertIsNone(item["median_distance"])
+        self.assertEqual(
+            data["holes"]["windows_xy_error"],
+            data["holes_with_arbitrary_rgb"]["windows_xy_error"],
+        )
+        self.assertLess(
+            data["shift_2p1_px"]["median_distance"],
+            data["shift_63_px"]["median_distance"],
+        )
+
+    def test_lock_sequence(self):
+        from .seals import assert_chronology
+
+        args = [
+            load(E / rel)
+            for rel in [
+                "locks/confirmation.json",
+                "locks/history.json",
+                "scene/release.json",
+                "seals/old_blind_001.json",
+                "seals/old_eval_001.json",
+                "seals/sealed_001.json",
+                "seals/confirm_eval_001.json",
+            ]
+        ]
+        assert_chronology(*args)
+        args[2]["started"] = args[0]["utc"]
+        with self.assertRaises(ValueError):
+            assert_chronology(*args)
+
+    def test_receipt_signature(self):
+        from .seals import signature
+
+        q = "new2_07_h018"
+        frame = batch_data("room17")[0]["groups"][MAIN][q]
+        expected = load(E / "seals/sealed_001.json")["jobs"]["room17_AlexNet_V11_001"][
+            "signatures"
+        ][MAIN][q]
+        self.assertEqual(signature(frame), expected)
+        frame["selection_s"] = 100
+        self.assertEqual(signature(frame), expected)
+        frame["plans"]["B0"]["rank"] = 0
+        self.assertNotEqual(signature(frame), expected)
+
+
 if __name__ == "__main__":
     unittest.main()

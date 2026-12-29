@@ -385,6 +385,131 @@ def numeric_case():
     save(fig, "anchor")
 
 
+def route():
+    """Plot separate denominators for truth coverage, five-view support and pose counts."""
+    from collections import Counter
+    from statistics import median
+
+    fig = plt.figure(figsize=(13.5, 6.3))
+    heading(
+        fig,
+        "同为零解，问题出在同一环节吗？",
+        "ICL 新路线  /  每段 10 张查询、50 对匹配。左侧为解封后的几何诊断，右侧为实际前五的求解结果。",
+    )
+    ax = fig.add_axes([0.12, 0.235, 0.375, 0.48])
+    right = fig.add_axes([0.59, 0.235, 0.31, 0.48])
+    pixel = {
+        r["subset"]: r
+        for r in table("asset_strata")
+        if r["batch"] == "route17" and r["field"] == "segment"
+    }
+    support = load(E / "scene/forensic_gallery.json")
+    bank = batch_data("route17")[0]["groups"][MAIN]
+    for i, seg in enumerate(sorted(pixel)):
+        q20 = float(pixel[seg]["q20_pixel"])
+        best = median(
+            max(r["a_surface_match_ratio"] for r in f["ratios"])
+            for f in support["records"][seg]
+        )
+        assert best == support["summary"][seg]["best_of_5_median"]
+        for h, x, color in ((-0.15, q20, BLUE), (0.15, best, GREEN)):
+            ax.barh(i + h, 100 * x, height=0.255, color=color)
+            ax.text(
+                100 * x + 1.5,
+                i + h,
+                f"{x:.2%}",
+                color=color,
+                ha="left",
+                va="center",
+                fontsize=10,
+                weight="bold",
+            )
+        counts = Counter(
+            r["status"]
+            for q, frame in bank.items()
+            if q.startswith(seg + "_")
+            for r in frame["five"]
+        )
+        solved = counts["SOLVED"]
+        missing = counts["INSUFFICIENT_MATCHES"]
+        total = 0
+        for num, color in (
+            (solved, GREEN),
+            (50 - solved - missing, GOLD),
+            (missing, GRAY),
+        ):
+            if num:
+                right.barh(i, num, left=total, height=0.59, color=color)
+                right.text(
+                    total + num / 2,
+                    i,
+                    str(num),
+                    color="white" if color == GREEN else INK,
+                    weight="bold",
+                    va="center",
+                    ha="center",
+                    fontsize=10,
+                )
+            total += num
+        assert total == sum(counts.values()) == 50
+        right.text(
+            54.5,
+            i,
+            pixel[seg]["solved"] + "/10",
+            ha="center",
+            va="center",
+            weight="bold",
+            color=GREEN if solved else RED,
+            clip_on=False,
+        )
+    for a, x, names, inks in [
+        (ax, 120, ["真值视角 Q20", "前五最佳共视"], [BLUE, GREEN]),
+        (right, 50, ["求解成功", "几何未过", "匹配不足"], [GREEN, GOLD, GRAY]),
+    ]:
+        a.set_xlim(0, x)
+        a.set_ylim(3.57, -0.57)
+        a.set_yticks(range(4), sorted(pixel) if a is ax else [""] * 4)
+        a.tick_params(length=0, pad=7)
+        a.spines["left"].set_visible(False)
+        a.legend(
+            handles=[Patch(color=c, label=t) for t, c in zip(names, inks)],
+            loc="lower left",
+            bbox_to_anchor=(-0.035, 1.025),
+            frameon=False,
+            ncol=len(names),
+            fontsize=10,
+            columnspacing=1.15,
+        )
+    ax.set_xticks(range(0, 101, 20))
+    ax.xaxis.set_major_formatter(PercentFormatter(100))
+    right.text(
+        54.5,
+        -0.79,
+        "有解帧",
+        va="bottom",
+        ha="center",
+        color=FAINT,
+        size=10,
+        clip_on=False,
+    )
+    fig.text(
+        0.052,
+        0.096,
+        "new1 的网格覆盖较高，但前五最佳参考的共视中位数只有 25.65%。new3 的共视达到 71.65%，仍没有一个位姿通过。",
+        weight="bold",
+        color=INK,
+        fontsize=11,
+    )
+    fig.text(
+        0.052,
+        0.037,
+        "Q20 按 W 有效像素合计。共视按 20 px 采样，对照参考光轴深度，差值 ≤5 cm。逐帧取前五最大值，再取段中位数。",
+        size=10,
+        color=FAINT,
+    )
+    save(fig, "route")
+
+
 if __name__ == "__main__":
     index = {
         (r["batch"], r["tag"], r["strategy"]): r
@@ -394,3 +519,4 @@ if __name__ == "__main__":
     loss(index)
     risk(index)
     numeric_case()
+    route()

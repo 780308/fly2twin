@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fly2Twin 第 17 阶段图证审查</title>
+<style>
+:root{color-scheme:light;--paper:#edf2f5;--ink:#172936;--muted:#536575;--line:#d6e0e6;--teal:#08796b;--brown:#8c4812;--red:#9f382c;--card:#fff}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.55 system-ui,"Noto Sans CJK SC","Microsoft YaHei",sans-serif}
+header{background:#182d3e;color:#fff;padding:24px max(22px,calc((100vw - 1430px)/2));border-bottom:5px solid #48b3a6;display:flex;justify-content:space-between;align-items:flex-end;gap:30px}
+header p{margin:0 0 2px;color:#bed1db;font-size:.86rem;letter-spacing:.08em}h1{margin:0;font-size:clamp(1.6rem,3vw,2.45rem);line-height:1.14}a{color:var(--teal)}header a{color:#eafaf7;text-decoration:none;border:1px solid #648497;padding:8px 12px;border-radius:7px;white-space:nowrap}
+main{max-width:1474px;margin:auto;padding:16px 22px 30px}button,select{font:inherit;color:inherit;min-height:37px;border:1px solid #a8bac7;background:white;border-radius:6px}button{cursor:pointer;padding:6px 10px}select{padding:6px 25px 6px 9px;width:100%;max-width:100%}
+button:hover,header a:hover{border-color:var(--teal);background:#e5f4ef;color:#184239}select:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid #1f877c;outline-offset:2px}
+.filters{display:grid;grid-template-columns:minmax(145px,1.15fr) minmax(145px,1fr) minmax(210px,1.24fr) minmax(180px,1.25fr);gap:12px;margin-bottom:15px}
+.filters label{min-width:0;font-size:.82rem;font-weight:700;color:#42576a;display:block}.filters label select{margin-top:4px;font-weight:550;font-size:.9rem}
+.nav{display:grid;grid-template-columns:36px minmax(0,1fr) 36px;gap:5px;margin-top:4px}.nav select{margin-top:0}.nav button{padding:0}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:9px;margin:0 0 15px;padding:12px 14px}
+.compare{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.result{border:1px solid var(--line);border-radius:6px;padding:8px 10px;background:#f6f9fa;display:flex;flex-wrap:wrap;gap:5px 10px;align-items:center;min-width:0}
+.result strong{font-size:.92rem}.result button{min-height:27px;line-height:1.2;font-size:.83rem;padding:3px 8px}.result small{font-size:.79rem;color:var(--muted)}
+#queryTitle{margin:0 0 7px;font-size:1.12rem}#summaryMsg{padding:6px 0 0;color:var(--muted);font-size:.84rem}
+.images{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px}.images figure{margin:0;min-width:0}.images figcaption{font-weight:700;font-size:.89rem;margin-bottom:4px}
+.imagebox{background:#1b2934;border:1px solid #2c4559;border-radius:7px;aspect-ratio:4/3;overflow:hidden;display:grid;place-items:center;color:#d9e8eb;text-align:center;padding:0}
+.imagebox img{display:block;width:100%;height:100%;object-fit:contain;cursor:zoom-in}.imagebox.has{padding:0}.imagebox span{max-width:18em;padding:10px}
+.legend{display:flex;gap:12px;flex-wrap:wrap;margin:9px 0 0;font-size:.79rem;color:var(--muted)}.swatch{width:.74em;height:.74em;display:inline-block;margin-right:4px;border-radius:2px}.swatch.keep{background:#46caae}.swatch.exclude{background:#f4a156}.swatch.lost{background:#233543}
+.legend .gradient{display:inline-block;width:65px;height:.7em;background:linear-gradient(90deg,#130d2d,#a8327b,#f36d55,#fcfdbf);border-radius:3px;margin-right:5px}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(300px,0.43fr);gap:15px}.split .panel{margin-bottom:0;min-width:0}.panel h2{margin:0 0 7px;font-size:1.03rem}.tablebox{overflow:auto}
+table{width:100%;border-collapse:collapse;text-align:left;font-size:.84rem;font-variant-numeric:tabular-nums}td,th{padding:6px 7px;border-bottom:1px solid var(--line);white-space:nowrap}thead th{color:#4c6070;font-weight:650}tbody tr:last-child td{border-bottom:0}tr.current{background:#e4f5ef}tr button{min-height:30px;line-height:1.2;padding:4px 7px;font-weight:650}.marker{color:#265b65;background:#e2eef1;border-radius:3px;padding:0 3px;margin-left:3px;font-size:.74rem}
+.good{color:#116952;font-weight:700}.warn{color:#8c4812;font-weight:700}.bad{color:#a23f34;font-weight:700}.neutral{color:#5e6977}
+dl{display:grid;grid-template-columns:1fr auto;gap:4px 10px;margin:4px 0 0;font-size:.83rem}dt{color:#4b5e6d}dd{font-variant-numeric:tabular-nums;margin:0}#pose{margin-top:9px;color:#4b5e6d;font-size:.81rem}#pose pre{font-size:.77rem;overflow:auto;margin:3px 0 0}
+dialog{max-width:min(95vw,1000px);max-height:92vh;border:0;border-radius:8px;padding:10px;background:#182d3e;color:#fff}dialog::backdrop{background:#101b28bd}dialog img{display:block;max-width:90vw;max-height:78vh;object-fit:contain}dialog button{margin:0 0 6px}
+@media(max-width:930px){.filters{grid-template-columns:repeat(2,minmax(0,1fr))}.images{grid-template-columns:repeat(2,minmax(0,1fr))}.split{grid-template-columns:minmax(0,1fr)}.compare{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:520px){main{padding:10px 10px 24px}header{padding:15px 10px;align-items:flex-start;flex-direction:column;gap:7px}.filters{gap:6px}.compare{grid-template-columns:1fr}.images{gap:6px}.panel{padding:9px}}
+</style>
+</head>
+<body>
+<header><div><p>Fly2Twin · Phase 17</p><h1>位姿图证审查</h1></div><a href="review.mp4">播放无声核查短片</a></header>
+<main>
+<section class="filters" aria-label="查询筛选">
+<label>批次<select id="batch"></select></label>
+<label>条件<select id="condition"></select></label>
+<label>查询<div class="nav"><button id="prev" type="button" aria-label="上一个查询">‹</button><select id="query" aria-label="查询 ID"></select><button id="next" type="button" aria-label="下一个查询">›</button></div></label>
+<label>案例直达<select id="preset"><option value="">选择已核查案例</option></select></label>
+</section>
+<section class="panel" aria-label="策略结果"><h2 id="queryTitle"></h2><div class="compare" id="compare"></div><div id="summaryMsg" aria-live="polite"></div></section>
+<section class="panel" aria-label="候选图像">
+<div class="images" id="figures">
+<figure><figcaption>原始查询 RGB</figcaption><div id="original" class="imagebox"></div></figure>
+<figure><figcaption id="renderLabel">A 完整首交</figcaption><div id="render" class="imagebox"></div></figure>
+<figure><figcaption>共同窗与拟合排除</figcaption><div id="mask" class="imagebox"></div></figure>
+<figure><figcaption>V-held 保留窗误差</figcaption><div id="heat" class="imagebox"></div></figure>
+</div>
+<div class="legend"><span><i class="swatch keep"></i>保留窗</span><span><i class="swatch exclude"></i>拟合支持排除窗</span><span><i class="swatch lost"></i>共同核验前已排除</span><span><i class="gradient"></i>距离 0 → √2</span></div>
+</section>
+<div class="split">
+<section class="panel"><h2>固定前五候选</h2><div class="tablebox"><table><thead><tr><th scope="col">排序与参考</th><th scope="col">状态</th><th scope="col">匹配 / 内点</th><th scope="col">平移 / 旋转误差</th><th scope="col">V-held</th></tr></thead><tbody id="candidates"></tbody></table></div></section>
+<section class="panel"><h2 id="detailTitle">几何与覆盖</h2><dl id="details"></dl><details id="pose" hidden><summary>候选 OpenCV c2w</summary><pre></pre></details></section>
+</div>
+</main>
+<dialog id="zoom"><button type="button" id="closeZoom">关闭放大图</button><img id="fullImage" alt=""></dialog>
+<script src="data.js"></script>
+<script>
+'use strict';
+const store=window.PHASE17, el=id=>document.getElementById(id);
+if(!store){el('queryTitle').textContent='找不到同目录 data.js，无法载入审查包'; throw Error('Missing data.js');}
+const mainTag='AlexNet_V11_X', values={batch:'confirm',condition:mainTag,query:'new2_01_h018',rank:0};
+const status={
+ SOLVED:'已解', INSUFFICIENT_MATCHES:'匹配不足', INSUFFICIENT_DEPTH_MATCHES:'有效深度不足',
+ RANSAC_FAILED:'RANSAC 失败', INSUFFICIENT_RANSAC_INLIERS:'RANSAC 内点不足',
+ INSUFFICIENT_REFINED_INLIERS:'精化内点不足', NO_POSE:'无解', INSUFFICIENT_EVIDENCE:'证据不足',
+ NOT_TRIGGERED:'未触发单解核验', ABOVE_THRESHOLD:'超过阈值已拒绝', VERIFIED:'核验通过',
+ SELECTED:'已选', UNCALIBRATED:'未标定'
+};
+function fmt(v,d=3){return v==null?'—':Number(v).toFixed(d);}
+function counts(v){return v==null?'—':Number(v).toLocaleString('zh-CN');}
+function pct(a,b){return b?fmt(100*a/b,2)+'%':'—';}
+function rowError(v){return v?fmt(v.t*100,2)+' cm / '+fmt(v.r,2)+'°':'—';}
+function grade(v){return !v?['无返回','neutral']:v.severe?['严重错解','bad']:v.strict?['严格正确','good']:v.correct?['常规正确','good']:['错解','warn'];}
+function element(tag,text,cls){const n=document.createElement(tag);if(text!=null)n.textContent=text;if(cls)n.className=cls;return n;}
+function options(node,entries,value){node.replaceChildren(...entries.map(([k,v])=>new Option(v,k)));node.value=value;}
+function active(){return store.batches[values.batch].tags[values.condition][values.query];}
+function choose(rank){values.rank=rank;draw();}
+function loadSelectors(reset=false){
+ const batch=store.batches[values.batch];
+ if(!batch.tags[values.condition])values.condition=mainTag;
+ const queries=Object.keys(batch.tags[values.condition]);
+ if(!queries.includes(values.query))values.query=queries[0];
+ options(el('condition'),Object.entries(batch.tags).map(([k,v])=>[k,k+' · '+Object.keys(v).length+' 帧']),values.condition);
+ options(el('query'),queries.map(k=>[k,k]),values.query);
+ el('prev').disabled=queries[0]===values.query;
+ el('next').disabled=queries[queries.length-1]===values.query;
+ if(reset)values.rank=active().plans.B0.rank||1;
+ draw();
+}
+function picture(node,src,alt,placeholder){
+ node.replaceChildren();
+ if(src){
+  const i=element('img');i.alt=alt;i.src=src;i.tabIndex=0;i.setAttribute('role','button');
+  const zoom=()=>{el('fullImage').src=src;el('fullImage').alt=alt;el('zoom').showModal();};
+  i.onclick=zoom;i.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();zoom();}};
+  node.append(i);node.classList.add('has');
+ }else{node.classList.remove('has');node.append(element('span',placeholder));}
+}
+function draw(){
+ const frame=active(),p=frame.candidates[values.rank-1],a=frame.aw;
+ el('queryTitle').textContent=store.batches[values.batch].label+'  /  '+values.query;
+ el('compare').replaceChildren(...[['B0','B0 · 最多内点'],['V-held','V-held · 拟合区外核验'],['B/V-held','单解拒绝']].map(([k,title])=>{
+  const v=frame.plans[k],box=element('div',null,'result');box.append(element('strong',title));
+  if(v.rank){const button=element('button','#'+v.rank+' · '+rowError(v.truth));button.type='button';button.onclick=()=>choose(v.rank);box.append(button);}
+  const score=grade(v.truth);box.append(element('span',v.rejected?'主动拒绝':score[0],v.rejected?'warn':score[1]));
+  box.append(element('small',status[v.reason]||v.reason));return box;
+ }));
+ const solved=frame.candidates.filter(item=>item.status==='SOLVED').length;
+ el('summaryMsg').textContent=solved?('前五 '+solved+' 个有效解 · 当前候选 #'+p.rank+(p.scores?' · 点击图像放大':'')):
+  '前五均未形成有效解。仍可查看原始查询、五个求解原因和真值位姿覆盖。';
+ picture(el('original'),frame.image,'原始查询 '+values.query,'原始查询缺失');
+ el('renderLabel').textContent='A 完整首交 · #'+p.rank;
+ picture(el('render'),p.rgb,'A 首交，候选 '+p.rank,'候选未求得位姿，无重渲染');
+ picture(el('mask'),p.rgb?frame.mask:null,'共同窗和拟合支持排除','候选未求得位姿，无共同窗');
+ picture(el('heat'),p.heat,'保留窗描述子距离','候选未求得位姿，无窗口误差');
+ el('candidates').replaceChildren(...frame.candidates.map(v=>{
+  const tr=element('tr',null,v.rank===values.rank?'current':null);tr.dataset.rank=v.rank;const g=element('td');
+  const pick=element('button','#'+v.rank+' '+v.g);pick.type='button';pick.onclick=()=>choose(v.rank);pick.setAttribute('aria-pressed',String(v.rank===values.rank));g.append(pick);
+  if(v.b0)g.append(element('span','B0','marker'));if(v.winner)g.append(element('span','V-held','marker'));
+  const lab=grade(v.truth);
+  tr.append(g,element('td',v.truth?lab[0]:(status[v.status]||v.status),v.truth?lab[1]:'neutral'),
+   element('td',counts(v.matches)+' / '+counts(v.inliers)),element('td',rowError(v.truth)),
+   element('td',v.scores?fmt(v.scores['V-held'].d):'—'));
+  return tr;
+ }));
+ const d=p.scores, b=frame.plans['B/V-held'];
+ const info=d?[['A 有效首交',counts(p.visibility.pixels)+' / 307,200'],
+  ['深度边缘',counts(p.visibility.depth_edges)+' 像素'],
+  ['共同窗 / 覆盖格',counts(d['V-common'].n)+' / '+d['V-common'].cells],
+  ['保留窗 / 覆盖格',counts(d['V-held'].n)+' / '+d['V-held'].cells],
+  ['共同窗内排除',counts(d['V-common'].n-d['V-held'].n)],
+  ['核验第一、第二差距',fmt(frame.plans['V-held'].gap)],['单解阈值 τ',fmt(b.tau)],
+  ['重投影中位数',fmt(p.median_px,2)+' px']]:[['候选状态',status[p.status]||p.status],
+   ['有效深度对应',counts(p.depth)],['初始 RANSAC 内点',counts(p.ransac_inliers)]];
+ info.push(['真值同位 W / A 命中',counts(a.w_valid)+' / '+counts(a.a_valid)],
+   ['真值同位 Q5 / Q20',pct(a.q5_good,a.w_valid)+' / '+pct(a.q20_good,a.w_valid)]);
+ el('details').replaceChildren(...info.flatMap(([k,v])=>[element('dt',k),element('dd',v)]));
+ el('pose').hidden=!p.estimate_c2w;
+ el('pose').querySelector('pre').textContent=p.estimate_c2w?p.estimate_c2w.map(r=>r.map(v=>v.toFixed(6)).join(' ')).join('\n'):'';
+}
+options(el('batch'),Object.entries(store.batches).map(([k,v])=>[k,v.label]),values.batch);
+options(el('preset'),[['','选择已核查案例'],...store.presets.map((p,i)=>[String(i),p[3]])],'');
+for(const k of ['batch','condition','query'])el(k).onchange=e=>{values[k]=e.target.value;el('preset').value='';loadSelectors(true);};
+el('preset').onchange=e=>{const i=e.target.value;if(i==='')return;const [batch,condition,query]=store.presets[Number(i)];Object.assign(values,{batch,condition,query});el('batch').value=batch;loadSelectors(true);};
+function step(dx){const keys=Object.keys(store.batches[values.batch].tags[values.condition]);const q=keys[keys.indexOf(values.query)+dx];if(q){values.query=q;el('preset').value='';loadSelectors(true);}}
+el('prev').onclick=()=>step(-1);el('next').onclick=()=>step(1);el('closeZoom').onclick=()=>el('zoom').close();loadSelectors(true);
+</script>
+</body>
+</html>

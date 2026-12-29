@@ -1,4 +1,4 @@
-# 部署成本证据
+# 计时字段和统计口径
 
 `old/samples.json.gz` 收录三个旧数据运行的分段回执、逐对匹配和拟合、逐候选渲染和评分、逐查询检索、实际触发及文件大小。样本附服务器来源文件的 SHA-256。`old/summary.json` 展开各批和逐查询的分项。服务器仍保留完整回执、命令、模型、跟踪和输出。
 
@@ -23,7 +23,7 @@ python3 -B -m scripts.phase17.costs collect \
 - 逐帧分项按实际匿名映射重组，是已计时运算的分项和。批首加载、锁等待、读写和隔离启动保留在对应的批次墙钟，各工序的秒数采用包含关系，避免内外计时叠加。在线单策略逐帧端到端延迟需要专用运行的外层逐帧计时。
 - 配对预热样本排除实际执行顺序的第一对。SIFT 的特征缓存按查询和参考两侧分别记账，另报双侧均命中和任一侧首次计算的分布。检索预热去掉 AlexNet 的首个 8 帧批或 NetVLAD 的首帧。每候选渲染、共享打分、InLoc 和每个比较组均单列首项，再报其余项中位数和线性插值 P95。逐查询分项的统计分母来自实际进入该工序的查询。
 - 全算阶段和实际触发各有一份独立的匹配、求解、耗时和候选账。`fallback` 只给 X 无解的查询再配五对，`compare` 只给 X 有解的查询再配赢家机位一对。只有同机位两工具各自解出位姿才进入两视图渲染。触发墙钟含这一轮的重复读取和启动。净收益由配对效果表和这里的实际新增墙钟联合计算。
-- 内存取已测工人的最大 RSS，与 CUDA 匹配器的张量已分配和预留峰值分列。缓存字节是封存产物的逻辑大小，含各图库版本和研究渲染缓存。整机并发 RSS、显存和运行中磁盘峰值需另有连续采样。若要判断选定策略部署开销，后续可在同机同数据记录该策略的专用墙钟和逐帧时戳，并把第二工具真实触发采样保留在本口径。
+- 内存取已测工人的最大 RSS，与 CUDA 匹配器的张量已分配和预留峰值分列。缓存字节是封存产物的逻辑大小，含各图库版本和研究渲染缓存。整机并发 RSS、显存和运行中磁盘峰值需另有连续采样。专用运行另有连续采样，见下。
 
 ## 确认批与历史触发
 
@@ -39,3 +39,11 @@ python3 -B -m scripts.phase17.costs collect-old-triggers \
 python3 -B -m scripts.phase17.costs recheck study/phase17/evidence/costs/confirmation
 python3 -B -m scripts.phase17.costs recheck study/phase17/evidence/costs/old_triggers
 ```
+
+## 专用策略与计费
+
+- `dedicated_dev.json` 和 `dedicated_icl.json` 各含两轮单策略数据。第一轮正序、第二轮逆序，均为新进程及独立空输出目录。计时没有清除系统页缓存。每轮 B0 作同批参照。对应的 [trials.csv.gz](../tables/trials.csv.gz) 收录 26 行。外层 `total_s` 含父进程建子进程、核对输入及归档。内层 `cold_s` 对应 launch 包裹的隔离子进程，含图库重建和模型启动。`worker_s` 在工人内部计时。相互嵌套的时间不能相加。
+- `peak_summed_rss_mib` 和 `peak_allocated_disk_mib` 取约 200 ms 一次的观测最大值。父子进程 RSS 可能重复计共享内存，短峰可能漏采。CUDA 字段是匹配进程内 PyTorch 分配和预留峰值。GPU 共享，首轮与次轮的差不能都归给策略。
+- `med_component_s` 和 `p95_component_s` 来自交付字段 `component_s`，每帧计检索、匹配、筛选、PnP、记录到该帧的全距离渲染和打分，以及选解的分项和，40 帧按最近秩取 P95。它不能度量请求到响应的全链时延。详情中的 `first`、`warm` 按工序真实顺序划分，有自己的分母和线性插值 P95。
+- [priced.csv.gz](../tables/priced.csv.gz) 的三个计时范围必须分读。`actual_trigger_wall` 是完成实际第二工具调用的墙钟，`occupied_cells_only` 只累计几何计分，`open_plus_preprocess_plus_render_and_score` 按相同检索条件中所有 X 有效估计，累计场景重开与光线、全批 40 张共享查询预处理、重渲染和对应评分。V 计共享评分，InLoc 计其专有评分。共用预处理包含两套查询准备，未计入沙箱启动、写盘、组间比较与选解。三种计时范围均有明确分母，不能充当单策略独占耗时。所有每净增一帧的秒数仅在对应净增为正时给出，且收益均相对于同批同检索条件的 X B0。
+- `scripts.phase17.recheck` 同时检查 `samples.json.gz`、分项汇总和派生表。服务器可另用 `python3 -B -m scripts.phase17.analysis.trials --runtime "$R17"` 重读 26 个原件、26 个子作业和两个父作业的回执，并把 5,200 个候选、1,040 个下游响应逐条核对到归档。

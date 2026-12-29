@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "checks": {
+    "query_byte_equal": 200,
+    "candidate_lossless_rgb_equal": 530,
+    "candidate_rows": 1445,
+    "mask_or_heatmap_size_equal": 753
+  },
+  "files": 1486,
+  "bytes": 199952671,
+  "entry_sha256": {
+    "data.js": "103b49e41b1b64da211104a924d9045e5a0f535c2f036c0e0fd499c501c171c9",
+    "review.mp4": "f669538120ea9ff0ebe6674f57638f70ee9227d9f4d18ec5846bbb692ab75fd1",
+    "index.html": "aec939db5e94889997985888924050dab35292572902c250020742ec3a2b7933"
+  },
+  "parents": {
+    "integrity": "63e307494829c67628eae7eb63bb6c3c3b300b46b0f682ba623bfc334d7ed203",
+    "browser": "525acd6bf4485e67d778743f8284e9d560fd77fe20e114686cee54106b27cfdb",
+    "video": "24b88171ddd25519d75d06deb1226e135fa0c0a1c65736fe4b6742e1d905674b"
+  }
+}
