@@ -1,0 +1,277 @@
+{
+  "candidates": {
+    "AlexNet_V00_A_X": {
+      "N": 40,
+      "U": 40,
+      "R": 0,
+      "C": 0,
+      "wrong": 0,
+      "no_pose": 40,
+      "failed": 0,
+      "severe": 0,
+      "strict": 0,
+      "losses": [
+        0,
+        40,
+        0,
+        0
+      ],
+      "geometric1": 0,
+      "geometric5": 0,
+      "recall": {
+        "1": 0,
+        "5": 0,
+        "10": 12,
+        "20": 20,
+        "96": 40
+      },
+      "wrong_ids": [],
+      "severe_ids": [],
+      "mean_online_s": 0.32657111522348714,
+      "series_sha": "63473875e50029a655305cc66efe2801f260b1f964464516feef0782f15ace1b",
+      "summary_sha": "604592a03d37e555a18ce06237b8f023eff60df698d688f70ff86bdaf6f73893",
+      "eligible": false
+    },
+    "AlexNet_V11_A_X": {
+      "N": 40,
+      "U": 40,
+      "R": 38,
+      "C": 38,
+      "wrong": 2,
+      "no_pose": 0,
+      "failed": 0,
+      "severe": 0,
+      "strict": 15,
+      "losses": [
+        0,
+        2,
+        0,
+        38
+      ],
+      "geometric1": 15,
+      "geometric5": 40,
+      "recall": {
+        "1": 22,
+        "5": 38,
+        "10": 38,
+        "20": 38,
+        "96": 40
+      },
+      "wrong_ids": [
+        "confirm3_06_h018",
+        "confirm3_09_h018"
+      ],
+      "severe_ids": [],
+      "mean_online_s": 0.3111534563606255,
+      "series_sha": "af34f2bb31de698abedbcfb4b93f88f0fb92eb2d94da42fb042df543caa7dc56",
+      "summary_sha": "ec3230e05e55fdf7061824b58672f21828c2f7fc3df00b6014cd371e7a9136e2",
+      "eligible": false
+    },
+    "AlexNet_V10_A_X": {
+      "N": 40,
+      "U": 40,
+      "R": 23,
+      "C": 23,
+      "wrong": 0,
+      "no_pose": 17,
+      "failed": 0,
+      "severe": 0,
+      "strict": 14,
+      "losses": [
+        0,
+        17,
+        0,
+        23
+      ],
+      "geometric1": 6,
+      "geometric5": 26,
+      "recall": {
+        "1": 5,
+        "5": 23,
+        "10": 30,
+        "20": 37,
+        "96": 40
+      },
+      "wrong_ids": [],
+      "severe_ids": [],
+      "mean_online_s": 0.3058346335063106,
+      "series_sha": "eac287a06423e14ff5716cb26d7bc1ca16e178bd049be79a8d3ea970e0ea35f0",
+      "summary_sha": "ba3a6504957c359f5de7d36e3999b133f0cefb95802b8ecf750319281bf4901b",
+      "eligible": true
+    },
+    "AlexNet_V01_A_X": {
+      "N": 40,
+      "U": 40,
+      "R": 18,
+      "C": 18,
+      "wrong": 0,
+      "no_pose": 22,
+      "failed": 0,
+      "severe": 0,
+      "strict": 7,
+      "losses": [
+        0,
+        22,
+        0,
+        18
+      ],
+      "geometric1": 0,
+      "geometric5": 0,
+      "recall": {
+        "1": 9,
+        "5": 18,
+        "10": 20,
+        "20": 20,
+        "96": 40
+      },
+      "wrong_ids": [],
+      "severe_ids": [],
+      "mean_online_s": 0.3184953587173368,
+      "series_sha": "c35314597adeee36171cf8bc14ada19df7a8db24f2f968db31d507034bf93dca",
+      "summary_sha": "0058f95948e8b114006380b5836922a93d1f5d9507b8f8aa9c714210361a3f00",
+      "eligible": true
+    },
+    "NetVLAD_V00_A_X": {
+      "N": 40,
+      "U": 40,
+      "R": 39,
+      "C": 39,
+      "wrong": 0,
+      "no_pose": 1,
+      "failed": 0,
+      "severe": 0,
+      "strict": 19,
+      "losses": [
+        0,
+        1,
+        0,
+        39
+      ],
+      "geometric1": 3,
+      "geometric5": 13,
+      "recall": {
+        "1": 31,
+        "5": 39,
+        "10": 40,
+        "20": 40,
+        "96": 40
+      },
+      "wrong_ids": [],
+      "severe_ids": [],
+      "mean_online_s": 0.7741921216307674,
+      "series_sha": "14c9eeca85cb79922362008dd67ab3a1cca17935831920896a0ba00df8f99987",
+      "summary_sha": "ee2dfd6a330bb9943cb3ed29900baceea5ea0afb7a955e2d9666735b875997ee",
+      "eligible": true
+    },
+    "NetVLAD_V11_A_X": {
+      "N": 40,
+      "U": 40,
+      "R": 40,
+      "C": 40,
+      "wrong": 0,
+      "no_pose": 0,
+      "failed": 0,
+      "severe": 0,
+      "strict": 22,
+      "losses": [
+        0,
+        0,
+        0,
+        40
+      ],
+      "geometric1": 22,
+      "geometric5": 40,
+      "recall": {
+        "1": 23,
+        "5": 40,
+        "10": 40,
+        "20": 40,
+        "96": 40
+      },
+      "wrong_ids": [],
+      "severe_ids": [],
+      "mean_online_s": 0.7432046572488615,
+      "series_sha": "6fe5f470c576c90cf6fea6cbca576fe666ba5c3a2373111780779eea15f76861",
+      "summary_sha": "0a7dbcada16f7225ccb7a921274f14bbe10db321ae5c5e53cd358f7a9866893f",
+      "eligible": true
+    },
+    "NetVLAD_V10_A_X": {
+      "N": 40,
+      "U": 40,
+      "R": 40,
+      "C": 40,
+      "wrong": 0,
+      "no_pose": 0,
+      "failed": 0,
+      "severe": 0,
+      "strict": 20,
+      "losses": [
+        0,
+        0,
+        0,
+        40
+      ],
+      "geometric1": 19,
+      "geometric5": 38,
+      "recall": {
+        "1": 23,
+        "5": 40,
+        "10": 40,
+        "20": 40,
+        "96": 40
+      },
+      "wrong_ids": [],
+      "severe_ids": [],
+      "mean_online_s": 0.7552197575925675,
+      "series_sha": "939a833495469bb34755cca92f6beffd6f807d88409960b9715eb8f5f2cc1482",
+      "summary_sha": "6384c6d8e5391eb47e8f158bb78ca674d0419edad946418ca8467ecddd126eac",
+      "eligible": true
+    },
+    "NetVLAD_V01_A_X": {
+      "N": 40,
+      "U": 40,
+      "R": 40,
+      "C": 40,
+      "wrong": 0,
+      "no_pose": 0,
+      "failed": 0,
+      "severe": 0,
+      "strict": 19,
+      "losses": [
+        0,
+        0,
+        0,
+        40
+      ],
+      "geometric1": 7,
+      "geometric5": 17,
+      "recall": {
+        "1": 35,
+        "5": 40,
+        "10": 40,
+        "20": 40,
+        "96": 40
+      },
+      "wrong_ids": [],
+      "severe_ids": [],
+      "mean_online_s": 0.7443424884775595,
+      "series_sha": "06ed7b2945b6f1cc5422bd7b4a95cf22bb249ae96e7ba2e7d3ca9a020c4d7a20",
+      "summary_sha": "fbfba4d3127d729cd878c0e87be61e660fe314ebe6118e506cbf5c605b19830a",
+      "eligible": true
+    }
+  },
+  "priority": [
+    "NetVLAD_V11_A_X",
+    "NetVLAD_V10_A_X",
+    "NetVLAD_V01_A_X",
+    "NetVLAD_V00_A_X",
+    "AlexNet_V10_A_X",
+    "AlexNet_V01_A_X"
+  ],
+  "primary": "AlexNet_V11_A_X",
+  "extra": "NetVLAD_V11_A_X",
+  "reference": "AlexNet_V00_A_X",
+  "cost_basis": "measured batch query extraction + sort + five cached pair times; cold validation separate",
+  "dominant": "U-R",
+  "development_sha": "0ca7ae3ed1cd54219b014372ff0fe1c9b34efe7952c9cb16c38e8f3d8f92a85e"
+}
