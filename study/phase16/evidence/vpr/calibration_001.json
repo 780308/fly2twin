@@ -1,0 +1,247 @@
+{
+  "after_inverse_permutation_max_abs_diff": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "calibration_pngs": {
+    "b000_h140.png": "f4b70c20cadde6dd93cf8ed8700b7270380e2f273b1b97b6273df158204e8034",
+    "b001_h140.png": "2fb2e12d214ae7b3ecd042068fd08ce5bdf57b6cdac4a64ea0c5f5a9b996941f",
+    "b002_h140.png": "e16b64e6a240a0cdf37502c1c1eeaf0a462a2ae3968ecef2efd1b81fc4c9d31c",
+    "b003_h140.png": "bd95fa221261916c0442a65125955262c68a6f82faa60b77370b82704d13bd2f",
+    "b004_h140.png": "a72e11dd189cb6e54ea0a8256613f16e5658cd9babcdc4426ff76e2910352eb2",
+    "b005_h140.png": "67bc95eb81423dc7d972deca558df38b59560547888e0470dd370c7bdee8983b",
+    "b006_h140.png": "013bd64e146c4d103427923f3257fb9bf7d21e688f470afb2e9fa317a48f530b",
+    "b007_h140.png": "3f28dcb06e5568cd5effdbd1a602b6020074456cc9a11211c2774edc019a65ec"
+  },
+  "cases": [
+    {
+      "adapter_top5_id_by_query_without_cli_masks": {
+        "0": [
+          0,
+          4,
+          5,
+          1,
+          7
+        ],
+        "3": [
+          3,
+          7,
+          5,
+          1,
+          4
+        ],
+        "7": [
+          7,
+          3,
+          5,
+          1,
+          4
+        ]
+      },
+      "descriptor_abs_max": 0.0,
+      "filename_by_id": [
+        "cal_00.png",
+        "cal_01.png",
+        "cal_02.png",
+        "cal_03.png",
+        "cal_04.png",
+        "cal_05.png",
+        "cal_06.png",
+        "cal_07.png"
+      ],
+      "gallery_ids_in_array_order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "input_sha256": "4839e5f9d2fca204d0ed1f2da1e4e50d67d918330909ac286382e1119faf4fa5",
+      "l2_norm_abs_error_max": 1.1920928955078125e-07,
+      "network_socket_observed": false,
+      "official_top5_id_by_query": {
+        "0": [
+          4,
+          5,
+          1,
+          7,
+          3
+        ],
+        "3": [
+          7,
+          5,
+          1,
+          4,
+          0
+        ],
+        "7": [
+          3,
+          5,
+          1,
+          4,
+          0
+        ]
+      },
+      "output_sha256": "fac405703dfb40944933791668298224dd7c4344d44d4ac774b138bd4f37c2c1",
+      "query_seconds": [
+        0.4378742380067706,
+        0.4184168719802983,
+        0.43005809298483655
+      ],
+      "score_abs_max": 0.0,
+      "self_cosines": [
+        0.9999999403953552,
+        1.000000238418579,
+        1.0
+      ],
+      "timings": [
+        4.0453016820247285,
+        3.489004782983102,
+        1.2863849230052438,
+        0.0005763059889432043,
+        0.0
+      ],
+      "worker_max_rss_kib": 2337172
+    },
+    {
+      "adapter_top5_id_by_query_without_cli_masks": {
+        "0": [
+          0,
+          4,
+          5,
+          1,
+          7
+        ],
+        "3": [
+          3,
+          7,
+          5,
+          1,
+          4
+        ],
+        "7": [
+          7,
+          3,
+          5,
+          1,
+          4
+        ]
+      },
+      "descriptor_abs_max": 0.0,
+      "filename_by_id": [
+        "anon_05.png",
+        "anon_01.png",
+        "anon_07.png",
+        "anon_06.png",
+        "anon_02.png",
+        "anon_04.png",
+        "anon_03.png",
+        "anon_00.png"
+      ],
+      "gallery_ids_in_array_order": [
+        2,
+        0,
+        1,
+        3,
+        5,
+        7,
+        6,
+        4
+      ],
+      "input_sha256": "46fc2db0b12a42fbd2c10df297fd5907e3b326b3f02cde247fd22dd0cbef8610",
+      "l2_norm_abs_error_max": 1.1920928955078125e-07,
+      "network_socket_observed": false,
+      "official_top5_id_by_query": {
+        "0": [
+          4,
+          5,
+          1,
+          7,
+          3
+        ],
+        "3": [
+          7,
+          5,
+          1,
+          4,
+          0
+        ],
+        "7": [
+          3,
+          5,
+          1,
+          4,
+          0
+        ]
+      },
+      "output_sha256": "069901424e106d62cb8c118d5a965f243286adc95ca085d1b9db4879a5c77083",
+      "query_seconds": [
+        0.4406612119928468,
+        0.42123825100134127,
+        0.4195679910189938
+      ],
+      "score_abs_max": 0.0,
+      "self_cosines": [
+        0.9999999403953552,
+        1.000000238418579,
+        1.0
+      ],
+      "timings": [
+        4.0652935890248045,
+        3.515991389984265,
+        1.2815026470052544,
+        0.0006158250034786761,
+        0.0
+      ],
+      "worker_max_rss_kib": 2336464
+    }
+  ],
+  "checkpoint_sha256": "a67d9d897d3b7942f206478e3a22a4c4c9653172ae2447041d35f6cb278fdc67",
+  "h5py": "3.13.0",
+  "hloc_source_commit": "d61b6428484848b501c59c39b903a0fd9552b4bf",
+  "hloc_sources_sha256": {
+    "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "hloc/extract_features.py": "887b7494426e37fe74f44b4576480e46b90a260188f150a6f972d88d86ab2027",
+    "hloc/extractors/netvlad.py": "0ba742d2e9378fc3e5ef3b1f6390bd6b8eb5dc8248242a06ba6c1c9cbb51ee51",
+    "hloc/pairs_from_retrieval.py": "995c6d17afa33c371e315c58d5ab6a5ab045b92363075a9b3c2e0ef1c44d6f1a"
+  },
+  "numpy": "1.26.4",
+  "pycolmap": "4.2.1",
+  "query_ids": [
+    0,
+    3,
+    7
+  ],
+  "rgb_array_sha256": "83fd0f55db8d9354bd0f8bbcecf3169bab5eca872ef8b7b2c8a88a1dbd71bcb6",
+  "scipy": "1.15.3",
+  "seed": 16006,
+  "status": "PASS",
+  "torch": "2.7.0+cu128",
+  "torchvision": "0.22.0+cu128",
+  "toy_official_pairs": [
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      0,
+      3
+    ]
+  ],
+  "toy_stable_unmasked_top5": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "worker_sha256": "12e0e3e6546c47f0eb11d125e37812d3520488de1519522952db5a5bbf172bfb"
+}

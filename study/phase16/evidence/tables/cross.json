@@ -1,0 +1,175 @@
+{
+  "run": "cross_001",
+  "seal": "bc0c849eff0e3293bd515898b48457b777c21e8a6d06b02b991fd61da0651a3e",
+  "fields": [
+    "correct",
+    "wrong",
+    "no_pose",
+    "strict",
+    "severe"
+  ],
+  "values": {
+    "WAA_X": [
+      29,
+      2,
+      9,
+      11,
+      0
+    ],
+    "WAA_SIFT": [
+      36,
+      0,
+      4,
+      30,
+      0
+    ],
+    "WWW_X": [
+      40,
+      0,
+      0,
+      29,
+      0
+    ],
+    "WWW_SIFT": [
+      40,
+      0,
+      0,
+      40,
+      0
+    ],
+    "AWW_X": [
+      0,
+      0,
+      40,
+      0,
+      0
+    ],
+    "AWW_SIFT": [
+      15,
+      1,
+      24,
+      4,
+      1
+    ],
+    "AAA_X": [
+      0,
+      0,
+      40,
+      0,
+      0
+    ],
+    "AAA_SIFT": [
+      12,
+      0,
+      28,
+      6,
+      0
+    ]
+  },
+  "pilot": [
+    {
+      "kind": "X",
+      "q": "confirm0_00_h018",
+      "g": "g016_h018",
+      "rank": 2,
+      "t_m": 0.27980365180128797,
+      "angle_deg": 1.5271641099361255,
+      "state": "CORRECT"
+    },
+    {
+      "kind": "X",
+      "q": "confirm2_02_h018",
+      "g": null,
+      "rank": 0,
+      "t_m": null,
+      "angle_deg": null,
+      "state": "NO_POSE"
+    },
+    {
+      "kind": "SIFT",
+      "q": "confirm0_00_h018",
+      "g": "g016_h018",
+      "rank": 2,
+      "t_m": 0.07164437735635278,
+      "angle_deg": 0.3775490327804377,
+      "state": "CORRECT"
+    },
+    {
+      "kind": "SIFT",
+      "q": "confirm2_02_h018",
+      "g": null,
+      "rank": 0,
+      "t_m": null,
+      "angle_deg": null,
+      "state": "NO_POSE"
+    }
+  ],
+  "comparisons": {
+    "WAA_X": {
+      "new": 200,
+      "rank": "W",
+      "local_rgb": "A",
+      "depth": "A"
+    },
+    "WAA_SIFT": {
+      "new": 200,
+      "rank": "W",
+      "local_rgb": "A",
+      "depth": "A"
+    },
+    "WWW_X": {
+      "identical": 200,
+      "chosen": 40,
+      "historical": "W_X",
+      "mode": "native",
+      "rank": "W",
+      "local_rgb": "W",
+      "depth": "W"
+    },
+    "WWW_SIFT": {
+      "identical": 200,
+      "chosen": 40,
+      "historical": "W_SIFT",
+      "mode": "native",
+      "rank": "W",
+      "local_rgb": "W",
+      "depth": "W"
+    },
+    "AWW_X": {
+      "identical": 200,
+      "chosen": 40,
+      "historical": "Wfix_X",
+      "mode": "world",
+      "rank": "A",
+      "local_rgb": "W",
+      "depth": "W"
+    },
+    "AWW_SIFT": {
+      "identical": 200,
+      "chosen": 40,
+      "historical": "Wfix_SIFT",
+      "mode": "world",
+      "rank": "A",
+      "local_rgb": "W",
+      "depth": "W"
+    },
+    "AAA_X": {
+      "identical": 200,
+      "chosen": 40,
+      "historical": "M90_X",
+      "mode": "native",
+      "rank": "A",
+      "local_rgb": "A",
+      "depth": "A"
+    },
+    "AAA_SIFT": {
+      "identical": 200,
+      "chosen": 40,
+      "historical": "M90_SIFT",
+      "mode": "native",
+      "rank": "A",
+      "local_rgb": "A",
+      "depth": "A"
+    }
+  }
+}
