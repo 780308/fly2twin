@@ -66,6 +66,11 @@ def meta(name):
     return read(LOCK/(name+'.json'))
 
 
+@lru_cache(maxsize=1)
+def station_sources():
+    return read(S/'source_index.json.gz')
+
+
 def valid_pose(p):
     if len(p)!=4 or any(len(row)!=4 or not all(map(math.isfinite,row)) for row in p):
         return False
@@ -142,7 +147,7 @@ def check_order(b,key,o,q,g):
     desc,variant=data['descriptor'],data['variant']
     require(o['model']==meta('confirmation')['models'][desc],'wrong descriptor')
     active=data['active']
-    require(sorted(active+data['empty'])==sorted(g) and len(active)>=5,'empty image promoted')
+    require(sorted(active)==sorted(g) and data['empty']==[],'gallery eligibility changed')
     require(sorted(data['opaque_q'])==list(range(40)),'query permutation')
     perm=[sorted(g)[j] for j in data['opaque_g']]
     require(sorted(perm)==sorted(active),'gallery permutation')
@@ -150,6 +155,7 @@ def check_order(b,key,o,q,g):
         require(o['inputs']==meta('confirmation')['rank_rgb'][variant],('retrieval bytes',key))
     elif b['split']=='dev':
         require(desc=='AlexNet' and variant=='V00','ICL station intervention mixed with retrieval')
+        require(o['inputs']==station_sources()[key.split('/')[0]]['gallery']['rgb'],'wrong station gallery')
     elif 'deploy' in b:
         mapping={r['id']:r['retrieval_rgb_sha256'][variant] for r in b['deploy']['gallery']['frames']}
         require(o['inputs']==mapping,'ICL gallery variant changed')
@@ -172,6 +178,11 @@ def validate_bank(b,part,g):
     if b['scene']=='room':
         original=meta('confirmation')['local'][local]
         require(all(original[k][i]==v for k,files in source.items() for i,v in files.items()),'RGB/z switch')
+    elif b['split']=='dev':
+        ref=station_sources()[local]
+        require(ref['camera_sha']==b['cameras'] and
+                all(ref['gallery'][k][i]==v for k,files in source.items() for i,v in files.items()),
+                'station local inputs differ from reopened scene')
     if b['scene']=='icl' and (local=='A' or 'icl_'+local in meta('inputs')):
         source_name='icl_'+local
         for key,ext in [('rgb','.png'),('z','.npy')]:
@@ -363,6 +374,12 @@ def check_budget(include18):
             require(not (low&withheld) and len(low)==len(lists[group])==number,group)
             expected=[r['low' if r['site'] in low else 'high']['id'] for r in pool]
             require(expected==ids and len(set(ids))==len(ids)==362,'input sequence '+group)
+            ref=station_sources()[group]
+            pool_hash=meta('inputs')['icl_build']['sha256']
+            paths=[key+'/'+i+'.png' for i in ids for key in ('rgb','depth')]
+            require(ref['membership']==fingerprint(ids) and
+                    ref['sources_sha']==fingerprint({k:pool_hash[k] for k in paths}),
+                    ('station sources',group))
             require(acquired[group]==[i for i in ids if i in scouts]+[i for i in ids if i not in scouts],
                     'scout ordering '+group)
             require(len(scouts.intersection(ids))==72 and sum(i.endswith('_h140') for i in ids)-72==
@@ -452,6 +469,8 @@ def check_locks():
     development=meta('development')
     spec=meta('confirmation')
     require(digest(P/'protocol.md')==development['protocol'],'development protocol changed')
+    require(all(spec[name]==digest(LOCK/(name+'.json')) for name in ('development','nomination')),
+            'pre-confirmation record changed')
     require(fingerprint(meta('inputs'))==development['inputs'],'development parent inventory')
     for name,h in spec['release']['sources'].items():
         require(digest(REPO/name)==h,'confirmation source changed: '+name)
@@ -483,12 +502,14 @@ def load_run(name,index):
 
 
 def recheck(index):
+    from .audit_stations import verify as station_scores
     check_locks()
     required={'confirm_001','dev_001','localize_001','direct00_001','direct11_001',
               'repeat00_001','repeat11_001','repeatNet00_001','repeatNet11_001',
               'regAlex00_001','regAlex11_001','regNet00_001','regNet11_001'}
-    require(set(index) in (required,required|{'low18_001'}),'missing experiment')
-    selection=check_budget('low18_001' in index)
+    require(set(index)==required|{'low18_001'},'missing experiment')
+    selection=check_budget(True)
+    trials=station_scores()
     byrun={}
     counts=[]
     for name in index:
@@ -515,6 +536,7 @@ def recheck(index):
     total=sum(len(x) for x in byrun.values())
     print('PASS',total,'conditions,',total*40,'query records,',sum(counts),'unique exhaustive pairs')
     print('PASS',len(selection),'rosters × 362 stations, 72 fixed scouts')
+    print('PASS',trials,'quota scores, 36/18 task-off, high/low pixel denominators')
     for split in ('dev_001','confirm_001'):
         for desc in ('AlexNet','NetVLAD'):
             for v in ('V00','V11'):

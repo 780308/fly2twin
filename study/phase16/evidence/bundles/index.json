@@ -143,6 +143,17 @@
       "orders": 1,
       "banks": 2,
       "pairs": 400
+    },
+    "low18_001": {
+      "scene": "icl",
+      "split": "dev",
+      "path": "low18_001.json.gz",
+      "sha256": "a0d46633c7b9f747e354e1061011962cddf920af8ce602b772b34cb616048ab9",
+      "bytes": 447461,
+      "series": 6,
+      "orders": 4,
+      "banks": 3,
+      "pairs": 749
     }
   }
 }

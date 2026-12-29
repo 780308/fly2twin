@@ -95,11 +95,11 @@ def quota(src,scout_ids):
                 rounds=108,changed_each_side=len(set(picks['GQ36'])-set(picks['TQ36'])))
 
 
-def verify_group(g,build,truth,cameras):
+def verify_group(g,build,truth,cameras,run="localize_001",budget=36):
     src=rows(SRC/'manifest.json')
     input_folder=build/'inputs'/g
     roster=rows(input_folder/'manifest.json')
-    assert len(roster)==len({r['site'] for r in roster.values()})==362 and sum(k.endswith('h018') for k in roster)==36
+    assert len(roster)==len({r['site'] for r in roster.values()})==362 and sum(k.endswith('h018') for k in roster)==budget
     digest=read(EVIDENCE/'locks/inputs.json')['icl_build']['sha256']
     for k,r in roster.items():
         assert r['c2w']==src[k]['c2w']
@@ -126,7 +126,7 @@ def verify_group(g,build,truth,cameras):
                'missing':int((valid & ~valid_rec).sum()),'paired':int(both.sum())}
         assert all(int(checks[name][k])==v for k,v in items.items())
         q20[name.rsplit('_',1)[1]].append(items['good']/original_n)
-    root=R/'icl/localize_001'
+    root=R/'icl'/run
     ranking(root/g/'rank',Q,local,sorted(truth),sorted(cameras))
     solutions=root/g/'X'
     idx=read(solutions/'match/index.json')

@@ -11,19 +11,22 @@ from .permissions import anonymous
 from .series import ICL, evaluate, ranking, records
 
 
-def verify_sparse(path,query,local,cameras,bank,ranks):
+def verify_sparse(path,query,local,cameras,bank,ranks,extra_ranks=None):
     idx=read(path/'match/index.json')
     with np.load(path/'match/matches.npz',allow_pickle=False) as archive:
         pp,counts,chosen=[archive[k] for k in ('points','counts','slots')]
     b=read(path/'solve/pairs.json')
     queries=idx['q']
     gs=idx['g']
-    names=[(q,g) for q in sorted(ranks) for g in ranks[q][:5]]
-    assert len(b)==len(names)==len(set(names))==200
-    assert len(idx['pairs'])==200 and len(chosen)==len(counts)==200
+    lists=(ranks,extra_ranks) if extra_ranks is not None else (ranks,)
+    for orders in lists:
+        assert set(orders)==set(ranks) and all(len(v)>=5 and len(set(v[:5]))==5 for v in orders.values())
+    names=[(q,g) for q in sorted(ranks) for g in dict.fromkeys(ranks[q][:5]+(extra_ranks[q][:5] if extra_ranks else []))]
+    assert len(b)==len(names)==len(set(names))
+    assert len(idx['pairs'])==len(chosen)==len(counts)==len(names)
     pairs=np.asarray([(queries.index(q),gs.index(g)) for q,g in names])
     perm=np.asarray(idx['order'])
-    assert sorted(perm.tolist())==list(range(200)) and np.array_equal(pairs[perm],idx['opaque'])
+    assert sorted(perm.tolist())==list(range(len(names))) and np.array_equal(pairs[perm],idx['opaque'])
     matchsha=anonymous(path/'match/pixels',(np.stack([rgb(query,q) for q in queries]),
                        np.stack([rgb(local,g) for g in gs]),pairs[perm]))
     depths=np.stack([z(local,g) for g in gs])
@@ -45,7 +48,7 @@ def verify_sparse(path,query,local,cameras,bank,ranks):
             for name,v in cand.items():
                 if name not in ('match_s','filter_s','pnp_s'):
                     assert v==other[name],(key,name)
-    return dict(n=200,match_input_sha=matchsha,pnp_input_sha=solve_sha)
+    return dict(n=len(names),match_input_sha=matchsha,pnp_input_sha=solve_sha)
 
 
 def analyze(scene,run):
