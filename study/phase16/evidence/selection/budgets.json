@@ -1,0 +1,260 @@
+{
+  "T36": {
+    "scout_high": 72,
+    "additional_high": 254,
+    "additional_low": 36,
+    "total": 362,
+    "height_switches": 68,
+    "straight_xy_m": 27.814831788402362,
+    "unique_low_bases": 36,
+    "nearest_low_base_m_quantiles_min_q25_median_q75_max": [
+      0.04999999999999982,
+      0.04999999999999982,
+      0.050000000000000044,
+      0.07071067811865454,
+      0.25
+    ],
+    "mean_low_neighbours_within_0p10m": 2.111111111111111,
+    "low_optical_yaw_deg": {
+      "0": 9,
+      "45": 7,
+      "90": 10,
+      "135": 5,
+      "315": 5
+    },
+    "low_stratum": {
+      "island_a3": 3,
+      "main0_a0": 2,
+      "main0_a1": 4,
+      "main0_a2": 7,
+      "main0_a3": 1,
+      "main1_a0": 1,
+      "main1_a1": 1,
+      "main1_a2": 2,
+      "main1_a7": 1,
+      "main2_a0": 4,
+      "main2_a7": 2,
+      "main3_a0": 2,
+      "main3_a1": 2,
+      "main3_a2": 1,
+      "main3_a3": 1,
+      "main3_a7": 2
+    }
+  },
+  "T36_directed": {
+    "scout_high": 72,
+    "additional_high": 254,
+    "additional_low": 36,
+    "total": 362,
+    "height_switches": 66,
+    "straight_xy_m": 27.814831788402362,
+    "unique_low_bases": 36,
+    "nearest_low_base_m_quantiles_min_q25_median_q75_max": [
+      0.04999999999999982,
+      0.04999999999999982,
+      0.050000000000000044,
+      0.07071067811865465,
+      0.25
+    ],
+    "mean_low_neighbours_within_0p10m": 2.111111111111111,
+    "low_optical_yaw_deg": {
+      "0": 9,
+      "45": 5,
+      "90": 9,
+      "135": 5,
+      "225": 3,
+      "315": 5
+    },
+    "low_stratum": {
+      "island_a3": 3,
+      "main0_a0": 2,
+      "main0_a1": 4,
+      "main0_a2": 7,
+      "main0_a3": 1,
+      "main1_a0": 1,
+      "main1_a1": 1,
+      "main1_a2": 2,
+      "main1_a7": 1,
+      "main2_a0": 4,
+      "main2_a7": 2,
+      "main3_a0": 2,
+      "main3_a3": 1,
+      "main3_a5": 3,
+      "main3_a7": 2
+    }
+  },
+  "T36_random_13": {
+    "scout_high": 72,
+    "additional_high": 254,
+    "additional_low": 36,
+    "total": 362,
+    "height_switches": 70,
+    "straight_xy_m": 27.814831788402362,
+    "unique_low_bases": 36,
+    "nearest_low_base_m_quantiles_min_q25_median_q75_max": [
+      0.04999999999999982,
+      0.04999999999999982,
+      0.050000000000000155,
+      0.07071067811865482,
+      0.25
+    ],
+    "mean_low_neighbours_within_0p10m": 1.7777777777777777,
+    "low_optical_yaw_deg": {
+      "0": 9,
+      "45": 6,
+      "90": 10,
+      "135": 5,
+      "180": 1,
+      "315": 5
+    },
+    "low_stratum": {
+      "island_a3": 3,
+      "main0_a0": 2,
+      "main0_a1": 4,
+      "main0_a2": 7,
+      "main0_a3": 1,
+      "main1_a0": 1,
+      "main1_a1": 1,
+      "main1_a2": 2,
+      "main1_a7": 1,
+      "main2_a0": 4,
+      "main2_a7": 2,
+      "main3_a0": 2,
+      "main3_a1": 1,
+      "main3_a2": 1,
+      "main3_a3": 1,
+      "main3_a4": 1,
+      "main3_a7": 2
+    }
+  },
+  "T36_random_37": {
+    "scout_high": 72,
+    "additional_high": 254,
+    "additional_low": 36,
+    "total": 362,
+    "height_switches": 70,
+    "straight_xy_m": 27.814831788402362,
+    "unique_low_bases": 36,
+    "nearest_low_base_m_quantiles_min_q25_median_q75_max": [
+      0.04999999999999982,
+      0.04999999999999982,
+      0.050000000000000044,
+      0.0707106781186547,
+      0.25
+    ],
+    "mean_low_neighbours_within_0p10m": 2.0555555555555554,
+    "low_optical_yaw_deg": {
+      "0": 10,
+      "45": 6,
+      "90": 9,
+      "135": 5,
+      "270": 1,
+      "315": 5
+    },
+    "low_stratum": {
+      "island_a3": 3,
+      "main0_a0": 3,
+      "main0_a1": 4,
+      "main0_a2": 7,
+      "main0_a3": 1,
+      "main1_a0": 1,
+      "main1_a1": 1,
+      "main1_a2": 2,
+      "main1_a7": 1,
+      "main2_a0": 4,
+      "main2_a1": 1,
+      "main2_a6": 1,
+      "main2_a7": 2,
+      "main3_a0": 2,
+      "main3_a3": 1,
+      "main3_a7": 2
+    }
+  },
+  "T36_random_73": {
+    "scout_high": 72,
+    "additional_high": 254,
+    "additional_low": 36,
+    "total": 362,
+    "height_switches": 70,
+    "straight_xy_m": 27.814831788402362,
+    "unique_low_bases": 36,
+    "nearest_low_base_m_quantiles_min_q25_median_q75_max": [
+      0.04999999999999982,
+      0.04999999999999982,
+      0.050000000000000044,
+      0.0707106781186547,
+      0.25
+    ],
+    "mean_low_neighbours_within_0p10m": 1.9444444444444444,
+    "low_optical_yaw_deg": {
+      "0": 9,
+      "45": 7,
+      "90": 9,
+      "135": 5,
+      "180": 1,
+      "315": 5
+    },
+    "low_stratum": {
+      "island_a3": 3,
+      "main0_a0": 2,
+      "main0_a1": 4,
+      "main0_a2": 7,
+      "main0_a3": 1,
+      "main1_a0": 1,
+      "main1_a1": 1,
+      "main1_a2": 2,
+      "main1_a7": 1,
+      "main2_a0": 4,
+      "main2_a1": 1,
+      "main2_a7": 2,
+      "main3_a0": 2,
+      "main3_a1": 1,
+      "main3_a3": 1,
+      "main3_a4": 1,
+      "main3_a7": 2
+    }
+  },
+  "T36_direction": {
+    "scout_high": 72,
+    "additional_high": 254,
+    "additional_low": 36,
+    "total": 362,
+    "height_switches": 68,
+    "straight_xy_m": 27.814831788402362,
+    "unique_low_bases": 36,
+    "nearest_low_base_m_quantiles_min_q25_median_q75_max": [
+      0.04999999999999982,
+      0.04999999999999982,
+      0.050000000000000044,
+      0.07071067811865465,
+      0.25
+    ],
+    "mean_low_neighbours_within_0p10m": 2.111111111111111,
+    "low_optical_yaw_deg": {
+      "0": 9,
+      "45": 7,
+      "90": 9,
+      "135": 5,
+      "225": 1,
+      "315": 5
+    },
+    "low_stratum": {
+      "island_a3": 3,
+      "main0_a0": 2,
+      "main0_a1": 4,
+      "main0_a2": 7,
+      "main0_a3": 1,
+      "main1_a0": 1,
+      "main1_a1": 1,
+      "main1_a2": 2,
+      "main1_a7": 1,
+      "main2_a0": 4,
+      "main2_a7": 2,
+      "main3_a0": 2,
+      "main3_a1": 2,
+      "main3_a3": 1,
+      "main3_a5": 1,
+      "main3_a7": 2
+    }
+  }
+}
