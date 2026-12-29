@@ -1,0 +1,272 @@
+{
+  "utc": "2026-12-29T07:18:47+00:00",
+  "version": "7121d88b245a9a38bc27f3c4794e9106b71d833f",
+  "scene": "kings_hall",
+  "room_lock_sha256": "a40d6ff5918287f9d1b5bda8f1c82f2cfdcc87e2c378d0bf88e2cb3e1a64e919",
+  "groups_sha256": "77cbebd7c4cd2de589a3b492f9905007f5054c6f5d56db684eb588b5abba4a02",
+  "pilot_sha256": "a3b3ce5ab59805082ea97994c2ea9245f28d639175e6990d34b949f5ec2803c2",
+  "source_glb_sha256": "b14e29e17f5e31d86a1002eefd77b7d345b265006481739ae480a847e6623f56",
+  "files": {
+    "build.json": "4e6de541bb8b29e340356be713fe207963f6887ee47780268433407fcffa07a0",
+    "calibration.json": "5e7422ce8149ec3215cd654d300cc04d2d9d8d51c99915cb3ae78611674f88ce",
+    "confirm.json": "1089b4ceefc659eb812478c622a8fb51e6d7995bccfa69b158e791dacbc9d60f",
+    "confirm_high.json": "18129f461598761a5ea9cc7aa94a2a97c352b61af6b5558a4ef1162af9e4e0a9",
+    "confirm_low.json": "2e2d67a74162891c6871e717d00141371af960aab1d60b2c5c6155c4d6527b31",
+    "gallery_low.json": "7bafef2e82151c7f5f258e6085fa299d0c7583ac89d95f4b9ecc5b328bee27a0",
+    "geometry.json": "48aa23ee21c91038bf1e5b956bb1758d94d230b427ebf5886ca86e39b2b7727f",
+    "groups.json": "77cbebd7c4cd2de589a3b492f9905007f5054c6f5d56db684eb588b5abba4a02",
+    "scouts.json": "e1fccee8fb6b308f0a8e6a664111dd6f9abeac076fea68927cd6f4979d05116a"
+  },
+  "geometry": {
+    "build_sites": 362,
+    "gallery_low": 96,
+    "confirm_low": 40,
+    "confirm_high": 40,
+    "pilot_high": 72
+  },
+  "pilot_seed": 15072,
+  "strata_seeds": [
+    15036,
+    15090
+  ],
+  "preexisting": [
+    "calibration",
+    "lists",
+    "pilot",
+    "source"
+  ],
+  "allowed": {
+    "construction": {
+      "H": "77cbebd7c4cd2de589a3b492f9905007f5054c6f5d56db684eb588b5abba4a02",
+      "M36": "77cbebd7c4cd2de589a3b492f9905007f5054c6f5d56db684eb588b5abba4a02",
+      "M90": "77cbebd7c4cd2de589a3b492f9905007f5054c6f5d56db684eb588b5abba4a02"
+    },
+    "confirmation": {
+      "gallery_low": "7bafef2e82151c7f5f258e6085fa299d0c7583ac89d95f4b9ecc5b328bee27a0",
+      "confirm": "1089b4ceefc659eb812478c622a8fb51e6d7995bccfa69b158e791dacbc9d60f"
+    }
+  },
+  "expand": false,
+  "gates": [
+    false,
+    false
+  ],
+  "primary": "X",
+  "negative_results": {
+    "dev_T_minus_G": {
+      "delta_correct": -6,
+      "delta_wrong": 3,
+      "gains": [],
+      "losses": [
+        "dev2_08_h018",
+        "dev2_09_h018",
+        "dev3_00_h018",
+        "dev3_01_h018",
+        "dev3_02_h018",
+        "dev3_04_h018"
+      ],
+      "new_wrong": [
+        "dev2_08_h018",
+        "dev3_01_h018",
+        "dev3_02_h018"
+      ],
+      "gained_segments": [],
+      "more_sufficient": []
+    },
+    "sufficient_T_minus_G": -13,
+    "W_minus_A": {
+      "delta_correct": -2,
+      "delta_wrong": 0,
+      "gains": [],
+      "losses": [
+        "dev0_04_h018",
+        "dev1_03_h018"
+      ],
+      "new_wrong": [],
+      "gained_segments": [],
+      "more_sufficient": []
+    },
+    "quality": {
+      "M36": {
+        "sha256": "0c3883ce2e9574a1a3a4ce9884a1eca4c0d762f28c85139b8a5b8c6bad1b73cd",
+        "18": {
+          "reference": 12260244,
+          "good20": 11722201,
+          "missing": 485483,
+          "q20": 0.9561148212058422
+        },
+        "140": {
+          "reference": 12230507,
+          "good20": 12171063,
+          "missing": 33277,
+          "q20": 0.9951396945359665
+        }
+      },
+      "G36": {
+        "sha256": "1194b41863b7db9c8b38437e9f7e99e500f349aa142d5fc43feb1bc440e0b9c1",
+        "18": {
+          "reference": 12260244,
+          "good20": 12077770,
+          "missing": 128403,
+          "q20": 0.985116609424739
+        },
+        "140": {
+          "reference": 12230507,
+          "good20": 12166203,
+          "missing": 36307,
+          "q20": 0.9947423275257518
+        }
+      },
+      "T36": {
+        "sha256": "4fa531d5541441776a697dff0d72fab74da12279f77a91dfbe46f9d5c48732f6",
+        "18": {
+          "reference": 12260244,
+          "good20": 9277789,
+          "missing": 2931126,
+          "q20": 0.7567377125610224
+        },
+        "140": {
+          "reference": 12230507,
+          "good20": 12168644,
+          "missing": 33155,
+          "q20": 0.9949419104212115
+        }
+      },
+      "R36_13": {
+        "sha256": "3a02ed23808aaddeb1b1291860c2ddeb114e3c765a55f1d9bf62698589948d5c",
+        "18": {
+          "reference": 12260244,
+          "good20": 11978035,
+          "missing": 231694,
+          "q20": 0.9769817794817134
+        },
+        "140": {
+          "reference": 12230507,
+          "good20": 12170285,
+          "missing": 35559,
+          "q20": 0.9950760831092285
+        }
+      },
+      "R36_37": {
+        "sha256": "3c1f492f0ec123c100a857a8756ca3d015347eb4f5de85739e5d3aad876afba3",
+        "18": {
+          "reference": 12260244,
+          "good20": 11763173,
+          "missing": 446639,
+          "q20": 0.9594566796549889
+        },
+        "140": {
+          "reference": 12230507,
+          "good20": 12171110,
+          "missing": 34077,
+          "q20": 0.9951435373856538
+        }
+      },
+      "R36_73": {
+        "sha256": "6ef683b3ca95fde5386d698b227c21ed9b46cf38ba63dff4d67e3244db0b187c",
+        "18": {
+          "reference": 12260244,
+          "good20": 11696947,
+          "missing": 510898,
+          "q20": 0.9540549927065073
+        },
+        "140": {
+          "reference": 12230507,
+          "good20": 12170282,
+          "missing": 34988,
+          "q20": 0.9950758378209505
+        }
+      }
+    }
+  },
+  "first_ranking": "formal_001/confirm/rank/M90/ranks.json",
+  "reference_world": "opaque source first hit",
+  "arms": [
+    "H",
+    "M36",
+    "M90",
+    "W"
+  ],
+  "tool_pair": [
+    "SIFT",
+    "X"
+  ],
+  "effects": [
+    "E3-E4",
+    "E1-E2",
+    "E4-E2",
+    "E3-E1",
+    "(E4-E2)-(E3-E1)"
+  ],
+  "repeat": "M90 complete rebuild and E3/E4 on original M90 top five",
+  "equipment": {
+    "cpu": "Intel Core i9-14900K",
+    "gpu": "NVIDIA RTX PRO 6000 Blackwell Workstation Edition",
+    "memory_mib": 97887,
+    "driver": "580.142",
+    "python": "3.11.16",
+    "numpy": "1.26.4",
+    "opencv": "4.11.0",
+    "torch": "2.7.0+cu128",
+    "torchvision": "0.22.0+cu128",
+    "kornia": "0.8.2",
+    "kornia_rs": "0.1.14",
+    "open3d": "0.19.0"
+  },
+  "model_sha256": {
+    "alexnet": "7be5be791159472b1fbf3c69796f7cb30dca7ad8466c2df70058c37116cdee02",
+    "loftr_indoor": "d73c54720370ba0690cd477e38404a626e881292cc0be09a6801da0cc6f53198"
+  },
+  "sources": {
+    "scripts/phase10/display/layout.py": "2c3a62bd303cd9b5ddb5e1b965db90619dc159a78e0adaeb87f0230ec07807dc",
+    "scripts/phase12/appearance.py": "d88dc7857f8a58d1ad73dbfddc726f08f79858192ebc795d86679fcb03dee494",
+    "scripts/phase12/runner.py": "c6ca32181d159eef9a933372c6f78bd8f0960105bcbbb42e6e2d5ab0e6f31724",
+    "scripts/phase12/runtime.py": "ee5f77b7212022542a7ecd458e1fe53c42d998a99b6022137bf60e1e2c07e742",
+    "scripts/phase12/server.json": "c8abec52ae223bbbb8cf49bb23ac244dd7e1b93b811a4fad64826849e8738492",
+    "scripts/phase13/blind.py": "25e096091ba1796e331d94e02a8f4d1bf134de9a5e6b0b92e6fa359c2a5a18ce",
+    "scripts/phase13/inputs.py": "2d754efe1612784fc20c4873fd4d1866dc593e98e369e1850683035038815cf1",
+    "scripts/phase13/mesh.py": "146f05b9563b3b0458d200232ad46b4ce1e2c126695267dfc6d7240a49a42631",
+    "scripts/phase13/onboard.py": "538ab38c4f482b8929f576b3c44f7d9c50fb8b5fa3342e788f708e0031f71aaa",
+    "scripts/phase13/survey.py": "68f4525630bde6c096c38ec23f3086641919e9e9394d0fe4c828e3a56fd42232",
+    "scripts/phase14/construct.py": "0e67a37d36935dc6d6c37731a7fe1fdae3af894248b3058dee8a38357fba9905",
+    "scripts/phase14/jobs.py": "df0532a1446c0978068e4aa4273306add6de8d6fc0c330e88e14396fc9edf59e",
+    "scripts/phase14/localize/pnp.py": "280ee613678951245c76ebe74652de48b476eb6ab02bff8dce29748827c4b550",
+    "scripts/phase14/poses.py": "feb01073972c88504b63203bdbe8cf94d055cd0ee31934b4ee97a3a53ff1f621",
+    "scripts/phase14/quality.py": "f0a5383788acb976775b143ec50ed262027fe46423b3cdcbbe8ac163b58e8887",
+    "scripts/phase14/roster.py": "4fed23e909c4aee90fd9bf57f96e7a3ee1b7a2abed45ad593923f13da651f5de",
+    "scripts/phase14/sensor/scene.py": "195528fe12c422ff9a6be6bb8313fc0e224c564ae26784133344153369d92b97",
+    "scripts/phase15/anonymous.py": "427cee31f8633b1dc8b649af909c7e436c429700720c39978225bf01ac411d4f",
+    "scripts/phase15/bench.py": "4a39db2131aef6e70e1a595de4d201d98e25ebf4e5608df72100428d37f9d2f0",
+    "scripts/phase15/confirmation.py": "d0371fbf06452e220353ecfd21345951846b3aa3d2f0622eff584bfd5aa04797",
+    "scripts/phase15/decision.py": "1a87d5060e7d7e337505cfc4165f43ae774cae6fce29d2c0a90ddf98a597fe6e",
+    "scripts/phase15/expansion.py": "3077b99f55a9e31e26039b5409e8fd3d388b44992fb13a5d3a622ae33cb71bc7",
+    "scripts/phase15/geometry.py": "d094632bdb3a6e0644e8441206bf5689e45f9685e6a52912ddeb8065b658c8e0",
+    "scripts/phase15/ground.py": "92bc317354c53e044a951b5530b584a3553a12cbcfdff1c44d46b3e9fd30716e",
+    "scripts/phase15/intake.py": "62227f45a08d70ad9f95a5b2f39a61ba9f1938ce12a612e962da56b03fe77b0f",
+    "scripts/phase15/judge.py": "2003859e4bf823cec6d586952648f27e2544b6a9d9df6267872c202e557a4498",
+    "scripts/phase15/pixels.py": "e8526c02115b9abcbc4eab598534d541a40b2e427ff2255b5e7deb5c336e4c0b",
+    "scripts/phase15/release.py": "d262401861a14666a8e93deadedbc631407e5613d4079a450a9943c191905217",
+    "scripts/phase15/replay.py": "07deb965d0aaddc9d5426e0065c1ec63961948c58d58b751986406131df51619",
+    "scripts/phase15/room.py": "97d99de111320b8dca574f59dfaa19bcb7d87c8bae1c3b87072a2da8912532b6",
+    "scripts/phase15/room_build.py": "eae2ffbe98df45e962b995e124f45771234da72ad8a30809ff2b8ec7710341d7",
+    "scripts/phase15/room_geometry.py": "0e930c8ee72da75f5a90e05a07e8ad3132d0f41af839634d2dc539667658a0fd",
+    "scripts/phase15/room_quality.py": "0ecba9aaa0e78fa4f5b57c846bebd4a524a5722060eb0194fcd6155500c1aab2",
+    "scripts/phase15/room_sensor.py": "cfdea52ade562e4e16401131360ca1103cc2eb0337408231201af71c602504bd",
+    "scripts/phase15/solve.py": "8a4cde8ecacee4fcfb2aa3038effac9b6a6d8d34198640c514b287da6a217423",
+    "scripts/phase9/visual/input_data.py": "10adc84b555249844cf391db6e92dce9603eee9161931035dd286164d71d3050",
+    "study/phase15/evidence/locks/development.json": "9451d78b3db447c0156e720d4c9758bcd756c09aa6ff03d1a63569ba7c3f557b",
+    "study/phase15/evidence/locks/expansion.json": "d26b8adece940602d2ce7edfcabc63d94c01549c275f087276158d5f2058485f",
+    "study/phase15/evidence/locks/icl_selection.json": "65a131c9b778e9701e154ab97828e0299f832d373bd0fa8e27d7057da2a04b92",
+    "study/phase15/evidence/locks/primary.json": "c954338b101be0c03e1bcc9eb55b6c3e4e69150408fae36943aa8a9f087681dd",
+    "study/phase15/protocol.md": "031aeccb239b352a0bd9195fa44ab532b70a54007577cbc1aa554b7b75a23901"
+  },
+  "commands": [
+    "PYTHONPATH=../fly2twin_work/phase12_tum_real2sim_20261217/fixed/software/usd_python ../s20_work/method_baselines/environments/pgsr_r0/bin/python -B -m scripts.phase15.release construction",
+    "../s20_work/method_baselines/environments/pgsr_r0/bin/python -B -m scripts.phase15.ground --scene room --run build_001 --groups H M36 M90 --through build",
+    "PYTHONPATH=../fly2twin_work/phase12_tum_real2sim_20261217/fixed/software/usd_python ../s20_work/method_baselines/environments/pgsr_r0/bin/python -B -m scripts.phase15.release confirmation",
+    "../s20_work/method_baselines/environments/pgsr_r0/bin/python -B -m scripts.phase15.ground --scene room --run build_001 --groups H M36 M90",
+    "../s20_work/method_baselines/environments/pgsr_r0/bin/python -B -m scripts.phase15.bench confirm --scene room --split confirm --capture prep_001/capture_001 --run formal_001 --build build_001 --primary X",
+    "../s20_work/method_baselines/environments/pgsr_r0/bin/python -B -m scripts.phase15.ground --scene room --run rebuild_001 --groups M90",
+    "../s20_work/method_baselines/environments/pgsr_r0/bin/python -B -m scripts.phase15.bench repeat --scene room --split confirm --capture prep_001/capture_001 --run repeat_001 --build rebuild_001 --primary X"
+  ]
+}
