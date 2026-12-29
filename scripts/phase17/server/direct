@@ -1,0 +1,7 @@
+#!/bin/bash
+set -eu
+source "$(dirname "$0")/env"
+batch=$1; run=$2; shift 2
+mapfile -t args < <("$C" -B -c "from scripts.phase17.paths import inputs
+for k,v in inputs('$batch').items(): print('--'+k);print(v/'rgb' if k=='query' else v)")
+exec "$R/job" "$run" "$C" -B -m scripts.phase17.deploy "${args[@]}" --run "$run" "$@"

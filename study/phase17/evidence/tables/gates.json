@@ -1,0 +1,595 @@
+{
+  "A": "INSUFFICIENT_OPPORTUNITY",
+  "B": "INSUFFICIENT_EVIDENCE",
+  "C": {
+    "C/compare": false,
+    "C/fallback": false
+  },
+  "attribution": false,
+  "batches": {
+    "confirm": {
+      "A": {
+        "ablation_delta": {
+          "B-geo": 2,
+          "InLoc": -2,
+          "MeshLoc": -1,
+          "V-base": 0,
+          "V-common": 0,
+          "V-random": 0
+        },
+        "added_severe": 0,
+        "net": 2,
+        "opportunity": 4,
+        "opportunity_segments": 3,
+        "positive_segments": 2,
+        "regular_delta": 0,
+        "same_return": true,
+        "singles_changed": 0
+      },
+      "B": {
+        "blocked": 0,
+        "blocked_segments": 0,
+        "correct_single": 5,
+        "equal_return_errors": {
+          "B-geo": {
+            "severe": 0,
+            "wrong": 0
+          },
+          "InLoc": {
+            "severe": 0,
+            "wrong": 0
+          },
+          "V-all": {
+            "severe": 0,
+            "wrong": 0
+          },
+          "V-base": {
+            "severe": 0,
+            "wrong": 0
+          },
+          "V-common": {
+            "severe": 0,
+            "wrong": 0
+          },
+          "V-held": {
+            "severe": 0,
+            "wrong": 0
+          },
+          "V-random": {
+            "severe": 0,
+            "wrong": 0
+          },
+          "count": {
+            "severe": 0,
+            "wrong": 0
+          },
+          "fraction": {
+            "severe": 0,
+            "wrong": 0
+          },
+          "median": {
+            "severe": 0,
+            "wrong": 0
+          }
+        },
+        "exposed_segments": 0,
+        "false_reject": 0,
+        "inconclusive": 0,
+        "returned": 40,
+        "severe_single": 0
+      },
+      "C": {
+        "C/compare": {
+          "deltas": {
+            "SIFT": {
+              "correct": 0,
+              "new_severe": [],
+              "strict": 3
+            },
+            "X": {
+              "correct": 0,
+              "new_severe": [],
+              "strict": 2
+            },
+            "X_InLoc": {
+              "correct": 0,
+              "new_severe": [],
+              "strict": -2
+            }
+          },
+          "passes": false
+        },
+        "C/fallback": {
+          "deltas": {
+            "SIFT": {
+              "correct": 0,
+              "new_severe": [],
+              "strict": 1
+            },
+            "X": {
+              "correct": 0,
+              "new_severe": [],
+              "strict": 0
+            },
+            "X_InLoc": {
+              "correct": 0,
+              "new_severe": [],
+              "strict": -4
+            }
+          },
+          "passes": false
+        }
+      }
+    },
+    "dev": {
+      "A": {
+        "ablation_delta": {
+          "B-geo": 5,
+          "InLoc": -5,
+          "MeshLoc": -1,
+          "V-base": -1,
+          "V-common": 0,
+          "V-random": 0
+        },
+        "added_severe": 0,
+        "net": 6,
+        "opportunity": 12,
+        "opportunity_segments": 4,
+        "positive_segments": 3,
+        "regular_delta": 0,
+        "same_return": true,
+        "singles_changed": 0
+      },
+      "B": {
+        "blocked": 0,
+        "blocked_segments": 0,
+        "correct_single": 13,
+        "equal_return_errors": {
+          "B-geo": {
+            "severe": 0,
+            "wrong": 1
+          },
+          "InLoc": {
+            "severe": 0,
+            "wrong": 1
+          },
+          "V-all": {
+            "severe": 0,
+            "wrong": 1
+          },
+          "V-base": {
+            "severe": 0,
+            "wrong": 1
+          },
+          "V-common": {
+            "severe": 0,
+            "wrong": 1
+          },
+          "V-held": {
+            "severe": 0,
+            "wrong": 1
+          },
+          "V-random": {
+            "severe": 0,
+            "wrong": 1
+          },
+          "count": {
+            "severe": 0,
+            "wrong": 1
+          },
+          "fraction": {
+            "severe": 0,
+            "wrong": 1
+          },
+          "median": {
+            "severe": 0,
+            "wrong": 2
+          }
+        },
+        "exposed_segments": 0,
+        "false_reject": 0,
+        "inconclusive": 0,
+        "returned": 39,
+        "severe_single": 0
+      },
+      "C": {
+        "C/compare": {
+          "deltas": {
+            "SIFT": {
+              "correct": 0,
+              "new_severe": [],
+              "strict": -2
+            },
+            "X": {
+              "correct": 2,
+              "new_severe": [],
+              "strict": 18
+            },
+            "X_InLoc": {
+              "correct": 2,
+              "new_severe": [],
+              "strict": 7
+            }
+          },
+          "passes": false
+        },
+        "C/fallback": {
+          "deltas": {
+            "SIFT": {
+              "correct": -2,
+              "new_severe": [],
+              "strict": -20
+            },
+            "X": {
+              "correct": 0,
+              "new_severe": [],
+              "strict": 0
+            },
+            "X_InLoc": {
+              "correct": 0,
+              "new_severe": [],
+              "strict": -11
+            }
+          },
+          "passes": false
+        }
+      }
+    },
+    "icl": {
+      "A": {
+        "ablation_delta": {
+          "B-geo": -4,
+          "InLoc": -4,
+          "MeshLoc": -4,
+          "V-base": -3,
+          "V-common": -2,
+          "V-random": -2
+        },
+        "added_severe": 0,
+        "net": -4,
+        "opportunity": 0,
+        "opportunity_segments": 0,
+        "positive_segments": 0,
+        "regular_delta": 0,
+        "same_return": true,
+        "singles_changed": 0
+      },
+      "B": {
+        "blocked": 1,
+        "blocked_segments": 1,
+        "correct_single": 6,
+        "equal_return_errors": {
+          "B-geo": {
+            "severe": 0,
+            "wrong": 0
+          },
+          "InLoc": {
+            "severe": 0,
+            "wrong": 0
+          },
+          "V-all": {
+            "severe": 1,
+            "wrong": 1
+          },
+          "V-base": {
+            "severe": 0,
+            "wrong": 0
+          },
+          "V-common": {
+            "severe": 0,
+            "wrong": 0
+          },
+          "V-held": {
+            "severe": 0,
+            "wrong": 0
+          },
+          "V-random": {
+            "severe": 0,
+            "wrong": 0
+          },
+          "count": {
+            "severe": 0,
+            "wrong": 0
+          },
+          "fraction": {
+            "severe": 1,
+            "wrong": 1
+          },
+          "median": {
+            "severe": 0,
+            "wrong": 0
+          }
+        },
+        "exposed_segments": 1,
+        "false_reject": 0,
+        "inconclusive": 0,
+        "returned": 26,
+        "severe_single": 1
+      },
+      "C": {
+        "C/compare": {
+          "deltas": {
+            "SIFT": {
+              "correct": 16,
+              "new_severe": [
+                "confirm1_08_h018"
+              ],
+              "strict": 16
+            },
+            "X": {
+              "correct": 0,
+              "new_severe": [],
+              "strict": 0
+            },
+            "X_InLoc": {
+              "correct": 0,
+              "new_severe": [],
+              "strict": 0
+            }
+          },
+          "passes": false
+        },
+        "C/fallback": {
+          "deltas": {
+            "SIFT": {
+              "correct": 16,
+              "new_severe": [
+                "confirm1_08_h018"
+              ],
+              "strict": 16
+            },
+            "X": {
+              "correct": 0,
+              "new_severe": [],
+              "strict": 0
+            },
+            "X_InLoc": {
+              "correct": 0,
+              "new_severe": [],
+              "strict": 0
+            }
+          },
+          "passes": false
+        }
+      }
+    },
+    "room17": {
+      "A": {
+        "ablation_delta": {
+          "B-geo": 2,
+          "InLoc": -2,
+          "MeshLoc": 3,
+          "V-base": -1,
+          "V-common": -1,
+          "V-random": 1
+        },
+        "added_severe": 0,
+        "net": 2,
+        "opportunity": 6,
+        "opportunity_segments": 2,
+        "positive_segments": 1,
+        "regular_delta": 0,
+        "same_return": true,
+        "singles_changed": 0
+      },
+      "B": {
+        "blocked": 0,
+        "blocked_segments": 0,
+        "correct_single": 6,
+        "equal_return_errors": {
+          "B-geo": {
+            "severe": 0,
+            "wrong": 0
+          },
+          "InLoc": {
+            "severe": 0,
+            "wrong": 0
+          },
+          "V-all": {
+            "severe": 0,
+            "wrong": 0
+          },
+          "V-base": {
+            "severe": 0,
+            "wrong": 0
+          },
+          "V-common": {
+            "severe": 0,
+            "wrong": 0
+          },
+          "V-held": {
+            "severe": 0,
+            "wrong": 0
+          },
+          "V-random": {
+            "severe": 0,
+            "wrong": 0
+          },
+          "count": {
+            "severe": 0,
+            "wrong": 0
+          },
+          "fraction": {
+            "severe": 0,
+            "wrong": 0
+          },
+          "median": {
+            "severe": 0,
+            "wrong": 0
+          }
+        },
+        "exposed_segments": 0,
+        "false_reject": 0,
+        "inconclusive": 0,
+        "returned": 40,
+        "severe_single": 0
+      },
+      "C": {
+        "C/compare": {
+          "deltas": {
+            "SIFT": {
+              "correct": 19,
+              "new_severe": [],
+              "strict": 13
+            },
+            "X": {
+              "correct": 0,
+              "new_severe": [],
+              "strict": 2
+            },
+            "X_InLoc": {
+              "correct": 0,
+              "new_severe": [],
+              "strict": -2
+            }
+          },
+          "passes": false
+        },
+        "C/fallback": {
+          "deltas": {
+            "SIFT": {
+              "correct": 19,
+              "new_severe": [],
+              "strict": 11
+            },
+            "X": {
+              "correct": 0,
+              "new_severe": [],
+              "strict": 0
+            },
+            "X_InLoc": {
+              "correct": 0,
+              "new_severe": [],
+              "strict": -4
+            }
+          },
+          "passes": false
+        }
+      }
+    },
+    "route17": {
+      "A": {
+        "ablation_delta": {
+          "B-geo": 1,
+          "InLoc": 0,
+          "MeshLoc": 1,
+          "V-base": 0,
+          "V-common": 0,
+          "V-random": 1
+        },
+        "added_severe": 0,
+        "net": 1,
+        "opportunity": 2,
+        "opportunity_segments": 1,
+        "positive_segments": 1,
+        "regular_delta": 0,
+        "same_return": true,
+        "singles_changed": 0
+      },
+      "B": {
+        "blocked": 0,
+        "blocked_segments": 0,
+        "correct_single": 0,
+        "equal_return_errors": {
+          "B-geo": {
+            "severe": 0,
+            "wrong": 0
+          },
+          "InLoc": {
+            "severe": 0,
+            "wrong": 0
+          },
+          "V-all": {
+            "severe": 0,
+            "wrong": 0
+          },
+          "V-base": {
+            "severe": 0,
+            "wrong": 0
+          },
+          "V-common": {
+            "severe": 0,
+            "wrong": 0
+          },
+          "V-held": {
+            "severe": 0,
+            "wrong": 0
+          },
+          "V-random": {
+            "severe": 0,
+            "wrong": 0
+          },
+          "count": {
+            "severe": 0,
+            "wrong": 0
+          },
+          "fraction": {
+            "severe": 0,
+            "wrong": 0
+          },
+          "median": {
+            "severe": 0,
+            "wrong": 0
+          }
+        },
+        "exposed_segments": 0,
+        "false_reject": 0,
+        "inconclusive": 0,
+        "returned": 10,
+        "severe_single": 0
+      },
+      "C": {
+        "C/compare": {
+          "deltas": {
+            "SIFT": {
+              "correct": 5,
+              "new_severe": [],
+              "strict": 7
+            },
+            "X": {
+              "correct": 0,
+              "new_severe": [],
+              "strict": 0
+            },
+            "X_InLoc": {
+              "correct": 0,
+              "new_severe": [],
+              "strict": -1
+            }
+          },
+          "passes": false
+        },
+        "C/fallback": {
+          "deltas": {
+            "SIFT": {
+              "correct": 10,
+              "new_severe": [],
+              "strict": 7
+            },
+            "X": {
+              "correct": 5,
+              "new_severe": [
+                "new3_05_h018",
+                "new3_06_h018",
+                "new3_07_h018"
+              ],
+              "strict": 0
+            },
+            "X_InLoc": {
+              "correct": 5,
+              "new_severe": [
+                "new3_05_h018",
+                "new3_06_h018",
+                "new3_07_h018"
+              ],
+              "strict": -1
+            }
+          },
+          "passes": false
+        }
+      }
+    }
+  },
+  "comparator": "X_InLoc",
+  "route_false_reject": 0
+}

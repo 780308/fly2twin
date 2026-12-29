@@ -1,0 +1,1018 @@
+[
+ {
+  "batch": "room17",
+  "dual": {
+   "available": true,
+   "rank": 1,
+   "scores": [
+    0.7863258102760204,
+    0.5894265721230121
+   ],
+   "tool": "SIFT"
+  },
+  "far_pixels": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "max_score_error": 0.0,
+  "q": "new0_00_h018",
+  "rank": 2,
+  "tag": "AlexNet_V11_X"
+ },
+ {
+  "batch": "room17",
+  "dual": {
+   "available": false,
+   "rank": 2,
+   "tool": "X"
+  },
+  "far_pixels": [
+   0,
+   0
+  ],
+  "max_score_error": 0,
+  "q": "new1_00_h018",
+  "rank": 2,
+  "tag": "AlexNet_V11_X"
+ },
+ {
+  "batch": "room17",
+  "dual": {
+   "available": false,
+   "rank": 1,
+   "tool": "X"
+  },
+  "far_pixels": [
+   0
+  ],
+  "max_score_error": 0.0,
+  "q": "new1_04_h018",
+  "rank": 1,
+  "tag": "AlexNet_V11_X"
+ },
+ {
+  "batch": "room17",
+  "dual": {
+   "available": false,
+   "rank": 1,
+   "tool": "X"
+  },
+  "far_pixels": [
+   0,
+   0
+  ],
+  "max_score_error": 0.0,
+  "q": "new1_08_h018",
+  "rank": 2,
+  "tag": "AlexNet_V11_X"
+ },
+ {
+  "batch": "room17",
+  "dual": {
+   "available": true,
+   "rank": 2,
+   "scores": [
+    0.9364646450826734,
+    0.8213575819992384
+   ],
+   "tool": "SIFT"
+  },
+  "far_pixels": [
+   0,
+   0,
+   0
+  ],
+  "max_score_error": 1.1102230246251565e-16,
+  "q": "new2_00_h018",
+  "rank": 1,
+  "tag": "AlexNet_V11_X"
+ },
+ {
+  "batch": "room17",
+  "dual": {
+   "available": true,
+   "rank": 1,
+   "scores": [
+    0.8965074415922254,
+    0.8205315191354703
+   ],
+   "tool": "SIFT"
+  },
+  "far_pixels": [
+   0,
+   0,
+   0
+  ],
+  "max_score_error": 0.0,
+  "q": "new2_07_h018",
+  "rank": 2,
+  "tag": "AlexNet_V11_X"
+ },
+ {
+  "batch": "room17",
+  "dual": {
+   "available": false,
+   "rank": 1,
+   "tool": "X"
+  },
+  "far_pixels": [
+   0
+  ],
+  "max_score_error": 0.0,
+  "q": "new3_00_h018",
+  "rank": 1,
+  "tag": "AlexNet_V11_X"
+ },
+ {
+  "batch": "room17",
+  "far_pixels": [
+   0
+  ],
+  "max_score_error": 0.0,
+  "q": "new0_00_h018",
+  "rank": 1,
+  "tag": "AlexNet_V11_SIFT"
+ },
+ {
+  "batch": "room17",
+  "far_pixels": [],
+  "max_score_error": 0,
+  "q": "new1_00_h018",
+  "rank": 0,
+  "tag": "AlexNet_V11_SIFT"
+ },
+ {
+  "batch": "room17",
+  "far_pixels": [],
+  "max_score_error": 0,
+  "q": "new1_04_h018",
+  "rank": 0,
+  "tag": "AlexNet_V11_SIFT"
+ },
+ {
+  "batch": "room17",
+  "far_pixels": [],
+  "max_score_error": 0,
+  "q": "new1_08_h018",
+  "rank": 0,
+  "tag": "AlexNet_V11_SIFT"
+ },
+ {
+  "batch": "room17",
+  "far_pixels": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "max_score_error": 0.0,
+  "q": "new2_00_h018",
+  "rank": 2,
+  "tag": "AlexNet_V11_SIFT"
+ },
+ {
+  "batch": "room17",
+  "far_pixels": [
+   0,
+   0,
+   0
+  ],
+  "max_score_error": 0.0,
+  "q": "new2_07_h018",
+  "rank": 2,
+  "tag": "AlexNet_V11_SIFT"
+ },
+ {
+  "batch": "room17",
+  "far_pixels": [],
+  "max_score_error": 0,
+  "q": "new3_00_h018",
+  "rank": 0,
+  "tag": "AlexNet_V11_SIFT"
+ },
+ {
+  "batch": "room17",
+  "dual": {
+   "available": true,
+   "rank": 1,
+   "scores": [
+    0.7863258102760204,
+    0.5894265721230121
+   ],
+   "tool": "SIFT"
+  },
+  "far_pixels": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "max_score_error": 0.0,
+  "q": "new0_00_h018",
+  "rank": 4,
+  "tag": "NetVLAD_V11_X"
+ },
+ {
+  "batch": "room17",
+  "dual": {
+   "available": false,
+   "rank": 1,
+   "tool": "X"
+  },
+  "far_pixels": [
+   0,
+   0,
+   0
+  ],
+  "max_score_error": 0,
+  "q": "new1_00_h018",
+  "rank": 1,
+  "tag": "NetVLAD_V11_X"
+ },
+ {
+  "batch": "room17",
+  "dual": {
+   "available": true,
+   "rank": 2,
+   "scores": [
+    0.9364646450826734,
+    0.8213575819992384
+   ],
+   "tool": "SIFT"
+  },
+  "far_pixels": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "max_score_error": 1.1102230246251565e-16,
+  "q": "new2_00_h018",
+  "rank": 1,
+  "tag": "NetVLAD_V11_X"
+ },
+ {
+  "batch": "room17",
+  "dual": {
+   "available": false,
+   "rank": 5,
+   "tool": "X"
+  },
+  "far_pixels": [
+   0
+  ],
+  "max_score_error": 0.0,
+  "q": "new3_00_h018",
+  "rank": 5,
+  "tag": "NetVLAD_V11_X"
+ },
+ {
+  "batch": "room17",
+  "far_pixels": [
+   0
+  ],
+  "max_score_error": 0.0,
+  "q": "new0_00_h018",
+  "rank": 1,
+  "tag": "NetVLAD_V11_SIFT"
+ },
+ {
+  "batch": "room17",
+  "far_pixels": [],
+  "max_score_error": 0,
+  "q": "new1_00_h018",
+  "rank": 0,
+  "tag": "NetVLAD_V11_SIFT"
+ },
+ {
+  "batch": "room17",
+  "far_pixels": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "max_score_error": 0.0,
+  "q": "new2_00_h018",
+  "rank": 2,
+  "tag": "NetVLAD_V11_SIFT"
+ },
+ {
+  "batch": "room17",
+  "far_pixels": [],
+  "max_score_error": 0,
+  "q": "new3_00_h018",
+  "rank": 0,
+  "tag": "NetVLAD_V11_SIFT"
+ },
+ {
+  "batch": "room17",
+  "dual": {
+   "available": true,
+   "rank": 1,
+   "scores": [
+    0.7863258102760204,
+    0.5894265721230121
+   ],
+   "tool": "SIFT"
+  },
+  "far_pixels": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "max_score_error": 0.0,
+  "q": "new0_00_h018",
+  "rank": 2,
+  "tag": "AlexNet_V00_X"
+ },
+ {
+  "batch": "room17",
+  "dual": {
+   "available": false,
+   "rank": 3,
+   "tool": "X"
+  },
+  "far_pixels": [
+   0,
+   0
+  ],
+  "max_score_error": 0,
+  "q": "new1_00_h018",
+  "rank": 3,
+  "tag": "AlexNet_V00_X"
+ },
+ {
+  "batch": "room17",
+  "dual": {
+   "available": true,
+   "rank": 2,
+   "scores": [
+    0.9364646450826734,
+    0.8213575819992384
+   ],
+   "tool": "SIFT"
+  },
+  "far_pixels": [
+   0,
+   0,
+   0
+  ],
+  "max_score_error": 1.1102230246251565e-16,
+  "q": "new2_00_h018",
+  "rank": 1,
+  "tag": "AlexNet_V00_X"
+ },
+ {
+  "batch": "room17",
+  "dual": {
+   "available": false,
+   "rank": 1,
+   "tool": "X"
+  },
+  "far_pixels": [
+   0
+  ],
+  "max_score_error": 0.0,
+  "q": "new3_00_h018",
+  "rank": 1,
+  "tag": "AlexNet_V00_X"
+ },
+ {
+  "batch": "room17",
+  "far_pixels": [
+   0
+  ],
+  "max_score_error": 0.0,
+  "q": "new0_00_h018",
+  "rank": 1,
+  "tag": "AlexNet_V00_SIFT"
+ },
+ {
+  "batch": "room17",
+  "far_pixels": [],
+  "max_score_error": 0,
+  "q": "new1_00_h018",
+  "rank": 0,
+  "tag": "AlexNet_V00_SIFT"
+ },
+ {
+  "batch": "room17",
+  "far_pixels": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "max_score_error": 0.0,
+  "q": "new2_00_h018",
+  "rank": 2,
+  "tag": "AlexNet_V00_SIFT"
+ },
+ {
+  "batch": "room17",
+  "far_pixels": [],
+  "max_score_error": 0,
+  "q": "new3_00_h018",
+  "rank": 0,
+  "tag": "AlexNet_V00_SIFT"
+ },
+ {
+  "batch": "route17",
+  "dual": {
+   "available": false,
+   "rank": 1,
+   "tool": "X"
+  },
+  "far_pixels": [
+   0,
+   0,
+   0
+  ],
+  "max_score_error": 2.220446049250313e-16,
+  "q": "new0_00_h018",
+  "rank": 1,
+  "tag": "AlexNet_V11_X"
+ },
+ {
+  "batch": "route17",
+  "dual": {
+   "available": false,
+   "rank": 1,
+   "tool": "X"
+  },
+  "far_pixels": [
+   0,
+   0
+  ],
+  "max_score_error": 1.1102230246251565e-16,
+  "q": "new0_06_h018",
+  "rank": 4,
+  "tag": "AlexNet_V11_X"
+ },
+ {
+  "batch": "route17",
+  "dual": {
+   "available": false,
+   "rank": 2,
+   "tool": "X"
+  },
+  "far_pixels": [
+   0,
+   0,
+   0
+  ],
+  "max_score_error": 0.0,
+  "q": "new0_09_h018",
+  "rank": 3,
+  "tag": "AlexNet_V11_X"
+ },
+ {
+  "batch": "route17",
+  "dual": {
+   "available": false,
+   "rank": 0,
+   "tool": "X"
+  },
+  "far_pixels": [],
+  "max_score_error": 0,
+  "q": "new1_00_h018",
+  "rank": 0,
+  "tag": "AlexNet_V11_X"
+ },
+ {
+  "batch": "route17",
+  "dual": {
+   "available": false,
+   "rank": 0,
+   "tool": "X"
+  },
+  "far_pixels": [],
+  "max_score_error": 0,
+  "q": "new2_00_h018",
+  "rank": 0,
+  "tag": "AlexNet_V11_X"
+ },
+ {
+  "batch": "route17",
+  "dual": {
+   "available": false,
+   "rank": 0,
+   "tool": "X"
+  },
+  "far_pixels": [],
+  "max_score_error": 0,
+  "q": "new3_00_h018",
+  "rank": 0,
+  "tag": "AlexNet_V11_X"
+ },
+ {
+  "batch": "route17",
+  "dual": {
+   "available": false,
+   "rank": 0,
+   "tool": "X"
+  },
+  "far_pixels": [],
+  "max_score_error": 0,
+  "q": "new3_02_h018",
+  "rank": 0,
+  "tag": "AlexNet_V11_X"
+ },
+ {
+  "batch": "route17",
+  "dual": {
+   "available": false,
+   "rank": 0,
+   "tool": "X"
+  },
+  "far_pixels": [],
+  "max_score_error": 0,
+  "q": "new3_05_h018",
+  "rank": 0,
+  "tag": "AlexNet_V11_X"
+ },
+ {
+  "batch": "route17",
+  "dual": {
+   "available": false,
+   "rank": 0,
+   "tool": "X"
+  },
+  "far_pixels": [],
+  "max_score_error": 0,
+  "q": "new3_06_h018",
+  "rank": 0,
+  "tag": "AlexNet_V11_X"
+ },
+ {
+  "batch": "route17",
+  "dual": {
+   "available": false,
+   "rank": 0,
+   "tool": "X"
+  },
+  "far_pixels": [],
+  "max_score_error": 0,
+  "q": "new3_07_h018",
+  "rank": 0,
+  "tag": "AlexNet_V11_X"
+ },
+ {
+  "batch": "route17",
+  "far_pixels": [],
+  "max_score_error": 0,
+  "q": "new0_00_h018",
+  "rank": 0,
+  "tag": "AlexNet_V11_SIFT"
+ },
+ {
+  "batch": "route17",
+  "far_pixels": [],
+  "max_score_error": 0,
+  "q": "new0_06_h018",
+  "rank": 0,
+  "tag": "AlexNet_V11_SIFT"
+ },
+ {
+  "batch": "route17",
+  "far_pixels": [],
+  "max_score_error": 0,
+  "q": "new0_09_h018",
+  "rank": 0,
+  "tag": "AlexNet_V11_SIFT"
+ },
+ {
+  "batch": "route17",
+  "far_pixels": [],
+  "max_score_error": 0,
+  "q": "new1_00_h018",
+  "rank": 0,
+  "tag": "AlexNet_V11_SIFT"
+ },
+ {
+  "batch": "route17",
+  "far_pixels": [],
+  "max_score_error": 0,
+  "q": "new2_00_h018",
+  "rank": 0,
+  "tag": "AlexNet_V11_SIFT"
+ },
+ {
+  "batch": "route17",
+  "far_pixels": [
+   0
+  ],
+  "max_score_error": 0.0,
+  "q": "new3_00_h018",
+  "rank": 1,
+  "tag": "AlexNet_V11_SIFT"
+ },
+ {
+  "batch": "route17",
+  "far_pixels": [
+   0
+  ],
+  "max_score_error": 0.0,
+  "q": "new3_02_h018",
+  "rank": 5,
+  "tag": "AlexNet_V11_SIFT"
+ },
+ {
+  "batch": "route17",
+  "far_pixels": [
+   0
+  ],
+  "max_score_error": 0.0,
+  "q": "new3_05_h018",
+  "rank": 2,
+  "tag": "AlexNet_V11_SIFT"
+ },
+ {
+  "batch": "route17",
+  "far_pixels": [
+   0
+  ],
+  "max_score_error": 0.0,
+  "q": "new3_06_h018",
+  "rank": 1,
+  "tag": "AlexNet_V11_SIFT"
+ },
+ {
+  "batch": "route17",
+  "far_pixels": [
+   0
+  ],
+  "max_score_error": 0.0,
+  "q": "new3_07_h018",
+  "rank": 1,
+  "tag": "AlexNet_V11_SIFT"
+ },
+ {
+  "batch": "route17",
+  "dual": {
+   "available": false,
+   "rank": 2,
+   "tool": "X"
+  },
+  "far_pixels": [
+   0,
+   0,
+   0
+  ],
+  "max_score_error": 1.1102230246251565e-16,
+  "q": "new0_00_h018",
+  "rank": 5,
+  "tag": "NetVLAD_V11_X"
+ },
+ {
+  "batch": "route17",
+  "dual": {
+   "available": false,
+   "rank": 0,
+   "tool": "X"
+  },
+  "far_pixels": [],
+  "max_score_error": 0,
+  "q": "new1_00_h018",
+  "rank": 0,
+  "tag": "NetVLAD_V11_X"
+ },
+ {
+  "batch": "route17",
+  "dual": {
+   "available": false,
+   "rank": 0,
+   "tool": "X"
+  },
+  "far_pixels": [],
+  "max_score_error": 0,
+  "q": "new2_00_h018",
+  "rank": 0,
+  "tag": "NetVLAD_V11_X"
+ },
+ {
+  "batch": "route17",
+  "dual": {
+   "available": false,
+   "rank": 0,
+   "tool": "X"
+  },
+  "far_pixels": [],
+  "max_score_error": 0,
+  "q": "new3_00_h018",
+  "rank": 0,
+  "tag": "NetVLAD_V11_X"
+ },
+ {
+  "batch": "route17",
+  "dual": {
+   "available": false,
+   "rank": 0,
+   "tool": "X"
+  },
+  "far_pixels": [],
+  "max_score_error": 0,
+  "q": "new3_02_h018",
+  "rank": 0,
+  "tag": "NetVLAD_V11_X"
+ },
+ {
+  "batch": "route17",
+  "dual": {
+   "available": false,
+   "rank": 0,
+   "tool": "X"
+  },
+  "far_pixels": [],
+  "max_score_error": 0,
+  "q": "new3_05_h018",
+  "rank": 0,
+  "tag": "NetVLAD_V11_X"
+ },
+ {
+  "batch": "route17",
+  "dual": {
+   "available": false,
+   "rank": 0,
+   "tool": "X"
+  },
+  "far_pixels": [],
+  "max_score_error": 0,
+  "q": "new3_06_h018",
+  "rank": 0,
+  "tag": "NetVLAD_V11_X"
+ },
+ {
+  "batch": "route17",
+  "dual": {
+   "available": false,
+   "rank": 0,
+   "tool": "X"
+  },
+  "far_pixels": [],
+  "max_score_error": 0,
+  "q": "new3_07_h018",
+  "rank": 0,
+  "tag": "NetVLAD_V11_X"
+ },
+ {
+  "batch": "route17",
+  "far_pixels": [],
+  "max_score_error": 0,
+  "q": "new0_00_h018",
+  "rank": 0,
+  "tag": "NetVLAD_V11_SIFT"
+ },
+ {
+  "batch": "route17",
+  "far_pixels": [],
+  "max_score_error": 0,
+  "q": "new1_00_h018",
+  "rank": 0,
+  "tag": "NetVLAD_V11_SIFT"
+ },
+ {
+  "batch": "route17",
+  "far_pixels": [],
+  "max_score_error": 0,
+  "q": "new2_00_h018",
+  "rank": 0,
+  "tag": "NetVLAD_V11_SIFT"
+ },
+ {
+  "batch": "route17",
+  "far_pixels": [
+   0
+  ],
+  "max_score_error": 0.0,
+  "q": "new3_00_h018",
+  "rank": 3,
+  "tag": "NetVLAD_V11_SIFT"
+ },
+ {
+  "batch": "route17",
+  "far_pixels": [
+   0
+  ],
+  "max_score_error": 0.0,
+  "q": "new3_02_h018",
+  "rank": 1,
+  "tag": "NetVLAD_V11_SIFT"
+ },
+ {
+  "batch": "route17",
+  "far_pixels": [
+   0
+  ],
+  "max_score_error": 0.0,
+  "q": "new3_05_h018",
+  "rank": 1,
+  "tag": "NetVLAD_V11_SIFT"
+ },
+ {
+  "batch": "route17",
+  "far_pixels": [
+   0
+  ],
+  "max_score_error": 0.0,
+  "q": "new3_06_h018",
+  "rank": 1,
+  "tag": "NetVLAD_V11_SIFT"
+ },
+ {
+  "batch": "route17",
+  "far_pixels": [
+   0
+  ],
+  "max_score_error": 0.0,
+  "q": "new3_07_h018",
+  "rank": 1,
+  "tag": "NetVLAD_V11_SIFT"
+ },
+ {
+  "batch": "route17",
+  "dual": {
+   "available": false,
+   "rank": 1,
+   "tool": "X"
+  },
+  "far_pixels": [
+   0,
+   0,
+   0
+  ],
+  "max_score_error": 2.220446049250313e-16,
+  "q": "new0_00_h018",
+  "rank": 1,
+  "tag": "AlexNet_V00_X"
+ },
+ {
+  "batch": "route17",
+  "dual": {
+   "available": false,
+   "rank": 0,
+   "tool": "X"
+  },
+  "far_pixels": [],
+  "max_score_error": 0,
+  "q": "new1_00_h018",
+  "rank": 0,
+  "tag": "AlexNet_V00_X"
+ },
+ {
+  "batch": "route17",
+  "dual": {
+   "available": false,
+   "rank": 0,
+   "tool": "X"
+  },
+  "far_pixels": [],
+  "max_score_error": 0,
+  "q": "new2_00_h018",
+  "rank": 0,
+  "tag": "AlexNet_V00_X"
+ },
+ {
+  "batch": "route17",
+  "dual": {
+   "available": false,
+   "rank": 0,
+   "tool": "X"
+  },
+  "far_pixels": [],
+  "max_score_error": 0,
+  "q": "new3_00_h018",
+  "rank": 0,
+  "tag": "AlexNet_V00_X"
+ },
+ {
+  "batch": "route17",
+  "dual": {
+   "available": false,
+   "rank": 0,
+   "tool": "X"
+  },
+  "far_pixels": [],
+  "max_score_error": 0,
+  "q": "new3_02_h018",
+  "rank": 0,
+  "tag": "AlexNet_V00_X"
+ },
+ {
+  "batch": "route17",
+  "dual": {
+   "available": false,
+   "rank": 0,
+   "tool": "X"
+  },
+  "far_pixels": [],
+  "max_score_error": 0,
+  "q": "new3_05_h018",
+  "rank": 0,
+  "tag": "AlexNet_V00_X"
+ },
+ {
+  "batch": "route17",
+  "dual": {
+   "available": false,
+   "rank": 0,
+   "tool": "X"
+  },
+  "far_pixels": [],
+  "max_score_error": 0,
+  "q": "new3_06_h018",
+  "rank": 0,
+  "tag": "AlexNet_V00_X"
+ },
+ {
+  "batch": "route17",
+  "dual": {
+   "available": false,
+   "rank": 0,
+   "tool": "X"
+  },
+  "far_pixels": [],
+  "max_score_error": 0,
+  "q": "new3_07_h018",
+  "rank": 0,
+  "tag": "AlexNet_V00_X"
+ },
+ {
+  "batch": "route17",
+  "far_pixels": [],
+  "max_score_error": 0,
+  "q": "new0_00_h018",
+  "rank": 0,
+  "tag": "AlexNet_V00_SIFT"
+ },
+ {
+  "batch": "route17",
+  "far_pixels": [],
+  "max_score_error": 0,
+  "q": "new1_00_h018",
+  "rank": 0,
+  "tag": "AlexNet_V00_SIFT"
+ },
+ {
+  "batch": "route17",
+  "far_pixels": [],
+  "max_score_error": 0,
+  "q": "new2_00_h018",
+  "rank": 0,
+  "tag": "AlexNet_V00_SIFT"
+ },
+ {
+  "batch": "route17",
+  "far_pixels": [
+   0
+  ],
+  "max_score_error": 0.0,
+  "q": "new3_00_h018",
+  "rank": 1,
+  "tag": "AlexNet_V00_SIFT"
+ },
+ {
+  "batch": "route17",
+  "far_pixels": [
+   0
+  ],
+  "max_score_error": 0.0,
+  "q": "new3_02_h018",
+  "rank": 1,
+  "tag": "AlexNet_V00_SIFT"
+ },
+ {
+  "batch": "route17",
+  "far_pixels": [
+   0
+  ],
+  "max_score_error": 0.0,
+  "q": "new3_05_h018",
+  "rank": 1,
+  "tag": "AlexNet_V00_SIFT"
+ },
+ {
+  "batch": "route17",
+  "far_pixels": [
+   0
+  ],
+  "max_score_error": 0.0,
+  "q": "new3_06_h018",
+  "rank": 1,
+  "tag": "AlexNet_V00_SIFT"
+ },
+ {
+  "batch": "route17",
+  "far_pixels": [
+   0
+  ],
+  "max_score_error": 0.0,
+  "q": "new3_07_h018",
+  "rank": 1,
+  "tag": "AlexNet_V00_SIFT"
+ }
+]

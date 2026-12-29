@@ -1,0 +1,115 @@
+{
+ "development_commit": "07b16c18cfae0cc8f16e06f1362efe23beb7dcf2",
+ "env": "5dcbc715461c22f29531342baf86eb3c3c502b4718329540ac4315b41d5e91da",
+ "head": "c8daafa0ffe0a1894649f72f0d562a04e57309ee",
+ "python": "/home/dongxianghong/projects/s20_work/method_baselines/environments/pgsr_r0/bin/python",
+ "role": "independent reviewer",
+ "runs": [
+  {
+   "first_file_mtime_utc": "2026-12-29T15:14:18.155138+00:00",
+   "host_subdirectory": "review/confirmed_001",
+   "last_file_mtime_utc": "2026-12-29T15:14:59.744769+00:00",
+   "public_evidence": {
+    "confirmed_001.json": "95e05d55f8995c42fc644c5fc0bae6a92bb15e539658fd522f72edad29a1f6f0",
+    "confirmed_001_comparison.json": "fa9363bc87213735911892a4c29d8efe11659a7f333d7740e87710aa8e3d4331",
+    "confirmed_001_truth.json": "895ded31291a75e32d10e17a2a94ba79b3499f9ddc376dc34be0e2b6954ca435"
+   },
+   "run": "confirmed_001",
+   "workers": {
+    "fit": {
+     "exit": 0,
+     "files": 164,
+     "opened_sha": "aecc5298f983ed1bd17bd1afb7a6a94afb85ebe339e8cb510e8bca5543802dd9",
+     "pid": 1630726,
+     "seal_sha": "7160f0a9c714e566d372f4c6ee626b54b939db0d65a1f16cdbb1fbd443b3af56",
+     "seconds": 8.019695751951076
+    },
+    "visual_0": {
+     "exit": 0,
+     "files": 30,
+     "opened_sha": "977ee48b1e1c5d136eaa601b97eaf0d51825f4b0f2457164d558f65a0bf36d66",
+     "pid": 1630726,
+     "seal_sha": "927dadabd1d76b8b63a33efe29f71df8d1794b95e240f5707d58490d833e8bee",
+     "seconds": 16.142136298003606
+    },
+    "visual_1": {
+     "exit": 0,
+     "files": 52,
+     "opened_sha": "28b8c83533550133a6f180ce07cf9b2c5ddc971be7950c59fa8fa703b58f8403",
+     "pid": 1630726,
+     "seal_sha": "1b098673703417a935696a8eac6fde90f319e0ff6f413525a2163330672a5e1e",
+     "seconds": 13.930412085028365
+    }
+   }
+  },
+  {
+   "first_file_mtime_utc": "2026-12-29T15:16:31.291342+00:00",
+   "host_subdirectory": "review/confirmed_variants_001",
+   "last_file_mtime_utc": "2026-12-29T15:16:31.291342+00:00",
+   "public_evidence": {
+    "confirmed_variants_001.json": "28328b7175cd4f7d894759fa557baec241176fd9dd910ddf5a518d141e8bb268"
+   },
+   "run": "confirmed_variants_001",
+   "workers": {}
+  },
+  {
+   "first_file_mtime_utc": "2026-12-29T15:15:39.068307+00:00",
+   "host_subdirectory": "review/new_gates_001",
+   "last_file_mtime_utc": "2026-12-29T15:15:39.068307+00:00",
+   "public_evidence": {
+    "new_gates_001.json": "5f5bee1ba3d6630e639ffa7624ff59b7c7a613bf8f706d4198c8abd4c8b3c061"
+   },
+   "run": "new_gates_001",
+   "workers": {}
+  },
+  {
+   "first_file_mtime_utc": "2026-12-29T15:16:52.866181+00:00",
+   "host_subdirectory": "review/new_access_001",
+   "last_file_mtime_utc": "2026-12-29T15:16:52.866181+00:00",
+   "public_evidence": {
+    "new_access_001.json": "6e7f5beea352262f2b476524d36edac9ecc50588756da7bcdef856a6d3cda342"
+   },
+   "run": "new_access_001",
+   "workers": {}
+  },
+  {
+   "first_file_mtime_utc": "2026-12-29T15:17:33.234749+00:00",
+   "host_subdirectory": "review/new_faults_001",
+   "last_file_mtime_utc": "2026-12-29T15:17:33.234749+00:00",
+   "public_evidence": {
+    "new_faults_001.json": "582d30e195d99dd5979f3e1757f66cad7d3d1d2a415e6355638a16a015df3017"
+   },
+   "run": "new_faults_001",
+   "workers": {}
+  }
+ ],
+ "software": {
+  "calibration.py": "9cd351d2abc771609933d9445b20630091da72ca3c216ae0c71bdd5974a62bc7",
+  "checker.py": "c8545f2cac66e5ed916ae674e816b6dfd3dd0b9bf96419002da55aa3a6182a76",
+  "commons.py": "336064539d34befdea5410b42e7d70e46d62084f7e3baea8486b40ded8cfe1e9",
+  "confirmation.py": "3059a7ec38ae5842c97b0e6254bcb63e0b1b742aa515d51271265c2ff6ab192e",
+  "crosscheck.py": "4921eaa6dc698df9ec2a7e47ea74a1d620bdc398a2a393abdc030776d88f4d7f",
+  "direct.py": "2e2ef8a34863129fbe21ee4095881e5ae802aaa7c2716db94cac5048815c2143",
+  "direct_access.py": "52a0d4eb01446c228a549c42e6f50c58b4a98f75362979c6741ab212515319f9",
+  "export_old.py": "959478ea2510db4eda63ad3f39d674511f8380f62ec74e24a1375200d95484e7",
+  "faults.py": "39cf5f9756c2129923160c3b9c2c7ed29e40b1f65e60fa14ff0d7ece34b468e5",
+  "fit.py": "d1425af0be731e29edbf3ab9be877fafae43b3f3f0a704275a5fe31e82bcb3f4",
+  "gates.py": "6fd40dcf9f305e479322fa41710b46739ef431150f0c9a88ff62b86bf37ade8a",
+  "intersect.cpp": "837f7d095a0a6a32c9455e8702551f8c464d19dee0e5603a6fa8fc8d0573bf80",
+  "new_faults.py": "14dc0c21a7b13c872d56748184ba68a38759ce3baa9b2b3b29318eb040941952",
+  "permissions.py": "ecb7e302b471cec295c439e3a14e3c7ae5399e07f6185382223daa5f37f592b2",
+  "plans.py": "5b3d68e11d0aa6e971badbaba58d0f971cc3892860d5c62f29268fbec8ef2bae",
+  "process.py": "7af92cb387e5e85a554468a2bf71f495a42a65dc03db153876ce3b97cefef167",
+  "receipts.py": "9cba3b02edf34469ade5b3715f0163a3b38c06f4ac4203987730048d58dab375",
+  "rename.py": "52041439f0ab0bf32061e49f702bd70e7822f4f276c8bbac1b5ad1a0091f9ae2",
+  "render.py": "7ce7b2a03c00bbc2461f83aa2670bfe07982841b761358482d7286ee4f877a63",
+  "replay.py": "fa15fe60ac591e79c3a1ad898f79d5fc6ce7c33fcc8cdcec0de6826f5761d9d6",
+  "source.py": "d24f8be3f126b32aae2ef9cf8df4b945ccea243b60f1c72b94fe6a4c94a66c5b",
+  "truth.py": "99f8f3bb2de5b66f063e046548a6d711b38587b0cb51daf9714ac86a0c911c86",
+  "variants.py": "abb7ef8957e3579fffa6652fa3f1c9f8423b57ca889f5b258f77a79e06453336",
+  "visual.py": "ca2503ca38edf7f8f29c9bdc66407ef0e485982109c0f1f7ab70d7808345f25f",
+  "worker.py": "d3c27c6610f909588c2e4d19d7abb1a48471ee1235cf6432573a29c7730588e7"
+ },
+ "utc": "2026-12-29T15:17:33.351439+00:00",
+ "version": "3.11.16"
+}

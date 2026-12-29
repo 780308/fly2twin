@@ -52,7 +52,7 @@ def new_sources(batch):
         expect(
             sha(folder / "decisions.json") == ref["decision"]
             and sha(folder.with_suffix(".launch.json")) == ref["launch"],
-            "blade",
+            "decision or launch differs from sealed digest",
         )
         yield (
             folder / "visual",

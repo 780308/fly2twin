@@ -1,0 +1,1314 @@
+[
+ {
+  "B_held": "NOT_TRIGGERED",
+  "batch": "room17",
+  "counts": {
+   "candidates": 5,
+   "mask_score_pairs": 25,
+   "poses": 4,
+   "renders": 4,
+   "supports": 15
+  },
+  "max_error": 1.1102230246251565e-16,
+  "parent": "ad9ac810a974cacf3359f3ef0c4db5188e71252bae7127ff178502b90afb5a03",
+  "production": "room17_AlexNet_V11_001",
+  "q": "new0_00_h018",
+  "tag": "AlexNet_V11_X"
+ },
+ {
+  "B_held": "NOT_TRIGGERED",
+  "batch": "room17",
+  "counts": {
+   "candidates": 5,
+   "mask_score_pairs": 15,
+   "poses": 2,
+   "renders": 2,
+   "supports": 15
+  },
+  "max_error": 0.0,
+  "parent": "ad9ac810a974cacf3359f3ef0c4db5188e71252bae7127ff178502b90afb5a03",
+  "production": "room17_AlexNet_V11_001",
+  "q": "new1_00_h018",
+  "tag": "AlexNet_V11_X"
+ },
+ {
+  "B_held": "VERIFIED",
+  "batch": "room17",
+  "counts": {
+   "candidates": 5,
+   "mask_score_pairs": 10,
+   "poses": 1,
+   "renders": 1,
+   "supports": 15
+  },
+  "max_error": 2.220446049250313e-16,
+  "parent": "ad9ac810a974cacf3359f3ef0c4db5188e71252bae7127ff178502b90afb5a03",
+  "production": "room17_AlexNet_V11_001",
+  "q": "new1_04_h018",
+  "tag": "AlexNet_V11_X"
+ },
+ {
+  "B_held": "NOT_TRIGGERED",
+  "batch": "room17",
+  "counts": {
+   "candidates": 5,
+   "mask_score_pairs": 15,
+   "poses": 2,
+   "renders": 2,
+   "supports": 15
+  },
+  "max_error": 1.1102230246251565e-16,
+  "parent": "ad9ac810a974cacf3359f3ef0c4db5188e71252bae7127ff178502b90afb5a03",
+  "production": "room17_AlexNet_V11_001",
+  "q": "new1_08_h018",
+  "tag": "AlexNet_V11_X"
+ },
+ {
+  "B_held": "NOT_TRIGGERED",
+  "batch": "room17",
+  "counts": {
+   "candidates": 5,
+   "mask_score_pairs": 20,
+   "poses": 3,
+   "renders": 3,
+   "supports": 15
+  },
+  "max_error": 2.220446049250313e-16,
+  "parent": "ad9ac810a974cacf3359f3ef0c4db5188e71252bae7127ff178502b90afb5a03",
+  "production": "room17_AlexNet_V11_001",
+  "q": "new2_00_h018",
+  "tag": "AlexNet_V11_X"
+ },
+ {
+  "B_held": "NOT_TRIGGERED",
+  "batch": "room17",
+  "counts": {
+   "candidates": 5,
+   "mask_score_pairs": 20,
+   "poses": 3,
+   "renders": 3,
+   "supports": 15
+  },
+  "max_error": 1.1102230246251565e-16,
+  "parent": "ad9ac810a974cacf3359f3ef0c4db5188e71252bae7127ff178502b90afb5a03",
+  "production": "room17_AlexNet_V11_001",
+  "q": "new2_07_h018",
+  "tag": "AlexNet_V11_X"
+ },
+ {
+  "B_held": "VERIFIED",
+  "batch": "room17",
+  "counts": {
+   "candidates": 5,
+   "mask_score_pairs": 10,
+   "poses": 1,
+   "renders": 1,
+   "supports": 15
+  },
+  "max_error": 0.0,
+  "parent": "ad9ac810a974cacf3359f3ef0c4db5188e71252bae7127ff178502b90afb5a03",
+  "production": "room17_AlexNet_V11_001",
+  "q": "new3_00_h018",
+  "tag": "AlexNet_V11_X"
+ },
+ {
+  "B_held": "VERIFIED",
+  "batch": "room17",
+  "counts": {
+   "candidates": 5,
+   "mask_score_pairs": 10,
+   "poses": 1,
+   "renders": 1,
+   "supports": 15
+  },
+  "max_error": 0.0,
+  "parent": "ad9ac810a974cacf3359f3ef0c4db5188e71252bae7127ff178502b90afb5a03",
+  "production": "room17_AlexNet_V11_001",
+  "q": "new0_00_h018",
+  "tag": "AlexNet_V11_SIFT"
+ },
+ {
+  "B_held": "NO_POSE",
+  "batch": "room17",
+  "counts": {
+   "candidates": 5,
+   "mask_score_pairs": 0,
+   "poses": 0,
+   "renders": 0,
+   "supports": 15
+  },
+  "max_error": 0.0,
+  "parent": "ad9ac810a974cacf3359f3ef0c4db5188e71252bae7127ff178502b90afb5a03",
+  "production": "room17_AlexNet_V11_001",
+  "q": "new1_00_h018",
+  "tag": "AlexNet_V11_SIFT"
+ },
+ {
+  "B_held": "NO_POSE",
+  "batch": "room17",
+  "counts": {
+   "candidates": 5,
+   "mask_score_pairs": 0,
+   "poses": 0,
+   "renders": 0,
+   "supports": 15
+  },
+  "max_error": 0.0,
+  "parent": "ad9ac810a974cacf3359f3ef0c4db5188e71252bae7127ff178502b90afb5a03",
+  "production": "room17_AlexNet_V11_001",
+  "q": "new1_04_h018",
+  "tag": "AlexNet_V11_SIFT"
+ },
+ {
+  "B_held": "NO_POSE",
+  "batch": "room17",
+  "counts": {
+   "candidates": 5,
+   "mask_score_pairs": 0,
+   "poses": 0,
+   "renders": 0,
+   "supports": 15
+  },
+  "max_error": 0.0,
+  "parent": "ad9ac810a974cacf3359f3ef0c4db5188e71252bae7127ff178502b90afb5a03",
+  "production": "room17_AlexNet_V11_001",
+  "q": "new1_08_h018",
+  "tag": "AlexNet_V11_SIFT"
+ },
+ {
+  "B_held": "NOT_TRIGGERED",
+  "batch": "room17",
+  "counts": {
+   "candidates": 5,
+   "mask_score_pairs": 25,
+   "poses": 4,
+   "renders": 4,
+   "supports": 15
+  },
+  "max_error": 1.1102230246251565e-16,
+  "parent": "ad9ac810a974cacf3359f3ef0c4db5188e71252bae7127ff178502b90afb5a03",
+  "production": "room17_AlexNet_V11_001",
+  "q": "new2_00_h018",
+  "tag": "AlexNet_V11_SIFT"
+ },
+ {
+  "B_held": "NOT_TRIGGERED",
+  "batch": "room17",
+  "counts": {
+   "candidates": 5,
+   "mask_score_pairs": 20,
+   "poses": 3,
+   "renders": 3,
+   "supports": 15
+  },
+  "max_error": 1.1102230246251565e-16,
+  "parent": "ad9ac810a974cacf3359f3ef0c4db5188e71252bae7127ff178502b90afb5a03",
+  "production": "room17_AlexNet_V11_001",
+  "q": "new2_07_h018",
+  "tag": "AlexNet_V11_SIFT"
+ },
+ {
+  "B_held": "NO_POSE",
+  "batch": "room17",
+  "counts": {
+   "candidates": 5,
+   "mask_score_pairs": 0,
+   "poses": 0,
+   "renders": 0,
+   "supports": 15
+  },
+  "max_error": 0.0,
+  "parent": "ad9ac810a974cacf3359f3ef0c4db5188e71252bae7127ff178502b90afb5a03",
+  "production": "room17_AlexNet_V11_001",
+  "q": "new3_00_h018",
+  "tag": "AlexNet_V11_SIFT"
+ },
+ {
+  "B_held": "NOT_TRIGGERED",
+  "batch": "room17",
+  "counts": {
+   "candidates": 5,
+   "mask_score_pairs": 25,
+   "poses": 4,
+   "renders": 4,
+   "supports": 15
+  },
+  "max_error": 1.1102230246251565e-16,
+  "parent": "0824d65622a21793abd100381f36049782e5b42a2d32999a211e47650e53fa0d",
+  "production": "room17_NetVLAD_V11_001",
+  "q": "new0_00_h018",
+  "tag": "NetVLAD_V11_X"
+ },
+ {
+  "B_held": "NOT_TRIGGERED",
+  "batch": "room17",
+  "counts": {
+   "candidates": 5,
+   "mask_score_pairs": 20,
+   "poses": 3,
+   "renders": 3,
+   "supports": 15
+  },
+  "max_error": 2.220446049250313e-16,
+  "parent": "0824d65622a21793abd100381f36049782e5b42a2d32999a211e47650e53fa0d",
+  "production": "room17_NetVLAD_V11_001",
+  "q": "new1_00_h018",
+  "tag": "NetVLAD_V11_X"
+ },
+ {
+  "B_held": "NOT_TRIGGERED",
+  "batch": "room17",
+  "counts": {
+   "candidates": 5,
+   "mask_score_pairs": 25,
+   "poses": 4,
+   "renders": 4,
+   "supports": 15
+  },
+  "max_error": 2.220446049250313e-16,
+  "parent": "0824d65622a21793abd100381f36049782e5b42a2d32999a211e47650e53fa0d",
+  "production": "room17_NetVLAD_V11_001",
+  "q": "new2_00_h018",
+  "tag": "NetVLAD_V11_X"
+ },
+ {
+  "B_held": "VERIFIED",
+  "batch": "room17",
+  "counts": {
+   "candidates": 5,
+   "mask_score_pairs": 10,
+   "poses": 1,
+   "renders": 1,
+   "supports": 15
+  },
+  "max_error": 0.0,
+  "parent": "0824d65622a21793abd100381f36049782e5b42a2d32999a211e47650e53fa0d",
+  "production": "room17_NetVLAD_V11_001",
+  "q": "new3_00_h018",
+  "tag": "NetVLAD_V11_X"
+ },
+ {
+  "B_held": "VERIFIED",
+  "batch": "room17",
+  "counts": {
+   "candidates": 5,
+   "mask_score_pairs": 10,
+   "poses": 1,
+   "renders": 1,
+   "supports": 15
+  },
+  "max_error": 0.0,
+  "parent": "0824d65622a21793abd100381f36049782e5b42a2d32999a211e47650e53fa0d",
+  "production": "room17_NetVLAD_V11_001",
+  "q": "new0_00_h018",
+  "tag": "NetVLAD_V11_SIFT"
+ },
+ {
+  "B_held": "NO_POSE",
+  "batch": "room17",
+  "counts": {
+   "candidates": 5,
+   "mask_score_pairs": 0,
+   "poses": 0,
+   "renders": 0,
+   "supports": 15
+  },
+  "max_error": 0.0,
+  "parent": "0824d65622a21793abd100381f36049782e5b42a2d32999a211e47650e53fa0d",
+  "production": "room17_NetVLAD_V11_001",
+  "q": "new1_00_h018",
+  "tag": "NetVLAD_V11_SIFT"
+ },
+ {
+  "B_held": "NOT_TRIGGERED",
+  "batch": "room17",
+  "counts": {
+   "candidates": 5,
+   "mask_score_pairs": 25,
+   "poses": 4,
+   "renders": 4,
+   "supports": 15
+  },
+  "max_error": 1.1102230246251565e-16,
+  "parent": "0824d65622a21793abd100381f36049782e5b42a2d32999a211e47650e53fa0d",
+  "production": "room17_NetVLAD_V11_001",
+  "q": "new2_00_h018",
+  "tag": "NetVLAD_V11_SIFT"
+ },
+ {
+  "B_held": "NO_POSE",
+  "batch": "room17",
+  "counts": {
+   "candidates": 5,
+   "mask_score_pairs": 0,
+   "poses": 0,
+   "renders": 0,
+   "supports": 15
+  },
+  "max_error": 0.0,
+  "parent": "0824d65622a21793abd100381f36049782e5b42a2d32999a211e47650e53fa0d",
+  "production": "room17_NetVLAD_V11_001",
+  "q": "new3_00_h018",
+  "tag": "NetVLAD_V11_SIFT"
+ },
+ {
+  "B_held": "NOT_TRIGGERED",
+  "batch": "room17",
+  "counts": {
+   "candidates": 5,
+   "mask_score_pairs": 25,
+   "poses": 4,
+   "renders": 4,
+   "supports": 15
+  },
+  "max_error": 1.1102230246251565e-16,
+  "parent": "efc6a0a0a2ff0f40f8fb8eb2420a461566fed1b7a17cd6ffbcdc644f940d06f4",
+  "production": "room17_AlexNet_V00_001",
+  "q": "new0_00_h018",
+  "tag": "AlexNet_V00_X"
+ },
+ {
+  "B_held": "NOT_TRIGGERED",
+  "batch": "room17",
+  "counts": {
+   "candidates": 5,
+   "mask_score_pairs": 15,
+   "poses": 2,
+   "renders": 2,
+   "supports": 15
+  },
+  "max_error": 0.0,
+  "parent": "efc6a0a0a2ff0f40f8fb8eb2420a461566fed1b7a17cd6ffbcdc644f940d06f4",
+  "production": "room17_AlexNet_V00_001",
+  "q": "new1_00_h018",
+  "tag": "AlexNet_V00_X"
+ },
+ {
+  "B_held": "NOT_TRIGGERED",
+  "batch": "room17",
+  "counts": {
+   "candidates": 5,
+   "mask_score_pairs": 20,
+   "poses": 3,
+   "renders": 3,
+   "supports": 15
+  },
+  "max_error": 2.220446049250313e-16,
+  "parent": "efc6a0a0a2ff0f40f8fb8eb2420a461566fed1b7a17cd6ffbcdc644f940d06f4",
+  "production": "room17_AlexNet_V00_001",
+  "q": "new2_00_h018",
+  "tag": "AlexNet_V00_X"
+ },
+ {
+  "B_held": "VERIFIED",
+  "batch": "room17",
+  "counts": {
+   "candidates": 5,
+   "mask_score_pairs": 10,
+   "poses": 1,
+   "renders": 1,
+   "supports": 15
+  },
+  "max_error": 0.0,
+  "parent": "efc6a0a0a2ff0f40f8fb8eb2420a461566fed1b7a17cd6ffbcdc644f940d06f4",
+  "production": "room17_AlexNet_V00_001",
+  "q": "new3_00_h018",
+  "tag": "AlexNet_V00_X"
+ },
+ {
+  "B_held": "VERIFIED",
+  "batch": "room17",
+  "counts": {
+   "candidates": 5,
+   "mask_score_pairs": 10,
+   "poses": 1,
+   "renders": 1,
+   "supports": 15
+  },
+  "max_error": 0.0,
+  "parent": "efc6a0a0a2ff0f40f8fb8eb2420a461566fed1b7a17cd6ffbcdc644f940d06f4",
+  "production": "room17_AlexNet_V00_001",
+  "q": "new0_00_h018",
+  "tag": "AlexNet_V00_SIFT"
+ },
+ {
+  "B_held": "NO_POSE",
+  "batch": "room17",
+  "counts": {
+   "candidates": 5,
+   "mask_score_pairs": 0,
+   "poses": 0,
+   "renders": 0,
+   "supports": 15
+  },
+  "max_error": 0.0,
+  "parent": "efc6a0a0a2ff0f40f8fb8eb2420a461566fed1b7a17cd6ffbcdc644f940d06f4",
+  "production": "room17_AlexNet_V00_001",
+  "q": "new1_00_h018",
+  "tag": "AlexNet_V00_SIFT"
+ },
+ {
+  "B_held": "NOT_TRIGGERED",
+  "batch": "room17",
+  "counts": {
+   "candidates": 5,
+   "mask_score_pairs": 25,
+   "poses": 4,
+   "renders": 4,
+   "supports": 15
+  },
+  "max_error": 1.1102230246251565e-16,
+  "parent": "efc6a0a0a2ff0f40f8fb8eb2420a461566fed1b7a17cd6ffbcdc644f940d06f4",
+  "production": "room17_AlexNet_V00_001",
+  "q": "new2_00_h018",
+  "tag": "AlexNet_V00_SIFT"
+ },
+ {
+  "B_held": "NO_POSE",
+  "batch": "room17",
+  "counts": {
+   "candidates": 5,
+   "mask_score_pairs": 0,
+   "poses": 0,
+   "renders": 0,
+   "supports": 15
+  },
+  "max_error": 0.0,
+  "parent": "efc6a0a0a2ff0f40f8fb8eb2420a461566fed1b7a17cd6ffbcdc644f940d06f4",
+  "production": "room17_AlexNet_V00_001",
+  "q": "new3_00_h018",
+  "tag": "AlexNet_V00_SIFT"
+ },
+ {
+  "B_held": "NOT_TRIGGERED",
+  "batch": "route17",
+  "counts": {
+   "candidates": 5,
+   "mask_score_pairs": 20,
+   "poses": 3,
+   "renders": 3,
+   "supports": 15
+  },
+  "max_error": 2.220446049250313e-16,
+  "parent": "524dfb75ec62465a75d667118b6f9354d0e583b09230e913a7e3df2cecfe27f9",
+  "production": "route17_AlexNet_V11_001",
+  "q": "new0_00_h018",
+  "tag": "AlexNet_V11_X"
+ },
+ {
+  "B_held": "NOT_TRIGGERED",
+  "batch": "route17",
+  "counts": {
+   "candidates": 5,
+   "mask_score_pairs": 15,
+   "poses": 2,
+   "renders": 2,
+   "supports": 15
+  },
+  "max_error": 1.1102230246251565e-16,
+  "parent": "524dfb75ec62465a75d667118b6f9354d0e583b09230e913a7e3df2cecfe27f9",
+  "production": "route17_AlexNet_V11_001",
+  "q": "new0_06_h018",
+  "tag": "AlexNet_V11_X"
+ },
+ {
+  "B_held": "NOT_TRIGGERED",
+  "batch": "route17",
+  "counts": {
+   "candidates": 5,
+   "mask_score_pairs": 20,
+   "poses": 3,
+   "renders": 3,
+   "supports": 15
+  },
+  "max_error": 1.1102230246251565e-16,
+  "parent": "524dfb75ec62465a75d667118b6f9354d0e583b09230e913a7e3df2cecfe27f9",
+  "production": "route17_AlexNet_V11_001",
+  "q": "new0_09_h018",
+  "tag": "AlexNet_V11_X"
+ },
+ {
+  "B_held": "NO_POSE",
+  "batch": "route17",
+  "counts": {
+   "candidates": 5,
+   "mask_score_pairs": 0,
+   "poses": 0,
+   "renders": 0,
+   "supports": 15
+  },
+  "max_error": 0.0,
+  "parent": "524dfb75ec62465a75d667118b6f9354d0e583b09230e913a7e3df2cecfe27f9",
+  "production": "route17_AlexNet_V11_001",
+  "q": "new1_00_h018",
+  "tag": "AlexNet_V11_X"
+ },
+ {
+  "B_held": "NO_POSE",
+  "batch": "route17",
+  "counts": {
+   "candidates": 5,
+   "mask_score_pairs": 0,
+   "poses": 0,
+   "renders": 0,
+   "supports": 15
+  },
+  "max_error": 0.0,
+  "parent": "524dfb75ec62465a75d667118b6f9354d0e583b09230e913a7e3df2cecfe27f9",
+  "production": "route17_AlexNet_V11_001",
+  "q": "new2_00_h018",
+  "tag": "AlexNet_V11_X"
+ },
+ {
+  "B_held": "NO_POSE",
+  "batch": "route17",
+  "counts": {
+   "candidates": 5,
+   "mask_score_pairs": 0,
+   "poses": 0,
+   "renders": 0,
+   "supports": 15
+  },
+  "max_error": 0.0,
+  "parent": "524dfb75ec62465a75d667118b6f9354d0e583b09230e913a7e3df2cecfe27f9",
+  "production": "route17_AlexNet_V11_001",
+  "q": "new3_00_h018",
+  "tag": "AlexNet_V11_X"
+ },
+ {
+  "B_held": "NO_POSE",
+  "batch": "route17",
+  "counts": {
+   "candidates": 5,
+   "mask_score_pairs": 0,
+   "poses": 0,
+   "renders": 0,
+   "supports": 15
+  },
+  "max_error": 0.0,
+  "parent": "524dfb75ec62465a75d667118b6f9354d0e583b09230e913a7e3df2cecfe27f9",
+  "production": "route17_AlexNet_V11_001",
+  "q": "new3_02_h018",
+  "tag": "AlexNet_V11_X"
+ },
+ {
+  "B_held": "NO_POSE",
+  "batch": "route17",
+  "counts": {
+   "candidates": 5,
+   "mask_score_pairs": 0,
+   "poses": 0,
+   "renders": 0,
+   "supports": 15
+  },
+  "max_error": 0.0,
+  "parent": "524dfb75ec62465a75d667118b6f9354d0e583b09230e913a7e3df2cecfe27f9",
+  "production": "route17_AlexNet_V11_001",
+  "q": "new3_05_h018",
+  "tag": "AlexNet_V11_X"
+ },
+ {
+  "B_held": "NO_POSE",
+  "batch": "route17",
+  "counts": {
+   "candidates": 5,
+   "mask_score_pairs": 0,
+   "poses": 0,
+   "renders": 0,
+   "supports": 15
+  },
+  "max_error": 0.0,
+  "parent": "524dfb75ec62465a75d667118b6f9354d0e583b09230e913a7e3df2cecfe27f9",
+  "production": "route17_AlexNet_V11_001",
+  "q": "new3_06_h018",
+  "tag": "AlexNet_V11_X"
+ },
+ {
+  "B_held": "NO_POSE",
+  "batch": "route17",
+  "counts": {
+   "candidates": 5,
+   "mask_score_pairs": 0,
+   "poses": 0,
+   "renders": 0,
+   "supports": 15
+  },
+  "max_error": 0.0,
+  "parent": "524dfb75ec62465a75d667118b6f9354d0e583b09230e913a7e3df2cecfe27f9",
+  "production": "route17_AlexNet_V11_001",
+  "q": "new3_07_h018",
+  "tag": "AlexNet_V11_X"
+ },
+ {
+  "B_held": "NO_POSE",
+  "batch": "route17",
+  "counts": {
+   "candidates": 5,
+   "mask_score_pairs": 0,
+   "poses": 0,
+   "renders": 0,
+   "supports": 15
+  },
+  "max_error": 0.0,
+  "parent": "524dfb75ec62465a75d667118b6f9354d0e583b09230e913a7e3df2cecfe27f9",
+  "production": "route17_AlexNet_V11_001",
+  "q": "new0_00_h018",
+  "tag": "AlexNet_V11_SIFT"
+ },
+ {
+  "B_held": "NO_POSE",
+  "batch": "route17",
+  "counts": {
+   "candidates": 5,
+   "mask_score_pairs": 0,
+   "poses": 0,
+   "renders": 0,
+   "supports": 15
+  },
+  "max_error": 0.0,
+  "parent": "524dfb75ec62465a75d667118b6f9354d0e583b09230e913a7e3df2cecfe27f9",
+  "production": "route17_AlexNet_V11_001",
+  "q": "new0_06_h018",
+  "tag": "AlexNet_V11_SIFT"
+ },
+ {
+  "B_held": "NO_POSE",
+  "batch": "route17",
+  "counts": {
+   "candidates": 5,
+   "mask_score_pairs": 0,
+   "poses": 0,
+   "renders": 0,
+   "supports": 15
+  },
+  "max_error": 0.0,
+  "parent": "524dfb75ec62465a75d667118b6f9354d0e583b09230e913a7e3df2cecfe27f9",
+  "production": "route17_AlexNet_V11_001",
+  "q": "new0_09_h018",
+  "tag": "AlexNet_V11_SIFT"
+ },
+ {
+  "B_held": "NO_POSE",
+  "batch": "route17",
+  "counts": {
+   "candidates": 5,
+   "mask_score_pairs": 0,
+   "poses": 0,
+   "renders": 0,
+   "supports": 15
+  },
+  "max_error": 0.0,
+  "parent": "524dfb75ec62465a75d667118b6f9354d0e583b09230e913a7e3df2cecfe27f9",
+  "production": "route17_AlexNet_V11_001",
+  "q": "new1_00_h018",
+  "tag": "AlexNet_V11_SIFT"
+ },
+ {
+  "B_held": "NO_POSE",
+  "batch": "route17",
+  "counts": {
+   "candidates": 5,
+   "mask_score_pairs": 0,
+   "poses": 0,
+   "renders": 0,
+   "supports": 15
+  },
+  "max_error": 0.0,
+  "parent": "524dfb75ec62465a75d667118b6f9354d0e583b09230e913a7e3df2cecfe27f9",
+  "production": "route17_AlexNet_V11_001",
+  "q": "new2_00_h018",
+  "tag": "AlexNet_V11_SIFT"
+ },
+ {
+  "B_held": "VERIFIED",
+  "batch": "route17",
+  "counts": {
+   "candidates": 5,
+   "mask_score_pairs": 10,
+   "poses": 1,
+   "renders": 1,
+   "supports": 15
+  },
+  "max_error": 0.0,
+  "parent": "524dfb75ec62465a75d667118b6f9354d0e583b09230e913a7e3df2cecfe27f9",
+  "production": "route17_AlexNet_V11_001",
+  "q": "new3_00_h018",
+  "tag": "AlexNet_V11_SIFT"
+ },
+ {
+  "B_held": "VERIFIED",
+  "batch": "route17",
+  "counts": {
+   "candidates": 5,
+   "mask_score_pairs": 10,
+   "poses": 1,
+   "renders": 1,
+   "supports": 15
+  },
+  "max_error": 2.220446049250313e-16,
+  "parent": "524dfb75ec62465a75d667118b6f9354d0e583b09230e913a7e3df2cecfe27f9",
+  "production": "route17_AlexNet_V11_001",
+  "q": "new3_02_h018",
+  "tag": "AlexNet_V11_SIFT"
+ },
+ {
+  "B_held": "ABOVE_THRESHOLD",
+  "batch": "route17",
+  "counts": {
+   "candidates": 5,
+   "mask_score_pairs": 10,
+   "poses": 1,
+   "renders": 1,
+   "supports": 15
+  },
+  "max_error": 2.220446049250313e-16,
+  "parent": "524dfb75ec62465a75d667118b6f9354d0e583b09230e913a7e3df2cecfe27f9",
+  "production": "route17_AlexNet_V11_001",
+  "q": "new3_05_h018",
+  "tag": "AlexNet_V11_SIFT"
+ },
+ {
+  "B_held": "VERIFIED",
+  "batch": "route17",
+  "counts": {
+   "candidates": 5,
+   "mask_score_pairs": 10,
+   "poses": 1,
+   "renders": 1,
+   "supports": 15
+  },
+  "max_error": 0.0,
+  "parent": "524dfb75ec62465a75d667118b6f9354d0e583b09230e913a7e3df2cecfe27f9",
+  "production": "route17_AlexNet_V11_001",
+  "q": "new3_06_h018",
+  "tag": "AlexNet_V11_SIFT"
+ },
+ {
+  "B_held": "VERIFIED",
+  "batch": "route17",
+  "counts": {
+   "candidates": 5,
+   "mask_score_pairs": 10,
+   "poses": 1,
+   "renders": 1,
+   "supports": 15
+  },
+  "max_error": 2.220446049250313e-16,
+  "parent": "524dfb75ec62465a75d667118b6f9354d0e583b09230e913a7e3df2cecfe27f9",
+  "production": "route17_AlexNet_V11_001",
+  "q": "new3_07_h018",
+  "tag": "AlexNet_V11_SIFT"
+ },
+ {
+  "B_held": "NOT_TRIGGERED",
+  "batch": "route17",
+  "counts": {
+   "candidates": 5,
+   "mask_score_pairs": 20,
+   "poses": 3,
+   "renders": 3,
+   "supports": 15
+  },
+  "max_error": 1.1102230246251565e-16,
+  "parent": "d05aad5d908a8c02a6dc1819a7307e2e30c11c26f84242bc2a6818ade5a7cee0",
+  "production": "route17_NetVLAD_V11_001",
+  "q": "new0_00_h018",
+  "tag": "NetVLAD_V11_X"
+ },
+ {
+  "B_held": "NO_POSE",
+  "batch": "route17",
+  "counts": {
+   "candidates": 5,
+   "mask_score_pairs": 0,
+   "poses": 0,
+   "renders": 0,
+   "supports": 15
+  },
+  "max_error": 0.0,
+  "parent": "d05aad5d908a8c02a6dc1819a7307e2e30c11c26f84242bc2a6818ade5a7cee0",
+  "production": "route17_NetVLAD_V11_001",
+  "q": "new1_00_h018",
+  "tag": "NetVLAD_V11_X"
+ },
+ {
+  "B_held": "NO_POSE",
+  "batch": "route17",
+  "counts": {
+   "candidates": 5,
+   "mask_score_pairs": 0,
+   "poses": 0,
+   "renders": 0,
+   "supports": 15
+  },
+  "max_error": 0.0,
+  "parent": "d05aad5d908a8c02a6dc1819a7307e2e30c11c26f84242bc2a6818ade5a7cee0",
+  "production": "route17_NetVLAD_V11_001",
+  "q": "new2_00_h018",
+  "tag": "NetVLAD_V11_X"
+ },
+ {
+  "B_held": "NO_POSE",
+  "batch": "route17",
+  "counts": {
+   "candidates": 5,
+   "mask_score_pairs": 0,
+   "poses": 0,
+   "renders": 0,
+   "supports": 15
+  },
+  "max_error": 0.0,
+  "parent": "d05aad5d908a8c02a6dc1819a7307e2e30c11c26f84242bc2a6818ade5a7cee0",
+  "production": "route17_NetVLAD_V11_001",
+  "q": "new3_00_h018",
+  "tag": "NetVLAD_V11_X"
+ },
+ {
+  "B_held": "NO_POSE",
+  "batch": "route17",
+  "counts": {
+   "candidates": 5,
+   "mask_score_pairs": 0,
+   "poses": 0,
+   "renders": 0,
+   "supports": 15
+  },
+  "max_error": 0.0,
+  "parent": "d05aad5d908a8c02a6dc1819a7307e2e30c11c26f84242bc2a6818ade5a7cee0",
+  "production": "route17_NetVLAD_V11_001",
+  "q": "new3_02_h018",
+  "tag": "NetVLAD_V11_X"
+ },
+ {
+  "B_held": "NO_POSE",
+  "batch": "route17",
+  "counts": {
+   "candidates": 5,
+   "mask_score_pairs": 0,
+   "poses": 0,
+   "renders": 0,
+   "supports": 15
+  },
+  "max_error": 0.0,
+  "parent": "d05aad5d908a8c02a6dc1819a7307e2e30c11c26f84242bc2a6818ade5a7cee0",
+  "production": "route17_NetVLAD_V11_001",
+  "q": "new3_05_h018",
+  "tag": "NetVLAD_V11_X"
+ },
+ {
+  "B_held": "NO_POSE",
+  "batch": "route17",
+  "counts": {
+   "candidates": 5,
+   "mask_score_pairs": 0,
+   "poses": 0,
+   "renders": 0,
+   "supports": 15
+  },
+  "max_error": 0.0,
+  "parent": "d05aad5d908a8c02a6dc1819a7307e2e30c11c26f84242bc2a6818ade5a7cee0",
+  "production": "route17_NetVLAD_V11_001",
+  "q": "new3_06_h018",
+  "tag": "NetVLAD_V11_X"
+ },
+ {
+  "B_held": "NO_POSE",
+  "batch": "route17",
+  "counts": {
+   "candidates": 5,
+   "mask_score_pairs": 0,
+   "poses": 0,
+   "renders": 0,
+   "supports": 15
+  },
+  "max_error": 0.0,
+  "parent": "d05aad5d908a8c02a6dc1819a7307e2e30c11c26f84242bc2a6818ade5a7cee0",
+  "production": "route17_NetVLAD_V11_001",
+  "q": "new3_07_h018",
+  "tag": "NetVLAD_V11_X"
+ },
+ {
+  "B_held": "NO_POSE",
+  "batch": "route17",
+  "counts": {
+   "candidates": 5,
+   "mask_score_pairs": 0,
+   "poses": 0,
+   "renders": 0,
+   "supports": 15
+  },
+  "max_error": 0.0,
+  "parent": "d05aad5d908a8c02a6dc1819a7307e2e30c11c26f84242bc2a6818ade5a7cee0",
+  "production": "route17_NetVLAD_V11_001",
+  "q": "new0_00_h018",
+  "tag": "NetVLAD_V11_SIFT"
+ },
+ {
+  "B_held": "NO_POSE",
+  "batch": "route17",
+  "counts": {
+   "candidates": 5,
+   "mask_score_pairs": 0,
+   "poses": 0,
+   "renders": 0,
+   "supports": 15
+  },
+  "max_error": 0.0,
+  "parent": "d05aad5d908a8c02a6dc1819a7307e2e30c11c26f84242bc2a6818ade5a7cee0",
+  "production": "route17_NetVLAD_V11_001",
+  "q": "new1_00_h018",
+  "tag": "NetVLAD_V11_SIFT"
+ },
+ {
+  "B_held": "NO_POSE",
+  "batch": "route17",
+  "counts": {
+   "candidates": 5,
+   "mask_score_pairs": 0,
+   "poses": 0,
+   "renders": 0,
+   "supports": 15
+  },
+  "max_error": 0.0,
+  "parent": "d05aad5d908a8c02a6dc1819a7307e2e30c11c26f84242bc2a6818ade5a7cee0",
+  "production": "route17_NetVLAD_V11_001",
+  "q": "new2_00_h018",
+  "tag": "NetVLAD_V11_SIFT"
+ },
+ {
+  "B_held": "VERIFIED",
+  "batch": "route17",
+  "counts": {
+   "candidates": 5,
+   "mask_score_pairs": 10,
+   "poses": 1,
+   "renders": 1,
+   "supports": 15
+  },
+  "max_error": 0.0,
+  "parent": "d05aad5d908a8c02a6dc1819a7307e2e30c11c26f84242bc2a6818ade5a7cee0",
+  "production": "route17_NetVLAD_V11_001",
+  "q": "new3_00_h018",
+  "tag": "NetVLAD_V11_SIFT"
+ },
+ {
+  "B_held": "VERIFIED",
+  "batch": "route17",
+  "counts": {
+   "candidates": 5,
+   "mask_score_pairs": 10,
+   "poses": 1,
+   "renders": 1,
+   "supports": 15
+  },
+  "max_error": 2.220446049250313e-16,
+  "parent": "d05aad5d908a8c02a6dc1819a7307e2e30c11c26f84242bc2a6818ade5a7cee0",
+  "production": "route17_NetVLAD_V11_001",
+  "q": "new3_02_h018",
+  "tag": "NetVLAD_V11_SIFT"
+ },
+ {
+  "B_held": "ABOVE_THRESHOLD",
+  "batch": "route17",
+  "counts": {
+   "candidates": 5,
+   "mask_score_pairs": 10,
+   "poses": 1,
+   "renders": 1,
+   "supports": 15
+  },
+  "max_error": 2.220446049250313e-16,
+  "parent": "d05aad5d908a8c02a6dc1819a7307e2e30c11c26f84242bc2a6818ade5a7cee0",
+  "production": "route17_NetVLAD_V11_001",
+  "q": "new3_05_h018",
+  "tag": "NetVLAD_V11_SIFT"
+ },
+ {
+  "B_held": "VERIFIED",
+  "batch": "route17",
+  "counts": {
+   "candidates": 5,
+   "mask_score_pairs": 10,
+   "poses": 1,
+   "renders": 1,
+   "supports": 15
+  },
+  "max_error": 0.0,
+  "parent": "d05aad5d908a8c02a6dc1819a7307e2e30c11c26f84242bc2a6818ade5a7cee0",
+  "production": "route17_NetVLAD_V11_001",
+  "q": "new3_06_h018",
+  "tag": "NetVLAD_V11_SIFT"
+ },
+ {
+  "B_held": "VERIFIED",
+  "batch": "route17",
+  "counts": {
+   "candidates": 5,
+   "mask_score_pairs": 10,
+   "poses": 1,
+   "renders": 1,
+   "supports": 15
+  },
+  "max_error": 2.220446049250313e-16,
+  "parent": "d05aad5d908a8c02a6dc1819a7307e2e30c11c26f84242bc2a6818ade5a7cee0",
+  "production": "route17_NetVLAD_V11_001",
+  "q": "new3_07_h018",
+  "tag": "NetVLAD_V11_SIFT"
+ },
+ {
+  "B_held": "NOT_TRIGGERED",
+  "batch": "route17",
+  "counts": {
+   "candidates": 5,
+   "mask_score_pairs": 20,
+   "poses": 3,
+   "renders": 3,
+   "supports": 15
+  },
+  "max_error": 2.220446049250313e-16,
+  "parent": "a570ddb43669cadcead3f8610d82ab62ce9a307ab5f2c6dd2e730470acd57f2a",
+  "production": "route17_AlexNet_V00_001",
+  "q": "new0_00_h018",
+  "tag": "AlexNet_V00_X"
+ },
+ {
+  "B_held": "NO_POSE",
+  "batch": "route17",
+  "counts": {
+   "candidates": 5,
+   "mask_score_pairs": 0,
+   "poses": 0,
+   "renders": 0,
+   "supports": 15
+  },
+  "max_error": 0.0,
+  "parent": "a570ddb43669cadcead3f8610d82ab62ce9a307ab5f2c6dd2e730470acd57f2a",
+  "production": "route17_AlexNet_V00_001",
+  "q": "new1_00_h018",
+  "tag": "AlexNet_V00_X"
+ },
+ {
+  "B_held": "NO_POSE",
+  "batch": "route17",
+  "counts": {
+   "candidates": 5,
+   "mask_score_pairs": 0,
+   "poses": 0,
+   "renders": 0,
+   "supports": 15
+  },
+  "max_error": 0.0,
+  "parent": "a570ddb43669cadcead3f8610d82ab62ce9a307ab5f2c6dd2e730470acd57f2a",
+  "production": "route17_AlexNet_V00_001",
+  "q": "new2_00_h018",
+  "tag": "AlexNet_V00_X"
+ },
+ {
+  "B_held": "NO_POSE",
+  "batch": "route17",
+  "counts": {
+   "candidates": 5,
+   "mask_score_pairs": 0,
+   "poses": 0,
+   "renders": 0,
+   "supports": 15
+  },
+  "max_error": 0.0,
+  "parent": "a570ddb43669cadcead3f8610d82ab62ce9a307ab5f2c6dd2e730470acd57f2a",
+  "production": "route17_AlexNet_V00_001",
+  "q": "new3_00_h018",
+  "tag": "AlexNet_V00_X"
+ },
+ {
+  "B_held": "NO_POSE",
+  "batch": "route17",
+  "counts": {
+   "candidates": 5,
+   "mask_score_pairs": 0,
+   "poses": 0,
+   "renders": 0,
+   "supports": 15
+  },
+  "max_error": 0.0,
+  "parent": "a570ddb43669cadcead3f8610d82ab62ce9a307ab5f2c6dd2e730470acd57f2a",
+  "production": "route17_AlexNet_V00_001",
+  "q": "new3_02_h018",
+  "tag": "AlexNet_V00_X"
+ },
+ {
+  "B_held": "NO_POSE",
+  "batch": "route17",
+  "counts": {
+   "candidates": 5,
+   "mask_score_pairs": 0,
+   "poses": 0,
+   "renders": 0,
+   "supports": 15
+  },
+  "max_error": 0.0,
+  "parent": "a570ddb43669cadcead3f8610d82ab62ce9a307ab5f2c6dd2e730470acd57f2a",
+  "production": "route17_AlexNet_V00_001",
+  "q": "new3_05_h018",
+  "tag": "AlexNet_V00_X"
+ },
+ {
+  "B_held": "NO_POSE",
+  "batch": "route17",
+  "counts": {
+   "candidates": 5,
+   "mask_score_pairs": 0,
+   "poses": 0,
+   "renders": 0,
+   "supports": 15
+  },
+  "max_error": 0.0,
+  "parent": "a570ddb43669cadcead3f8610d82ab62ce9a307ab5f2c6dd2e730470acd57f2a",
+  "production": "route17_AlexNet_V00_001",
+  "q": "new3_06_h018",
+  "tag": "AlexNet_V00_X"
+ },
+ {
+  "B_held": "NO_POSE",
+  "batch": "route17",
+  "counts": {
+   "candidates": 5,
+   "mask_score_pairs": 0,
+   "poses": 0,
+   "renders": 0,
+   "supports": 15
+  },
+  "max_error": 0.0,
+  "parent": "a570ddb43669cadcead3f8610d82ab62ce9a307ab5f2c6dd2e730470acd57f2a",
+  "production": "route17_AlexNet_V00_001",
+  "q": "new3_07_h018",
+  "tag": "AlexNet_V00_X"
+ },
+ {
+  "B_held": "NO_POSE",
+  "batch": "route17",
+  "counts": {
+   "candidates": 5,
+   "mask_score_pairs": 0,
+   "poses": 0,
+   "renders": 0,
+   "supports": 15
+  },
+  "max_error": 0.0,
+  "parent": "a570ddb43669cadcead3f8610d82ab62ce9a307ab5f2c6dd2e730470acd57f2a",
+  "production": "route17_AlexNet_V00_001",
+  "q": "new0_00_h018",
+  "tag": "AlexNet_V00_SIFT"
+ },
+ {
+  "B_held": "NO_POSE",
+  "batch": "route17",
+  "counts": {
+   "candidates": 5,
+   "mask_score_pairs": 0,
+   "poses": 0,
+   "renders": 0,
+   "supports": 15
+  },
+  "max_error": 0.0,
+  "parent": "a570ddb43669cadcead3f8610d82ab62ce9a307ab5f2c6dd2e730470acd57f2a",
+  "production": "route17_AlexNet_V00_001",
+  "q": "new1_00_h018",
+  "tag": "AlexNet_V00_SIFT"
+ },
+ {
+  "B_held": "NO_POSE",
+  "batch": "route17",
+  "counts": {
+   "candidates": 5,
+   "mask_score_pairs": 0,
+   "poses": 0,
+   "renders": 0,
+   "supports": 15
+  },
+  "max_error": 0.0,
+  "parent": "a570ddb43669cadcead3f8610d82ab62ce9a307ab5f2c6dd2e730470acd57f2a",
+  "production": "route17_AlexNet_V00_001",
+  "q": "new2_00_h018",
+  "tag": "AlexNet_V00_SIFT"
+ },
+ {
+  "B_held": "VERIFIED",
+  "batch": "route17",
+  "counts": {
+   "candidates": 5,
+   "mask_score_pairs": 10,
+   "poses": 1,
+   "renders": 1,
+   "supports": 15
+  },
+  "max_error": 0.0,
+  "parent": "a570ddb43669cadcead3f8610d82ab62ce9a307ab5f2c6dd2e730470acd57f2a",
+  "production": "route17_AlexNet_V00_001",
+  "q": "new3_00_h018",
+  "tag": "AlexNet_V00_SIFT"
+ },
+ {
+  "B_held": "VERIFIED",
+  "batch": "route17",
+  "counts": {
+   "candidates": 5,
+   "mask_score_pairs": 10,
+   "poses": 1,
+   "renders": 1,
+   "supports": 15
+  },
+  "max_error": 2.220446049250313e-16,
+  "parent": "a570ddb43669cadcead3f8610d82ab62ce9a307ab5f2c6dd2e730470acd57f2a",
+  "production": "route17_AlexNet_V00_001",
+  "q": "new3_02_h018",
+  "tag": "AlexNet_V00_SIFT"
+ },
+ {
+  "B_held": "ABOVE_THRESHOLD",
+  "batch": "route17",
+  "counts": {
+   "candidates": 5,
+   "mask_score_pairs": 10,
+   "poses": 1,
+   "renders": 1,
+   "supports": 15
+  },
+  "max_error": 2.220446049250313e-16,
+  "parent": "a570ddb43669cadcead3f8610d82ab62ce9a307ab5f2c6dd2e730470acd57f2a",
+  "production": "route17_AlexNet_V00_001",
+  "q": "new3_05_h018",
+  "tag": "AlexNet_V00_SIFT"
+ },
+ {
+  "B_held": "VERIFIED",
+  "batch": "route17",
+  "counts": {
+   "candidates": 5,
+   "mask_score_pairs": 10,
+   "poses": 1,
+   "renders": 1,
+   "supports": 15
+  },
+  "max_error": 0.0,
+  "parent": "a570ddb43669cadcead3f8610d82ab62ce9a307ab5f2c6dd2e730470acd57f2a",
+  "production": "route17_AlexNet_V00_001",
+  "q": "new3_06_h018",
+  "tag": "AlexNet_V00_SIFT"
+ },
+ {
+  "B_held": "VERIFIED",
+  "batch": "route17",
+  "counts": {
+   "candidates": 5,
+   "mask_score_pairs": 10,
+   "poses": 1,
+   "renders": 1,
+   "supports": 15
+  },
+  "max_error": 2.220446049250313e-16,
+  "parent": "a570ddb43669cadcead3f8610d82ab62ce9a307ab5f2c6dd2e730470acd57f2a",
+  "production": "route17_AlexNet_V00_001",
+  "q": "new3_07_h018",
+  "tag": "AlexNet_V00_SIFT"
+ }
+]

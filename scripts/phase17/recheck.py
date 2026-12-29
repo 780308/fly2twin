@@ -17,6 +17,7 @@ from .portable import (
     criterion,
     solutions,
 )
+from .seals import verify_trials
 from .tables import tables, store, flag
 
 
@@ -278,18 +279,7 @@ def inventory():
     return {
         p.relative_to(E).as_posix(): sha(p.read_bytes())
         for p in sorted(E.rglob("*"))
-        if p.is_file()
-        and p.relative_to(E).parts[0]
-        in (
-            "blind",
-            "truth",
-            "tables",
-            "locks",
-            "components",
-            "costs",
-            "review",
-            "scene",
-        )
+        if p.is_file() and p != E / "inventory.json"
     }
 
 
@@ -306,6 +296,7 @@ def reconstruct():
     for b in BATCHES:
         blind, labels = batch_data(b)
         data[b] = (blind, validate_batch(b, blind, labels, lock["tau"]["tau"]))
+    require(verify_trials(data, lock) == 880, "trial count")
     tau = calibrate(data)
     ts = tables(data)
     return data, ts, gates(ts, tau)

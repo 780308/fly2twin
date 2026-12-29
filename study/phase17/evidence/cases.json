@@ -1,0 +1,335 @@
+[
+  {
+    "label": "304 与 117",
+    "batch": "confirm",
+    "tag": "AlexNet_V11_X",
+    "q": "new2_01_h018",
+    "path": "case_00.png",
+    "sha256": "f3d78a5fd7b95058c031476782b3dffc682729728840914d3cfd31c121d411e0",
+    "original": 4,
+    "winner": 5,
+    "single": "NOT_TRIGGERED",
+    "candidates": [
+      {
+        "g": "g052_h018",
+        "inliers": 117,
+        "d": 0.9140578257866748,
+        "windows": 577,
+        "correct": true,
+        "r": 0.6209320705995216,
+        "severe": false,
+        "strict": true,
+        "t": 0.00789560155871048
+      },
+      {
+        "g": "g067_h018",
+        "inliers": 304,
+        "d": 1.0010068990438514,
+        "windows": 577,
+        "correct": true,
+        "r": 0.95538779653199,
+        "severe": false,
+        "strict": false,
+        "t": 0.10603976209104632
+      },
+      {
+        "g": "g051_h018",
+        "inliers": 210,
+        "d": 0.8524458347684817,
+        "windows": 577,
+        "correct": true,
+        "r": 0.43978716028418496,
+        "severe": false,
+        "strict": true,
+        "t": 0.01883039129024172
+      }
+    ]
+  },
+  {
+    "label": "严重错解被拦截",
+    "batch": "icl",
+    "tag": "AlexNet_V11_X",
+    "q": "confirm1_08_h018",
+    "path": "case_01.png",
+    "sha256": "63c03079d24fcd427efa73d06159470fd985c7a0468638c49c0d204e2bf867cf",
+    "original": 5,
+    "winner": 5,
+    "single": "ABOVE_THRESHOLD",
+    "candidates": [
+      {
+        "g": "g006_h018",
+        "inliers": 14,
+        "d": 1.1759378315319102,
+        "windows": 1781,
+        "correct": false,
+        "r": 142.87182009318957,
+        "severe": true,
+        "strict": false,
+        "t": 0.554247443198785
+      }
+    ]
+  },
+  {
+    "label": "严重错解通过",
+    "batch": "icl",
+    "tag": "NetVLAD_V00_X",
+    "q": "confirm3_08_h018",
+    "path": "case_02.png",
+    "sha256": "19f702b0e6241d56f343cb39216fc532de8548b5320ef10baf50bec282826135",
+    "original": 1,
+    "winner": 1,
+    "single": "VERIFIED",
+    "candidates": [
+      {
+        "g": "g003_h018",
+        "inliers": 110,
+        "d": 1.06662857079693,
+        "windows": 733,
+        "correct": false,
+        "r": 179.74366196998614,
+        "severe": true,
+        "strict": false,
+        "t": 3.749566060529204
+      }
+    ]
+  },
+  {
+    "label": "同一查询另一图库",
+    "batch": "icl",
+    "tag": "NetVLAD_V11_X",
+    "q": "confirm3_08_h018",
+    "path": "case_03.png",
+    "sha256": "a81bdc309bac636c0ce91e4810642f47775d49cd8b24f8d9f9ac04ac91ad859c",
+    "original": 5,
+    "winner": 5,
+    "single": "VERIFIED",
+    "candidates": [
+      {
+        "g": "g091_h018",
+        "inliers": 43,
+        "d": 1.0911150740283981,
+        "windows": 724,
+        "correct": false,
+        "r": 179.29569725630026,
+        "severe": true,
+        "strict": false,
+        "t": 3.7419878233543753
+      }
+    ]
+  },
+  {
+    "label": "首个救回",
+    "batch": "room17",
+    "tag": "AlexNet_V11_X",
+    "q": "new1_08_h018",
+    "path": "case_04.png",
+    "sha256": "3abb49d4163b5c634d7ac5bd5a0c8eed39d40842f5d353372b0210b0499a1f67",
+    "original": 1,
+    "winner": 2,
+    "single": "NOT_TRIGGERED",
+    "candidates": [
+      {
+        "g": "g071_h018",
+        "inliers": 481,
+        "d": 0.9752396505162465,
+        "windows": 739,
+        "correct": true,
+        "r": 1.733588903626012,
+        "severe": false,
+        "strict": false,
+        "t": 0.07166314866841987
+      },
+      {
+        "g": "g063_h018",
+        "inliers": 292,
+        "d": 0.9739654970714672,
+        "windows": 739,
+        "correct": true,
+        "r": 0.5778982476440493,
+        "severe": false,
+        "strict": true,
+        "t": 0.00993330218579802
+      }
+    ]
+  },
+  {
+    "label": "首个退步",
+    "batch": "room17",
+    "tag": "AlexNet_V11_X",
+    "q": "new2_07_h018",
+    "path": "case_05.png",
+    "sha256": "836271d6d2186e4097254f3b7ac838fe5db78479839fb8e23c76e295be992e5a",
+    "original": 1,
+    "winner": 2,
+    "single": "NOT_TRIGGERED",
+    "candidates": [
+      {
+        "g": "g052_h018",
+        "inliers": 787,
+        "d": 0.8975828248430713,
+        "windows": 1486,
+        "correct": true,
+        "r": 0.41675353427035156,
+        "severe": false,
+        "strict": true,
+        "t": 0.03539139784231175
+      },
+      {
+        "g": "g068_h018",
+        "inliers": 656,
+        "d": 0.8920798336491792,
+        "windows": 1486,
+        "correct": true,
+        "r": 1.5024483417579033,
+        "severe": false,
+        "strict": false,
+        "t": 0.0637072028855956
+      },
+      {
+        "g": "g076_h018",
+        "inliers": 405,
+        "d": 0.9602479932397646,
+        "windows": 1486,
+        "correct": true,
+        "r": 1.6391816110105633,
+        "severe": false,
+        "strict": false,
+        "t": 0.1381628064819642
+      }
+    ]
+  },
+  {
+    "label": "首个误拒",
+    "batch": "room17",
+    "tag": "AlexNet_V11_X",
+    "q": null
+  },
+  {
+    "label": "首个证据不足",
+    "batch": "room17",
+    "tag": "AlexNet_V11_X",
+    "q": "new1_00_h018",
+    "path": "case_07.png",
+    "sha256": "787d16b655c05d8af982eff282720630f742cccb53a400e03c3530e8dbe62c05",
+    "original": 2,
+    "winner": 2,
+    "single": "NOT_TRIGGERED",
+    "candidates": [
+      {
+        "g": "g055_h018",
+        "inliers": 334,
+        "d": null,
+        "windows": 32,
+        "correct": true,
+        "r": 0.40308655110082237,
+        "severe": false,
+        "strict": true,
+        "t": 0.03447712725071037
+      },
+      {
+        "g": "g071_h018",
+        "inliers": 440,
+        "d": null,
+        "windows": 32,
+        "correct": true,
+        "r": 1.726226506129219,
+        "severe": false,
+        "strict": false,
+        "t": 0.050430001445396964
+      }
+    ]
+  },
+  {
+    "label": "首个救回",
+    "batch": "route17",
+    "tag": "AlexNet_V11_X",
+    "q": "new0_06_h018",
+    "path": "case_08.png",
+    "sha256": "68f6fd649f6d9003e1f86198cb3ce810f74df3434b8852e27c67a8137ba202c9",
+    "original": 1,
+    "winner": 4,
+    "single": "NOT_TRIGGERED",
+    "candidates": [
+      {
+        "g": "g069_h018",
+        "inliers": 1256,
+        "d": 0.94300983712278,
+        "windows": 185,
+        "correct": true,
+        "r": 3.7892000981514746,
+        "severe": false,
+        "strict": false,
+        "t": 0.07028941382003058
+      },
+      {
+        "g": "g045_h018",
+        "inliers": 1035,
+        "d": 0.8767139747638865,
+        "windows": 185,
+        "correct": true,
+        "r": 1.325755003411096,
+        "severe": false,
+        "strict": true,
+        "t": 0.027045791796232593
+      }
+    ]
+  },
+  {
+    "label": "首个退步",
+    "batch": "route17",
+    "tag": "AlexNet_V11_X",
+    "q": "new0_09_h018",
+    "path": "case_09.png",
+    "sha256": "02057bbf777783907e0661a3ce565811f9e64a1e3a6fb79b442ebaa33bcb3377",
+    "original": 2,
+    "winner": 3,
+    "single": "NOT_TRIGGERED",
+    "candidates": [
+      {
+        "g": "g069_h018",
+        "inliers": 764,
+        "d": 0.9477534925174337,
+        "windows": 321,
+        "correct": true,
+        "r": 3.317868322801716,
+        "severe": false,
+        "strict": false,
+        "t": 0.08173808755534195
+      },
+      {
+        "g": "g029_h018",
+        "inliers": 1100,
+        "d": 0.9141590093340145,
+        "windows": 321,
+        "correct": true,
+        "r": 2.160713641021293,
+        "severe": false,
+        "strict": true,
+        "t": 0.044963368548201973
+      },
+      {
+        "g": "g045_h018",
+        "inliers": 537,
+        "d": 0.9083930209188202,
+        "windows": 321,
+        "correct": true,
+        "r": 5.539168501691265,
+        "severe": false,
+        "strict": false,
+        "t": 0.1836303616865208
+      }
+    ]
+  },
+  {
+    "label": "首个误拒",
+    "batch": "route17",
+    "tag": "AlexNet_V11_X",
+    "q": null
+  },
+  {
+    "label": "首个证据不足",
+    "batch": "route17",
+    "tag": "AlexNet_V11_X",
+    "q": null
+  }
+]

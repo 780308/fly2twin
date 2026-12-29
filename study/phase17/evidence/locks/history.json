@@ -1,0 +1,51 @@
+{
+  "development": {
+    "commit": "07b16c18cfae0cc8f16e06f1362efe23beb7dcf2",
+    "committed": "2026-12-29T22:47:28+08:00",
+    "manifest": "development.json",
+    "sha256": "d910eb041ba6d99411f39968c41ddb97ce391c8a14c50e396e6a30758557fbc3"
+  },
+  "calibration": {
+    "commit": "f95f4415354fdde5cbcf287976147604c0a0b811",
+    "committed": "2026-12-29T22:59:03+08:00",
+    "manifest": "tau.json",
+    "sha256": "34122a87b4c856764de942a6a46ce24dac95d59d7e42b9c938d4744513e4a7ee"
+  },
+  "confirmation": {
+    "commit": "c9d998995be0d694faa25c70af320795f1418e87",
+    "committed": "2026-12-29T23:02:19+08:00",
+    "manifest": "locks/confirmation.json",
+    "sha256": "0b5a03acaa308fe052f475a7b4a59cca3cdeef1e6f0ccca7c57d8141cd781c0f"
+  },
+  "selected": "X_InLoc",
+  "tau": {
+    "count": -55,
+    "median": 1.9143298926421155,
+    "fraction": -0.27228525121555913,
+    "B-geo": -27,
+    "V-base": 1.0980561780712756,
+    "V-common": 1.106900632588084,
+    "V-held": 1.135965431026015,
+    "V-all": 1.2006982121029977,
+    "V-random": 1.1285673121420394,
+    "InLoc": 0.422889769077301
+  },
+  "sequence": [
+    "development",
+    "pilot",
+    "seen",
+    "calibration",
+    "confirmation",
+    "release",
+    "blind x8",
+    "seal",
+    "score once",
+    "diagnostics and dedicated timing on seen batches only"
+  ],
+  "changes": [
+    "开发锁提交前补齐外部参数并重算协议摘要。开发锁后仅修正合成控制对边缘的错误断言，保留 controls_001 和 controls_002，未改核验规则。",
+    "确认锁前 ICL 几何初稿未过近重复检查，第二版线段交叉，正式版提高段间距。未读取新查询 RGB 或结果。",
+    "InLoc 运行 VLFeat C 和独立移植。未运行 MATLAB 版全流程。MeshLoc 独立调用上游计分与哈希，项目内沿用固定 PnP。",
+    "确认锁后未更改机位、数据、模型、推断、评分、判据或阈值。过程中的提交仅补充复核、导出、分析和文档。独立复核与事后诊断未添加新确认样本。"
+  ]
+}

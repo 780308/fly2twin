@@ -1,0 +1,5 @@
+P=/home/dongxianghong/projects
+export R=$P/fly2twin_work/phase17_pose_verification O=$P/fly2twin_work/phase16_localization_retrieval
+export C=$P/s20_work/method_baselines/environments/pgsr_r0/bin/python G=$P/s20_work/method_baselines/environments/p1_3dgs/bin/python
+export PYTHONPATH=$P/fly2twin_work/phase12_tum_real2sim_20261217/fixed/software/usd_python
+export PYTHONDONTWRITEBYTECODE=1 OMP_NUM_THREADS=4 MKL_NUM_THREADS=4 OPENBLAS_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1

@@ -1,0 +1,378 @@
+{
+ "room17_AlexNet_V00_001": {
+  "SIFT": {
+   "native": {
+    "input": "f6a8a81d2a2713d1e0ce7a8bc8f26fc2c6b6f249e7d7d5f7ea44ba91970b8239",
+    "opened": 253,
+    "trace": "34d9d523c39a6e3b446d7d401fee8b2179e3bd650dec24b943a1a89220a130dd"
+   },
+   "pnp": {
+    "seen": [
+     "/input/arrays.npz"
+    ],
+    "trace_sha": "ba1c7934812103ad4a739e0423a5696d721fa0ef52e042a52b657ee03af6bd95"
+   }
+  },
+  "X": {
+   "native": {
+    "input": "f6a8a81d2a2713d1e0ce7a8bc8f26fc2c6b6f249e7d7d5f7ea44ba91970b8239",
+    "opened": 2325,
+    "trace": "5687117a0ee32cbf27d7ce6add8c5f0c141ced2846f50dba0ea9c99a3321490b"
+   },
+   "pnp": {
+    "seen": [
+     "/input/arrays.npz"
+    ],
+    "trace_sha": "582c6764589aa5e8384c9192ae56131ab6e5ba5b1810271e83718b240e6dd5c8"
+   }
+  },
+  "coordinates": 168171,
+  "pairs": 400,
+  "rank": {
+   "input": "75664f287a6d38babc011fa80a158feefc426a3006192673b9b5e685e3f3e441",
+   "opened": 2854,
+   "trace": "62bf7bde1c0716401b84f7276cbaa7259e424d34245337f7f425e6f33c8744f7"
+  },
+  "renders": 157,
+  "visual": {
+   "seen": [
+    "/input/arrays.npz",
+    "/input/libphase17_vlfeat.so",
+    "/input/scene/appearance.png",
+    "/input/scene/scene.usda",
+    "/input/scene/survey_visual.usdc",
+    "/input/src/vlfeat/bin/glnxa64/libvl.so"
+   ],
+   "trace_sha": "f61a5dc3ebfd8cb418745090a06188ee61550e5b1362286ea90a5db4bebafb25"
+  }
+ },
+ "room17_AlexNet_V11_001": {
+  "SIFT": {
+   "native": {
+    "input": "6a5f75f7ceeb039def4a985b94c74d8ab80f3d9b93cc8589a83fd58461dc821e",
+    "opened": 253,
+    "trace": "8c8c339770d6e2b5c003cb84fc9eaeb738d100b486f3f20b2abbd4288f666566"
+   },
+   "pnp": {
+    "seen": [
+     "/input/arrays.npz"
+    ],
+    "trace_sha": "c8da1fed04ab1df1380f4eeb6660f91f91b64641b300c4f5c93141f72b19509a"
+   }
+  },
+  "X": {
+   "native": {
+    "input": "6a5f75f7ceeb039def4a985b94c74d8ab80f3d9b93cc8589a83fd58461dc821e",
+    "opened": 2325,
+    "trace": "5cc2a9acd79b54a2c926ca12e6409a74f45485846655d144f76e7cfdf551292e"
+   },
+   "pnp": {
+    "seen": [
+     "/input/arrays.npz"
+    ],
+    "trace_sha": "fc16728a6ab2ca3055969ab93e15c34540c6caee27293209c355fbdb71d1e779"
+   }
+  },
+  "coordinates": 160921,
+  "pairs": 400,
+  "rank": {
+   "input": "781e924f80f240d3b1e314c8ed54ff550f242893922a449906d4af681d2aee5f",
+   "opened": 2854,
+   "trace": "5bf479e714454250d87b11ccd9061ed43479872fd5eb5910e29ec812bc7b654c"
+  },
+  "renders": 150,
+  "visual": {
+   "seen": [
+    "/input/arrays.npz",
+    "/input/libphase17_vlfeat.so",
+    "/input/scene/appearance.png",
+    "/input/scene/scene.usda",
+    "/input/scene/survey_visual.usdc",
+    "/input/src/vlfeat/bin/glnxa64/libvl.so"
+   ],
+   "trace_sha": "cce71bed674281eebb77caa80c3b5a3751b381e77a05f3339e2a0478ad4e0acd"
+  }
+ },
+ "room17_AlexNet_V11_002": {
+  "SIFT": {
+   "native": {
+    "input": "6a5f75f7ceeb039def4a985b94c74d8ab80f3d9b93cc8589a83fd58461dc821e",
+    "opened": 253,
+    "trace": "db8a504da1b81e320249262fc710d33a6fdb63053004bb0b1cd1763385732a12"
+   },
+   "pnp": {
+    "seen": [
+     "/input/arrays.npz"
+    ],
+    "trace_sha": "acdf404a4937fce0d63f1666f60f5fe6cfa2506dfcc4cf7bbcda4180bce01d37"
+   }
+  },
+  "X": {
+   "native": {
+    "input": "6a5f75f7ceeb039def4a985b94c74d8ab80f3d9b93cc8589a83fd58461dc821e",
+    "opened": 2325,
+    "trace": "b71c422f3d03735b5764bf3ddcb44e3841f855c493039700bd03744862cf1d7b"
+   },
+   "pnp": {
+    "seen": [
+     "/input/arrays.npz"
+    ],
+    "trace_sha": "a2d655d3ba96cbf9e11cd831e2009315b544f925c7cb344305ec9b17463691d9"
+   }
+  },
+  "coordinates": 160921,
+  "pairs": 400,
+  "rank": {
+   "input": "781e924f80f240d3b1e314c8ed54ff550f242893922a449906d4af681d2aee5f",
+   "opened": 2854,
+   "trace": "0f58a062ea5b666659865701290001652c0fe3b043518b4cb04b853512659959"
+  },
+  "renders": 150,
+  "visual": {
+   "seen": [
+    "/input/arrays.npz",
+    "/input/libphase17_vlfeat.so",
+    "/input/scene/appearance.png",
+    "/input/scene/scene.usda",
+    "/input/scene/survey_visual.usdc",
+    "/input/src/vlfeat/bin/glnxa64/libvl.so"
+   ],
+   "trace_sha": "5bfd6efd291edd3674f1c682004840c185645346d7e6feb82ef4b8db57fc34a3"
+  }
+ },
+ "room17_NetVLAD_V11_001": {
+  "SIFT": {
+   "native": {
+    "input": "d3ad9d959900ef791c4c36bf00d0e5887d313c58efaff68ef02b4cb3e0e35608",
+    "opened": 253,
+    "trace": "46f02f5df4ac6c4b7fa68e89a8fc6f414ae852e8da29622790a0679abba28a39"
+   },
+   "pnp": {
+    "seen": [
+     "/input/arrays.npz"
+    ],
+    "trace_sha": "3b2bf093b76c65dd9ef25a1d4e542d63663766174c761ec08a3d347415122ef7"
+   }
+  },
+  "X": {
+   "native": {
+    "input": "d3ad9d959900ef791c4c36bf00d0e5887d313c58efaff68ef02b4cb3e0e35608",
+    "opened": 2325,
+    "trace": "47c413727ecf6d74fa7a05c914bb77b0697a896c7f16b176cdb3177a7ebe7819"
+   },
+   "pnp": {
+    "seen": [
+     "/input/arrays.npz"
+    ],
+    "trace_sha": "9232f82b8b2a2fca27bcb6108f00bfb277dcd8341ccc6dbed9e782a14b07fb59"
+   }
+  },
+  "coordinates": 159467,
+  "pairs": 400,
+  "rank": {
+   "input": "781e924f80f240d3b1e314c8ed54ff550f242893922a449906d4af681d2aee5f",
+   "opened": 3047,
+   "trace": "9c0cf2ca883f9047c73622459bf5d640c9fefd129255a5422a7019ffb615b866"
+  },
+  "renders": 177,
+  "visual": {
+   "seen": [
+    "/input/arrays.npz",
+    "/input/libphase17_vlfeat.so",
+    "/input/scene/appearance.png",
+    "/input/scene/scene.usda",
+    "/input/scene/survey_visual.usdc",
+    "/input/src/vlfeat/bin/glnxa64/libvl.so"
+   ],
+   "trace_sha": "94146c61827444d094d977e1e0c039a7ca748384485e2dd42f64f80c9d4a12df"
+  }
+ },
+ "route17_AlexNet_V00_001": {
+  "SIFT": {
+   "native": {
+    "input": "075c4420006e1c4c913e6327bc96099120ca36a63fb91a3b977e6ed52f00c2df",
+    "opened": 253,
+    "trace": "38291629fdb16e1a055e540e14be70909ba59601446d6ef24feb3ed90e82a85d"
+   },
+   "pnp": {
+    "seen": [
+     "/input/arrays.npz"
+    ],
+    "trace_sha": "b4e178fdae3dc24bbf955b2ad8b35e4e3930acf6941eff281b288a3848251be3"
+   }
+  },
+  "X": {
+   "native": {
+    "input": "075c4420006e1c4c913e6327bc96099120ca36a63fb91a3b977e6ed52f00c2df",
+    "opened": 2325,
+    "trace": "b99b58030ae2d18476ede6d7753e321aecfe5627176472f4cdc78c9618cfbe3c"
+   },
+   "pnp": {
+    "seen": [
+     "/input/arrays.npz"
+    ],
+    "trace_sha": "1d20f5c89c47c6db7de7ac010aa307611cc40234f82384ef675de08d2a8984d9"
+   }
+  },
+  "coordinates": 59239,
+  "pairs": 400,
+  "rank": {
+   "input": "3562898b83916680b5c27d439bfb27ac8ffbfd8c0b595aef1417f9b1f2791b5f",
+   "opened": 2854,
+   "trace": "96a3d1f9793c0387863d6e87a17a7bde8edf250f2693efa5279d0f16cc07085f"
+  },
+  "renders": 40,
+  "visual": {
+   "seen": [
+    "/input/arrays.npz",
+    "/input/libphase17_vlfeat.so",
+    "/input/scene/appearance.png",
+    "/input/scene/scene.usda",
+    "/input/scene/survey_visual.usdc",
+    "/input/src/vlfeat/bin/glnxa64/libvl.so"
+   ],
+   "trace_sha": "a06b873c34d5db19852e2951ad90bf129e844502441198857e7390c6bc5952fe"
+  }
+ },
+ "route17_AlexNet_V11_001": {
+  "SIFT": {
+   "native": {
+    "input": "919bbb2358896793a3d402adeb3779cec35748a08341505b6d18bd44589d21cf",
+    "opened": 253,
+    "trace": "f0a7d0967a8c5f39cfdb35dc48c8ab8065cbf7b15cf6b27a1c4aa4d443df75e9"
+   },
+   "pnp": {
+    "seen": [
+     "/input/arrays.npz"
+    ],
+    "trace_sha": "d5bace1775c964349a3b683b0302a1c739c8a6fef31aeb540e50fc2e52552cfd"
+   }
+  },
+  "X": {
+   "native": {
+    "input": "919bbb2358896793a3d402adeb3779cec35748a08341505b6d18bd44589d21cf",
+    "opened": 2325,
+    "trace": "62826a73f3842a1bb1d5e69dd175cfcf2ebbe3e104f54dcdce6d36dda88d0640"
+   },
+   "pnp": {
+    "seen": [
+     "/input/arrays.npz"
+    ],
+    "trace_sha": "324068cab8118e68bd353d441b6a399964b5bd4924449321b6361209d18aa3d2"
+   }
+  },
+  "coordinates": 59239,
+  "pairs": 400,
+  "rank": {
+   "input": "dfbde4f1e8381b39d62decf0c9080dd84ab895ef18c46309194bc9529915606b",
+   "opened": 2854,
+   "trace": "882874cc2553be8e425ce658345106a3febe79b4859e7f96ebc7fcd19166aee4"
+  },
+  "renders": 40,
+  "visual": {
+   "seen": [
+    "/input/arrays.npz",
+    "/input/libphase17_vlfeat.so",
+    "/input/scene/appearance.png",
+    "/input/scene/scene.usda",
+    "/input/scene/survey_visual.usdc",
+    "/input/src/vlfeat/bin/glnxa64/libvl.so"
+   ],
+   "trace_sha": "1e6ad9a6948a9776a7b8741b45d02f74da1dffee04207c10fcd1cd7f843ab764"
+  }
+ },
+ "route17_AlexNet_V11_002": {
+  "SIFT": {
+   "native": {
+    "input": "919bbb2358896793a3d402adeb3779cec35748a08341505b6d18bd44589d21cf",
+    "opened": 253,
+    "trace": "a5825b38175859c10842e765b6b9888204ff0b6b33e8beaaba8a3df3dd6c68cc"
+   },
+   "pnp": {
+    "seen": [
+     "/input/arrays.npz"
+    ],
+    "trace_sha": "8c486dcc22f71cf946a2dfdb8fc85b11ebb09d1c886e9975951cacec16cfa8ed"
+   }
+  },
+  "X": {
+   "native": {
+    "input": "919bbb2358896793a3d402adeb3779cec35748a08341505b6d18bd44589d21cf",
+    "opened": 2325,
+    "trace": "1a4458a1d62e0ab9787905d6b5252d3a9a0205e604235ac7f05fe692f94ae4b3"
+   },
+   "pnp": {
+    "seen": [
+     "/input/arrays.npz"
+    ],
+    "trace_sha": "66734e0e2a6c0128fa6c02660f21bc0fc09095506cf3110e27d2b80521c991a4"
+   }
+  },
+  "coordinates": 59239,
+  "pairs": 400,
+  "rank": {
+   "input": "dfbde4f1e8381b39d62decf0c9080dd84ab895ef18c46309194bc9529915606b",
+   "opened": 2854,
+   "trace": "97410ecde8d2d373394736b3a65ae05907a25ce37a3814d5fdfffa2c19020c7c"
+  },
+  "renders": 40,
+  "visual": {
+   "seen": [
+    "/input/arrays.npz",
+    "/input/libphase17_vlfeat.so",
+    "/input/scene/appearance.png",
+    "/input/scene/scene.usda",
+    "/input/scene/survey_visual.usdc",
+    "/input/src/vlfeat/bin/glnxa64/libvl.so"
+   ],
+   "trace_sha": "432ceb5aedd827faa8f24831026cf4aa4e55cf7a8e376b42420598fbe5029ea6"
+  }
+ },
+ "route17_NetVLAD_V11_001": {
+  "SIFT": {
+   "native": {
+    "input": "a1bf40c078af4facf166cb1f9e20b687f3f54c954f98f920e823c8b50c83d608",
+    "opened": 253,
+    "trace": "0588b7eaeba3fe6bffb0e67f3e4041a55a2d2be5040666d770c4b997ede7c968"
+   },
+   "pnp": {
+    "seen": [
+     "/input/arrays.npz"
+    ],
+    "trace_sha": "ce084426b10eebaedda44a040c44feb5cc71cbdf753ba140385e7bd117f5ef4b"
+   }
+  },
+  "X": {
+   "native": {
+    "input": "a1bf40c078af4facf166cb1f9e20b687f3f54c954f98f920e823c8b50c83d608",
+    "opened": 2325,
+    "trace": "894397f1cf07150b1b23fdc8d19294fdcd2c544c1fa6ffc9c5298a8c3c955853"
+   },
+   "pnp": {
+    "seen": [
+     "/input/arrays.npz"
+    ],
+    "trace_sha": "1e4b357f763d48411e7c426e87669557b75a8a8bf863314d47bebf4a032ed435"
+   }
+  },
+  "coordinates": 74624,
+  "pairs": 400,
+  "rank": {
+   "input": "dfbde4f1e8381b39d62decf0c9080dd84ab895ef18c46309194bc9529915606b",
+   "opened": 3047,
+   "trace": "7b275399b9eb7c123977c371f01e91e29286504537526f7a040af52022fb1a6e"
+  },
+  "renders": 50,
+  "visual": {
+   "seen": [
+    "/input/arrays.npz",
+    "/input/libphase17_vlfeat.so",
+    "/input/scene/appearance.png",
+    "/input/scene/scene.usda",
+    "/input/scene/survey_visual.usdc",
+    "/input/src/vlfeat/bin/glnxa64/libvl.so"
+   ],
+   "trace_sha": "bdc93883b2777b3e49b01fd0f1743088de1a8a32acd44cdedb86c79d6755b89a"
+  }
+ }
+}

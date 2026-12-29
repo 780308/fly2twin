@@ -46,6 +46,18 @@ def prepare(out):
                 segments.setdefault(r['segment'], []).append(r['id'])
             ids={min(v) for v in segments.values()}
             assert len(ids)==4
+            diagnostics={}
+            for tag in features:
+                errors=[]
+                for q, item in recorded['results'][tag].items():
+                    methods=item['methods']
+                    b0=methods['B0']
+                    cross=methods.get('C/fallback')
+                    if (b0 and not b0['correct']) or (cross and cross['severe'] and not (b0 and b0['severe'])):
+                        errors.append(q)
+                diagnostics[tag]=sorted(errors)
+                ids.update(errors)
+            reports[batch][name]['erroneous_baseline_or_fallback_severe']=diagnostics
             if (desc,var)==('AlexNet','V11'):
                 tag='AlexNet_V11_X'
                 conditions={}

@@ -1,0 +1,330 @@
+{
+ "case": "new1_08_h018",
+ "fault_copies": [
+  {
+   "exception": "AssertionError",
+   "result": "DETECTED",
+   "test": "omit natural alternative"
+  },
+  {
+   "exception": "AssertionError",
+   "result": "DETECTED",
+   "test": "duplicate ranked estimate"
+  },
+  {
+   "exception": "AssertionError",
+   "result": "DETECTED",
+   "test": "substitute top-five ID"
+  },
+  {
+   "exception": "AssertionError",
+   "result": "DETECTED",
+   "test": "change LM index"
+  },
+  {
+   "exception": "AssertionError",
+   "result": "DETECTED",
+   "test": "substitute synthetic hit mask"
+  },
+  {
+   "exception": "AssertionError",
+   "result": "DETECTED",
+   "test": "false winner"
+  },
+  {
+   "exception": "AssertionError",
+   "result": "DETECTED",
+   "test": "false active refusal"
+  },
+  {
+   "exception": "AssertionError",
+   "result": "DETECTED",
+   "test": "score before blind seal"
+  }
+ ],
+ "singletons": {
+  "room17": {
+   "AlexNet_V00_SIFT": {
+    "correct": 8,
+    "errors": [],
+    "n": 8,
+    "rejected_correct": 0,
+    "rejected_severe": 0,
+    "severe": 0
+   },
+   "AlexNet_V00_X": {
+    "correct": 3,
+    "errors": [],
+    "n": 3,
+    "rejected_correct": 0,
+    "rejected_severe": 0,
+    "severe": 0
+   },
+   "AlexNet_V11_SIFT": {
+    "correct": 8,
+    "errors": [],
+    "n": 8,
+    "rejected_correct": 0,
+    "rejected_severe": 0,
+    "severe": 0
+   },
+   "AlexNet_V11_X": {
+    "correct": 6,
+    "errors": [],
+    "n": 6,
+    "rejected_correct": 0,
+    "rejected_severe": 0,
+    "severe": 0
+   },
+   "NetVLAD_V11_SIFT": {
+    "correct": 7,
+    "errors": [],
+    "n": 7,
+    "rejected_correct": 0,
+    "rejected_severe": 0,
+    "severe": 0
+   },
+   "NetVLAD_V11_X": {
+    "correct": 6,
+    "errors": [],
+    "n": 6,
+    "rejected_correct": 0,
+    "rejected_severe": 0,
+    "severe": 0
+   }
+  },
+  "route17": {
+   "AlexNet_V00_SIFT": {
+    "correct": 5,
+    "errors": [
+     {
+      "correct": false,
+      "d": 0.9951549682758278,
+      "evidence": true,
+      "metres": 0.7106712608084071,
+      "q": "new3_00_h018",
+      "reason": "VERIFIED",
+      "rejected": false,
+      "rotation_deg": 9.497938292299082,
+      "severe": false,
+      "tau": 1.135965431026015
+     },
+     {
+      "correct": false,
+      "d": 1.1079429152211082,
+      "evidence": true,
+      "metres": 0.9592455252667629,
+      "q": "new3_02_h018",
+      "reason": "VERIFIED",
+      "rejected": false,
+      "rotation_deg": 12.872200249917752,
+      "severe": false,
+      "tau": 1.135965431026015
+     },
+     {
+      "correct": false,
+      "d": 1.2212489383095924,
+      "evidence": true,
+      "metres": 1.799554783795997,
+      "q": "new3_05_h018",
+      "reason": "ABOVE_THRESHOLD",
+      "rejected": true,
+      "rotation_deg": 24.294293119733215,
+      "severe": true,
+      "tau": 1.135965431026015
+     },
+     {
+      "correct": false,
+      "d": 1.115119807226081,
+      "evidence": true,
+      "metres": 1.1695309503224072,
+      "q": "new3_06_h018",
+      "reason": "VERIFIED",
+      "rejected": false,
+      "rotation_deg": 15.705221544049868,
+      "severe": true,
+      "tau": 1.135965431026015
+     },
+     {
+      "correct": false,
+      "d": 1.0988330629742273,
+      "evidence": true,
+      "metres": 1.174133405316174,
+      "q": "new3_07_h018",
+      "reason": "VERIFIED",
+      "rejected": false,
+      "rotation_deg": 15.766745228126064,
+      "severe": true,
+      "tau": 1.135965431026015
+     }
+    ],
+    "n": 10,
+    "rejected_correct": 0,
+    "rejected_severe": 1,
+    "severe": 3
+   },
+   "AlexNet_V00_X": {
+    "correct": 0,
+    "errors": [],
+    "n": 0,
+    "rejected_correct": 0,
+    "rejected_severe": 0,
+    "severe": 0
+   },
+   "AlexNet_V11_SIFT": {
+    "correct": 5,
+    "errors": [
+     {
+      "correct": false,
+      "d": 0.9951549682758278,
+      "evidence": true,
+      "metres": 0.7106712608084071,
+      "q": "new3_00_h018",
+      "reason": "VERIFIED",
+      "rejected": false,
+      "rotation_deg": 9.497938292299082,
+      "severe": false,
+      "tau": 1.135965431026015
+     },
+     {
+      "correct": false,
+      "d": 1.1079429152211082,
+      "evidence": true,
+      "metres": 0.9592455252667629,
+      "q": "new3_02_h018",
+      "reason": "VERIFIED",
+      "rejected": false,
+      "rotation_deg": 12.872200249917752,
+      "severe": false,
+      "tau": 1.135965431026015
+     },
+     {
+      "correct": false,
+      "d": 1.2212489383095924,
+      "evidence": true,
+      "metres": 1.799554783795997,
+      "q": "new3_05_h018",
+      "reason": "ABOVE_THRESHOLD",
+      "rejected": true,
+      "rotation_deg": 24.294293119733215,
+      "severe": true,
+      "tau": 1.135965431026015
+     },
+     {
+      "correct": false,
+      "d": 1.115119807226081,
+      "evidence": true,
+      "metres": 1.1695309503224072,
+      "q": "new3_06_h018",
+      "reason": "VERIFIED",
+      "rejected": false,
+      "rotation_deg": 15.705221544049868,
+      "severe": true,
+      "tau": 1.135965431026015
+     },
+     {
+      "correct": false,
+      "d": 1.0988330629742273,
+      "evidence": true,
+      "metres": 1.174133405316174,
+      "q": "new3_07_h018",
+      "reason": "VERIFIED",
+      "rejected": false,
+      "rotation_deg": 15.766745228126064,
+      "severe": true,
+      "tau": 1.135965431026015
+     }
+    ],
+    "n": 10,
+    "rejected_correct": 0,
+    "rejected_severe": 1,
+    "severe": 3
+   },
+   "AlexNet_V11_X": {
+    "correct": 0,
+    "errors": [],
+    "n": 0,
+    "rejected_correct": 0,
+    "rejected_severe": 0,
+    "severe": 0
+   },
+   "NetVLAD_V11_SIFT": {
+    "correct": 5,
+    "errors": [
+     {
+      "correct": false,
+      "d": 0.9951549682758278,
+      "evidence": true,
+      "metres": 0.7106712608084071,
+      "q": "new3_00_h018",
+      "reason": "VERIFIED",
+      "rejected": false,
+      "rotation_deg": 9.497938292299082,
+      "severe": false,
+      "tau": 1.135965431026015
+     },
+     {
+      "correct": false,
+      "d": 1.1079429152211082,
+      "evidence": true,
+      "metres": 0.9592455252667629,
+      "q": "new3_02_h018",
+      "reason": "VERIFIED",
+      "rejected": false,
+      "rotation_deg": 12.872200249917752,
+      "severe": false,
+      "tau": 1.135965431026015
+     },
+     {
+      "correct": false,
+      "d": 1.2212489383095924,
+      "evidence": true,
+      "metres": 1.799554783795997,
+      "q": "new3_05_h018",
+      "reason": "ABOVE_THRESHOLD",
+      "rejected": true,
+      "rotation_deg": 24.294293119733215,
+      "severe": true,
+      "tau": 1.135965431026015
+     },
+     {
+      "correct": false,
+      "d": 1.115119807226081,
+      "evidence": true,
+      "metres": 1.1695309503224072,
+      "q": "new3_06_h018",
+      "reason": "VERIFIED",
+      "rejected": false,
+      "rotation_deg": 15.705221544049868,
+      "severe": true,
+      "tau": 1.135965431026015
+     },
+     {
+      "correct": false,
+      "d": 1.0988330629742273,
+      "evidence": true,
+      "metres": 1.174133405316174,
+      "q": "new3_07_h018",
+      "reason": "VERIFIED",
+      "rejected": false,
+      "rotation_deg": 15.766745228126064,
+      "severe": true,
+      "tau": 1.135965431026015
+     }
+    ],
+    "n": 10,
+    "rejected_correct": 0,
+    "rejected_severe": 1,
+    "severe": 3
+   },
+   "NetVLAD_V11_X": {
+    "correct": 0,
+    "errors": [],
+    "n": 0,
+    "rejected_correct": 0,
+    "rejected_severe": 0,
+    "severe": 0
+   }
+  }
+ }
+}

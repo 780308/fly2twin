@@ -34,14 +34,23 @@ def digest(data):
 class ReceiptReader:
     """Read only named records and verify their sealed launch digests."""
 
-    def __init__(self, run):
+    def __init__(self, run, *, historical_trigger=False):
         self.run = run
-        data = run.with_suffix(".launch.json").read_bytes()
-        self.launch = json.loads(data)
-        require(self.launch["status"] == "complete" and self.launch["exit"] == 0,
-                f"deployment incomplete: {run.name}")
-        self.sha256 = {"../" + run.with_suffix(".launch.json").name: digest(data)}
-        self.products = self.launch["products"]
+        if historical_trigger:
+            name = "seal.json"
+            data = (run / name).read_bytes()
+            self.launch = None
+            self.seal = json.loads(data)
+            self.products = self.seal["files"]
+        else:
+            path = run.with_suffix(".launch.json")
+            name = "../" + path.name
+            data = path.read_bytes()
+            self.launch = json.loads(data)
+            require(self.launch["status"] == "complete" and self.launch["exit"] == 0,
+                    f"deployment incomplete: {run.name}")
+            self.products = self.launch["products"]
+        self.sha256 = {name: digest(data)}
         self.bytes = {}
         for name in self.products:
             self.bytes[name] = (run / name).stat().st_size
@@ -152,8 +161,15 @@ def collect_trigger(reader, rule):
     value = reader.json(root + "/result.json")
     require(value["rule"] == rule and value["triggered"] == len({q for q, _ in value["pairs"]}),
             f"invalid trigger: {rule}")
+    reasons, returned = defaultdict(int), defaultdict(int)
+    for row in value["decisions"].values():
+        plan = row["plan"]
+        reasons[plan["reason"]] += 1
+        if plan["rank"]:
+            returned[plan["tool"]] += 1
     values = {"wall_s": seconds(value["seconds"]), "localize_outer_wall_s": seconds(value["local_s"]),
-              "selection": {q: seconds(row["selection_s"]) for q, row in value["decisions"].items()}}
+              "selection": {q: seconds(row["selection_s"]) for q, row in value["decisions"].items()},
+              "reasons": dict(reasons), "returned_by_tool": dict(returned)}
     if value["pairs"]:
         values["matcher"] = collect_match(reader, root + "/SIFT")
         require([[p["q"], p["g"]] for p in values["matcher"]["pairs"]] == value["pairs"],
@@ -245,6 +261,61 @@ def read_run(run):
                                for q, r in reader.json("poses.json").items()}}
     output["source_sha256"] = reader.sha256
     return output
+
+
+def confirmation_source(runtime, lock_path):
+    lock_bytes = lock_path.read_bytes()
+    blind_bytes = (runtime / "sealed_001/seal.json").read_bytes()
+    scored_bytes = (runtime / "confirm_eval_001/seal.json").read_bytes()
+    lock, blind, scored = map(json.loads, (lock_bytes, blind_bytes, scored_bytes))
+    require(digest(lock_bytes) == blind["lock"] and digest(blind_bytes) == scored["blind"] and
+            blind["time"] == scored["started_after"], "broken confirmation seal chain")
+    runs = []
+    for job in lock["jobs"]:
+        name = job[job.index("--run") + 1]
+        path = runtime / "deploy" / name
+        launch = path.with_suffix(".launch.json").read_bytes()
+        require(digest(launch) == blind["jobs"][name]["launch"] and
+                json.loads(launch)["cli"][1:] == job[4:], f"unsealed or changed launch: {name}")
+        row = read_run(path)
+        require(row["source_sha256"]["blind.json"] == blind["jobs"][name]["blind"], "unsealed worker result")
+        runs.append(row)
+    require(len(runs) == len(blind["jobs"]) == len({r["run"] for r in runs}) == 8,
+            "confirmation run roster mismatch")
+    return {"schema": SCHEMA, "runs": runs, "confirmation_digests": {
+        "confirmation_lock": digest(lock_bytes), "blind_seal": digest(blind_bytes),
+        "evaluation_seal": digest(scored_bytes),
+    }}
+
+
+def historical_trigger_source(root):
+    rows = []
+    for batch in ("dev", "confirm", "icl"):
+        for descriptor in ("AlexNet", "NetVLAD"):
+            for variant in ("V00", "V11"):
+                tag = f"{descriptor}_{variant}"
+                reader = ReceiptReader(root / batch / tag, historical_trigger=True)
+                primary = reader.json("X/selected.json")
+                require(len(primary) == 40 and all(len(five) == 5 for five in primary.values()),
+                        "historical candidate coverage mismatch")
+                triggers = {rule: collect_trigger(reader, rule) for rule in ("fallback", "compare")}
+                expected = {"fallback": [], "compare": []}
+                for q, five in primary.items():
+                    solved = [r for r in five if r["status"] == "SOLVED"]
+                    if solved:
+                        best = min(solved, key=lambda r: (-r["inliers"], r["median_px"], r["rank"]))
+                        expected["compare"].append((q, best["g"]))
+                    else:
+                        expected["fallback"].extend((q, r["g"]) for r in five)
+                for rule, trigger in triggers.items():
+                    pairs = trigger.get("matcher", {}).get("pairs", [])
+                    require(sorted((p["q"], p["g"]) for p in pairs) == sorted(expected[rule]) and
+                            set(trigger["selection"]) == set(primary), f"trigger roster {batch}/{tag}/{rule}")
+                rows.append({"run": f"{batch}/{tag}", "queries": len(primary),
+                             "historical_x_sha256": reader.seal["x"],
+                             "historical_rank_sha256": reader.seal["rank"],
+                             "source_sha256": reader.sha256, "triggers": triggers})
+    return {"schema": SCHEMA, "runs": rows, "scope": "historical_trigger_only"}
 
 
 def distribution(values):
@@ -345,28 +416,37 @@ def frame_work(run):
     return frames
 
 
-def summarize_run(run):
-    n = len(run["retrieval"]["query_order"])
-    matches = {k: matcher_stats(v) for k, v in run["matchers"].items()}
-    visual = visual_stats(run["visual"]) if "visual" in run else None
-    trigger = {}
-    peaks = [run["gallery"]["peak_rss_kib"], run["retrieval"]["process"]["peak_rss_kib"]]
-    all_matches = list(matches.values())
-    all_visual = [visual] if visual else []
-    for rule, actual in run["triggers"].items():
+def trigger_stats(triggers, n):
+    result = {}
+    for rule, actual in triggers.items():
         spent = actual["wall_s"]
         executed = matcher_stats(actual["matcher"]) if "matcher" in actual else None
         checked = visual_stats(actual["visual"]) if "visual" in actual else None
         count = executed["queries"] if executed else 0
-        trigger[rule] = {"wall_s": spent, "localize_outer_wall_s": actual["localize_outer_wall_s"],
-                         "pairs": executed["pairs"] if executed else 0, "queries": count,
-                         "trigger_fraction": count / n, "wall_s_per_input_query": spent / n,
-                         "matcher": executed, "visual": checked,
-                         "per_query_selection_s": distribution(actual["selection"].values())}
-        if executed:
-            all_matches.append(executed)
-        if checked:
-            all_visual.append(checked)
+        result[rule] = {"wall_s": spent, "localize_outer_wall_s": actual["localize_outer_wall_s"],
+                        "pairs": executed["pairs"] if executed else 0, "queries": count,
+                        "trigger_fraction": count / n, "wall_s_per_input_query": spent / n,
+                        "matcher": executed, "visual": checked,
+                        "per_query_selection_s": distribution(actual["selection"].values())}
+        for key in ("reasons", "returned_by_tool"):
+            if key in actual:
+                result[rule][key] = actual[key]
+    return result
+
+
+def summarize_historical_trigger(run):
+    return {"queries": run["queries"],
+            "actual_triggers": trigger_stats(run["triggers"], run["queries"])}
+
+
+def summarize_run(run):
+    n = len(run["retrieval"]["query_order"])
+    matches = {k: matcher_stats(v) for k, v in run["matchers"].items()}
+    visual = visual_stats(run["visual"]) if "visual" in run else None
+    trigger = trigger_stats(run["triggers"], n)
+    peaks = [run["gallery"]["peak_rss_kib"], run["retrieval"]["process"]["peak_rss_kib"]]
+    all_matches = list(matches.values()) + [t["matcher"] for t in trigger.values() if t["matcher"]]
+    all_visual = ([visual] if visual else []) + [t["visual"] for t in trigger.values() if t["visual"]]
     for matcher in all_matches:
         peaks.extend([matcher[k]["peak_rss_kib"] for k in ("match_process", "fit_process")])
     for worker in all_visual:
@@ -412,32 +492,50 @@ def main():
     collect = sub.add_parser("collect", help="read explicit sealed run directories")
     collect.add_argument("--output", type=Path, required=True)
     collect.add_argument("runs", type=Path, nargs="+")
+    confirm = sub.add_parser("collect-confirmation", help="verify the confirmation seal chain, then collect")
+    confirm.add_argument("--runtime", type=Path, required=True)
+    confirm.add_argument("--lock", type=Path, required=True)
+    confirm.add_argument("--output", type=Path, required=True)
+    triggers = sub.add_parser("collect-old-triggers", help="collect the 12 sealed historical triggered runs")
+    triggers.add_argument("--root", type=Path, required=True)
+    triggers.add_argument("--output", type=Path, required=True)
     check = sub.add_parser("recheck", help="recompute and verify a portable summary")
     check.add_argument("evidence", type=Path)
     args = parser.parse_args()
     if args.mode == "collect":
         require(len({p.name for p in args.runs}) == len(args.runs), "duplicate run name")
         source = {"schema": SCHEMA, "runs": [read_run(path) for path in args.runs]}
-        args.output.mkdir(parents=True, exist_ok=True)
-        compressed = gzip.compress(formatted(source), compresslevel=9, mtime=0)
-        (args.output / "samples.json.gz").write_bytes(compressed)
-        out = args.output
+    elif args.mode == "collect-confirmation":
+        source = confirmation_source(args.runtime, args.lock)
+    elif args.mode == "collect-old-triggers":
+        source = historical_trigger_source(args.root)
     else:
         out = args.evidence
         compressed = (out / "samples.json.gz").read_bytes()
         source = json.loads(gzip.decompress(compressed))
+    if args.mode != "recheck":
+        out = args.output
+        out.mkdir(parents=True, exist_ok=True)
+        compressed = gzip.compress(formatted(source), compresslevel=9, mtime=0)
+        (out / "samples.json.gz").write_bytes(compressed)
     require(source["schema"] == SCHEMA, "wrong schema")
+    summarize = (summarize_historical_trigger if source.get("scope") == "historical_trigger_only"
+                 else summarize_run)
     summary = {"schema": SCHEMA, "samples_sha256": digest(compressed),
-               "runs": {run["run"]: summarize_run(run) for run in source["runs"]}}
-    if args.mode == "collect":
+               "runs": {run["run"]: summarize(run) for run in source["runs"]}}
+    if "confirmation_digests" in source:
+        summary["confirmation_digests"] = source["confirmation_digests"]
+    if args.mode != "recheck":
         (out / "summary.json").write_bytes(formatted(summary))
     else:
         require(json.loads((out / "summary.json").read_bytes()) == summary, "summary drift")
     for name, row in summary["runs"].items():
-        triggers = [f"{k} {v['queries']} frames/{v['pairs']} pairs, {v['wall_s']:.3f}s"
-                    for k, v in sorted(row["actual_triggers"].items())]
-        print(f"{name} {row['queries']} queries, launch {row['launch_wall_s']:.3f}s, "
-              f"retrieval {row['retrieval']['stage_wall_s']:.3f}s. " + ", ".join(triggers))
+        actual = [f"{k} {v['queries']} frames/{v['pairs']} pairs, {v['wall_s']:.3f}s"
+                  for k, v in sorted(row["actual_triggers"].items())]
+        prefix = f"{name} {row['queries']} queries. "
+        if "launch_wall_s" in row:
+            prefix += f"Launch {row['launch_wall_s']:.3f}s, retrieval {row['retrieval']['stage_wall_s']:.3f}s. "
+        print(prefix + ", ".join(actual))
 
 
 if __name__ == "__main__":

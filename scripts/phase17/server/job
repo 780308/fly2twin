@@ -1,0 +1,13 @@
+#!/bin/bash
+set -eu
+R="$(dirname "$(realpath "$0")")"
+op="$R/operations/$1"; shift
+mkdir "$op"; echo $$ > "$op/pid"; date -Is > "$op/start"; git rev-parse HEAD > "$op/commit"; git status -sb > "$op/status"
+printf 'cd %q\n' "$PWD" > "$op/command.sh"; printf '%q ' "$@" >> "$op/command.sh"; echo >> "$op/command.sh"
+export OMP_NUM_THREADS=4 MKL_NUM_THREADS=4 OPENBLAS_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1
+set +e
+/usr/bin/time -v -o "$op/time" "$@" > "$op/log" 2>&1
+rc=$?
+date -Is > "$op/end"; echo "$rc" > "$op/exit"
+printf '\n- %s operations/%s pid %s exit %s git %.10s, log 与 command.sh 在同目录。\n' "$(date -Is)" "$(basename "$op")" "$$" "$rc" "$(cat "$op/commit")" >> "$R/STATUS.md"
+tail -20 "$op/log"; exit "$rc"

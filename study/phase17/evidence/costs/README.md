@@ -24,3 +24,18 @@ python3 -B -m scripts.phase17.costs collect \
 - 配对预热样本排除实际执行顺序的第一对。SIFT 的特征缓存按查询和参考两侧分别记账，另报双侧均命中和任一侧首次计算的分布。检索预热去掉 AlexNet 的首个 8 帧批或 NetVLAD 的首帧。每候选渲染、共享打分、InLoc 和每个比较组均单列首项，再报其余项中位数和线性插值 P95。逐查询分项的统计分母来自实际进入该工序的查询。
 - 全算阶段和实际触发各有一份独立的匹配、求解、耗时和候选账。`fallback` 只给 X 无解的查询再配五对，`compare` 只给 X 有解的查询再配赢家机位一对。只有同机位两工具各自解出位姿才进入两视图渲染。触发墙钟含这一轮的重复读取和启动。净收益由配对效果表和这里的实际新增墙钟联合计算。
 - 内存取已测工人的最大 RSS，与 CUDA 匹配器的张量已分配和预留峰值分列。缓存字节是封存产物的逻辑大小，含各图库版本和研究渲染缓存。整机并发 RSS、显存和运行中磁盘峰值需另有连续采样。若要判断选定策略部署开销，后续可在同机同数据记录该策略的专用墙钟和逐帧时戳，并把第二工具真实触发采样保留在本口径。
+
+## 确认批与历史触发
+
+`confirmation/` 覆盖确认锁的八条 `--research` 命令。生成时逐条核对了实际 CLI、启动回执和盲工人结果，且确认锁哈希、封存哈希和评分解封顺序一致。重复运行保留成本波动，统计样本数按原场景和路线口径。`old_triggers/` 汇总三个旧数据批次的 12 个检索条件、24 个触发回执。每个 SIFT 调用逐对核对旧 X 的原赢家或无解查询的原前五。跨检索条件累加只表示运行工作量，同一查询会重复出现。`returned_by_tool` 记录工具返回，正确性另由独立评分决定。
+
+```bash
+R17=/home/dongxianghong/projects/fly2twin_work/phase17_pose_verification
+python3 -B -m scripts.phase17.costs collect-confirmation \
+  --runtime "$R17" --lock study/phase17/evidence/locks/confirmation.json \
+  --output study/phase17/evidence/costs/confirmation
+python3 -B -m scripts.phase17.costs collect-old-triggers \
+  --root "$R17/old_triggers_001" --output study/phase17/evidence/costs/old_triggers
+python3 -B -m scripts.phase17.costs recheck study/phase17/evidence/costs/confirmation
+python3 -B -m scripts.phase17.costs recheck study/phase17/evidence/costs/old_triggers
+```

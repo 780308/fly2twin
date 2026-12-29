@@ -1,0 +1,144 @@
+{
+ "blind_seal": "0ef0ad44ebf030e039c9d7ac76231b682710c2dd4a33d254ee9526198feb5c52",
+ "checks": {
+  "room17": {
+   "primary_first_by_predeclared_event": {
+    "incorrect_refusal": null,
+    "insufficient": "new1_00_h018",
+    "lost": "new2_07_h018",
+    "multiple": "new0_00_h018",
+    "one": "new1_04_h018",
+    "rescued": "new1_08_h018",
+    "severe_single": null,
+    "zero": null
+   },
+   "room17_AlexNet_V00_001": {
+    "counts": {
+     "candidate_errors": 157,
+     "candidate_slots": 400,
+     "method_slots": 3000,
+     "queries": 80
+    },
+    "erroneous_baseline_or_fallback_severe": {
+     "AlexNet_V00_SIFT": [],
+     "AlexNet_V00_X": []
+    },
+    "max_rotation_delta_deg": 1.3820278255138874e-11,
+    "max_translation_delta_m": 2.7755575615628914e-17
+   },
+   "room17_AlexNet_V11_001": {
+    "counts": {
+     "candidate_errors": 150,
+     "candidate_slots": 400,
+     "method_slots": 3000,
+     "queries": 80
+    },
+    "erroneous_baseline_or_fallback_severe": {
+     "AlexNet_V11_SIFT": [],
+     "AlexNet_V11_X": []
+    },
+    "max_rotation_delta_deg": 1.3820278255138874e-11,
+    "max_translation_delta_m": 2.7755575615628914e-17
+   },
+   "room17_NetVLAD_V11_001": {
+    "counts": {
+     "candidate_errors": 177,
+     "candidate_slots": 400,
+     "method_slots": 3000,
+     "queries": 80
+    },
+    "erroneous_baseline_or_fallback_severe": {
+     "NetVLAD_V11_SIFT": [],
+     "NetVLAD_V11_X": []
+    },
+    "max_rotation_delta_deg": 1.3820278255138874e-11,
+    "max_translation_delta_m": 5.551115123125783e-17
+   }
+  },
+  "route17": {
+   "primary_first_by_predeclared_event": {
+    "incorrect_refusal": null,
+    "insufficient": null,
+    "lost": "new0_09_h018",
+    "multiple": "new0_00_h018",
+    "one": null,
+    "rescued": "new0_06_h018",
+    "severe_single": null,
+    "zero": "new1_00_h018"
+   },
+   "route17_AlexNet_V00_001": {
+    "counts": {
+     "candidate_errors": 40,
+     "candidate_slots": 400,
+     "method_slots": 3000,
+     "queries": 80
+    },
+    "erroneous_baseline_or_fallback_severe": {
+     "AlexNet_V00_SIFT": [
+      "new3_00_h018",
+      "new3_02_h018",
+      "new3_05_h018",
+      "new3_06_h018",
+      "new3_07_h018"
+     ],
+     "AlexNet_V00_X": [
+      "new3_05_h018",
+      "new3_06_h018",
+      "new3_07_h018"
+     ]
+    },
+    "max_rotation_delta_deg": 3.166022999323559e-12,
+    "max_translation_delta_m": 2.220446049250313e-16
+   },
+   "route17_AlexNet_V11_001": {
+    "counts": {
+     "candidate_errors": 40,
+     "candidate_slots": 400,
+     "method_slots": 3000,
+     "queries": 80
+    },
+    "erroneous_baseline_or_fallback_severe": {
+     "AlexNet_V11_SIFT": [
+      "new3_00_h018",
+      "new3_02_h018",
+      "new3_05_h018",
+      "new3_06_h018",
+      "new3_07_h018"
+     ],
+     "AlexNet_V11_X": [
+      "new3_05_h018",
+      "new3_06_h018",
+      "new3_07_h018"
+     ]
+    },
+    "max_rotation_delta_deg": 3.166022999323559e-12,
+    "max_translation_delta_m": 2.220446049250313e-16
+   },
+   "route17_NetVLAD_V11_001": {
+    "counts": {
+     "candidate_errors": 50,
+     "candidate_slots": 400,
+     "method_slots": 3000,
+     "queries": 80
+    },
+    "erroneous_baseline_or_fallback_severe": {
+     "NetVLAD_V11_SIFT": [
+      "new3_00_h018",
+      "new3_02_h018",
+      "new3_05_h018",
+      "new3_06_h018",
+      "new3_07_h018"
+     ],
+     "NetVLAD_V11_X": [
+      "new3_05_h018",
+      "new3_06_h018",
+      "new3_07_h018"
+     ]
+    },
+    "max_rotation_delta_deg": 3.166022999323559e-12,
+    "max_translation_delta_m": 2.220446049250313e-16
+   }
+  }
+ },
+ "evaluation_seal": "690362d9c80e8201749792b9cf5d16cacb96b5125b0926adaeae7a80ee7134ab"
+}

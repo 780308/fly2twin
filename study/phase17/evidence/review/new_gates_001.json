@@ -1,0 +1,445 @@
+{
+ "confirmed": {
+  "room17": {
+   "A": {
+    "by_method": {
+     "B-geo": {
+      "correct": 40,
+      "severe": 0,
+      "strict": 30
+     },
+     "B0": {
+      "correct": 40,
+      "severe": 0,
+      "strict": 30
+     },
+     "InLoc": {
+      "correct": 40,
+      "severe": 0,
+      "strict": 34
+     },
+     "V-base": {
+      "correct": 40,
+      "severe": 0,
+      "strict": 33
+     },
+     "V-common": {
+      "correct": 40,
+      "severe": 0,
+      "strict": 33
+     },
+     "V-held": {
+      "correct": 40,
+      "severe": 0,
+      "strict": 32
+     },
+     "V-random": {
+      "correct": 40,
+      "severe": 0,
+      "strict": 31
+     },
+     "fraction": {
+      "correct": 40,
+      "severe": 0,
+      "strict": 31
+     },
+     "median": {
+      "correct": 40,
+      "severe": 0,
+      "strict": 33
+     },
+     "rank": {
+      "correct": 40,
+      "severe": 0,
+      "strict": 31
+     }
+    },
+    "lost": [
+     "new2_07_h018"
+    ],
+    "new_severe": [],
+    "pass_gate": false,
+    "rescued": [
+     "new1_08_h018",
+     "new1_09_h018",
+     "new2_03_h018"
+    ],
+    "segment_net": {
+     "0": 0,
+     "1": 2,
+     "2": 0,
+     "3": 0
+    },
+    "strict_B0": 30,
+    "strict_R": 36
+   },
+   "B": {
+    "correct_single": [
+     "new1_04_h018",
+     "new1_05_h018",
+     "new1_06_h018",
+     "new3_00_h018",
+     "new3_01_h018",
+     "new3_02_h018"
+    ],
+    "event_minimum": false,
+    "harmed_correct": [],
+    "insufficient": [],
+    "pass_gate": false,
+    "removed_severe": [],
+    "severe_single": []
+   },
+   "C": {
+    "C/compare": {
+     "pass_new_benefit": false,
+     "vs_locked_X_InLoc": {
+      "correct": {
+       "gain": [],
+       "loss": [],
+       "net": 0
+      },
+      "severe": {
+       "gain": [],
+       "loss": [],
+       "net": 0
+      },
+      "strict": {
+       "gain": [],
+       "loss": [
+        "new1_08_h018",
+        "new1_09_h018"
+       ],
+       "net": -2
+      }
+     }
+    },
+    "C/fallback": {
+     "pass_new_benefit": false,
+     "vs_locked_X_InLoc": {
+      "correct": {
+       "gain": [],
+       "loss": [],
+       "net": 0
+      },
+      "severe": {
+       "gain": [],
+       "loss": [],
+       "net": 0
+      },
+      "strict": {
+       "gain": [],
+       "loss": [
+        "new1_08_h018",
+        "new1_09_h018",
+        "new2_02_h018",
+        "new2_03_h018"
+       ],
+       "net": -4
+      }
+     }
+    }
+   }
+  },
+  "route17": {
+   "A": {
+    "by_method": {
+     "B-geo": {
+      "correct": 10,
+      "severe": 0,
+      "strict": 7
+     },
+     "B0": {
+      "correct": 10,
+      "severe": 0,
+      "strict": 7
+     },
+     "InLoc": {
+      "correct": 10,
+      "severe": 0,
+      "strict": 8
+     },
+     "V-base": {
+      "correct": 10,
+      "severe": 0,
+      "strict": 8
+     },
+     "V-common": {
+      "correct": 10,
+      "severe": 0,
+      "strict": 8
+     },
+     "V-held": {
+      "correct": 10,
+      "severe": 0,
+      "strict": 8
+     },
+     "V-random": {
+      "correct": 10,
+      "severe": 0,
+      "strict": 7
+     },
+     "fraction": {
+      "correct": 10,
+      "severe": 0,
+      "strict": 7
+     },
+     "median": {
+      "correct": 10,
+      "severe": 0,
+      "strict": 7
+     },
+     "rank": {
+      "correct": 10,
+      "severe": 0,
+      "strict": 4
+     }
+    },
+    "lost": [
+     "new0_09_h018"
+    ],
+    "new_severe": [],
+    "pass_gate": false,
+    "rescued": [
+     "new0_06_h018",
+     "new0_07_h018"
+    ],
+    "segment_net": {
+     "0": 1,
+     "1": 0,
+     "2": 0,
+     "3": 0
+    },
+    "strict_B0": 7,
+    "strict_R": 9
+   },
+   "B": {
+    "correct_single": [],
+    "event_minimum": false,
+    "harmed_correct": [],
+    "insufficient": [],
+    "pass_gate": false,
+    "removed_severe": [],
+    "severe_single": []
+   },
+   "C": {
+    "C/compare": {
+     "pass_new_benefit": false,
+     "vs_locked_X_InLoc": {
+      "correct": {
+       "gain": [],
+       "loss": [],
+       "net": 0
+      },
+      "severe": {
+       "gain": [],
+       "loss": [],
+       "net": 0
+      },
+      "strict": {
+       "gain": [
+        "new0_03_h018"
+       ],
+       "loss": [
+        "new0_06_h018",
+        "new0_07_h018"
+       ],
+       "net": -1
+      }
+     }
+    },
+    "C/fallback": {
+     "pass_new_benefit": false,
+     "vs_locked_X_InLoc": {
+      "correct": {
+       "gain": [
+        "new3_01_h018",
+        "new3_03_h018",
+        "new3_04_h018",
+        "new3_08_h018",
+        "new3_09_h018"
+       ],
+       "loss": [],
+       "net": 5
+      },
+      "severe": {
+       "gain": [
+        "new3_05_h018",
+        "new3_06_h018",
+        "new3_07_h018"
+       ],
+       "loss": [],
+       "net": 3
+      },
+      "strict": {
+       "gain": [
+        "new0_03_h018"
+       ],
+       "loss": [
+        "new0_06_h018",
+        "new0_07_h018"
+       ],
+       "net": -1
+      }
+     }
+    }
+   }
+  }
+ },
+ "finished": "2026-12-29T15:13:00+00:00",
+ "lock_sha": "0b5a03acaa308fe052f475a7b4a59cca3cdeef1e6f0ccca7c57d8141cd781c0f",
+ "received": {
+  "room17_AlexNet_V00_001": {
+   "exit": 0,
+   "finished": "2026-12-29T15:06:46+00:00",
+   "launch": "efc6a0a0a2ff0f40f8fb8eb2420a461566fed1b7a17cd6ffbcdc644f940d06f4",
+   "release_receipt": "87ffa7bda563f79bfebee16eb6751836a8371bd8c965a44b5c8ac9bc9604fdbd",
+   "started": "2026-12-29T15:05:49+00:00",
+   "trigger": {
+    "compare": {
+     "pairs": 40,
+     "queries": 40,
+     "solver_seconds": 1.7705936710117385
+    },
+    "fallback": {
+     "pairs": 0,
+     "queries": 0,
+     "solver_seconds": 0.000151477986946702
+    }
+   }
+  },
+  "room17_AlexNet_V11_001": {
+   "exit": 0,
+   "finished": "2026-12-29T15:04:27+00:00",
+   "launch": "ad9ac810a974cacf3359f3ef0c4db5188e71252bae7127ff178502b90afb5a03",
+   "release_receipt": "87ffa7bda563f79bfebee16eb6751836a8371bd8c965a44b5c8ac9bc9604fdbd",
+   "started": "2026-12-29T15:03:28+00:00",
+   "trigger": {
+    "compare": {
+     "pairs": 40,
+     "queries": 40,
+     "solver_seconds": 1.789824141014833
+    },
+    "fallback": {
+     "pairs": 0,
+     "queries": 0,
+     "solver_seconds": 0.00013470801059156656
+    }
+   }
+  },
+  "room17_AlexNet_V11_002": {
+   "exit": 0,
+   "finished": "2026-12-29T15:05:48+00:00",
+   "launch": "6429bb5224125c572a750f1bb595bc17b62af41f7b626dedae03dbd3c0c1b263",
+   "release_receipt": "87ffa7bda563f79bfebee16eb6751836a8371bd8c965a44b5c8ac9bc9604fdbd",
+   "started": "2026-12-29T15:04:28+00:00",
+   "trigger": {
+    "compare": {
+     "pairs": 40,
+     "queries": 40,
+     "solver_seconds": 3.0264417179860175
+    },
+    "fallback": {
+     "pairs": 0,
+     "queries": 0,
+     "solver_seconds": 0.00013773096725344658
+    }
+   }
+  },
+  "room17_NetVLAD_V11_001": {
+   "exit": 0,
+   "finished": "2026-12-29T15:08:48+00:00",
+   "launch": "0824d65622a21793abd100381f36049782e5b42a2d32999a211e47650e53fa0d",
+   "release_receipt": "87ffa7bda563f79bfebee16eb6751836a8371bd8c965a44b5c8ac9bc9604fdbd",
+   "started": "2026-12-29T15:06:48+00:00",
+   "trigger": {
+    "compare": {
+     "pairs": 40,
+     "queries": 40,
+     "solver_seconds": 1.9561096389661543
+    },
+    "fallback": {
+     "pairs": 0,
+     "queries": 0,
+     "solver_seconds": 0.00016400095773860812
+    }
+   }
+  },
+  "route17_AlexNet_V00_001": {
+   "exit": 0,
+   "finished": "2026-12-29T15:11:02+00:00",
+   "launch": "a570ddb43669cadcead3f8610d82ab62ce9a307ab5f2c6dd2e730470acd57f2a",
+   "release_receipt": "5dbe2d9fcd87c456105c4e311a532d7d03e8e943144204cd40115cc5fd6d4474",
+   "started": "2026-12-29T15:10:19+00:00",
+   "trigger": {
+    "compare": {
+     "pairs": 10,
+     "queries": 10,
+     "solver_seconds": 0.714582764019724
+    },
+    "fallback": {
+     "pairs": 150,
+     "queries": 30,
+     "solver_seconds": 2.1014451250084676
+    }
+   }
+  },
+  "route17_AlexNet_V11_001": {
+   "exit": 0,
+   "finished": "2026-12-29T15:09:33+00:00",
+   "launch": "524dfb75ec62465a75d667118b6f9354d0e583b09230e913a7e3df2cecfe27f9",
+   "release_receipt": "5dbe2d9fcd87c456105c4e311a532d7d03e8e943144204cd40115cc5fd6d4474",
+   "started": "2026-12-29T15:08:49+00:00",
+   "trigger": {
+    "compare": {
+     "pairs": 10,
+     "queries": 10,
+     "solver_seconds": 0.7287507939618081
+    },
+    "fallback": {
+     "pairs": 150,
+     "queries": 30,
+     "solver_seconds": 2.1825509610353038
+    }
+   }
+  },
+  "route17_AlexNet_V11_002": {
+   "exit": 0,
+   "finished": "2026-12-29T15:10:18+00:00",
+   "launch": "3baa6afea3a3a0d78ae373c85fdff82f3c5f87216be8fafcf659e95d221d3eaf",
+   "release_receipt": "5dbe2d9fcd87c456105c4e311a532d7d03e8e943144204cd40115cc5fd6d4474",
+   "started": "2026-12-29T15:09:34+00:00",
+   "trigger": {
+    "compare": {
+     "pairs": 10,
+     "queries": 10,
+     "solver_seconds": 0.7892185969976708
+    },
+    "fallback": {
+     "pairs": 150,
+     "queries": 30,
+     "solver_seconds": 2.0981924000079744
+    }
+   }
+  },
+  "route17_NetVLAD_V11_001": {
+   "exit": 0,
+   "finished": "2026-12-29T15:12:46+00:00",
+   "launch": "d05aad5d908a8c02a6dc1819a7307e2e30c11c26f84242bc2a6818ade5a7cee0",
+   "release_receipt": "5dbe2d9fcd87c456105c4e311a532d7d03e8e943144204cd40115cc5fd6d4474",
+   "started": "2026-12-29T15:11:03+00:00",
+   "trigger": {
+    "compare": {
+     "pairs": 10,
+     "queries": 10,
+     "solver_seconds": 0.7650851079961285
+    },
+    "fallback": {
+     "pairs": 150,
+     "queries": 30,
+     "solver_seconds": 2.0762564500328153
+    }
+   }
+  }
+ },
+ "seal_time": "2026-12-29T15:12:57+00:00"
+}
