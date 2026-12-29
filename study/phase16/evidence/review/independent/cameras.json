@@ -1,0 +1,34 @@
+{
+  "original_files_verified": {
+    "room_q": 161,
+    "room_A": 193,
+    "room_W": 193,
+    "room_cameras": 10,
+    "room_scene": 5,
+    "room_model": 1
+  },
+  "camera_frames_checked": 940,
+  "group_low": {
+    "H": 0,
+    "M36": 36,
+    "M90": 90
+  },
+  "group_total": 362,
+  "common_scouts": 72,
+  "holdout_segments": {
+    "new0": 10,
+    "new1": 10,
+    "new2": 10,
+    "new3": 10
+  },
+  "near_duplicates": 0,
+  "holdout_geometrically_covered": 40,
+  "holdout_geometry_sha256": "6951caa57c6204a62fa9fa208e5f0dd9aa748609df4636ccbd002d69dd8aa171",
+  "nearest_reference_min_m": {
+    "build": 0.14546859149352864,
+    "historical": 0.1999999999999993,
+    "gallery": 0.011625839098959648
+  },
+  "geometry_input_files": 5,
+  "geometry_actual_trace_sha256": "8e4bd6e4d4be8429b64cfd83d49017b99a98552ba0e055c0467394653073e3aa"
+}

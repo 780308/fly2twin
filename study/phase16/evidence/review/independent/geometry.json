@@ -1,0 +1,46 @@
+{
+  "routes": [
+    {
+      "segment": 0,
+      "first_ordinal": 0,
+      "sweep_cells": 13,
+      "support_gap_min_m": 0.8999999999999995,
+      "lens_clearance_min_m": 0.17586906254291534
+    },
+    {
+      "segment": 1,
+      "first_ordinal": 0,
+      "sweep_cells": 13,
+      "support_gap_min_m": 1.6643316977093252,
+      "lens_clearance_min_m": 0.16636879742145538
+    },
+    {
+      "segment": 2,
+      "first_ordinal": 0,
+      "sweep_cells": 13,
+      "support_gap_min_m": 1.7262676501632075,
+      "lens_clearance_min_m": 0.1620371788740158
+    },
+    {
+      "segment": 3,
+      "first_ordinal": 0,
+      "sweep_cells": 13,
+      "support_gap_min_m": 1.802775637731997,
+      "lens_clearance_min_m": 0.17718739807605743
+    }
+  ],
+  "historical_W_fullframe_RGB_z_replayed": [
+    "g000_h018",
+    "g024_h018",
+    "g048_h018",
+    "g072_h018"
+  ],
+  "M90_build_files": 724,
+  "closest_new_to_gallery": {
+    "distance_m": 0.011625839098959648,
+    "angle_deg": 78.75,
+    "gallery": "g022_h018",
+    "query": "new0_08_h018"
+  },
+  "new_poses_within_5cm_of_gallery": 15
+}

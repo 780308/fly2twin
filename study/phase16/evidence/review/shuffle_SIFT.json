@@ -1,0 +1,61 @@
+{
+  "run": "shuffle_001",
+  "restarted_unique": 20,
+  "match_pose_identical": true,
+  "cases": [
+    {
+      "probe": "CORRECT",
+      "q": "confirm2_02_h018",
+      "original": [
+        "g076_h018",
+        "g091_h018",
+        "g071_h018",
+        "g084_h018",
+        "g065_h018"
+      ],
+      "reverse_chosen": 2,
+      "winner": "g084_h018"
+    },
+    {
+      "probe": "WRONG",
+      "q": "confirm2_01_h018",
+      "original": [
+        "g060_h018",
+        "g068_h018",
+        "g052_h018",
+        "g076_h018",
+        "g091_h018"
+      ],
+      "reverse_chosen": 2,
+      "winner": "g076_h018"
+    },
+    {
+      "probe": "CORRECT",
+      "q": "confirm0_00_h018",
+      "original": [
+        "g016_h018",
+        "g008_h018",
+        "g000_h018",
+        "g029_h018",
+        "g037_h018"
+      ],
+      "reverse_chosen": 5,
+      "winner": "g016_h018"
+    },
+    {
+      "probe": "TIED_INLIERS",
+      "q": "confirm0_01_h018",
+      "original": [
+        "g007_h018",
+        "g017_h018",
+        "g002_h018",
+        "g003_h018",
+        "g004_h018"
+      ],
+      "reverse_chosen": 4,
+      "winner": "g017_h018"
+    }
+  ],
+  "synthetic_double_tie_current_rank": 2,
+  "seal": "75ab1e793368588e40a5d6b31a8aeb33bc0fb636b9bf864e2308ee5717db8f9d"
+}

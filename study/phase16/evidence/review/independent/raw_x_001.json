@@ -1,0 +1,83 @@
+{
+  "tool": "X",
+  "worker": "bwrap process using anonymous original pairs",
+  "worker_sha256": "a09fe66c92082fb8a84d04194d63ceb561459f29acc1f85e69a8ac619596abf9",
+  "input_sha256": "38f2421d28c53a305ec41b9f19c127125071c174bcfa560b287a825d31b71767",
+  "trace_sha256": "71aff7bf01ea2506756e4248119e0492216490eb3b882f26846514d75c1d8703",
+  "disk_free_gib": 1350.6,
+  "gpu_free_mib": 13948,
+  "pairs": [
+    {
+      "q": "confirm0_00_h018",
+      "g": "g045_h018",
+      "native": 590,
+      "matches": 590,
+      "depth": 586,
+      "status": "INSUFFICIENT_RANSAC_INLIERS",
+      "native_sha256": "f59f6fe8278e646158e7abdf70b979ebdc7d35518b7f084500c3de865f34ccc5"
+    },
+    {
+      "q": "confirm0_00_h018",
+      "g": "g000_h018",
+      "native": 429,
+      "matches": 429,
+      "depth": 421,
+      "status": "INSUFFICIENT_RANSAC_INLIERS",
+      "native_sha256": "df518084f970989fdf6ac03db25c161d971d43ae7f26a7525630e34b735a718a"
+    },
+    {
+      "q": "confirm1_00_h018",
+      "g": "g023_h018",
+      "native": 283,
+      "matches": 283,
+      "depth": 281,
+      "status": "INSUFFICIENT_RANSAC_INLIERS",
+      "native_sha256": "752c13e98c6eff3b8092c682f981467a6856eeeb2577b06419872d108865faaa"
+    },
+    {
+      "q": "confirm1_00_h018",
+      "g": "g034_h018",
+      "native": 597,
+      "matches": 597,
+      "depth": 583,
+      "status": "SOLVED",
+      "native_sha256": "b1e022c7fb88a6175eb26f0c86b18c01658e7d7b63ddb67b0fda7248a9f2348e"
+    },
+    {
+      "q": "confirm2_00_h018",
+      "g": "g076_h018",
+      "native": 442,
+      "matches": 442,
+      "depth": 442,
+      "status": "INSUFFICIENT_RANSAC_INLIERS",
+      "native_sha256": "466f443f25342039740362c60c71294946654364ec029c8ffacc3fbc6ed2c64c"
+    },
+    {
+      "q": "confirm2_00_h018",
+      "g": "g052_h018",
+      "native": 311,
+      "matches": 311,
+      "depth": 311,
+      "status": "INSUFFICIENT_REFINED_INLIERS",
+      "native_sha256": "335da49d45123ca68c42fbcb09a6f00d2460a293b9462ab744fc47d5f417d550"
+    },
+    {
+      "q": "confirm3_00_h018",
+      "g": "g029_h018",
+      "native": 138,
+      "matches": 138,
+      "depth": 137,
+      "status": "INSUFFICIENT_RANSAC_INLIERS",
+      "native_sha256": "6c8c098dc459c8130208b1f45f558b598d2f6b97395d33c84ed0175f75b43d8e"
+    },
+    {
+      "q": "confirm3_00_h018",
+      "g": "g086_h018",
+      "native": 447,
+      "matches": 447,
+      "depth": 436,
+      "status": "SOLVED",
+      "native_sha256": "73f09bb6dc579cebeff21e632c1b5089bf22a885ae093bdcf9989f84771d97b3"
+    }
+  ]
+}

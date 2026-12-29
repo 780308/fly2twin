@@ -1,0 +1,23 @@
+{
+  "cameras": 96,
+  "pixel_denominator": 29491200,
+  "verification": "uncapped optical z and shading recast from exported USD, all four RGB arrays and seven masks",
+  "totals": {
+    "valid_black": 0,
+    "original": 25016198,
+    "far": 2455554,
+    "remaining": 2019448,
+    "changed_V00": 0,
+    "changed_V01": 4475002,
+    "changed_V10": 2455554,
+    "changed_V11": 4475002
+  },
+  "protected_pixel_fault": {
+    "id": "g000_h018",
+    "x": 0,
+    "y": 0,
+    "rejected": true
+  },
+  "worker_inputs": 197,
+  "opens_sha256": "965ffc439fd9f0857947b9e9687865a3f82001af9753632aee0eeeb9f116f8d8"
+}

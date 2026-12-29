@@ -1,0 +1,47 @@
+{
+  "split": "dev",
+  "tool": "X",
+  "pairs": 3840,
+  "rebuilt_streams": {
+    "0": [
+      "bfbcd74e1c564ad94f2cbe13d5ca1ef08f402c1cc24a47a549937a1c08977eff",
+      "9788da92e746f1e36bc4831c5ddfd50a727deeacca795ed833590cbc94f685e3"
+    ],
+    "1": [
+      "113cee88366ca75dfcefcb7664f4be617670ace2dca4db604471cf3da6dbd368",
+      "af0874720cca1338ce4995ee86c65a95da094f3c99180c82966240d14492188e"
+    ],
+    "2": [
+      "28163185a884b51d5e3b03cbe759ecca086819cdc38082a5e399e2d1b18e5ae7",
+      "9d3264c965b3a7ad18991df6d4b89958406f722cfa3430d555900189c50b8b21"
+    ],
+    "3": [
+      "a228f9baaf5c93f51cfc91dceb28041680c667fb63cb65aaa12e1263954e0eea",
+      "eb77be47fd3a60d2f787862d848f193dc05c679d5d01d9498b1de1367c098b77"
+    ]
+  },
+  "z_index_verified": 3840,
+  "status_counts": {
+    "INSUFFICIENT_RANSAC_INLIERS": 3302,
+    "SOLVED": 183,
+    "RANSAC_FAILED": 339,
+    "INSUFFICIENT_REFINED_INLIERS": 2,
+    "INSUFFICIENT_MATCHES": 14
+  },
+  "input_faults": {
+    "missing": "Incomplete, duplicate or off-roster candidate set",
+    "duplicate": "Incomplete, duplicate or off-roster candidate set",
+    "wrong_roster": "Incomplete, duplicate or off-roster candidate set",
+    "wrong_depth": "Unknown or substituted depth"
+  },
+  "direct_comparisons": {
+    "AAA": 200,
+    "WAA": 200
+  },
+  "V00_N_U_R_C": [
+    40,
+    40,
+    0,
+    0
+  ]
+}

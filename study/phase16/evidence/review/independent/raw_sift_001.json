@@ -1,0 +1,83 @@
+{
+  "tool": "SIFT",
+  "worker": "bwrap process using anonymous original pairs",
+  "worker_sha256": "a09fe66c92082fb8a84d04194d63ceb561459f29acc1f85e69a8ac619596abf9",
+  "input_sha256": "38f2421d28c53a305ec41b9f19c127125071c174bcfa560b287a825d31b71767",
+  "trace_sha256": "27cc8ff799079dd96ef27244be00ca51b3d632d2c48fc6a4d5b27bbe4b30fcb6",
+  "disk_free_gib": 1351.6,
+  "gpu_free_mib": null,
+  "pairs": [
+    {
+      "q": "confirm0_00_h018",
+      "g": "g045_h018",
+      "native": 6,
+      "matches": 6,
+      "depth": 5,
+      "status": "INSUFFICIENT_MATCHES",
+      "native_sha256": "bdff86731d2c7c56aba13f8617650535b031a51f5e6135b7c6cf1e6f569b17f6"
+    },
+    {
+      "q": "confirm0_00_h018",
+      "g": "g000_h018",
+      "native": 19,
+      "matches": 19,
+      "depth": 19,
+      "status": "SOLVED",
+      "native_sha256": "bfa17e03a137cd036c663f3e45d73cb2d81442a32ef2dd5bf2e39a34d4dd8abc"
+    },
+    {
+      "q": "confirm1_00_h018",
+      "g": "g023_h018",
+      "native": 4,
+      "matches": 4,
+      "depth": 4,
+      "status": "INSUFFICIENT_MATCHES",
+      "native_sha256": "051c1f0cacc3042f4099747a05a813d5242e455ef49d6929dcfaa41a63aad83e"
+    },
+    {
+      "q": "confirm1_00_h018",
+      "g": "g034_h018",
+      "native": 27,
+      "matches": 27,
+      "depth": 25,
+      "status": "SOLVED",
+      "native_sha256": "1903d719a8538ae92391df62c39b10306e576b790cb08364e0f2c6355e7da897"
+    },
+    {
+      "q": "confirm2_00_h018",
+      "g": "g076_h018",
+      "native": 30,
+      "matches": 30,
+      "depth": 30,
+      "status": "SOLVED",
+      "native_sha256": "f0a2cab3af3166b184a33e79d6770997e030e99748c016b227b3930fa4bfcf6e"
+    },
+    {
+      "q": "confirm2_00_h018",
+      "g": "g052_h018",
+      "native": 10,
+      "matches": 10,
+      "depth": 10,
+      "status": "INSUFFICIENT_MATCHES",
+      "native_sha256": "be05cbe16398052bb004adfce5b8ec3ea5b9027988c9a4257c4fcf5b9c585b10"
+    },
+    {
+      "q": "confirm3_00_h018",
+      "g": "g029_h018",
+      "native": 8,
+      "matches": 8,
+      "depth": 7,
+      "status": "INSUFFICIENT_MATCHES",
+      "native_sha256": "5107b877c16340971dd65bb91fdb62209698713a51095544869729e8f331184f"
+    },
+    {
+      "q": "confirm3_00_h018",
+      "g": "g086_h018",
+      "native": 21,
+      "matches": 21,
+      "depth": 20,
+      "status": "SOLVED",
+      "native_sha256": "274c031dd2b0adc368eeb0553bc15250b9b3e54fd5149f7f6f2fd3d2e880871a"
+    }
+  ]
+}
