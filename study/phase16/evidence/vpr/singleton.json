@@ -1,0 +1,206 @@
+{
+  "status": "PASS",
+  "purpose": "post-hoc timing only",
+  "source": {
+    "query_source": "/home/dongxianghong/projects/fly2twin_work/phase15_task_real2sim/room/prep_001/capture_001/confirm/rgb",
+    "gallery_source": "/home/dongxianghong/projects/fly2twin_work/phase16_localization_retrieval/room/gallery_001",
+    "query_count": 40,
+    "reference_count": 96,
+    "anonymous_order_seed": 918286,
+    "query_fingerprint": "f7df4395165a0e9165492c628042df314f35e743de137e4e42a29f346cc44c4e",
+    "gallery_fingerprints": {
+      "V00": "d0d0ab70f4d515248726b2ee6a190651bf56b5cffb9b3609c09f21fcb5b1d79d",
+      "V11": "5658b300b67a60a9192601d7b6cbdcd551d3fd247db071eb6a7670a3a5fbb4b0"
+    }
+  },
+  "cpu": "Intel(R) Core(TM) i9-14900K",
+  "available_cpu_count": 32,
+  "torch_threads": {
+    "AlexNet": 3,
+    "NetVLAD": 4
+  },
+  "openblas_threads": 1,
+  "gallery_inference_batch": {
+    "AlexNet": 8,
+    "NetVLAD": 1
+  },
+  "online_query_batch": 1,
+  "source_hashes": {
+    "scripts/phase16/singleton.py": "2b7a3a1f3020bc650afeef1cabe1f6ff769f8dc4801d61eca18f0ba9fe219c40",
+    "scripts/phase16/singleton_worker.py": "6ec947f85677262607c0a6b0e0f01c70773b75cc5a7b41485b54972a547d1aba",
+    "scripts/phase16/vpr.py": "12e0e3e6546c47f0eb11d125e37812d3520488de1519522952db5a5bbf172bfb",
+    "scripts/phase13/blind.py": "25e096091ba1796e331d94e02a8f4d1bf134de9a5e6b0b92e6fa359c2a5a18ce"
+  },
+  "checkpoint_hashes": {
+    "AlexNet": "7be5be791159472b1fbf3c69796f7cb30dca7ad8466c2df70058c37116cdee02",
+    "NetVLAD": "a67d9d897d3b7942f206478e3a22a4c4c9653172ae2447041d35f6cb278fdc67"
+  },
+  "stats": "mean and linear p95 over each case's 40 individual queries, in milliseconds",
+  "startup": "Each case is a new isolated CPU process. The model read and OS page caches were not flushed. The online phase starts after gallery precomputation. Unmodified model loaders are timed separately from imports and NPY input loading.",
+  "cases": [
+    {
+      "method": "AlexNet",
+      "gallery": "V00",
+      "timed_queries": 40,
+      "gallery_images": 96,
+      "startup_and_gallery": {
+        "script_imports_and_thread_setup_s": 1.364771973,
+        "npy_input_load_s": 0.023200617,
+        "model_load_s": 0.251322621,
+        "gallery_precompute_s": 0.356290451
+      },
+      "traced_child_wall_s": 2.4554058619833086,
+      "online": {
+        "feature_ms": {
+          "mean": 4.9701195,
+          "p95": 9.54726755
+        },
+        "dot_ms": {
+          "mean": 0.161323475,
+          "p95": 0.24686914999999984
+        },
+        "stable_sort_top5_ms": {
+          "mean": 0.00964675,
+          "p95": 0.0122694
+        },
+        "total_query_ms": {
+          "mean": 5.1410897250000005,
+          "p95": 9.792473399999999
+        }
+      },
+      "first_query_ms": {
+        "feature_ms": 11.78633,
+        "dot_ms": 0.328186,
+        "stable_sort_top5_ms": 0.031953999999999996,
+        "total_query_ms": 12.146469999999999
+      },
+      "input_stream_sha256": "99037c700d61c7a0b8c7848cc0a652f28904939b5ee0d38430b953c18d8ba8e9",
+      "timing_stream_sha256": "5bac1fd215f312bdb64f29c702ced210c4a3e0b35873566d75f2e20dd9ac8b00",
+      "network_socket_observed": false,
+      "audit_dir": "/home/dongxianghong/projects/fly2twin_work/phase16_localization_retrieval/external/latency_001/AlexNet_V00"
+    },
+    {
+      "method": "AlexNet",
+      "gallery": "V11",
+      "timed_queries": 40,
+      "gallery_images": 96,
+      "startup_and_gallery": {
+        "script_imports_and_thread_setup_s": 1.316634181,
+        "npy_input_load_s": 0.024061721,
+        "model_load_s": 0.262590182,
+        "gallery_precompute_s": 0.379061619
+      },
+      "traced_child_wall_s": 2.4260745840147138,
+      "online": {
+        "feature_ms": {
+          "mean": 4.5242659000000005,
+          "p95": 4.679561199999999
+        },
+        "dot_ms": {
+          "mean": 0.17352745,
+          "p95": 0.20268675
+        },
+        "stable_sort_top5_ms": {
+          "mean": 0.009491025,
+          "p95": 0.010900649999999998
+        },
+        "total_query_ms": {
+          "mean": 4.7072843749999995,
+          "p95": 4.862677799999999
+        }
+      },
+      "first_query_ms": {
+        "feature_ms": 6.081269000000001,
+        "dot_ms": 0.20709,
+        "stable_sort_top5_ms": 0.024318,
+        "total_query_ms": 6.312677
+      },
+      "input_stream_sha256": "406621ffc98199bfbe910ae0c9a894274b51b3b3c7e88493b99580db63f4faa6",
+      "timing_stream_sha256": "9f50e16d598adbc2b7125f656a4a16b14b6cdeb5271bdb4571420e02f169a331",
+      "network_socket_observed": false,
+      "audit_dir": "/home/dongxianghong/projects/fly2twin_work/phase16_localization_retrieval/external/latency_001/AlexNet_V11"
+    },
+    {
+      "method": "NetVLAD",
+      "gallery": "V00",
+      "timed_queries": 40,
+      "gallery_images": 96,
+      "startup_and_gallery": {
+        "script_imports_and_thread_setup_s": 0.739524908,
+        "npy_input_load_s": 0.02325987,
+        "model_load_s": 3.908940981,
+        "gallery_precompute_s": 39.54325912
+      },
+      "traced_child_wall_s": 61.209369853982935,
+      "online": {
+        "feature_ms": {
+          "mean": 417.92248600000005,
+          "p95": 433.14295500000003
+        },
+        "dot_ms": {
+          "mean": 0.118091375,
+          "p95": 0.14696579999999967
+        },
+        "stable_sort_top5_ms": {
+          "mean": 0.021624675,
+          "p95": 0.02348305
+        },
+        "total_query_ms": {
+          "mean": 418.06220205,
+          "p95": 433.26167345
+        }
+      },
+      "first_query_ms": {
+        "feature_ms": 407.97411900000003,
+        "dot_ms": 0.571789,
+        "stable_sort_top5_ms": 0.029403,
+        "total_query_ms": 408.575311
+      },
+      "input_stream_sha256": "99037c700d61c7a0b8c7848cc0a652f28904939b5ee0d38430b953c18d8ba8e9",
+      "timing_stream_sha256": "01121a4285068b020c4029c2561230d62640c049010335ab7262a99349b12cc2",
+      "network_socket_observed": false,
+      "audit_dir": "/home/dongxianghong/projects/fly2twin_work/phase16_localization_retrieval/external/latency_001/NetVLAD_V00"
+    },
+    {
+      "method": "NetVLAD",
+      "gallery": "V11",
+      "timed_queries": 40,
+      "gallery_images": 96,
+      "startup_and_gallery": {
+        "script_imports_and_thread_setup_s": 0.688352766,
+        "npy_input_load_s": 0.023831065,
+        "model_load_s": 3.959978879,
+        "gallery_precompute_s": 40.041444323
+      },
+      "traced_child_wall_s": 61.72264600600465,
+      "online": {
+        "feature_ms": {
+          "mean": 418.18472815000007,
+          "p95": 424.66843775
+        },
+        "dot_ms": {
+          "mean": 0.114612625,
+          "p95": 0.18643959999999987
+        },
+        "stable_sort_top5_ms": {
+          "mean": 0.0221148,
+          "p95": 0.0241011
+        },
+        "total_query_ms": {
+          "mean": 418.32145557499996,
+          "p95": 424.78587675
+        }
+      },
+      "first_query_ms": {
+        "feature_ms": 422.679007,
+        "dot_ms": 0.585447,
+        "stable_sort_top5_ms": 0.031126,
+        "total_query_ms": 423.29558000000003
+      },
+      "input_stream_sha256": "406621ffc98199bfbe910ae0c9a894274b51b3b3c7e88493b99580db63f4faa6",
+      "timing_stream_sha256": "9ea65501b1b0251f709e3386cc07b7369e6516a33424a314af6965a727569d55",
+      "network_socket_observed": false,
+      "audit_dir": "/home/dongxianghong/projects/fly2twin_work/phase16_localization_retrieval/external/latency_001/NetVLAD_V11"
+    }
+  ]
+}
