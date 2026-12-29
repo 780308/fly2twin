@@ -1,0 +1,2 @@
+# The original CSV bytes, including CRLF, are part of the acquisition seal.
+**/*.csv -text whitespace=cr-at-eol
