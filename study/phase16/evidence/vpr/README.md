@@ -30,7 +30,7 @@
 
 ## 复核入口
 
-下列命令运行官方 hloc 提取和配对入口及匿名工人，使用仅供校准的 8 张高位 RGB，分别执行原命名原顺序和改名打乱两遍。官方 H5 使用 float32。一轮依据官方 CLI 的自身排除与分数条件对比其 Top-5，另一项比较在逆置换后仍与输入顺序对应的完整分数矩阵及描述子。独立的数值小样检查平局、负分、零分及不足五项的行为。
+**待恢复时使用。** 已执行的作业是 `vpr_calibration_001`。下列命令使用不同的新目录 `calibration_recheck_001`，运行官方 hloc 提取和配对入口及匿名工人，使用仅供校准的 8 张高位 RGB，分别执行原命名原顺序和改名打乱两遍。官方 H5 使用 float32。一轮依据官方 CLI 的自身排除与分数条件对比其 Top-5，另一项比较在逆置换后仍与输入顺序对应的完整分数矩阵及描述子。独立的数值小样检查平局、负分、零分及不足五项的行为。
 
 ```bash
 P=/home/dongxianghong/projects
@@ -49,9 +49,10 @@ env CUDA_VISIBLE_DEVICES= PYTHONPATH="$SRC:$TOOL/h5py-3.13.0:$TOOL/pycolmap-4.2.
 
 匿名工人沿用现有只读 Python 根挂载到 `/opt/python`，另外只读挂载 hloc 的 `hloc/` 到 `/deps/hloc`，官方 `.mat` 到 `/model/hub/netvlad/VGG16-NetVLAD-Pitts30K.mat`，以及 [vpr.py](../../../../scripts/phase16/vpr.py) 到 `/code/entry.py`。设 `PYTHONPATH=/deps`、`TORCH_HOME=/model`、`CUDA_VISIBLE_DEVICES=`，用 `bwrap --unshare-all` 启动 `/opt/python/bin/python -B /code/entry.py`。官方 CLI 小样才需隔离的 `h5py==3.13.0`、`pycolmap==4.2.1`，实际工人使用现有 Python 3.11.16、Torch 2.7.0+cu128、torchvision 0.22.0+cu128、NumPy 1.26.4 及 SciPy 1.15.3。工人固定使用四个 CPU 线程，CUDA 不可见。
 
-若只需恢复已发布的权重，在网络可用的服务器进程执行下列命令，再把正式文件挂载给工人。原链接或字节有变化时保留旧版本记录。
+**仅供恢复，未按此简版重新下载。** 若只需恢复已发布的权重，在网络可用的服务器进程执行下列命令，再把正式文件挂载给工人。原链接或字节有变化时保留旧版本记录。
 
 ```bash
+test ! -e "$MAT" || exit 1
 mkdir -p "$(dirname "$MAT")"
 curl -fLSs --continue-at - --output "$MAT.part" \
   https://cvg-data.inf.ethz.ch/hloc/netvlad/Pitts30K_struct.mat
