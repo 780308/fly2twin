@@ -1,0 +1,31 @@
+{
+  "utc": "2026-12-29T06:57:56+00:00",
+  "base": "5e3eab9b337a3b4ebe4b4d27c3299252bfa50620",
+  "plan_sha256": "b8acc204e26e0f53defc5668b1a93f4f7ced14d2d556eb69ef3171f6fecebd35",
+  "before_phase15_task_scores": true,
+  "files": {
+    "study/phase15/evidence/calibration/scouts.json": "964cc4e028a9b6299ada9950ea6de531efafed3903b9e8baf8842bd030597cfb",
+    "study/phase15/evidence/calibration/translation.json": "77021e075b4566f1e77c4eccc12dd8715abd0433994678af16eaede3765fdee8",
+    "study/phase15/evidence/calibration/geometry.json": "c2edbde95bbe33bb144f4171beb7ceb4dfb4d920d1d954f8ae0518bf4c50a491",
+    "study/phase15/evidence/locks/frozen_pairs.json": "770f0aaf2fe3d3f117e7256a57fa9eeb028e0b15de4b81fe559cad3d77da2138",
+    "study/phase15/evidence/locks/files.json": "92bb46d1a80aca405d8b8a0e78f98f8184f20d0bfa24be30c2c736e0471819c5",
+    "study/phase15/evidence/locks/inventory.json": "0902d4ecb3b5bfdfffe4377abf8e049d23fb9a4d28248a0c4d999e37084144ab",
+    "study/phase15/protocol.md": "031aeccb239b352a0bd9195fa44ab532b70a54007577cbc1aa554b7b75a23901",
+    "scripts/phase13/blind.py": "25e096091ba1796e331d94e02a8f4d1bf134de9a5e6b0b92e6fa359c2a5a18ce",
+    "scripts/phase14/localize/pnp.py": "280ee613678951245c76ebe74652de48b476eb6ab02bff8dce29748827c4b550",
+    "scripts/phase14/construct.py": "0e67a37d36935dc6d6c37731a7fe1fdae3af894248b3058dee8a38357fba9905",
+    "scripts/phase14/guided.py": "e499a14bb2b64b9167ac149650b782f3958ebf402e3e44cb9fb5cf7b72600dc8",
+    "scripts/phase14/roster.py": "4fed23e909c4aee90fd9bf57f96e7a3ee1b7a2abed45ad593923f13da651f5de",
+    "scripts/phase14/quality.py": "f0a5383788acb976775b143ec50ed262027fe46423b3cdcbbe8ac163b58e8887",
+    "scripts/phase14/observe.py": "443af5736e4dea52ef760e9995a0995de49ae600b2cc1d266fc146373f281c43",
+    "scripts/phase15/geometry.py": "d094632bdb3a6e0644e8441206bf5689e45f9685e6a52912ddeb8065b658c8e0",
+    "scripts/phase15/intake.py": "62227f45a08d70ad9f95a5b2f39a61ba9f1938ce12a612e962da56b03fe77b0f",
+    "scripts/phase15/pixels.py": "e8526c02115b9abcbc4eab598534d541a40b2e427ff2255b5e7deb5c336e4c0b",
+    "scripts/phase15/pilot.py": "411db6df3b7504dc0786419ec3292aeb6457cfe7ee0e183d5e635b1871a16882",
+    "scripts/phase15/anonymous.py": "427cee31f8633b1dc8b649af909c7e436c429700720c39978225bf01ac411d4f"
+  },
+  "weights": {
+    "alexnet": "7be5be791159472b1fbf3c69796f7cb30dca7ad8466c2df70058c37116cdee02",
+    "loftr_indoor": "d73c54720370ba0690cd477e38404a626e881292cc0be09a6801da0cc6f53198"
+  }
+}

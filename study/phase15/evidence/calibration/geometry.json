@@ -1,0 +1,44 @@
+{
+  "views": [
+    "q0_h018",
+    "g0_h018"
+  ],
+  "input": "2b457d413d7148c6795c844917f10cc1d5b022f6dcf23a06a2ca22ff8b6ae583",
+  "positive": {
+    "judged": 3175,
+    "border": 0,
+    "missing": 2,
+    "edge": 312,
+    "outside": 1084,
+    "occluded": 49,
+    "conflict": 0,
+    "correct": 3175,
+    "q_cells": 12,
+    "g_cells": 12,
+    "all_q_cells": 16,
+    "all_g_cells": 12,
+    "precision": 1.0
+  },
+  "permuted": {
+    "judged": 2225,
+    "border": 792,
+    "missing": 2,
+    "edge": 468,
+    "outside": 1085,
+    "occluded": 49,
+    "conflict": 1,
+    "correct": 2,
+    "q_cells": 2,
+    "g_cells": 2,
+    "all_q_cells": 16,
+    "all_g_cells": 12,
+    "precision": 0.0008988764044943821
+  },
+  "smooth_target": 3254,
+  "abs_z_p50_p90_p95_m": [
+    0.0005055219939485711,
+    0.0035110525941283444,
+    0.00660169331628756
+  ],
+  "formula": "0.02 + 0.01 * z [m], 3x3 range <= twice tolerance"
+}

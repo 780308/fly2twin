@@ -1,0 +1,82 @@
+{
+  "mode": "calibration",
+  "parents": {
+    "build_sha256": "b65d099f9a8f9b71b69fde27f402da9b4285f9c43613d68084a62f0ef283f8ca",
+    "scout_source_sha256": "ca44da38e5874a8c5c87f0859a4671469dbf5796fbe907387aa686113bd033e6"
+  },
+  "versions": {
+    "opencv": "4.11.0",
+    "numpy": "1.26.4"
+  },
+  "settings": {
+    "random_seeds": [
+      13,
+      37,
+      73
+    ],
+    "stratified_seed": 15036,
+    "groups_budget": {
+      "scout_high": 72,
+      "additional_high": 254,
+      "additional_low": 36
+    },
+    "depth_scale": 5000,
+    "geometry_weight": 1.0,
+    "task_weight": 1.0,
+    "features": {
+      "sift_features": 2048,
+      "ratio": 0.75,
+      "pair_min_center_m": 0.15,
+      "pair_max_center_m": 1.5,
+      "pair_max_axis_deg": 90.0,
+      "pair_neighbors": 4,
+      "pair_error_m": 0.08,
+      "pair_reprojection_px": 3.0,
+      "support_min_angle_deg": 3.0,
+      "feature_voxel_m": 0.1,
+      "surface_stride_px": 4,
+      "surface_voxel_m": 0.05,
+      "visibility_bin_px": 4,
+      "visibility_tolerance_m": 0.15,
+      "depth_m": [
+        0.5,
+        6.0
+      ],
+      "grid": [
+        4,
+        4
+      ],
+      "cell_cap": 3.0
+    }
+  },
+  "opened_scout_image_files": 144,
+  "observations": {
+    "landmarks": 203,
+    "elapsed_s": 2.399651594023453,
+    "mutual_matches": 2902,
+    "geometric_matches": 2461,
+    "supported_matches": 684,
+    "pair_count": 186,
+    "support_views": [
+      2.0,
+      3.0,
+      8.800000000000011,
+      14.0
+    ],
+    "pair_error_m": [
+      0.008219377986081319,
+      0.025462674284022137,
+      0.05707090678267321
+    ],
+    "pair_angle_deg": [
+      3.0058038043601796,
+      4.947993812493753,
+      7.350378919117005,
+      12.875080008747533
+    ]
+  },
+  "worker_elapsed_s": 2.875443025986897,
+  "peak_rss_kib": 253416,
+  "total_elapsed_s": 3.2076187990023755,
+  "sealed_utc": "2026-12-29T06:56:12+00:00"
+}
