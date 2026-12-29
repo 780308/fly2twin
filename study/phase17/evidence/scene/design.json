@@ -1,0 +1,517 @@
+{
+  "source_attempts": [
+    {
+      "file": "van-gogh-room.glb",
+      "decision": "selected",
+      "world": {
+        "source": "https://huggingface.co/datasets/ai-habitat/habitat_test_scenes/resolve/910c783fb954da8497ea5f811b843a76590ddddc/van-gogh-room.glb",
+        "sha256": "24570d71c3ca9802e8642aa7ecd2479eb7fdda5b925259e27d9aa59760f39e84",
+        "source_up_axis": "Z",
+        "units": "m",
+        "scale": 1.0,
+        "floor_z_span_m": [
+          -0.0038270000368356705,
+          -0.0018860000418499112
+        ],
+        "bounds_m": [
+          [
+            -0.7758690118789673,
+            -1.865299940109253,
+            -0.023300999775528908
+          ],
+          [
+            5.993505001068115,
+            1.6705999374389648,
+            3.8397390842437744
+          ]
+        ],
+        "primitives": [
+          {
+            "name": "chair",
+            "vertices": 2922,
+            "triangles": 3888,
+            "texture_px": [
+              2048,
+              2048
+            ]
+          },
+          {
+            "name": "glass",
+            "vertices": 16,
+            "triangles": 8,
+            "texture_px": [
+              1024,
+              1024
+            ]
+          },
+          {
+            "name": "win_anim",
+            "vertices": 218,
+            "triangles": 126,
+            "texture_px": [
+              1024,
+              1024
+            ]
+          },
+          {
+            "name": "win_still",
+            "vertices": 178,
+            "triangles": 126,
+            "texture_px": [
+              1024,
+              1024
+            ]
+          },
+          {
+            "name": "veshalka",
+            "vertices": 2396,
+            "triangles": 2308,
+            "texture_px": [
+              2048,
+              2048
+            ]
+          },
+          {
+            "name": "back",
+            "vertices": 4,
+            "triangles": 2,
+            "texture_px": [
+              924,
+              1047
+            ]
+          },
+          {
+            "name": "table",
+            "vertices": 1998,
+            "triangles": 1590,
+            "texture_px": [
+              2048,
+              2048
+            ]
+          },
+          {
+            "name": "Doors",
+            "vertices": 719,
+            "triangles": 444,
+            "texture_px": [
+              2048,
+              2048
+            ]
+          },
+          {
+            "name": "bad",
+            "vertices": 1739,
+            "triangles": 1408,
+            "texture_px": [
+              2048,
+              2048
+            ]
+          },
+          {
+            "name": "bad_for",
+            "vertices": 261,
+            "triangles": 356,
+            "texture_px": [
+              2048,
+              2048
+            ]
+          },
+          {
+            "name": "glass2",
+            "vertices": 16,
+            "triangles": 8,
+            "texture_px": [
+              1024,
+              1024
+            ]
+          },
+          {
+            "name": "walls",
+            "vertices": 194,
+            "triangles": 160,
+            "texture_px": [
+              2048,
+              2048
+            ]
+          },
+          {
+            "name": "FLOOR",
+            "vertices": 4,
+            "triangles": 2,
+            "texture_px": [
+              2048,
+              2048
+            ]
+          },
+          {
+            "name": "wall_staff",
+            "vertices": 1290,
+            "triangles": 782,
+            "texture_px": [
+              2048,
+              2048
+            ]
+          },
+          {
+            "name": "rest",
+            "vertices": 109,
+            "triangles": 64,
+            "texture_px": [
+              2048,
+              2048
+            ]
+          }
+        ]
+      },
+      "author": "ruslans3d",
+      "original_license": "CC BY 4.0",
+      "original_model": "https://sketchfab.com/3d-models/van-gogh-room-311d052a9f034ba8bce55a1a8296b6f9",
+      "habitat_attribution": "https://github.com/facebookresearch/habitat-sim#license",
+      "distribution_license": "CC BY-NC 4.0",
+      "distribution_card": "https://huggingface.co/datasets/ai-habitat/habitat_test_scenes",
+      "bytes": 21835724
+    },
+    {
+      "file": "apartment_1.glb",
+      "decision": "not selected",
+      "sha256": "c0b1314d1b948170e4110d1cf1a001c54ef02788092d49586ad73591b871785e",
+      "bytes": 50006356,
+      "distribution_card": "https://huggingface.co/datasets/ai-habitat/habitat_test_scenes",
+      "qualification_note": "Pinned release tree names apartment_1; publisher card names apartment_0."
+    }
+  ],
+  "room17": {
+    "scene": "van_gogh_room",
+    "seed": 17017,
+    "footprint": {
+      "grid_m": 0.05,
+      "guarded_cells": 1609,
+      "components_m2": [
+        4.022500000000001
+      ],
+      "footprint_radius_and_margin_m": 0.2547106781186548,
+      "camera_gap_m": 0.06904761904761905
+    },
+    "mapping": {
+      "eligible_two_heading_centres": 1180,
+      "sampled_centres": 181,
+      "max_headings_per_centre": 2
+    },
+    "partition_check": {
+      "mapping": {
+        "size": 362,
+        "nearest_optical_m": 0.11442128058931354,
+        "median_nearest_optical_m": 0.18048245770436044,
+        "near_duplicates_at_5cm_and_5deg": 0
+      },
+      "gallery": {
+        "size": 96,
+        "nearest_optical_m": 0.04360279009737845,
+        "median_nearest_optical_m": 0.37736977942028493,
+        "near_duplicates_at_5cm_and_5deg": 0
+      }
+    },
+    "query_band_counts": {
+      "le_0.25m": 8,
+      "0.25_to_0.50m": 22,
+      "gt_0.50m": 10,
+      "no_same_heading": 0
+    },
+    "candidates": 39168,
+    "candidate_dispositions": {
+      "eligible": 15388,
+      "footprint": 21880,
+      "near_duplicate_with_other_partition": 1900
+    },
+    "segment_pair_gaps_m": [
+      0.6749494936611662,
+      0.5656854249492381,
+      0.9622403521532413,
+      0.15452272785247434,
+      0.7778174593052017,
+      0.3237001992484175
+    ],
+    "query_n": 40,
+    "gallery_n": 96,
+    "mapping_n": 362,
+    "query_poses_sha256": "1cdc7a8681bc0fcef2528bab29893c634d40c066b37c80d9c2ee51abd3bdf843",
+    "candidate_pool_sha256": "d216198cdb4526c09eb7f6255d60c6a6e825c03a09f9f86f168f4dffc08c7878",
+    "gallery_poses_sha256": "7674526db657c03fa4731ead03e82399773c174164f4147fc3ac9e02a19c8d07",
+    "mapping_poses_sha256": "353fdd1c0422f0019f7a054b3cbcf73bdadd429303229f8bf29781c471eefc22",
+    "elapsed_s": 6.284340639016591,
+    "design_sha256": "46fb4bdf685325ada25e8a71a4f8bcacc36dfdfa04af78f939bcf2cd9576212d",
+    "segments": [
+      {
+        "selected_segment": "0",
+        "ordinal": 4161,
+        "heading_deg": 281,
+        "track_deg": 45,
+        "length_m": 0.81,
+        "minimum_camera_gap_m": 0.18225736916065216,
+        "nearest_same_heading_m_median": 0.1868755191168519,
+        "nearest_gallery_rotation_deg_median": 89.75000000000001,
+        "visible_overlap_median": 0.8139635869822672,
+        "query_z_median_m_median": 2.021226465702057,
+        "rays_gt_10m": 0
+      },
+      {
+        "selected_segment": "1",
+        "ordinal": 31060,
+        "heading_deg": 326,
+        "track_deg": 135,
+        "length_m": 0.63,
+        "minimum_camera_gap_m": 0.18197835981845856,
+        "nearest_same_heading_m_median": 0.39152323232504904,
+        "nearest_gallery_rotation_deg_median": 89.75000000000001,
+        "visible_overlap_median": 0.41734598030829095,
+        "query_z_median_m_median": 1.2964459657669067,
+        "rays_gt_10m": 0
+      },
+      {
+        "selected_segment": "2",
+        "ordinal": 11016,
+        "heading_deg": 191,
+        "track_deg": 45,
+        "length_m": 0.63,
+        "minimum_camera_gap_m": 0.18226905167102814,
+        "nearest_same_heading_m_median": 0.6053012465927641,
+        "nearest_gallery_rotation_deg_median": 90.25000000000001,
+        "visible_overlap_median": 0.6399739583333333,
+        "query_z_median_m_median": 1.5220025777816772,
+        "rays_gt_10m": 0
+      },
+      {
+        "selected_segment": "3",
+        "ordinal": 13787,
+        "heading_deg": 236,
+        "track_deg": 135,
+        "length_m": 0.63,
+        "minimum_camera_gap_m": 0.18217627704143524,
+        "nearest_same_heading_m_median": 0.41338363712518283,
+        "nearest_gallery_rotation_deg_median": 22.49999999999997,
+        "visible_overlap_median": 0.9739583333333334,
+        "query_z_median_m_median": 0.7779707610607147,
+        "rays_gt_10m": 0
+      }
+    ],
+    "camera_triangles_check_N": 0
+  },
+  "route17": {
+    "scene": "icl",
+    "seed": 17017,
+    "footprint": {
+      "grid_m": 0.05,
+      "guarded_cells": 3727,
+      "components_m2": [
+        6.960000000000002,
+        1.1700000000000002,
+        0.6425000000000001,
+        0.4900000000000001,
+        0.015000000000000003,
+        0.015000000000000003,
+        0.012500000000000002,
+        0.012500000000000002
+      ],
+      "footprint_radius_and_margin_m": 0.2547106781186548,
+      "camera_gap_m": 0.06904761904761905
+    },
+    "mapping": {},
+    "partition_check": {
+      "mapping": {
+        "size": 724,
+        "nearest_optical_m": 0.00581411267047164,
+        "median_nearest_optical_m": 0.716941234356422,
+        "near_duplicates_at_5cm_and_5deg": 0
+      },
+      "historical_query": {
+        "size": 340,
+        "nearest_optical_m": 0.03789336477396845,
+        "median_nearest_optical_m": 0.807696764564944,
+        "near_duplicates_at_5cm_and_5deg": 0
+      },
+      "gallery": {
+        "size": 96,
+        "nearest_optical_m": 0.04918478157123575,
+        "median_nearest_optical_m": 0.7798212581938501,
+        "near_duplicates_at_5cm_and_5deg": 0
+      }
+    },
+    "query_band_counts": {
+      "le_0.25m": 10,
+      "0.25_to_0.50m": 6,
+      "gt_0.50m": 24,
+      "no_same_heading": 0
+    },
+    "candidates": 119168,
+    "candidate_dispositions": {
+      "eligible": 62916,
+      "footprint": 56144,
+      "near_duplicate_with_other_partition": 108
+    },
+    "segment_pair_gaps_m": [
+      0.672276661614712,
+      1.3090811690796327,
+      2.393838831720804,
+      2.2968674319603215,
+      1.3599999999999999,
+      3.375440711966365
+    ],
+    "query_n": 40,
+    "gallery_n": 96,
+    "mapping_n": 724,
+    "query_poses_sha256": "5eef177ac239383c2ba19c97a242f79acf6c02e115ff0fb9453c8e9de3c51864",
+    "candidate_pool_sha256": "78d22deb05ab59cbb3869d57e1db3a71226ef9924f6908e6ff9dd99ded944a44",
+    "gallery_poses_sha256": "cb6a7e05dc02c9c1a283e4fdd16753501dcc072a3cd7d3d546a0ce1661333ed1",
+    "mapping_poses_sha256": null,
+    "elapsed_s": 23.54537024901947,
+    "historical_list_hashes": {
+      "gallery_low": "cb6a7e05dc02c9c1a283e4fdd16753501dcc072a3cd7d3d546a0ce1661333ed1",
+      "dev": "7e0d4711eac9e70958e0d36d42e8f993633cc63e316b76b7a6187baf6a818377",
+      "confirm": "71a1d30ea3f3e85e3b6729708eae3ef0fad2e1ec1d859df4bd5d83a829936906",
+      "explore": "2b877a504d80091d358063a2fa02cf51297f846ab6f3a10a9954eb75e0f48c25",
+      "build": "b65d099f9a8f9b71b69fde27f402da9b4285f9c43613d68084a62f0ef283f8ca"
+    },
+    "design_sha256": "2fb35d000e15adf3e9218f8284651ff62ba6869ad5296aca4d7cb07eed7d315f",
+    "segments": [
+      {
+        "selected_segment": "0",
+        "ordinal": 19780,
+        "heading_deg": 236,
+        "track_deg": 45,
+        "length_m": 0.54,
+        "minimum_camera_gap_m": 0.18652836978435516,
+        "nearest_same_heading_m_median": 0.1386118635550335,
+        "nearest_gallery_rotation_deg_median": 112.50000000000001,
+        "visible_overlap_median": 0.7272135416666667,
+        "query_z_median_m_median": 0.7953285872936249,
+        "rays_gt_10m": 0
+      },
+      {
+        "selected_segment": "1",
+        "ordinal": 5873,
+        "heading_deg": 281,
+        "track_deg": 0,
+        "length_m": 0.54,
+        "minimum_camera_gap_m": 0.18332058191299438,
+        "nearest_same_heading_m_median": 0.46135627517360145,
+        "nearest_gallery_rotation_deg_median": 101.49999999999999,
+        "visible_overlap_median": 0.3235677083333333,
+        "query_z_median_m_median": 0.5063785016536713,
+        "rays_gt_10m": 0
+      },
+      {
+        "selected_segment": "2",
+        "ordinal": 24277,
+        "heading_deg": 191,
+        "track_deg": 0,
+        "length_m": 0.54,
+        "minimum_camera_gap_m": 0.20731863379478455,
+        "nearest_same_heading_m_median": 0.9602928303081184,
+        "nearest_gallery_rotation_deg_median": 101.50000000000003,
+        "visible_overlap_median": 0.0,
+        "query_z_median_m_median": 0.6530678272247314,
+        "rays_gt_10m": 0
+      },
+      {
+        "selected_segment": "3",
+        "ordinal": 59354,
+        "heading_deg": 101,
+        "track_deg": 0,
+        "length_m": 0.54,
+        "minimum_camera_gap_m": 0.16927562654018402,
+        "nearest_same_heading_m_median": 1.0587479741171149,
+        "nearest_gallery_rotation_deg_median": 11.499999999999975,
+        "visible_overlap_median": 0.8690647482014389,
+        "query_z_median_m_median": 0.5786881148815155,
+        "rays_gt_10m": 0
+      }
+    ],
+    "camera_triangles_check_N": 40
+  },
+  "room17_a": {
+    "fusion": {
+      "scene": "van_gogh_room",
+      "group": "M90",
+      "seconds": {
+        "inspect": 0.5488167760195211,
+        "fuse": 3.8614584999741055,
+        "layout": 16.54283668199787
+      },
+      "input_sha256": "b6ee94f399f8f978ec61df51986cea818167f4408de5d1fd7c2a3223aa475181",
+      "geometry": {
+        "triangles": 285211,
+        "colored_points": 73169,
+        "tsdf_voxel_m": 0.025,
+        "tsdf_truncation_m": 0.08,
+        "inspection": "all cameras, self-consistency only",
+        "integrated_calls": 362,
+        "self_check_frames": 360,
+        "coverage": 0.9975987924078232,
+        "p50_m": 0.00023580341339113353,
+        "p90_m": 0.0044179741382600005,
+        "gate": "PASS"
+      },
+      "total_m2": 80.70441854846833,
+      "observed_m2": 79.12599343681737,
+      "assigned_m2": 78.84629419603671,
+      "atlas_slots": 102,
+      "low_slots": 46,
+      "low_area_m2": 27.050560681081247,
+      "effective_frames": 360,
+      "input_frames": 362,
+      "valid_pixels": 85932374,
+      "effective_pixels": 85932374
+    },
+    "build_capture_sha256": "b6ee94f399f8f978ec61df51986cea818167f4408de5d1fd7c2a3223aa475181",
+    "build_camera_sha256": "353fdd1c0422f0019f7a054b3cbcf73bdadd429303229f8bf29781c471eefc22",
+    "build_input_count": 362,
+    "build_input_low": 90,
+    "build_input_high": 272,
+    "build_input_empty": [
+      "b352_h018",
+      "b360_h018"
+    ],
+    "reopen": {
+      "status": "PASS",
+      "scene": "van_gogh_room",
+      "group": "M90",
+      "model": "f0529a49955e9dbcc0cff2b86a12b937956b59ec7a2f1606a3720e6817aa1d9d",
+      "atlas": "b7c357bb78c68b2beb7fc70d3b03ef40f6de304d3d768bd8c28c2908992d2d61",
+      "slots": 102,
+      "layout": "539b23ac8b90e60701261b0172446fd30ac7db0d7945e69e42daa2b742b19d87",
+      "shader": "/World/Looks/SurveyTexture",
+      "dependencies": {
+        "scene.usda": "b8d1ed80517ca5713687d0e9a623f39b75e3f6b552c18e78ee9d6f3c3dc2ac5f",
+        "survey_visual.usdc": "e0b02e84fa1dbc74ee034ab4bd9def97e683439b55225c64a0c1106133230d53",
+        "appearance.png": "b7c357bb78c68b2beb7fc70d3b03ef40f6de304d3d768bd8c28c2908992d2d61"
+      },
+      "physical_prims": 0,
+      "elapsed_s": 2.209451358008664,
+      "load_s": 0.9666855239775032,
+      "first_s": 0.07064268097747117,
+      "valid": 119007
+    },
+    "local_gallery_manifest_sha256": "fd03e2a29af447bd4300dc49284d6a8980aeba7553bb1ae8a9f1f12be8b2bcb7",
+    "local_gallery_eligible": 96,
+    "local_gallery_valid_pixels": 25322535,
+    "local_gallery_image_pixels": 29491200,
+    "calibration": {
+      "status": "PASS",
+      "before_query_release": true,
+      "reference_gallery_only": true,
+      "gallery_samples": 8,
+      "double_precision_ray_checks": 64,
+      "max_abs_optical_z_m": 1.365998447355743e-06,
+      "original_a_rgb_and_z_equal": true,
+      "elapsed_s": 1.7274287039763294,
+      "source_sha256": "24570d71c3ca9802e8642aa7ecd2479eb7fdda5b925259e27d9aa59760f39e84",
+      "camera_sha256": "7674526db657c03fa4731ead03e82399773c174164f4147fc3ac9e02a19c8d07",
+      "A_sha256": {
+        "scene.usda": "b8d1ed80517ca5713687d0e9a623f39b75e3f6b552c18e78ee9d6f3c3dc2ac5f",
+        "survey_visual.usdc": "e0b02e84fa1dbc74ee034ab4bd9def97e683439b55225c64a0c1106133230d53",
+        "appearance.png": "b7c357bb78c68b2beb7fc70d3b03ef40f6de304d3d768bd8c28c2908992d2d61"
+      }
+    },
+    "calibration_sha256": "3723d120aa2df0d191cda63f99b2aac3fefdbf92edcf4bcdc90c4ecdd32c92d5"
+  }
+}

@@ -34,7 +34,9 @@ def mounts(scene, arrays, external):
     return items
 
 
-def evaluate(source, out, p, *, external=True, save=True, mode="full"):
+def evaluate(
+    source, out, p, *, external=True, save=True, mode="full", isolation=run_isolated
+):
     rec = validate(source)
     bank = read(source / "candidates.json")
     names = sorted(next(iter(bank.values())))
@@ -138,7 +140,7 @@ def evaluate(source, out, p, *, external=True, save=True, mode="full"):
             save=save,
             external=external,
         )
-        run_isolated(
+        isolation(
             out / "blind",
             "scripts.phase17.worker",
             [],
