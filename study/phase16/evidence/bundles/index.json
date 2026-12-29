@@ -1,0 +1,148 @@
+{
+  "format_version": 1,
+  "runs": {
+    "dev_001": {
+      "scene": "room",
+      "split": "dev",
+      "path": "dev_001.json.gz",
+      "sha256": "766e70375107ed216d7f19f876c854b1587b539bfeac60bc1ace6c721542e2ec",
+      "bytes": 3143285,
+      "series": 26,
+      "orders": 10,
+      "banks": 14,
+      "pairs": 8880
+    },
+    "confirm_001": {
+      "scene": "room",
+      "split": "confirm",
+      "path": "confirm_001.json.gz",
+      "sha256": "ea825a8042085c70ff72662d23f346e76af9ee0fe6954877cd2d03cb734ab4a8",
+      "bytes": 3064323,
+      "series": 24,
+      "orders": 10,
+      "banks": 12,
+      "pairs": 8480
+    },
+    "direct00_001": {
+      "scene": "room",
+      "split": "dev",
+      "path": "direct00_001.json.gz",
+      "sha256": "d5417835bc571d03afd85593e35777960c4885a156082c24defcbb35e6940584",
+      "bytes": 160560,
+      "series": 2,
+      "orders": 1,
+      "banks": 2,
+      "pairs": 400
+    },
+    "direct11_001": {
+      "scene": "room",
+      "split": "dev",
+      "path": "direct11_001.json.gz",
+      "sha256": "570ee8aa68f51f95505fd0dccb89d0332982af01302a2bd383c254086a2ee83a",
+      "bytes": 203572,
+      "series": 2,
+      "orders": 1,
+      "banks": 2,
+      "pairs": 400
+    },
+    "repeat00_001": {
+      "scene": "room",
+      "split": "dev",
+      "path": "repeat00_001.json.gz",
+      "sha256": "6a22760738a8eb7404278967790b46ebe0a6c7dc451d393aa87cb8bc8931cc61",
+      "bytes": 124261,
+      "series": 1,
+      "orders": 1,
+      "banks": 1,
+      "pairs": 200
+    },
+    "repeat11_001": {
+      "scene": "room",
+      "split": "dev",
+      "path": "repeat11_001.json.gz",
+      "sha256": "6ebc2aa23d1a353ee34f5f15a6dadc89326f00fdd3e810f9234f75b2be16c27c",
+      "bytes": 144652,
+      "series": 1,
+      "orders": 1,
+      "banks": 1,
+      "pairs": 200
+    },
+    "repeatNet00_001": {
+      "scene": "room",
+      "split": "dev",
+      "path": "repeatNet00_001.json.gz",
+      "sha256": "23958d0b888677eeb8ce9a8e379a31dfc3b372d9defd4a0d584a343e3aceb8a7",
+      "bytes": 151714,
+      "series": 1,
+      "orders": 1,
+      "banks": 1,
+      "pairs": 200
+    },
+    "repeatNet11_001": {
+      "scene": "room",
+      "split": "dev",
+      "path": "repeatNet11_001.json.gz",
+      "sha256": "fd3596f5125c96477d98e05d1fd346ebe4e8721ed86f2398fa3d19e19ef744cf",
+      "bytes": 156126,
+      "series": 1,
+      "orders": 1,
+      "banks": 1,
+      "pairs": 200
+    },
+    "localize_001": {
+      "scene": "icl",
+      "split": "dev",
+      "path": "localize_001.json.gz",
+      "sha256": "f361e674d5787a244b6e53c0ebc151cd071d9955b8fcbf8a67144a99115c8372",
+      "bytes": 1856958,
+      "series": 26,
+      "orders": 14,
+      "banks": 13,
+      "pairs": 3085
+    },
+    "regAlex00_001": {
+      "scene": "icl",
+      "split": "confirm",
+      "path": "regAlex00_001.json.gz",
+      "sha256": "bee3375500a326d80a7483f276659638cef4e6a38cb49344f67721c4a6854339",
+      "bytes": 187739,
+      "series": 2,
+      "orders": 1,
+      "banks": 2,
+      "pairs": 400
+    },
+    "regAlex11_001": {
+      "scene": "icl",
+      "split": "confirm",
+      "path": "regAlex11_001.json.gz",
+      "sha256": "e5537f7a3bb184a3909e3c4082a5de66daf64c11da2055847923f61d45dd5635",
+      "bytes": 187690,
+      "series": 2,
+      "orders": 1,
+      "banks": 2,
+      "pairs": 400
+    },
+    "regNet00_001": {
+      "scene": "icl",
+      "split": "confirm",
+      "path": "regNet00_001.json.gz",
+      "sha256": "0d4aa71d609c84ca779b9f40bb72729925fcd3cf19519c1e88ecd4b3ec86a156",
+      "bytes": 186110,
+      "series": 2,
+      "orders": 1,
+      "banks": 2,
+      "pairs": 400
+    },
+    "regNet11_001": {
+      "scene": "icl",
+      "split": "confirm",
+      "path": "regNet11_001.json.gz",
+      "sha256": "1022c1e2a5cbd020ee16f39cb53268f4c631612c7fc27ce1d10a124854b3f65c",
+      "bytes": 187999,
+      "series": 2,
+      "orders": 1,
+      "banks": 2,
+      "pairs": 400
+    }
+  }
+}

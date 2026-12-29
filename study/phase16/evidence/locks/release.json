@@ -1,0 +1,468 @@
+{
+  "receipt": {
+    "role": "new_queries_rgb",
+    "scene": "kings_hall",
+    "freeze_commit": "373ebd2fb6b5d097d211303da716733f975d7f5b",
+    "lock_sha256": "fd18e0601ed0b54fa0dcab45e3e515ad993177c507e2d243164356f40d2e027f",
+    "poses_sha256": "6951caa57c6204a62fa9fa208e5f0dd9aa748609df4636ccbd002d69dd8aa171",
+    "geometry_sha256": "678173aa2d58f6958a08f411145d972679dc3a6d2ffaaeead1e5ac9ea1f8a30f",
+    "source_sha256": "b14e29e17f5e31d86a1002eefd77b7d345b265006481739ae480a847e6623f56",
+    "output": "/home/dongxianghong/projects/fly2twin_work/phase16_localization_retrieval/room/holdout_confirm_001",
+    "manifest_sha256": "4ba8d7d03da51296e4264fc5a98b94b9f87af265b4bbe5920e006b4b353cfbcf",
+    "reads_sha256": "65c05ab51991efaabc9a3760fd008da3ff292be6b3c5816aa5dfb50bf31fa53d",
+    "renderer_receipt_sha256": "8d59d687972ad2d6da45a52a89e8ff6ed1b862ebd2f251bc4c9276f9754dec19"
+  },
+  "manifest": {
+    "status": "PASS",
+    "role": "new_queries_rgb",
+    "scene": "kings_hall",
+    "K": [
+      [
+        420.0,
+        0.0,
+        319.5
+      ],
+      [
+        0.0,
+        420.0,
+        239.5
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "width": 640,
+    "height": 480,
+    "pixel_centres": "integer",
+    "frames": [
+      {
+        "id": "new0_00_h018",
+        "rgb": "rgb/new0_00_h018.png",
+        "sha256": {
+          "rgb": "2e02d25f9970d4211b5de0c557c1a23d11b935db140dd4006cc348dd41f4f8f0"
+        }
+      },
+      {
+        "id": "new0_01_h018",
+        "rgb": "rgb/new0_01_h018.png",
+        "sha256": {
+          "rgb": "77b0742d7bc5c1380114533403bf6e21d4993be090a2d553f55a136736f233a8"
+        }
+      },
+      {
+        "id": "new0_02_h018",
+        "rgb": "rgb/new0_02_h018.png",
+        "sha256": {
+          "rgb": "d81f074b01c0b013bc6386cf80fdd4c4a7c944aed25aba73f4b3175cc52b1eca"
+        }
+      },
+      {
+        "id": "new0_03_h018",
+        "rgb": "rgb/new0_03_h018.png",
+        "sha256": {
+          "rgb": "779f18d47da1baeeb3d4e1f120e523bda511c88f5d218090f82a4c7fdd4b92a0"
+        }
+      },
+      {
+        "id": "new0_04_h018",
+        "rgb": "rgb/new0_04_h018.png",
+        "sha256": {
+          "rgb": "4eda92feec4efc1c6e1f0a130bfef091457b1b5f0668be9bd1345c9f5fd65548"
+        }
+      },
+      {
+        "id": "new0_05_h018",
+        "rgb": "rgb/new0_05_h018.png",
+        "sha256": {
+          "rgb": "4e60418cd2c82c652a483309661a0d91defd0abd4bebe7c51e2b9b5bbd698d87"
+        }
+      },
+      {
+        "id": "new0_06_h018",
+        "rgb": "rgb/new0_06_h018.png",
+        "sha256": {
+          "rgb": "8cb4f59f7456339693cb394b66bf235b138c13e2fd63a868e328a9ce2eb8ea72"
+        }
+      },
+      {
+        "id": "new0_07_h018",
+        "rgb": "rgb/new0_07_h018.png",
+        "sha256": {
+          "rgb": "2b1af393556c680ea13274c5b0f22efa3d866be7e1549a2238d3835a5b3781a8"
+        }
+      },
+      {
+        "id": "new0_08_h018",
+        "rgb": "rgb/new0_08_h018.png",
+        "sha256": {
+          "rgb": "58d8ea80bb43277257fad058731a38eb4097aa93511c7056acdb7fd851475637"
+        }
+      },
+      {
+        "id": "new0_09_h018",
+        "rgb": "rgb/new0_09_h018.png",
+        "sha256": {
+          "rgb": "cdd3cf13fb1a80b868d011dc0f329f87e392833f7c0f0256d7e21f92916e8a3a"
+        }
+      },
+      {
+        "id": "new1_00_h018",
+        "rgb": "rgb/new1_00_h018.png",
+        "sha256": {
+          "rgb": "1ee29a0a03cc92c514be93ad3d225309f03ed6f87233d7848aed6b0b4827bd62"
+        }
+      },
+      {
+        "id": "new1_01_h018",
+        "rgb": "rgb/new1_01_h018.png",
+        "sha256": {
+          "rgb": "73e0046ef4280e5dd5c4053ba221a1e34e077b18fffd1539d5db0f07dde4ffd4"
+        }
+      },
+      {
+        "id": "new1_02_h018",
+        "rgb": "rgb/new1_02_h018.png",
+        "sha256": {
+          "rgb": "6a6d8e33804fb9fe80cb5067a836e04d2c4c64584ae6bd01f74d2b8dca224b69"
+        }
+      },
+      {
+        "id": "new1_03_h018",
+        "rgb": "rgb/new1_03_h018.png",
+        "sha256": {
+          "rgb": "a5fbae6639c85476c8961f6b589272ff3c96595dffa2ea16fce8493c20cef8e3"
+        }
+      },
+      {
+        "id": "new1_04_h018",
+        "rgb": "rgb/new1_04_h018.png",
+        "sha256": {
+          "rgb": "2e7353139c420a6bd37caf22c77cbd8d067cad8d1a58c22951e8887f61fba823"
+        }
+      },
+      {
+        "id": "new1_05_h018",
+        "rgb": "rgb/new1_05_h018.png",
+        "sha256": {
+          "rgb": "1665dc258b28d2d7821ab1b42df3024d12888d0d7de7268369a0d7bda6e37b75"
+        }
+      },
+      {
+        "id": "new1_06_h018",
+        "rgb": "rgb/new1_06_h018.png",
+        "sha256": {
+          "rgb": "c3b8c58bd34e91def9a3efb1f9cd323ee74afd3acb649008f353804725abc3c7"
+        }
+      },
+      {
+        "id": "new1_07_h018",
+        "rgb": "rgb/new1_07_h018.png",
+        "sha256": {
+          "rgb": "6c0e4621403cf08da39cb898d56abb2868f765b8eb950913f60a657773dcb085"
+        }
+      },
+      {
+        "id": "new1_08_h018",
+        "rgb": "rgb/new1_08_h018.png",
+        "sha256": {
+          "rgb": "f6281413238ef8f9552ca859dfd31f5b478e5d619ea73b6a1ecc60714647824c"
+        }
+      },
+      {
+        "id": "new1_09_h018",
+        "rgb": "rgb/new1_09_h018.png",
+        "sha256": {
+          "rgb": "756bf60bdd56a2dff45b5254fd769ca0e33abba1ce058674c078ff9652f781a0"
+        }
+      },
+      {
+        "id": "new2_00_h018",
+        "rgb": "rgb/new2_00_h018.png",
+        "sha256": {
+          "rgb": "cb4c0a016f92985679c4459fd59494d6020cf088261ceba7f39fdae324e7041e"
+        }
+      },
+      {
+        "id": "new2_01_h018",
+        "rgb": "rgb/new2_01_h018.png",
+        "sha256": {
+          "rgb": "59c1e6c0f2df8a0b8e780503f67a2eb721bb4cc2a78ad538610402208b759595"
+        }
+      },
+      {
+        "id": "new2_02_h018",
+        "rgb": "rgb/new2_02_h018.png",
+        "sha256": {
+          "rgb": "ae5078a77e1a9b60167b1051d4dbe8293b6ee407dd526a3d0bc351b4cdae2c09"
+        }
+      },
+      {
+        "id": "new2_03_h018",
+        "rgb": "rgb/new2_03_h018.png",
+        "sha256": {
+          "rgb": "0e1852c204b6381351d4f01efdd812945c40f23cd403ae4632ff7eb3e9e3fddd"
+        }
+      },
+      {
+        "id": "new2_04_h018",
+        "rgb": "rgb/new2_04_h018.png",
+        "sha256": {
+          "rgb": "ecacfd77e0d685113f3bacdab8ef54c591314c5303f052c9fe793047e62a60e0"
+        }
+      },
+      {
+        "id": "new2_05_h018",
+        "rgb": "rgb/new2_05_h018.png",
+        "sha256": {
+          "rgb": "7993bdb9100f3db772d29198e5b8568343b56910e2279fa2fe8531fe1eb585f3"
+        }
+      },
+      {
+        "id": "new2_06_h018",
+        "rgb": "rgb/new2_06_h018.png",
+        "sha256": {
+          "rgb": "aa3343e39f101f1c779270afc18e2e2eba7353e1678520f688cef0f8dcfc6a64"
+        }
+      },
+      {
+        "id": "new2_07_h018",
+        "rgb": "rgb/new2_07_h018.png",
+        "sha256": {
+          "rgb": "c8039f2547cd8e0d06e653090a5607b4e40f7d94a64ed848de8cf63e165d24f6"
+        }
+      },
+      {
+        "id": "new2_08_h018",
+        "rgb": "rgb/new2_08_h018.png",
+        "sha256": {
+          "rgb": "ca954671a1e1752760ba4a809e955e99cd98632a50c87775623f20be9a14234b"
+        }
+      },
+      {
+        "id": "new2_09_h018",
+        "rgb": "rgb/new2_09_h018.png",
+        "sha256": {
+          "rgb": "78f39db98e251af98ced08355cb931f13f5719f9bd590c4504a52408eedf952a"
+        }
+      },
+      {
+        "id": "new3_00_h018",
+        "rgb": "rgb/new3_00_h018.png",
+        "sha256": {
+          "rgb": "a720d49854b323eb964ed0514a34dcda3507fd4c925fb60e6c2a2610ca7ecbf3"
+        }
+      },
+      {
+        "id": "new3_01_h018",
+        "rgb": "rgb/new3_01_h018.png",
+        "sha256": {
+          "rgb": "0ca11bd73fc159112f40bf105e50f914f868a572bd7241db0cd8e0b87e2fdd48"
+        }
+      },
+      {
+        "id": "new3_02_h018",
+        "rgb": "rgb/new3_02_h018.png",
+        "sha256": {
+          "rgb": "cee6a7b850df168f0b56f2c351462ade0d437b458212915d323cc9123ae16eee"
+        }
+      },
+      {
+        "id": "new3_03_h018",
+        "rgb": "rgb/new3_03_h018.png",
+        "sha256": {
+          "rgb": "cfe8b7758fe22d068014947e17931d364d5b65bcb736441beaa9c84377017fa5"
+        }
+      },
+      {
+        "id": "new3_04_h018",
+        "rgb": "rgb/new3_04_h018.png",
+        "sha256": {
+          "rgb": "aa42a5dd39728db825f7b44a98a2d6547185dcd26c80c92c32b3b99ec7096e7e"
+        }
+      },
+      {
+        "id": "new3_05_h018",
+        "rgb": "rgb/new3_05_h018.png",
+        "sha256": {
+          "rgb": "2ddbfe931f3a6878b4cf4eb28537a8ce026e62370fc0184487a8870d6a8ed79a"
+        }
+      },
+      {
+        "id": "new3_06_h018",
+        "rgb": "rgb/new3_06_h018.png",
+        "sha256": {
+          "rgb": "f9d592a4c55e09ddbe38e31d1bdc3aca01f6599b67a74f20ec78419c7a19e21a"
+        }
+      },
+      {
+        "id": "new3_07_h018",
+        "rgb": "rgb/new3_07_h018.png",
+        "sha256": {
+          "rgb": "57734b1503b6232edc6fa42d157d2fb4ce4879d034791bdfe106d701e8b9b9d0"
+        }
+      },
+      {
+        "id": "new3_08_h018",
+        "rgb": "rgb/new3_08_h018.png",
+        "sha256": {
+          "rgb": "6f602f3efd655af305474115175c506282d67a6ca5aa7c873d5c33786610e913"
+        }
+      },
+      {
+        "id": "new3_09_h018",
+        "rgb": "rgb/new3_09_h018.png",
+        "sha256": {
+          "rgb": "1fb1bbd29a54f99a56d98c869658ff3b311df6384693a4b6ac8e3273bf9d7d36"
+        }
+      }
+    ],
+    "total": 40
+  },
+  "rig": {
+    "elapsed_s": 4.980311616003746,
+    "finished": "2026-12-29T10:02:34+00:00",
+    "source_sha256": "b14e29e17f5e31d86a1002eefd77b7d345b265006481739ae480a847e6623f56",
+    "poses_sha256": "6951caa57c6204a62fa9fa208e5f0dd9aa748609df4636ccbd002d69dd8aa171",
+    "peak_rss_kib": 1391892,
+    "renderer": "Phase XV Room, Open3D/Embree positive first opaque surface, unlit texture RGB8",
+    "rendered_png_sha256": {
+      "rgb/new0_00_h018.png": "2e02d25f9970d4211b5de0c557c1a23d11b935db140dd4006cc348dd41f4f8f0",
+      "rgb/new0_01_h018.png": "77b0742d7bc5c1380114533403bf6e21d4993be090a2d553f55a136736f233a8",
+      "rgb/new0_02_h018.png": "d81f074b01c0b013bc6386cf80fdd4c4a7c944aed25aba73f4b3175cc52b1eca",
+      "rgb/new0_03_h018.png": "779f18d47da1baeeb3d4e1f120e523bda511c88f5d218090f82a4c7fdd4b92a0",
+      "rgb/new0_04_h018.png": "4eda92feec4efc1c6e1f0a130bfef091457b1b5f0668be9bd1345c9f5fd65548",
+      "rgb/new0_05_h018.png": "4e60418cd2c82c652a483309661a0d91defd0abd4bebe7c51e2b9b5bbd698d87",
+      "rgb/new0_06_h018.png": "8cb4f59f7456339693cb394b66bf235b138c13e2fd63a868e328a9ce2eb8ea72",
+      "rgb/new0_07_h018.png": "2b1af393556c680ea13274c5b0f22efa3d866be7e1549a2238d3835a5b3781a8",
+      "rgb/new0_08_h018.png": "58d8ea80bb43277257fad058731a38eb4097aa93511c7056acdb7fd851475637",
+      "rgb/new0_09_h018.png": "cdd3cf13fb1a80b868d011dc0f329f87e392833f7c0f0256d7e21f92916e8a3a",
+      "rgb/new1_00_h018.png": "1ee29a0a03cc92c514be93ad3d225309f03ed6f87233d7848aed6b0b4827bd62",
+      "rgb/new1_01_h018.png": "73e0046ef4280e5dd5c4053ba221a1e34e077b18fffd1539d5db0f07dde4ffd4",
+      "rgb/new1_02_h018.png": "6a6d8e33804fb9fe80cb5067a836e04d2c4c64584ae6bd01f74d2b8dca224b69",
+      "rgb/new1_03_h018.png": "a5fbae6639c85476c8961f6b589272ff3c96595dffa2ea16fce8493c20cef8e3",
+      "rgb/new1_04_h018.png": "2e7353139c420a6bd37caf22c77cbd8d067cad8d1a58c22951e8887f61fba823",
+      "rgb/new1_05_h018.png": "1665dc258b28d2d7821ab1b42df3024d12888d0d7de7268369a0d7bda6e37b75",
+      "rgb/new1_06_h018.png": "c3b8c58bd34e91def9a3efb1f9cd323ee74afd3acb649008f353804725abc3c7",
+      "rgb/new1_07_h018.png": "6c0e4621403cf08da39cb898d56abb2868f765b8eb950913f60a657773dcb085",
+      "rgb/new1_08_h018.png": "f6281413238ef8f9552ca859dfd31f5b478e5d619ea73b6a1ecc60714647824c",
+      "rgb/new1_09_h018.png": "756bf60bdd56a2dff45b5254fd769ca0e33abba1ce058674c078ff9652f781a0",
+      "rgb/new2_00_h018.png": "cb4c0a016f92985679c4459fd59494d6020cf088261ceba7f39fdae324e7041e",
+      "rgb/new2_01_h018.png": "59c1e6c0f2df8a0b8e780503f67a2eb721bb4cc2a78ad538610402208b759595",
+      "rgb/new2_02_h018.png": "ae5078a77e1a9b60167b1051d4dbe8293b6ee407dd526a3d0bc351b4cdae2c09",
+      "rgb/new2_03_h018.png": "0e1852c204b6381351d4f01efdd812945c40f23cd403ae4632ff7eb3e9e3fddd",
+      "rgb/new2_04_h018.png": "ecacfd77e0d685113f3bacdab8ef54c591314c5303f052c9fe793047e62a60e0",
+      "rgb/new2_05_h018.png": "7993bdb9100f3db772d29198e5b8568343b56910e2279fa2fe8531fe1eb585f3",
+      "rgb/new2_06_h018.png": "aa3343e39f101f1c779270afc18e2e2eba7353e1678520f688cef0f8dcfc6a64",
+      "rgb/new2_07_h018.png": "c8039f2547cd8e0d06e653090a5607b4e40f7d94a64ed848de8cf63e165d24f6",
+      "rgb/new2_08_h018.png": "ca954671a1e1752760ba4a809e955e99cd98632a50c87775623f20be9a14234b",
+      "rgb/new2_09_h018.png": "78f39db98e251af98ced08355cb931f13f5719f9bd590c4504a52408eedf952a",
+      "rgb/new3_00_h018.png": "a720d49854b323eb964ed0514a34dcda3507fd4c925fb60e6c2a2610ca7ecbf3",
+      "rgb/new3_01_h018.png": "0ca11bd73fc159112f40bf105e50f914f868a572bd7241db0cd8e0b87e2fdd48",
+      "rgb/new3_02_h018.png": "cee6a7b850df168f0b56f2c351462ade0d437b458212915d323cc9123ae16eee",
+      "rgb/new3_03_h018.png": "cfe8b7758fe22d068014947e17931d364d5b65bcb736441beaa9c84377017fa5",
+      "rgb/new3_04_h018.png": "aa42a5dd39728db825f7b44a98a2d6547185dcd26c80c92c32b3b99ec7096e7e",
+      "rgb/new3_05_h018.png": "2ddbfe931f3a6878b4cf4eb28537a8ce026e62370fc0184487a8870d6a8ed79a",
+      "rgb/new3_06_h018.png": "f9d592a4c55e09ddbe38e31d1bdc3aca01f6599b67a74f20ec78419c7a19e21a",
+      "rgb/new3_07_h018.png": "57734b1503b6232edc6fa42d157d2fb4ce4879d034791bdfe106d701e8b9b9d0",
+      "rgb/new3_08_h018.png": "6f602f3efd655af305474115175c506282d67a6ca5aa7c873d5c33786610e913",
+      "rgb/new3_09_h018.png": "1fb1bbd29a54f99a56d98c869658ff3b311df6384693a4b6ac8e3273bf9d7d36"
+    }
+  },
+  "reads": {
+    "data_read_only": {
+      "/input/poses.json": {
+        "source": "/home/dongxianghong/projects/fly2twin_work/phase16_localization_retrieval/room/geometry_holdout_001/poses.json",
+        "sha256": "6951caa57c6204a62fa9fa208e5f0dd9aa748609df4636ccbd002d69dd8aa171"
+      },
+      "/input/room.glb": {
+        "source": "/home/dongxianghong/projects/fly2twin_work/phase15_task_real2sim/room/prep_001/source/skokloster-castle.glb",
+        "sha256": "b14e29e17f5e31d86a1002eefd77b7d345b265006481739ae480a847e6623f56"
+      }
+    },
+    "software_read_only": {
+      "/usr": "/usr",
+      "/etc/ld.so.cache": "/etc/ld.so.cache",
+      "/home/dongxianghong/projects/s20_work/method_baselines/environments/pgsr_r0": "/home/dongxianghong/projects/s20_work/method_baselines/environments/pgsr_r0",
+      "/home/dongxianghong/projects/s20_work/method_baselines/environments/p1_3dgs": "/home/dongxianghong/projects/s20_work/method_baselines/environments/p1_3dgs",
+      "/app/scripts": "/home/dongxianghong/projects/fly2twin_phase16_20261229/scripts",
+      "/app/recon": "/home/dongxianghong/projects/fly2twin_phase16_20261229/recon",
+      "/app/recon_core": "/home/dongxianghong/projects/fly2twin_phase16_20261229/recon_core",
+      "/usd": "/home/dongxianghong/projects/fly2twin_work/phase12_tum_real2sim_20261217/fixed/software/usd_python"
+    },
+    "opened_code_sha256": {
+      "recon/__init__.py": "91447944015cec709e8aa7655f7e9d64e1e4508e7023a57fe3746911c0fc6fed",
+      "recon/geometry/__init__.py": "6c6ec57de9f82ef42d82760f144a4571cb16b3cd6de33aaa7aa9fd65e8ab1fa1",
+      "recon/geometry/transforms.py": "a7a3c1471a10ae549458ca2137f2a7f33c411954daf8fd683fc3dc4fd9131e8f",
+      "recon/io/__init__.py": "6c6ec57de9f82ef42d82760f144a4571cb16b3cd6de33aaa7aa9fd65e8ab1fa1",
+      "recon/io/common.py": "4071814dfa94e1040ecd5a4f9d68009eac5519dd47ce6c173e18828ed7fe0e07",
+      "recon_core/__init__.py": "6aaa8e869975a42346d44ebf46d6a465e757dba429e2f6fe2f6a51843ad07fc6",
+      "recon_core/io.py": "7cf7be61c1199d8485563e957a8e372ec20a5fdd54ab209d0c9601643316fe74",
+      "scripts/phase10/audit/recompute_views.py": "b46e23b7f0ffa7bc1041a027eefcb13d3f38f2334153e6ba5d1e71bf8e593848",
+      "scripts/phase10/audit/reopen_assets.py": "37eb634108fcda0ef7bfbf256e3fa01f5668fa5c98c40180e847664afb029074",
+      "scripts/phase10/display/layout.py": "2c3a62bd303cd9b5ddb5e1b965db90619dc159a78e0adaeb87f0230ec07807dc",
+      "scripts/phase10/display/package.py": "d60af3af8f231e0da1fdb8b7bf80bbee47d663593aa6627aba64c6c8ad6d0c81",
+      "scripts/phase12/appearance.py": "d88dc7857f8a58d1ad73dbfddc726f08f79858192ebc795d86679fcb03dee494",
+      "scripts/phase12/appearance_package.py": "ecc5c679a7706b79e5118cf66e35b5afb522ede77fa458083a0e148a009a9539",
+      "scripts/phase12/appearance_sources.py": "4d355d05a9261dd380b1bd9efd086c89787b2585ada2a5b9f7c41faee709f347",
+      "scripts/phase12/runtime.py": "ee5f77b7212022542a7ecd458e1fe53c42d998a99b6022137bf60e1e2c07e742",
+      "scripts/phase13/mesh.py": "146f05b9563b3b0458d200232ad46b4ce1e2c126695267dfc6d7240a49a42631",
+      "scripts/phase13/onboard.py": "538ab38c4f482b8929f576b3c44f7d9c50fb8b5fa3342e788f708e0031f71aaa",
+      "scripts/phase13/physical/freeze.py": "461d3517ae8c66de036718e4ec184307345896522cd8dc3394ee0d5572552260",
+      "scripts/phase14/acquire.py": "006193cb8b3cbe7fadf0973143c04db274f4a8f0c9d887d060e7c348e77dc6cd",
+      "scripts/phase14/poses.py": "feb01073972c88504b63203bdbe8cf94d055cd0ee31934b4ee97a3a53ff1f621",
+      "scripts/phase14/roster.py": "4fed23e909c4aee90fd9bf57f96e7a3ee1b7a2abed45ad593923f13da651f5de",
+      "scripts/phase14/sensor/__init__.py": "237da74da8d562b8578a2427efc4a852ca1696558c6b6978a6002ef3a8901bc1",
+      "scripts/phase14/sensor/materials.py": "fbfca58a5ad49493bbccf50a5ceb42c68ea475fde834fe2a980870841620419a",
+      "scripts/phase14/sensor/scene.py": "195528fe12c422ff9a6be6bb8313fc0e224c564ae26784133344153369d92b97",
+      "scripts/phase15/room.py": "97d99de111320b8dca574f59dfaa19bcb7d87c8bae1c3b87072a2da8912532b6",
+      "scripts/phase15/room_geometry.py": "0e930c8ee72da75f5a90e05a07e8ad3132d0f41af839634d2dc539667658a0fd",
+      "scripts/phase15/room_sensor.py": "cfdea52ade562e4e16401131360ca1103cc2eb0337408231201af71c602504bd",
+      "scripts/phase16/__init__.py": "ea96238871eb7e4643e2a843879ef4ac66ca7179e7f22dc8b676f32fb8985cca",
+      "scripts/phase16/gallery_sandbox.py": "1a7c563cf174de95aed9da55eb14fd89baf38037ea0ea6b5b08de73e60232da8",
+      "scripts/phase16/holdout_release.py": "a7ed02f38d10613969ec4f54d1147b7d8e20f5f9bc66c20b06d1a3746c4a05fe",
+      "scripts/phase6/dynamics/safety.py": "a3362393e50a2463f9c812bbb0577e203887e7bdab5fadf1379fde3d06790d72",
+      "scripts/phase8/scene/build_room.py": "2ce53016d279e64af0246bb8b7e92da61430bddf096b5bfe3b292c0f7b3b3c74",
+      "scripts/phase9/navigation/package.py": "1fef5970e04356611d8d52687f1f5796e694128e8bf6ec9369675fc73a233bed",
+      "scripts/phase9/review_completion/audit_assets.py": "47fb8061300ee265ee121bebd1e99e2ffed4477e51e43313026295fea21b62ee",
+      "scripts/phase9/visual/input_data.py": "10adc84b555249844cf391db6e92dce9603eee9161931035dd286164d71d3050"
+    },
+    "trace_sha256": "a819219e5a670b9e407b7c6ce475cd0bbd1abbd9c7bea194db76370c39e452ca",
+    "seconds_in_worker": 6.186476205009967,
+    "sandbox": "bubblewrap, unshared namespaces, explicit file binds and audited successful opens"
+  },
+  "all_blind": {
+    "binding": {
+      "lock": "fd18e0601ed0b54fa0dcab45e3e515ad993177c507e2d243164356f40d2e027f",
+      "release": "1a51fb239f80868813f70c75126cb001a467c090ba871775967bd5706d5cd236",
+      "series": {
+        "AlexNet_V00_A_SIFT": "9094263383a189440c5c937bcb6de788008414cfdb15da71770f50331ebb84ab",
+        "AlexNet_V00_A_X": "78f48382aaaa3837c195bb016f5518b1549f69448f03ff47ee1e33985b00a0b6",
+        "AlexNet_V01_A_SIFT": "45d014d67ef701945944fa7148c5c7cba3e608439a3c503b6d28cf11d891f0b6",
+        "AlexNet_V01_A_X": "f3bf6888baa38924aaf96203cb56fc7a2a8da29d64952defdfb2328bf242341c",
+        "AlexNet_V10_A_SIFT": "10ed5991ddfad59ae225e61d3c72b95a523a3c71579c7ff9882c7a5ea9b64c3c",
+        "AlexNet_V10_A_X": "bc6371d0bcd540883ecfe656418c47a528bbea7af489ddf46674879f6bf8d99b",
+        "AlexNet_V11_A_SIFT": "5d15a19b6a17dd99c99d632adea9481374c09b3a51fe7d7fa01c0c4f2a90a164",
+        "AlexNet_V11_A_X": "b6d6a55651083c4d6d7b520d709446ae19cbe1b4b3f99d4d160d98f68a441d6d",
+        "AlexNet_W_A_SIFT": "f49127d5eaba4b2281f6e306968ab80ce8e226f4febf34e0a23379faa1ec3ceb",
+        "AlexNet_W_A_X": "7e60276f847ff384e0fa9ce6b29c48097134dad2a32b7b7d0632ca44ce12a586",
+        "AlexNet_W_W_SIFT": "502412eee9f81a82331390aef4b98a77b56517e8e10236dd99e452a0aa9b4af9",
+        "AlexNet_W_W_X": "a4c1f55c8c3afb7434031eefad6d57fcaf06123c09dd9e848d896bdad0d56bb7",
+        "NetVLAD_V00_A_SIFT": "294bc41aa2b85086f08b5b4e573c6bd95ba324c1966582aced6da9bec4782be9",
+        "NetVLAD_V00_A_X": "233dcf736b89f508cc0da694a946666e5e392815e61cbcd87b5830fc6171629a",
+        "NetVLAD_V01_A_SIFT": "065a35eb693d468bdac69330c8ee8087d3caa43350c5c9d08d5788932ed2219f",
+        "NetVLAD_V01_A_X": "7c835d66d1d7b5e2e5b18a7d3da179586ab8266d7fcf22f1b58be7147b9de1da",
+        "NetVLAD_V10_A_SIFT": "f909a031c8d38b4d60c2faadd00eeef3ccc361ef435482ab3c79b30a7e3b1dac",
+        "NetVLAD_V10_A_X": "34fed2dc41dbd934cc0075c462d59f9100e435ac580bc5991b0a35f329909e2c",
+        "NetVLAD_V11_A_SIFT": "57f7d3d53e3a9ff75d00f045dd466c337a384547efdef8bd23c9037e6e3b426a",
+        "NetVLAD_V11_A_X": "2a7b38e939b72d9ff00d00ce4efd1d416c01a5ff21d3a561711963e74052b4ac",
+        "NetVLAD_W_A_SIFT": "33f2d0b0490bf7661d531c8db8af0402af6d038a813c35868cb7a9fdb8ca2644",
+        "NetVLAD_W_A_X": "087d58c0f01f70dd9bd0bb2cdaec68ee17d2c0589c0b2eec4a945de268973668",
+        "NetVLAD_W_W_SIFT": "da51b66e9c7e58386a34178dfaa9f07201f2324d97ea5c0682801fc801e1d9cc",
+        "NetVLAD_W_W_X": "7e6979fd1679aa318effd953ba55344c5e72adc3f6e12f2fd8fcfc5116300d77"
+      }
+    },
+    "sealed": "2026-12-29T10:09:11+00:00"
+  }
+}

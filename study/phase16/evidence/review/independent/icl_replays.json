@@ -1,0 +1,216 @@
+{
+  "runs": {
+    "regAlex00_001": {
+      "AlexNet_V00_A_SIFT": {
+        "result": {
+          "N": 40,
+          "U": null,
+          "R": 10,
+          "C": 10,
+          "wrong": 0,
+          "no_pose": 30,
+          "strict": 10,
+          "severe": 0,
+          "failed": 0,
+          "severe_ids": [],
+          "segment_correct": {
+            "confirm0": 6,
+            "confirm1": 4
+          },
+          "mean_online_s": 0.05582782734636567
+        },
+        "raw": {
+          "n": 200,
+          "match_input_sha": "37021682ca348960e80d36899efa3196366297b32fcaebc49460548d6316b96f",
+          "pnp_input_sha": "14170a4f28f4050b6b11d963a13fd9798b725326ac29ec63cff34fc60ff1f18f"
+        }
+      },
+      "AlexNet_V00_A_X": {
+        "result": {
+          "N": 40,
+          "U": null,
+          "R": 26,
+          "C": 26,
+          "wrong": 1,
+          "no_pose": 13,
+          "strict": 26,
+          "severe": 0,
+          "failed": 0,
+          "severe_ids": [],
+          "segment_correct": {
+            "confirm0": 9,
+            "confirm1": 8,
+            "confirm2": 8,
+            "confirm3": 1
+          },
+          "mean_online_s": 0.35686321619941735
+        },
+        "raw": {
+          "n": 200,
+          "match_input_sha": "37021682ca348960e80d36899efa3196366297b32fcaebc49460548d6316b96f",
+          "pnp_input_sha": "c1d5bee0bd79ca742d9857bfbfe12fe034b3a8acba197f7f97809d115e7b0ecf"
+        }
+      }
+    },
+    "regAlex11_001": {
+      "AlexNet_V11_A_SIFT": {
+        "result": {
+          "N": 40,
+          "U": null,
+          "R": 10,
+          "C": 10,
+          "wrong": 0,
+          "no_pose": 30,
+          "strict": 10,
+          "severe": 0,
+          "failed": 0,
+          "severe_ids": [],
+          "segment_correct": {
+            "confirm0": 6,
+            "confirm1": 4
+          },
+          "mean_online_s": 0.059200797346420586
+        },
+        "raw": {
+          "n": 200,
+          "match_input_sha": "d1230c2e48dbacc71fdb116b7409ee56e0f2d3cd85269554a43391c90895128c",
+          "pnp_input_sha": "a4775148a12b6edc261143e5635d8cc626fa4263d3edc5f8aaa53df24bb8bc01"
+        }
+      },
+      "AlexNet_V11_A_X": {
+        "result": {
+          "N": 40,
+          "U": null,
+          "R": 26,
+          "C": 26,
+          "wrong": 1,
+          "no_pose": 13,
+          "strict": 26,
+          "severe": 1,
+          "failed": 0,
+          "severe_ids": [
+            "confirm1_08_h018"
+          ],
+          "segment_correct": {
+            "confirm0": 9,
+            "confirm1": 8,
+            "confirm2": 8,
+            "confirm3": 1
+          },
+          "mean_online_s": 0.3601253689972509
+        },
+        "raw": {
+          "n": 200,
+          "match_input_sha": "d1230c2e48dbacc71fdb116b7409ee56e0f2d3cd85269554a43391c90895128c",
+          "pnp_input_sha": "c798513f6cf50de7d4afd91d1ac40753734539026c83b5dcb960b7418a9da534"
+        }
+      }
+    },
+    "regNet00_001": {
+      "NetVLAD_V00_A_SIFT": {
+        "result": {
+          "N": 40,
+          "U": null,
+          "R": 11,
+          "C": 11,
+          "wrong": 0,
+          "no_pose": 29,
+          "strict": 11,
+          "severe": 0,
+          "failed": 0,
+          "severe_ids": [],
+          "segment_correct": {
+            "confirm0": 7,
+            "confirm1": 4
+          },
+          "mean_online_s": 0.46233568640600425
+        },
+        "raw": {
+          "n": 200,
+          "match_input_sha": "ffc066afa25c9e0facdd75496f9ae2f6c4a3b3379a990ad1bc5b3e1bd7563101",
+          "pnp_input_sha": "f964ca25ffe32522a9e2c9d1beab4a599c8e6f01636ec26548d5ba1a5c3f1cc4"
+        }
+      },
+      "NetVLAD_V00_A_X": {
+        "result": {
+          "N": 40,
+          "U": null,
+          "R": 27,
+          "C": 27,
+          "wrong": 1,
+          "no_pose": 12,
+          "strict": 26,
+          "severe": 1,
+          "failed": 0,
+          "severe_ids": [
+            "confirm3_08_h018"
+          ],
+          "segment_correct": {
+            "confirm0": 10,
+            "confirm1": 9,
+            "confirm2": 8
+          },
+          "mean_online_s": 0.7825407670919957
+        },
+        "raw": {
+          "n": 200,
+          "match_input_sha": "ffc066afa25c9e0facdd75496f9ae2f6c4a3b3379a990ad1bc5b3e1bd7563101",
+          "pnp_input_sha": "8fabd5948da76079725596b72eddecc0f60b9c60bead475c51e40eb3f41ac71d"
+        }
+      }
+    },
+    "regNet11_001": {
+      "NetVLAD_V11_A_SIFT": {
+        "result": {
+          "N": 40,
+          "U": null,
+          "R": 11,
+          "C": 11,
+          "wrong": 0,
+          "no_pose": 29,
+          "strict": 11,
+          "severe": 0,
+          "failed": 0,
+          "severe_ids": [],
+          "segment_correct": {
+            "confirm0": 7,
+            "confirm1": 4
+          },
+          "mean_online_s": 0.4548231546570605
+        },
+        "raw": {
+          "n": 200,
+          "match_input_sha": "bd031dbce415aa1649fcdef7acc5bdf4307517f2ba0ed1083d9590d8fbdb7d81",
+          "pnp_input_sha": "5ae9d620eacf9fd3e403f72b50237bb241597b0cb706828517e7197adecb8524"
+        }
+      },
+      "NetVLAD_V11_A_X": {
+        "result": {
+          "N": 40,
+          "U": null,
+          "R": 28,
+          "C": 28,
+          "wrong": 1,
+          "no_pose": 11,
+          "strict": 27,
+          "severe": 1,
+          "failed": 0,
+          "severe_ids": [
+            "confirm3_08_h018"
+          ],
+          "segment_correct": {
+            "confirm0": 10,
+            "confirm1": 10,
+            "confirm2": 8
+          },
+          "mean_online_s": 0.7394997693001641
+        },
+        "raw": {
+          "n": 200,
+          "match_input_sha": "bd031dbce415aa1649fcdef7acc5bdf4307517f2ba0ed1083d9590d8fbdb7d81",
+          "pnp_input_sha": "e740baab563e5843a0dbe74b2b47088a6375e8d3e5f4a4b8cc3350b45859561f"
+        }
+      }
+    }
+  }
+}
