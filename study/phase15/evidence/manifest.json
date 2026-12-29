@@ -37,6 +37,7 @@
   "scripts/phase15/review/rays.py": "5dbe4dc2c3e1ddfecaf4ca17ec889ddf0fee01daa612d3b0d3406f352b378c78",
   "scripts/phase15/review/run.sh": "4af056443d9bdeef91bc996a4b109040611a7a3ba092d4354eae99ed416a3b5e",
   "scripts/phase15/review/triangles.cc": "290871c4a4e7d2f997556e37472cc53208e3ebf9f333eeee6eb240198b294479",
+  "scripts/phase15/review/verify_server.sh": "997671746dfae38dd07a58e37ad7b31a25a8d194d57260a449f4abc95bebe846",
   "scripts/phase15/room.py": "97d99de111320b8dca574f59dfaa19bcb7d87c8bae1c3b87072a2da8912532b6",
   "scripts/phase15/room_build.py": "eae2ffbe98df45e962b995e124f45771234da72ad8a30809ff2b8ec7710341d7",
   "scripts/phase15/room_geometry.py": "0e930c8ee72da75f5a90e05a07e8ad3132d0f41af839634d2dc539667658a0fd",
