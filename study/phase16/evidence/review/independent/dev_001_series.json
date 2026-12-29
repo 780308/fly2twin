@@ -1,0 +1,495 @@
+{
+  "comparisons": {
+    "AlexNet_V00_A_SIFT": {
+      "N": 40,
+      "U": 40,
+      "R": 12,
+      "C": 12,
+      "wrong": 0,
+      "no_pose": 28,
+      "strict": 6,
+      "severe": 0,
+      "failed": 0,
+      "severe_ids": [],
+      "segment_correct": {
+        "confirm0": 2,
+        "confirm2": 10
+      },
+      "mean_online_s": 0.06767452995190978
+    },
+    "AlexNet_V00_A_X": {
+      "N": 40,
+      "U": 40,
+      "R": 0,
+      "C": 0,
+      "wrong": 0,
+      "no_pose": 40,
+      "strict": 0,
+      "severe": 0,
+      "failed": 0,
+      "severe_ids": [],
+      "segment_correct": {},
+      "mean_online_s": 0.32657111522348714
+    },
+    "AlexNet_V00_W_SIFT": {
+      "N": 40,
+      "U": null,
+      "R": 16,
+      "C": 15,
+      "wrong": 1,
+      "no_pose": 24,
+      "strict": 4,
+      "severe": 1,
+      "failed": 0,
+      "severe_ids": [
+        "confirm2_02_h018"
+      ],
+      "segment_correct": {
+        "confirm0": 6,
+        "confirm2": 9
+      },
+      "mean_online_s": 0.15496003095249763
+    },
+    "AlexNet_V00_W_X": {
+      "N": 40,
+      "U": null,
+      "R": 0,
+      "C": 0,
+      "wrong": 0,
+      "no_pose": 40,
+      "strict": 0,
+      "severe": 0,
+      "failed": 0,
+      "severe_ids": [],
+      "segment_correct": {},
+      "mean_online_s": 0.3321303776720015
+    },
+    "AlexNet_V01_A_SIFT": {
+      "N": 40,
+      "U": 40,
+      "R": 18,
+      "C": 18,
+      "wrong": 0,
+      "no_pose": 22,
+      "strict": 16,
+      "severe": 0,
+      "failed": 0,
+      "severe_ids": [],
+      "segment_correct": {
+        "confirm0": 8,
+        "confirm2": 10
+      },
+      "mean_online_s": 0.07202124644245486
+    },
+    "AlexNet_V01_A_X": {
+      "N": 40,
+      "U": 40,
+      "R": 18,
+      "C": 18,
+      "wrong": 0,
+      "no_pose": 22,
+      "strict": 7,
+      "severe": 0,
+      "failed": 0,
+      "severe_ids": [],
+      "segment_correct": {
+        "confirm0": 8,
+        "confirm2": 10
+      },
+      "mean_online_s": 0.3184953587173368
+    },
+    "AlexNet_V10_A_SIFT": {
+      "N": 40,
+      "U": 40,
+      "R": 27,
+      "C": 27,
+      "wrong": 1,
+      "no_pose": 12,
+      "strict": 23,
+      "severe": 1,
+      "failed": 0,
+      "severe_ids": [
+        "confirm2_01_h018"
+      ],
+      "segment_correct": {
+        "confirm0": 10,
+        "confirm1": 9,
+        "confirm2": 8
+      },
+      "mean_online_s": 0.04626164582514321
+    },
+    "AlexNet_V10_A_X": {
+      "N": 40,
+      "U": 40,
+      "R": 23,
+      "C": 23,
+      "wrong": 0,
+      "no_pose": 17,
+      "strict": 14,
+      "severe": 0,
+      "failed": 0,
+      "severe_ids": [],
+      "segment_correct": {
+        "confirm0": 10,
+        "confirm1": 9,
+        "confirm2": 4
+      },
+      "mean_online_s": 0.3058346335063106
+    },
+    "AlexNet_V11_A_SIFT": {
+      "N": 40,
+      "U": 40,
+      "R": 40,
+      "C": 40,
+      "wrong": 0,
+      "no_pose": 0,
+      "strict": 35,
+      "severe": 0,
+      "failed": 0,
+      "severe_ids": [],
+      "segment_correct": {
+        "confirm0": 10,
+        "confirm1": 10,
+        "confirm2": 10,
+        "confirm3": 10
+      },
+      "mean_online_s": 0.049773330696916675
+    },
+    "AlexNet_V11_A_X": {
+      "N": 40,
+      "U": 40,
+      "R": 38,
+      "C": 38,
+      "wrong": 2,
+      "no_pose": 0,
+      "strict": 15,
+      "severe": 0,
+      "failed": 0,
+      "severe_ids": [],
+      "segment_correct": {
+        "confirm0": 10,
+        "confirm1": 10,
+        "confirm2": 10,
+        "confirm3": 8
+      },
+      "mean_online_s": 0.3111534563606255
+    },
+    "AlexNet_W_A_SIFT": {
+      "N": 40,
+      "U": 40,
+      "R": 36,
+      "C": 36,
+      "wrong": 0,
+      "no_pose": 4,
+      "strict": 30,
+      "severe": 0,
+      "failed": 0,
+      "severe_ids": [],
+      "segment_correct": {
+        "confirm0": 10,
+        "confirm1": 10,
+        "confirm2": 6,
+        "confirm3": 10
+      },
+      "mean_online_s": 0.0436662683277973
+    },
+    "AlexNet_W_A_X": {
+      "N": 40,
+      "U": 40,
+      "R": 29,
+      "C": 29,
+      "wrong": 2,
+      "no_pose": 9,
+      "strict": 11,
+      "severe": 0,
+      "failed": 0,
+      "severe_ids": [],
+      "segment_correct": {
+        "confirm0": 10,
+        "confirm1": 10,
+        "confirm2": 1,
+        "confirm3": 8
+      },
+      "mean_online_s": 0.3028021335550875
+    },
+    "AlexNet_W_W_SIFT": {
+      "N": 40,
+      "U": null,
+      "R": 40,
+      "C": 40,
+      "wrong": 0,
+      "no_pose": 0,
+      "strict": 40,
+      "severe": 0,
+      "failed": 0,
+      "severe_ids": [],
+      "segment_correct": {
+        "confirm0": 10,
+        "confirm1": 10,
+        "confirm2": 10,
+        "confirm3": 10
+      },
+      "mean_online_s": 0.14324346903013066
+    },
+    "AlexNet_W_W_X": {
+      "N": 40,
+      "U": null,
+      "R": 40,
+      "C": 40,
+      "wrong": 0,
+      "no_pose": 0,
+      "strict": 29,
+      "severe": 0,
+      "failed": 0,
+      "severe_ids": [],
+      "segment_correct": {
+        "confirm0": 10,
+        "confirm1": 10,
+        "confirm2": 10,
+        "confirm3": 10
+      },
+      "mean_online_s": 0.2850226005299192
+    },
+    "NetVLAD_V00_A_SIFT": {
+      "N": 40,
+      "U": 40,
+      "R": 40,
+      "C": 40,
+      "wrong": 0,
+      "no_pose": 0,
+      "strict": 37,
+      "severe": 0,
+      "failed": 0,
+      "severe_ids": [],
+      "segment_correct": {
+        "confirm0": 10,
+        "confirm1": 10,
+        "confirm2": 10,
+        "confirm3": 10
+      },
+      "mean_online_s": 0.529242802351655
+    },
+    "NetVLAD_V00_A_X": {
+      "N": 40,
+      "U": 40,
+      "R": 39,
+      "C": 39,
+      "wrong": 0,
+      "no_pose": 1,
+      "strict": 19,
+      "severe": 0,
+      "failed": 0,
+      "severe_ids": [],
+      "segment_correct": {
+        "confirm0": 10,
+        "confirm1": 10,
+        "confirm2": 9,
+        "confirm3": 10
+      },
+      "mean_online_s": 0.7741921216307674
+    },
+    "NetVLAD_V01_A_SIFT": {
+      "N": 40,
+      "U": 40,
+      "R": 40,
+      "C": 40,
+      "wrong": 0,
+      "no_pose": 0,
+      "strict": 38,
+      "severe": 0,
+      "failed": 0,
+      "severe_ids": [],
+      "segment_correct": {
+        "confirm0": 10,
+        "confirm1": 10,
+        "confirm2": 10,
+        "confirm3": 10
+      },
+      "mean_online_s": 0.5062623233498016
+    },
+    "NetVLAD_V01_A_X": {
+      "N": 40,
+      "U": 40,
+      "R": 40,
+      "C": 40,
+      "wrong": 0,
+      "no_pose": 0,
+      "strict": 19,
+      "severe": 0,
+      "failed": 0,
+      "severe_ids": [],
+      "segment_correct": {
+        "confirm0": 10,
+        "confirm1": 10,
+        "confirm2": 10,
+        "confirm3": 10
+      },
+      "mean_online_s": 0.7443424884775595
+    },
+    "NetVLAD_V10_A_SIFT": {
+      "N": 40,
+      "U": 40,
+      "R": 40,
+      "C": 40,
+      "wrong": 0,
+      "no_pose": 0,
+      "strict": 38,
+      "severe": 0,
+      "failed": 0,
+      "severe_ids": [],
+      "segment_correct": {
+        "confirm0": 10,
+        "confirm1": 10,
+        "confirm2": 10,
+        "confirm3": 10
+      },
+      "mean_online_s": 0.5195602927662549
+    },
+    "NetVLAD_V10_A_X": {
+      "N": 40,
+      "U": 40,
+      "R": 40,
+      "C": 40,
+      "wrong": 0,
+      "no_pose": 0,
+      "strict": 20,
+      "severe": 0,
+      "failed": 0,
+      "severe_ids": [],
+      "segment_correct": {
+        "confirm0": 10,
+        "confirm1": 10,
+        "confirm2": 10,
+        "confirm3": 10
+      },
+      "mean_online_s": 0.7552197575925675
+    },
+    "NetVLAD_V11_A_SIFT": {
+      "N": 40,
+      "U": 40,
+      "R": 40,
+      "C": 40,
+      "wrong": 0,
+      "no_pose": 0,
+      "strict": 38,
+      "severe": 0,
+      "failed": 0,
+      "severe_ids": [],
+      "segment_correct": {
+        "confirm0": 10,
+        "confirm1": 10,
+        "confirm2": 10,
+        "confirm3": 10
+      },
+      "mean_online_s": 0.501391937952576
+    },
+    "NetVLAD_V11_A_X": {
+      "N": 40,
+      "U": 40,
+      "R": 40,
+      "C": 40,
+      "wrong": 0,
+      "no_pose": 0,
+      "strict": 22,
+      "severe": 0,
+      "failed": 0,
+      "severe_ids": [],
+      "segment_correct": {
+        "confirm0": 10,
+        "confirm1": 10,
+        "confirm2": 10,
+        "confirm3": 10
+      },
+      "mean_online_s": 0.7432046572488615
+    },
+    "NetVLAD_W_A_SIFT": {
+      "N": 40,
+      "U": 40,
+      "R": 39,
+      "C": 39,
+      "wrong": 0,
+      "no_pose": 1,
+      "strict": 36,
+      "severe": 0,
+      "failed": 0,
+      "severe_ids": [],
+      "segment_correct": {
+        "confirm0": 10,
+        "confirm1": 10,
+        "confirm2": 9,
+        "confirm3": 10
+      },
+      "mean_online_s": 0.49379206944722687
+    },
+    "NetVLAD_W_A_X": {
+      "N": 40,
+      "U": 40,
+      "R": 34,
+      "C": 34,
+      "wrong": 1,
+      "no_pose": 5,
+      "strict": 13,
+      "severe": 0,
+      "failed": 0,
+      "severe_ids": [],
+      "segment_correct": {
+        "confirm0": 10,
+        "confirm1": 10,
+        "confirm2": 5,
+        "confirm3": 9
+      },
+      "mean_online_s": 0.7505689341225662
+    },
+    "NetVLAD_W_W_SIFT": {
+      "N": 40,
+      "U": null,
+      "R": 40,
+      "C": 40,
+      "wrong": 0,
+      "no_pose": 0,
+      "strict": 40,
+      "severe": 0,
+      "failed": 0,
+      "severe_ids": [],
+      "segment_correct": {
+        "confirm0": 10,
+        "confirm1": 10,
+        "confirm2": 10,
+        "confirm3": 10
+      },
+      "mean_online_s": 0.5590060943031858
+    },
+    "NetVLAD_W_W_X": {
+      "N": 40,
+      "U": null,
+      "R": 40,
+      "C": 40,
+      "wrong": 0,
+      "no_pose": 0,
+      "strict": 29,
+      "severe": 0,
+      "failed": 0,
+      "severe_ids": [],
+      "segment_correct": {
+        "confirm0": 10,
+        "confirm1": 10,
+        "confirm2": 10,
+        "confirm3": 10
+      },
+      "mean_online_s": 0.7030235463527789
+    }
+  },
+  "max_abs_cosine_error": {
+    "AlexNet_V00": 2.26124744373557e-07,
+    "AlexNet_V01": 2.5064435249522177e-07,
+    "AlexNet_V10": 2.2399135535255965e-07,
+    "AlexNet_V11": 3.1109210640867246e-07,
+    "AlexNet_W": 2.391075761831729e-07,
+    "NetVLAD_V00": 4.773328740603766e-08,
+    "NetVLAD_V01": 5.3248819131823666e-08,
+    "NetVLAD_V10": 5.9273125907477464e-08,
+    "NetVLAD_V11": 8.886226326998425e-08,
+    "NetVLAD_W": 9.500166298082036e-08
+  },
+  "extra_nomination": "NetVLAD_V11_A_X"
+}

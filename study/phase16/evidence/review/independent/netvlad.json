@@ -1,0 +1,39 @@
+{
+  "reference": [
+    [
+      "V00",
+      "query",
+      "confirm0_00_h018"
+    ],
+    [
+      "V00",
+      "gallery",
+      "g000_h018"
+    ],
+    [
+      "V00",
+      "gallery",
+      "g037_h018"
+    ],
+    [
+      "V11",
+      "query",
+      "confirm0_00_h018"
+    ],
+    [
+      "V11",
+      "gallery",
+      "g000_h018"
+    ],
+    [
+      "V11",
+      "gallery",
+      "g037_h018"
+    ]
+  ],
+  "dimensions": 4096,
+  "max_abs_error": 0,
+  "source_commit": "d61b6428484848b501c59c39b903a0fd9552b4bf",
+  "checkpoint_sha256": "a67d9d897d3b7942f206478e3a22a4c4c9653172ae2447041d35f6cb278fdc67",
+  "vectors_sha256": "fbdde99f5d11a976dbdb4f3f2a8e8b9eb2c103fdb1ba618d8b15434e66cd39cb"
+}
