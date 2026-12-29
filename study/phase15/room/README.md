@@ -18,7 +18,7 @@
 - 公共 72 高位以种子 15072 分层锁定，余下 290 站用种子 15036 和 15090 独立分层得到 M36 和 M90。三组各留一档每站。高位先采实际编码的量程内像素为 13,424,656/22,118,400，`b166_h140` 的量程内计数为零，原帧予以保留。先采 8.35 s、峰值 RSS 约 1.33 GiB，目录 46 MiB。计算使用 Python 3.11.16、NumPy 1.26.4、Open3D 0.19.0、SciPy 1.15.3 与 Pillow 11.2.1，CPU 四线程。
 - 额外 8 张校准图使用独立机位。32 个像素以双精度 Möller–Trumbore 复求三角形首交，最大光轴 z 差 1.707 µm。8 张均为 100% 正首交覆盖，RGB 垂直翻纹理坐标负控的平均差为 54.28 灰阶。校准耗时 3.59 s、目录 15 MiB。[获取摘要](receipt.json)
 
-截至准备检查，`prep_001` 只含 `source/`、`lists/`、`calibration/`、`pilot/`。发放门以冻结提交、房间锁摘要和指定清单摘要核对授权。使用无授权的 `scouts.json` 测试 `evaluate --role confirm_low`，实际退出 1，未产生目标或暂存目录。选点只交付 `lists/build.json`、`lists/scouts.json` 和 `pilot/`，图区无需读取源资产、校准、组别或确认路径。[清单摘要](lock.json)
+截至准备检查，`prep_001` 只含 `source/`、`lists/`、`calibration/`、`pilot/`。发放门以冻结提交、房间锁摘要和指定清单摘要核对授权。使用无授权的 `scouts.json` 测试 `evaluate --role confirm_low`，实际退出 1，未产生目标或暂存目录。如需选点可交付 `lists/build.json`、`lists/scouts.json` 和 `pilot/`。本轮未触发独立房间的任务选点，实际使用事前固定的分层组。[清单摘要](lock.json)
 
 ## 服务器入口
 
@@ -34,13 +34,13 @@ export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=4 CUDA_VISIBLE_DEVICES=''
 
 `verify` 实测返回 `PASS`，校准为 8 张与 24 个文件，先采为 72 张与 144 个文件。脚本可在后续发放后重查这两批的原始摘要，后续角色不会因此被读取。
 
-确认配置提交后，由独立发放进程使用各阶段独立的许可 JSON。文件写入 `stage`（`construction` 或 `confirmation`）、`freeze_commit`（完整提交 SHA）、`room_lock_sha256`（`lists/lock.json` 摘要）和 `allowed`（将获准组名或角色映射到对应输入清单摘要）。构建 H/M36/M90 的输入清单为 `lists/groups.json`。外部选择组通过 `--groups` 传递同结构的已锁清单。确认角色 `gallery_low`、`confirm_low`、`confirm_high` 及可选合并版 `confirm` 各对应同名相机清单。组目录中只写入自己的 `rgb/`、`depth/`、`manifest.json`。图库和确认角色写入 `rgb/`、浮点 `z/` 和 `manifest.json`。
+## 实际发放与复核
+
+[确认锁](../evidence/locks/confirmation.json)在 `152b514` 提交。发放进程按 Git 内已提交的锁、源文件摘要、先采摘要、分组清单和角色逐项校验。`construction` 只发 H、M36、M90，各从先采复用 72 张并重新取得 290 张，写入 `prep_001/capture_001/<组>/{rgb,depth}`。三组构建、打包及重开通过后，`confirmation` 仅发 `gallery_low` 与高低位合并的 `confirm`，各有 `rgb` 和浮点米制 `z`。逐次发放进程和打开记录在 `room/release_001`。以下两条为已执行的现有批次复查，沿用上方环境变量。
 
 ```bash
-"$roompy" -B -m scripts.phase15.room --root "$room" construct --group H \
-  --permit "$room/build_release.json" --out "$room/capture/H"
-"$roompy" -B -m scripts.phase15.room --root "$room" evaluate --role gallery_low \
-  --permit "$room/confirm_release.json" --out "$room/capture/gallery_low"
+"$roompy" -B -m scripts.phase15.release construction --verify
+"$roompy" -B -m scripts.phase15.release confirmation --verify
 ```
 
-上面两条是锁定后发放接口，准备阶段的已运行结果仅来自 `prepare`、`calibrate`、`scout`、`verify` 和拒绝测试。独立房间定位、重建质量与跨房间归因由后续冻结评测报告。
+正式批 `room/formal_001` 与复测 `room/repeat_001` 使用不同构建根 `room/build_001`、`room/rebuild_001`。复测沿用正式 M90 的前五身份。共同几何另在 `room/geometry_replay_001` 从同一源模型新建，10 份清单与 `prep_001/lists` 一致。定位结果与结论见[主报告](../README.md)，逐项复查和恢复见[运行记录](../STATUS.md)。
