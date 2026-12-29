@@ -1,0 +1,43 @@
+Room coverage 40/40, median build distance 0.492 m, footprint overlap 18/40
+Selection 72+254+36, changed 17 of 36
+ICL old confirm E1/E2/E3/E4 12 10 25 26 / 40
+ICL dev M36 G36 T36 R13 R37 R73 40 40 34 40 40 38 / 40
+ICL T-G -6 wrong 3 W-only 0 segments with more sufficient 0 expand NO
+King's Hall E1/E2/E3/E4 15 12 0 0 / 40
+E3-E4 0 segments 0 0 0 0 repeat 0 0 noise 0 / 40
+confirm2_00_h018 g019_h018 matches 2048 depth 2041 RANSAC 1015 LM 1033
+verified 855 / 1998 cells 15 / 16
+PASS evidence | 6160 query rows | 30800 attempts | 800 historical attempts
+NOT_TRIGGERED expanded selection and Gaussian RGB transfer
+Historical static false-pass gate FAIL retained | no navigation claim
+confirm2_00_h018 g019_h018 matches 2048 depth 2041 RANSAC 1015 LM 1033
+verified 855 / 1998 cells 15 / 16
+test_common_depth_mask (scripts.phase15.test_portable.Corrupt) ... ok
+test_missing_attempt (scripts.phase15.test_portable.Corrupt) ... ok
+test_route_denominator (scripts.phase15.test_portable.Corrupt) ... ok
+test_wrong_pose_despite_unchanged_score (scripts.phase15.test_portable.Corrupt) ... ok
+test_wrong_rgb_control (scripts.phase15.test_portable.Corrupt) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 2.778s
+
+OK
+Full export 154 40-query conditions; 6160 queries; 30800 ranked attempts; status counts {'NO_POSE': 4022, 'CORRECT': 2098, 'WRONG': 40}
+icl replay_001 dev (correct,wrong,no pose) [(8, 0, 32), (5, 0, 35), (38, 0, 2), (40, 0, 0)]
+icl replay_001 confirm (correct,wrong,no pose) [(12, 0, 28), (10, 0, 30), (25, 1, 14), (26, 1, 13)]
+room formal_001 confirm (correct,wrong,no pose) [(15, 1, 24), (12, 0, 28), (0, 0, 40), (0, 0, 40)]
+room repeat_001 confirm (correct,wrong,no pose) [(0, 0, 40), (0, 0, 40)]
+Paired comparisons 207 families, nine subsets each; 1863 paired rows and 27 interaction rows
+Acquisition own ranking (correct,wrong) {'M36': (40, 0), 'G36': (40, 0), 'T36': (34, 3), 'R36_13': (40, 0), 'R36_37': (40, 0), 'R36_73': (38, 0)} W-exclusive [] sufficient gain by segment [0, 0, -9, -4]
+Room E3-E4 points 0.0 repeat 0.0 repeat envelope 0.0 segments [0, 0, 0, 0]
+Acquisition groups 6 budget 72+254+36; G/T changed 17
+Room nearest build optical XY min median max 0.34519720611718635 0.491663640941001 0.792249522310752 eligible gallery histogram {1: 24, 2: 16}
+Original and rebuilt M90 {'input_manifest': '7ceee510e8e24549ddd709e1fd694b1ef06d52a2220501f78d2352a4bbcf41d6', 'mesh': '920747e25b9d33e4912c47d367b2a9104cfdd1ff14de914dace8d0458a506551', 'atlas': '126b05c932289af8d5d2c70b2e7fa1adfdf4ae4e3c75b5a756a82583f98fcb45', 'layout': '3f584e5879aa5599e78d35d06fbe097a09a1cc29d91cbbce27cd2e9322ce4fa9'}
+Direct raw RGB-only coordinate/candidate checks 8400 {'replay_001': 4000, 'acquisition_001': 1800, 'formal_001': 2200, 'repeat_001': 400}
+Direct source depth sampling and original-index hashes 30800 {'native': 8400, 'world': 2800, 'common_A': 2800, 'common_W': 2800, 'fill': 2800, 'blind_only': 2800, 'near': 2800, 'fill_near': 2800, 'grid': 2800}
+build_001 5 fresh stage receipts, independent parent bindings, read traces
+rebuild_001 5 fresh stage receipts, independent parent bindings, read traces
+formal_001 jobs 11 own anonymous workers and gallery-depth parent build_001
+repeat_001 jobs 2 own anonymous workers and gallery-depth parent rebuild_001
+FAIL Missing regular file /tmp/tmp.vy6Ph4fASc/study/phase15/evidence/tables/attempts.csv.gz
+PASS clean archive, independent raw depth and pose checks, missing input rejected

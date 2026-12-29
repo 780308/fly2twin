@@ -1,0 +1,37 @@
+{
+  "reviewer_run": "room/portable_review_001",
+  "commit": "264b47086c462acb0407f16687df1641e838f68a",
+  "python": "3.10.12",
+  "cpu_only": true,
+  "standard_library_only": true,
+  "clean_git_archive": true,
+  "command": "bash /home/dongxianghong/projects/fly2twin_work/phase15_task_real2sim/room/portable_review_001/check.sh",
+  "exit": 0,
+  "recheck_query_rows": 6160,
+  "recheck_candidate_rows": 30800,
+  "regression_tests_passed": 5,
+  "negative_missing_input_exit": 1,
+  "raw_coordinate_groups": 8400,
+  "depth_index_hashes": 30800,
+  "source_builds": [
+    "build_001",
+    "rebuild_001"
+  ],
+  "formal_run": "formal_001",
+  "repeat_run": "repeat_001",
+  "development_acquisition_delta": -6,
+  "new_room_paired_delta": 0,
+  "new_room_repeat_noise": 0,
+  "files_sha256": {
+    "check.sh": "c0dc416a4a7ae35886ace17072ccb14033f2724d38571c18d51a4a442071ace4",
+    "complete.log": "cb7867d33ba8766fe546b2c2ee36e0d7a6528eea26866109bd0f6e793a453a01",
+    "independent-depth.log": "624e491b3f3cd871a1fc1672e06952726a5e7d13fd3f07375bb6aecb477e764d",
+    "independent-recount.log": "58d5e6571c3597691f3cdf98c896acac5e4be19006c1ea560571f793e6048aad",
+    "independent_depth.py": "bba67644febe96d9ff467f378bc4fe6553ec837969b97ec107489b9bd0fc0f0d",
+    "independent_recount.py": "5794ac22c0f95ae2da001fa08676fef863d8af01694b49c84c151157d04d69fd",
+    "lesson.log": "8fa9f42c45c4a0c55fd0d339326c0fe3375d17255e027a6d1d176faaae9ed44d",
+    "missing-input.log": "10a33c42650f0da4a24f77644506d00cd13b644f6396054e6dfff1680accbc3d",
+    "recheck.log": "8871c9fd86c6ababdc993cb4d564b755a93c9256fc6624416f7c304e28eb7676",
+    "test.log": "555acfdddf852dd30da3b1b59c068b7d5a3a10affd6e85bc8f469916bd7a41c3"
+  }
+}
