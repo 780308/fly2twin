@@ -1,0 +1,5 @@
+run,matcher,pairs,correct,wrong,rejected,geometric,eligible_correct,eligible_other,noneligible_correct,per_query_min,per_query_median,per_query_max,correct_both
+dev_001,X,3840,161,22,3657,56,33,23,128,1,5,7,160
+dev_001,SIFT,3840,353,20,3467,56,46,10,307,6,8.5,14,160
+confirm_001,X,3840,187,10,3643,63,53,10,134,2,5,7,182
+confirm_001,SIFT,3840,342,25,3473,63,59,4,283,6,7.5,13,182

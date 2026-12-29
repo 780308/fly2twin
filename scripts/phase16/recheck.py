@@ -12,6 +12,7 @@ import json
 import math
 from pathlib import Path
 from statistics import mean,median
+import struct
 
 REPO=Path(__file__).resolve().parents[2]
 P=REPO/'study/phase16'
@@ -69,6 +70,21 @@ def meta(name):
 @lru_cache(maxsize=1)
 def station_sources():
     return read(S/'source_index.json.gz')
+
+
+@lru_cache(maxsize=1)
+def stage_files():
+    return read(B/'stage_files.json.gz')
+
+
+def verify_payload(proof,filename,value):
+    """Reproduce the exact bytes of the pre-export JSON, including all rejected pairs."""
+    entry=stage_files()[proof['stage']]
+    require(entry['receipt']==proof['receipt'] and fingerprint(entry['files'])==proof['digest'],
+            ('wrong stage receipt',proof['stage']))
+    raw=(json.dumps(value,ensure_ascii=False,indent=2,allow_nan=False)+'\n').encode()
+    require(hashlib.sha256(raw).hexdigest()==entry['files'][filename],
+            ('inconsistent '+filename,proof['stage']))
 
 
 def valid_pose(p):
@@ -148,7 +164,8 @@ def check_order(b,key,o,q,g):
     require(o['model']==meta('confirmation')['models'][desc],'wrong descriptor')
     active=data['active']
     require(sorted(active)==sorted(g) and data['empty']==[],'gallery eligibility changed')
-    require(sorted(data['opaque_q'])==list(range(40)),'query permutation')
+    require(sorted(data['opaque_q'])==list(range(40)) and set(data['scores'])==set(q),'query permutation')
+    require(sorted(data['opaque_g'])==list(range(96)),'gallery permutation')
     perm=[sorted(g)[j] for j in data['opaque_g']]
     require(sorted(perm)==sorted(active),'gallery permutation')
     if b['scene']=='room':
@@ -161,11 +178,56 @@ def check_order(b,key,o,q,g):
         require(o['inputs']==mapping,'ICL gallery variant changed')
     if desc=='AlexNet':
         require(data['self_test']==[len(active)]*2,'AlexNet self-test')
-    for name,r in ranks.items():
+    # Invert both anonymous permutations. Sorted scores alone cannot detect a
+    # different ID assigned to a low-scoring rank outside the Top 5.
+    original=hashlib.sha256()
+    names=sorted(q)
+    for j in data['opaque_q']:
+        name=names[j]
+        r=ranks[name]
         scores=data['scores'][name]
-        require(sorted(r)==sorted(active) and len(scores)==len(r) and all(map(math.isfinite,scores)),key)
+        require(sorted(r)==sorted(active) and len(scores)==len(r) and
+                all(math.isfinite(x) and abs(x)<=1.00001 for x in scores),key)
         lookup=dict(zip(r,scores))
         require(r==sorted(perm,key=lambda x:-lookup[x]),('not stable cosine order',key,name))
+        original.update(struct.pack('<96f',*(lookup[i] for i in perm)))
+    entry=stage_files()[o['receipt']['stage']]
+    require(entry['matrix_f32_le']==original.hexdigest() and
+            entry['files']['features/result']==data['output_sha'],('inconsistent cosine matrix',key))
+    verify_payload(o['receipt'],'ranks.json',data)
+
+
+def validate_support(row):
+    """Independent replay of the legacy 12-match, 25% and 3-pixel acceptance rules."""
+    require(all(type(row[k]) is int for k in ('raw','matches','depth')) and
+            0<=row['depth']<=row['matches']<=row['raw'] and
+            (row['tool']!='X' or row['matches']<=2048),'bad correspondence counts')
+    status=row['status']
+    n=row['depth']
+    fields={'inliers','ransac_inliers','inlier_fraction','median_px','estimate_c2w'}
+    expected=set()
+    failure=('inconsistent refusal',row['q'],row['g'],status)
+    if row['matches']<12:
+        require(status=='INSUFFICIENT_MATCHES',failure)
+    elif n<12:
+        require(status=='INSUFFICIENT_DEPTH_MATCHES',failure)
+    elif status not in ('RANSAC_FAILED','OPENCV_SOLVER_ERROR','NONFINITE_POSE'):
+        require(status in ('INSUFFICIENT_RANSAC_INLIERS','INSUFFICIENT_REFINED_INLIERS','SOLVED'),
+                failure)
+        threshold=max(12,n/4)
+        expected.add('ransac_inliers')
+        trial=row.get('ransac_inliers')
+        require(type(trial) is int and 0<=trial<=n and
+                (trial<threshold)==(status=='INSUFFICIENT_RANSAC_INLIERS'),failure)
+        if trial>=threshold:
+            expected.update(('inliers','inlier_fraction'))
+            final=row.get('inliers')
+            require(type(final) is int and 0<=final<=n and row.get('inlier_fraction')==final/n and
+                    (final>=threshold)==(status=='SOLVED'),failure)
+            if status=='SOLVED':
+                expected.update(('median_px','estimate_c2w'))
+                require(valid_pose(row['estimate_c2w']) and 0<=row['median_px']<=3,'invalid pose support')
+    require(fields.intersection(row)==expected,failure)
 
 
 def validate_bank(b,part,g):
@@ -198,17 +260,7 @@ def validate_bank(b,part,g):
                 row['K_sha']==fingerprint(K),('wrong parent',q,i))
         require((row['model'],row['code_sha'],row['params_sha'])==(model,part['code'],part['params']),
                 'changed solver')
-        require(0<=row['depth']<=row['matches']<=row['raw'] and
-                (row['tool']!='X' or row['matches']<=2048),'bad correspondence counts')
-        status=row['status']
-        require(status in ('INSUFFICIENT_MATCHES','INSUFFICIENT_DEPTH_MATCHES','RANSAC_FAILED',
-                'INSUFFICIENT_RANSAC_INLIERS','OPENCV_SOLVER_ERROR','NONFINITE_POSE',
-                'INSUFFICIENT_REFINED_INLIERS','SOLVED'),('invalid candidate state',status))
-        require((status=='SOLVED')==('estimate_c2w' in row),'solution mask')
-        if status=='SOLVED':
-            require(valid_pose(row['estimate_c2w']) and 0<=row['median_px']<=3 and
-                    all(max(12,row['depth']/4)<=row[x]<=row['depth'] for x in ('inliers','ransac_inliers')),
-                    'invalid pose support')
+        validate_support(row)
         pairs[q,i]=row
     return pairs
 
@@ -336,6 +388,9 @@ def check_bundle(b):
     for tag,s in b['series'].items():
         merged=combine(parts,s['banks'],q,g,s['full'])
         z=evaluate(b,tag,s,merged,q,g)
+        verify_payload(s['choice_receipt'],'winners.json',s['winners'])
+        verify_payload(s['scoring_receipt'],'queries.json',s['rows'])
+        verify_payload(s['scoring_receipt'],'summary.json',s['summary'])
         computed[tag]=z
         if s['full']:
             scores=[(x['U'],x['good_n'],x['U_strict']) for x in z['rows']]
@@ -347,6 +402,8 @@ def check_bundle(b):
                 used[name].update((k,i) for k,r in rank.items() for i in r[:5])
     for name,keys in used.items():
         require(set(parts[name])==keys,('unplanned or omitted top-five pair',name))
+    for part in b['banks'].values():
+        verify_payload(part['pnp'],'pairs.json',part['pairs'])
     return computed
 
 
@@ -490,7 +547,7 @@ def load_run(name,index):
     require(digest(path)==rec['sha256'] and path.stat().st_size==rec['bytes'],path)
     b=read(path)
     require((b['scene'],b['split'],b['run'])==(rec['scene'],rec['split'],name),name)
-    require(len(b['series'])==rec['series'] and len(b['orders'])==rec['orders']
+    require(len(b['series'])==rec['series'] and len(b['orders'])==rec['orders'] and len(b['banks'])==rec['banks']
             and sum(len(p['pairs']) for p in b['banks'].values())==rec['pairs'],'bundle cardinalities')
     if name=='confirm_001':
         seal=meta('release')['all_blind']
@@ -546,8 +603,11 @@ def recheck(index):
                     print(split,tag,'N/U/R/C','/'.join(str(s[k]) for k in 'NURC'),
                           'wrong/none/strict/severe','/'.join(str(s[k]) for k in ('wrong','no_pose','strict','severe')))
     for key,r in decisions.items():
-        print(key,'delta',r['confirmation']['delta'],'noise',r['envelope'],'candidate',r['candidate'],
-              'ICL delta',r['icl']['delta'],'failed gates',[k for k,v in r['criteria'].items() if not v])
+        print(key,'delta',r['confirmation']['delta'],'noise',r['envelope'],'numeric gates',r['candidate'],
+              'ICL delta',r['icl']['delta'],'new severe',r['icl']['new_severe'],
+              'scene limited',r['scene_limited'],'failed gates',[k for k,v in r['criteria'].items() if not v])
+    if all(byrun['confirm_001'][key]['summary']['C']==40 for key in decisions):
+        print('Hall confirmation saturated for both candidates. Insufficient evidence for superiority.')
     return byrun,decisions
 
 

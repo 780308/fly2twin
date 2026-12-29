@@ -58,6 +58,38 @@ class EvidenceTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError,'inconsistent derived field'):
             c.check_bundle(self.copy(corrupt))
 
+    def test_unselected_refusal(self):
+        def corrupt(t):
+            row=next(p for p in t['banks'][self.bank]['pairs']
+                     if (p['q'],p['g'])==('confirm0_00_h018','g001_h018'))
+            self.assertEqual((row['matches'],row['depth'],row['ransac_inliers']),(101,99,6))
+            row['status']='INSUFFICIENT_MATCHES'
+        with self.assertRaisesRegex(ValueError,'inconsistent refusal'):
+            c.check_bundle(self.copy(corrupt))
+
+    def test_tail_order(self):
+        def corrupt(t):
+            data=t['orders']['rank/AlexNet/V00']['data']
+            rank=data['ranking']['confirm0_00_h018']
+            rank[-2:]=rank[-2:][::-1]
+        with self.assertRaisesRegex(ValueError,'inconsistent cosine matrix'):
+            c.check_bundle(self.copy(corrupt))
+
+    def test_tail_score(self):
+        def corrupt(t):
+            scores=t['orders']['rank/AlexNet/V00']['data']['scores']['confirm0_00_h018']
+            scores[-1]-=.00001  # Still sorted.
+        with self.assertRaisesRegex(ValueError,'inconsistent cosine matrix'):
+            c.check_bundle(self.copy(corrupt))
+
+    def test_unchosen_support_drift(self):
+        def corrupt(t):
+            row=next(p for p in t['banks'][self.bank]['pairs']
+                     if (p['q'],p['g'])==('confirm0_00_h018','g001_h018'))
+            row['ransac_inliers']=7  # Same refusal, different raw observation.
+        with self.assertRaisesRegex(ValueError,'inconsistent pairs.json'):
+            c.check_bundle(self.copy(corrupt))
+
     def test_missing_winner(self):
         def corrupt(t):
             t['series'][c.PRIMARY]['winners'].popitem()

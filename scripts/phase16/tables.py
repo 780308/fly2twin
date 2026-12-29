@@ -278,6 +278,30 @@ def hall_cases(doc, bytag, bank):
     return events
 
 
+def pair_overlap(doc):
+    """Post-hoc Hall diagnostic. No entries here are visible to ranking or selection."""
+    q, g = rc.calibration(doc)
+    near = {(i,j) for i in q for j in g if rc.grade(g[j]['c2w'],q[i]['c2w'])[0]=='CORRECT'}
+    records = []
+    solved = {}
+    for method in TOOLS:
+        pairs = {(p['q'],p['g']):p for unit in doc['banks'].values()
+                 if unit['local']=='A' and unit['tool']==method for p in unit['pairs']}
+        rc.require(len(pairs)==len(q)*len(g)==3840, 'wrong exhaustive grid')
+        states = {ij:rc.grade(p.get('estimate_c2w'),q[ij[0]]['c2w'])[0] for ij,p in pairs.items()}
+        good = solved[method] = {ij for ij,v in states.items() if v=='CORRECT'}
+        counts = Counter(i for i,j in good)
+        sizes = [counts[i] for i in q]
+        records.append(dict(run=doc['run'], matcher=method, pairs=len(states), correct=len(good),
+                    wrong=sum(s=='WRONG' for s in states.values()), rejected=sum(s=='NO_POSE' for s in states.values()),
+                    geometric=len(near), eligible_correct=len(near & good), eligible_other=len(near - good),
+                    noneligible_correct=len(good-near), per_query_min=min(sizes), per_query_median=median(sizes),
+                    per_query_max=max(sizes)))
+    for row in records:
+        row['correct_both']=len(solved['SIFT'] & solved['X'])
+    return records
+
+
 def render_csv(items):
     buf = io.StringIO()
     def serialize(v):
@@ -318,7 +342,7 @@ def main():
     args = parser.parse_args()
     index = rc.read(rc.B/'index.json')['runs']
     byrun, decisions = rc.recheck(index)
-    summary, detail, stats, price = [], [], [], []
+    summary, detail, stats, price, overlap = [], [], [], [], []
     cases = {}
     g = rc.read(rc.E/'room/gallery.json')
     missing = {x['id']:1-x['counts']['original_valid']/(640*480) for x in g['frames']}
@@ -340,6 +364,7 @@ def main():
                 cases[name] = hall_cases(doc, records, bank)
         if name in HALL:
             stats.extend(shortlist(doc, missing))
+            overlap.extend(pair_overlap(doc))
     diffs = []
     for a, x, b, y in contrasts(byrun):
         diffs.extend(paired(a, x, b, y, byrun[a][x]['rows'], byrun[b][y]['rows']))
@@ -348,6 +373,7 @@ def main():
     save('paired.csv.gz', diffs, args.write)
     save('shortlist.csv', stats, args.write)
     save('factorial.csv', list(interaction(byrun)), args.write)
+    save('pair_overlap.csv', overlap, args.write)
     save('cost.csv', price, args.write)
     save('cases.json', cases, args.write)
     save('gates.json', decisions, args.write)
