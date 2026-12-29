@@ -1,0 +1,5662 @@
+{
+  "scope": "sensor audit only; no ranking, matching, candidate substitution or localization score",
+  "raw_depth_clip_m": 0.05,
+  "renderer_far_m": 10,
+  "training_range_m": [
+    0.5,
+    6
+  ],
+  "gallery_W_and_A_request_sha256": "7bafef2e82151c7f5f258e6085fa299d0c7583ac89d95f4b9ecc5b328bee27a0",
+  "query_W_and_A_request_sha256": "1089b4ceefc659eb812478c622a8fb51e6d7995bccfa69b158e791dacbc9d60f",
+  "matched_low_roster": {
+    "query": 40,
+    "gallery": 96
+  },
+  "aggregate_depth": {
+    "query": {
+      "lt05": {
+        "reference": 2418994,
+        "missing": 0,
+        "paired": 2418994,
+        "q05": 2418994,
+        "q20": 2418994
+      },
+      "05to6": {
+        "reference": 4866240,
+        "missing": 13077,
+        "paired": 4853163,
+        "q05": 4693636,
+        "q20": 4804077
+      },
+      "6to10": {
+        "reference": 1310352,
+        "missing": 108317,
+        "paired": 1202035,
+        "q05": 1124439,
+        "q20": 1165709
+      },
+      "gt10": {
+        "reference": 3692126,
+        "missing": 3662175,
+        "paired": 29951,
+        "q05": 627,
+        "q20": 818
+      }
+    },
+    "gallery": {
+      "lt05": {
+        "reference": 5779248,
+        "missing": 0,
+        "paired": 5779248,
+        "q05": 5779248,
+        "q20": 5779248
+      },
+      "05to6": {
+        "reference": 17628269,
+        "missing": 94430,
+        "paired": 17533839,
+        "q05": 16958332,
+        "q20": 17199499
+      },
+      "6to10": {
+        "reference": 1838014,
+        "missing": 174351,
+        "paired": 1663663,
+        "q05": 1557883,
+        "q20": 1613130
+      },
+      "gt10": {
+        "reference": 4245539,
+        "missing": 4206104,
+        "paired": 39435,
+        "q05": 630,
+        "q20": 805
+      }
+    }
+  },
+  "per_frame_depth": {
+    "query": {
+      "confirm0_00_h018": {
+        "lt05": {
+          "reference": 57466,
+          "missing": 0,
+          "paired": 57466,
+          "q05": 57466,
+          "q20": 57466
+        },
+        "05to6": {
+          "reference": 104582,
+          "missing": 168,
+          "paired": 104414,
+          "q05": 101274,
+          "q20": 103555
+        },
+        "6to10": {
+          "reference": 32129,
+          "missing": 1336,
+          "paired": 30793,
+          "q05": 28492,
+          "q20": 29660
+        },
+        "gt10": {
+          "reference": 113023,
+          "missing": 112941,
+          "paired": 82,
+          "q05": 2,
+          "q20": 2
+        }
+      },
+      "confirm0_01_h018": {
+        "lt05": {
+          "reference": 57224,
+          "missing": 0,
+          "paired": 57224,
+          "q05": 57224,
+          "q20": 57224
+        },
+        "05to6": {
+          "reference": 105689,
+          "missing": 190,
+          "paired": 105499,
+          "q05": 102449,
+          "q20": 104711
+        },
+        "6to10": {
+          "reference": 31226,
+          "missing": 1286,
+          "paired": 29940,
+          "q05": 27646,
+          "q20": 28713
+        },
+        "gt10": {
+          "reference": 113061,
+          "missing": 112943,
+          "paired": 118,
+          "q05": 14,
+          "q20": 14
+        }
+      },
+      "confirm0_02_h018": {
+        "lt05": {
+          "reference": 57507,
+          "missing": 0,
+          "paired": 57507,
+          "q05": 57507,
+          "q20": 57507
+        },
+        "05to6": {
+          "reference": 105410,
+          "missing": 123,
+          "paired": 105287,
+          "q05": 102047,
+          "q20": 104407
+        },
+        "6to10": {
+          "reference": 34542,
+          "missing": 2316,
+          "paired": 32226,
+          "q05": 30036,
+          "q20": 31003
+        },
+        "gt10": {
+          "reference": 109741,
+          "missing": 109495,
+          "paired": 246,
+          "q05": 70,
+          "q20": 119
+        }
+      },
+      "confirm0_03_h018": {
+        "lt05": {
+          "reference": 57699,
+          "missing": 0,
+          "paired": 57699,
+          "q05": 57699,
+          "q20": 57699
+        },
+        "05to6": {
+          "reference": 110012,
+          "missing": 170,
+          "paired": 109842,
+          "q05": 106401,
+          "q20": 108769
+        },
+        "6to10": {
+          "reference": 47095,
+          "missing": 7078,
+          "paired": 40017,
+          "q05": 37823,
+          "q20": 39013
+        },
+        "gt10": {
+          "reference": 92394,
+          "missing": 91982,
+          "paired": 412,
+          "q05": 281,
+          "q20": 287
+        }
+      },
+      "confirm0_04_h018": {
+        "lt05": {
+          "reference": 57523,
+          "missing": 0,
+          "paired": 57523,
+          "q05": 57523,
+          "q20": 57523
+        },
+        "05to6": {
+          "reference": 113686,
+          "missing": 172,
+          "paired": 113514,
+          "q05": 109771,
+          "q20": 112241
+        },
+        "6to10": {
+          "reference": 60512,
+          "missing": 9137,
+          "paired": 51375,
+          "q05": 49435,
+          "q20": 50700
+        },
+        "gt10": {
+          "reference": 75479,
+          "missing": 75331,
+          "paired": 148,
+          "q05": 16,
+          "q20": 26
+        }
+      },
+      "confirm0_05_h018": {
+        "lt05": {
+          "reference": 57672,
+          "missing": 0,
+          "paired": 57672,
+          "q05": 57672,
+          "q20": 57672
+        },
+        "05to6": {
+          "reference": 112613,
+          "missing": 213,
+          "paired": 112400,
+          "q05": 108750,
+          "q20": 111253
+        },
+        "6to10": {
+          "reference": 69720,
+          "missing": 8705,
+          "paired": 61015,
+          "q05": 59121,
+          "q20": 60335
+        },
+        "gt10": {
+          "reference": 67195,
+          "missing": 66999,
+          "paired": 196,
+          "q05": 22,
+          "q20": 66
+        }
+      },
+      "confirm0_06_h018": {
+        "lt05": {
+          "reference": 58178,
+          "missing": 0,
+          "paired": 58178,
+          "q05": 58178,
+          "q20": 58178
+        },
+        "05to6": {
+          "reference": 111212,
+          "missing": 244,
+          "paired": 110968,
+          "q05": 107620,
+          "q20": 109899
+        },
+        "6to10": {
+          "reference": 76842,
+          "missing": 8568,
+          "paired": 68274,
+          "q05": 66371,
+          "q20": 67505
+        },
+        "gt10": {
+          "reference": 60968,
+          "missing": 60736,
+          "paired": 232,
+          "q05": 63,
+          "q20": 97
+        }
+      },
+      "confirm0_07_h018": {
+        "lt05": {
+          "reference": 58782,
+          "missing": 0,
+          "paired": 58782,
+          "q05": 58782,
+          "q20": 58782
+        },
+        "05to6": {
+          "reference": 111945,
+          "missing": 305,
+          "paired": 111640,
+          "q05": 108222,
+          "q20": 110485
+        },
+        "6to10": {
+          "reference": 83394,
+          "missing": 11978,
+          "paired": 71416,
+          "q05": 69491,
+          "q20": 70652
+        },
+        "gt10": {
+          "reference": 53079,
+          "missing": 52831,
+          "paired": 248,
+          "q05": 55,
+          "q20": 60
+        }
+      },
+      "confirm0_08_h018": {
+        "lt05": {
+          "reference": 59276,
+          "missing": 0,
+          "paired": 59276,
+          "q05": 59276,
+          "q20": 59276
+        },
+        "05to6": {
+          "reference": 111278,
+          "missing": 380,
+          "paired": 110898,
+          "q05": 107446,
+          "q20": 109712
+        },
+        "6to10": {
+          "reference": 85409,
+          "missing": 11499,
+          "paired": 73910,
+          "q05": 71948,
+          "q20": 73094
+        },
+        "gt10": {
+          "reference": 51237,
+          "missing": 51055,
+          "paired": 182,
+          "q05": 16,
+          "q20": 27
+        }
+      },
+      "confirm0_09_h018": {
+        "lt05": {
+          "reference": 59491,
+          "missing": 0,
+          "paired": 59491,
+          "q05": 59491,
+          "q20": 59491
+        },
+        "05to6": {
+          "reference": 111579,
+          "missing": 412,
+          "paired": 111167,
+          "q05": 108025,
+          "q20": 110181
+        },
+        "6to10": {
+          "reference": 89811,
+          "missing": 11977,
+          "paired": 77834,
+          "q05": 75794,
+          "q20": 76924
+        },
+        "gt10": {
+          "reference": 46319,
+          "missing": 46195,
+          "paired": 124,
+          "q05": 22,
+          "q20": 25
+        }
+      },
+      "confirm1_00_h018": {
+        "lt05": {
+          "reference": 60618,
+          "missing": 0,
+          "paired": 60618,
+          "q05": 60618,
+          "q20": 60618
+        },
+        "05to6": {
+          "reference": 145591,
+          "missing": 195,
+          "paired": 145396,
+          "q05": 141224,
+          "q20": 144725
+        },
+        "6to10": {
+          "reference": 18960,
+          "missing": 824,
+          "paired": 18136,
+          "q05": 15934,
+          "q20": 17288
+        },
+        "gt10": {
+          "reference": 82007,
+          "missing": 80635,
+          "paired": 1372,
+          "q05": 0,
+          "q20": 0
+        }
+      },
+      "confirm1_01_h018": {
+        "lt05": {
+          "reference": 61203,
+          "missing": 0,
+          "paired": 61203,
+          "q05": 61203,
+          "q20": 61203
+        },
+        "05to6": {
+          "reference": 145614,
+          "missing": 214,
+          "paired": 145400,
+          "q05": 140965,
+          "q20": 144674
+        },
+        "6to10": {
+          "reference": 18058,
+          "missing": 780,
+          "paired": 17278,
+          "q05": 15126,
+          "q20": 16378
+        },
+        "gt10": {
+          "reference": 82300,
+          "missing": 81028,
+          "paired": 1272,
+          "q05": 0,
+          "q20": 0
+        }
+      },
+      "confirm1_02_h018": {
+        "lt05": {
+          "reference": 61723,
+          "missing": 0,
+          "paired": 61723,
+          "q05": 61723,
+          "q20": 61723
+        },
+        "05to6": {
+          "reference": 146093,
+          "missing": 207,
+          "paired": 145886,
+          "q05": 141410,
+          "q20": 145150
+        },
+        "6to10": {
+          "reference": 16620,
+          "missing": 717,
+          "paired": 15903,
+          "q05": 14040,
+          "q20": 15111
+        },
+        "gt10": {
+          "reference": 82738,
+          "missing": 81486,
+          "paired": 1252,
+          "q05": 0,
+          "q20": 0
+        }
+      },
+      "confirm1_03_h018": {
+        "lt05": {
+          "reference": 62431,
+          "missing": 0,
+          "paired": 62431,
+          "q05": 62431,
+          "q20": 62431
+        },
+        "05to6": {
+          "reference": 146102,
+          "missing": 232,
+          "paired": 145870,
+          "q05": 141179,
+          "q20": 145040
+        },
+        "6to10": {
+          "reference": 15227,
+          "missing": 683,
+          "paired": 14544,
+          "q05": 12866,
+          "q20": 13881
+        },
+        "gt10": {
+          "reference": 83413,
+          "missing": 82180,
+          "paired": 1233,
+          "q05": 0,
+          "q20": 0
+        }
+      },
+      "confirm1_04_h018": {
+        "lt05": {
+          "reference": 62991,
+          "missing": 0,
+          "paired": 62991,
+          "q05": 62991,
+          "q20": 62991
+        },
+        "05to6": {
+          "reference": 146681,
+          "missing": 317,
+          "paired": 146364,
+          "q05": 141676,
+          "q20": 145392
+        },
+        "6to10": {
+          "reference": 13402,
+          "missing": 548,
+          "paired": 12854,
+          "q05": 11360,
+          "q20": 12246
+        },
+        "gt10": {
+          "reference": 84100,
+          "missing": 82936,
+          "paired": 1164,
+          "q05": 0,
+          "q20": 0
+        }
+      },
+      "confirm1_05_h018": {
+        "lt05": {
+          "reference": 63843,
+          "missing": 0,
+          "paired": 63843,
+          "q05": 63843,
+          "q20": 63843
+        },
+        "05to6": {
+          "reference": 146105,
+          "missing": 388,
+          "paired": 145717,
+          "q05": 141125,
+          "q20": 144830
+        },
+        "6to10": {
+          "reference": 12540,
+          "missing": 505,
+          "paired": 12035,
+          "q05": 10624,
+          "q20": 11527
+        },
+        "gt10": {
+          "reference": 84685,
+          "missing": 83546,
+          "paired": 1139,
+          "q05": 0,
+          "q20": 0
+        }
+      },
+      "confirm1_06_h018": {
+        "lt05": {
+          "reference": 64483,
+          "missing": 0,
+          "paired": 64483,
+          "q05": 64483,
+          "q20": 64483
+        },
+        "05to6": {
+          "reference": 145413,
+          "missing": 350,
+          "paired": 145063,
+          "q05": 140478,
+          "q20": 144101
+        },
+        "6to10": {
+          "reference": 11724,
+          "missing": 464,
+          "paired": 11260,
+          "q05": 9959,
+          "q20": 10759
+        },
+        "gt10": {
+          "reference": 85552,
+          "missing": 84479,
+          "paired": 1073,
+          "q05": 0,
+          "q20": 0
+        }
+      },
+      "confirm1_07_h018": {
+        "lt05": {
+          "reference": 65306,
+          "missing": 0,
+          "paired": 65306,
+          "q05": 65306,
+          "q20": 65306
+        },
+        "05to6": {
+          "reference": 144780,
+          "missing": 328,
+          "paired": 144452,
+          "q05": 139866,
+          "q20": 143401
+        },
+        "6to10": {
+          "reference": 10755,
+          "missing": 439,
+          "paired": 10316,
+          "q05": 9150,
+          "q20": 9979
+        },
+        "gt10": {
+          "reference": 86333,
+          "missing": 85309,
+          "paired": 1024,
+          "q05": 0,
+          "q20": 0
+        }
+      },
+      "confirm1_08_h018": {
+        "lt05": {
+          "reference": 65806,
+          "missing": 0,
+          "paired": 65806,
+          "q05": 65806,
+          "q20": 65806
+        },
+        "05to6": {
+          "reference": 144877,
+          "missing": 355,
+          "paired": 144522,
+          "q05": 140014,
+          "q20": 143589
+        },
+        "6to10": {
+          "reference": 9338,
+          "missing": 363,
+          "paired": 8975,
+          "q05": 7895,
+          "q20": 8674
+        },
+        "gt10": {
+          "reference": 87153,
+          "missing": 86220,
+          "paired": 933,
+          "q05": 0,
+          "q20": 0
+        }
+      },
+      "confirm1_09_h018": {
+        "lt05": {
+          "reference": 65501,
+          "missing": 0,
+          "paired": 65501,
+          "q05": 65501,
+          "q20": 65501
+        },
+        "05to6": {
+          "reference": 145402,
+          "missing": 281,
+          "paired": 145121,
+          "q05": 140857,
+          "q20": 144230
+        },
+        "6to10": {
+          "reference": 8363,
+          "missing": 322,
+          "paired": 8041,
+          "q05": 7017,
+          "q20": 7772
+        },
+        "gt10": {
+          "reference": 87907,
+          "missing": 87022,
+          "paired": 885,
+          "q05": 0,
+          "q20": 0
+        }
+      },
+      "confirm2_00_h018": {
+        "lt05": {
+          "reference": 63533,
+          "missing": 0,
+          "paired": 63533,
+          "q05": 63533,
+          "q20": 63533
+        },
+        "05to6": {
+          "reference": 90855,
+          "missing": 58,
+          "paired": 90797,
+          "q05": 87543,
+          "q20": 90369
+        },
+        "6to10": {
+          "reference": 39241,
+          "missing": 2223,
+          "paired": 37018,
+          "q05": 34747,
+          "q20": 35745
+        },
+        "gt10": {
+          "reference": 113569,
+          "missing": 113465,
+          "paired": 104,
+          "q05": 0,
+          "q20": 0
+        }
+      },
+      "confirm2_01_h018": {
+        "lt05": {
+          "reference": 63655,
+          "missing": 0,
+          "paired": 63655,
+          "q05": 63655,
+          "q20": 63655
+        },
+        "05to6": {
+          "reference": 92378,
+          "missing": 7,
+          "paired": 92371,
+          "q05": 89170,
+          "q20": 91849
+        },
+        "6to10": {
+          "reference": 37197,
+          "missing": 1942,
+          "paired": 35255,
+          "q05": 32940,
+          "q20": 33894
+        },
+        "gt10": {
+          "reference": 113967,
+          "missing": 113857,
+          "paired": 110,
+          "q05": 1,
+          "q20": 1
+        }
+      },
+      "confirm2_02_h018": {
+        "lt05": {
+          "reference": 63531,
+          "missing": 0,
+          "paired": 63531,
+          "q05": 63531,
+          "q20": 63531
+        },
+        "05to6": {
+          "reference": 93964,
+          "missing": 22,
+          "paired": 93942,
+          "q05": 90603,
+          "q20": 93318
+        },
+        "6to10": {
+          "reference": 35289,
+          "missing": 1749,
+          "paired": 33540,
+          "q05": 31411,
+          "q20": 32304
+        },
+        "gt10": {
+          "reference": 114414,
+          "missing": 114314,
+          "paired": 100,
+          "q05": 2,
+          "q20": 2
+        }
+      },
+      "confirm2_03_h018": {
+        "lt05": {
+          "reference": 63040,
+          "missing": 0,
+          "paired": 63040,
+          "q05": 63040,
+          "q20": 63040
+        },
+        "05to6": {
+          "reference": 94983,
+          "missing": 34,
+          "paired": 94949,
+          "q05": 91533,
+          "q20": 94239
+        },
+        "6to10": {
+          "reference": 34284,
+          "missing": 1717,
+          "paired": 32567,
+          "q05": 30528,
+          "q20": 31378
+        },
+        "gt10": {
+          "reference": 114891,
+          "missing": 114769,
+          "paired": 122,
+          "q05": 1,
+          "q20": 1
+        }
+      },
+      "confirm2_04_h018": {
+        "lt05": {
+          "reference": 63264,
+          "missing": 0,
+          "paired": 63264,
+          "q05": 63264,
+          "q20": 63264
+        },
+        "05to6": {
+          "reference": 103945,
+          "missing": 643,
+          "paired": 103302,
+          "q05": 99872,
+          "q20": 102412
+        },
+        "6to10": {
+          "reference": 24956,
+          "missing": 1120,
+          "paired": 23836,
+          "q05": 21909,
+          "q20": 22721
+        },
+        "gt10": {
+          "reference": 115031,
+          "missing": 114881,
+          "paired": 150,
+          "q05": 1,
+          "q20": 3
+        }
+      },
+      "confirm2_05_h018": {
+        "lt05": {
+          "reference": 63439,
+          "missing": 0,
+          "paired": 63439,
+          "q05": 63439,
+          "q20": 63439
+        },
+        "05to6": {
+          "reference": 106194,
+          "missing": 734,
+          "paired": 105460,
+          "q05": 101737,
+          "q20": 104256
+        },
+        "6to10": {
+          "reference": 22152,
+          "missing": 1128,
+          "paired": 21024,
+          "q05": 19342,
+          "q20": 20196
+        },
+        "gt10": {
+          "reference": 115413,
+          "missing": 115287,
+          "paired": 126,
+          "q05": 3,
+          "q20": 3
+        }
+      },
+      "confirm2_06_h018": {
+        "lt05": {
+          "reference": 63932,
+          "missing": 0,
+          "paired": 63932,
+          "q05": 63932,
+          "q20": 63932
+        },
+        "05to6": {
+          "reference": 104474,
+          "missing": 722,
+          "paired": 103752,
+          "q05": 100022,
+          "q20": 102457
+        },
+        "6to10": {
+          "reference": 22934,
+          "missing": 1083,
+          "paired": 21851,
+          "q05": 20222,
+          "q20": 21033
+        },
+        "gt10": {
+          "reference": 115858,
+          "missing": 115720,
+          "paired": 138,
+          "q05": 0,
+          "q20": 0
+        }
+      },
+      "confirm2_07_h018": {
+        "lt05": {
+          "reference": 63659,
+          "missing": 0,
+          "paired": 63659,
+          "q05": 63659,
+          "q20": 63659
+        },
+        "05to6": {
+          "reference": 104742,
+          "missing": 710,
+          "paired": 104032,
+          "q05": 100168,
+          "q20": 102551
+        },
+        "6to10": {
+          "reference": 24189,
+          "missing": 1224,
+          "paired": 22965,
+          "q05": 21271,
+          "q20": 22154
+        },
+        "gt10": {
+          "reference": 114606,
+          "missing": 114316,
+          "paired": 290,
+          "q05": 29,
+          "q20": 42
+        }
+      },
+      "confirm2_08_h018": {
+        "lt05": {
+          "reference": 63640,
+          "missing": 0,
+          "paired": 63640,
+          "q05": 63640,
+          "q20": 63640
+        },
+        "05to6": {
+          "reference": 106275,
+          "missing": 337,
+          "paired": 105938,
+          "q05": 101934,
+          "q20": 104264
+        },
+        "6to10": {
+          "reference": 23016,
+          "missing": 1055,
+          "paired": 21961,
+          "q05": 20380,
+          "q20": 21294
+        },
+        "gt10": {
+          "reference": 114266,
+          "missing": 113888,
+          "paired": 378,
+          "q05": 13,
+          "q20": 19
+        }
+      },
+      "confirm2_09_h018": {
+        "lt05": {
+          "reference": 63310,
+          "missing": 0,
+          "paired": 63310,
+          "q05": 63310,
+          "q20": 63310
+        },
+        "05to6": {
+          "reference": 106204,
+          "missing": 83,
+          "paired": 106121,
+          "q05": 102132,
+          "q20": 104458
+        },
+        "6to10": {
+          "reference": 23262,
+          "missing": 1004,
+          "paired": 22258,
+          "q05": 20673,
+          "q20": 21604
+        },
+        "gt10": {
+          "reference": 114422,
+          "missing": 114054,
+          "paired": 368,
+          "q05": 5,
+          "q20": 8
+        }
+      },
+      "confirm3_00_h018": {
+        "lt05": {
+          "reference": 52298,
+          "missing": 0,
+          "paired": 52298,
+          "q05": 52298,
+          "q20": 52298
+        },
+        "05to6": {
+          "reference": 131871,
+          "missing": 306,
+          "paired": 131565,
+          "q05": 128070,
+          "q20": 130423
+        },
+        "6to10": {
+          "reference": 32472,
+          "missing": 1735,
+          "paired": 30737,
+          "q05": 27862,
+          "q20": 29233
+        },
+        "gt10": {
+          "reference": 90559,
+          "missing": 88988,
+          "paired": 1571,
+          "q05": 0,
+          "q20": 0
+        }
+      },
+      "confirm3_01_h018": {
+        "lt05": {
+          "reference": 53533,
+          "missing": 0,
+          "paired": 53533,
+          "q05": 53533,
+          "q20": 53533
+        },
+        "05to6": {
+          "reference": 131416,
+          "missing": 365,
+          "paired": 131051,
+          "q05": 127292,
+          "q20": 129664
+        },
+        "6to10": {
+          "reference": 31674,
+          "missing": 1694,
+          "paired": 29980,
+          "q05": 27300,
+          "q20": 28637
+        },
+        "gt10": {
+          "reference": 90577,
+          "missing": 89023,
+          "paired": 1554,
+          "q05": 1,
+          "q20": 1
+        }
+      },
+      "confirm3_02_h018": {
+        "lt05": {
+          "reference": 54418,
+          "missing": 0,
+          "paired": 54418,
+          "q05": 54418,
+          "q20": 54418
+        },
+        "05to6": {
+          "reference": 132113,
+          "missing": 434,
+          "paired": 131679,
+          "q05": 127736,
+          "q20": 130118
+        },
+        "6to10": {
+          "reference": 29829,
+          "missing": 1580,
+          "paired": 28249,
+          "q05": 25788,
+          "q20": 27004
+        },
+        "gt10": {
+          "reference": 90840,
+          "missing": 89271,
+          "paired": 1569,
+          "q05": 1,
+          "q20": 1
+        }
+      },
+      "confirm3_03_h018": {
+        "lt05": {
+          "reference": 55339,
+          "missing": 0,
+          "paired": 55339,
+          "q05": 55339,
+          "q20": 55339
+        },
+        "05to6": {
+          "reference": 132078,
+          "missing": 435,
+          "paired": 131643,
+          "q05": 127429,
+          "q20": 129908
+        },
+        "6to10": {
+          "reference": 28882,
+          "missing": 1538,
+          "paired": 27344,
+          "q05": 24879,
+          "q20": 26042
+        },
+        "gt10": {
+          "reference": 90901,
+          "missing": 89340,
+          "paired": 1561,
+          "q05": 3,
+          "q20": 4
+        }
+      },
+      "confirm3_04_h018": {
+        "lt05": {
+          "reference": 56479,
+          "missing": 0,
+          "paired": 56479,
+          "q05": 56479,
+          "q20": 56479
+        },
+        "05to6": {
+          "reference": 131108,
+          "missing": 459,
+          "paired": 130649,
+          "q05": 126192,
+          "q20": 128690
+        },
+        "6to10": {
+          "reference": 28351,
+          "missing": 1435,
+          "paired": 26916,
+          "q05": 24504,
+          "q20": 25677
+        },
+        "gt10": {
+          "reference": 91262,
+          "missing": 89758,
+          "paired": 1504,
+          "q05": 2,
+          "q20": 2
+        }
+      },
+      "confirm3_05_h018": {
+        "lt05": {
+          "reference": 57646,
+          "missing": 0,
+          "paired": 57646,
+          "q05": 57646,
+          "q20": 57646
+        },
+        "05to6": {
+          "reference": 130400,
+          "missing": 474,
+          "paired": 129926,
+          "q05": 125250,
+          "q20": 127714
+        },
+        "6to10": {
+          "reference": 27349,
+          "missing": 1389,
+          "paired": 25960,
+          "q05": 23669,
+          "q20": 24825
+        },
+        "gt10": {
+          "reference": 91805,
+          "missing": 90385,
+          "paired": 1420,
+          "q05": 0,
+          "q20": 0
+        }
+      },
+      "confirm3_06_h018": {
+        "lt05": {
+          "reference": 58638,
+          "missing": 0,
+          "paired": 58638,
+          "q05": 58638,
+          "q20": 58638
+        },
+        "05to6": {
+          "reference": 130624,
+          "missing": 488,
+          "paired": 130136,
+          "q05": 125463,
+          "q20": 127909
+        },
+        "6to10": {
+          "reference": 25728,
+          "missing": 1381,
+          "paired": 24347,
+          "q05": 22243,
+          "q20": 23354
+        },
+        "gt10": {
+          "reference": 92210,
+          "missing": 90797,
+          "paired": 1413,
+          "q05": 1,
+          "q20": 1
+        }
+      },
+      "confirm3_07_h018": {
+        "lt05": {
+          "reference": 59509,
+          "missing": 0,
+          "paired": 59509,
+          "q05": 59509,
+          "q20": 59509
+        },
+        "05to6": {
+          "reference": 130039,
+          "missing": 562,
+          "paired": 129477,
+          "q05": 124354,
+          "q20": 127118
+        },
+        "6to10": {
+          "reference": 25107,
+          "missing": 1272,
+          "paired": 23835,
+          "q05": 21937,
+          "q20": 22900
+        },
+        "gt10": {
+          "reference": 92545,
+          "missing": 91145,
+          "paired": 1400,
+          "q05": 0,
+          "q20": 1
+        }
+      },
+      "confirm3_08_h018": {
+        "lt05": {
+          "reference": 60096,
+          "missing": 0,
+          "paired": 60096,
+          "q05": 60096,
+          "q20": 60096
+        },
+        "05to6": {
+          "reference": 129567,
+          "missing": 534,
+          "paired": 129033,
+          "q05": 123802,
+          "q20": 126647
+        },
+        "6to10": {
+          "reference": 24579,
+          "missing": 1252,
+          "paired": 23327,
+          "q05": 21505,
+          "q20": 22430
+        },
+        "gt10": {
+          "reference": 92958,
+          "missing": 91578,
+          "paired": 1380,
+          "q05": 1,
+          "q20": 4
+        }
+      },
+      "confirm3_09_h018": {
+        "lt05": {
+          "reference": 61312,
+          "missing": 0,
+          "paired": 61312,
+          "q05": 61312,
+          "q20": 61312
+        },
+        "05to6": {
+          "reference": 128346,
+          "missing": 426,
+          "paired": 127920,
+          "q05": 122535,
+          "q20": 125368
+        },
+        "6to10": {
+          "reference": 24194,
+          "missing": 1271,
+          "paired": 22923,
+          "q05": 21201,
+          "q20": 22070
+        },
+        "gt10": {
+          "reference": 93348,
+          "missing": 91990,
+          "paired": 1358,
+          "q05": 2,
+          "q20": 2
+        }
+      }
+    },
+    "gallery": {
+      "g000_h018": {
+        "lt05": {
+          "reference": 59062,
+          "missing": 0,
+          "paired": 59062,
+          "q05": 59062,
+          "q20": 59062
+        },
+        "05to6": {
+          "reference": 89497,
+          "missing": 57,
+          "paired": 89440,
+          "q05": 87056,
+          "q20": 89296
+        },
+        "6to10": {
+          "reference": 25643,
+          "missing": 1384,
+          "paired": 24259,
+          "q05": 22095,
+          "q20": 23392
+        },
+        "gt10": {
+          "reference": 132998,
+          "missing": 132398,
+          "paired": 600,
+          "q05": 3,
+          "q20": 4
+        }
+      },
+      "g001_h018": {
+        "lt05": {
+          "reference": 60843,
+          "missing": 0,
+          "paired": 60843,
+          "q05": 60843,
+          "q20": 60843
+        },
+        "05to6": {
+          "reference": 86068,
+          "missing": 0,
+          "paired": 86068,
+          "q05": 83500,
+          "q20": 86061
+        },
+        "6to10": {
+          "reference": 32235,
+          "missing": 3608,
+          "paired": 28627,
+          "q05": 26489,
+          "q20": 27870
+        },
+        "gt10": {
+          "reference": 128054,
+          "missing": 126815,
+          "paired": 1239,
+          "q05": 2,
+          "q20": 5
+        }
+      },
+      "g002_h018": {
+        "lt05": {
+          "reference": 60523,
+          "missing": 0,
+          "paired": 60523,
+          "q05": 60523,
+          "q20": 60523
+        },
+        "05to6": {
+          "reference": 158911,
+          "missing": 198,
+          "paired": 158713,
+          "q05": 146815,
+          "q20": 150475
+        },
+        "6to10": {
+          "reference": 5527,
+          "missing": 897,
+          "paired": 4630,
+          "q05": 3214,
+          "q20": 3867
+        },
+        "gt10": {
+          "reference": 82239,
+          "missing": 82131,
+          "paired": 108,
+          "q05": 1,
+          "q20": 1
+        }
+      },
+      "g003_h018": {
+        "lt05": {
+          "reference": 59241,
+          "missing": 0,
+          "paired": 59241,
+          "q05": 59241,
+          "q20": 59241
+        },
+        "05to6": {
+          "reference": 247959,
+          "missing": 367,
+          "paired": 247592,
+          "q05": 220133,
+          "q20": 226671
+        },
+        "6to10": {
+          "reference": 0,
+          "missing": 0,
+          "paired": 0,
+          "q05": 0,
+          "q20": 0
+        },
+        "gt10": {
+          "reference": 0,
+          "missing": 0,
+          "paired": 0,
+          "q05": 0,
+          "q20": 0
+        }
+      },
+      "g004_h018": {
+        "lt05": {
+          "reference": 58707,
+          "missing": 0,
+          "paired": 58707,
+          "q05": 58707,
+          "q20": 58707
+        },
+        "05to6": {
+          "reference": 248493,
+          "missing": 561,
+          "paired": 247932,
+          "q05": 226830,
+          "q20": 231409
+        },
+        "6to10": {
+          "reference": 0,
+          "missing": 0,
+          "paired": 0,
+          "q05": 0,
+          "q20": 0
+        },
+        "gt10": {
+          "reference": 0,
+          "missing": 0,
+          "paired": 0,
+          "q05": 0,
+          "q20": 0
+        }
+      },
+      "g005_h018": {
+        "lt05": {
+          "reference": 57201,
+          "missing": 0,
+          "paired": 57201,
+          "q05": 57201,
+          "q20": 57201
+        },
+        "05to6": {
+          "reference": 249999,
+          "missing": 1067,
+          "paired": 248932,
+          "q05": 239923,
+          "q20": 241281
+        },
+        "6to10": {
+          "reference": 0,
+          "missing": 0,
+          "paired": 0,
+          "q05": 0,
+          "q20": 0
+        },
+        "gt10": {
+          "reference": 0,
+          "missing": 0,
+          "paired": 0,
+          "q05": 0,
+          "q20": 0
+        }
+      },
+      "g006_h018": {
+        "lt05": {
+          "reference": 56153,
+          "missing": 0,
+          "paired": 56153,
+          "q05": 56153,
+          "q20": 56153
+        },
+        "05to6": {
+          "reference": 251047,
+          "missing": 1327,
+          "paired": 249720,
+          "q05": 240541,
+          "q20": 243164
+        },
+        "6to10": {
+          "reference": 0,
+          "missing": 0,
+          "paired": 0,
+          "q05": 0,
+          "q20": 0
+        },
+        "gt10": {
+          "reference": 0,
+          "missing": 0,
+          "paired": 0,
+          "q05": 0,
+          "q20": 0
+        }
+      },
+      "g007_h018": {
+        "lt05": {
+          "reference": 56819,
+          "missing": 0,
+          "paired": 56819,
+          "q05": 56819,
+          "q20": 56819
+        },
+        "05to6": {
+          "reference": 159091,
+          "missing": 533,
+          "paired": 158558,
+          "q05": 153525,
+          "q20": 156689
+        },
+        "6to10": {
+          "reference": 45329,
+          "missing": 4787,
+          "paired": 40542,
+          "q05": 38468,
+          "q20": 39258
+        },
+        "gt10": {
+          "reference": 45961,
+          "missing": 45872,
+          "paired": 89,
+          "q05": 4,
+          "q20": 4
+        }
+      },
+      "g008_h018": {
+        "lt05": {
+          "reference": 58943,
+          "missing": 0,
+          "paired": 58943,
+          "q05": 58943,
+          "q20": 58943
+        },
+        "05to6": {
+          "reference": 92984,
+          "missing": 63,
+          "paired": 92921,
+          "q05": 90368,
+          "q20": 92760
+        },
+        "6to10": {
+          "reference": 26126,
+          "missing": 2041,
+          "paired": 24085,
+          "q05": 21837,
+          "q20": 23046
+        },
+        "gt10": {
+          "reference": 129147,
+          "missing": 128897,
+          "paired": 250,
+          "q05": 3,
+          "q20": 3
+        }
+      },
+      "g009_h018": {
+        "lt05": {
+          "reference": 60404,
+          "missing": 0,
+          "paired": 60404,
+          "q05": 60404,
+          "q20": 60404
+        },
+        "05to6": {
+          "reference": 87789,
+          "missing": 13,
+          "paired": 87776,
+          "q05": 85283,
+          "q20": 87753
+        },
+        "6to10": {
+          "reference": 39760,
+          "missing": 4313,
+          "paired": 35447,
+          "q05": 33148,
+          "q20": 34558
+        },
+        "gt10": {
+          "reference": 119247,
+          "missing": 117890,
+          "paired": 1357,
+          "q05": 2,
+          "q20": 3
+        }
+      },
+      "g010_h018": {
+        "lt05": {
+          "reference": 61109,
+          "missing": 0,
+          "paired": 61109,
+          "q05": 61109,
+          "q20": 61109
+        },
+        "05to6": {
+          "reference": 146236,
+          "missing": 228,
+          "paired": 146008,
+          "q05": 139176,
+          "q20": 142139
+        },
+        "6to10": {
+          "reference": 12534,
+          "missing": 1204,
+          "paired": 11330,
+          "q05": 9750,
+          "q20": 10429
+        },
+        "gt10": {
+          "reference": 87321,
+          "missing": 86790,
+          "paired": 531,
+          "q05": 0,
+          "q20": 0
+        }
+      },
+      "g011_h018": {
+        "lt05": {
+          "reference": 58984,
+          "missing": 0,
+          "paired": 58984,
+          "q05": 58984,
+          "q20": 58984
+        },
+        "05to6": {
+          "reference": 241970,
+          "missing": 951,
+          "paired": 241019,
+          "q05": 223150,
+          "q20": 226211
+        },
+        "6to10": {
+          "reference": 6246,
+          "missing": 26,
+          "paired": 6220,
+          "q05": 5816,
+          "q20": 5824
+        },
+        "gt10": {
+          "reference": 0,
+          "missing": 0,
+          "paired": 0,
+          "q05": 0,
+          "q20": 0
+        }
+      },
+      "g012_h018": {
+        "lt05": {
+          "reference": 55568,
+          "missing": 0,
+          "paired": 55568,
+          "q05": 55568,
+          "q20": 55568
+        },
+        "05to6": {
+          "reference": 251632,
+          "missing": 1722,
+          "paired": 249910,
+          "q05": 236315,
+          "q20": 238146
+        },
+        "6to10": {
+          "reference": 0,
+          "missing": 0,
+          "paired": 0,
+          "q05": 0,
+          "q20": 0
+        },
+        "gt10": {
+          "reference": 0,
+          "missing": 0,
+          "paired": 0,
+          "q05": 0,
+          "q20": 0
+        }
+      },
+      "g013_h018": {
+        "lt05": {
+          "reference": 55469,
+          "missing": 0,
+          "paired": 55469,
+          "q05": 55469,
+          "q20": 55469
+        },
+        "05to6": {
+          "reference": 251731,
+          "missing": 881,
+          "paired": 250850,
+          "q05": 243157,
+          "q20": 244254
+        },
+        "6to10": {
+          "reference": 0,
+          "missing": 0,
+          "paired": 0,
+          "q05": 0,
+          "q20": 0
+        },
+        "gt10": {
+          "reference": 0,
+          "missing": 0,
+          "paired": 0,
+          "q05": 0,
+          "q20": 0
+        }
+      },
+      "g014_h018": {
+        "lt05": {
+          "reference": 56460,
+          "missing": 0,
+          "paired": 56460,
+          "q05": 56460,
+          "q20": 56460
+        },
+        "05to6": {
+          "reference": 250740,
+          "missing": 1522,
+          "paired": 249218,
+          "q05": 240748,
+          "q20": 243564
+        },
+        "6to10": {
+          "reference": 0,
+          "missing": 0,
+          "paired": 0,
+          "q05": 0,
+          "q20": 0
+        },
+        "gt10": {
+          "reference": 0,
+          "missing": 0,
+          "paired": 0,
+          "q05": 0,
+          "q20": 0
+        }
+      },
+      "g015_h018": {
+        "lt05": {
+          "reference": 57663,
+          "missing": 0,
+          "paired": 57663,
+          "q05": 57663,
+          "q20": 57663
+        },
+        "05to6": {
+          "reference": 152160,
+          "missing": 337,
+          "paired": 151823,
+          "q05": 146924,
+          "q20": 149607
+        },
+        "6to10": {
+          "reference": 59876,
+          "missing": 5832,
+          "paired": 54044,
+          "q05": 51500,
+          "q20": 52431
+        },
+        "gt10": {
+          "reference": 37501,
+          "missing": 37275,
+          "paired": 226,
+          "q05": 15,
+          "q20": 16
+        }
+      },
+      "g016_h018": {
+        "lt05": {
+          "reference": 61076,
+          "missing": 0,
+          "paired": 61076,
+          "q05": 61076,
+          "q20": 61076
+        },
+        "05to6": {
+          "reference": 90452,
+          "missing": 36,
+          "paired": 90416,
+          "q05": 88169,
+          "q20": 90248
+        },
+        "6to10": {
+          "reference": 57607,
+          "missing": 8510,
+          "paired": 49097,
+          "q05": 47062,
+          "q20": 48174
+        },
+        "gt10": {
+          "reference": 98065,
+          "missing": 97741,
+          "paired": 324,
+          "q05": 83,
+          "q20": 94
+        }
+      },
+      "g017_h018": {
+        "lt05": {
+          "reference": 62041,
+          "missing": 0,
+          "paired": 62041,
+          "q05": 62041,
+          "q20": 62041
+        },
+        "05to6": {
+          "reference": 89253,
+          "missing": 69,
+          "paired": 89184,
+          "q05": 86313,
+          "q20": 89050
+        },
+        "6to10": {
+          "reference": 45309,
+          "missing": 4535,
+          "paired": 40774,
+          "q05": 38642,
+          "q20": 40024
+        },
+        "gt10": {
+          "reference": 110586,
+          "missing": 109100,
+          "paired": 1486,
+          "q05": 4,
+          "q20": 7
+        }
+      },
+      "g018_h018": {
+        "lt05": {
+          "reference": 60981,
+          "missing": 0,
+          "paired": 60981,
+          "q05": 60981,
+          "q20": 60981
+        },
+        "05to6": {
+          "reference": 137240,
+          "missing": 114,
+          "paired": 137126,
+          "q05": 131567,
+          "q20": 134335
+        },
+        "6to10": {
+          "reference": 19121,
+          "missing": 1498,
+          "paired": 17623,
+          "q05": 15950,
+          "q20": 16658
+        },
+        "gt10": {
+          "reference": 89851,
+          "missing": 88785,
+          "paired": 1066,
+          "q05": 2,
+          "q20": 2
+        }
+      },
+      "g019_h018": {
+        "lt05": {
+          "reference": 59927,
+          "missing": 0,
+          "paired": 59927,
+          "q05": 59927,
+          "q20": 59927
+        },
+        "05to6": {
+          "reference": 225212,
+          "missing": 761,
+          "paired": 224451,
+          "q05": 211346,
+          "q20": 214047
+        },
+        "6to10": {
+          "reference": 22036,
+          "missing": 949,
+          "paired": 21087,
+          "q05": 19823,
+          "q20": 19970
+        },
+        "gt10": {
+          "reference": 25,
+          "missing": 23,
+          "paired": 2,
+          "q05": 0,
+          "q20": 0
+        }
+      },
+      "g020_h018": {
+        "lt05": {
+          "reference": 58021,
+          "missing": 0,
+          "paired": 58021,
+          "q05": 58021,
+          "q20": 58021
+        },
+        "05to6": {
+          "reference": 249179,
+          "missing": 1250,
+          "paired": 247929,
+          "q05": 237188,
+          "q20": 238589
+        },
+        "6to10": {
+          "reference": 0,
+          "missing": 0,
+          "paired": 0,
+          "q05": 0,
+          "q20": 0
+        },
+        "gt10": {
+          "reference": 0,
+          "missing": 0,
+          "paired": 0,
+          "q05": 0,
+          "q20": 0
+        }
+      },
+      "g021_h018": {
+        "lt05": {
+          "reference": 56483,
+          "missing": 0,
+          "paired": 56483,
+          "q05": 56483,
+          "q20": 56483
+        },
+        "05to6": {
+          "reference": 250692,
+          "missing": 1990,
+          "paired": 248702,
+          "q05": 241875,
+          "q20": 243092
+        },
+        "6to10": {
+          "reference": 25,
+          "missing": 19,
+          "paired": 6,
+          "q05": 0,
+          "q20": 0
+        },
+        "gt10": {
+          "reference": 0,
+          "missing": 0,
+          "paired": 0,
+          "q05": 0,
+          "q20": 0
+        }
+      },
+      "g022_h018": {
+        "lt05": {
+          "reference": 56913,
+          "missing": 0,
+          "paired": 56913,
+          "q05": 56913,
+          "q20": 56913
+        },
+        "05to6": {
+          "reference": 250287,
+          "missing": 2132,
+          "paired": 248155,
+          "q05": 239775,
+          "q20": 242587
+        },
+        "6to10": {
+          "reference": 0,
+          "missing": 0,
+          "paired": 0,
+          "q05": 0,
+          "q20": 0
+        },
+        "gt10": {
+          "reference": 0,
+          "missing": 0,
+          "paired": 0,
+          "q05": 0,
+          "q20": 0
+        }
+      },
+      "g023_h018": {
+        "lt05": {
+          "reference": 59114,
+          "missing": 0,
+          "paired": 59114,
+          "q05": 59114,
+          "q20": 59114
+        },
+        "05to6": {
+          "reference": 150873,
+          "missing": 530,
+          "paired": 150343,
+          "q05": 145340,
+          "q20": 147726
+        },
+        "6to10": {
+          "reference": 73622,
+          "missing": 6904,
+          "paired": 66718,
+          "q05": 64450,
+          "q20": 65308
+        },
+        "gt10": {
+          "reference": 23591,
+          "missing": 23338,
+          "paired": 253,
+          "q05": 12,
+          "q20": 13
+        }
+      },
+      "g024_h018": {
+        "lt05": {
+          "reference": 56888,
+          "missing": 0,
+          "paired": 56888,
+          "q05": 56888,
+          "q20": 56888
+        },
+        "05to6": {
+          "reference": 250312,
+          "missing": 549,
+          "paired": 249763,
+          "q05": 247249,
+          "q20": 247880
+        },
+        "6to10": {
+          "reference": 0,
+          "missing": 0,
+          "paired": 0,
+          "q05": 0,
+          "q20": 0
+        },
+        "gt10": {
+          "reference": 0,
+          "missing": 0,
+          "paired": 0,
+          "q05": 0,
+          "q20": 0
+        }
+      },
+      "g025_h018": {
+        "lt05": {
+          "reference": 59709,
+          "missing": 0,
+          "paired": 59709,
+          "q05": 59709,
+          "q20": 59709
+        },
+        "05to6": {
+          "reference": 204267,
+          "missing": 151,
+          "paired": 204116,
+          "q05": 201798,
+          "q20": 203512
+        },
+        "6to10": {
+          "reference": 9739,
+          "missing": 120,
+          "paired": 9619,
+          "q05": 9134,
+          "q20": 9544
+        },
+        "gt10": {
+          "reference": 33480,
+          "missing": 33434,
+          "paired": 46,
+          "q05": 0,
+          "q20": 0
+        }
+      },
+      "g026_h018": {
+        "lt05": {
+          "reference": 61295,
+          "missing": 0,
+          "paired": 61295,
+          "q05": 61295,
+          "q20": 61295
+        },
+        "05to6": {
+          "reference": 116125,
+          "missing": 0,
+          "paired": 116125,
+          "q05": 111450,
+          "q20": 115740
+        },
+        "6to10": {
+          "reference": 23320,
+          "missing": 802,
+          "paired": 22518,
+          "q05": 19806,
+          "q20": 21632
+        },
+        "gt10": {
+          "reference": 106436,
+          "missing": 105021,
+          "paired": 1415,
+          "q05": 0,
+          "q20": 0
+        }
+      },
+      "g027_h018": {
+        "lt05": {
+          "reference": 60948,
+          "missing": 0,
+          "paired": 60948,
+          "q05": 60948,
+          "q20": 60948
+        },
+        "05to6": {
+          "reference": 87981,
+          "missing": 35,
+          "paired": 87946,
+          "q05": 84434,
+          "q20": 87927
+        },
+        "6to10": {
+          "reference": 47931,
+          "missing": 5638,
+          "paired": 42293,
+          "q05": 39065,
+          "q20": 40935
+        },
+        "gt10": {
+          "reference": 110339,
+          "missing": 108520,
+          "paired": 1819,
+          "q05": 8,
+          "q20": 8
+        }
+      },
+      "g028_h018": {
+        "lt05": {
+          "reference": 60796,
+          "missing": 0,
+          "paired": 60796,
+          "q05": 60796,
+          "q20": 60796
+        },
+        "05to6": {
+          "reference": 138647,
+          "missing": 1315,
+          "paired": 137332,
+          "q05": 132252,
+          "q20": 134710
+        },
+        "6to10": {
+          "reference": 39647,
+          "missing": 4456,
+          "paired": 35191,
+          "q05": 33345,
+          "q20": 34370
+        },
+        "gt10": {
+          "reference": 68110,
+          "missing": 67383,
+          "paired": 727,
+          "q05": 19,
+          "q20": 33
+        }
+      },
+      "g029_h018": {
+        "lt05": {
+          "reference": 60046,
+          "missing": 0,
+          "paired": 60046,
+          "q05": 60046,
+          "q20": 60046
+        },
+        "05to6": {
+          "reference": 239378,
+          "missing": 3686,
+          "paired": 235692,
+          "q05": 224561,
+          "q20": 228654
+        },
+        "6to10": {
+          "reference": 7771,
+          "missing": 478,
+          "paired": 7293,
+          "q05": 6667,
+          "q20": 6942
+        },
+        "gt10": {
+          "reference": 5,
+          "missing": 3,
+          "paired": 2,
+          "q05": 0,
+          "q20": 0
+        }
+      },
+      "g030_h018": {
+        "lt05": {
+          "reference": 59998,
+          "missing": 0,
+          "paired": 59998,
+          "q05": 59998,
+          "q20": 59998
+        },
+        "05to6": {
+          "reference": 247202,
+          "missing": 9753,
+          "paired": 237449,
+          "q05": 225256,
+          "q20": 228051
+        },
+        "6to10": {
+          "reference": 0,
+          "missing": 0,
+          "paired": 0,
+          "q05": 0,
+          "q20": 0
+        },
+        "gt10": {
+          "reference": 0,
+          "missing": 0,
+          "paired": 0,
+          "q05": 0,
+          "q20": 0
+        }
+      },
+      "g031_h018": {
+        "lt05": {
+          "reference": 57837,
+          "missing": 0,
+          "paired": 57837,
+          "q05": 57837,
+          "q20": 57837
+        },
+        "05to6": {
+          "reference": 249363,
+          "missing": 6483,
+          "paired": 242880,
+          "q05": 235896,
+          "q20": 237053
+        },
+        "6to10": {
+          "reference": 0,
+          "missing": 0,
+          "paired": 0,
+          "q05": 0,
+          "q20": 0
+        },
+        "gt10": {
+          "reference": 0,
+          "missing": 0,
+          "paired": 0,
+          "q05": 0,
+          "q20": 0
+        }
+      },
+      "g032_h018": {
+        "lt05": {
+          "reference": 60530,
+          "missing": 0,
+          "paired": 60530,
+          "q05": 60530,
+          "q20": 60530
+        },
+        "05to6": {
+          "reference": 246670,
+          "missing": 517,
+          "paired": 246153,
+          "q05": 243838,
+          "q20": 244534
+        },
+        "6to10": {
+          "reference": 0,
+          "missing": 0,
+          "paired": 0,
+          "q05": 0,
+          "q20": 0
+        },
+        "gt10": {
+          "reference": 0,
+          "missing": 0,
+          "paired": 0,
+          "q05": 0,
+          "q20": 0
+        }
+      },
+      "g033_h018": {
+        "lt05": {
+          "reference": 62893,
+          "missing": 0,
+          "paired": 62893,
+          "q05": 62893,
+          "q20": 62893
+        },
+        "05to6": {
+          "reference": 201298,
+          "missing": 214,
+          "paired": 201084,
+          "q05": 198399,
+          "q20": 200310
+        },
+        "6to10": {
+          "reference": 7768,
+          "missing": 113,
+          "paired": 7655,
+          "q05": 7170,
+          "q20": 7598
+        },
+        "gt10": {
+          "reference": 35236,
+          "missing": 35187,
+          "paired": 49,
+          "q05": 0,
+          "q20": 0
+        }
+      },
+      "g034_h018": {
+        "lt05": {
+          "reference": 63952,
+          "missing": 0,
+          "paired": 63952,
+          "q05": 63952,
+          "q20": 63952
+        },
+        "05to6": {
+          "reference": 118196,
+          "missing": 92,
+          "paired": 118104,
+          "q05": 112984,
+          "q20": 117734
+        },
+        "6to10": {
+          "reference": 19315,
+          "missing": 894,
+          "paired": 18421,
+          "q05": 16092,
+          "q20": 17489
+        },
+        "gt10": {
+          "reference": 105709,
+          "missing": 104101,
+          "paired": 1608,
+          "q05": 0,
+          "q20": 0
+        }
+      },
+      "g035_h018": {
+        "lt05": {
+          "reference": 63323,
+          "missing": 0,
+          "paired": 63323,
+          "q05": 63323,
+          "q20": 63323
+        },
+        "05to6": {
+          "reference": 88974,
+          "missing": 128,
+          "paired": 88846,
+          "q05": 84474,
+          "q20": 88713
+        },
+        "6to10": {
+          "reference": 45197,
+          "missing": 5305,
+          "paired": 39892,
+          "q05": 36780,
+          "q20": 38494
+        },
+        "gt10": {
+          "reference": 109705,
+          "missing": 107850,
+          "paired": 1855,
+          "q05": 13,
+          "q20": 14
+        }
+      },
+      "g036_h018": {
+        "lt05": {
+          "reference": 61697,
+          "missing": 0,
+          "paired": 61697,
+          "q05": 61697,
+          "q20": 61697
+        },
+        "05to6": {
+          "reference": 125712,
+          "missing": 1148,
+          "paired": 124564,
+          "q05": 121073,
+          "q20": 122818
+        },
+        "6to10": {
+          "reference": 44300,
+          "missing": 4066,
+          "paired": 40234,
+          "q05": 38414,
+          "q20": 39382
+        },
+        "gt10": {
+          "reference": 75491,
+          "missing": 74817,
+          "paired": 674,
+          "q05": 13,
+          "q20": 31
+        }
+      },
+      "g037_h018": {
+        "lt05": {
+          "reference": 60367,
+          "missing": 0,
+          "paired": 60367,
+          "q05": 60367,
+          "q20": 60367
+        },
+        "05to6": {
+          "reference": 210330,
+          "missing": 3165,
+          "paired": 207165,
+          "q05": 198524,
+          "q20": 201822
+        },
+        "6to10": {
+          "reference": 36496,
+          "missing": 4106,
+          "paired": 32390,
+          "q05": 30800,
+          "q20": 31385
+        },
+        "gt10": {
+          "reference": 7,
+          "missing": 4,
+          "paired": 3,
+          "q05": 0,
+          "q20": 0
+        }
+      },
+      "g038_h018": {
+        "lt05": {
+          "reference": 58145,
+          "missing": 0,
+          "paired": 58145,
+          "q05": 58145,
+          "q20": 58145
+        },
+        "05to6": {
+          "reference": 249055,
+          "missing": 8767,
+          "paired": 240288,
+          "q05": 230732,
+          "q20": 233299
+        },
+        "6to10": {
+          "reference": 0,
+          "missing": 0,
+          "paired": 0,
+          "q05": 0,
+          "q20": 0
+        },
+        "gt10": {
+          "reference": 0,
+          "missing": 0,
+          "paired": 0,
+          "q05": 0,
+          "q20": 0
+        }
+      },
+      "g039_h018": {
+        "lt05": {
+          "reference": 58080,
+          "missing": 0,
+          "paired": 58080,
+          "q05": 58080,
+          "q20": 58080
+        },
+        "05to6": {
+          "reference": 249109,
+          "missing": 4592,
+          "paired": 244517,
+          "q05": 238622,
+          "q20": 239643
+        },
+        "6to10": {
+          "reference": 10,
+          "missing": 0,
+          "paired": 10,
+          "q05": 0,
+          "q20": 0
+        },
+        "gt10": {
+          "reference": 0,
+          "missing": 0,
+          "paired": 0,
+          "q05": 0,
+          "q20": 0
+        }
+      },
+      "g040_h018": {
+        "lt05": {
+          "reference": 63943,
+          "missing": 0,
+          "paired": 63943,
+          "q05": 63943,
+          "q20": 63943
+        },
+        "05to6": {
+          "reference": 243257,
+          "missing": 616,
+          "paired": 242641,
+          "q05": 239631,
+          "q20": 240676
+        },
+        "6to10": {
+          "reference": 0,
+          "missing": 0,
+          "paired": 0,
+          "q05": 0,
+          "q20": 0
+        },
+        "gt10": {
+          "reference": 0,
+          "missing": 0,
+          "paired": 0,
+          "q05": 0,
+          "q20": 0
+        }
+      },
+      "g041_h018": {
+        "lt05": {
+          "reference": 65275,
+          "missing": 0,
+          "paired": 65275,
+          "q05": 65275,
+          "q20": 65275
+        },
+        "05to6": {
+          "reference": 199562,
+          "missing": 307,
+          "paired": 199255,
+          "q05": 196350,
+          "q20": 198494
+        },
+        "6to10": {
+          "reference": 5197,
+          "missing": 183,
+          "paired": 5014,
+          "q05": 4533,
+          "q20": 4977
+        },
+        "gt10": {
+          "reference": 37166,
+          "missing": 37110,
+          "paired": 56,
+          "q05": 0,
+          "q20": 0
+        }
+      },
+      "g042_h018": {
+        "lt05": {
+          "reference": 65030,
+          "missing": 0,
+          "paired": 65030,
+          "q05": 65030,
+          "q20": 65030
+        },
+        "05to6": {
+          "reference": 126448,
+          "missing": 417,
+          "paired": 126031,
+          "q05": 120884,
+          "q20": 125433
+        },
+        "6to10": {
+          "reference": 10621,
+          "missing": 751,
+          "paired": 9870,
+          "q05": 7970,
+          "q20": 9138
+        },
+        "gt10": {
+          "reference": 105074,
+          "missing": 103288,
+          "paired": 1786,
+          "q05": 0,
+          "q20": 0
+        }
+      },
+      "g043_h018": {
+        "lt05": {
+          "reference": 64485,
+          "missing": 0,
+          "paired": 64485,
+          "q05": 64485,
+          "q20": 64485
+        },
+        "05to6": {
+          "reference": 91529,
+          "missing": 263,
+          "paired": 91266,
+          "q05": 86156,
+          "q20": 90972
+        },
+        "6to10": {
+          "reference": 43277,
+          "missing": 5325,
+          "paired": 37952,
+          "q05": 34984,
+          "q20": 36649
+        },
+        "gt10": {
+          "reference": 107907,
+          "missing": 106050,
+          "paired": 1857,
+          "q05": 15,
+          "q20": 18
+        }
+      },
+      "g044_h018": {
+        "lt05": {
+          "reference": 63633,
+          "missing": 0,
+          "paired": 63633,
+          "q05": 63633,
+          "q20": 63633
+        },
+        "05to6": {
+          "reference": 113205,
+          "missing": 940,
+          "paired": 112265,
+          "q05": 109316,
+          "q20": 111212
+        },
+        "6to10": {
+          "reference": 47051,
+          "missing": 3963,
+          "paired": 43088,
+          "q05": 41316,
+          "q20": 42415
+        },
+        "gt10": {
+          "reference": 83311,
+          "missing": 82578,
+          "paired": 733,
+          "q05": 23,
+          "q20": 46
+        }
+      },
+      "g045_h018": {
+        "lt05": {
+          "reference": 61971,
+          "missing": 0,
+          "paired": 61971,
+          "q05": 61971,
+          "q20": 61971
+        },
+        "05to6": {
+          "reference": 183466,
+          "missing": 2735,
+          "paired": 180731,
+          "q05": 173866,
+          "q20": 176990
+        },
+        "6to10": {
+          "reference": 61756,
+          "missing": 6405,
+          "paired": 55351,
+          "q05": 52658,
+          "q20": 53565
+        },
+        "gt10": {
+          "reference": 7,
+          "missing": 2,
+          "paired": 5,
+          "q05": 0,
+          "q20": 0
+        }
+      },
+      "g046_h018": {
+        "lt05": {
+          "reference": 61364,
+          "missing": 0,
+          "paired": 61364,
+          "q05": 61364,
+          "q20": 61364
+        },
+        "05to6": {
+          "reference": 245825,
+          "missing": 7929,
+          "paired": 237896,
+          "q05": 229752,
+          "q20": 232332
+        },
+        "6to10": {
+          "reference": 11,
+          "missing": 0,
+          "paired": 11,
+          "q05": 0,
+          "q20": 0
+        },
+        "gt10": {
+          "reference": 0,
+          "missing": 0,
+          "paired": 0,
+          "q05": 0,
+          "q20": 0
+        }
+      },
+      "g047_h018": {
+        "lt05": {
+          "reference": 62132,
+          "missing": 0,
+          "paired": 62132,
+          "q05": 62132,
+          "q20": 62132
+        },
+        "05to6": {
+          "reference": 245062,
+          "missing": 3773,
+          "paired": 241289,
+          "q05": 235394,
+          "q20": 236625
+        },
+        "6to10": {
+          "reference": 6,
+          "missing": 0,
+          "paired": 6,
+          "q05": 0,
+          "q20": 0
+        },
+        "gt10": {
+          "reference": 0,
+          "missing": 0,
+          "paired": 0,
+          "q05": 0,
+          "q20": 0
+        }
+      },
+      "g048_h018": {
+        "lt05": {
+          "reference": 69252,
+          "missing": 0,
+          "paired": 69252,
+          "q05": 69252,
+          "q20": 69252
+        },
+        "05to6": {
+          "reference": 237948,
+          "missing": 67,
+          "paired": 237881,
+          "q05": 236467,
+          "q20": 237230
+        },
+        "6to10": {
+          "reference": 0,
+          "missing": 0,
+          "paired": 0,
+          "q05": 0,
+          "q20": 0
+        },
+        "gt10": {
+          "reference": 0,
+          "missing": 0,
+          "paired": 0,
+          "q05": 0,
+          "q20": 0
+        }
+      },
+      "g049_h018": {
+        "lt05": {
+          "reference": 66590,
+          "missing": 0,
+          "paired": 66590,
+          "q05": 66590,
+          "q20": 66590
+        },
+        "05to6": {
+          "reference": 240610,
+          "missing": 435,
+          "paired": 240175,
+          "q05": 234237,
+          "q20": 235429
+        },
+        "6to10": {
+          "reference": 0,
+          "missing": 0,
+          "paired": 0,
+          "q05": 0,
+          "q20": 0
+        },
+        "gt10": {
+          "reference": 0,
+          "missing": 0,
+          "paired": 0,
+          "q05": 0,
+          "q20": 0
+        }
+      },
+      "g050_h018": {
+        "lt05": {
+          "reference": 63834,
+          "missing": 0,
+          "paired": 63834,
+          "q05": 63834,
+          "q20": 63834
+        },
+        "05to6": {
+          "reference": 241126,
+          "missing": 485,
+          "paired": 240641,
+          "q05": 233632,
+          "q20": 235335
+        },
+        "6to10": {
+          "reference": 2240,
+          "missing": 154,
+          "paired": 2086,
+          "q05": 1979,
+          "q20": 1997
+        },
+        "gt10": {
+          "reference": 0,
+          "missing": 0,
+          "paired": 0,
+          "q05": 0,
+          "q20": 0
+        }
+      },
+      "g051_h018": {
+        "lt05": {
+          "reference": 63597,
+          "missing": 0,
+          "paired": 63597,
+          "q05": 63597,
+          "q20": 63597
+        },
+        "05to6": {
+          "reference": 149897,
+          "missing": 286,
+          "paired": 149611,
+          "q05": 145020,
+          "q20": 147322
+        },
+        "6to10": {
+          "reference": 44464,
+          "missing": 6379,
+          "paired": 38085,
+          "q05": 36298,
+          "q20": 37007
+        },
+        "gt10": {
+          "reference": 49239,
+          "missing": 49149,
+          "paired": 90,
+          "q05": 13,
+          "q20": 15
+        }
+      },
+      "g052_h018": {
+        "lt05": {
+          "reference": 66046,
+          "missing": 0,
+          "paired": 66046,
+          "q05": 66046,
+          "q20": 66046
+        },
+        "05to6": {
+          "reference": 85465,
+          "missing": 118,
+          "paired": 85347,
+          "q05": 81574,
+          "q20": 85151
+        },
+        "6to10": {
+          "reference": 23450,
+          "missing": 1319,
+          "paired": 22131,
+          "q05": 20067,
+          "q20": 21061
+        },
+        "gt10": {
+          "reference": 132235,
+          "missing": 131544,
+          "paired": 691,
+          "q05": 0,
+          "q20": 0
+        }
+      },
+      "g053_h018": {
+        "lt05": {
+          "reference": 68862,
+          "missing": 0,
+          "paired": 68862,
+          "q05": 68862,
+          "q20": 68862
+        },
+        "05to6": {
+          "reference": 78700,
+          "missing": 4,
+          "paired": 78696,
+          "q05": 72594,
+          "q20": 78625
+        },
+        "6to10": {
+          "reference": 15176,
+          "missing": 706,
+          "paired": 14470,
+          "q05": 12248,
+          "q20": 13558
+        },
+        "gt10": {
+          "reference": 144462,
+          "missing": 143260,
+          "paired": 1202,
+          "q05": 9,
+          "q20": 10
+        }
+      },
+      "g054_h018": {
+        "lt05": {
+          "reference": 70140,
+          "missing": 0,
+          "paired": 70140,
+          "q05": 70140,
+          "q20": 70140
+        },
+        "05to6": {
+          "reference": 165190,
+          "missing": 125,
+          "paired": 165065,
+          "q05": 158944,
+          "q20": 163140
+        },
+        "6to10": {
+          "reference": 4924,
+          "missing": 132,
+          "paired": 4792,
+          "q05": 4031,
+          "q20": 4607
+        },
+        "gt10": {
+          "reference": 66946,
+          "missing": 66934,
+          "paired": 12,
+          "q05": 0,
+          "q20": 1
+        }
+      },
+      "g055_h018": {
+        "lt05": {
+          "reference": 70051,
+          "missing": 0,
+          "paired": 70051,
+          "q05": 70051,
+          "q20": 70051
+        },
+        "05to6": {
+          "reference": 237149,
+          "missing": 97,
+          "paired": 237052,
+          "q05": 234240,
+          "q20": 235238
+        },
+        "6to10": {
+          "reference": 0,
+          "missing": 0,
+          "paired": 0,
+          "q05": 0,
+          "q20": 0
+        },
+        "gt10": {
+          "reference": 0,
+          "missing": 0,
+          "paired": 0,
+          "q05": 0,
+          "q20": 0
+        }
+      },
+      "g056_h018": {
+        "lt05": {
+          "reference": 66182,
+          "missing": 0,
+          "paired": 66182,
+          "q05": 66182,
+          "q20": 66182
+        },
+        "05to6": {
+          "reference": 241018,
+          "missing": 53,
+          "paired": 240965,
+          "q05": 238210,
+          "q20": 239083
+        },
+        "6to10": {
+          "reference": 0,
+          "missing": 0,
+          "paired": 0,
+          "q05": 0,
+          "q20": 0
+        },
+        "gt10": {
+          "reference": 0,
+          "missing": 0,
+          "paired": 0,
+          "q05": 0,
+          "q20": 0
+        }
+      },
+      "g057_h018": {
+        "lt05": {
+          "reference": 63519,
+          "missing": 0,
+          "paired": 63519,
+          "q05": 63519,
+          "q20": 63519
+        },
+        "05to6": {
+          "reference": 243681,
+          "missing": 374,
+          "paired": 243307,
+          "q05": 236887,
+          "q20": 238464
+        },
+        "6to10": {
+          "reference": 0,
+          "missing": 0,
+          "paired": 0,
+          "q05": 0,
+          "q20": 0
+        },
+        "gt10": {
+          "reference": 0,
+          "missing": 0,
+          "paired": 0,
+          "q05": 0,
+          "q20": 0
+        }
+      },
+      "g058_h018": {
+        "lt05": {
+          "reference": 61759,
+          "missing": 0,
+          "paired": 61759,
+          "q05": 61759,
+          "q20": 61759
+        },
+        "05to6": {
+          "reference": 240304,
+          "missing": 570,
+          "paired": 239734,
+          "q05": 233503,
+          "q20": 235313
+        },
+        "6to10": {
+          "reference": 5137,
+          "missing": 55,
+          "paired": 5082,
+          "q05": 5047,
+          "q20": 5056
+        },
+        "gt10": {
+          "reference": 0,
+          "missing": 0,
+          "paired": 0,
+          "q05": 0,
+          "q20": 0
+        }
+      },
+      "g059_h018": {
+        "lt05": {
+          "reference": 63014,
+          "missing": 0,
+          "paired": 63014,
+          "q05": 63014,
+          "q20": 63014
+        },
+        "05to6": {
+          "reference": 142429,
+          "missing": 140,
+          "paired": 142289,
+          "q05": 137778,
+          "q20": 139671
+        },
+        "6to10": {
+          "reference": 57696,
+          "missing": 6038,
+          "paired": 51658,
+          "q05": 49607,
+          "q20": 50403
+        },
+        "gt10": {
+          "reference": 44057,
+          "missing": 43852,
+          "paired": 205,
+          "q05": 37,
+          "q20": 37
+        }
+      },
+      "g060_h018": {
+        "lt05": {
+          "reference": 66522,
+          "missing": 0,
+          "paired": 66522,
+          "q05": 66522,
+          "q20": 66522
+        },
+        "05to6": {
+          "reference": 85014,
+          "missing": 75,
+          "paired": 84939,
+          "q05": 81604,
+          "q20": 84685
+        },
+        "6to10": {
+          "reference": 25729,
+          "missing": 2457,
+          "paired": 23272,
+          "q05": 21261,
+          "q20": 22308
+        },
+        "gt10": {
+          "reference": 129932,
+          "missing": 129459,
+          "paired": 473,
+          "q05": 19,
+          "q20": 21
+        }
+      },
+      "g061_h018": {
+        "lt05": {
+          "reference": 68597,
+          "missing": 0,
+          "paired": 68597,
+          "q05": 68597,
+          "q20": 68597
+        },
+        "05to6": {
+          "reference": 81929,
+          "missing": 81,
+          "paired": 81848,
+          "q05": 75287,
+          "q20": 81709
+        },
+        "6to10": {
+          "reference": 19541,
+          "missing": 1683,
+          "paired": 17858,
+          "q05": 15572,
+          "q20": 16906
+        },
+        "gt10": {
+          "reference": 137133,
+          "missing": 135755,
+          "paired": 1378,
+          "q05": 3,
+          "q20": 3
+        }
+      },
+      "g062_h018": {
+        "lt05": {
+          "reference": 69377,
+          "missing": 0,
+          "paired": 69377,
+          "q05": 69377,
+          "q20": 69377
+        },
+        "05to6": {
+          "reference": 154623,
+          "missing": 58,
+          "paired": 154565,
+          "q05": 148094,
+          "q20": 153224
+        },
+        "6to10": {
+          "reference": 8429,
+          "missing": 93,
+          "paired": 8336,
+          "q05": 7346,
+          "q20": 8024
+        },
+        "gt10": {
+          "reference": 74771,
+          "missing": 74704,
+          "paired": 67,
+          "q05": 1,
+          "q20": 1
+        }
+      },
+      "g063_h018": {
+        "lt05": {
+          "reference": 68315,
+          "missing": 0,
+          "paired": 68315,
+          "q05": 68315,
+          "q20": 68315
+        },
+        "05to6": {
+          "reference": 238877,
+          "missing": 64,
+          "paired": 238813,
+          "q05": 236285,
+          "q20": 237562
+        },
+        "6to10": {
+          "reference": 8,
+          "missing": 2,
+          "paired": 6,
+          "q05": 0,
+          "q20": 0
+        },
+        "gt10": {
+          "reference": 0,
+          "missing": 0,
+          "paired": 0,
+          "q05": 0,
+          "q20": 0
+        }
+      },
+      "g064_h018": {
+        "lt05": {
+          "reference": 64681,
+          "missing": 0,
+          "paired": 64681,
+          "q05": 64681,
+          "q20": 64681
+        },
+        "05to6": {
+          "reference": 242519,
+          "missing": 108,
+          "paired": 242411,
+          "q05": 239447,
+          "q20": 240304
+        },
+        "6to10": {
+          "reference": 0,
+          "missing": 0,
+          "paired": 0,
+          "q05": 0,
+          "q20": 0
+        },
+        "gt10": {
+          "reference": 0,
+          "missing": 0,
+          "paired": 0,
+          "q05": 0,
+          "q20": 0
+        }
+      },
+      "g065_h018": {
+        "lt05": {
+          "reference": 62098,
+          "missing": 0,
+          "paired": 62098,
+          "q05": 62098,
+          "q20": 62098
+        },
+        "05to6": {
+          "reference": 245102,
+          "missing": 622,
+          "paired": 244480,
+          "q05": 239391,
+          "q20": 240998
+        },
+        "6to10": {
+          "reference": 0,
+          "missing": 0,
+          "paired": 0,
+          "q05": 0,
+          "q20": 0
+        },
+        "gt10": {
+          "reference": 0,
+          "missing": 0,
+          "paired": 0,
+          "q05": 0,
+          "q20": 0
+        }
+      },
+      "g066_h018": {
+        "lt05": {
+          "reference": 60346,
+          "missing": 0,
+          "paired": 60346,
+          "q05": 60346,
+          "q20": 60346
+        },
+        "05to6": {
+          "reference": 246190,
+          "missing": 665,
+          "paired": 245525,
+          "q05": 239585,
+          "q20": 241608
+        },
+        "6to10": {
+          "reference": 664,
+          "missing": 7,
+          "paired": 657,
+          "q05": 632,
+          "q20": 633
+        },
+        "gt10": {
+          "reference": 0,
+          "missing": 0,
+          "paired": 0,
+          "q05": 0,
+          "q20": 0
+        }
+      },
+      "g067_h018": {
+        "lt05": {
+          "reference": 62681,
+          "missing": 0,
+          "paired": 62681,
+          "q05": 62681,
+          "q20": 62681
+        },
+        "05to6": {
+          "reference": 136706,
+          "missing": 82,
+          "paired": 136624,
+          "q05": 132830,
+          "q20": 134427
+        },
+        "6to10": {
+          "reference": 80151,
+          "missing": 6542,
+          "paired": 73609,
+          "q05": 71485,
+          "q20": 72286
+        },
+        "gt10": {
+          "reference": 27659,
+          "missing": 27405,
+          "paired": 254,
+          "q05": 19,
+          "q20": 21
+        }
+      },
+      "g068_h018": {
+        "lt05": {
+          "reference": 65734,
+          "missing": 0,
+          "paired": 65734,
+          "q05": 65734,
+          "q20": 65734
+        },
+        "05to6": {
+          "reference": 86592,
+          "missing": 111,
+          "paired": 86481,
+          "q05": 83235,
+          "q20": 86207
+        },
+        "6to10": {
+          "reference": 23671,
+          "missing": 2657,
+          "paired": 21014,
+          "q05": 19090,
+          "q20": 20147
+        },
+        "gt10": {
+          "reference": 131202,
+          "missing": 130752,
+          "paired": 450,
+          "q05": 5,
+          "q20": 5
+        }
+      },
+      "g069_h018": {
+        "lt05": {
+          "reference": 68078,
+          "missing": 0,
+          "paired": 68078,
+          "q05": 68078,
+          "q20": 68078
+        },
+        "05to6": {
+          "reference": 84232,
+          "missing": 137,
+          "paired": 84095,
+          "q05": 77301,
+          "q20": 83896
+        },
+        "6to10": {
+          "reference": 26152,
+          "missing": 2897,
+          "paired": 23255,
+          "q05": 20883,
+          "q20": 22198
+        },
+        "gt10": {
+          "reference": 128738,
+          "missing": 127257,
+          "paired": 1481,
+          "q05": 10,
+          "q20": 12
+        }
+      },
+      "g070_h018": {
+        "lt05": {
+          "reference": 68757,
+          "missing": 0,
+          "paired": 68757,
+          "q05": 68757,
+          "q20": 68757
+        },
+        "05to6": {
+          "reference": 148122,
+          "missing": 149,
+          "paired": 147973,
+          "q05": 141349,
+          "q20": 147192
+        },
+        "6to10": {
+          "reference": 11970,
+          "missing": 97,
+          "paired": 11873,
+          "q05": 10861,
+          "q20": 11566
+        },
+        "gt10": {
+          "reference": 78351,
+          "missing": 77741,
+          "paired": 610,
+          "q05": 4,
+          "q20": 4
+        }
+      },
+      "g071_h018": {
+        "lt05": {
+          "reference": 66547,
+          "missing": 0,
+          "paired": 66547,
+          "q05": 66547,
+          "q20": 66547
+        },
+        "05to6": {
+          "reference": 240645,
+          "missing": 35,
+          "paired": 240610,
+          "q05": 237708,
+          "q20": 239651
+        },
+        "6to10": {
+          "reference": 8,
+          "missing": 3,
+          "paired": 5,
+          "q05": 0,
+          "q20": 0
+        },
+        "gt10": {
+          "reference": 0,
+          "missing": 0,
+          "paired": 0,
+          "q05": 0,
+          "q20": 0
+        }
+      },
+      "g072_h018": {
+        "lt05": {
+          "reference": 50736,
+          "missing": 0,
+          "paired": 50736,
+          "q05": 50736,
+          "q20": 50736
+        },
+        "05to6": {
+          "reference": 147909,
+          "missing": 2153,
+          "paired": 145756,
+          "q05": 141133,
+          "q20": 142955
+        },
+        "6to10": {
+          "reference": 36979,
+          "missing": 5735,
+          "paired": 31244,
+          "q05": 29668,
+          "q20": 30775
+        },
+        "gt10": {
+          "reference": 71576,
+          "missing": 71386,
+          "paired": 190,
+          "q05": 29,
+          "q20": 47
+        }
+      },
+      "g073_h018": {
+        "lt05": {
+          "reference": 49641,
+          "missing": 0,
+          "paired": 49641,
+          "q05": 49641,
+          "q20": 49641
+        },
+        "05to6": {
+          "reference": 244002,
+          "missing": 2460,
+          "paired": 241542,
+          "q05": 226985,
+          "q20": 230096
+        },
+        "6to10": {
+          "reference": 13557,
+          "missing": 1627,
+          "paired": 11930,
+          "q05": 11359,
+          "q20": 11470
+        },
+        "gt10": {
+          "reference": 0,
+          "missing": 0,
+          "paired": 0,
+          "q05": 0,
+          "q20": 0
+        }
+      },
+      "g074_h018": {
+        "lt05": {
+          "reference": 49808,
+          "missing": 0,
+          "paired": 49808,
+          "q05": 49808,
+          "q20": 49808
+        },
+        "05to6": {
+          "reference": 257392,
+          "missing": 1200,
+          "paired": 256192,
+          "q05": 244427,
+          "q20": 246851
+        },
+        "6to10": {
+          "reference": 0,
+          "missing": 0,
+          "paired": 0,
+          "q05": 0,
+          "q20": 0
+        },
+        "gt10": {
+          "reference": 0,
+          "missing": 0,
+          "paired": 0,
+          "q05": 0,
+          "q20": 0
+        }
+      },
+      "g075_h018": {
+        "lt05": {
+          "reference": 49927,
+          "missing": 0,
+          "paired": 49927,
+          "q05": 49927,
+          "q20": 49927
+        },
+        "05to6": {
+          "reference": 257273,
+          "missing": 197,
+          "paired": 257076,
+          "q05": 248908,
+          "q20": 250449
+        },
+        "6to10": {
+          "reference": 0,
+          "missing": 0,
+          "paired": 0,
+          "q05": 0,
+          "q20": 0
+        },
+        "gt10": {
+          "reference": 0,
+          "missing": 0,
+          "paired": 0,
+          "q05": 0,
+          "q20": 0
+        }
+      },
+      "g076_h018": {
+        "lt05": {
+          "reference": 50999,
+          "missing": 0,
+          "paired": 50999,
+          "q05": 50999,
+          "q20": 50999
+        },
+        "05to6": {
+          "reference": 256201,
+          "missing": 98,
+          "paired": 256103,
+          "q05": 252004,
+          "q20": 253687
+        },
+        "6to10": {
+          "reference": 0,
+          "missing": 0,
+          "paired": 0,
+          "q05": 0,
+          "q20": 0
+        },
+        "gt10": {
+          "reference": 0,
+          "missing": 0,
+          "paired": 0,
+          "q05": 0,
+          "q20": 0
+        }
+      },
+      "g077_h018": {
+        "lt05": {
+          "reference": 52168,
+          "missing": 0,
+          "paired": 52168,
+          "q05": 52168,
+          "q20": 52168
+        },
+        "05to6": {
+          "reference": 182585,
+          "missing": 134,
+          "paired": 182451,
+          "q05": 179788,
+          "q20": 181958
+        },
+        "6to10": {
+          "reference": 30562,
+          "missing": 1489,
+          "paired": 29073,
+          "q05": 27302,
+          "q20": 28041
+        },
+        "gt10": {
+          "reference": 41885,
+          "missing": 41690,
+          "paired": 195,
+          "q05": 1,
+          "q20": 1
+        }
+      },
+      "g078_h018": {
+        "lt05": {
+          "reference": 54164,
+          "missing": 0,
+          "paired": 54164,
+          "q05": 54164,
+          "q20": 54164
+        },
+        "05to6": {
+          "reference": 101766,
+          "missing": 66,
+          "paired": 101700,
+          "q05": 99165,
+          "q20": 101269
+        },
+        "6to10": {
+          "reference": 38858,
+          "missing": 2041,
+          "paired": 36817,
+          "q05": 33771,
+          "q20": 35396
+        },
+        "gt10": {
+          "reference": 112412,
+          "missing": 110804,
+          "paired": 1608,
+          "q05": 1,
+          "q20": 2
+        }
+      },
+      "g079_h018": {
+        "lt05": {
+          "reference": 53677,
+          "missing": 0,
+          "paired": 53677,
+          "q05": 53677,
+          "q20": 53677
+        },
+        "05to6": {
+          "reference": 98430,
+          "missing": 128,
+          "paired": 98302,
+          "q05": 96145,
+          "q20": 98164
+        },
+        "6to10": {
+          "reference": 34777,
+          "missing": 4877,
+          "paired": 29900,
+          "q05": 27671,
+          "q20": 29231
+        },
+        "gt10": {
+          "reference": 120316,
+          "missing": 118524,
+          "paired": 1792,
+          "q05": 59,
+          "q20": 59
+        }
+      },
+      "g080_h018": {
+        "lt05": {
+          "reference": 55356,
+          "missing": 0,
+          "paired": 55356,
+          "q05": 55356,
+          "q20": 55356
+        },
+        "05to6": {
+          "reference": 130134,
+          "missing": 1193,
+          "paired": 128941,
+          "q05": 125668,
+          "q20": 127460
+        },
+        "6to10": {
+          "reference": 40989,
+          "missing": 5292,
+          "paired": 35697,
+          "q05": 33836,
+          "q20": 35061
+        },
+        "gt10": {
+          "reference": 80721,
+          "missing": 80481,
+          "paired": 240,
+          "q05": 68,
+          "q20": 80
+        }
+      },
+      "g081_h018": {
+        "lt05": {
+          "reference": 52327,
+          "missing": 0,
+          "paired": 52327,
+          "q05": 52327,
+          "q20": 52327
+        },
+        "05to6": {
+          "reference": 202111,
+          "missing": 916,
+          "paired": 201195,
+          "q05": 191976,
+          "q20": 194474
+        },
+        "6to10": {
+          "reference": 52752,
+          "missing": 4520,
+          "paired": 48232,
+          "q05": 46588,
+          "q20": 47015
+        },
+        "gt10": {
+          "reference": 10,
+          "missing": 6,
+          "paired": 4,
+          "q05": 0,
+          "q20": 0
+        }
+      },
+      "g082_h018": {
+        "lt05": {
+          "reference": 51556,
+          "missing": 0,
+          "paired": 51556,
+          "q05": 51556,
+          "q20": 51556
+        },
+        "05to6": {
+          "reference": 255644,
+          "missing": 1396,
+          "paired": 254248,
+          "q05": 245112,
+          "q20": 247265
+        },
+        "6to10": {
+          "reference": 0,
+          "missing": 0,
+          "paired": 0,
+          "q05": 0,
+          "q20": 0
+        },
+        "gt10": {
+          "reference": 0,
+          "missing": 0,
+          "paired": 0,
+          "q05": 0,
+          "q20": 0
+        }
+      },
+      "g083_h018": {
+        "lt05": {
+          "reference": 51182,
+          "missing": 0,
+          "paired": 51182,
+          "q05": 51182,
+          "q20": 51182
+        },
+        "05to6": {
+          "reference": 256018,
+          "missing": 296,
+          "paired": 255722,
+          "q05": 250167,
+          "q20": 251511
+        },
+        "6to10": {
+          "reference": 0,
+          "missing": 0,
+          "paired": 0,
+          "q05": 0,
+          "q20": 0
+        },
+        "gt10": {
+          "reference": 0,
+          "missing": 0,
+          "paired": 0,
+          "q05": 0,
+          "q20": 0
+        }
+      },
+      "g084_h018": {
+        "lt05": {
+          "reference": 52987,
+          "missing": 0,
+          "paired": 52987,
+          "q05": 52987,
+          "q20": 52987
+        },
+        "05to6": {
+          "reference": 254213,
+          "missing": 108,
+          "paired": 254105,
+          "q05": 251062,
+          "q20": 252668
+        },
+        "6to10": {
+          "reference": 0,
+          "missing": 0,
+          "paired": 0,
+          "q05": 0,
+          "q20": 0
+        },
+        "gt10": {
+          "reference": 0,
+          "missing": 0,
+          "paired": 0,
+          "q05": 0,
+          "q20": 0
+        }
+      },
+      "g085_h018": {
+        "lt05": {
+          "reference": 56067,
+          "missing": 0,
+          "paired": 56067,
+          "q05": 56067,
+          "q20": 56067
+        },
+        "05to6": {
+          "reference": 179325,
+          "missing": 195,
+          "paired": 179130,
+          "q05": 176184,
+          "q20": 178187
+        },
+        "6to10": {
+          "reference": 29857,
+          "missing": 1534,
+          "paired": 28323,
+          "q05": 26576,
+          "q20": 27345
+        },
+        "gt10": {
+          "reference": 41951,
+          "missing": 41741,
+          "paired": 210,
+          "q05": 1,
+          "q20": 2
+        }
+      },
+      "g086_h018": {
+        "lt05": {
+          "reference": 58014,
+          "missing": 0,
+          "paired": 58014,
+          "q05": 58014,
+          "q20": 58014
+        },
+        "05to6": {
+          "reference": 103969,
+          "missing": 205,
+          "paired": 103764,
+          "q05": 100945,
+          "q20": 103138
+        },
+        "6to10": {
+          "reference": 35377,
+          "missing": 2023,
+          "paired": 33354,
+          "q05": 30559,
+          "q20": 31849
+        },
+        "gt10": {
+          "reference": 109840,
+          "missing": 107976,
+          "paired": 1864,
+          "q05": 1,
+          "q20": 1
+        }
+      },
+      "g087_h018": {
+        "lt05": {
+          "reference": 58679,
+          "missing": 0,
+          "paired": 58679,
+          "q05": 58679,
+          "q20": 58679
+        },
+        "05to6": {
+          "reference": 96881,
+          "missing": 175,
+          "paired": 96706,
+          "q05": 94228,
+          "q20": 96486
+        },
+        "6to10": {
+          "reference": 36880,
+          "missing": 4795,
+          "paired": 32085,
+          "q05": 29800,
+          "q20": 31298
+        },
+        "gt10": {
+          "reference": 114760,
+          "missing": 112756,
+          "paired": 2004,
+          "q05": 93,
+          "q20": 93
+        }
+      },
+      "g088_h018": {
+        "lt05": {
+          "reference": 58820,
+          "missing": 0,
+          "paired": 58820,
+          "q05": 58820,
+          "q20": 58820
+        },
+        "05to6": {
+          "reference": 115643,
+          "missing": 784,
+          "paired": 114859,
+          "q05": 111211,
+          "q20": 113424
+        },
+        "6to10": {
+          "reference": 45718,
+          "missing": 4053,
+          "paired": 41665,
+          "q05": 39798,
+          "q20": 41064
+        },
+        "gt10": {
+          "reference": 87019,
+          "missing": 86790,
+          "paired": 229,
+          "q05": 14,
+          "q20": 58
+        }
+      },
+      "g089_h018": {
+        "lt05": {
+          "reference": 56548,
+          "missing": 0,
+          "paired": 56548,
+          "q05": 56548,
+          "q20": 56548
+        },
+        "05to6": {
+          "reference": 177674,
+          "missing": 671,
+          "paired": 177003,
+          "q05": 170658,
+          "q20": 172664
+        },
+        "6to10": {
+          "reference": 72972,
+          "missing": 7514,
+          "paired": 65458,
+          "q05": 63204,
+          "q20": 64011
+        },
+        "gt10": {
+          "reference": 6,
+          "missing": 4,
+          "paired": 2,
+          "q05": 0,
+          "q20": 0
+        }
+      },
+      "g090_h018": {
+        "lt05": {
+          "reference": 53900,
+          "missing": 0,
+          "paired": 53900,
+          "q05": 53900,
+          "q20": 53900
+        },
+        "05to6": {
+          "reference": 253300,
+          "missing": 1142,
+          "paired": 252158,
+          "q05": 244370,
+          "q20": 246118
+        },
+        "6to10": {
+          "reference": 0,
+          "missing": 0,
+          "paired": 0,
+          "q05": 0,
+          "q20": 0
+        },
+        "gt10": {
+          "reference": 0,
+          "missing": 0,
+          "paired": 0,
+          "q05": 0,
+          "q20": 0
+        }
+      },
+      "g091_h018": {
+        "lt05": {
+          "reference": 53909,
+          "missing": 0,
+          "paired": 53909,
+          "q05": 53909,
+          "q20": 53909
+        },
+        "05to6": {
+          "reference": 253291,
+          "missing": 203,
+          "paired": 253088,
+          "q05": 248686,
+          "q20": 249917
+        },
+        "6to10": {
+          "reference": 0,
+          "missing": 0,
+          "paired": 0,
+          "q05": 0,
+          "q20": 0
+        },
+        "gt10": {
+          "reference": 0,
+          "missing": 0,
+          "paired": 0,
+          "q05": 0,
+          "q20": 0
+        }
+      },
+      "g092_h018": {
+        "lt05": {
+          "reference": 56492,
+          "missing": 0,
+          "paired": 56492,
+          "q05": 56492,
+          "q20": 56492
+        },
+        "05to6": {
+          "reference": 250708,
+          "missing": 273,
+          "paired": 250435,
+          "q05": 248033,
+          "q20": 249784
+        },
+        "6to10": {
+          "reference": 0,
+          "missing": 0,
+          "paired": 0,
+          "q05": 0,
+          "q20": 0
+        },
+        "gt10": {
+          "reference": 0,
+          "missing": 0,
+          "paired": 0,
+          "q05": 0,
+          "q20": 0
+        }
+      },
+      "g093_h018": {
+        "lt05": {
+          "reference": 59739,
+          "missing": 0,
+          "paired": 59739,
+          "q05": 59739,
+          "q20": 59739
+        },
+        "05to6": {
+          "reference": 175747,
+          "missing": 253,
+          "paired": 175494,
+          "q05": 172085,
+          "q20": 174043
+        },
+        "6to10": {
+          "reference": 29583,
+          "missing": 1565,
+          "paired": 28018,
+          "q05": 26383,
+          "q20": 27089
+        },
+        "gt10": {
+          "reference": 42131,
+          "missing": 41939,
+          "paired": 192,
+          "q05": 0,
+          "q20": 0
+        }
+      },
+      "g094_h018": {
+        "lt05": {
+          "reference": 63880,
+          "missing": 0,
+          "paired": 63880,
+          "q05": 63880,
+          "q20": 63880
+        },
+        "05to6": {
+          "reference": 105907,
+          "missing": 596,
+          "paired": 105311,
+          "q05": 101965,
+          "q20": 104373
+        },
+        "6to10": {
+          "reference": 29718,
+          "missing": 1863,
+          "paired": 27855,
+          "q05": 25415,
+          "q20": 26528
+        },
+        "gt10": {
+          "reference": 107695,
+          "missing": 105823,
+          "paired": 1872,
+          "q05": 1,
+          "q20": 2
+        }
+      },
+      "g095_h018": {
+        "lt05": {
+          "reference": 62051,
+          "missing": 0,
+          "paired": 62051,
+          "q05": 62051,
+          "q20": 62051
+        },
+        "05to6": {
+          "reference": 97610,
+          "missing": 363,
+          "paired": 97247,
+          "q05": 94317,
+          "q20": 96806
+        },
+        "6to10": {
+          "reference": 39616,
+          "missing": 5090,
+          "paired": 34526,
+          "q05": 32568,
+          "q20": 33876
+        },
+        "gt10": {
+          "reference": 107923,
+          "missing": 105969,
+          "paired": 1954,
+          "q05": 20,
+          "q20": 28
+        }
+      }
+    }
+  },
+  "sample_origins": {
+    "confirm0_04_h018": {
+      "nearest_geometrically_admissible": "g008_h018",
+      "sealed_M90_rank_one": "g047_h018",
+      "ray_probe_only": true
+    },
+    "confirm1_04_h018": {
+      "nearest_geometrically_admissible": "g034_h018",
+      "sealed_M90_rank_one": "g037_h018",
+      "ray_probe_only": true
+    },
+    "confirm2_04_h018": {
+      "nearest_geometrically_admissible": "g060_h018",
+      "sealed_M90_rank_one": "g091_h018",
+      "ray_probe_only": true
+    },
+    "confirm3_04_h018": {
+      "nearest_geometrically_admissible": "g086_h018",
+      "sealed_M90_rank_one": "g037_h018",
+      "ray_probe_only": true
+    }
+  },
+  "sample_rows": {
+    "confirm0_04_h018": {
+      "camera": {
+        "W_sparse_m": {
+          "mask_difference": 0,
+          "absolute_m": {
+            "n": 2156,
+            "p50": 0.0,
+            "p95": 0.0,
+            "maximum": 0.0,
+            "mean": 0.0
+          }
+        },
+        "A_full_m": {
+          "mask_difference": 0,
+          "absolute_m": {
+            "n": 222560,
+            "p50": 5.960464477539063e-08,
+            "p95": 9.5367431640625e-07,
+            "maximum": 0.0076563358306884766,
+            "mean": 3.2812590688990895e-07
+          }
+        }
+      },
+      "depth_agree05": 216745,
+      "color_negative_controls": {
+        "identity": {
+          "n": 650235,
+          "p50": 3.0,
+          "p95": 15.0,
+          "maximum": 165.0,
+          "mean": 4.430691980591632
+        },
+        "row_flip": {
+          "n": 650235,
+          "p50": 70.0,
+          "p95": 183.0,
+          "maximum": 243.0,
+          "mean": 85.01183418302614
+        },
+        "column_flip": {
+          "n": 650235,
+          "p50": 16.0,
+          "p95": 118.0,
+          "maximum": 254.0,
+          "mean": 31.771036625220113
+        },
+        "RB_swap": {
+          "n": 650235,
+          "p50": 31.0,
+          "p95": 61.0,
+          "maximum": 192.0,
+          "mean": 27.484391027859157
+        }
+      },
+      "predicted_from_source_photo": {
+        "n": 4695,
+        "p50": 0.0,
+        "p95": 1.0,
+        "maximum": 1.0,
+        "mean": 0.0670926517571885
+      },
+      "atlas_fallback_pixels_sparse": 23,
+      "tex_pixels_sparse": 1565,
+      "far_clip": {
+        "all_missing": 84640,
+        "beyond10_missing": 75331,
+        "beyond10_correct_uncapped": 53076,
+        "beyond10_any_uncapped": 53368
+      },
+      "pose_yaw_deg": 0.0,
+      "c2w": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          -4.761666857401529
+        ],
+        [
+          -1.0,
+          0.0,
+          0.0,
+          -20.250000381469725
+        ],
+        [
+          0.0,
+          -1.0,
+          0.0,
+          0.18
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "confirm0_09_h018": {
+      "camera": {
+        "W_sparse_m": {
+          "mask_difference": 0,
+          "absolute_m": {
+            "n": 2156,
+            "p50": 0.0,
+            "p95": 0.0,
+            "maximum": 0.0,
+            "mean": 0.0
+          }
+        },
+        "A_full_m": {
+          "mask_difference": 0,
+          "absolute_m": {
+            "n": 248616,
+            "p50": 0.0,
+            "p95": 9.5367431640625e-07,
+            "maximum": 0.00010013580322265625,
+            "mean": 1.5107582385098794e-07
+          }
+        }
+      },
+      "depth_agree05": 243332,
+      "color_negative_controls": {
+        "identity": {
+          "n": 729996,
+          "p50": 3.0,
+          "p95": 18.0,
+          "maximum": 170.0,
+          "mean": 5.373143140510359
+        },
+        "row_flip": {
+          "n": 729996,
+          "p50": 78.0,
+          "p95": 207.0,
+          "maximum": 244.0,
+          "mean": 89.06603186866778
+        },
+        "column_flip": {
+          "n": 729996,
+          "p50": 23.0,
+          "p95": 124.0,
+          "maximum": 254.0,
+          "mean": 37.84206214828574
+        },
+        "RB_swap": {
+          "n": 729996,
+          "p50": 31.0,
+          "p95": 63.0,
+          "maximum": 205.0,
+          "mean": 29.365222549164653
+        }
+      },
+      "predicted_from_source_photo": {
+        "n": 5208,
+        "p50": 0.0,
+        "p95": 1.0,
+        "maximum": 2.0,
+        "mean": 0.0748847926267281
+      },
+      "atlas_fallback_pixels_sparse": 35,
+      "tex_pixels_sparse": 1736,
+      "far_clip": {
+        "all_missing": 58584,
+        "beyond10_missing": 46195,
+        "beyond10_correct_uncapped": 31743,
+        "beyond10_any_uncapped": 31864
+      },
+      "pose_yaw_deg": 0.0,
+      "c2w": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          -4.095000190734863
+        ],
+        [
+          -1.0,
+          0.0,
+          0.0,
+          -20.250000381469725
+        ],
+        [
+          0.0,
+          -1.0,
+          0.0,
+          0.18
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "confirm1_04_h018": {
+      "camera": {
+        "W_sparse_m": {
+          "mask_difference": 0,
+          "absolute_m": {
+            "n": 2155,
+            "p50": 0.0,
+            "p95": 0.0,
+            "maximum": 0.0,
+            "mean": 0.0
+          }
+        },
+        "A_full_m": {
+          "mask_difference": 0,
+          "absolute_m": {
+            "n": 223373,
+            "p50": 3.2782554626464844e-07,
+            "p95": 1.9073486328125e-06,
+            "maximum": 9.584426879882812e-05,
+            "mean": 5.366810000850819e-07
+          }
+        }
+      },
+      "depth_agree05": 216027,
+      "color_negative_controls": {
+        "identity": {
+          "n": 648081,
+          "p50": 2.0,
+          "p95": 18.0,
+          "maximum": 195.0,
+          "mean": 4.859960406183795
+        },
+        "row_flip": {
+          "n": 648081,
+          "p50": 47.0,
+          "p95": 140.0,
+          "maximum": 208.0,
+          "mean": 64.08173978252718
+        },
+        "column_flip": {
+          "n": 648081,
+          "p50": 10.0,
+          "p95": 160.0,
+          "maximum": 235.0,
+          "mean": 42.27236718866932
+        },
+        "RB_swap": {
+          "n": 648081,
+          "p50": 25.0,
+          "p95": 52.0,
+          "maximum": 195.0,
+          "mean": 22.71973719334466
+        }
+      },
+      "predicted_from_source_photo": {
+        "n": 4719,
+        "p50": 0.0,
+        "p95": 1.0,
+        "maximum": 1.0,
+        "mean": 0.07480398389489298
+      },
+      "atlas_fallback_pixels_sparse": 11,
+      "tex_pixels_sparse": 1573,
+      "far_clip": {
+        "all_missing": 83801,
+        "beyond10_missing": 82936,
+        "beyond10_correct_uncapped": 36189,
+        "beyond10_any_uncapped": 36911
+      },
+      "pose_yaw_deg": 90.0,
+      "c2w": [
+        [
+          1.0,
+          0.0,
+          6.123233995736766e-17,
+          3.7499998092651374
+        ],
+        [
+          -6.123233995736766e-17,
+          0.0,
+          1.0,
+          -20.261667048136392
+        ],
+        [
+          0.0,
+          -1.0,
+          0.0,
+          0.18
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "confirm1_09_h018": {
+      "camera": {
+        "W_sparse_m": {
+          "mask_difference": 0,
+          "absolute_m": {
+            "n": 2156,
+            "p50": 0.0,
+            "p95": 0.0,
+            "maximum": 0.0,
+            "mean": 0.0
+          }
+        },
+        "A_full_m": {
+          "mask_difference": 0,
+          "absolute_m": {
+            "n": 219548,
+            "p50": 2.384185791015625e-07,
+            "p95": 1.9073486328125e-06,
+            "maximum": 0.00011491775512695312,
+            "mean": 4.822521191272244e-07
+          }
+        }
+      },
+      "depth_agree05": 213375,
+      "color_negative_controls": {
+        "identity": {
+          "n": 640125,
+          "p50": 2.0,
+          "p95": 18.0,
+          "maximum": 200.0,
+          "mean": 4.558044132005468
+        },
+        "row_flip": {
+          "n": 640125,
+          "p50": 54.0,
+          "p95": 173.0,
+          "maximum": 210.0,
+          "mean": 73.14418902558094
+        },
+        "column_flip": {
+          "n": 640125,
+          "p50": 32.0,
+          "p95": 161.0,
+          "maximum": 237.0,
+          "mean": 51.351746924428824
+        },
+        "RB_swap": {
+          "n": 640125,
+          "p50": 28.0,
+          "p95": 54.0,
+          "maximum": 200.0,
+          "mean": 27.582375317320835
+        }
+      },
+      "predicted_from_source_photo": {
+        "n": 4662,
+        "p50": 0.0,
+        "p95": 1.0,
+        "maximum": 2.0,
+        "mean": 0.08322608322608323
+      },
+      "atlas_fallback_pixels_sparse": 2,
+      "tex_pixels_sparse": 1554,
+      "far_clip": {
+        "all_missing": 87625,
+        "beyond10_missing": 87022,
+        "beyond10_correct_uncapped": 39965,
+        "beyond10_any_uncapped": 40880
+      },
+      "pose_yaw_deg": 90.0,
+      "c2w": [
+        [
+          1.0,
+          0.0,
+          6.123233995736766e-17,
+          3.7499998092651374
+        ],
+        [
+          -6.123233995736766e-17,
+          0.0,
+          1.0,
+          -19.595000381469724
+        ],
+        [
+          0.0,
+          -1.0,
+          0.0,
+          0.18
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "confirm2_04_h018": {
+      "camera": {
+        "W_sparse_m": {
+          "mask_difference": 0,
+          "absolute_m": {
+            "n": 2156,
+            "p50": 0.0,
+            "p95": 0.0,
+            "maximum": 0.0,
+            "mean": 0.0
+          }
+        },
+        "A_full_m": {
+          "mask_difference": 0,
+          "absolute_m": {
+            "n": 190552,
+            "p50": 2.9802322387695312e-08,
+            "p95": 9.5367431640625e-07,
+            "maximum": 0.028607606887817383,
+            "mean": 3.822430301170243e-07
+          }
+        }
+      },
+      "depth_agree05": 185046,
+      "color_negative_controls": {
+        "identity": {
+          "n": 555138,
+          "p50": 2.0,
+          "p95": 15.0,
+          "maximum": 180.0,
+          "mean": 4.085821903742853
+        },
+        "row_flip": {
+          "n": 555138,
+          "p50": 96.0,
+          "p95": 127.0,
+          "maximum": 216.0,
+          "mean": 80.54137169496593
+        },
+        "column_flip": {
+          "n": 555138,
+          "p50": 23.0,
+          "p95": 188.0,
+          "maximum": 255.0,
+          "mean": 47.62611638907803
+        },
+        "RB_swap": {
+          "n": 555138,
+          "p50": 5.0,
+          "p95": 26.0,
+          "maximum": 173.0,
+          "mean": 8.450513205725423
+        }
+      },
+      "predicted_from_source_photo": {
+        "n": 4038,
+        "p50": 0.0,
+        "p95": 1.0,
+        "maximum": 1.0,
+        "mean": 0.056215948489351165
+      },
+      "atlas_fallback_pixels_sparse": 8,
+      "tex_pixels_sparse": 1346,
+      "far_clip": {
+        "all_missing": 116644,
+        "beyond10_missing": 114881,
+        "beyond10_correct_uncapped": 77465,
+        "beyond10_any_uncapped": 78541
+      },
+      "pose_yaw_deg": 180.0,
+      "c2w": [
+        [
+          1.2246467991473532e-16,
+          0.0,
+          -1.0,
+          3.7616664759318037
+        ],
+        [
+          1.0,
+          0.0,
+          1.2246467991473532e-16,
+          -8.250000381469725
+        ],
+        [
+          0.0,
+          -1.0,
+          0.0,
+          0.18
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "confirm2_09_h018": {
+      "camera": {
+        "W_sparse_m": {
+          "mask_difference": 0,
+          "absolute_m": {
+            "n": 2156,
+            "p50": 0.0,
+            "p95": 0.0,
+            "maximum": 0.0,
+            "mean": 0.0
+          }
+        },
+        "A_full_m": {
+          "mask_difference": 0,
+          "absolute_m": {
+            "n": 192057,
+            "p50": 2.9802322387695312e-08,
+            "p95": 9.5367431640625e-07,
+            "maximum": 1.8596649169921875e-05,
+            "mean": 1.664789692767954e-07
+          }
+        }
+      },
+      "depth_agree05": 186120,
+      "color_negative_controls": {
+        "identity": {
+          "n": 558360,
+          "p50": 2.0,
+          "p95": 13.0,
+          "maximum": 150.0,
+          "mean": 3.8319829500680567
+        },
+        "row_flip": {
+          "n": 558360,
+          "p50": 102.0,
+          "p95": 165.0,
+          "maximum": 207.0,
+          "mean": 83.55382548893188
+        },
+        "column_flip": {
+          "n": 558360,
+          "p50": 17.0,
+          "p95": 146.0,
+          "maximum": 255.0,
+          "mean": 39.842630202736586
+        },
+        "RB_swap": {
+          "n": 558360,
+          "p50": 7.0,
+          "p95": 27.0,
+          "maximum": 160.0,
+          "mean": 9.402557489791532
+        }
+      },
+      "predicted_from_source_photo": {
+        "n": 4041,
+        "p50": 0.0,
+        "p95": 1.0,
+        "maximum": 1.0,
+        "mean": 0.05939123979213066
+      },
+      "atlas_fallback_pixels_sparse": 4,
+      "tex_pixels_sparse": 1347,
+      "far_clip": {
+        "all_missing": 115141,
+        "beyond10_missing": 114054,
+        "beyond10_correct_uncapped": 80937,
+        "beyond10_any_uncapped": 81661
+      },
+      "pose_yaw_deg": 180.0,
+      "c2w": [
+        [
+          1.2246467991473532e-16,
+          0.0,
+          -1.0,
+          3.094999809265137
+        ],
+        [
+          1.0,
+          0.0,
+          1.2246467991473532e-16,
+          -8.250000381469725
+        ],
+        [
+          0.0,
+          -1.0,
+          0.0,
+          0.18
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "confirm3_04_h018": {
+      "camera": {
+        "W_sparse_m": {
+          "mask_difference": 0,
+          "absolute_m": {
+            "n": 2156,
+            "p50": 0.0,
+            "p95": 0.0,
+            "maximum": 0.0,
+            "mean": 0.0
+          }
+        },
+        "A_full_m": {
+          "mask_difference": 0,
+          "absolute_m": {
+            "n": 215548,
+            "p50": 0.0,
+            "p95": 9.5367431640625e-07,
+            "maximum": 6.914138793945312e-05,
+            "mean": 1.2634670554234617e-07
+          }
+        }
+      },
+      "depth_agree05": 207177,
+      "color_negative_controls": {
+        "identity": {
+          "n": 621531,
+          "p50": 2.0,
+          "p95": 16.0,
+          "maximum": 149.0,
+          "mean": 3.8664797089767045
+        },
+        "row_flip": {
+          "n": 621531,
+          "p50": 62.0,
+          "p95": 113.0,
+          "maximum": 193.0,
+          "mean": 64.53005562071723
+        },
+        "column_flip": {
+          "n": 621531,
+          "p50": 7.0,
+          "p95": 116.0,
+          "maximum": 254.0,
+          "mean": 27.824200241017746
+        },
+        "RB_swap": {
+          "n": 621531,
+          "p50": 7.0,
+          "p95": 36.0,
+          "maximum": 164.0,
+          "mean": 9.976646378056767
+        }
+      },
+      "predicted_from_source_photo": {
+        "n": 4575,
+        "p50": 0.0,
+        "p95": 1.0,
+        "maximum": 3.0,
+        "mean": 0.06491803278688525
+      },
+      "atlas_fallback_pixels_sparse": 24,
+      "tex_pixels_sparse": 1525,
+      "far_clip": {
+        "all_missing": 91652,
+        "beyond10_missing": 89758,
+        "beyond10_correct_uncapped": 39779,
+        "beyond10_any_uncapped": 40729
+      },
+      "pose_yaw_deg": 270.0,
+      "c2w": [
+        [
+          -1.0,
+          0.0,
+          -1.8369701987210297e-16,
+          -4.750000190734863
+        ],
+        [
+          1.8369701987210297e-16,
+          0.0,
+          -1.0,
+          -8.238333714803058
+        ],
+        [
+          0.0,
+          -1.0,
+          0.0,
+          0.18
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "confirm3_09_h018": {
+      "camera": {
+        "W_sparse_m": {
+          "mask_difference": 0,
+          "absolute_m": {
+            "n": 2156,
+            "p50": 0.0,
+            "p95": 0.0,
+            "maximum": 0.0,
+            "mean": 0.0
+          }
+        },
+        "A_full_m": {
+          "mask_difference": 0,
+          "absolute_m": {
+            "n": 213513,
+            "p50": 1.1920928955078125e-07,
+            "p95": 1.1920928955078125e-06,
+            "maximum": 1.9344844818115234,
+            "mean": 9.379277798871044e-06
+          }
+        }
+      },
+      "depth_agree05": 205050,
+      "color_negative_controls": {
+        "identity": {
+          "n": 615150,
+          "p50": 2.0,
+          "p95": 18.0,
+          "maximum": 144.0,
+          "mean": 4.823551979192067
+        },
+        "row_flip": {
+          "n": 615150,
+          "p50": 66.0,
+          "p95": 145.0,
+          "maximum": 203.0,
+          "mean": 67.88212793627571
+        },
+        "column_flip": {
+          "n": 615150,
+          "p50": 16.0,
+          "p95": 117.0,
+          "maximum": 255.0,
+          "mean": 32.16501503698285
+        },
+        "RB_swap": {
+          "n": 615150,
+          "p50": 7.0,
+          "p95": 37.0,
+          "maximum": 179.0,
+          "mean": 11.077902950499878
+        }
+      },
+      "predicted_from_source_photo": {
+        "n": 4539,
+        "p50": 0.0,
+        "p95": 1.0,
+        "maximum": 2.0,
+        "mean": 0.07865168539325842
+      },
+      "atlas_fallback_pixels_sparse": 26,
+      "tex_pixels_sparse": 1513,
+      "far_clip": {
+        "all_missing": 93687,
+        "beyond10_missing": 91990,
+        "beyond10_correct_uncapped": 42892,
+        "beyond10_any_uncapped": 43983
+      },
+      "pose_yaw_deg": 270.0,
+      "c2w": [
+        [
+          -1.0,
+          0.0,
+          -1.8369701987210297e-16,
+          -4.750000190734863
+        ],
+        [
+          1.8369701987210297e-16,
+          0.0,
+          -1.0,
+          -8.905000381469725
+        ],
+        [
+          0.0,
+          -1.0,
+          0.0,
+          0.18
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "g008_h018": {
+      "camera": {
+        "W_sparse_m": {
+          "mask_difference": 0,
+          "absolute_m": {
+            "n": 2156,
+            "p50": 0.0,
+            "p95": 9.5367431640625e-07,
+            "maximum": 3.814697265625e-06,
+            "mean": 1.7685107422948931e-07
+          }
+        },
+        "A_full_m": {
+          "mask_difference": 0,
+          "absolute_m": {
+            "n": 176199,
+            "p50": 5.960464477539063e-08,
+            "p95": 9.5367431640625e-07,
+            "maximum": 4.00543212890625e-05,
+            "mean": 2.48766752974916e-07
+          }
+        }
+      },
+      "depth_agree05": 171151,
+      "color_negative_controls": {
+        "identity": {
+          "n": 513453,
+          "p50": 3.0,
+          "p95": 14.0,
+          "maximum": 185.0,
+          "mean": 4.256656402825575
+        },
+        "row_flip": {
+          "n": 513453,
+          "p50": 136.0,
+          "p95": 189.0,
+          "maximum": 241.0,
+          "mean": 122.53105737039223
+        },
+        "column_flip": {
+          "n": 513453,
+          "p50": 11.0,
+          "p95": 122.0,
+          "maximum": 254.0,
+          "mean": 30.14968653411315
+        },
+        "RB_swap": {
+          "n": 513453,
+          "p50": 32.0,
+          "p95": 59.0,
+          "maximum": 185.0,
+          "mean": 27.77448568807661
+        }
+      },
+      "predicted_from_source_photo": {
+        "n": 3753,
+        "p50": 0.0,
+        "p95": 1.0,
+        "maximum": 1.0,
+        "mean": 0.05622168931521449
+      },
+      "atlas_fallback_pixels_sparse": 15,
+      "tex_pixels_sparse": 1251,
+      "far_clip": {
+        "all_missing": 131001,
+        "beyond10_missing": 128897,
+        "beyond10_correct_uncapped": 88185,
+        "beyond10_any_uncapped": 88568
+      },
+      "pose_yaw_deg": 11.25,
+      "c2w": [
+        [
+          0.19509032201612825,
+          0.0,
+          0.9807852804032304,
+          -4.696057000312685
+        ],
+        [
+          -0.9807852804032304,
+          0.0,
+          0.19509032201612825,
+          -19.989270413758838
+        ],
+        [
+          0.0,
+          -1.0,
+          0.0,
+          0.18
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "g034_h018": {
+      "camera": {
+        "W_sparse_m": {
+          "mask_difference": 0,
+          "absolute_m": {
+            "n": 2156,
+            "p50": 0.0,
+            "p95": 1.9073486328125e-06,
+            "maximum": 3.814697265625e-06,
+            "mean": 1.8109471966454294e-07
+          }
+        },
+        "A_full_m": {
+          "mask_difference": 0,
+          "absolute_m": {
+            "n": 202087,
+            "p50": 1.1920928955078125e-07,
+            "p95": 1.430511474609375e-06,
+            "maximum": 6.663799285888672e-05,
+            "mean": 3.3409696698072366e-07
+          }
+        }
+      },
+      "depth_agree05": 193028,
+      "color_negative_controls": {
+        "identity": {
+          "n": 579084,
+          "p50": 2.0,
+          "p95": 16.0,
+          "maximum": 155.0,
+          "mean": 4.427644348660989
+        },
+        "row_flip": {
+          "n": 579084,
+          "p50": 96.0,
+          "p95": 159.0,
+          "maximum": 216.0,
+          "mean": 80.58109358918568
+        },
+        "column_flip": {
+          "n": 579084,
+          "p50": 16.0,
+          "p95": 143.0,
+          "maximum": 248.0,
+          "mean": 36.01200171305027
+        },
+        "RB_swap": {
+          "n": 579084,
+          "p50": 28.0,
+          "p95": 56.0,
+          "maximum": 172.0,
+          "mean": 25.359833806494393
+        }
+      },
+      "predicted_from_source_photo": {
+        "n": 4314,
+        "p50": 0.0,
+        "p95": 1.0,
+        "maximum": 1.0,
+        "mean": 0.061891515994436715
+      },
+      "atlas_fallback_pixels_sparse": 12,
+      "tex_pixels_sparse": 1438,
+      "far_clip": {
+        "all_missing": 105087,
+        "beyond10_missing": 104101,
+        "beyond10_correct_uncapped": 46044,
+        "beyond10_any_uncapped": 46915
+      },
+      "pose_yaw_deg": 101.25,
+      "c2w": [
+        [
+          0.9807852804032304,
+          0.0,
+          -0.1950903220161282,
+          3.4892698415542505
+        ],
+        [
+          0.1950903220161282,
+          0.0,
+          0.9807852804032304,
+          -20.196057191047547
+        ],
+        [
+          0.0,
+          -1.0,
+          0.0,
+          0.18
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "g037_h018": {
+      "camera": {
+        "W_sparse_m": {
+          "mask_difference": 0,
+          "absolute_m": {
+            "n": 2156,
+            "p50": 0.0,
+            "p95": 4.76837158203125e-07,
+            "maximum": 2.384185791015625e-06,
+            "mean": 7.053861139638684e-08
+          }
+        },
+        "A_full_m": {
+          "mask_difference": 0,
+          "absolute_m": {
+            "n": 299925,
+            "p50": 5.960464477539063e-08,
+            "p95": 2.1457672119140625e-06,
+            "maximum": 0.03366446495056152,
+            "mean": 5.671238909599197e-07
+          }
+        }
+      },
+      "depth_agree05": 289691,
+      "color_negative_controls": {
+        "identity": {
+          "n": 869073,
+          "p50": 3.0,
+          "p95": 18.0,
+          "maximum": 167.0,
+          "mean": 5.658372771907538
+        },
+        "row_flip": {
+          "n": 869073,
+          "p50": 35.0,
+          "p95": 112.0,
+          "maximum": 215.0,
+          "mean": 42.393772444892434
+        },
+        "column_flip": {
+          "n": 869073,
+          "p50": 19.0,
+          "p95": 120.0,
+          "maximum": 253.0,
+          "mean": 35.890257780416604
+        },
+        "RB_swap": {
+          "n": 869073,
+          "p50": 22.0,
+          "p95": 65.0,
+          "maximum": 209.0,
+          "mean": 25.36235621173365
+        }
+      },
+      "predicted_from_source_photo": {
+        "n": 6321,
+        "p50": 0.0,
+        "p95": 1.0,
+        "maximum": 1.0,
+        "mean": 0.07372251226071824
+      },
+      "atlas_fallback_pixels_sparse": 28,
+      "tex_pixels_sparse": 2107,
+      "far_clip": {
+        "all_missing": 7275,
+        "beyond10_missing": 4,
+        "beyond10_correct_uncapped": 0,
+        "beyond10_any_uncapped": 0
+      },
+      "pose_yaw_deg": 236.25,
+      "c2w": [
+        [
+          -0.8314696123025452,
+          0.0,
+          -0.5555702330196022,
+          3.469443446449059
+        ],
+        [
+          0.5555702330196022,
+          0.0,
+          -0.8314696123025452,
+          -20.295731210146364
+        ],
+        [
+          0.0,
+          -1.0,
+          0.0,
+          0.18
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "g047_h018": {
+      "camera": {
+        "W_sparse_m": {
+          "mask_difference": 0,
+          "absolute_m": {
+            "n": 2156,
+            "p50": 0.0,
+            "p95": 4.76837158203125e-07,
+            "maximum": 9.5367431640625e-07,
+            "mean": 4.8090111448573225e-08
+          }
+        },
+        "A_full_m": {
+          "mask_difference": 0,
+          "absolute_m": {
+            "n": 303427,
+            "p50": 2.9802322387695312e-08,
+            "p95": 1.1920928955078125e-06,
+            "maximum": 5.245208740234375e-05,
+            "mean": 2.583855405191571e-07
+          }
+        }
+      },
+      "depth_agree05": 297526,
+      "color_negative_controls": {
+        "identity": {
+          "n": 892578,
+          "p50": 1.0,
+          "p95": 11.0,
+          "maximum": 138.0,
+          "mean": 3.0982535980048804
+        },
+        "row_flip": {
+          "n": 892578,
+          "p50": 39.0,
+          "p95": 80.0,
+          "maximum": 192.0,
+          "mean": 39.862582317735814
+        },
+        "column_flip": {
+          "n": 892578,
+          "p50": 15.0,
+          "p95": 83.0,
+          "maximum": 230.0,
+          "mean": 25.913185178214118
+        },
+        "RB_swap": {
+          "n": 892578,
+          "p50": 25.0,
+          "p95": 55.0,
+          "maximum": 175.0,
+          "mean": 23.469398752826084
+        }
+      },
+      "predicted_from_source_photo": {
+        "n": 6384,
+        "p50": 0.0,
+        "p95": 1.0,
+        "maximum": 1.0,
+        "mean": 0.05905388471177945
+      },
+      "atlas_fallback_pixels_sparse": 29,
+      "tex_pixels_sparse": 2128,
+      "far_clip": {
+        "all_missing": 3773,
+        "beyond10_missing": 0,
+        "beyond10_correct_uncapped": 0,
+        "beyond10_any_uncapped": 0
+      },
+      "pose_yaw_deg": 326.25,
+      "c2w": [
+        [
+          -0.5555702330196022,
+          0.0,
+          0.8314696123025452,
+          3.5457306379417775
+        ],
+        [
+          -0.8314696123025452,
+          0.0,
+          -0.5555702330196022,
+          -19.680556744285802
+        ],
+        [
+          0.0,
+          -1.0,
+          0.0,
+          0.18
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "g060_h018": {
+      "camera": {
+        "W_sparse_m": {
+          "mask_difference": 0,
+          "absolute_m": {
+            "n": 2156,
+            "p50": 0.0,
+            "p95": 9.5367431640625e-07,
+            "maximum": 1.239776611328125e-05,
+            "mean": 1.897893753266544e-07
+          }
+        },
+        "A_full_m": {
+          "mask_difference": 0,
+          "absolute_m": {
+            "n": 175206,
+            "p50": 2.9802322387695312e-08,
+            "p95": 9.5367431640625e-07,
+            "maximum": 0.00012826919555664062,
+            "mean": 1.7573701427409105e-07
+          }
+        }
+      },
+      "depth_agree05": 169406,
+      "color_negative_controls": {
+        "identity": {
+          "n": 508218,
+          "p50": 2.0,
+          "p95": 15.0,
+          "maximum": 164.0,
+          "mean": 3.991991625640965
+        },
+        "row_flip": {
+          "n": 508218,
+          "p50": 94.0,
+          "p95": 126.0,
+          "maximum": 229.0,
+          "mean": 85.34416923446237
+        },
+        "column_flip": {
+          "n": 508218,
+          "p50": 10.0,
+          "p95": 131.0,
+          "maximum": 255.0,
+          "mean": 26.47932973645168
+        },
+        "RB_swap": {
+          "n": 508218,
+          "p50": 4.0,
+          "p95": 23.0,
+          "maximum": 175.0,
+          "mean": 6.860351266582451
+        }
+      },
+      "predicted_from_source_photo": {
+        "n": 3714,
+        "p50": 0.0,
+        "p95": 1.0,
+        "maximum": 2.0,
+        "mean": 0.05735056542810985
+      },
+      "atlas_fallback_pixels_sparse": 7,
+      "tex_pixels_sparse": 1238,
+      "far_clip": {
+        "all_missing": 131991,
+        "beyond10_missing": 129459,
+        "beyond10_correct_uncapped": 82630,
+        "beyond10_any_uncapped": 83743
+      },
+      "pose_yaw_deg": 191.25,
+      "c2w": [
+        [
+          -0.19509032201612836,
+          0.0,
+          -0.9807852804032304,
+          3.6960566188429596
+        ],
+        [
+          0.9807852804032304,
+          0.0,
+          -0.19509032201612836,
+          -8.510730349180612
+        ],
+        [
+          0.0,
+          -1.0,
+          0.0,
+          0.18
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "g086_h018": {
+      "camera": {
+        "W_sparse_m": {
+          "mask_difference": 0,
+          "absolute_m": {
+            "n": 2156,
+            "p50": 0.0,
+            "p95": 1.9073486328125e-06,
+            "maximum": 4.76837158203125e-06,
+            "mean": 1.9764081571338465e-07
+          }
+        },
+        "A_full_m": {
+          "mask_difference": 0,
+          "absolute_m": {
+            "n": 196996,
+            "p50": 0.0,
+            "p95": 9.5367431640625e-07,
+            "maximum": 1.430511474609375e-05,
+            "mean": 1.1783230036144232e-07
+          }
+        }
+      },
+      "depth_agree05": 189519,
+      "color_negative_controls": {
+        "identity": {
+          "n": 568557,
+          "p50": 2.0,
+          "p95": 15.0,
+          "maximum": 143.0,
+          "mean": 3.839949204741125
+        },
+        "row_flip": {
+          "n": 568557,
+          "p50": 92.0,
+          "p95": 156.0,
+          "maximum": 197.0,
+          "mean": 76.69108989951755
+        },
+        "column_flip": {
+          "n": 568557,
+          "p50": 13.0,
+          "p95": 105.0,
+          "maximum": 253.0,
+          "mean": 30.21274384098692
+        },
+        "RB_swap": {
+          "n": 568557,
+          "p50": 7.0,
+          "p95": 29.0,
+          "maximum": 171.0,
+          "mean": 9.338047020791231
+        }
+      },
+      "predicted_from_source_photo": {
+        "n": 4209,
+        "p50": 0.0,
+        "p95": 1.0,
+        "maximum": 3.0,
+        "mean": 0.05702066999287242
+      },
+      "atlas_fallback_pixels_sparse": 22,
+      "tex_pixels_sparse": 1403,
+      "far_clip": {
+        "all_missing": 110204,
+        "beyond10_missing": 107976,
+        "beyond10_correct_uncapped": 48252,
+        "beyond10_any_uncapped": 49281
+      },
+      "pose_yaw_deg": 281.25,
+      "c2w": [
+        [
+          -0.9807852804032304,
+          0.0,
+          0.1950903220161283,
+          -4.489270223023976
+        ],
+        [
+          -0.1950903220161283,
+          0.0,
+          -0.9807852804032304,
+          -8.303943571891903
+        ],
+        [
+          0.0,
+          -1.0,
+          0.0,
+          0.18
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "g091_h018": {
+      "camera": {
+        "W_sparse_m": {
+          "mask_difference": 0,
+          "absolute_m": {
+            "n": 2156,
+            "p50": 0.0,
+            "p95": 4.76837158203125e-07,
+            "maximum": 9.5367431640625e-07,
+            "mean": 5.3356661311454445e-08
+          }
+        },
+        "A_full_m": {
+          "mask_difference": 0,
+          "absolute_m": {
+            "n": 306997,
+            "p50": 0.0,
+            "p95": 9.5367431640625e-07,
+            "maximum": 0.0005128383636474609,
+            "mean": 1.9805546003226482e-07
+          }
+        }
+      },
+      "depth_agree05": 302595,
+      "color_negative_controls": {
+        "identity": {
+          "n": 907785,
+          "p50": 1.0,
+          "p95": 11.0,
+          "maximum": 141.0,
+          "mean": 2.939383224001278
+        },
+        "row_flip": {
+          "n": 907785,
+          "p50": 33.0,
+          "p95": 87.0,
+          "maximum": 178.0,
+          "mean": 36.88246446019707
+        },
+        "column_flip": {
+          "n": 907785,
+          "p50": 22.0,
+          "p95": 108.0,
+          "maximum": 220.0,
+          "mean": 35.58639325390924
+        },
+        "RB_swap": {
+          "n": 907785,
+          "p50": 7.0,
+          "p95": 31.0,
+          "maximum": 162.0,
+          "mean": 9.721248974151369
+        }
+      },
+      "predicted_from_source_photo": {
+        "n": 6465,
+        "p50": 0.0,
+        "p95": 1.0,
+        "maximum": 2.0,
+        "mean": 0.0617169373549884
+      },
+      "atlas_fallback_pixels_sparse": 10,
+      "tex_pixels_sparse": 2155,
+      "far_clip": {
+        "all_missing": 203,
+        "beyond10_missing": 0,
+        "beyond10_correct_uncapped": 0,
+        "beyond10_any_uncapped": 0
+      },
+      "pose_yaw_deg": 146.25,
+      "c2w": [
+        [
+          0.5555702330196022,
+          0.0,
+          -0.8314696123025453,
+          -4.545731019411503
+        ],
+        [
+          0.8314696123025453,
+          0.0,
+          0.5555702330196022,
+          -8.819444018653646
+        ],
+        [
+          0.0,
+          -1.0,
+          0.0,
+          0.18
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    }
+  },
+  "uncapped_query_probe": {
+    "all_missing": 731774,
+    "beyond10_missing": 702167,
+    "beyond10_correct_uncapped": 402046,
+    "beyond10_any_uncapped": 407937
+  },
+  "source_photo_color_error": {
+    "n": 71637,
+    "p50": 0.0,
+    "p95": 1.0,
+    "maximum": 3.0,
+    "mean": 0.06616692491310357
+  },
+  "sparse_atlas_labels": {
+    "samples": 23879,
+    "fallback": 256,
+    "agree": 23176,
+    "agree_fallback": 177
+  },
+  "seconds": 3.5058559239841998
+}

@@ -1,0 +1,77 @@
+{
+  "sha256": "ad63538628f3ebddf6942a951bbdf96060760279ce1d9c34295e38b993b7b83d",
+  "source": "/home/dongxianghong/projects/fly2twin_work/phase14_robot_view/icl/main_001/rig/rig.json",
+  "original_inputs": {
+    "burger_dynamics.usda": "929e0180f277ca0950b03cad22796fbb888065157166cf93825e5430b1f732bc",
+    "costmap.npz": "71526a9e2908e4b6992ef9d2f8347641d81002ef49914a17e5d75349eed64e17",
+    "dynamic_scene.usdc": "985f8f9d8e074d972f96e91906db1d84c257ac21906bce51dd2978baf827eded",
+    "measured_collision.usdc": "0433acd8c5286165fb8cc20dccab4b9fc3bd6342509edc22254f11a7745ca3b9",
+    "model.json": "272d506117870acef1474aaa17054cf54b89bbd27d5ecc90a7e052cb3892105d",
+    "motion.json": "92857d63cd1d123f8cfaf5d91214cd65e722c0d3f1013cde831512d4da826fdf",
+    "replay.json": "2a8bf286b584614bd29b31386e9087fd06a4fb1ca0b8488a9ed0bc4e9429addd",
+    "rig.json": "ad63538628f3ebddf6942a951bbdf96060760279ce1d9c34295e38b993b7b83d",
+    "robot_geometry.json": "b72627a158b1bab0a8c1f3cad2c0e58ed961f3eb2bb0959e2ed78bb106010495",
+    "robot_visual.usdc": "43293991069e044b165997efc91b195f5e16eb621ddfea885ba9e4f4db4df6cc",
+    "route.json": "5dd29996f51cdfafd6a185cdc943d25d6ee95b840a69f60a26945b84b2266585",
+    "route_overlay.usdc": "341aa4818e041324ccd1f16bc6c7797e15d907957d30f5b24e2ed9fca0e076dd",
+    "tum_patrol.usda": "12948010caaaa175e7033a11d35d3c15c64a138e224bdb8a74ee359e7ad4d2cd"
+  },
+  "registration_sha256": "aaf9034c569b522d09bdf1f6f135c8c36ee0fe325febeab714e943a5318ea00a",
+  "world_from_global": [
+    [
+      0.9999995435769045,
+      -0.0009554273619758775,
+      -2.1304820110118015e-06,
+      0.0
+    ],
+    [
+      -2.1304820110118015e-06,
+      -0.00445972350423327,
+      0.9999900553814158,
+      0.0
+    ],
+    [
+      0.0009554273619758775,
+      0.9999895989583202,
+      0.00445972350423327,
+      -0.13430306998590824
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "base_from_camera": [
+    [
+      0.0,
+      0.0,
+      1.0,
+      0.055
+    ],
+    [
+      -1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      -1.0,
+      0.0,
+      0.17
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "motion_sha256": "92857d63cd1d123f8cfaf5d91214cd65e722c0d3f1013cde831512d4da826fdf",
+  "physics": "97a297cfd1c0979148bb2a9077f7919a5836cd90a742078b2cc5e6f964e6eea8",
+  "trajectory": "ceaa6e4144232cdd3fc6ce084a7cffeeeae4b4c07fca3c7c711bbba291170260",
+  "body_poses": "ff3fb1171fef119ffb34d182af12eba2de43a2b6aecfe906a671d83a8c4430c1",
+  "contacts": "42cb6f88ec7444dcfd3fcd57eef6b2aefa6651792311c0d4145e752a035b52d9"
+}

@@ -1,0 +1,38 @@
+M90 rank_input_npySHA=PASS, self, n/top1,top5 [96, 96] 40 0 0 best_eligible min/med/max [38.0, 65.0, 89.0] full permutation eq True top5eq True max cosine diff 0.0 top1 unique 7 top5 unique 13 top1_freq [('g037_h018', 18), ('g091_h018', 8), ('g023_h018', 4)] margin best eligible [0.09079599380493164, 0.1341068297624588, 0.22227975726127625] example ('confirm0_00_h018', 'g045_h018', 'g000_h018', 0.6030774712562561, 0.4560587704181671, 54)
+W rank_input_npySHA=PASS, self, n/top1,top5 [96, 96] 40 21 40 best_eligible min/med/max [1.0, 1.0, 3.0] full permutation eq True top5eq True max cosine diff 0.0 top1 unique 8 top5 unique 20 top1_freq [('g000_h018', 8), ('g052_h018', 6), ('g094_h018', 5)] margin best eligible [0.0, 0.0, 0.02201467752456665] example ('confirm0_00_h018', 'g000_h018', 'g000_h018', 0.7461107969284058, 0.7461107969284058, 1)
+H rank_input_npySHA=PASS, self, n/top1,top5 [96, 96] 40 0 0 best_eligible min/med/max [41.0, 67.5, 84.0] full permutation eq True top5eq True max cosine diff 0.0 top1 unique 6 top5 unique 17 top1_freq [('g045_h018', 17), ('g023_h018', 10), ('g091_h018', 9)] margin best eligible [0.10166311264038086, 0.13568991422653198, 0.2078789472579956] example ('confirm0_00_h018', 'g045_h018', 'g000_h018', 0.6116980910301208, 0.45892977714538574, 52)
+M36 rank_input_npySHA=PASS, self, n/top1,top5 [96, 96] 40 0 0 best_eligible min/med/max [42.0, 67.0, 86.0] full permutation eq True top5eq True max cosine diff 0.0 top1 unique 7 top5 unique 16 top1_freq [('g037_h018', 11), ('g091_h018', 8), ('g047_h018', 8)] margin best eligible [0.10281196236610413, 0.13799121975898743, 0.2105768620967865] example ('confirm0_00_h018', 'g091_h018', 'g000_h018', 0.6007823944091797, 0.4619990289211273, 53)
+Wfix_SIFT {'N': 1651, 'native': 1651, 'judged': 973, 'correct': 922} sufficient_q 0 median_best_correct 3.0 baseline ({'none': 24, 'correct': 15, 'strict': 4, 'severe': 1, 'wrong': 1}, {'confirm2': 9, 'confirm0': 6}, {'INSUFFICIENT_MATCHES': 164, 'INSUFFICIENT_RANSAC_INLIERS': 8, 'SOLVED': 28}) by_depth {'native': (15, 1), 'world': (15, 1), 'common_A': (15, 1), 'common_W': (15, 1), 'fill': (15, 1), 'blind_only': (0, 0), 'near': (0, 0), 'fill_near': (15, 1), 'grid': (8, 3)}
+M90_SIFT {'N': 1681, 'native': 1681, 'judged': 973, 'correct': 926} sufficient_q 0 median_best_correct 2.5 baseline ({'none': 28, 'correct': 12, 'strict': 6, 'severe': 0}, {'confirm2': 10, 'confirm0': 2}, {'INSUFFICIENT_MATCHES': 167, 'SOLVED': 27, 'INSUFFICIENT_RANSAC_INLIERS': 6}) by_depth {'native': (12, 0), 'world': (12, 0), 'common_A': (12, 0), 'common_W': (12, 0), 'fill': (12, 0), 'blind_only': (0, 0), 'near': (0, 0), 'fill_near': (12, 0), 'grid': (7, 4)}
+Wfix_X {'N': 73946, 'native': 73946, 'judged': 1313, 'correct': 2} sufficient_q 0 median_best_correct 0.0 baseline ({'none': 40}, {}, {'INSUFFICIENT_RANSAC_INLIERS': 191, 'RANSAC_FAILED': 9}) by_depth {'native': (0, 0), 'world': (0, 0), 'common_A': (0, 0), 'common_W': (0, 0), 'fill': (0, 0), 'blind_only': (0, 0), 'near': (0, 0), 'fill_near': (0, 0), 'grid': (0, 0)}
+M90_X {'N': 74549, 'native': 74549, 'judged': 1234, 'correct': 13} sufficient_q 0 median_best_correct 0.0 baseline ({'none': 40}, {}, {'INSUFFICIENT_RANSAC_INLIERS': 194, 'RANSAC_FAILED': 6}) by_depth {'native': (0, 0), 'world': (0, 0), 'common_A': (0, 0), 'common_W': (0, 0), 'fill': (0, 0), 'blind_only': (0, 0), 'near': (0, 0), 'fill_near': (0, 0), 'grid': (0, 0)}
+W_SIFT {'N': 38371, 'native': 38371, 'judged': 32316, 'correct': 31447} sufficient_q 40 median_best_correct 279.0 baseline ({'correct': 40, 'strict': 40, 'severe': 0}, {'confirm3': 10, 'confirm1': 10, 'confirm2': 10, 'confirm0': 10}, {'SOLVED': 148, 'INSUFFICIENT_RANSAC_INLIERS': 10, 'INSUFFICIENT_MATCHES': 42}) by_depth {'native': (40, 0)}
+W_X {'N': 280569, 'native': 282398, 'judged': 156804, 'correct': 124803} sufficient_q 40 median_best_correct 1048.5 baseline ({'correct': 40, 'strict': 29, 'severe': 0}, {'confirm3': 10, 'confirm1': 10, 'confirm2': 10, 'confirm0': 10}, {'SOLVED': 124, 'INSUFFICIENT_RANSAC_INLIERS': 76}) by_depth {'native': (40, 0)}
+Wfix_SIFT attempts 200 returned 28 max native matrix delta 0.0
+M90_SIFT attempts 200 returned 27 max native matrix delta 0.0
+Wfix_X attempts 200 returned 0 max native matrix delta 0.0
+M90_X attempts 200 returned 0 max native matrix delta 0.0
+W_SIFT attempts 200 returned 148 max native matrix delta 0.0
+W_X attempts 200 returned 124 max native matrix delta 0.0
+release H actual prep inputs 149 frames 362 image hashes 724 start 2026-12-29T07:19:02+00:00
+release M36 actual prep inputs 149 frames 362 image hashes 724 start 2026-12-29T07:19:36+00:00
+release M90 actual prep inputs 149 frames 362 image hashes 724 start 2026-12-29T07:20:10+00:00
+release gallery_low actual prep inputs 4 frames 96 image hashes 192 start 2026-12-29T07:25:12+00:00
+release confirm actual prep inputs 4 frames 80 image hashes 160 start 2026-12-29T07:25:24+00:00
+trace H build prep opened 725 group RGB/depth 724
+trace H validate prep opened 103 group RGB/depth 102
+trace H observe prep opened 2 group RGB/depth 0
+trace M36 build prep opened 725 group RGB/depth 724
+trace M36 validate prep opened 103 group RGB/depth 102
+trace M36 observe prep opened 2 group RGB/depth 0
+trace M90 build prep opened 725 group RGB/depth 724
+trace M90 validate prep opened 103 group RGB/depth 102
+trace M90 observe prep opened 2 group RGB/depth 0
+cumulative worker traces rank 4
+cumulative worker traces match 15
+cumulative worker traces solve 22
+cumulative worker traces intervene 26
+Wfix_SIFT selected true query-to-gallery (dist,deg,visible,correct,qcells,est t,est deg), quartile(min/med/max) [[7.6619, 11.25, 0.026, 12.0, 2.0, 0.0309, 0.1163], [8.0609, 11.25, 0.041, 40.0, 2.0, 0.0638, 0.3646], [8.8489, 33.75, 0.0512, 54.0, 2.0, 0.1995, 0.9911]] first ('confirm0_02_h018', 'g047_h018', 8.592953061095647, 33.749999999999986, 0.026041666666666668, 13, 2, 0.05187589962398741, 0.3343719608143147)
+M90_SIFT selected true query-to-gallery (dist,deg,visible,correct,qcells,est t,est deg), quartile(min/med/max) [[7.6716, 11.25, 0.0302, 11.0, 2.0, 0.0192, 0.043], [8.1156, 11.25, 0.0457, 41.5, 2.0, 0.0482, 0.2692], [8.8489, 33.75, 0.0512, 57.0, 2.0, 0.2619, 1.2365]] first ('confirm0_07_h018', 'g047_h018', 7.927874948893358, 33.749999999999986, 0.030208333333333334, 11, 2, 0.03460536490610797, 0.25708137377730167)
+W 28 hits 28 max z_m 2.138336348878056e-06 RGB channel max/median 0 0.0
+M90 28 hits 18 max z_m 1.306168983639111e-06 RGB channel max/median 0 0.0
