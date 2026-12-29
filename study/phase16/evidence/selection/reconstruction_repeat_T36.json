@@ -1,0 +1,14 @@
+{
+  "old_run": "/home/dongxianghong/projects/fly2twin_work/phase15_task_real2sim/icl/build_001",
+  "run": "/home/dongxianghong/projects/fly2twin_work/phase16_localization_retrieval/icl/build_001",
+  "rgbd_rows": 362,
+  "rgbd_rows_identical": true,
+  "gallery_rows": 96,
+  "gallery_rgb_changed_ids": [],
+  "gallery_z_changed_ids": [],
+  "reopened_geometry_source_changes": {},
+  "build_worker_sources_with_changed_sha256": [],
+  "new_gallery_manifest_sha256": "6af9a542afa2331bdaeec076aa7f2da428273ff4712c7687478b158e021b5925",
+  "old_gallery_manifest_sha256": "f3ad2a7d24303130bb3a2b0307c861863cc29adf049280c089f89c2b0410d2dd",
+  "reopen_status": "PASS"
+}
