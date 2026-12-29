@@ -1,0 +1,143 @@
+{
+  "GQ18": {
+    "scout_high": 72,
+    "additional_high": 272,
+    "additional_low": 18,
+    "total": 362,
+    "height_switches": 30,
+    "straight_xy_m": 27.814831788402362,
+    "unique_low_bases": 17,
+    "nearest_low_base_m_quantiles_min_q25_median_q75_max": [
+      0.0,
+      0.050000000000000044,
+      0.050000000000000044,
+      0.11180339887498944,
+      0.11180339887498998
+    ],
+    "mean_low_neighbours_within_0p10m": 1.4444444444444444,
+    "low_optical_yaw_deg": {
+      "0": 2,
+      "45": 2,
+      "90": 3,
+      "135": 3,
+      "180": 2,
+      "225": 2,
+      "270": 2,
+      "315": 2
+    },
+    "low_stratum": {
+      "island_a2": 1,
+      "island_a3": 1,
+      "island_a6": 1,
+      "island_a7": 1,
+      "main0_a0": 1,
+      "main0_a1": 1,
+      "main0_a2": 1,
+      "main0_a3": 1,
+      "main0_a4": 1,
+      "main0_a5": 1,
+      "main0_a6": 1,
+      "main0_a7": 1,
+      "main1_a0": 1,
+      "main1_a1": 1,
+      "main1_a2": 1,
+      "main1_a3": 1,
+      "main1_a4": 1,
+      "main1_a5": 1
+    }
+  },
+  "TQ18": {
+    "scout_high": 72,
+    "additional_high": 272,
+    "additional_low": 18,
+    "total": 362,
+    "height_switches": 32,
+    "straight_xy_m": 27.814831788402362,
+    "unique_low_bases": 18,
+    "nearest_low_base_m_quantiles_min_q25_median_q75_max": [
+      0.04999999999999982,
+      0.050000000000000044,
+      0.05000000000000038,
+      0.10000000000000009,
+      0.15000000000000013
+    ],
+    "mean_low_neighbours_within_0p10m": 1.5555555555555556,
+    "low_optical_yaw_deg": {
+      "0": 2,
+      "45": 2,
+      "90": 3,
+      "135": 3,
+      "180": 2,
+      "225": 2,
+      "270": 2,
+      "315": 2
+    },
+    "low_stratum": {
+      "island_a2": 1,
+      "island_a3": 1,
+      "island_a6": 1,
+      "island_a7": 1,
+      "main0_a0": 1,
+      "main0_a1": 1,
+      "main0_a2": 1,
+      "main0_a3": 1,
+      "main0_a4": 1,
+      "main0_a5": 1,
+      "main0_a6": 1,
+      "main0_a7": 1,
+      "main1_a0": 1,
+      "main1_a1": 1,
+      "main1_a2": 1,
+      "main1_a3": 1,
+      "main1_a4": 1,
+      "main1_a5": 1
+    }
+  },
+  "MQ18": {
+    "scout_high": 72,
+    "additional_high": 272,
+    "additional_low": 18,
+    "total": 362,
+    "height_switches": 28,
+    "straight_xy_m": 27.814831788402362,
+    "unique_low_bases": 16,
+    "nearest_low_base_m_quantiles_min_q25_median_q75_max": [
+      0.0,
+      0.04999999999999982,
+      0.07500000000000029,
+      0.10000000000000003,
+      0.18027756377319945
+    ],
+    "mean_low_neighbours_within_0p10m": 1.5555555555555556,
+    "low_optical_yaw_deg": {
+      "0": 2,
+      "45": 2,
+      "90": 3,
+      "135": 3,
+      "180": 2,
+      "225": 2,
+      "270": 2,
+      "315": 2
+    },
+    "low_stratum": {
+      "island_a2": 1,
+      "island_a3": 1,
+      "island_a6": 1,
+      "island_a7": 1,
+      "main0_a0": 1,
+      "main0_a1": 1,
+      "main0_a2": 1,
+      "main0_a3": 1,
+      "main0_a4": 1,
+      "main0_a5": 1,
+      "main0_a6": 1,
+      "main0_a7": 1,
+      "main1_a0": 1,
+      "main1_a1": 1,
+      "main1_a2": 1,
+      "main1_a3": 1,
+      "main1_a4": 1,
+      "main1_a5": 1
+    }
+  }
+}
