@@ -1,0 +1,140 @@
+{
+  "synthetic": {
+    "flat": {
+      "n": 0,
+      "cells": 0,
+      "d": null,
+      "mask": "595330b27079bbd5837b725a1610da6455e9a22d60d84f83f70aaf9ebd1f405d"
+    },
+    "black_surface": {
+      "n": 4389,
+      "cells": 16,
+      "d": 0.9999999999999999,
+      "mask": "5b3c05f54eb85f195918a327b9478c255bd710f28b9e8ce311963bc2271d194d"
+    },
+    "empty": {
+      "n": 0,
+      "cells": 0,
+      "d": null,
+      "mask": "595330b27079bbd5837b725a1610da6455e9a22d60d84f83f70aaf9ebd1f405d"
+    },
+    "repeating_wall_shift64": {
+      "n": 4389,
+      "cells": 16,
+      "d": 0.0,
+      "mask": "5b3c05f54eb85f195918a327b9478c255bd710f28b9e8ce311963bc2271d194d"
+    },
+    "jump": {
+      "n": 4218,
+      "cells": 16,
+      "d": 0.0,
+      "mask": "dbf9420e05d148e5407d6d3377f901f511f1d79f81f320f80292b0faaf63a4d0"
+    },
+    "partial": {
+      "n": 2109,
+      "cells": 8,
+      "d": 0.0,
+      "mask": "cefb7fe11df61d3549ce27d35ebe8fc0a9882333a9e0683bdf46a0e8baa62fb4"
+    },
+    "same": {
+      "n": 4389,
+      "cells": 16,
+      "d": 0.0,
+      "mask": "5b3c05f54eb85f195918a327b9478c255bd710f28b9e8ce311963bc2271d194d"
+    }
+  },
+  "dev": {
+    "g": "g000_h018",
+    "full": "9e371edb1dc4aee49260a975a389d6313dac6c33ff519055b5893701ac8963d4",
+    "z": "9be5ca07c90dd1525db6177516890ccbd3cdf786dffc996eef411ef09b0c2577",
+    "clipped": "6f17e770a265ed8dbcdd61e9e16a68e96fe26f1c6f8dbe50ba2470eae44a00cc",
+    "depth": "256910e247f68f1cc0df78d0f8a177b55733de5f68a5bebdbdc22db4695157ab",
+    "v10": "19a496e3098d9891f887ccb60bbc870889b3255dee9a4eb0706142910efed457",
+    "far": 87627,
+    "cases": {
+      "yaw0_right0": {
+        "n": 686,
+        "cells": 16,
+        "d": 0.0,
+        "mask": "746dbc7fa31269709fdb1ab7908f87d8552722716be44377acf41f422a77efa4"
+      },
+      "yaw5_right0": {
+        "n": 694,
+        "cells": 16,
+        "d": 0.98919597150254,
+        "mask": "54abc7e1602c436dd464640bb5ae637b45e3b79b3e86efaa2cfef17cc2d3e440"
+      },
+      "yaw90_right0": {
+        "n": 336,
+        "cells": 14,
+        "d": 1.1424040102018531,
+        "mask": "fdb691a4e39df3fd9c965602d479e000666a6e3f60ce031fc58236d9af92200c"
+      },
+      "yaw180_right0": {
+        "n": 1006,
+        "cells": 16,
+        "d": 1.1400403732457405,
+        "mask": "079a6477993a2b7f3d747a764c2cbbe339b4107dfab92844a3c10766cbbb3806"
+      },
+      "yaw0_right0.05": {
+        "n": 684,
+        "cells": 16,
+        "d": 0.5872312442150284,
+        "mask": "52a0f127e30ada86178bf8dde03a451fb92a0e522fd3945327129645258815cc"
+      },
+      "yaw0_right1.25": {
+        "n": 696,
+        "cells": 16,
+        "d": 1.0339981896544415,
+        "mask": "d2a1f5e2427aa0913a9aa69214e86cc660cb5ea16c1d72d5717e172ae99662af"
+      }
+    }
+  },
+  "icl": {
+    "g": "g000_h018",
+    "full": "161687138444616280ff6c376008749cbbff75cf0c210316cf0436d2e533f228",
+    "z": "dc5223121cb8fa5f82f0858f677678cd66e46e7b7c074fb5e53ad270aecbb4e8",
+    "clipped": "161687138444616280ff6c376008749cbbff75cf0c210316cf0436d2e533f228",
+    "depth": "dc5223121cb8fa5f82f0858f677678cd66e46e7b7c074fb5e53ad270aecbb4e8",
+    "v10": "4c98f1adb8f582e460fd9df6b80b815220eab8de121b8b6887bca8682a083767",
+    "far": 0,
+    "cases": {
+      "yaw0_right0": {
+        "n": 327,
+        "cells": 10,
+        "d": 0.0,
+        "mask": "fb4cd54c73f1393148b0f8a3ca9ad1716080d8baed5960f6d27ff68a48388557"
+      },
+      "yaw5_right0": {
+        "n": 422,
+        "cells": 11,
+        "d": 1.0700120209099646,
+        "mask": "99e1a0b414c493cba53fc2a14537573df35a2dd4fbe42d52eb777d65dbc92aee"
+      },
+      "yaw90_right0": {
+        "n": 1057,
+        "cells": 11,
+        "d": 1.0661156382760382,
+        "mask": "7ad603cb5dc08a825327fa22011754558768314d2f96cc039c9170c091e141bc"
+      },
+      "yaw180_right0": {
+        "n": 1347,
+        "cells": 12,
+        "d": 1.0873512524592779,
+        "mask": "393d6dd074dfa556800bb1c2c63eb720457695d5634e089d605a97b2a6f1d52d"
+      },
+      "yaw0_right0.05": {
+        "n": 370,
+        "cells": 11,
+        "d": 0.7314534954995835,
+        "mask": "63a64ec75b8762a9140d13025c490b70b6636b30914c10c2687f9eeea09d847b"
+      },
+      "yaw0_right1.25": {
+        "n": 815,
+        "cells": 9,
+        "d": 1.1889815050177115,
+        "mask": "8533c7b7713a439fade7c43c28bd573571ebe48657a7c287c6a05963498d518c"
+      }
+    }
+  }
+}
