@@ -1,0 +1,78 @@
+{
+  "schema": "fly2twin.phase17.external_components.v1",
+  "artifact_root": "fly2twin_work/phase17_pose_verification/components",
+  "data": "Procedural 640×480 images of a z=4 m world plane and explicit 2D–3D correspondences",
+  "science_boundary": "These controls evaluate numerical behavior. Phase 17 natural-query results are evaluated separately on the common frozen candidates.",
+  "inloc": {
+    "paper": "https://arxiv.org/abs/1803.10368v2",
+    "paper_pdf_sha256": "630ba15ea6d60ab5c71fce25bd5c600643c4433201bcba764d8dc2597d8b5d9f",
+    "commit": "b4c42de09d288f35e65ec0156608c704d6176b4f",
+    "sources": {
+      "candidate_rerank": "https://github.com/HajimeTaira/InLoc_demo/blob/b4c42de09d288f35e65ec0156608c704d6176b4f/ht_top10_densePV_localization.m",
+      "scorer": "https://github.com/HajimeTaira/InLoc_demo/blob/b4c42de09d288f35e65ec0156608c704d6176b4f/functions/wustl_function/parfor_densePV.m",
+      "rasterization": "https://github.com/HajimeTaira/InLoc_demo/blob/b4c42de09d288f35e65ec0156608c704d6176b4f/functions/wustl_function/ht_Points2Persp.m",
+      "normalization": "https://github.com/HajimeTaira/InLoc_demo/blob/b4c42de09d288f35e65ec0156608c704d6176b4f/functions/wustl_function/image_normalization.m",
+      "vlfeat_pin": "https://github.com/vlfeat/vlfeat/tree/1b9075fc42fe54b42f0e937f8b9a230d8e2c7701",
+      "phow": "https://github.com/vlfeat/vlfeat/blob/1b9075fc42fe54b42f0e937f8b9a230d8e2c7701/toolbox/sift/vl_phow.m",
+      "smooth_mex": "https://github.com/vlfeat/vlfeat/blob/1b9075fc42fe54b42f0e937f8b9a230d8e2c7701/toolbox/imop/vl_imsmooth.c",
+      "dsift_mex": "https://github.com/vlfeat/vlfeat/blob/1b9075fc42fe54b42f0e937f8b9a230d8e2c7701/toolbox/sift/vl_dsift.c"
+    },
+    "official_inputs_outputs": "The top 10 pose hypotheses project each reference scan's colored world points into the query camera (1/8 query scale). Positive-depth points scatter to floored pixel indexes with the closest point retained. Finite XYZ identifies projected centers. Visible-region grayscale mean and sample deviation normalize each image separately. The MATLAB scorer inpaints the synthesis and then zeroes invalid pixels in normalization. Center-masked PHOW size 8 step 4 is RootSIFT transformed. Ranking uses reciprocal median Euclidean distance, with an error map retained.",
+    "port": "Keep camera and raster at 640×480, render first A mesh hits and use K=5. For scoring, decimate by 8 with an antialiased cubic kernel and reflected edges. A render center is usable when the full-resolution ray at (8*x+4,8*y+4) hits. Renormalize cubic RGB weights over hit pixels only, with nearest measured RGB fallback when total weight is ≤1e-6. Normalization uses the retained valid pixels and sets invalid positions to zero, matching the finite result of the original inpaint-then-zero composition. Both images' descriptors use VLFeat native convolution and DSIFT, with a 13-tap Gaussian at sigma 8/6, the PHOW flat window, 0.005 contrast cut, and 512-scaled uint8 descriptors. Score only a descriptor center with valid geometry and use the distance median. The project's 32 centers and 4 tiles gate and B0 fallback are applied by the caller. Center masking can retain windows overlapping holes. The V-series full-window masks are a separate comparison.",
+    "edges": "Positive finite medians and their reciprocals have inverse ordering. Identical evidence gives d=0 and reciprocal +Inf. With no projected pixels, the published function gives 0 similarity and an empty error map. For projected pixels with zero usable descriptors or a degenerate deviation, the port explicitly reports insufficient evidence. The pinned .m source has no guard for those branches.",
+    "runtime_probe": "matlab -batch returned exit 127 (command missing); also searched for octave, octave-cli and mkoctfile, without finding them. The input index .mat files are present in the checkout. Scans, images, and trained CNN are separate downloads.",
+    "executed": "Compiled and used the VLFeat C library from the InLoc gitlink. The v0.9.21 checkout 2f6abbf13fe7ee052bc970480efaca9d6b0c195d has identical vl/ sources, PHOW and relevant MEX sources, and yielded byte-identical libvl.so. Both bridges ran the same procedural controls in separate processes. The MATLAB wrapper and complete benchmark are unverified.",
+    "libvl_sha256": "b05b0a7a7ff2340700f83ed530dd941ca0829f664314cc9fe58f2c824e7adf32",
+    "receipts": [
+      "receipts/inloc_matlab_probe.log",
+      "receipts/inloc_vlfeat_submodule.log",
+      "receipts/vlfeat_inloc_pin_build.log",
+      "receipts/vlfeat_inloc_pin_bridge_build.log",
+      "receipts/fixture_0.log",
+      "receipts/fixture_1.log"
+    ]
+  },
+  "meshloc": {
+    "paper": "https://arxiv.org/abs/2207.10762v2",
+    "paper_pdf_sha256": "647dcf619270d0040ef3884ef7e0d02eba20a840b857d00f9944c38ee4add099",
+    "commit": "c082d2c827b5ac8c7d27fe0f7a2eb83917029301",
+    "sources": {
+      "depth_lift": "https://github.com/tsattler/meshloc_release/blob/c082d2c827b5ac8c7d27fe0f7a2eb83917029301/localize.py#L438-L559",
+      "hash_and_reprojection": "https://github.com/tsattler/meshloc_release/blob/c082d2c827b5ac8c7d27fe0f7a2eb83917029301/src/absolute_pose_estimator.cc#L142-L166",
+      "score": "https://github.com/tsattler/meshloc_release/blob/c082d2c827b5ac8c7d27fe0f7a2eb83917029301/src/spatial_ransac.h#L54-L105",
+      "camera_and_ransac_call": "https://github.com/tsattler/meshloc_release/blob/c082d2c827b5ac8c7d27fe0f7a2eb83917029301/src/pose_estimation.cc#L396-L495",
+      "inherited_estimator": "https://github.com/tsattler/RansacLib/blob/b952083fcf1b2aea001bf178e010e540ff372889/RansacLib/ransac.h#L121-L309",
+      "poselib_pin": "https://github.com/vlarsson/PoseLib/tree/9c8f3ca1baba69e19726cc7caded574873ec1f9e"
+    },
+    "official_inputs_outputs": "The paper lifts query–reference matches through mesh-derived reference depth. The release loads each _depth.npz. It computes nearest-depth and bilinear-depth branches and forwards the bilinear backprojection transformed to world space into the query-feature match groups. Pose options admit multi-match fusion and refinement. The spatial helper counts unique hashes of correspondences whose squared residual satisfies the strict threshold. Coordinates have undergone principal-point subtraction and undistortion before hashing. The hash clamps truncated (coordinate/16+0.5) to [0,image_dimension-1] and encodes x+100000*y. With this implementation much of the left and upper image collapse onto x=0 and y=0 respectively.",
+    "release_dispatch": "The optional EFFSAC branch calls EstimateModel inherited from LocallyOptimizedMSAC. Its nonvirtual ScoreModel-family methods bind to the base class. The distinct-hash score is available for a direct call. The control prints the base entry's first-model winner and tracks calls to both estimator overloads.",
+    "port": "Pass all valid original PnP correspondences and squared residuals from the same frozen pose, gate at <9 (function parameter defaults to 3 px), and rank by effective score descending with B0 on ties. MeshLoc localize.py defaults to MSAC and a 12 px reprojection gate, with README examples using 20 px. B-geo is the independent adaptation using original PnP final in-image inliers, left-origin floors and B0 ties. Both Phase 17 variants leave poses and candidate lists fixed.",
+    "executed": "Compiled the pinned public ScoreModel header together with upstream AbsolutePoseEstimator. A narrow harness directly tests the unmodified 16 px hash and score and separately calls the inherited EstimateModel with an instrumented solver. It uses Eigen/Ceres dependency headers from an existing read-only environment and links unused optimizer sections out.",
+    "receipts": [
+      "receipts/meshloc_submodules.log",
+      "receipts/meshloc_build.log",
+      "receipts/meshloc_build_retry.log",
+      "receipts/meshloc_fixture.log",
+      "receipts/meshloc_fixture_final.log",
+      "receipts/rebuild_001.log",
+      "receipts/rebuild_002.log",
+      "receipts/rebuild_002_fixture_1.log",
+      "receipts/rebuild_002_fixture_2.log"
+    ],
+    "recoveries": [
+      "Initial native build exited 1 because the read-only environment's glog requires its consumer CMake macros. The standalone compiled harness supplies GLOG_USE_GLOG_EXPORT and GLOG_USE_GFLAGS.",
+      "Initial cluster geometry exceeded the 343.5 px hash boundary, so the expected single-bin assertion failed. The fixture moved the two offending sample observations inside the same cell. The original scorer and formula were preserved."
+    ]
+  },
+  "run_environment": {
+    "command_shell": "bash",
+    "bridge_compiler": "GCC 12.3.0",
+    "fixture_compiler": "G++ 11.4.0",
+    "test_python": "Python 3.11.16, NumPy 1.26.4, OpenCV 4.11.0",
+    "thread_limits": "OpenMP disabled for VLFeat; make -j2; OpenCV, OpenBLAS and test OpenMP capped at 1",
+    "rebuild_command": "scripts/phase17/components/build_fixtures.sh COMPONENT_OUTPUT_ROOT EIGEN_CERES_PREFIX",
+    "fixture_command": "OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 python -B -m scripts.phase17.components.fixtures --vlfeat-bridge COMPONENT_OUTPUT_ROOT/libphase17_vlfeat_inloc.so --meshloc-tsv COMPONENT_OUTPUT_ROOT/meshloc_fixture.tsv --output FIXTURE_RESULTS.json",
+    "rebuild_receipt": "receipts/rebuild_002.log",
+    "clean_rebuild_wall": "0:36.51"
+  }
+}
