@@ -84,7 +84,8 @@ def analyze(asset, decisions, evaluation, features, output):
                    "a_strict", "clipped_a_strict", "b_returned_wrong", "clipped_b_wrong")}
                  for r in rows if (r["full_candidate_far_pixels"] or r["clip_changed_a"] or r["clip_changed_b"])}
     write(output, dict(
-        parent_sha256={p.name: sha(p) for p in (asset, decisions, evaluation, features)},
+        parent_sha256={"asset": sha(asset), "decisions": sha(decisions),
+                       "evaluation": sha(evaluation), "features": sha(features)},
         independent_truth_properties=True, tag=PRIMARY, aggregate=summarize(rows),
         by_segment={v: summarize([r for r in rows if r["segment"] == v]) for v in sorted({r["segment"] for r in rows})},
         by_distance={v: summarize([r for r in rows if r["distance_band"] == v])
