@@ -1,0 +1,338 @@
+{
+  "runs": {
+    "direct00_001": {
+      "launch": "f4b0d770c0524ee5ee05c42e2e099053a94e8a4d77e73b69ad01c0a773d05543",
+      "blind": "7ef9b0c4a675b64284bd491ab83008ac99d2cd24d77aaa56efae9b41796929b1",
+      "start": "2026-12-29T09:57:07+00:00",
+      "end": "2026-12-29T09:57:45+00:00",
+      "gallery_files_equal": {
+        "V00": 96,
+        "V10": 96,
+        "V01": 96,
+        "V11": 96,
+        "masks": 96
+      },
+      "series": {
+        "AlexNet_V00_A_SIFT": {
+          "pair_equal": 200,
+          "ranking_equal": 3840,
+          "winner_equal": 40,
+          "queries_equal": 40,
+          "query_sha": "e35d93c5251a49c09c472712903e4633a0fbf5a300706adb228f58319c8bec2b",
+          "N": 40,
+          "U": null,
+          "R": 12,
+          "C": 12,
+          "wrong": 0,
+          "no_pose": 28,
+          "failed": 0,
+          "severe": 0,
+          "strict": 6,
+          "losses": null,
+          "geometric1": 0,
+          "geometric5": 0,
+          "recall": {
+            "1": 5,
+            "5": 12
+          },
+          "wrong_ids": [],
+          "severe_ids": []
+        },
+        "AlexNet_V00_A_X": {
+          "pair_equal": 200,
+          "ranking_equal": 3840,
+          "winner_equal": 40,
+          "queries_equal": 40,
+          "query_sha": "49140d091d8c047cad84e2fa4438d6e2d088c19c6ff3bdf92894fdeb273038bb",
+          "N": 40,
+          "U": null,
+          "R": 0,
+          "C": 0,
+          "wrong": 0,
+          "no_pose": 40,
+          "failed": 0,
+          "severe": 0,
+          "strict": 0,
+          "losses": null,
+          "geometric1": 0,
+          "geometric5": 0,
+          "recall": {
+            "1": 0,
+            "5": 0
+          },
+          "wrong_ids": [],
+          "severe_ids": []
+        }
+      }
+    },
+    "direct11_001": {
+      "launch": "72503ae7efd74b68216728490baca8f238a1d44de52d50a9fae6a34cc4b61dbe",
+      "blind": "41be870117a4547e4a0b2ae2e82e44e226522375b843c240f249b72795db2c1f",
+      "start": "2026-12-29T09:57:46+00:00",
+      "end": "2026-12-29T09:58:24+00:00",
+      "gallery_files_equal": {
+        "V00": 96,
+        "V10": 96,
+        "V01": 96,
+        "V11": 96,
+        "masks": 96
+      },
+      "series": {
+        "AlexNet_V11_A_SIFT": {
+          "pair_equal": 200,
+          "ranking_equal": 3840,
+          "winner_equal": 40,
+          "queries_equal": 40,
+          "query_sha": "09cf962014e92d62a16acb86a26b77832eb083caffbaf4dd818dc5896ff6bf90",
+          "N": 40,
+          "U": null,
+          "R": 40,
+          "C": 40,
+          "wrong": 0,
+          "no_pose": 0,
+          "failed": 0,
+          "severe": 0,
+          "strict": 35,
+          "losses": null,
+          "geometric1": 15,
+          "geometric5": 40,
+          "recall": {
+            "1": 32,
+            "5": 40
+          },
+          "wrong_ids": [],
+          "severe_ids": []
+        },
+        "AlexNet_V11_A_X": {
+          "pair_equal": 200,
+          "ranking_equal": 3840,
+          "winner_equal": 40,
+          "queries_equal": 40,
+          "query_sha": "a79cfca9b8253bcc43e6b91f56a2b0d357541056f6274a9afb919c404f1adb4e",
+          "N": 40,
+          "U": null,
+          "R": 38,
+          "C": 38,
+          "wrong": 2,
+          "no_pose": 0,
+          "failed": 0,
+          "severe": 0,
+          "strict": 15,
+          "losses": null,
+          "geometric1": 15,
+          "geometric5": 40,
+          "recall": {
+            "1": 22,
+            "5": 38
+          },
+          "wrong_ids": [
+            "confirm3_06_h018",
+            "confirm3_09_h018"
+          ],
+          "severe_ids": []
+        }
+      }
+    },
+    "repeat00_001": {
+      "launch": "59ee508d39a6aa29b8afe8cb233e32662631952f1fbfeb86f5c9dff11aa83daa",
+      "blind": "157815cb544f2f5ce8d47a25cf7f9e436860959b59b368bf74c44087167bab3f",
+      "start": "2026-12-29T09:58:25+00:00",
+      "end": "2026-12-29T09:59:00+00:00",
+      "gallery_files_equal": {
+        "V00": 96,
+        "V10": 96,
+        "V01": 96,
+        "V11": 96,
+        "masks": 96
+      },
+      "series": {
+        "AlexNet_V00_A_X": {
+          "pair_equal": 200,
+          "ranking_equal": 3840,
+          "winner_equal": 40,
+          "queries_equal": 40,
+          "query_sha": "6aafcc7e9fb606c769f194d2d16d6c4bdbd633c0516c3160fdb13f9c2e368e48",
+          "N": 40,
+          "U": null,
+          "R": 0,
+          "C": 0,
+          "wrong": 0,
+          "no_pose": 40,
+          "failed": 0,
+          "severe": 0,
+          "strict": 0,
+          "losses": null,
+          "geometric1": 0,
+          "geometric5": 0,
+          "recall": {
+            "1": 0,
+            "5": 0
+          },
+          "wrong_ids": [],
+          "severe_ids": []
+        }
+      }
+    },
+    "repeat11_001": {
+      "launch": "1139a618a93d4c2c7879468943b175be69fb353ceea6150578b95160ce03d0d1",
+      "blind": "423b0051e7a89bcce27616e54737d4f440c2d6fd1841aea3e97f4d81b5b576f4",
+      "start": "2026-12-29T09:59:01+00:00",
+      "end": "2026-12-29T09:59:35+00:00",
+      "gallery_files_equal": {
+        "V00": 96,
+        "V10": 96,
+        "V01": 96,
+        "V11": 96,
+        "masks": 96
+      },
+      "series": {
+        "AlexNet_V11_A_X": {
+          "pair_equal": 200,
+          "ranking_equal": 3840,
+          "winner_equal": 40,
+          "queries_equal": 40,
+          "query_sha": "5864ea7c96247d73a35b6adceded6190a14728fe67ad824d8aad7623a83592cd",
+          "N": 40,
+          "U": null,
+          "R": 38,
+          "C": 38,
+          "wrong": 2,
+          "no_pose": 0,
+          "failed": 0,
+          "severe": 0,
+          "strict": 15,
+          "losses": null,
+          "geometric1": 15,
+          "geometric5": 40,
+          "recall": {
+            "1": 22,
+            "5": 38
+          },
+          "wrong_ids": [
+            "confirm3_06_h018",
+            "confirm3_09_h018"
+          ],
+          "severe_ids": []
+        }
+      }
+    },
+    "repeatNet00_001": {
+      "launch": "7806e8e9a899453b97df5d949ccda3b2104931e4b92c2c7dd19bfefeff5fc128",
+      "blind": "933fff8e3915d17f52c99d1da7b0c01041ff3bbcb8dd6be952faeba78d53fce9",
+      "start": "2026-12-29T10:01:10+00:00",
+      "end": "2026-12-29T10:02:43+00:00",
+      "gallery_files_equal": {
+        "V00": 96,
+        "V10": 96,
+        "V01": 96,
+        "V11": 96,
+        "masks": 96
+      },
+      "series": {
+        "NetVLAD_V00_A_X": {
+          "pair_equal": 200,
+          "ranking_equal": 3840,
+          "winner_equal": 40,
+          "queries_equal": 40,
+          "query_sha": "3fe01886af3b2277e31b53e01cd9677ee5015e20a4d96c3e4dca94d940b4a704",
+          "N": 40,
+          "U": null,
+          "R": 39,
+          "C": 39,
+          "wrong": 0,
+          "no_pose": 1,
+          "failed": 0,
+          "severe": 0,
+          "strict": 19,
+          "losses": null,
+          "geometric1": 3,
+          "geometric5": 13,
+          "recall": {
+            "1": 31,
+            "5": 39
+          },
+          "wrong_ids": [],
+          "severe_ids": []
+        }
+      }
+    },
+    "repeatNet11_001": {
+      "launch": "635bb0c2fd978dae3d6d7da53b92a9d8c3f5766330451907149ed948649b360e",
+      "blind": "921d299829205288ba5bc0b7b0a39bc394c1fda4f3dadb792f1d49fa713fb7a8",
+      "start": "2026-12-29T09:59:36+00:00",
+      "end": "2026-12-29T10:01:09+00:00",
+      "gallery_files_equal": {
+        "V00": 96,
+        "V10": 96,
+        "V01": 96,
+        "V11": 96,
+        "masks": 96
+      },
+      "series": {
+        "NetVLAD_V11_A_X": {
+          "pair_equal": 200,
+          "ranking_equal": 3840,
+          "winner_equal": 40,
+          "queries_equal": 40,
+          "query_sha": "1f4abcea515d7d2956321bbf019ca759e9374c59456d60bd9d4895b6dff27379",
+          "N": 40,
+          "U": null,
+          "R": 40,
+          "C": 40,
+          "wrong": 0,
+          "no_pose": 0,
+          "failed": 0,
+          "severe": 0,
+          "strict": 22,
+          "losses": null,
+          "geometric1": 22,
+          "geometric5": 40,
+          "recall": {
+            "1": 23,
+            "5": 40
+          },
+          "wrong_ids": [],
+          "severe_ids": []
+        }
+      }
+    }
+  },
+  "repeat": {
+    "AlexNet_V11_A_X": {
+      "counts": [
+        [
+          0,
+          0
+        ],
+        [
+          38,
+          38
+        ]
+      ],
+      "change_frames": [
+        0,
+        0,
+        0
+      ],
+      "envelope": 0
+    },
+    "NetVLAD_V11_A_X": {
+      "counts": [
+        [
+          0,
+          0
+        ],
+        [
+          40,
+          40
+        ]
+      ],
+      "change_frames": [
+        0,
+        0,
+        0
+      ],
+      "envelope": 0
+    }
+  }
+}
