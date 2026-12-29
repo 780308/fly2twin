@@ -1,0 +1,16 @@
+{
+  "scene": "kings_hall",
+  "glb_sha256": "b14e29e17f5e31d86a1002eefd77b7d345b265006481739ae480a847e6623f56",
+  "geometry_only": true,
+  "files": {
+    "build.json": "4e6de541bb8b29e340356be713fe207963f6887ee47780268433407fcffa07a0",
+    "calibration.json": "5e7422ce8149ec3215cd654d300cc04d2d9d8d51c99915cb3ae78611674f88ce",
+    "confirm.json": "1089b4ceefc659eb812478c622a8fb51e6d7995bccfa69b158e791dacbc9d60f",
+    "confirm_high.json": "18129f461598761a5ea9cc7aa94a2a97c352b61af6b5558a4ef1162af9e4e0a9",
+    "confirm_low.json": "2e2d67a74162891c6871e717d00141371af960aab1d60b2c5c6155c4d6527b31",
+    "gallery_low.json": "7bafef2e82151c7f5f258e6085fa299d0c7583ac89d95f4b9ecc5b328bee27a0",
+    "geometry.json": "48aa23ee21c91038bf1e5b956bb1758d94d230b427ebf5886ca86e39b2b7727f",
+    "groups.json": "77cbebd7c4cd2de589a3b492f9905007f5054c6f5d56db684eb588b5abba4a02",
+    "scouts.json": "e1fccee8fb6b308f0a8e6a664111dd6f9abeac076fea68927cd6f4979d05116a"
+  }
+}

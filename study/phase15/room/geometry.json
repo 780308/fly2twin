@@ -1,0 +1,359 @@
+{
+  "scene": "kings_hall",
+  "source_sha256": "b14e29e17f5e31d86a1002eefd77b7d345b265006481739ae480a847e6623f56",
+  "budget": {
+    "build_sites": 362,
+    "gallery_low": 96,
+    "confirm_low": 40,
+    "confirm_high": 40,
+    "pilot_high": 72
+  },
+  "geometry_only": true,
+  "floor_world_z_m": 0.0,
+  "local_floor_below_reference_camera_base_m": -0.019153475761413574,
+  "local_floor_above_reference_camera_base_m": 0.038884520530700684,
+  "mesh_vertices": 800936,
+  "mesh_triangles": 999983,
+  "raw_mesh_bounds_m": [
+    [
+      -9.759162902832031,
+      -25.59830665588379,
+      -0.39007699489593506
+    ],
+    [
+      8.569032669067383,
+      -0.9738519787788391,
+      6.834408760070801
+    ]
+  ],
+  "common_free_grid_resolution_m": 0.1,
+  "common_guarded_area_m2": 173.39000000000004,
+  "eligible_two_heading_build_cells": 16855,
+  "footprint_radius_with_margin_m": 0.2547106781186548,
+  "min_camera_surface_m": 0.1412605494260788,
+  "required_camera_surface_m": 0.06904761904761905,
+  "build_query_base_band_m": 0.32,
+  "nearest_build_xy_m": {
+    "p0": 0.34519720611718635,
+    "p10": 0.3733917723301934,
+    "p25": 0.4079885753493987,
+    "p50": 0.491663640941001,
+    "p75": 0.5570063564543906,
+    "p90": 0.6580813398898516,
+    "p100": 0.792249522310752
+  },
+  "routes": [
+    {
+      "segment": "confirm0",
+      "ends": [
+        [
+          -5.350000190734862,
+          -20.250000381469725
+        ],
+        [
+          -4.150000190734863,
+          -20.250000381469725
+        ]
+      ],
+      "length_m": 1.2,
+      "yaw_deg": 0,
+      "min_grid_gap_m": 0.8
+    },
+    {
+      "segment": "confirm1",
+      "ends": [
+        [
+          3.7499998092651374,
+          -20.850000381469727
+        ],
+        [
+          3.7499998092651374,
+          -19.650000381469724
+        ]
+      ],
+      "length_m": 1.2,
+      "yaw_deg": 90,
+      "min_grid_gap_m": 1.6643316977093239
+    },
+    {
+      "segment": "confirm2",
+      "ends": [
+        [
+          4.349999809265137,
+          -8.250000381469725
+        ],
+        [
+          3.1499998092651373,
+          -8.250000381469725
+        ]
+      ],
+      "length_m": 1.2,
+      "yaw_deg": 180,
+      "min_grid_gap_m": 1.7029386365926404
+    },
+    {
+      "segment": "confirm3",
+      "ends": [
+        [
+          -4.750000190734863,
+          -7.6500003814697255
+        ],
+        [
+          -4.750000190734863,
+          -8.850000381469725
+        ]
+      ],
+      "length_m": 1.2,
+      "yaw_deg": 270,
+      "min_grid_gap_m": 1.746424919657298
+    }
+  ],
+  "route_pairs": [
+    {
+      "route_1": "confirm0",
+      "route_2": "confirm1",
+      "centerline_gap_m": 7.9,
+      "footprint_overlap": false
+    },
+    {
+      "route_1": "confirm0",
+      "route_2": "confirm2",
+      "centerline_gap_m": 14.045995870709916,
+      "footprint_overlap": false
+    },
+    {
+      "route_1": "confirm0",
+      "route_2": "confirm3",
+      "centerline_gap_m": 11.4,
+      "footprint_overlap": false
+    },
+    {
+      "route_1": "confirm1",
+      "route_2": "confirm2",
+      "centerline_gap_m": 11.399999999999999,
+      "footprint_overlap": false
+    },
+    {
+      "route_1": "confirm1",
+      "route_2": "confirm3",
+      "centerline_gap_m": 13.743725841270262,
+      "footprint_overlap": false
+    },
+    {
+      "route_1": "confirm2",
+      "route_2": "confirm3",
+      "centerline_gap_m": 7.9,
+      "footprint_overlap": false
+    }
+  ],
+  "joint_gallery_coverage_n": 40,
+  "joint_gallery_coverage_d": 40,
+  "per_query": [
+    {
+      "id": "confirm0_00_h018",
+      "nearest_build_xy_m": 0.5509506395580338,
+      "joint_gallery_candidates": 1
+    },
+    {
+      "id": "confirm0_01_h018",
+      "nearest_build_xy_m": 0.6574852233192124,
+      "joint_gallery_candidates": 1
+    },
+    {
+      "id": "confirm0_02_h018",
+      "nearest_build_xy_m": 0.6210755786106517,
+      "joint_gallery_candidates": 2
+    },
+    {
+      "id": "confirm0_03_h018",
+      "nearest_build_xy_m": 0.5270407991548871,
+      "joint_gallery_candidates": 2
+    },
+    {
+      "id": "confirm0_04_h018",
+      "nearest_build_xy_m": 0.4395211966381109,
+      "joint_gallery_candidates": 1
+    },
+    {
+      "id": "confirm0_05_h018",
+      "nearest_build_xy_m": 0.37965947396335026,
+      "joint_gallery_candidates": 1
+    },
+    {
+      "id": "confirm0_06_h018",
+      "nearest_build_xy_m": 0.3614682636160663,
+      "joint_gallery_candidates": 2
+    },
+    {
+      "id": "confirm0_07_h018",
+      "nearest_build_xy_m": 0.39081050470612444,
+      "joint_gallery_candidates": 2
+    },
+    {
+      "id": "confirm0_08_h018",
+      "nearest_build_xy_m": 0.4586523205340328,
+      "joint_gallery_candidates": 1
+    },
+    {
+      "id": "confirm0_09_h018",
+      "nearest_build_xy_m": 0.5509506395580331,
+      "joint_gallery_candidates": 1
+    },
+    {
+      "id": "confirm1_00_h018",
+      "nearest_build_xy_m": 0.4098700675177726,
+      "joint_gallery_candidates": 1
+    },
+    {
+      "id": "confirm1_01_h018",
+      "nearest_build_xy_m": 0.4873145624907362,
+      "joint_gallery_candidates": 1
+    },
+    {
+      "id": "confirm1_02_h018",
+      "nearest_build_xy_m": 0.4432769387690342,
+      "joint_gallery_candidates": 2
+    },
+    {
+      "id": "confirm1_03_h018",
+      "nearest_build_xy_m": 0.3742325480232846,
+      "joint_gallery_candidates": 2
+    },
+    {
+      "id": "confirm1_04_h018",
+      "nearest_build_xy_m": 0.34519720611718635,
+      "joint_gallery_candidates": 1
+    },
+    {
+      "id": "confirm1_05_h018",
+      "nearest_build_xy_m": 0.3658247910923722,
+      "joint_gallery_candidates": 1
+    },
+    {
+      "id": "confirm1_06_h018",
+      "nearest_build_xy_m": 0.4290104893822523,
+      "joint_gallery_candidates": 2
+    },
+    {
+      "id": "confirm1_07_h018",
+      "nearest_build_xy_m": 0.5194494949249441,
+      "joint_gallery_candidates": 2
+    },
+    {
+      "id": "confirm1_08_h018",
+      "nearest_build_xy_m": 0.5111630387608119,
+      "joint_gallery_candidates": 1
+    },
+    {
+      "id": "confirm1_09_h018",
+      "nearest_build_xy_m": 0.4023440988442769,
+      "joint_gallery_candidates": 1
+    },
+    {
+      "id": "confirm2_00_h018",
+      "nearest_build_xy_m": 0.44721359549995715,
+      "joint_gallery_candidates": 1
+    },
+    {
+      "id": "confirm2_01_h018",
+      "nearest_build_xy_m": 0.5206833117271096,
+      "joint_gallery_candidates": 1
+    },
+    {
+      "id": "confirm2_02_h018",
+      "nearest_build_xy_m": 0.614636297152859,
+      "joint_gallery_candidates": 2
+    },
+    {
+      "id": "confirm2_03_h018",
+      "nearest_build_xy_m": 0.7211102550927982,
+      "joint_gallery_candidates": 2
+    },
+    {
+      "id": "confirm2_04_h018",
+      "nearest_build_xy_m": 0.6450908071598944,
+      "joint_gallery_candidates": 1
+    },
+    {
+      "id": "confirm2_05_h018",
+      "nearest_build_xy_m": 0.5517932945852865,
+      "joint_gallery_candidates": 1
+    },
+    {
+      "id": "confirm2_06_h018",
+      "nearest_build_xy_m": 0.45934064634078603,
+      "joint_gallery_candidates": 2
+    },
+    {
+      "id": "confirm2_07_h018",
+      "nearest_build_xy_m": 0.39123825780183225,
+      "joint_gallery_candidates": 2
+    },
+    {
+      "id": "confirm2_08_h018",
+      "nearest_build_xy_m": 0.3615196743061301,
+      "joint_gallery_candidates": 1
+    },
+    {
+      "id": "confirm2_09_h018",
+      "nearest_build_xy_m": 0.3793166632360927,
+      "joint_gallery_candidates": 1
+    },
+    {
+      "id": "confirm3_00_h018",
+      "nearest_build_xy_m": 0.792249522310752,
+      "joint_gallery_candidates": 1
+    },
+    {
+      "id": "confirm3_01_h018",
+      "nearest_build_xy_m": 0.747547843136331,
+      "joint_gallery_candidates": 1
+    },
+    {
+      "id": "confirm3_02_h018",
+      "nearest_build_xy_m": 0.6634463890256039,
+      "joint_gallery_candidates": 2
+    },
+    {
+      "id": "confirm3_03_h018",
+      "nearest_build_xy_m": 0.5975366097570938,
+      "joint_gallery_candidates": 2
+    },
+    {
+      "id": "confirm3_04_h018",
+      "nearest_build_xy_m": 0.5563222487411821,
+      "joint_gallery_candidates": 1
+    },
+    {
+      "id": "confirm3_05_h018",
+      "nearest_build_xy_m": 0.5097136282627666,
+      "joint_gallery_candidates": 1
+    },
+    {
+      "id": "confirm3_06_h018",
+      "nearest_build_xy_m": 0.4686782538177051,
+      "joint_gallery_candidates": 2
+    },
+    {
+      "id": "confirm3_07_h018",
+      "nearest_build_xy_m": 0.4637522872417862,
+      "joint_gallery_candidates": 2
+    },
+    {
+      "id": "confirm3_08_h018",
+      "nearest_build_xy_m": 0.4960127193912659,
+      "joint_gallery_candidates": 1
+    },
+    {
+      "id": "confirm3_09_h018",
+      "nearest_build_xy_m": 0.5590586795940159,
+      "joint_gallery_candidates": 1
+    }
+  ],
+  "seeds": {
+    "scouts": 15072,
+    "M36": 15036,
+    "M90": 15090
+  },
+  "linear_base_acquisition_lower_bound_m": 814.2598284618457
+}
