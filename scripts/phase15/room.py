@@ -45,8 +45,24 @@ def permit(root, path, stage, name, design):
             or record.get("room_lock_sha256") != sha(root / "lists" / "lock.json")
             or record.get("allowed", {}).get(name) != sha(design)):
         raise ValueError("Release requires the committed stage freeze, this room lock and the specific list digest")
-    subprocess.run(["git", "merge-base", "--is-ancestor", commit, "HEAD"], check=True,
-                   cwd=Path(__file__).resolve().parents[2])
+    repo = Path(__file__).resolve().parents[2]
+    subprocess.run(["git", "merge-base", "--is-ancestor", commit, "HEAD"], check=True, cwd=repo)
+    # A valid ancestor alone does not prove a phase lock or a role grant.
+    frozen_name = "study/phase15/evidence/locks/confirmation.json"
+    try:
+        payload = subprocess.check_output(["git", "show", commit + ":" + frozen_name],
+                                          stderr=subprocess.PIPE, cwd=repo)
+    except subprocess.CalledProcessError as exc:
+        raise ValueError("The cited commit contains no confirmation lock") from exc
+    if (repo / frozen_name).read_bytes() != payload:
+        raise ValueError("The committed confirmation lock differs from the working copy")
+    frozen = json.loads(payload)
+    if (record["allowed"] != frozen["allowed"][stage]
+            or frozen["room_lock_sha256"] != record["room_lock_sha256"]
+            or frozen["pilot_sha256"] != sha(root / "pilot/manifest.json")):
+        raise ValueError("The approved release and signed design disagree")
+    for filename, digest in frozen["sources"].items():
+        verify(repo / filename, digest)
 
 
 def validate_frames(plan, frames):
