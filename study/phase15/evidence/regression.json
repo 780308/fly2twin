@@ -1,0 +1,112 @@
+{
+  "confirm_H": {
+    "n": 40,
+    "pairs": 200,
+    "full_rank_agree": true,
+    "hits": [
+      "confirm0_03_h018",
+      "confirm0_04_h018",
+      "confirm0_05_h018",
+      "confirm0_06_h018",
+      "confirm0_07_h018",
+      "confirm0_08_h018",
+      "confirm0_09_h018",
+      "confirm1_00_h018",
+      "confirm1_01_h018",
+      "confirm1_02_h018",
+      "confirm1_03_h018"
+    ],
+    "solved": 11,
+    "max_matrix_abs": 0.0,
+    "insufficient": 156,
+    "sealed": {
+      "utc": "2026-12-29T07:00:06+00:00",
+      "matches": "731f34ece17e6e4811eb1a71cd5008afe0d0d9620587efc12e533eb099fddd29",
+      "output": "df5fe2f583a25e9ca2765305dc8a8c0d12d5a0fca42fc65ab94744f54aa15d4c",
+      "gallery": "cb6a7e05dc02c9c1a283e4fdd16753501dcc072a3cd7d3d546a0ce1661333ed1",
+      "modes": [
+        "native"
+      ]
+    },
+    "rank_size": 93
+  },
+  "confirm_M90": {
+    "n": 40,
+    "pairs": 200,
+    "full_rank_agree": true,
+    "hits": [
+      "confirm0_04_h018",
+      "confirm0_05_h018",
+      "confirm0_06_h018",
+      "confirm0_07_h018",
+      "confirm0_08_h018",
+      "confirm0_09_h018",
+      "confirm1_00_h018",
+      "confirm1_01_h018",
+      "confirm1_02_h018",
+      "confirm1_03_h018"
+    ],
+    "solved": 10,
+    "max_matrix_abs": 0.0,
+    "insufficient": 157,
+    "sealed": {
+      "utc": "2026-12-29T07:00:06+00:00",
+      "matches": "de34d999db8e31e4915796a03a283ebbdf56843d44ae16d4bb0faada6c4e33ba",
+      "output": "09354216029ed35217701a5c31c7d3f0966d639a63e159c92c6570c2306b4cb4",
+      "gallery": "cb6a7e05dc02c9c1a283e4fdd16753501dcc072a3cd7d3d546a0ce1661333ed1",
+      "modes": [
+        "native"
+      ]
+    },
+    "rank_size": 96
+  },
+  "dev_H": {
+    "n": 40,
+    "pairs": 200,
+    "full_rank_agree": true,
+    "hits": [
+      "dev0_06_h018",
+      "dev0_07_h018",
+      "dev0_08_h018",
+      "dev0_09_h018"
+    ],
+    "solved": 4,
+    "max_matrix_abs": 0.0,
+    "insufficient": 176,
+    "sealed": {
+      "utc": "2026-12-29T07:00:18+00:00",
+      "matches": "acbc147e0d0954061adfb7f821da2679c879355e76a57ace4f463fc265d839b1",
+      "output": "567d15092c1cbc55c8a79da8671523bf93c367331b20f2c98d4f983693dd4956",
+      "gallery": "cb6a7e05dc02c9c1a283e4fdd16753501dcc072a3cd7d3d546a0ce1661333ed1",
+      "modes": [
+        "native"
+      ]
+    },
+    "rank_size": 93
+  },
+  "dev_M90": {
+    "n": 40,
+    "pairs": 200,
+    "full_rank_agree": true,
+    "hits": [
+      "dev0_05_h018",
+      "dev0_06_h018",
+      "dev0_07_h018",
+      "dev0_08_h018",
+      "dev0_09_h018"
+    ],
+    "solved": 5,
+    "max_matrix_abs": 0.0,
+    "insufficient": 173,
+    "sealed": {
+      "utc": "2026-12-29T07:00:18+00:00",
+      "matches": "96b73dcf9e79905b582893e23cb24280176da9bccf740d38ae4f60a7de20838a",
+      "output": "e1901d0171f660a628605b767321e3a9fc432b62fe7090bc5486cb6d15e3388a",
+      "gallery": "cb6a7e05dc02c9c1a283e4fdd16753501dcc072a3cd7d3d546a0ce1661333ed1",
+      "modes": [
+        "native"
+      ]
+    },
+    "rank_size": 96
+  }
+}
