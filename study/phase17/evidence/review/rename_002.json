@@ -1,0 +1,126 @@
+{
+ "attempts": [
+  "4edac03b52f28cea4bf7a9eab686d859b9939c732b7889c77ac0f94a26c1fb87",
+  "506b27a440d65fc948fa8daed6be3fa7ae3e36728193669291274495ba7fc0be"
+ ],
+ "cases": {
+  "confirm0_03_h018": {
+   "alias": "alpha_h018",
+   "out": {
+    "evidence": null,
+    "final": null,
+    "final_tool": null,
+    "original": null,
+    "pose": null,
+    "reason": "NO_POSE",
+    "rejected": false,
+    "score": null,
+    "status": "NO_POSE",
+    "threshold": null
+   },
+   "top5": [
+    "g055_h018",
+    "g031_h018",
+    "g088_h018",
+    "g071_h018",
+    "g056_h018"
+   ]
+  },
+  "confirm0_04_h018": {
+   "alias": "zeta_h018",
+   "out": {
+    "evidence": true,
+    "final": "g040_h018",
+    "final_tool": "SIFT",
+    "original": "g040_h018",
+    "pose": [
+     [
+      0.07679439809087674,
+      0.0009964188804790775,
+      0.997046452062929,
+      -1.4798966216258975
+     ],
+     [
+      -0.9970433833002504,
+      -0.0025980298126684898,
+      0.07679675812352071,
+      -1.0547672732341546
+     ],
+     [
+      0.0026668781468288105,
+      -0.9999961286877601,
+      0.0007939587160912809,
+      0.17655676645798676
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "reason": "VERIFIED",
+    "rejected": false,
+    "score": 0.8520900881971658,
+    "status": "VERIFIED_RETURN",
+    "threshold": null
+   },
+   "top5": [
+    "g088_h018",
+    "g040_h018",
+    "g056_h018",
+    "g055_h018",
+    "g031_h018"
+   ]
+  },
+  "confirm1_03_h018": {
+   "alias": "beta_h018",
+   "out": {
+    "evidence": true,
+    "final": "g001_h018",
+    "final_tool": "SIFT",
+    "original": "g025_h018",
+    "pose": [
+     [
+      0.9992663905620178,
+      0.030747793714870592,
+      0.02283098497272279,
+      -1.3510566046589596
+     ],
+     [
+      -0.025722661899933916,
+      0.09719365347218403,
+      0.9949330321129712,
+      -0.9704670390905565
+     ],
+     [
+      0.028372968789652897,
+      -0.9947904135577488,
+      0.0979132663925814,
+      -0.41074933879751385
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "reason": "VERIFIED",
+    "rejected": false,
+    "score": 1.0381233111886232,
+    "status": "VERIFIED_RETURN",
+    "threshold": null
+   },
+   "top5": [
+    "g025_h018",
+    "g065_h018",
+    "g001_h018",
+    "g089_h018",
+    "g081_h018"
+   ]
+  }
+ },
+ "module": "scripts.phase17.deploy",
+ "scenario": "CPU AlexNet V11 SIFT V-held"
+}

@@ -1,0 +1,54 @@
+{
+ "attempts": [
+  "2e9332966f1f8b6790169a59bae5014c482db302aaa40fcf8394c097745de804",
+  "49b5002c8d4d81dc5596af11ccd08561e5ce4e4dd109b068bba69aeecc0bd6a5"
+ ],
+ "cases": {
+  "confirm0_00_h018": {
+   "alias": "zeta_h018",
+   "out": {
+    "evidence": null,
+    "final": null,
+    "final_tool": null,
+    "original": null,
+    "pose": null,
+    "reason": "NO_POSE",
+    "rejected": false,
+    "score": null,
+    "status": "NO_POSE",
+    "threshold": null
+   },
+   "top5": [
+    "g095_h018",
+    "g047_h018",
+    "g054_h018",
+    "g045_h018",
+    "g007_h018"
+   ]
+  },
+  "confirm0_03_h018": {
+   "alias": "alpha_h018",
+   "out": {
+    "evidence": null,
+    "final": null,
+    "final_tool": null,
+    "original": null,
+    "pose": null,
+    "reason": "NO_POSE",
+    "rejected": false,
+    "score": null,
+    "status": "NO_POSE",
+    "threshold": null
+   },
+   "top5": [
+    "g055_h018",
+    "g031_h018",
+    "g088_h018",
+    "g071_h018",
+    "g056_h018"
+   ]
+  }
+ },
+ "module": "scripts.phase17.deploy",
+ "scenario": "CPU AlexNet V11 SIFT V-held"
+}

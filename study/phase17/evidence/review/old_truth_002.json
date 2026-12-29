@@ -1,0 +1,35 @@
+{
+ "confirm": {
+  "counts": {
+   "candidate_errors": 743,
+   "candidate_slots": 1600,
+   "method_slots": 12000,
+   "queries": 320
+  },
+  "gt_sha": "6951caa57c6204a62fa9fa208e5f0dd9aa748609df4636ccbd002d69dd8aa171",
+  "max_rotation_delta_deg": 4.99248802021679e-11,
+  "max_translation_delta_m": 2.220446049250313e-16
+ },
+ "dev": {
+  "counts": {
+   "candidate_errors": 876,
+   "candidate_slots": 2000,
+   "method_slots": 12160,
+   "queries": 400
+  },
+  "gt_sha": "2e2d67a74162891c6871e717d00141371af960aab1d60b2c5c6155c4d6527b31",
+  "max_rotation_delta_deg": 8.247129888727667e-11,
+  "max_translation_delta_m": 1.1102230246251565e-16
+ },
+ "icl": {
+  "counts": {
+   "candidate_errors": 616,
+   "candidate_slots": 2000,
+   "method_slots": 12160,
+   "queries": 400
+  },
+  "gt_sha": "8972aa2d8db229d6f574ac7f7e248e3b3a31525396bee912934faef282d63d61",
+  "max_rotation_delta_deg": 5.0422641756364683e-11,
+  "max_translation_delta_m": 1.1102230246251565e-16
+ }
+}

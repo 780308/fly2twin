@@ -1,0 +1,282 @@
+[
+ {
+  "batch": "dev",
+  "far_pixels": [
+   80741
+  ],
+  "max_score_error": 0.0,
+  "q": "confirm0_00_h018",
+  "rank": 1,
+  "tag": "AlexNet_V11_X"
+ },
+ {
+  "batch": "dev",
+  "far_pixels": [
+   81093,
+   79116
+  ],
+  "max_score_error": 0.0,
+  "q": "confirm0_02_h018",
+  "rank": 3,
+  "tag": "AlexNet_V11_X"
+ },
+ {
+  "batch": "dev",
+  "far_pixels": [
+   35072,
+   35721
+  ],
+  "max_score_error": 1.1102230246251565e-16,
+  "q": "confirm1_00_h018",
+  "rank": 2,
+  "tag": "AlexNet_V11_X"
+ },
+ {
+  "batch": "dev",
+  "far_pixels": [
+   74142,
+   74494
+  ],
+  "max_score_error": 0.0,
+  "q": "confirm2_00_h018",
+  "rank": 5,
+  "tag": "AlexNet_V11_X"
+ },
+ {
+  "batch": "dev",
+  "far_pixels": [
+   39433,
+   39429
+  ],
+  "max_score_error": 0.0,
+  "q": "confirm3_00_h018",
+  "rank": 3,
+  "tag": "AlexNet_V11_X"
+ },
+ {
+  "batch": "confirm",
+  "far_pixels": [
+   81507,
+   82107
+  ],
+  "max_score_error": 0.0,
+  "q": "new0_00_h018",
+  "rank": 3,
+  "tag": "AlexNet_V11_X"
+ },
+ {
+  "batch": "confirm",
+  "far_pixels": [
+   31481
+  ],
+  "max_score_error": 0.0,
+  "q": "new0_09_h018",
+  "rank": 1,
+  "tag": "AlexNet_V11_X"
+ },
+ {
+  "batch": "confirm",
+  "far_pixels": [
+   35624,
+   35692
+  ],
+  "max_score_error": 0.0,
+  "q": "new1_00_h018",
+  "rank": 1,
+  "tag": "AlexNet_V11_X"
+ },
+ {
+  "batch": "confirm",
+  "far_pixels": [
+   76598,
+   75956,
+   75926
+  ],
+  "max_score_error": 0.0,
+  "q": "new2_00_h018",
+  "rank": 1,
+  "tag": "AlexNet_V11_X"
+ },
+ {
+  "batch": "confirm",
+  "dual": {
+   "available": true,
+   "rank": 4,
+   "scores": [
+    0.9968884745621435,
+    0.5276399633058312
+   ],
+   "tool": "SIFT"
+  },
+  "far_pixels": [
+   77963,
+   77473,
+   76759
+  ],
+  "max_score_error": 0.0,
+  "q": "new2_01_h018",
+  "rank": 5,
+  "tag": "AlexNet_V11_X"
+ },
+ {
+  "batch": "confirm",
+  "far_pixels": [
+   40150,
+   39836
+  ],
+  "max_score_error": 0.0,
+  "q": "new3_00_h018",
+  "rank": 3,
+  "tag": "AlexNet_V11_X"
+ },
+ {
+  "batch": "confirm",
+  "far_pixels": [
+   77260,
+   77481,
+   77228
+  ],
+  "max_score_error": 1.1102230246251565e-16,
+  "q": "new2_01_h018",
+  "rank": 3,
+  "tag": "AlexNet_V11_SIFT"
+ },
+ {
+  "batch": "icl",
+  "far_pixels": [
+   0,
+   0
+  ],
+  "max_score_error": 0.0,
+  "q": "confirm0_00_h018",
+  "rank": 1,
+  "tag": "AlexNet_V11_X"
+ },
+ {
+  "batch": "icl",
+  "far_pixels": [],
+  "max_score_error": 0,
+  "q": "confirm0_03_h018",
+  "rank": 0,
+  "tag": "AlexNet_V11_X"
+ },
+ {
+  "batch": "icl",
+  "far_pixels": [
+   0,
+   0,
+   0
+  ],
+  "max_score_error": 1.1102230246251565e-16,
+  "q": "confirm1_00_h018",
+  "rank": 4,
+  "tag": "AlexNet_V11_X"
+ },
+ {
+  "batch": "icl",
+  "far_pixels": [
+   0
+  ],
+  "max_score_error": 0.0,
+  "q": "confirm1_02_h018",
+  "rank": 1,
+  "tag": "AlexNet_V11_X"
+ },
+ {
+  "batch": "icl",
+  "dual": {
+   "available": false,
+   "rank": 5,
+   "tool": "X"
+  },
+  "far_pixels": [
+   0
+  ],
+  "max_score_error": 0.0,
+  "q": "confirm1_08_h018",
+  "rank": 5,
+  "tag": "AlexNet_V11_X"
+ },
+ {
+  "batch": "icl",
+  "far_pixels": [
+   0,
+   0,
+   0
+  ],
+  "max_score_error": 0.0,
+  "q": "confirm2_00_h018",
+  "rank": 5,
+  "tag": "AlexNet_V11_X"
+ },
+ {
+  "batch": "icl",
+  "far_pixels": [],
+  "max_score_error": 0,
+  "q": "confirm3_00_h018",
+  "rank": 0,
+  "tag": "AlexNet_V11_X"
+ },
+ {
+  "batch": "icl",
+  "far_pixels": [],
+  "max_score_error": 0,
+  "q": "confirm3_08_h018",
+  "rank": 0,
+  "tag": "AlexNet_V11_X"
+ },
+ {
+  "batch": "icl",
+  "far_pixels": [],
+  "max_score_error": 0,
+  "q": "confirm1_08_h018",
+  "rank": 0,
+  "tag": "AlexNet_V11_SIFT"
+ },
+ {
+  "batch": "icl",
+  "dual": {
+   "available": false,
+   "rank": 5,
+   "tool": "X"
+  },
+  "far_pixels": [
+   0
+  ],
+  "max_score_error": 0.0,
+  "q": "confirm3_08_h018",
+  "rank": 5,
+  "tag": "NetVLAD_V11_X"
+ },
+ {
+  "batch": "icl",
+  "far_pixels": [],
+  "max_score_error": 0,
+  "q": "confirm3_08_h018",
+  "rank": 0,
+  "tag": "NetVLAD_V11_SIFT"
+ },
+ {
+  "batch": "icl",
+  "dual": {
+   "available": false,
+   "rank": 1,
+   "tool": "X"
+  },
+  "far_pixels": [
+   0
+  ],
+  "max_score_error": 0.0,
+  "q": "confirm3_08_h018",
+  "rank": 1,
+  "tag": "NetVLAD_V00_X"
+ },
+ {
+  "batch": "icl",
+  "far_pixels": [],
+  "max_score_error": 0,
+  "q": "confirm3_08_h018",
+  "rank": 0,
+  "tag": "NetVLAD_V00_SIFT"
+ }
+]

@@ -1,0 +1,130 @@
+[
+ {
+  "B_held": "VERIFIED",
+  "batch": "dev",
+  "counts": {
+   "candidates": 5,
+   "mask_score_pairs": 10,
+   "poses": 1,
+   "renders": 1,
+   "supports": 15
+  },
+  "max_error": 1.1102230246251565e-16,
+  "parent": "27a1823188b3c6d20531213655a7b2886a06fc3e5fad26787c59e5a893701639",
+  "production": "direct_dev_001",
+  "q": "confirm0_00_h018",
+  "tag": "AlexNet_V11_X"
+ },
+ {
+  "B_held": "NOT_TRIGGERED",
+  "batch": "dev",
+  "counts": {
+   "candidates": 5,
+   "mask_score_pairs": 15,
+   "poses": 2,
+   "renders": 2,
+   "supports": 15
+  },
+  "max_error": 0.0,
+  "parent": "27a1823188b3c6d20531213655a7b2886a06fc3e5fad26787c59e5a893701639",
+  "production": "direct_dev_001",
+  "q": "confirm1_00_h018",
+  "tag": "AlexNet_V11_X"
+ },
+ {
+  "B_held": "NOT_TRIGGERED",
+  "batch": "dev",
+  "counts": {
+   "candidates": 5,
+   "mask_score_pairs": 15,
+   "poses": 2,
+   "renders": 2,
+   "supports": 15
+  },
+  "max_error": 2.220446049250313e-16,
+  "parent": "27a1823188b3c6d20531213655a7b2886a06fc3e5fad26787c59e5a893701639",
+  "production": "direct_dev_001",
+  "q": "confirm2_00_h018",
+  "tag": "AlexNet_V11_X"
+ },
+ {
+  "B_held": "NOT_TRIGGERED",
+  "batch": "dev",
+  "counts": {
+   "candidates": 5,
+   "mask_score_pairs": 15,
+   "poses": 2,
+   "renders": 2,
+   "supports": 15
+  },
+  "max_error": 2.220446049250313e-16,
+  "parent": "27a1823188b3c6d20531213655a7b2886a06fc3e5fad26787c59e5a893701639",
+  "production": "direct_dev_001",
+  "q": "confirm3_00_h018",
+  "tag": "AlexNet_V11_X"
+ },
+ {
+  "B_held": "NOT_TRIGGERED",
+  "batch": "dev",
+  "counts": {
+   "candidates": 5,
+   "mask_score_pairs": 20,
+   "poses": 3,
+   "renders": 3,
+   "supports": 15
+  },
+  "max_error": 1.1102230246251565e-16,
+  "parent": "27a1823188b3c6d20531213655a7b2886a06fc3e5fad26787c59e5a893701639",
+  "production": "direct_dev_001",
+  "q": "confirm0_00_h018",
+  "tag": "AlexNet_V11_SIFT"
+ },
+ {
+  "B_held": "NOT_TRIGGERED",
+  "batch": "dev",
+  "counts": {
+   "candidates": 5,
+   "mask_score_pairs": 20,
+   "poses": 3,
+   "renders": 3,
+   "supports": 15
+  },
+  "max_error": 1.1102230246251565e-16,
+  "parent": "27a1823188b3c6d20531213655a7b2886a06fc3e5fad26787c59e5a893701639",
+  "production": "direct_dev_001",
+  "q": "confirm1_00_h018",
+  "tag": "AlexNet_V11_SIFT"
+ },
+ {
+  "B_held": "NOT_TRIGGERED",
+  "batch": "dev",
+  "counts": {
+   "candidates": 5,
+   "mask_score_pairs": 15,
+   "poses": 2,
+   "renders": 2,
+   "supports": 15
+  },
+  "max_error": 1.1102230246251565e-16,
+  "parent": "27a1823188b3c6d20531213655a7b2886a06fc3e5fad26787c59e5a893701639",
+  "production": "direct_dev_001",
+  "q": "confirm2_00_h018",
+  "tag": "AlexNet_V11_SIFT"
+ },
+ {
+  "B_held": "NOT_TRIGGERED",
+  "batch": "dev",
+  "counts": {
+   "candidates": 5,
+   "mask_score_pairs": 20,
+   "poses": 3,
+   "renders": 3,
+   "supports": 15
+  },
+  "max_error": 1.1102230246251565e-16,
+  "parent": "27a1823188b3c6d20531213655a7b2886a06fc3e5fad26787c59e5a893701639",
+  "production": "direct_dev_001",
+  "q": "confirm3_00_h018",
+  "tag": "AlexNet_V11_SIFT"
+ }
+]

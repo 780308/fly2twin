@@ -1,0 +1,103 @@
+{
+ "detected": [
+  {
+   "exception": "AssertionError",
+   "result": "DETECTED",
+   "test": "drop fifth candidate"
+  },
+  {
+   "exception": "AssertionError",
+   "result": "DETECTED",
+   "test": "repeat candidate"
+  },
+  {
+   "exception": "AssertionError",
+   "result": "DETECTED",
+   "test": "replace top five ID"
+  },
+  {
+   "exception": "AssertionError",
+   "result": "DETECTED",
+   "test": "alter fitted index"
+  },
+  {
+   "exception": "AssertionError",
+   "result": "DETECTED",
+   "test": "treat every filled pixel as a hit"
+  },
+  {
+   "exception": "AssertionError",
+   "result": "DETECTED",
+   "test": "substitute observed W RGB for the rendered A image"
+  },
+  {
+   "exception": "AssertionError",
+   "result": "DETECTED",
+   "test": "swap reference camera"
+  },
+  {
+   "exception": "AssertionError",
+   "result": "DETECTED",
+   "test": "swap reference optical depth"
+  },
+  {
+   "exception": "AssertionError",
+   "result": "DETECTED",
+   "test": "forge winner"
+  },
+  {
+   "exception": "AssertionError",
+   "result": "DETECTED",
+   "test": "forge rejection"
+  },
+  {
+   "exception": "AssertionError",
+   "result": "DETECTED",
+   "test": "replace a parent of a completed candidate cache"
+  }
+ ],
+ "fixtures": {
+  "Vheld": {
+   "candidates": [
+    {
+     "block_counts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "blocks": 0,
+     "d": null,
+     "mask": "595330b27079bbd5837b725a1610da6455e9a22d60d84f83f70aaf9ebd1f405d",
+     "rank": 2,
+     "windows": 0
+    }
+   ],
+   "evidence": false,
+   "rank": 2
+  },
+  "query_texture": 0,
+  "refusal": [
+   "INSUFFICIENT_EVIDENCE",
+   2
+  ],
+  "type": "synthetic flat query and real black surface at z=1m",
+  "zero": [
+   "NO_SOLUTION",
+   null
+  ]
+ },
+ "source": "original artifacts read-only, faults applied to fresh in-memory copies or a private temporary file"
+}

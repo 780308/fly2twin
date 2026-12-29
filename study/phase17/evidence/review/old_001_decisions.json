@@ -1,0 +1,11 @@
+{
+ "B_held_status": {
+  "ABOVE_THRESHOLD": 1,
+  "NOT_TRIGGERED": 13,
+  "NO_POSE": 6,
+  "VERIFIED": 5
+ },
+ "bound_blind_seal": "ca6cabf3815ce2b55a05e29f1c22fa8459c6f0a151ccbe969fe50b9cf50f8305",
+ "cases": 25,
+ "comparisons_per_case": 16
+}
