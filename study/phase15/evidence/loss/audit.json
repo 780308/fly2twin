@@ -1,0 +1,35 @@
+{
+  "scene": "icl",
+  "split": "dev",
+  "post_hoc": true,
+  "runs": [
+    "build_001",
+    "select_001",
+    "trace_001"
+  ],
+  "time_utc": "2026-12-29T07:17:37+00:00",
+  "point_count": 169045,
+  "query_frames": 80,
+  "step_px": 12,
+  "phase_px": 6,
+  "local_texture_std_max_gray": 5.0,
+  "gray_window_px": 9,
+  "support_tolerance_m": 0.05,
+  "q20_m": 0.2,
+  "unique_construction_observations": 441,
+  "construction_files_opened": 1086,
+  "legacy_same_points_per_arm": 512,
+  "legacy_exact_columns": 9,
+  "read_files": 1543,
+  "read_bytes_unique": 516907179,
+  "sample_sha256": "530449d1abd07be240d2f7a5e3aa2ce80424d023bbc9a2c76991c0124a91ca11",
+  "reads_sha256": "b714bc91189b648b70a6d9b211c61df297b62d77c2947beee56d0eae22c778ed",
+  "seconds": {
+    "read_query_and_receipts": 0.8124172500101849,
+    "input_support": 3.687579277000623,
+    "legacy_exact_check": 1.531179092999082,
+    "mesh_distance": 0.46131468401290476,
+    "elapsed": 7.071012861997588
+  },
+  "peak_rss_kib": 470560
+}

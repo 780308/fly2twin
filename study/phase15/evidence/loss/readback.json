@@ -1,0 +1,37 @@
+{
+  "run": "/home/dongxianghong/projects/fly2twin_work/phase15_task_real2sim/icl/loss_002",
+  "operation": "/home/dongxianghong/projects/fly2twin_work/phase15_task_real2sim/operations/loss_002",
+  "code_sha256": "59e1e1b158a8541affae607851a154ab37be2e4bc34f6db4764ddae8555159d8",
+  "confirmed_unique_work_data_opens": 1542,
+  "work_data_open_syscalls": 4813,
+  "reopened_outputs_for_sha256": [
+    "reads.json",
+    "sample_detail.npz"
+  ],
+  "reads_manifest_sha256": "b714bc91189b648b70a6d9b211c61df297b62d77c2947beee56d0eae22c778ed",
+  "system_calls_sha256": "cf9096e029440fe48f3b0e2dd5964e85d4990c1429c3608cf3c6b2617f08835f",
+  "confirm_gallery_room_data_files_opened": 0,
+  "resource": {
+    "Elapsed (wall clock) time (h:mm:ss or m:ss)": "0:08.25",
+    "Maximum resident set size (kbytes)": "470560",
+    "Exit status": "0"
+  },
+  "identical_to_first_run_sha256": {
+    "losses.csv": "ce5bc75795b85c5570f83c61d4d082d2a3b65cb929456b650bfbf5da5d9c3f3c",
+    "support.csv": "84677f2f8c81a9aeb236ea976cfa4e057a96d1868a49eee922c5855a814b4826",
+    "queries.csv": "0cdeb533959e2009b4c1dafd58324b3b71d8d8e5a6b75bc60695ff2d71987712",
+    "selection_steps.csv": "44aca04cf5df92d61db22a1191b54c7ac3d8d3d067cb32c6476c693a579ff3f8",
+    "examples.json": "16118707155ca5afe9d496c30b3922a91d230b250ba43d8bc2dc9b3419266552",
+    "sample_detail.npz": "530449d1abd07be240d2f7a5e3aa2ce80424d023bbc9a2c76991c0124a91ca11"
+  },
+  "published_files": {
+    "support.csv": "84677f2f8c81a9aeb236ea976cfa4e057a96d1868a49eee922c5855a814b4826",
+    "quality.csv": "557a1698f43fe47294a1363d3248729753b3339fa0fca3405600c3655cb6a329",
+    "selection_verified.csv": "d7692fc5df9824dede059324c1f9e9037cac1098b8a001d6ad3dcd0519ce982d",
+    "audit.json": "d529d80d84cf5ddd1972435f1de4ad1a25455e4b07c65834e5c25469634e1b97",
+    "losses.csv": "ce5bc75795b85c5570f83c61d4d082d2a3b65cb929456b650bfbf5da5d9c3f3c",
+    "selection_steps.csv": "44aca04cf5df92d61db22a1191b54c7ac3d8d3d067cb32c6476c693a579ff3f8",
+    "examples.json": "16118707155ca5afe9d496c30b3922a91d230b250ba43d8bc2dc9b3419266552",
+    "queries.csv": "0cdeb533959e2009b4c1dafd58324b3b71d8d8e5a6b75bc60695ff2d71987712"
+  }
+}

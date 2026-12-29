@@ -1,0 +1,942 @@
+{
+  "G36_good_T36_fail": {
+    "other_zero_support": {
+      "query": "dev2_04_h018",
+      "segment": "dev2",
+      "height_cm": 18,
+      "world_xyz_m": [
+        -2.512064441149821,
+        -1.411345747348143,
+        0.18830719066517693
+      ],
+      "pixel": [
+        318,
+        234
+      ],
+      "reference_z_m": 0.6343672871589661,
+      "gray_local_std": 0.8037388324737549,
+      "arms": {
+        "G36": {
+          "query_rendered_z_m": 0.6344373822212219,
+          "q20_good": true,
+          "nearest_tsdf_m": 6.98575604474172e-05,
+          "votes": {
+            "fov_out": 358,
+            "range_out": 0,
+            "depth_missing": 0,
+            "foreground": 1,
+            "surface_behind": 0,
+            "support": 3,
+            "support_025": 3,
+            "support_100": 3,
+            "support_low": 3,
+            "target_below_05": 0,
+            "target_over_6": 0,
+            "distinct_cells": 3,
+            "incoming_45deg_bins": 1
+          }
+        },
+        "T36": {
+          "query_rendered_z_m": 0.0,
+          "q20_good": false,
+          "nearest_tsdf_m": 0.07419291883707047,
+          "votes": {
+            "fov_out": 360,
+            "range_out": 1,
+            "depth_missing": 0,
+            "foreground": 1,
+            "surface_behind": 0,
+            "support": 0,
+            "support_025": 0,
+            "support_100": 0,
+            "support_low": 0,
+            "target_below_05": 1,
+            "target_over_6": 0,
+            "distinct_cells": 0,
+            "incoming_45deg_bins": 0
+          }
+        },
+        "M36": {
+          "query_rendered_z_m": 0.6339277029037476,
+          "q20_good": true,
+          "nearest_tsdf_m": 0.0004384828789625317,
+          "votes": {
+            "fov_out": 356,
+            "range_out": 2,
+            "depth_missing": 0,
+            "foreground": 1,
+            "surface_behind": 0,
+            "support": 3,
+            "support_025": 3,
+            "support_100": 3,
+            "support_low": 3,
+            "target_below_05": 2,
+            "target_over_6": 0,
+            "distinct_cells": 3,
+            "incoming_45deg_bins": 1
+          }
+        }
+      }
+    },
+    "other_weak_support": {
+      "query": "dev2_03_h018",
+      "segment": "dev2",
+      "height_cm": 18,
+      "world_xyz_m": [
+        -2.5120642205364043,
+        -1.313198198287913,
+        0.18830251915114266
+      ],
+      "pixel": [
+        318,
+        234
+      ],
+      "reference_z_m": 0.6340105533599854,
+      "gray_local_std": 1.1103649139404297,
+      "arms": {
+        "G36": {
+          "query_rendered_z_m": 0.6336894631385803,
+          "q20_good": true,
+          "nearest_tsdf_m": 0.00032046830165199935,
+          "votes": {
+            "fov_out": 358,
+            "range_out": 0,
+            "depth_missing": 0,
+            "foreground": 1,
+            "surface_behind": 0,
+            "support": 3,
+            "support_025": 3,
+            "support_100": 3,
+            "support_low": 3,
+            "target_below_05": 0,
+            "target_over_6": 0,
+            "distinct_cells": 3,
+            "incoming_45deg_bins": 1
+          }
+        },
+        "T36": {
+          "query_rendered_z_m": 0.0,
+          "q20_good": false,
+          "nearest_tsdf_m": 0.0007527578272856772,
+          "votes": {
+            "fov_out": 360,
+            "range_out": 0,
+            "depth_missing": 0,
+            "foreground": 1,
+            "surface_behind": 0,
+            "support": 1,
+            "support_025": 1,
+            "support_100": 1,
+            "support_low": 1,
+            "target_below_05": 0,
+            "target_over_6": 0,
+            "distinct_cells": 1,
+            "incoming_45deg_bins": 1
+          }
+        },
+        "M36": {
+          "query_rendered_z_m": 0.6338422894477844,
+          "q20_good": true,
+          "nearest_tsdf_m": 0.00016784736362751573,
+          "votes": {
+            "fov_out": 354,
+            "range_out": 3,
+            "depth_missing": 0,
+            "foreground": 1,
+            "surface_behind": 0,
+            "support": 4,
+            "support_025": 4,
+            "support_100": 4,
+            "support_low": 4,
+            "target_below_05": 3,
+            "target_over_6": 0,
+            "distinct_cells": 4,
+            "incoming_45deg_bins": 1
+          }
+        }
+      }
+    },
+    "other_multi_surface_distant": {
+      "query": "dev1_04_h018",
+      "segment": "dev1",
+      "height_cm": 18,
+      "world_xyz_m": [
+        -2.059670376805304,
+        0.3698362914490885,
+        -0.0015260674272264962
+      ],
+      "pixel": [
+        366,
+        294
+      ],
+      "reference_z_m": 1.398916482925415,
+      "gray_local_std": 0.6170375943183899,
+      "arms": {
+        "G36": {
+          "query_rendered_z_m": 1.3899357318878174,
+          "q20_good": true,
+          "nearest_tsdf_m": 0.001106758019886911,
+          "votes": {
+            "fov_out": 349,
+            "range_out": 0,
+            "depth_missing": 2,
+            "foreground": 3,
+            "surface_behind": 0,
+            "support": 8,
+            "support_025": 8,
+            "support_100": 8,
+            "support_low": 8,
+            "target_below_05": 0,
+            "target_over_6": 0,
+            "distinct_cells": 8,
+            "incoming_45deg_bins": 2
+          }
+        },
+        "T36": {
+          "query_rendered_z_m": 0.0,
+          "q20_good": false,
+          "nearest_tsdf_m": 0.05096074566245079,
+          "votes": {
+            "fov_out": 348,
+            "range_out": 0,
+            "depth_missing": 3,
+            "foreground": 1,
+            "surface_behind": 1,
+            "support": 9,
+            "support_025": 9,
+            "support_100": 10,
+            "support_low": 9,
+            "target_below_05": 0,
+            "target_over_6": 0,
+            "distinct_cells": 9,
+            "incoming_45deg_bins": 2
+          }
+        },
+        "M36": {
+          "query_rendered_z_m": 1.3952466249465942,
+          "q20_good": true,
+          "nearest_tsdf_m": 0.0004774219123646617,
+          "votes": {
+            "fov_out": 353,
+            "range_out": 0,
+            "depth_missing": 1,
+            "foreground": 3,
+            "surface_behind": 0,
+            "support": 5,
+            "support_025": 5,
+            "support_100": 5,
+            "support_low": 5,
+            "target_below_05": 0,
+            "target_over_6": 0,
+            "distinct_cells": 5,
+            "incoming_45deg_bins": 2
+          }
+        }
+      }
+    },
+    "other_multi_surface_near": {
+      "query": "dev0_04_h018",
+      "segment": "dev0",
+      "height_cm": 18,
+      "world_xyz_m": [
+        1.9640045356798121,
+        -1.3913560914441188,
+        0.003603080000196157
+      ],
+      "pixel": [
+        342,
+        258
+      ],
+      "reference_z_m": 4.0046868324279785,
+      "gray_local_std": 10.342924118041992,
+      "arms": {
+        "G36": {
+          "query_rendered_z_m": 3.977400302886963,
+          "q20_good": true,
+          "nearest_tsdf_m": 0.00786195695400238,
+          "votes": {
+            "fov_out": 307,
+            "range_out": 1,
+            "depth_missing": 1,
+            "foreground": 43,
+            "surface_behind": 0,
+            "support": 10,
+            "support_025": 10,
+            "support_100": 10,
+            "support_low": 10,
+            "target_below_05": 1,
+            "target_over_6": 0,
+            "distinct_cells": 10,
+            "incoming_45deg_bins": 2
+          }
+        },
+        "T36": {
+          "query_rendered_z_m": 0.0,
+          "q20_good": false,
+          "nearest_tsdf_m": 0.00805920735001564,
+          "votes": {
+            "fov_out": 308,
+            "range_out": 0,
+            "depth_missing": 2,
+            "foreground": 44,
+            "surface_behind": 0,
+            "support": 8,
+            "support_025": 8,
+            "support_100": 8,
+            "support_low": 8,
+            "target_below_05": 0,
+            "target_over_6": 0,
+            "distinct_cells": 8,
+            "incoming_45deg_bins": 2
+          }
+        },
+        "M36": {
+          "query_rendered_z_m": 0.0,
+          "q20_good": false,
+          "nearest_tsdf_m": 0.008974877186119556,
+          "votes": {
+            "fov_out": 308,
+            "range_out": 0,
+            "depth_missing": 0,
+            "foreground": 50,
+            "surface_behind": 0,
+            "support": 4,
+            "support_025": 4,
+            "support_100": 4,
+            "support_low": 4,
+            "target_below_05": 0,
+            "target_over_6": 0,
+            "distinct_cells": 4,
+            "incoming_45deg_bins": 1
+          }
+        }
+      }
+    },
+    "other_missing": {
+      "query": "dev2_03_h018",
+      "segment": "dev2",
+      "height_cm": 18,
+      "world_xyz_m": [
+        -2.5120642205364043,
+        -1.313198198287913,
+        0.18830251915114266
+      ],
+      "pixel": [
+        318,
+        234
+      ],
+      "reference_z_m": 0.6340105533599854,
+      "gray_local_std": 1.1103649139404297,
+      "arms": {
+        "G36": {
+          "query_rendered_z_m": 0.6336894631385803,
+          "q20_good": true,
+          "nearest_tsdf_m": 0.00032046830165199935,
+          "votes": {
+            "fov_out": 358,
+            "range_out": 0,
+            "depth_missing": 0,
+            "foreground": 1,
+            "surface_behind": 0,
+            "support": 3,
+            "support_025": 3,
+            "support_100": 3,
+            "support_low": 3,
+            "target_below_05": 0,
+            "target_over_6": 0,
+            "distinct_cells": 3,
+            "incoming_45deg_bins": 1
+          }
+        },
+        "T36": {
+          "query_rendered_z_m": 0.0,
+          "q20_good": false,
+          "nearest_tsdf_m": 0.0007527578272856772,
+          "votes": {
+            "fov_out": 360,
+            "range_out": 0,
+            "depth_missing": 0,
+            "foreground": 1,
+            "surface_behind": 0,
+            "support": 1,
+            "support_025": 1,
+            "support_100": 1,
+            "support_low": 1,
+            "target_below_05": 0,
+            "target_over_6": 0,
+            "distinct_cells": 1,
+            "incoming_45deg_bins": 1
+          }
+        },
+        "M36": {
+          "query_rendered_z_m": 0.6338422894477844,
+          "q20_good": true,
+          "nearest_tsdf_m": 0.00016784736362751573,
+          "votes": {
+            "fov_out": 354,
+            "range_out": 3,
+            "depth_missing": 0,
+            "foreground": 1,
+            "surface_behind": 0,
+            "support": 4,
+            "support_025": 4,
+            "support_100": 4,
+            "support_low": 4,
+            "target_below_05": 3,
+            "target_over_6": 0,
+            "distinct_cells": 4,
+            "incoming_45deg_bins": 1
+          }
+        }
+      }
+    },
+    "other_wrong": {
+      "query": "dev0_07_h018",
+      "segment": "dev0",
+      "height_cm": 18,
+      "world_xyz_m": [
+        -0.9470327268730607,
+        -0.872445935279072,
+        0.37261091578574407
+      ],
+      "pixel": [
+        354,
+        174
+      ],
+      "reference_z_m": 1.2350623607635498,
+      "gray_local_std": 82.83873748779297,
+      "arms": {
+        "G36": {
+          "query_rendered_z_m": 1.2731690406799316,
+          "q20_good": true,
+          "nearest_tsdf_m": 0.012637598440051079,
+          "votes": {
+            "fov_out": 350,
+            "range_out": 1,
+            "depth_missing": 0,
+            "foreground": 1,
+            "surface_behind": 0,
+            "support": 10,
+            "support_025": 10,
+            "support_100": 10,
+            "support_low": 10,
+            "target_below_05": 1,
+            "target_over_6": 0,
+            "distinct_cells": 10,
+            "incoming_45deg_bins": 2
+          }
+        },
+        "T36": {
+          "query_rendered_z_m": 4.967287063598633,
+          "q20_good": false,
+          "nearest_tsdf_m": 0.012375835329294205,
+          "votes": {
+            "fov_out": 348,
+            "range_out": 0,
+            "depth_missing": 0,
+            "foreground": 1,
+            "surface_behind": 0,
+            "support": 13,
+            "support_025": 13,
+            "support_100": 13,
+            "support_low": 13,
+            "target_below_05": 0,
+            "target_over_6": 0,
+            "distinct_cells": 13,
+            "incoming_45deg_bins": 2
+          }
+        },
+        "M36": {
+          "query_rendered_z_m": 1.2725908756256104,
+          "q20_good": true,
+          "nearest_tsdf_m": 0.012656857259571552,
+          "votes": {
+            "fov_out": 356,
+            "range_out": 0,
+            "depth_missing": 0,
+            "foreground": 1,
+            "surface_behind": 0,
+            "support": 5,
+            "support_025": 5,
+            "support_100": 5,
+            "support_low": 5,
+            "target_below_05": 0,
+            "target_over_6": 0,
+            "distinct_cells": 5,
+            "incoming_45deg_bins": 1
+          }
+        }
+      }
+    }
+  },
+  "T36_good_G36_fail": {
+    "other_zero_support": {
+      "query": "dev0_09_h018",
+      "segment": "dev0",
+      "height_cm": 18,
+      "world_xyz_m": [
+        2.5616419121185947,
+        4.06141570090066,
+        1.0911256275858199
+      ],
+      "pixel": [
+        318,
+        186
+      ],
+      "reference_z_m": 7.152761936187744,
+      "gray_local_std": 21.686779022216797,
+      "arms": {
+        "G36": {
+          "query_rendered_z_m": 0.0,
+          "q20_good": false,
+          "nearest_tsdf_m": 0.02395791746675968,
+          "votes": {
+            "fov_out": 314,
+            "range_out": 43,
+            "depth_missing": 0,
+            "foreground": 5,
+            "surface_behind": 0,
+            "support": 0,
+            "support_025": 0,
+            "support_100": 0,
+            "support_low": 0,
+            "target_below_05": 0,
+            "target_over_6": 43,
+            "distinct_cells": 0,
+            "incoming_45deg_bins": 0
+          }
+        },
+        "T36": {
+          "query_rendered_z_m": 7.151749610900879,
+          "q20_good": true,
+          "nearest_tsdf_m": 0.0007160322857089341,
+          "votes": {
+            "fov_out": 314,
+            "range_out": 43,
+            "depth_missing": 0,
+            "foreground": 4,
+            "surface_behind": 0,
+            "support": 1,
+            "support_025": 1,
+            "support_100": 1,
+            "support_low": 0,
+            "target_below_05": 0,
+            "target_over_6": 43,
+            "distinct_cells": 1,
+            "incoming_45deg_bins": 1
+          }
+        },
+        "M36": {
+          "query_rendered_z_m": 7.1517438888549805,
+          "q20_good": true,
+          "nearest_tsdf_m": 0.0007087875856086612,
+          "votes": {
+            "fov_out": 314,
+            "range_out": 43,
+            "depth_missing": 0,
+            "foreground": 3,
+            "surface_behind": 0,
+            "support": 2,
+            "support_025": 2,
+            "support_100": 2,
+            "support_low": 0,
+            "target_below_05": 0,
+            "target_over_6": 43,
+            "distinct_cells": 2,
+            "incoming_45deg_bins": 1
+          }
+        }
+      }
+    },
+    "other_weak_support": {
+      "query": "dev0_04_h018",
+      "segment": "dev0",
+      "height_cm": 18,
+      "world_xyz_m": [
+        2.0833664735886326,
+        -0.9133372746405606,
+        -0.0032903243246532876
+      ],
+      "pixel": [
+        294,
+        258
+      ],
+      "reference_z_m": 4.1611857414245605,
+      "gray_local_std": 24.170446395874023,
+      "arms": {
+        "G36": {
+          "query_rendered_z_m": 0.0,
+          "q20_good": false,
+          "nearest_tsdf_m": 0.025874672457575798,
+          "votes": {
+            "fov_out": 317,
+            "range_out": 0,
+            "depth_missing": 0,
+            "foreground": 39,
+            "surface_behind": 4,
+            "support": 2,
+            "support_025": 1,
+            "support_100": 8,
+            "support_low": 2,
+            "target_below_05": 0,
+            "target_over_6": 0,
+            "distinct_cells": 2,
+            "incoming_45deg_bins": 2
+          }
+        },
+        "T36": {
+          "query_rendered_z_m": 4.214417934417725,
+          "q20_good": true,
+          "nearest_tsdf_m": 0.0048988377675414085,
+          "votes": {
+            "fov_out": 317,
+            "range_out": 0,
+            "depth_missing": 0,
+            "foreground": 38,
+            "surface_behind": 4,
+            "support": 3,
+            "support_025": 2,
+            "support_100": 8,
+            "support_low": 2,
+            "target_below_05": 0,
+            "target_over_6": 0,
+            "distinct_cells": 3,
+            "incoming_45deg_bins": 2
+          }
+        },
+        "M36": {
+          "query_rendered_z_m": 0.0,
+          "q20_good": false,
+          "nearest_tsdf_m": 0.025873852893710136,
+          "votes": {
+            "fov_out": 317,
+            "range_out": 0,
+            "depth_missing": 0,
+            "foreground": 42,
+            "surface_behind": 1,
+            "support": 2,
+            "support_025": 1,
+            "support_100": 4,
+            "support_low": 2,
+            "target_below_05": 0,
+            "target_over_6": 0,
+            "distinct_cells": 2,
+            "incoming_45deg_bins": 1
+          }
+        }
+      }
+    },
+    "other_multi_surface_distant": {
+      "query": "dev1_01_h018",
+      "segment": "dev1",
+      "height_cm": 18,
+      "world_xyz_m": [
+        -1.3479009221782423,
+        1.2666604891000692,
+        0.0031535954134804534
+      ],
+      "pixel": [
+        282,
+        270
+      ],
+      "reference_z_m": 2.4352619647979736,
+      "gray_local_std": 6.1077165603637695,
+      "arms": {
+        "G36": {
+          "query_rendered_z_m": 0.0,
+          "q20_good": false,
+          "nearest_tsdf_m": 0.058642227202653885,
+          "votes": {
+            "fov_out": 340,
+            "range_out": 0,
+            "depth_missing": 0,
+            "foreground": 8,
+            "surface_behind": 1,
+            "support": 13,
+            "support_025": 7,
+            "support_100": 14,
+            "support_low": 13,
+            "target_below_05": 0,
+            "target_over_6": 0,
+            "distinct_cells": 13,
+            "incoming_45deg_bins": 2
+          }
+        },
+        "T36": {
+          "query_rendered_z_m": 2.55338454246521,
+          "q20_good": true,
+          "nearest_tsdf_m": 0.05864860489964485,
+          "votes": {
+            "fov_out": 341,
+            "range_out": 0,
+            "depth_missing": 0,
+            "foreground": 4,
+            "surface_behind": 1,
+            "support": 16,
+            "support_025": 6,
+            "support_100": 17,
+            "support_low": 16,
+            "target_below_05": 0,
+            "target_over_6": 0,
+            "distinct_cells": 16,
+            "incoming_45deg_bins": 3
+          }
+        },
+        "M36": {
+          "query_rendered_z_m": 0.0,
+          "q20_good": false,
+          "nearest_tsdf_m": 0.05859703570604324,
+          "votes": {
+            "fov_out": 343,
+            "range_out": 0,
+            "depth_missing": 0,
+            "foreground": 12,
+            "surface_behind": 1,
+            "support": 6,
+            "support_025": 4,
+            "support_100": 7,
+            "support_low": 6,
+            "target_below_05": 0,
+            "target_over_6": 0,
+            "distinct_cells": 6,
+            "incoming_45deg_bins": 1
+          }
+        }
+      }
+    },
+    "other_multi_surface_near": {
+      "query": "dev0_08_h018",
+      "segment": "dev0",
+      "height_cm": 18,
+      "world_xyz_m": [
+        -0.8062242639102677,
+        -0.27145104975218604,
+        0.008694419491858674
+      ],
+      "pixel": [
+        306,
+        282
+      ],
+      "reference_z_m": 1.6929022073745728,
+      "gray_local_std": 16.844532012939453,
+      "arms": {
+        "G36": {
+          "query_rendered_z_m": 0.0,
+          "q20_good": false,
+          "nearest_tsdf_m": 0.004124975297600031,
+          "votes": {
+            "fov_out": 349,
+            "range_out": 2,
+            "depth_missing": 1,
+            "foreground": 0,
+            "surface_behind": 0,
+            "support": 10,
+            "support_025": 10,
+            "support_100": 10,
+            "support_low": 9,
+            "target_below_05": 2,
+            "target_over_6": 0,
+            "distinct_cells": 10,
+            "incoming_45deg_bins": 3
+          }
+        },
+        "T36": {
+          "query_rendered_z_m": 1.725916862487793,
+          "q20_good": true,
+          "nearest_tsdf_m": 0.0040781800635159016,
+          "votes": {
+            "fov_out": 346,
+            "range_out": 1,
+            "depth_missing": 3,
+            "foreground": 0,
+            "surface_behind": 0,
+            "support": 12,
+            "support_025": 12,
+            "support_100": 12,
+            "support_low": 11,
+            "target_below_05": 1,
+            "target_over_6": 0,
+            "distinct_cells": 12,
+            "incoming_45deg_bins": 3
+          }
+        },
+        "M36": {
+          "query_rendered_z_m": 1.7292712926864624,
+          "q20_good": true,
+          "nearest_tsdf_m": 0.0033035706728696823,
+          "votes": {
+            "fov_out": 356,
+            "range_out": 0,
+            "depth_missing": 1,
+            "foreground": 0,
+            "surface_behind": 0,
+            "support": 5,
+            "support_025": 5,
+            "support_100": 5,
+            "support_low": 4,
+            "target_below_05": 0,
+            "target_over_6": 0,
+            "distinct_cells": 5,
+            "incoming_45deg_bins": 3
+          }
+        }
+      }
+    },
+    "other_missing": {
+      "query": "dev0_04_h018",
+      "segment": "dev0",
+      "height_cm": 18,
+      "world_xyz_m": [
+        2.0833664735886326,
+        -0.9133372746405606,
+        -0.0032903243246532876
+      ],
+      "pixel": [
+        294,
+        258
+      ],
+      "reference_z_m": 4.1611857414245605,
+      "gray_local_std": 24.170446395874023,
+      "arms": {
+        "G36": {
+          "query_rendered_z_m": 0.0,
+          "q20_good": false,
+          "nearest_tsdf_m": 0.025874672457575798,
+          "votes": {
+            "fov_out": 317,
+            "range_out": 0,
+            "depth_missing": 0,
+            "foreground": 39,
+            "surface_behind": 4,
+            "support": 2,
+            "support_025": 1,
+            "support_100": 8,
+            "support_low": 2,
+            "target_below_05": 0,
+            "target_over_6": 0,
+            "distinct_cells": 2,
+            "incoming_45deg_bins": 2
+          }
+        },
+        "T36": {
+          "query_rendered_z_m": 4.214417934417725,
+          "q20_good": true,
+          "nearest_tsdf_m": 0.0048988377675414085,
+          "votes": {
+            "fov_out": 317,
+            "range_out": 0,
+            "depth_missing": 0,
+            "foreground": 38,
+            "surface_behind": 4,
+            "support": 3,
+            "support_025": 2,
+            "support_100": 8,
+            "support_low": 2,
+            "target_below_05": 0,
+            "target_over_6": 0,
+            "distinct_cells": 3,
+            "incoming_45deg_bins": 2
+          }
+        },
+        "M36": {
+          "query_rendered_z_m": 0.0,
+          "q20_good": false,
+          "nearest_tsdf_m": 0.025873852893710136,
+          "votes": {
+            "fov_out": 317,
+            "range_out": 0,
+            "depth_missing": 0,
+            "foreground": 42,
+            "surface_behind": 1,
+            "support": 2,
+            "support_025": 1,
+            "support_100": 4,
+            "support_low": 2,
+            "target_below_05": 0,
+            "target_over_6": 0,
+            "distinct_cells": 2,
+            "incoming_45deg_bins": 1
+          }
+        }
+      }
+    },
+    "other_wrong": {
+      "query": "dev1_05_h018",
+      "segment": "dev1",
+      "height_cm": 18,
+      "world_xyz_m": [
+        -2.4857067584881496,
+        0.19177545167209376,
+        0.050998550738607096
+      ],
+      "pixel": [
+        294,
+        282
+      ],
+      "reference_z_m": 1.274837851524353,
+      "gray_local_std": 14.852062225341797,
+      "arms": {
+        "G36": {
+          "query_rendered_z_m": 1.0577062368392944,
+          "q20_good": false,
+          "nearest_tsdf_m": 0.0007461202912963927,
+          "votes": {
+            "fov_out": 350,
+            "range_out": 0,
+            "depth_missing": 1,
+            "foreground": 7,
+            "surface_behind": 0,
+            "support": 4,
+            "support_025": 4,
+            "support_100": 4,
+            "support_low": 4,
+            "target_below_05": 0,
+            "target_over_6": 0,
+            "distinct_cells": 4,
+            "incoming_45deg_bins": 2
+          }
+        },
+        "T36": {
+          "query_rendered_z_m": 1.2748008966445923,
+          "q20_good": true,
+          "nearest_tsdf_m": 1.0967255548166577e-05,
+          "votes": {
+            "fov_out": 347,
+            "range_out": 0,
+            "depth_missing": 3,
+            "foreground": 6,
+            "surface_behind": 0,
+            "support": 6,
+            "support_025": 6,
+            "support_100": 6,
+            "support_low": 6,
+            "target_below_05": 0,
+            "target_over_6": 0,
+            "distinct_cells": 6,
+            "incoming_45deg_bins": 2
+          }
+        },
+        "M36": {
+          "query_rendered_z_m": 1.2733221054077148,
+          "q20_good": true,
+          "nearest_tsdf_m": 0.00044012267608195543,
+          "votes": {
+            "fov_out": 351,
+            "range_out": 0,
+            "depth_missing": 1,
+            "foreground": 6,
+            "surface_behind": 0,
+            "support": 4,
+            "support_025": 4,
+            "support_100": 4,
+            "support_low": 4,
+            "target_below_05": 0,
+            "target_over_6": 0,
+            "distinct_cells": 4,
+            "incoming_45deg_bins": 2
+          }
+        }
+      }
+    }
+  }
+}

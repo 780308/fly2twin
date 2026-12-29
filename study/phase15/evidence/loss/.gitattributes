@@ -1,0 +1,2 @@
+# Keep the original trace CSV bytes covered by readback.json.
+*.csv -text whitespace=cr-at-eol
