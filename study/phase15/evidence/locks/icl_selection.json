@@ -1,0 +1,134 @@
+{
+  "mode": "formal",
+  "parents": {
+    "build_sha256": "b65d099f9a8f9b71b69fde27f402da9b4285f9c43613d68084a62f0ef283f8ca",
+    "scout_source_sha256": "ca44da38e5874a8c5c87f0859a4671469dbf5796fbe907387aa686113bd033e6",
+    "protocol": {
+      "path": "/home/dongxianghong/projects/fly2twin_phase15_20261229/study/phase15/protocol.md",
+      "commit": "7b27176edbd33a4409f61a3ee684749a37983413",
+      "sha256": "031aeccb239b352a0bd9195fa44ab532b70a54007577cbc1aa554b7b75a23901"
+    }
+  },
+  "versions": {
+    "opencv": "4.11.0",
+    "numpy": "1.26.4"
+  },
+  "settings": {
+    "random_seeds": [
+      13,
+      37,
+      73
+    ],
+    "stratified_seed": 15036,
+    "groups_budget": {
+      "scout_high": 72,
+      "additional_high": 254,
+      "additional_low": 36
+    },
+    "depth_scale": 5000,
+    "geometry_weight": 1.0,
+    "task_weight": 1.0,
+    "features": {
+      "sift_features": 2048,
+      "ratio": 0.75,
+      "pair_min_center_m": 0.15,
+      "pair_max_center_m": 1.5,
+      "pair_max_axis_deg": 90.0,
+      "pair_neighbors": 4,
+      "pair_error_m": 0.08,
+      "pair_reprojection_px": 3.0,
+      "support_min_angle_deg": 3.0,
+      "feature_voxel_m": 0.1,
+      "surface_stride_px": 4,
+      "surface_voxel_m": 0.05,
+      "visibility_bin_px": 4,
+      "visibility_tolerance_m": 0.15,
+      "depth_m": [
+        0.5,
+        6.0
+      ],
+      "grid": [
+        4,
+        4
+      ],
+      "cell_cap": 3.0
+    }
+  },
+  "opened_scout_image_files": 144,
+  "observations": {
+    "landmarks": 203,
+    "elapsed_s": 2.3644354389980435,
+    "mutual_matches": 2902,
+    "geometric_matches": 2461,
+    "supported_matches": 684,
+    "pair_count": 186,
+    "support_views": [
+      2.0,
+      3.0,
+      8.800000000000011,
+      14.0
+    ],
+    "pair_error_m": [
+      0.008219377986081319,
+      0.025462674284022137,
+      0.05707090678267321
+    ],
+    "pair_angle_deg": [
+      3.0058038043601796,
+      4.947993812493753,
+      7.350378919117005,
+      12.875080008747533
+    ],
+    "floor_grid_points": 8655,
+    "geometry_points": 6208,
+    "surface_points": 36300,
+    "geometry_elapsed_s": 1.6046942000102717,
+    "visibility_elapsed_s": 0.7791745629801881,
+    "pick_elapsed_s": 0.08669217399437912,
+    "fallback_rounds": 0,
+    "g_t_shared_sites": 19,
+    "feature_off_exact": true
+  },
+  "legacy": {
+    "M36_362_order_exact": true,
+    "source_groups_sha256": "ca44da38e5874a8c5c87f0859a4671469dbf5796fbe907387aa686113bd033e6",
+    "G36_362_order_exact": true,
+    "G36_36_step_order_exact": true,
+    "G36_gains_within_1e_9": true,
+    "scout_depth_72_sha_exact": true,
+    "guide_sha256": {
+      "groups.json": "d9bc40a59f7ce093a3e8c2d47ff7116853b7a77e5d7796b4aaa3b747b6a08db6",
+      "selection.json": "032a5ab8e768260b7646d1346545c4ecf8716a3a7036ad955b12e5487c7cdd89"
+    }
+  },
+  "absent": {
+    "same_products": true,
+    "same_approved_pixels": true,
+    "mutated_files": 0,
+    "elapsed_s": 5.328532940999139,
+    "audit": "/home/dongxianghong/projects/fly2twin_work/phase15_task_real2sim/icl/select_001/replay_absent/run/audit.json"
+  },
+  "perturbed": {
+    "same_products": true,
+    "same_approved_pixels": true,
+    "mutated_files": 1307,
+    "elapsed_s": 5.323173758020857,
+    "audit": "/home/dongxianghong/projects/fly2twin_work/phase15_task_real2sim/icl/select_001/replay_perturbed/run/audit.json"
+  },
+  "products_sha256": {
+    "groups.json": "df696e7a598b264c924e29499960e32a6eea27292c694c7ad14c9280a45018d8",
+    "selected_sites.json": "211fa20018060ac2d6d768e65ea8d57c275448d004496b064aed52eb9d78ac97",
+    "budgets.json": "99d4c0b1d2307cc0a77ce0ad7e3aa91fba19c83937a6144d5dbef8c3fb40de92",
+    "acquisition_order.json": "04959f7119235c8f029a134855ee7a68a657876cf68a5a7ea610f3ba3f811ce2",
+    "steps_G36.csv": "99f7d9298b75b7a2038d0d90918d19ebd617e9bfffbe5d3e3fa067a448effec3",
+    "steps_T36.csv": "7d1dae4daa27ba86b6c4295030919bb32938f607f2d5f17d74f20ab55be41b64",
+    "steps_T36_feature_off.csv": "48ecc167fbaf8412a6102f0cc482af188c8371012e549c6af9abb42fde98c96e",
+    "predictions.csv": "0bb30523a7c7c60a83dd2cc237a16980e026f2beec7e996ed0a491a9fb7731f8",
+    "predictions.npz": "5fb396a7aed1cf567235f1828cbb3df032ae6cd4ed73a441733487f69851441f"
+  },
+  "worker_elapsed_s": 5.219435078994138,
+  "peak_rss_kib": 317996,
+  "total_elapsed_s": 17.088725915004034,
+  "sealed_utc": "2026-12-29T07:06:31+00:00",
+  "scout_image_bytes": 26865904
+}

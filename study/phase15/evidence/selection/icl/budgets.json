@@ -1,0 +1,50 @@
+{
+  "R36_13": {
+    "scout_high": 72,
+    "additional_high": 254,
+    "additional_low": 36,
+    "total": 362,
+    "height_switches": 58,
+    "straight_xy_m": 27.814831788402362
+  },
+  "R36_37": {
+    "scout_high": 72,
+    "additional_high": 254,
+    "additional_low": 36,
+    "total": 362,
+    "height_switches": 68,
+    "straight_xy_m": 27.814831788402362
+  },
+  "R36_73": {
+    "scout_high": 72,
+    "additional_high": 254,
+    "additional_low": 36,
+    "total": 362,
+    "height_switches": 62,
+    "straight_xy_m": 27.814831788402362
+  },
+  "M36": {
+    "scout_high": 72,
+    "additional_high": 254,
+    "additional_low": 36,
+    "total": 362,
+    "height_switches": 64,
+    "straight_xy_m": 27.814831788402362
+  },
+  "G36": {
+    "scout_high": 72,
+    "additional_high": 254,
+    "additional_low": 36,
+    "total": 362,
+    "height_switches": 58,
+    "straight_xy_m": 27.814831788402362
+  },
+  "T36": {
+    "scout_high": 72,
+    "additional_high": 254,
+    "additional_low": 36,
+    "total": 362,
+    "height_switches": 68,
+    "straight_xy_m": 27.814831788402362
+  }
+}
