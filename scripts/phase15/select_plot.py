@@ -1,62 +1,74 @@
-"""Render a vector-free comparison of the sealed low-view acquisition locations."""
-
+"""Draw locked optical centres and headings, with a separate inset for the other component."""
 import argparse
 from pathlib import Path
 
 import matplotlib
 matplotlib.use("Agg")
-
-import matplotlib.pyplot as plt
+from matplotlib import pyplot as plt
+from matplotlib.font_manager import FontProperties
 from matplotlib.lines import Line2D
 import numpy as np
 
-from scripts.phase12.runtime import read, sha
+from scripts.phase12.runtime import read,sha
 
 
-def plot(selection, out):
-    seal = read(selection / "seal.json")
-    selected_file = selection / "selected_sites.json"
-    if sha(selected_file) != seal["products_sha256"][selected_file.name]:
-        raise ValueError("Selections differ from the sealed file")
-    metadata = read(selection / "primary/input.json")
-    rows = metadata["sites"]
-    scouts = {row["id"] for row in metadata["scouts"]}
-    chosen = read(selected_file)
-    fig, axes = plt.subplots(2, 3, figsize=(11, 7.6), layout="constrained", sharex=True, sharey=True)
-    for ax, group in zip(axes.flat, ("M36", "G36", "T36", "R36_13", "R36_37", "R36_73"), strict=True):
-        pilot = [row["high"]["base_xy_m"] for row in rows if row["high"]["id"] in scouts]
-        options = [row["low"]["base_xy_m"] for row in rows if row["high"]["id"] not in scouts]
-        selected = [row["low"] for row in rows if row["site"] in chosen[group]]
-        pos = np.asarray([row["base_xy_m"] for row in selected])
-        forward = np.asarray([row["c2w"] for row in selected])[:, :2, 2]
-        ax.scatter(*np.asarray(options).T, c="#c6ccd2", s=12, alpha=.75, edgecolors="none")
-        ax.scatter(*np.asarray(pilot).T, c="#fcb965", s=23, alpha=.8, edgecolors="#76470c", linewidth=.25)
-        ax.quiver(*pos.T, *forward.T, angles="xy", scale_units="xy", scale=7.5, width=.008,
-                  color="#176c7a", pivot="tail", headlength=3.8, headaxislength=3.3, headwidth=3.2)
-        ax.set_title(group.replace("_", " · seed "), fontweight="bold")
-        ax.set_aspect("equal", adjustable="box")
-        ax.spines[["right", "top"]].set_visible(False)
-        ax.tick_params(length=3, labelsize=9)
-        ax.grid(color="#e6e9ec", linewidth=.6)
-        ax.set_axisbelow(True)
-    fig.supxlabel("World x (m)", fontsize=11)
-    fig.supylabel("World y (m)", fontsize=11)
-    fig.suptitle("Low-view acquisition under the shared 362-frame budget", fontsize=15, fontweight="bold")
-    markers = [
-        Line2D([0], [0], marker="o", color="none", markerfacecolor="#fcb965", markeredgecolor="#76470c",
-               label="Shared high scout (72)"),
-        Line2D([0], [0], marker="o", color="none", markerfacecolor="#c6ccd2", markeredgecolor="none",
-               label="Other candidate (290)"),
-        Line2D([0], [0], marker=">", color="none", markerfacecolor="#176c7a", markeredgecolor="none",
-               label="Selected low station and heading (36)"),
-    ]
-    fig.legend(handles=markers, loc="outside lower center", frameon=False, ncols=3)
-    fig.savefig(out, dpi=170, facecolor="white")
+def plot(selection,out):
+    check=read(selection/'seal.json')['products_sha256']
+    for name in ('selected_sites.json','budgets.json'):
+        assert sha(selection/name)==check[name]
+    info=read(selection/'primary/input.json')
+    chosen=read(selection/'selected_sites.json')
+    budgets=read(selection/'budgets.json')
+    path=Path('/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc')
+    font=FontProperties(fname=path) if path.is_file() else FontProperties()
+    rows=info['sites']
+    cam=np.array([r['low']['c2w'] for r in rows])
+    xy=cam[:,:2,3]
+    aim=cam[:,:2,2]
+    scouts={r['id'] for r in info['scouts']}
+    pilot=np.array([r['high']['id'] in scouts for r in rows])
+    assert pilot.sum()==72
+    fig,axes=plt.subplots(2,3,figsize=(13,9.7),facecolor='#faf9f5')
+    fig.subplots_adjust(left=.045,right=.995,top=.84,bottom=.071,wspace=.13,hspace=.29)
+    ink,teal,orange='#183441','#02746d','#c77812'
+    fig.text(.046,.938,'同一间客厅，36 个低位观测选在哪里？',fontsize=23,color=ink,fontproperties=font)
+    fig.text(.048,.899,'ICL  ·  18 cm 低位光心与朝向  /  世界坐标（米）  /  右下角放大独立小区域，坐标另标',fontsize=12,color='#446873',fontproperties=font)
+    for ax,group in zip(axes.flat,('M36','G36','T36','R36_13','R36_37','R36_73')):
+        selected=np.array([r['site'] in chosen[group] for r in rows])
+        assert selected.sum()==36 and not np.any(pilot&selected)
+        mini=ax.inset_axes([.655,.045,.30,.30])
+        for a,main in [(ax,True),(mini,False)]:
+            local=xy[:,0]<0 if main else xy[:,0]>0
+            for keep,c,sz in [(~pilot,'#ccd7db',10),(pilot,orange,19)]:
+                a.scatter(*xy[keep&local].T,c=c,s=sz,linewidths=.25,edgecolors='white',zorder=2)
+            active=selected&local
+            if active.any():
+                a.quiver(*xy[active].T,*aim[active].T,angles='xy',scale_units='xy',scale=13 if main else 21,
+                         width=.007 if main else .022,color=teal,pivot='tail',zorder=3)
+            a.set_aspect('equal')
+            a.set_facecolor('#ffffff' if main else '#f3f7f6')
+            a.set(xlim=(-2.28,-.98) if main else (1.64,1.99),ylim=(-1.72,-.42) if main else (-1.25,-.90))
+            a.set_xticks([-2.1,-1.8,-1.5,-1.2] if main else [1.7,1.9])
+            a.set_yticks([-1.6,-1.3,-1.,-.7] if main else [-1.2,-1.])
+            a.tick_params(labelsize=8 if main else 7,colors='#55727e',length=0,pad=3)
+            a.grid(alpha=.4,color='#cfdbdf',linewidth=.6)
+            a.set_axisbelow(True)
+            for s in a.spines.values():
+                s.set_color('#cedcdd')
+        mini.xaxis.tick_top()
+        mini.text(.5,1.31,f"{(selected&(xy[:,0]>0)).sum()} / 36",transform=mini.transAxes,ha='center',color=teal,fontsize=9)
+        ax.set_title(group.replace('_','  ·  seed '),loc='left',fontweight='bold',fontsize=14,color=ink,pad=8)
+        ax.text(.99,1.026,f"换高 {budgets[group]['height_switches']} 次",transform=ax.transAxes,
+                fontsize=10,fontproperties=font,color='#48636c',ha='right')
+    handles=[Line2D([0],[0],marker=marker,linestyle='',color=c,label=text,markersize=8) for marker,c,text in
+             [('o',orange,'72 个先采高位站'),('o','#c7d4db','290 个候选站'),('>',teal,'选中的 36 个低位站与镜头朝向')]]
+    fig.legend(handles=handles,loc='lower center',ncols=3,frameon=False,prop=font,bbox_to_anchor=(.5,.004))
+    fig.savefig(out,dpi=145)
     plt.close(fig)
 
 
-if __name__ == "__main__":
-    parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("selection", type=Path)
-    parser.add_argument("out", type=Path)
-    plot(**vars(parser.parse_args()))
+if __name__=='__main__':
+    p=argparse.ArgumentParser(description=__doc__)
+    p.add_argument('selection',type=Path)
+    p.add_argument('out',type=Path)
+    plot(**vars(p.parse_args()))

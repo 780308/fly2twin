@@ -39,7 +39,7 @@ def score(request,target,candidate,split,run_id,out):
                       height_cm=round(camera['height_m']*100),id=camera['id'],asset=asset['asset'])
         psnr,lpips=perceptual(metric,image,rgb)
         rows.append(dict(**identity,**detail.pop('all'),status=pred['status'],unsupported=int((~valid).sum()),
-                         psnr_db=psnr,lpips=lpips,target_sha256=truth['sha256']['z'],z_sha256=pred['z_sha256']))
+                         psnr_db=psnr,lpips=lpips,target_sha256=truth['sha256']['z'],z_sha256=pred.get('z_sha256')))
         bands.extend(dict(**identity,band=k,**v) for k,v in detail.items())
     table(out/'frames.csv',rows)
     table(out/'bands.csv',bands)

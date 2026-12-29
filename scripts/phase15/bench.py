@@ -91,6 +91,28 @@ def library(asset,history,build):
     return build/'observe'/asset/'gallery'
 
 
+def room_inventory(control,lists,query,world,build,arms):
+    """Check the grants without decoding query poses, ground truth or reference depth."""
+    if sha(lists/'lock.json')!=control['room_lock_sha256']:
+        raise ValueError('The room pose inventory changed')
+    hashes=read(lists/'lock.json')['files']
+    for name in ('confirm.json','confirm_low.json','confirm_high.json','gallery_low.json'):
+        if sha(lists/name)!=hashes[name]:
+            raise ValueError('Different room request: '+name)
+    for role,path in [('confirm',query),('gallery_low',world)]:
+        receipt=read(ROOT/'room/release_001'/(role+'.json'))
+        if receipt['status']!='complete' or sha(path/'manifest.json')!=receipt['manifest_sha256']:
+            raise ValueError('Released frame manifest changed: '+role)
+    for arm in arms:
+        if arm=='W':
+            continue
+        gallery=library(arm,False,build)
+        doc=read(gallery/'manifest.json')
+        if (doc['requests_sha256']!=hashes['gallery_low.json'] or doc['asset']!='A_'+arm
+                or doc['scene']!=control['scene'] or doc['total']!=96 or doc['errors']):
+            raise ValueError('Inconsistent gallery: '+arm)
+
+
 def benchmark(args):
     scene,split,phase=args.scene,args.split,args.phase
     if scene not in ('room','icl') or split not in ('dev','confirm'):
@@ -129,6 +151,7 @@ def benchmark(args):
     if scene=='room':
         control=read(PAPER/'evidence/locks/confirmation.json')
         assert args.expand==control['expand']
+        room_inventory(control,lists,query,world,base_build,arms)
     gp=lists/'gallery_low.json'
     rd={}
     def lib(a):
@@ -233,7 +256,7 @@ def main():
     p.add_argument('--split',choices=['dev','confirm'],required=True)
     p.add_argument('--run',required=True)
     p.add_argument('--build',default='build_001')
-    p.add_argument('--capture',default='capture_001')
+    p.add_argument('--capture',default='prep_001/capture_001')
     p.add_argument('--formal',default='formal_001')
     p.add_argument('--primary',choices=TOOLS)
     p.add_argument('--expand',action='store_true')

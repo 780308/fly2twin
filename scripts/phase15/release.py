@@ -10,7 +10,7 @@ import time
 from scripts.phase12.runtime import now, read, write, sha, files, fingerprint, config, DEFAULT, storage
 from scripts.phase12.runner import lock
 from .bench import PAPER, ROOT
-from .room import permit
+from .room import permit, EVAL_ROLES
 
 LOCK=PAPER/'evidence/locks/confirmation.json'
 PREP=ROOT/'room/prep_001'
@@ -20,7 +20,7 @@ GROUPS=PAPER/'room/groups_frozen.json'
 def validate(folder,role,auth,plan):
     m=read(folder/'manifest.json')
     assert m['status']=='PASS' and m['role']==role and m['inputs'][str(auth)]==sha(auth)
-    if role in ('confirm','gallery_low'):
+    if role in EVAL_ROLES:
         expected=[r['id'] for r in read(plan)['frames']]
         parts={'rgb','z'}
     else:
@@ -46,6 +46,8 @@ def release(stage,verify=False):
     if not auth.exists() and not verify:
         write(auth,grant)
     assert read(auth)==grant
+    if stage=='confirmation' and set(grant['allowed'])!={'confirm','gallery_low'}:
+        raise ValueError('Expect one combined evaluation list and one gallery')
     for role in grant['allowed']:
         construct=stage=='construction'
         where=batch/role
@@ -60,8 +62,14 @@ def release(stage,verify=False):
                 assert sha(Path(old['trace']))==old['trace_sha256']
                 print('VERIFIED',role,flush=True)
                 continue
+        # Never issue a second evaluation for an existing batch.
+        if current.is_file() and old.get('status')!='complete' and where.exists():
+            raise RuntimeError(f'{role} exists without a complete audit. Preserve the data and inspect {current}.')
         if verify or where.exists():
             raise ValueError('Missing release receipt or data already present. Inspect '+role)
+        pending=where.with_suffix('.pending')
+        if pending.exists():
+            raise RuntimeError(f'Preserve the partial acquisition and inspect {pending} before retrying.')
         attempt=ops/str(time.time_ns())
         attempt.mkdir()
         trace=attempt/'open.trace'

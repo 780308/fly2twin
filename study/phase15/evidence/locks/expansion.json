@@ -1,0 +1,572 @@
+{
+  "utc": "2026-12-29T07:17:43+00:00",
+  "commit": "92440d690f6f9087df123d6b0cb7ac179567df67",
+  "evidence": {
+    "scene": "icl",
+    "split": "dev",
+    "run": "acquisition_001",
+    "primary": "X",
+    "denominator": 40,
+    "selection_changed": 17,
+    "read_audits_passed": true,
+    "arms": {
+      "M36": {
+        "source": "icl/acquisition_001/dev/scored/select/M36_X/native.json",
+        "sha256": "b5d5d2b94f8ee05ec2bdbb0c2fac4a29ea9578d767391a4e0a020923290535a8",
+        "correct": 40,
+        "wrong": 0,
+        "no_pose": 0,
+        "sufficient": 40,
+        "strict": 37,
+        "severe": 0,
+        "segments": {
+          "dev0": {
+            "correct": 10,
+            "wrong": 0,
+            "no_pose": 0,
+            "sufficient": 10,
+            "strict": 9,
+            "severe": 0
+          },
+          "dev1": {
+            "correct": 10,
+            "wrong": 0,
+            "no_pose": 0,
+            "sufficient": 10,
+            "strict": 10,
+            "severe": 0
+          },
+          "dev2": {
+            "correct": 10,
+            "wrong": 0,
+            "no_pose": 0,
+            "sufficient": 10,
+            "strict": 10,
+            "severe": 0
+          },
+          "dev3": {
+            "correct": 10,
+            "wrong": 0,
+            "no_pose": 0,
+            "sufficient": 10,
+            "strict": 8,
+            "severe": 0
+          }
+        },
+        "wrong_ids": []
+      },
+      "G36": {
+        "source": "icl/acquisition_001/dev/scored/select/G36_X/native.json",
+        "sha256": "d63a7925c86b2d398890b1cf34cea2c5d31697558027bfd606182499eb50e704",
+        "correct": 40,
+        "wrong": 0,
+        "no_pose": 0,
+        "sufficient": 40,
+        "strict": 35,
+        "severe": 0,
+        "segments": {
+          "dev0": {
+            "correct": 10,
+            "wrong": 0,
+            "no_pose": 0,
+            "sufficient": 10,
+            "strict": 9,
+            "severe": 0
+          },
+          "dev1": {
+            "correct": 10,
+            "wrong": 0,
+            "no_pose": 0,
+            "sufficient": 10,
+            "strict": 10,
+            "severe": 0
+          },
+          "dev2": {
+            "correct": 10,
+            "wrong": 0,
+            "no_pose": 0,
+            "sufficient": 10,
+            "strict": 8,
+            "severe": 0
+          },
+          "dev3": {
+            "correct": 10,
+            "wrong": 0,
+            "no_pose": 0,
+            "sufficient": 10,
+            "strict": 8,
+            "severe": 0
+          }
+        },
+        "wrong_ids": []
+      },
+      "T36": {
+        "source": "icl/acquisition_001/dev/scored/select/T36_X/native.json",
+        "sha256": "60c4df9018c4cfa33ccdcbb442e04c681ee9a22f669880a3e51bb7b3c7791458",
+        "correct": 34,
+        "wrong": 3,
+        "no_pose": 3,
+        "sufficient": 27,
+        "strict": 22,
+        "severe": 2,
+        "segments": {
+          "dev0": {
+            "correct": 10,
+            "wrong": 0,
+            "no_pose": 0,
+            "sufficient": 10,
+            "strict": 8,
+            "severe": 0
+          },
+          "dev1": {
+            "correct": 10,
+            "wrong": 0,
+            "no_pose": 0,
+            "sufficient": 10,
+            "strict": 10,
+            "severe": 0
+          },
+          "dev2": {
+            "correct": 8,
+            "wrong": 1,
+            "no_pose": 1,
+            "sufficient": 1,
+            "strict": 3,
+            "severe": 1
+          },
+          "dev3": {
+            "correct": 6,
+            "wrong": 2,
+            "no_pose": 2,
+            "sufficient": 6,
+            "strict": 1,
+            "severe": 1
+          }
+        },
+        "wrong_ids": [
+          "dev2_08_h018",
+          "dev3_01_h018",
+          "dev3_02_h018"
+        ]
+      },
+      "R36_13": {
+        "source": "icl/acquisition_001/dev/scored/select/R36_13_X/native.json",
+        "sha256": "73b3afc32fbaa1a167c09f42b1018725bec69601db4b25801ecae9724bb62668",
+        "correct": 40,
+        "wrong": 0,
+        "no_pose": 0,
+        "sufficient": 40,
+        "strict": 37,
+        "severe": 0,
+        "segments": {
+          "dev0": {
+            "correct": 10,
+            "wrong": 0,
+            "no_pose": 0,
+            "sufficient": 10,
+            "strict": 9,
+            "severe": 0
+          },
+          "dev1": {
+            "correct": 10,
+            "wrong": 0,
+            "no_pose": 0,
+            "sufficient": 10,
+            "strict": 10,
+            "severe": 0
+          },
+          "dev2": {
+            "correct": 10,
+            "wrong": 0,
+            "no_pose": 0,
+            "sufficient": 10,
+            "strict": 10,
+            "severe": 0
+          },
+          "dev3": {
+            "correct": 10,
+            "wrong": 0,
+            "no_pose": 0,
+            "sufficient": 10,
+            "strict": 8,
+            "severe": 0
+          }
+        },
+        "wrong_ids": []
+      },
+      "R36_37": {
+        "source": "icl/acquisition_001/dev/scored/select/R36_37_X/native.json",
+        "sha256": "636aa132eeee5a0f193af37fd6e4b7ab4f9dd0b0f176b898ba2ce71a11a3b6de",
+        "correct": 40,
+        "wrong": 0,
+        "no_pose": 0,
+        "sufficient": 40,
+        "strict": 38,
+        "severe": 0,
+        "segments": {
+          "dev0": {
+            "correct": 10,
+            "wrong": 0,
+            "no_pose": 0,
+            "sufficient": 10,
+            "strict": 9,
+            "severe": 0
+          },
+          "dev1": {
+            "correct": 10,
+            "wrong": 0,
+            "no_pose": 0,
+            "sufficient": 10,
+            "strict": 10,
+            "severe": 0
+          },
+          "dev2": {
+            "correct": 10,
+            "wrong": 0,
+            "no_pose": 0,
+            "sufficient": 10,
+            "strict": 10,
+            "severe": 0
+          },
+          "dev3": {
+            "correct": 10,
+            "wrong": 0,
+            "no_pose": 0,
+            "sufficient": 10,
+            "strict": 9,
+            "severe": 0
+          }
+        },
+        "wrong_ids": []
+      },
+      "R36_73": {
+        "source": "icl/acquisition_001/dev/scored/select/R36_73_X/native.json",
+        "sha256": "776de79d8420306a878b0d2068be98c03bc2460cd18e42f60921be13715e7a9b",
+        "correct": 38,
+        "wrong": 0,
+        "no_pose": 2,
+        "sufficient": 40,
+        "strict": 34,
+        "severe": 0,
+        "segments": {
+          "dev0": {
+            "correct": 10,
+            "wrong": 0,
+            "no_pose": 0,
+            "sufficient": 10,
+            "strict": 8,
+            "severe": 0
+          },
+          "dev1": {
+            "correct": 9,
+            "wrong": 0,
+            "no_pose": 1,
+            "sufficient": 10,
+            "strict": 9,
+            "severe": 0
+          },
+          "dev2": {
+            "correct": 10,
+            "wrong": 0,
+            "no_pose": 0,
+            "sufficient": 10,
+            "strict": 10,
+            "severe": 0
+          },
+          "dev3": {
+            "correct": 9,
+            "wrong": 0,
+            "no_pose": 1,
+            "sufficient": 10,
+            "strict": 7,
+            "severe": 0
+          }
+        },
+        "wrong_ids": []
+      },
+      "M36fix": {
+        "source": "icl/acquisition_001/dev/scored/select/M36fix_X/native.json",
+        "sha256": "659edfe7986cd85136ee7bc2bb2d848209d852b46a7889d29e9ec6fb1f278eae",
+        "correct": 40,
+        "wrong": 0,
+        "no_pose": 0,
+        "sufficient": 40,
+        "strict": 37,
+        "severe": 0,
+        "segments": {
+          "dev0": {
+            "correct": 10,
+            "wrong": 0,
+            "no_pose": 0,
+            "sufficient": 10,
+            "strict": 9,
+            "severe": 0
+          },
+          "dev1": {
+            "correct": 10,
+            "wrong": 0,
+            "no_pose": 0,
+            "sufficient": 10,
+            "strict": 10,
+            "severe": 0
+          },
+          "dev2": {
+            "correct": 10,
+            "wrong": 0,
+            "no_pose": 0,
+            "sufficient": 10,
+            "strict": 10,
+            "severe": 0
+          },
+          "dev3": {
+            "correct": 10,
+            "wrong": 0,
+            "no_pose": 0,
+            "sufficient": 10,
+            "strict": 8,
+            "severe": 0
+          }
+        },
+        "wrong_ids": []
+      },
+      "G36fix": {
+        "source": "icl/acquisition_001/dev/scored/select/G36fix_X/native.json",
+        "sha256": "8466e8fed57e36f5306ba8aa312bb3e339073fd9f731e137a9add01867115f20",
+        "correct": 39,
+        "wrong": 0,
+        "no_pose": 1,
+        "sufficient": 40,
+        "strict": 35,
+        "severe": 0,
+        "segments": {
+          "dev0": {
+            "correct": 9,
+            "wrong": 0,
+            "no_pose": 1,
+            "sufficient": 10,
+            "strict": 8,
+            "severe": 0
+          },
+          "dev1": {
+            "correct": 10,
+            "wrong": 0,
+            "no_pose": 0,
+            "sufficient": 10,
+            "strict": 10,
+            "severe": 0
+          },
+          "dev2": {
+            "correct": 10,
+            "wrong": 0,
+            "no_pose": 0,
+            "sufficient": 10,
+            "strict": 9,
+            "severe": 0
+          },
+          "dev3": {
+            "correct": 10,
+            "wrong": 0,
+            "no_pose": 0,
+            "sufficient": 10,
+            "strict": 8,
+            "severe": 0
+          }
+        },
+        "wrong_ids": []
+      },
+      "T36fix": {
+        "source": "icl/acquisition_001/dev/scored/select/T36fix_X/native.json",
+        "sha256": "fa8d9155c0dab251c9daf94955e17e12780459a152912c2ade85338129750e63",
+        "correct": 37,
+        "wrong": 1,
+        "no_pose": 2,
+        "sufficient": 31,
+        "strict": 22,
+        "severe": 0,
+        "segments": {
+          "dev0": {
+            "correct": 10,
+            "wrong": 0,
+            "no_pose": 0,
+            "sufficient": 10,
+            "strict": 7,
+            "severe": 0
+          },
+          "dev1": {
+            "correct": 10,
+            "wrong": 0,
+            "no_pose": 0,
+            "sufficient": 10,
+            "strict": 10,
+            "severe": 0
+          },
+          "dev2": {
+            "correct": 9,
+            "wrong": 0,
+            "no_pose": 1,
+            "sufficient": 3,
+            "strict": 2,
+            "severe": 0
+          },
+          "dev3": {
+            "correct": 8,
+            "wrong": 1,
+            "no_pose": 1,
+            "sufficient": 8,
+            "strict": 3,
+            "severe": 0
+          }
+        },
+        "wrong_ids": [
+          "dev3_03_h018"
+        ]
+      }
+    },
+    "fixed_replay": {
+      "Wfix": {
+        "source": "icl/replay_001/dev/scored/diagnose/Wfix_X/native.json",
+        "sha256": "d8f87ab9ac9e7270fc5fa1409ec80f6baa60531335cfc055ae4968c5208cd4a2",
+        "correct": 38,
+        "wrong": 0,
+        "no_pose": 2,
+        "sufficient": 40,
+        "strict": 36,
+        "severe": 0,
+        "segments": {
+          "dev0": {
+            "correct": 9,
+            "wrong": 0,
+            "no_pose": 1,
+            "sufficient": 10,
+            "strict": 9,
+            "severe": 0
+          },
+          "dev1": {
+            "correct": 9,
+            "wrong": 0,
+            "no_pose": 1,
+            "sufficient": 10,
+            "strict": 9,
+            "severe": 0
+          },
+          "dev2": {
+            "correct": 10,
+            "wrong": 0,
+            "no_pose": 0,
+            "sufficient": 10,
+            "strict": 10,
+            "severe": 0
+          },
+          "dev3": {
+            "correct": 10,
+            "wrong": 0,
+            "no_pose": 0,
+            "sufficient": 10,
+            "strict": 8,
+            "severe": 0
+          }
+        },
+        "wrong_ids": []
+      },
+      "M90": {
+        "source": "icl/replay_001/dev/scored/diagnose/M90_X/native.json",
+        "sha256": "5fd39a73cdbc82e9db0962cd87b66ea850fc5b3192501f65e0ebf4dc7f9a5342",
+        "correct": 40,
+        "wrong": 0,
+        "no_pose": 0,
+        "sufficient": 40,
+        "strict": 38,
+        "severe": 0,
+        "segments": {
+          "dev0": {
+            "correct": 10,
+            "wrong": 0,
+            "no_pose": 0,
+            "sufficient": 10,
+            "strict": 9,
+            "severe": 0
+          },
+          "dev1": {
+            "correct": 10,
+            "wrong": 0,
+            "no_pose": 0,
+            "sufficient": 10,
+            "strict": 10,
+            "severe": 0
+          },
+          "dev2": {
+            "correct": 10,
+            "wrong": 0,
+            "no_pose": 0,
+            "sufficient": 10,
+            "strict": 10,
+            "severe": 0
+          },
+          "dev3": {
+            "correct": 10,
+            "wrong": 0,
+            "no_pose": 0,
+            "sufficient": 10,
+            "strict": 9,
+            "severe": 0
+          }
+        },
+        "wrong_ids": []
+      }
+    },
+    "T_minus_G": {
+      "delta_correct": -6,
+      "delta_wrong": 3,
+      "gains": [],
+      "losses": [
+        "dev2_08_h018",
+        "dev2_09_h018",
+        "dev3_00_h018",
+        "dev3_01_h018",
+        "dev3_02_h018",
+        "dev3_04_h018"
+      ],
+      "new_wrong": [
+        "dev2_08_h018",
+        "dev3_01_h018",
+        "dev3_02_h018"
+      ],
+      "gained_segments": [],
+      "more_sufficient": []
+    },
+    "T_minus_G_at_M90": {
+      "delta_correct": -2,
+      "delta_wrong": 1,
+      "gains": [
+        "dev0_04_h018"
+      ],
+      "losses": [
+        "dev2_09_h018",
+        "dev3_00_h018",
+        "dev3_03_h018"
+      ],
+      "new_wrong": [
+        "dev3_03_h018"
+      ],
+      "gained_segments": [
+        "dev0"
+      ],
+      "more_sufficient": []
+    },
+    "W_minus_A_at_M90": {
+      "delta_correct": -2,
+      "delta_wrong": 0,
+      "gains": [],
+      "losses": [
+        "dev0_04_h018",
+        "dev1_03_h018"
+      ],
+      "new_wrong": [],
+      "gained_segments": [],
+      "more_sufficient": []
+    },
+    "criterion1": false,
+    "criterion2": false,
+    "expand": false
+  }
+}
