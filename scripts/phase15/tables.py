@@ -6,6 +6,7 @@ from hashlib import sha256
 import gzip
 import io
 import json
+import math
 from pathlib import Path
 import statistics
 
@@ -139,6 +140,70 @@ def export_one(key,records):
                     records['attempts'].append(one)
 
 
+def retrieval_regions(out,data):
+    """Descriptive strata only. These labels never enter a worker."""
+    maps,failed={},[]
+    for item in data['attempts']:
+        if item['mode']!='native':
+            continue
+        scene,split=item['scene'],item['split']
+        if (scene,split) not in maps:
+            folder=(REF if scene=='icl' else PAPER/'room')/'lists'
+            cameras=read(folder/(split+'_low.json'))['frames']+read(folder/'gallery_low.json')['frames']
+            reference=read(folder/('build.json' if scene=='icl' else 'confirm_low.json'))['frames']
+            def zone(p):
+                near=min(reference,key=lambda r:math.dist(p['base_xy_m'],r['base_xy_m']))
+                return ('island' if near['segment']=='island' else 'main') if scene=='icl' else near['segment']
+            maps[scene,split]={p['id']:zone(p) for p in cameras}
+        zones=maps[scene,split]
+        a,b=zones[item['id']],zones[item['g']]
+        if item['rank']==1 or not item['eligible']:
+            row={k:item[k] for k in ('scene','run','split','tag','segment','id','rank','g','eligible','dist','deg','co_visible')}
+            failed.append(dict(**row,q_zone=a,g_zone=b,cross=int(a!=b),
+                wrong_heading_near=int(item['dist']<=.5 and item['deg']>30)))
+    table(out/'retrieval.csv.gz',failed)
+    groups=defaultdict(list)
+    for r in failed:
+        if r['rank']==1:
+            groups[tuple(r[k] for k in ('scene','run','split','tag'))].append(r)
+    summary=[]
+    for (scene,run,split,tag),rr in groups.items():
+        assert len(rr)==40
+        summary.append(dict(scene=scene,run=run,split=split,tag=tag,queries=len(rr),
+            top1=sum(r['eligible'] for r in rr),other_zone=sum(r['cross'] for r in rr),
+            wrong_heading_near=sum(r['wrong_heading_near'] for r in rr),no_visible_sample=sum(not r['co_visible'] for r in rr),
+            other_ids=' '.join(r['id'] for r in rr if r['cross']),heading_ids=' '.join(
+            r['id'] for r in rr if r['wrong_heading_near'])))
+    table(out/'retrieval_summary.csv',summary)
+
+
+def export_bands(out,builds):
+    bands=[]
+    def add(scene,run,raw):
+        for r in raw:
+            if r['height_cm'] not in ('18','140') or r['run']!=run or r['band'] not in ('lt05','sensor','long'):
+                continue
+            if run=='main_001' and (r['split'] not in ('dev','confirm') or r['asset'] not in ('A_H','A_M36','A_M90')):
+                continue
+            bands.append({**r,'scene':scene,'asset':r['asset'].removeprefix('A_')})
+    add('icl','main_001',rows(REF/'evidence/tables/bands.csv'))
+    for scene,run,arms in builds:
+        for arm in arms:
+            add(scene,run,rows(ROOT/scene/run/'quality'/arm/'bands.csv'))
+    groups=defaultdict(list)
+    for r in bands:
+        groups[tuple(r[k] for k in ('scene','run','split','asset','height_cm','band'))].append(r)
+    output=[]
+    for key,rr in groups.items():
+        assert len(rr)==40
+        sums={k:sum(int(x[k]) for x in rr) for k in ('reference','good05','good','missing','excess')}
+        assert sums['reference']==sums['good']+sums['missing']+sums['excess']
+        output.append(dict(zip(('scene','run','split','asset','height_cm','band'),key))|
+            dict(**sums,pixel_q20=sums['good']/sums['reference'] if sums['reference'] else None))
+    table(out/'range.csv',output)
+    table(out/'bands.csv.gz',bands)
+
+
 def export_quality(out,only):
     cols=('height_cm','segment','id','status','reference','good05','good','missing','excess','paired',
           'mae_m','p90_m','psnr_db','lpips','target_sha256','z_sha256')
@@ -160,6 +225,7 @@ def export_quality(out,only):
             for r in rows(source):
                 assert (r['run'],r['scene'],r['asset'])==(run,'icl' if scene=='icl' else 'kings_hall','A_'+arm)
                 push(scene,run,r)
+    export_bands(out,builds)
     table(out/'frames.csv.gz',combined)
     groups=defaultdict(list)
     for r in combined:
@@ -186,6 +252,7 @@ def main(out,icl_only=False,transfer=False):
         export_one(key,data)
         print(*key,len(data['queries']),len(data['attempts']),flush=True)
     export_quality(out,icl_only)
+    retrieval_regions(out,data)
     for name,values in data.items():
         table(out/(name+('.csv.gz' if name in ('attempts','queries','ranks') else '.csv')),values)
     # Browsable projections. Full matrices, lineage and all interventions are in the gzip tables.
