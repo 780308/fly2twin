@@ -1,0 +1,448 @@
+{
+  "time": "2026-12-29T14:47:16+00:00",
+  "base": "2a8aa851de645dc465581ddaf7f63a4a444352de",
+  "task": "7e05f5fb3125a6fd62b868fd5bc737d73a2faea0c235a7f11b35f49730ee5968",
+  "protocol": "dcca700dccf356fa8bb5c15b854d30b820fd83445909746f38c9342c40da61d0",
+  "archive": "e4b3ab503d0c24635f0cd823105c1260a039add6cb2bc0e0473e7fc95e47dc66",
+  "parents": {
+    "dev": {
+      "phase15_task_real2sim/room/build_001/observe/M90/gallery/manifest.json": "e67cf843c69cc5d347c55fce50593acd9d3135f338957a6480cc6f95992b4a6d",
+      "phase15_task_real2sim/room/prep_001/capture_001/confirm/rgb/confirm0_00_h018.png": "6a6a819590a1c71384c7fd7e2c1ef3bddc9fdf81caf9761c2cc9a59c21e2faf3",
+      "phase15_task_real2sim/room/prep_001/capture_001/confirm/rgb/confirm0_01_h018.png": "95f98abcef010235aa127ab9e19f82446af5175a7cc94366e512b803cc7775a2",
+      "phase15_task_real2sim/room/prep_001/capture_001/confirm/rgb/confirm0_02_h018.png": "b9f8f36d46240d94263d79b9495ead300ec3fef874b64cc7aec3a3ebd152ac6f",
+      "phase15_task_real2sim/room/prep_001/capture_001/confirm/rgb/confirm0_03_h018.png": "d667bb152b792861092dc1b5380fe80e76c6f546d5fdf09a07e00de183a4a511",
+      "phase15_task_real2sim/room/prep_001/capture_001/confirm/rgb/confirm0_04_h018.png": "23636dfb66ec2d026e2f65a8fc33e2fe3bae2316e689de4c65e3070cb6325ec6",
+      "phase15_task_real2sim/room/prep_001/capture_001/confirm/rgb/confirm0_05_h018.png": "fd9ea58a7a139d950c03dcd7c6407f0345dc9bcba3fa4d14b2aff4a9a9413a15",
+      "phase15_task_real2sim/room/prep_001/capture_001/confirm/rgb/confirm0_06_h018.png": "d6f53fbca617ec384fdc9df4e8fb101831354faceade0ac740eff2b2e22cdfc4",
+      "phase15_task_real2sim/room/prep_001/capture_001/confirm/rgb/confirm0_07_h018.png": "8d7767c88828d3d7354b191cb90997ab523f138897ffc506052aac8e6bedffa9",
+      "phase15_task_real2sim/room/prep_001/capture_001/confirm/rgb/confirm0_08_h018.png": "c362dbb578ff5f292dc6564cbd4ac8fa964579623b113f1827e79d11d74e71c9",
+      "phase15_task_real2sim/room/prep_001/capture_001/confirm/rgb/confirm0_09_h018.png": "9c027430dc65b915d7cea80f1398a31a023ff2d2f8826a03094185e013ca2ebe",
+      "phase15_task_real2sim/room/prep_001/capture_001/confirm/rgb/confirm1_00_h018.png": "5dcf73b62926b60839342cba5c7c621f2feb6a70663e73dbc2a1b7b00b9c1a32",
+      "phase15_task_real2sim/room/prep_001/capture_001/confirm/rgb/confirm1_01_h018.png": "3bb48e94c7dc6325ada781e061eb9e94f9d6028d2834a342a844ad4720591a1d",
+      "phase15_task_real2sim/room/prep_001/capture_001/confirm/rgb/confirm1_02_h018.png": "5165f897fae77c4c1919e5a17e14aa7628ca9d2c6403d947be22b4a6dc26c169",
+      "phase15_task_real2sim/room/prep_001/capture_001/confirm/rgb/confirm1_03_h018.png": "cbea3b0472cf9f99f66a566757ad862dc8f0ad3bc1cc2f99128f131d79ad3516",
+      "phase15_task_real2sim/room/prep_001/capture_001/confirm/rgb/confirm1_04_h018.png": "5ac7314a397cd6202169fa7d416904b06b05bf9f188c85b5d6d690e08ac853b6",
+      "phase15_task_real2sim/room/prep_001/capture_001/confirm/rgb/confirm1_05_h018.png": "ed9c8e83ce7dbb19345453d307cf11b3d7f6fd42f3c46a50ae5c0c56582451e4",
+      "phase15_task_real2sim/room/prep_001/capture_001/confirm/rgb/confirm1_06_h018.png": "e1be077f55a7ec0a044c385e7f35011592101ef4281caf16d3a5866287402db2",
+      "phase15_task_real2sim/room/prep_001/capture_001/confirm/rgb/confirm1_07_h018.png": "6cb16f1b6ce39755ca1257be5666602f9fabce8dfba20d9886a6f84f55cb83be",
+      "phase15_task_real2sim/room/prep_001/capture_001/confirm/rgb/confirm1_08_h018.png": "fb9c1ff36831a42925bc1709ef410bf4a3d590178b3ec472bddcf5017d824c76",
+      "phase15_task_real2sim/room/prep_001/capture_001/confirm/rgb/confirm1_09_h018.png": "5e3b13cd3dfac5db6c4101f0d889b88dd315e69ce325041d753f6f38c2dead76",
+      "phase15_task_real2sim/room/prep_001/capture_001/confirm/rgb/confirm2_00_h018.png": "15c884f966e4add4a9e8ee1ed2aa76ec08efde89c2287a0ef25c0abe715c0273",
+      "phase15_task_real2sim/room/prep_001/capture_001/confirm/rgb/confirm2_01_h018.png": "d45ec63cd2c8fa1c16d6269e27fd753661ad60de818fb9774504badca2016699",
+      "phase15_task_real2sim/room/prep_001/capture_001/confirm/rgb/confirm2_02_h018.png": "6159c13543be5500dfe98749af860635c8eb7795e14d0bc3580900be3bbcc80f",
+      "phase15_task_real2sim/room/prep_001/capture_001/confirm/rgb/confirm2_03_h018.png": "21e829f3b9da1626a489cfc60336d31ddd9ba3a7b032ccae7b2993ca92ba459a",
+      "phase15_task_real2sim/room/prep_001/capture_001/confirm/rgb/confirm2_04_h018.png": "b1f85d1bcc8e1ed97a84c3cff5b40e89c2f5e8628b9c534ffd8f263f94b64e72",
+      "phase15_task_real2sim/room/prep_001/capture_001/confirm/rgb/confirm2_05_h018.png": "7bc6c76ef47288ae2e9637de968829d05aebe73338691f47e65458aad59d7513",
+      "phase15_task_real2sim/room/prep_001/capture_001/confirm/rgb/confirm2_06_h018.png": "b482012832156b1d5c1a29d6340cec2b57cf80e192639ee72475aa77e258d2d4",
+      "phase15_task_real2sim/room/prep_001/capture_001/confirm/rgb/confirm2_07_h018.png": "299a6ccdea367dcd48558eec2fb56d1a3a65ec53e9f34b9363d7700b542d933a",
+      "phase15_task_real2sim/room/prep_001/capture_001/confirm/rgb/confirm2_08_h018.png": "1566cdf13fd776ed38dc876848ea4931dfd5541798953653a9136dd638abe2e9",
+      "phase15_task_real2sim/room/prep_001/capture_001/confirm/rgb/confirm2_09_h018.png": "bfe21175c6bb670b80d31f20337844a842c6e9ea1d24e4e5ad71471a3b2fcb82",
+      "phase15_task_real2sim/room/prep_001/capture_001/confirm/rgb/confirm3_00_h018.png": "10985352140e2ef0321522fc2210fc817e586270381ee452da2b0f8c3e2e7ec4",
+      "phase15_task_real2sim/room/prep_001/capture_001/confirm/rgb/confirm3_01_h018.png": "356ca0c25eac8971b88170ef472191a4cfe3f2ef77c1db882acf9aaa672050ca",
+      "phase15_task_real2sim/room/prep_001/capture_001/confirm/rgb/confirm3_02_h018.png": "789738e0cbeb808d7dfafcfdd05f1d97b2092cd37f6b2e488609e5aafb1283af",
+      "phase15_task_real2sim/room/prep_001/capture_001/confirm/rgb/confirm3_03_h018.png": "5f5a56d3176e166cdd43d4e0e6d127d2c7d3d03a4ce096b789c9d47eed8088b2",
+      "phase15_task_real2sim/room/prep_001/capture_001/confirm/rgb/confirm3_04_h018.png": "74be10c1ca9c8ef4f26cf6217b86d77a86eeed7f1864169357c2a7828fc34e30",
+      "phase15_task_real2sim/room/prep_001/capture_001/confirm/rgb/confirm3_05_h018.png": "caeb3f6edd0fead4857ab4022881c601344529095b9b839bbed3f06fdb25b917",
+      "phase15_task_real2sim/room/prep_001/capture_001/confirm/rgb/confirm3_06_h018.png": "cdae9ee224b31d05b262fe3f8e379a346a4a8962c38fcf61a604adadd17ba2ec",
+      "phase15_task_real2sim/room/prep_001/capture_001/confirm/rgb/confirm3_07_h018.png": "ff0ca14d2135a22ddcbdf550a4c2b09b706d8e073129f26e3b2d63a3562f1ccf",
+      "phase15_task_real2sim/room/prep_001/capture_001/confirm/rgb/confirm3_08_h018.png": "74ffef6a0ae2e1bd3a5c29c66daaa030d0e530149ac2a5ee9bf76c5f3fe62540",
+      "phase15_task_real2sim/room/prep_001/capture_001/confirm/rgb/confirm3_09_h018.png": "17afd7c42e7eacfaa505fc417e21ed489dfc9cb9f61590c80df0031d5fbc0fe8",
+      "phase15_task_real2sim/room/prep_001/lists/gallery_low.json": "7bafef2e82151c7f5f258e6085fa299d0c7583ac89d95f4b9ecc5b328bee27a0",
+      "phase16_localization_retrieval/room/dev_001/choice/AlexNet_V00_A_SIFT.receipt.json": "00ee123f27f99aa7422b762eaeb0b9c520f1214bf6cf13a255c8a6fdab55bc4a",
+      "phase16_localization_retrieval/room/dev_001/choice/AlexNet_V00_A_X.receipt.json": "fcf6706391a8f182d1b210979bce7f2feb39706571f006833ad56b3bfabf1cf4",
+      "phase16_localization_retrieval/room/dev_001/choice/AlexNet_V11_A_SIFT.receipt.json": "7f2f83b03b24f6ab607338edd72c40b927c26de8f71bb0ea79c04617cab73143",
+      "phase16_localization_retrieval/room/dev_001/choice/AlexNet_V11_A_X.receipt.json": "db8eaad627ad19f27fe023be2e4174cc2cf404ccd8ab7a310b4000af4997a629",
+      "phase16_localization_retrieval/room/dev_001/choice/NetVLAD_V00_A_SIFT.receipt.json": "daeb2d5cecfff79dc94d8e068a91b7157b70c004adb24d9f0b9da3115323c863",
+      "phase16_localization_retrieval/room/dev_001/choice/NetVLAD_V00_A_X.receipt.json": "ea2dc5ae056637423a853ff7a53337349a78c7d49ca2355d67f4ab16d8ffa629",
+      "phase16_localization_retrieval/room/dev_001/choice/NetVLAD_V11_A_SIFT.receipt.json": "173b8d948aa2db61ebc95c0b1828b81a703f14e3ab3dcb6f1460af922e239194",
+      "phase16_localization_retrieval/room/dev_001/choice/NetVLAD_V11_A_X.receipt.json": "7b9f9cc320ce5108be11ec718d0063ed462ac3a249c4b8d490ad27b25cbd1d31",
+      "phase16_localization_retrieval/room/dev_001/full/SIFT/shard_0/match.receipt.json": "be94015cf1db45314f2a87280f34a861ed4e14e4c36bce362b2e1f0030cc8bff",
+      "phase16_localization_retrieval/room/dev_001/full/SIFT/shard_0/solve.receipt.json": "550320c55cf2d4ac6d33d2acf438da48354891314586ae594b6ac52b7dc51284",
+      "phase16_localization_retrieval/room/dev_001/full/SIFT/shard_1/match.receipt.json": "effa15d6f1ecc19be61993657048367c96d7305b1a32d3ca061bb97e1f2df1be",
+      "phase16_localization_retrieval/room/dev_001/full/SIFT/shard_1/solve.receipt.json": "a4e24f1a3ceec6f13c449026bf45f485f5fc0e9a8132b97000598c6deee9bf7e",
+      "phase16_localization_retrieval/room/dev_001/full/SIFT/shard_2/match.receipt.json": "4b5f94902a7ecfcb38412875ac01dfab53c2babc67ade271754bc446649bdf3e",
+      "phase16_localization_retrieval/room/dev_001/full/SIFT/shard_2/solve.receipt.json": "c8ebf755af85bcf7cd52a8dc03a35db2902252a020f2d0031bfd9400401e56ed",
+      "phase16_localization_retrieval/room/dev_001/full/SIFT/shard_3/match.receipt.json": "97de9c6c8a29c2c06e5139f070cd97bd84f9accdf947b6c87d0c3b0cf7feafad",
+      "phase16_localization_retrieval/room/dev_001/full/SIFT/shard_3/solve.receipt.json": "7e2bbeff47be092e8a392ddff8a1b89ced1852a9d5fe6fcdb55379bd56a40f7e",
+      "phase16_localization_retrieval/room/dev_001/full/X/shard_0/match.receipt.json": "c173955d595c792fceed00cee081085be1ea7677e88dde0b93c0150f313d1744",
+      "phase16_localization_retrieval/room/dev_001/full/X/shard_0/solve.receipt.json": "a53b718967cc62599f6beca4e9a6b7108bbdfcc274a9b871bdf6c3302df4209e",
+      "phase16_localization_retrieval/room/dev_001/full/X/shard_1/match.receipt.json": "8e54bc1d3e5911669c542757e11886d20be7942cbb2655f470cf47cf3171369e",
+      "phase16_localization_retrieval/room/dev_001/full/X/shard_1/solve.receipt.json": "b6595111cbf159aa6fd570d7b29dfa1d75b07e08776907738a41b7c818054fa1",
+      "phase16_localization_retrieval/room/dev_001/full/X/shard_2/match.receipt.json": "a2518ebf30b82b9df97b3f8b393313f27d65844739c70ada0fd96aa36fd9da4a",
+      "phase16_localization_retrieval/room/dev_001/full/X/shard_2/solve.receipt.json": "a7da705b0ec65d294183b0a3e712fdb33da634cea5e6cb7af7f01a5a9bf25124",
+      "phase16_localization_retrieval/room/dev_001/full/X/shard_3/match.receipt.json": "7b232967f7c55f319ba6ce24946a0e97420f8e3347aef234f876f5e20b79d177",
+      "phase16_localization_retrieval/room/dev_001/full/X/shard_3/solve.receipt.json": "0233612016fab150fae55e0dd221d9e148a892e62f0e4dd71c643989c09e9baf",
+      "phase16_localization_retrieval/room/dev_001/rank/AlexNet/V00.receipt.json": "19a276c9f1b4ec7288d02ccccd965a5af3a090796599fa1cd09a3a314b04fcdd",
+      "phase16_localization_retrieval/room/dev_001/rank/AlexNet/V11.receipt.json": "11bcc7c2c12b73ecb9edd92ceac5e9b933029bfcfdf60dd5fc9be8836dcca179",
+      "phase16_localization_retrieval/room/dev_001/rank/NetVLAD/V00.receipt.json": "9151f1f94ac2d806e2ada3685d1859c32b2cadbb7a647de5a7ebcc4bc928d6bb",
+      "phase16_localization_retrieval/room/dev_001/rank/NetVLAD/V11.receipt.json": "2485b1758944ed5a91d97e85b83683482f048fee6e4969c4ade5977a3f4131ee"
+    },
+    "confirm": {
+      "phase15_task_real2sim/room/build_001/observe/M90/gallery/manifest.json": "e67cf843c69cc5d347c55fce50593acd9d3135f338957a6480cc6f95992b4a6d",
+      "phase15_task_real2sim/room/prep_001/lists/gallery_low.json": "7bafef2e82151c7f5f258e6085fa299d0c7583ac89d95f4b9ecc5b328bee27a0",
+      "phase16_localization_retrieval/room/confirm_001/choice/AlexNet_V00_A_SIFT.receipt.json": "37314378e6e15c3ec2bab832bfb9e05aa898d9c69bb912a9bc89226389553e6b",
+      "phase16_localization_retrieval/room/confirm_001/choice/AlexNet_V00_A_X.receipt.json": "ad7a2fc9dc95706110e824d9c9b537a388ee8156dc159b71521d8204648dac6e",
+      "phase16_localization_retrieval/room/confirm_001/choice/AlexNet_V11_A_SIFT.receipt.json": "cf2d6db4250378de986fbe1f0fb2e58b1dbff52385bf1720f820ab111f8da99e",
+      "phase16_localization_retrieval/room/confirm_001/choice/AlexNet_V11_A_X.receipt.json": "d9b1e8f7e9823696031e202c71a804a79b05864f650a7e61da7d07f490432236",
+      "phase16_localization_retrieval/room/confirm_001/choice/NetVLAD_V00_A_SIFT.receipt.json": "c304c6e817b77070b2c74a3c9d6764e1a21ae381e93482f2ec911627618d109c",
+      "phase16_localization_retrieval/room/confirm_001/choice/NetVLAD_V00_A_X.receipt.json": "bb9792fce9fd754199613a02e559f5e09316975fce47e64f6d2720a84e4a9a2f",
+      "phase16_localization_retrieval/room/confirm_001/choice/NetVLAD_V11_A_SIFT.receipt.json": "d8dcf2904bd0f14ece5795012812d18b96b343d390a81cd528da89ed7f5befd9",
+      "phase16_localization_retrieval/room/confirm_001/choice/NetVLAD_V11_A_X.receipt.json": "1d7b2ca0b2ac6716ee42cb11a104eeeaa83909130015b057f102cd90151b0aed",
+      "phase16_localization_retrieval/room/confirm_001/full/SIFT/shard_0/match.receipt.json": "adabc6557cce1b00d4e62755e8b651d07e1288e95c796f6e0087283fbe638ce7",
+      "phase16_localization_retrieval/room/confirm_001/full/SIFT/shard_0/solve.receipt.json": "fdcd4169c0d201689d64033fa027312fb7308a016bd325da352f754f5aa6850c",
+      "phase16_localization_retrieval/room/confirm_001/full/SIFT/shard_1/match.receipt.json": "e99b1fb5b5d2cc4e0e352688faff16d62219024dfce27ed94eb54b936f040373",
+      "phase16_localization_retrieval/room/confirm_001/full/SIFT/shard_1/solve.receipt.json": "f0084c8f65e2a523429dc84cb92ee5a6111073b1831ac744e2ec2678de27a00b",
+      "phase16_localization_retrieval/room/confirm_001/full/SIFT/shard_2/match.receipt.json": "b04ce519e705ec7021ab31ff093fc322e863ce942e8c197cf1be3243033aa785",
+      "phase16_localization_retrieval/room/confirm_001/full/SIFT/shard_2/solve.receipt.json": "8f5416b9102c65467d761d6a796177d00899dc61cb18734d92470228f4888978",
+      "phase16_localization_retrieval/room/confirm_001/full/SIFT/shard_3/match.receipt.json": "e333a47512874cec6086661d60f8cdd11eeb05589db72dca8681fc3d883ab35d",
+      "phase16_localization_retrieval/room/confirm_001/full/SIFT/shard_3/solve.receipt.json": "56e815043f482867655fa8a32689c442a9525bd0dc56fb70f15c7b854e62d8ac",
+      "phase16_localization_retrieval/room/confirm_001/full/X/shard_0/match.receipt.json": "0c22a78917b6284e26c8f82c00e6a4df73966d344e76d897501b75c771a1f0c5",
+      "phase16_localization_retrieval/room/confirm_001/full/X/shard_0/solve.receipt.json": "b761102d4ecd4c46c10b281e7f533aa7ca94b267a536e0d304dfa51073e47f6b",
+      "phase16_localization_retrieval/room/confirm_001/full/X/shard_1/match.receipt.json": "f555ed89b4bc29395162724bdc51c70731c7e771207509ee975f704a436772d6",
+      "phase16_localization_retrieval/room/confirm_001/full/X/shard_1/solve.receipt.json": "67e1cc5bf6407d63c32cac9ad6cbd7b94466e283a0684aff7cd14a4b18e04ae1",
+      "phase16_localization_retrieval/room/confirm_001/full/X/shard_2/match.receipt.json": "5a6afbb4bc6de7896a199c57a921a23dec28237adbf11d8c7b4c5f2fff574ce4",
+      "phase16_localization_retrieval/room/confirm_001/full/X/shard_2/solve.receipt.json": "b403a1419af424dcd1ce01a72b417444bf3dc24fa2214d38715ff77e7b90177f",
+      "phase16_localization_retrieval/room/confirm_001/full/X/shard_3/match.receipt.json": "15de81d1f875d2659987a274a0e7bc9da2296183206d78d98e2cc7b4ba23306b",
+      "phase16_localization_retrieval/room/confirm_001/full/X/shard_3/solve.receipt.json": "93ccc031675bd9fef5ab5641ed18c503730dd112972f5494de2be8a88aac8169",
+      "phase16_localization_retrieval/room/confirm_001/rank/AlexNet/V00.receipt.json": "c6631194622a5cd805f8cd5d2c103a495e30db8579a675cc49f7962bf8a7d7b0",
+      "phase16_localization_retrieval/room/confirm_001/rank/AlexNet/V11.receipt.json": "d8b3091197d2d6c8a9e1b5111f7bbfeb21d797523263a7f749e99521dc4e6ff4",
+      "phase16_localization_retrieval/room/confirm_001/rank/NetVLAD/V00.receipt.json": "2ac9a515627c3d94d48a33402c3c665b02a1ff7a5ada6390842cae655e305269",
+      "phase16_localization_retrieval/room/confirm_001/rank/NetVLAD/V11.receipt.json": "c3fac5f98e9e8778c8b3d6d4a02c72d3c89777ba949915b55658fc55bf618b6a",
+      "phase16_localization_retrieval/room/holdout_confirm_001/rgb/new0_00_h018.png": "2e02d25f9970d4211b5de0c557c1a23d11b935db140dd4006cc348dd41f4f8f0",
+      "phase16_localization_retrieval/room/holdout_confirm_001/rgb/new0_01_h018.png": "77b0742d7bc5c1380114533403bf6e21d4993be090a2d553f55a136736f233a8",
+      "phase16_localization_retrieval/room/holdout_confirm_001/rgb/new0_02_h018.png": "d81f074b01c0b013bc6386cf80fdd4c4a7c944aed25aba73f4b3175cc52b1eca",
+      "phase16_localization_retrieval/room/holdout_confirm_001/rgb/new0_03_h018.png": "779f18d47da1baeeb3d4e1f120e523bda511c88f5d218090f82a4c7fdd4b92a0",
+      "phase16_localization_retrieval/room/holdout_confirm_001/rgb/new0_04_h018.png": "4eda92feec4efc1c6e1f0a130bfef091457b1b5f0668be9bd1345c9f5fd65548",
+      "phase16_localization_retrieval/room/holdout_confirm_001/rgb/new0_05_h018.png": "4e60418cd2c82c652a483309661a0d91defd0abd4bebe7c51e2b9b5bbd698d87",
+      "phase16_localization_retrieval/room/holdout_confirm_001/rgb/new0_06_h018.png": "8cb4f59f7456339693cb394b66bf235b138c13e2fd63a868e328a9ce2eb8ea72",
+      "phase16_localization_retrieval/room/holdout_confirm_001/rgb/new0_07_h018.png": "2b1af393556c680ea13274c5b0f22efa3d866be7e1549a2238d3835a5b3781a8",
+      "phase16_localization_retrieval/room/holdout_confirm_001/rgb/new0_08_h018.png": "58d8ea80bb43277257fad058731a38eb4097aa93511c7056acdb7fd851475637",
+      "phase16_localization_retrieval/room/holdout_confirm_001/rgb/new0_09_h018.png": "cdd3cf13fb1a80b868d011dc0f329f87e392833f7c0f0256d7e21f92916e8a3a",
+      "phase16_localization_retrieval/room/holdout_confirm_001/rgb/new1_00_h018.png": "1ee29a0a03cc92c514be93ad3d225309f03ed6f87233d7848aed6b0b4827bd62",
+      "phase16_localization_retrieval/room/holdout_confirm_001/rgb/new1_01_h018.png": "73e0046ef4280e5dd5c4053ba221a1e34e077b18fffd1539d5db0f07dde4ffd4",
+      "phase16_localization_retrieval/room/holdout_confirm_001/rgb/new1_02_h018.png": "6a6d8e33804fb9fe80cb5067a836e04d2c4c64584ae6bd01f74d2b8dca224b69",
+      "phase16_localization_retrieval/room/holdout_confirm_001/rgb/new1_03_h018.png": "a5fbae6639c85476c8961f6b589272ff3c96595dffa2ea16fce8493c20cef8e3",
+      "phase16_localization_retrieval/room/holdout_confirm_001/rgb/new1_04_h018.png": "2e7353139c420a6bd37caf22c77cbd8d067cad8d1a58c22951e8887f61fba823",
+      "phase16_localization_retrieval/room/holdout_confirm_001/rgb/new1_05_h018.png": "1665dc258b28d2d7821ab1b42df3024d12888d0d7de7268369a0d7bda6e37b75",
+      "phase16_localization_retrieval/room/holdout_confirm_001/rgb/new1_06_h018.png": "c3b8c58bd34e91def9a3efb1f9cd323ee74afd3acb649008f353804725abc3c7",
+      "phase16_localization_retrieval/room/holdout_confirm_001/rgb/new1_07_h018.png": "6c0e4621403cf08da39cb898d56abb2868f765b8eb950913f60a657773dcb085",
+      "phase16_localization_retrieval/room/holdout_confirm_001/rgb/new1_08_h018.png": "f6281413238ef8f9552ca859dfd31f5b478e5d619ea73b6a1ecc60714647824c",
+      "phase16_localization_retrieval/room/holdout_confirm_001/rgb/new1_09_h018.png": "756bf60bdd56a2dff45b5254fd769ca0e33abba1ce058674c078ff9652f781a0",
+      "phase16_localization_retrieval/room/holdout_confirm_001/rgb/new2_00_h018.png": "cb4c0a016f92985679c4459fd59494d6020cf088261ceba7f39fdae324e7041e",
+      "phase16_localization_retrieval/room/holdout_confirm_001/rgb/new2_01_h018.png": "59c1e6c0f2df8a0b8e780503f67a2eb721bb4cc2a78ad538610402208b759595",
+      "phase16_localization_retrieval/room/holdout_confirm_001/rgb/new2_02_h018.png": "ae5078a77e1a9b60167b1051d4dbe8293b6ee407dd526a3d0bc351b4cdae2c09",
+      "phase16_localization_retrieval/room/holdout_confirm_001/rgb/new2_03_h018.png": "0e1852c204b6381351d4f01efdd812945c40f23cd403ae4632ff7eb3e9e3fddd",
+      "phase16_localization_retrieval/room/holdout_confirm_001/rgb/new2_04_h018.png": "ecacfd77e0d685113f3bacdab8ef54c591314c5303f052c9fe793047e62a60e0",
+      "phase16_localization_retrieval/room/holdout_confirm_001/rgb/new2_05_h018.png": "7993bdb9100f3db772d29198e5b8568343b56910e2279fa2fe8531fe1eb585f3",
+      "phase16_localization_retrieval/room/holdout_confirm_001/rgb/new2_06_h018.png": "aa3343e39f101f1c779270afc18e2e2eba7353e1678520f688cef0f8dcfc6a64",
+      "phase16_localization_retrieval/room/holdout_confirm_001/rgb/new2_07_h018.png": "c8039f2547cd8e0d06e653090a5607b4e40f7d94a64ed848de8cf63e165d24f6",
+      "phase16_localization_retrieval/room/holdout_confirm_001/rgb/new2_08_h018.png": "ca954671a1e1752760ba4a809e955e99cd98632a50c87775623f20be9a14234b",
+      "phase16_localization_retrieval/room/holdout_confirm_001/rgb/new2_09_h018.png": "78f39db98e251af98ced08355cb931f13f5719f9bd590c4504a52408eedf952a",
+      "phase16_localization_retrieval/room/holdout_confirm_001/rgb/new3_00_h018.png": "a720d49854b323eb964ed0514a34dcda3507fd4c925fb60e6c2a2610ca7ecbf3",
+      "phase16_localization_retrieval/room/holdout_confirm_001/rgb/new3_01_h018.png": "0ca11bd73fc159112f40bf105e50f914f868a572bd7241db0cd8e0b87e2fdd48",
+      "phase16_localization_retrieval/room/holdout_confirm_001/rgb/new3_02_h018.png": "cee6a7b850df168f0b56f2c351462ade0d437b458212915d323cc9123ae16eee",
+      "phase16_localization_retrieval/room/holdout_confirm_001/rgb/new3_03_h018.png": "cfe8b7758fe22d068014947e17931d364d5b65bcb736441beaa9c84377017fa5",
+      "phase16_localization_retrieval/room/holdout_confirm_001/rgb/new3_04_h018.png": "aa42a5dd39728db825f7b44a98a2d6547185dcd26c80c92c32b3b99ec7096e7e",
+      "phase16_localization_retrieval/room/holdout_confirm_001/rgb/new3_05_h018.png": "2ddbfe931f3a6878b4cf4eb28537a8ce026e62370fc0184487a8870d6a8ed79a",
+      "phase16_localization_retrieval/room/holdout_confirm_001/rgb/new3_06_h018.png": "f9d592a4c55e09ddbe38e31d1bdc3aca01f6599b67a74f20ec78419c7a19e21a",
+      "phase16_localization_retrieval/room/holdout_confirm_001/rgb/new3_07_h018.png": "57734b1503b6232edc6fa42d157d2fb4ce4879d034791bdfe106d701e8b9b9d0",
+      "phase16_localization_retrieval/room/holdout_confirm_001/rgb/new3_08_h018.png": "6f602f3efd655af305474115175c506282d67a6ca5aa7c873d5c33786610e913",
+      "phase16_localization_retrieval/room/holdout_confirm_001/rgb/new3_09_h018.png": "1fb1bbd29a54f99a56d98c869658ff3b311df6384693a4b6ac8e3273bf9d7d36"
+    },
+    "icl": {
+      "phase14_robot_view/icl/main_001/capture/confirm/data/rgb/confirm0_00_h018.png": "3361e185c30b20f8c8ee608a0cc448a30fd0c09aea260ef3133e1098d7f9b535",
+      "phase14_robot_view/icl/main_001/capture/confirm/data/rgb/confirm0_01_h018.png": "264afeb1a1880bb3b40c321b6c9f0bc15857be955fa66ca86125825a878cbbcf",
+      "phase14_robot_view/icl/main_001/capture/confirm/data/rgb/confirm0_02_h018.png": "8950d997ce2ec2955960b086b23e31e22e27879a788e6127250954b5a5d6703d",
+      "phase14_robot_view/icl/main_001/capture/confirm/data/rgb/confirm0_03_h018.png": "5caf11cd1651740b6d0c07d121eaaa2877cfc46601eee20e3e445f18cefab6f6",
+      "phase14_robot_view/icl/main_001/capture/confirm/data/rgb/confirm0_04_h018.png": "08eb5f373e4af634d9ad2f0fd546edeaf4896970bd54a7361322a5c449d83408",
+      "phase14_robot_view/icl/main_001/capture/confirm/data/rgb/confirm0_05_h018.png": "ea7eed873f81c271e6da0c7718a8ce30a9504c615660589b63464121fc167b28",
+      "phase14_robot_view/icl/main_001/capture/confirm/data/rgb/confirm0_06_h018.png": "3a66946d4430313536ce038c2689f3e92e4fee0dfb737fb916547e257cee41b8",
+      "phase14_robot_view/icl/main_001/capture/confirm/data/rgb/confirm0_07_h018.png": "b992c3dadf722227b385022c974dc5eca2422168f904f849e6443bc96b37e2b1",
+      "phase14_robot_view/icl/main_001/capture/confirm/data/rgb/confirm0_08_h018.png": "1e61b09e739fbe9f02256d74d930702ea08ffd2e6a2cac0a7149966174f52601",
+      "phase14_robot_view/icl/main_001/capture/confirm/data/rgb/confirm0_09_h018.png": "ec7f9e0bc03efa7683912ed1b31d2a654b1a64735bc75b48147238236688d957",
+      "phase14_robot_view/icl/main_001/capture/confirm/data/rgb/confirm1_00_h018.png": "1c5fe11e66382c942ab7a0559cba9b4ab733e685c2f16410ab83eb907ef3fe64",
+      "phase14_robot_view/icl/main_001/capture/confirm/data/rgb/confirm1_01_h018.png": "466579dae6192038f3d39362d0af37b458be89e01ead6500c13ead180018845f",
+      "phase14_robot_view/icl/main_001/capture/confirm/data/rgb/confirm1_02_h018.png": "5377eac34614f0fbcdd3c717b5cb51d61704853c4064a0f1a129d44d51b6cde3",
+      "phase14_robot_view/icl/main_001/capture/confirm/data/rgb/confirm1_03_h018.png": "2befc15d8e13234787ea11de5b77fea07917cf831f239013892bab255c405a65",
+      "phase14_robot_view/icl/main_001/capture/confirm/data/rgb/confirm1_04_h018.png": "88144407acf288b88d5cf27503c5c13197a998f9a07d8356baf52303ef28a009",
+      "phase14_robot_view/icl/main_001/capture/confirm/data/rgb/confirm1_05_h018.png": "55b1ea800b8e867c3873d5edd328c9335b63c6f7fbda4641cc1ffd10338e10aa",
+      "phase14_robot_view/icl/main_001/capture/confirm/data/rgb/confirm1_06_h018.png": "78dd1159ae538ec275ce5c6d1c77204a0c02113c5d8b7160998c3561b1e808a8",
+      "phase14_robot_view/icl/main_001/capture/confirm/data/rgb/confirm1_07_h018.png": "e9128ace10ecee705909c72ef634790d8674fe00f07690ac1a7942c94eaf76b5",
+      "phase14_robot_view/icl/main_001/capture/confirm/data/rgb/confirm1_08_h018.png": "04e2526934dd50b246dd5c078ae2fab54f29798f76935f9a58702eb05c93d9f5",
+      "phase14_robot_view/icl/main_001/capture/confirm/data/rgb/confirm1_09_h018.png": "cda9ded58f69d4acb03538802951b9787b9a238c05d9d2b40c40c6ade225388a",
+      "phase14_robot_view/icl/main_001/capture/confirm/data/rgb/confirm2_00_h018.png": "c6ea6ce2ce13455d26a1568a1b3abee2a7ce42212d8ae53a5b8462a65b95e6ac",
+      "phase14_robot_view/icl/main_001/capture/confirm/data/rgb/confirm2_01_h018.png": "0911b00468569eec5225d7f0744a9d059ed41c4c23974b493040ba324adcd25f",
+      "phase14_robot_view/icl/main_001/capture/confirm/data/rgb/confirm2_02_h018.png": "d61d2b7cde07a7bc6d8a65e47fd2e7b0d56ccd7d972129975ffc08c352a7a188",
+      "phase14_robot_view/icl/main_001/capture/confirm/data/rgb/confirm2_03_h018.png": "0acad3daa4c4dd05e31d9c1d01158b4ea5a9676b2842350be1b104ba543130dc",
+      "phase14_robot_view/icl/main_001/capture/confirm/data/rgb/confirm2_04_h018.png": "ed87b0403ebb624f02a8b9efd4123eadfa465907a902a2a55c651a6970ca7d9b",
+      "phase14_robot_view/icl/main_001/capture/confirm/data/rgb/confirm2_05_h018.png": "051305cbff2d81514e16c657215d868175c8ac883cb5dd01412e6e5d961fc547",
+      "phase14_robot_view/icl/main_001/capture/confirm/data/rgb/confirm2_06_h018.png": "b01cfcb230397c5e2d11c5b4db51f0481cbf579f9ac614f46d743fec9427053b",
+      "phase14_robot_view/icl/main_001/capture/confirm/data/rgb/confirm2_07_h018.png": "13f9731184c27ee7ecaf11a64b5cf701e8034a7f34d53e3fe7999246342645c7",
+      "phase14_robot_view/icl/main_001/capture/confirm/data/rgb/confirm2_08_h018.png": "9f5e79cf68be16f3a15c8cc27be0baa8f5610a8496c2d7135fd43def35732f79",
+      "phase14_robot_view/icl/main_001/capture/confirm/data/rgb/confirm2_09_h018.png": "9398b81e563a3719714b34084902652744d603280bad40e7c3b2dd637859bdd9",
+      "phase14_robot_view/icl/main_001/capture/confirm/data/rgb/confirm3_00_h018.png": "4ed66f498dd4ca711d568dcaf4b0800a99707df838ada5246b0099362b92bd24",
+      "phase14_robot_view/icl/main_001/capture/confirm/data/rgb/confirm3_01_h018.png": "cd932155ca480df7126cb54d0d94e06218fee2037e42aca64333549fa160e499",
+      "phase14_robot_view/icl/main_001/capture/confirm/data/rgb/confirm3_02_h018.png": "375721ab749dc9e603f5c287c2eba1966144031f9a04bd3642c654473fa28a5e",
+      "phase14_robot_view/icl/main_001/capture/confirm/data/rgb/confirm3_03_h018.png": "076f448d430f609b23f75a21bd600a440a4193205e0bcbedd7942b61100e1a97",
+      "phase14_robot_view/icl/main_001/capture/confirm/data/rgb/confirm3_04_h018.png": "318c12f120a7dfffb5f922de59d4a50999ae008d44ceaf3e6c17f64d42ed328b",
+      "phase14_robot_view/icl/main_001/capture/confirm/data/rgb/confirm3_05_h018.png": "167198992a202fe0ed0ae7a92766fe5d5e94c1711f979300f2532ba6dfa1b1bc",
+      "phase14_robot_view/icl/main_001/capture/confirm/data/rgb/confirm3_06_h018.png": "c01e08e5b613de9b3f4e022ab3ec9fb21556f581d88ad65a173b500d36bf0b54",
+      "phase14_robot_view/icl/main_001/capture/confirm/data/rgb/confirm3_07_h018.png": "1b3a45be2ccea2d0b61fc7716997df7e2e82efd0f4a6a2fe9959d6ccd07cb1a7",
+      "phase14_robot_view/icl/main_001/capture/confirm/data/rgb/confirm3_08_h018.png": "7220e06fc6307b2683bca042a09b7b23fab55a8d95ddcb71dfd10b71d05ad364",
+      "phase14_robot_view/icl/main_001/capture/confirm/data/rgb/confirm3_09_h018.png": "79ee60135191b713b719e889054aa4841ad374714414887e582526f1ed7d404f",
+      "phase14_robot_view/icl/main_001/lists/gallery_low.json": "cb6a7e05dc02c9c1a283e4fdd16753501dcc072a3cd7d3d546a0ce1661333ed1",
+      "phase14_robot_view/icl/main_001/observe/dev/A_M90/gallery/manifest.json": "f406616cbaca02d481a43111c9fd5dae467df8ea195c960638399df1ae65e51d",
+      "phase16_localization_retrieval/icl/regAlex00_001/SIFT/match.receipt.json": "28ec0f173ccb6f51f888d1837d7139f6e7a503f555de5814b44d77fb0d13152f",
+      "phase16_localization_retrieval/icl/regAlex00_001/SIFT/solve.receipt.json": "c00dcdef4bc07391f0ced7203e894375d2df37fce46065ade70ae72f09a9c9be",
+      "phase16_localization_retrieval/icl/regAlex00_001/X/match.receipt.json": "ee508142501a9e1bd83fda2e7855759df60c624e2906e2e38b1e6808c65ba166",
+      "phase16_localization_retrieval/icl/regAlex00_001/X/solve.receipt.json": "ed564e6711ade96af6445344e62e4a6b65d99ad19f670d4007488f2f66e9ae6f",
+      "phase16_localization_retrieval/icl/regAlex00_001/choice/AlexNet_V00_A_SIFT.receipt.json": "0745eee5050d3abe744e80959dca6194e9c442f699651ea32281f4228a12e5c3",
+      "phase16_localization_retrieval/icl/regAlex00_001/choice/AlexNet_V00_A_X.receipt.json": "a186e1906b1a2e0452ff3e241b6bf48b69d7dc3f419baf5be0a8d9114fa957fc",
+      "phase16_localization_retrieval/icl/regAlex00_001/rank.receipt.json": "e5a74c434659bdc65c6b88eb0b91c7d170b9d21702cf9ea0990d3153448290a8",
+      "phase16_localization_retrieval/icl/regAlex11_001/SIFT/match.receipt.json": "7e01d9ec18d56a2a1d65c2fe6a85018a79d3b82eddd5cd71fdc88a79fbc40f41",
+      "phase16_localization_retrieval/icl/regAlex11_001/SIFT/solve.receipt.json": "545a534935fae432b422c80f655ad728e4333dc80f34847d248f34a936b15a72",
+      "phase16_localization_retrieval/icl/regAlex11_001/X/match.receipt.json": "2ba3008b96a49381479e4bbcbbae690be83c8455463c9c3dadd30c4891fc384f",
+      "phase16_localization_retrieval/icl/regAlex11_001/X/solve.receipt.json": "d5f2fc5585d9aae58ed8774cbe9c8a974e06620e8bfae52a01b966afb5e162aa",
+      "phase16_localization_retrieval/icl/regAlex11_001/choice/AlexNet_V11_A_SIFT.receipt.json": "90edb04315b785f910b289cd189c0ede489a2e272d2d884d74b6df36c19b44b7",
+      "phase16_localization_retrieval/icl/regAlex11_001/choice/AlexNet_V11_A_X.receipt.json": "732ac7a5f63edf23014642b7ac0fb6c213e3115f2b52201c0088271a2d1927b5",
+      "phase16_localization_retrieval/icl/regAlex11_001/rank.receipt.json": "c6f5e414a7f36131d3161480ba421ff968b2c9c8a5d8140fbb0a0a9e1d239632",
+      "phase16_localization_retrieval/icl/regNet00_001/SIFT/match.receipt.json": "4446eeced31c66fa17383690c2c48ea1a2bdf88c9e45555cbfe761f7c3c6ddd8",
+      "phase16_localization_retrieval/icl/regNet00_001/SIFT/solve.receipt.json": "893cf937c18e991d5016506eab2713661b71b8993cd95aa4a6c174914b68a861",
+      "phase16_localization_retrieval/icl/regNet00_001/X/match.receipt.json": "4329b6ac8f167de72865487c88f3e0e923e18b96960ddf77ca016cb1c45d0fe3",
+      "phase16_localization_retrieval/icl/regNet00_001/X/solve.receipt.json": "96854c33882e9a10b1058f39002e9a6ec010ad5ff164097060fbfd09ec9eaf22",
+      "phase16_localization_retrieval/icl/regNet00_001/choice/NetVLAD_V00_A_SIFT.receipt.json": "19ab5b19ce6b16dc8ed0e393926a4ad0570face07d01fe984dfacd2215ce1ac1",
+      "phase16_localization_retrieval/icl/regNet00_001/choice/NetVLAD_V00_A_X.receipt.json": "ede207d32ce8769f1ebb0e8096ce8f2de6dc45ba2fe05aa3b2245b3f60dcc707",
+      "phase16_localization_retrieval/icl/regNet00_001/rank.receipt.json": "76b5b7ff02d95e07992e633057e9cf5462c251190db1034a9b83fbacf1b5ab53",
+      "phase16_localization_retrieval/icl/regNet11_001/SIFT/match.receipt.json": "8d8c470ba0db9f5c34553c7f8e72b7c4a3526609f121d85c893d7efbfdccd845",
+      "phase16_localization_retrieval/icl/regNet11_001/SIFT/solve.receipt.json": "fc862ab24c8e023364984abc890029d3e6b4bda4be2b958fa9eeab80311bf025",
+      "phase16_localization_retrieval/icl/regNet11_001/X/match.receipt.json": "538da0d152786c15caf84c78003f6d7d887844061f37fd6e5d57ad63724439a6",
+      "phase16_localization_retrieval/icl/regNet11_001/X/solve.receipt.json": "cd2fbcc07117d230b78a3a58fac01f26e3887529aebbae2ae8b03f0d0a5237ac",
+      "phase16_localization_retrieval/icl/regNet11_001/choice/NetVLAD_V11_A_SIFT.receipt.json": "b948517c954f5afda9c37f42d24592ea18685c40d675c01e7c1fe6b8c66aa71f",
+      "phase16_localization_retrieval/icl/regNet11_001/choice/NetVLAD_V11_A_X.receipt.json": "e6ffd13a2065606fc8ee914ea9d733b508b10d2032c5f76585bc6159f4ba90d1",
+      "phase16_localization_retrieval/icl/regNet11_001/rank.receipt.json": "53e2f0786bf9f0f06848af338bf2601a2f07f333bfb935275550b6c2cdfc2009"
+    }
+  },
+  "seen": [
+    "dev",
+    "confirm",
+    "icl"
+  ],
+  "unseen": [
+    "room17",
+    "route17"
+  ],
+  "conditions": {
+    "dev": [
+      [
+        "AlexNet",
+        "V11"
+      ],
+      [
+        "AlexNet",
+        "V00"
+      ],
+      [
+        "NetVLAD",
+        "V11"
+      ],
+      [
+        "NetVLAD",
+        "V00"
+      ]
+    ],
+    "confirm": [
+      [
+        "AlexNet",
+        "V11"
+      ],
+      [
+        "AlexNet",
+        "V00"
+      ],
+      [
+        "NetVLAD",
+        "V11"
+      ],
+      [
+        "NetVLAD",
+        "V00"
+      ]
+    ],
+    "icl": [
+      [
+        "AlexNet",
+        "V11"
+      ],
+      [
+        "AlexNet",
+        "V00"
+      ],
+      [
+        "NetVLAD",
+        "V11"
+      ],
+      [
+        "NetVLAD",
+        "V00"
+      ]
+    ],
+    "room17": [
+      [
+        "AlexNet",
+        "V11"
+      ],
+      [
+        "AlexNet",
+        "V00"
+      ],
+      [
+        "NetVLAD",
+        "V11"
+      ]
+    ],
+    "route17": [
+      [
+        "AlexNet",
+        "V11"
+      ],
+      [
+        "AlexNet",
+        "V00"
+      ],
+      [
+        "NetVLAD",
+        "V11"
+      ]
+    ]
+  },
+  "tools": [
+    "X",
+    "SIFT"
+  ],
+  "weights": {
+    "rank": "7be5be791159472b1fbf3c69796f7cb30dca7ad8466c2df70058c37116cdee02",
+    "X": "d73c54720370ba0690cd477e38404a626e881292cc0be09a6801da0cc6f53198",
+    "AlexNet": "7be5be791159472b1fbf3c69796f7cb30dca7ad8466c2df70058c37116cdee02",
+    "NetVLAD": "a67d9d897d3b7942f206478e3a22a4c4c9653172ae2447041d35f6cb278fdc67"
+  },
+  "top": 5,
+  "pnp": {
+    "feature": "OpenCV SIFT",
+    "max_features": 2048,
+    "candidate_limit": 5,
+    "matching": "mutual BF-L2 two-neighbor ratio",
+    "ratio_strictly_below": 0.75,
+    "depth_sampling": "nearest integer pixel, finite and positive optical-axis metres",
+    "pnp": "EPNP-RANSAC followed by LM on initial consensus",
+    "iterations": 1000,
+    "reprojection_px": 3.0,
+    "confidence": 0.999,
+    "min_inliers": 12,
+    "min_inlier_fraction": 0.25,
+    "opencv_seed": 13,
+    "candidate_selection": "most final inliers, lowest final inlier median px, first coarse rank"
+  },
+  "examples": {
+    "dev": [
+      null,
+      "confirm0_00_h018",
+      "confirm0_02_h018"
+    ],
+    "confirm": [
+      null,
+      "new0_09_h018",
+      "new0_00_h018"
+    ],
+    "icl": [
+      "confirm0_03_h018",
+      "confirm1_02_h018",
+      "confirm0_00_h018"
+    ]
+  },
+  "anchors": [
+    "new2_01_h018",
+    "confirm1_08_h018",
+    "confirm3_08_h018"
+  ],
+  "seeds": [
+    13,
+    918286,
+    17017,
+    17051
+  ],
+  "grid": [
+    8,
+    16,
+    18,
+    4,
+    8
+  ],
+  "fit_radius": 3,
+  "min_support": [
+    32,
+    4
+  ],
+  "depth_edge": [
+    0.02,
+    0.01
+  ],
+  "texture": 5,
+  "controls": {
+    "yaw": [
+      5,
+      90,
+      180
+    ],
+    "right": [
+      0.05,
+      1.25
+    ]
+  },
+  "A": [
+    "B0",
+    "rank",
+    "median",
+    "fraction",
+    "B-geo",
+    "MeshLoc",
+    "InLoc",
+    "V-base",
+    "V-common",
+    "V-held",
+    "V-all",
+    "V-random"
+  ],
+  "B": "single and all B0, reject strictly above max dev+icl correct single, none keep",
+  "C": [
+    "same",
+    "fallback",
+    "compare"
+  ],
+  "extra": null,
+  "main": "AlexNet_V11_X",
+  "gates": {
+    "A": [
+      2,
+      3,
+      0,
+      0
+    ],
+    "B": [
+      3,
+      2,
+      5,
+      2,
+      2,
+      0
+    ],
+    "C": "positive and no new severe"
+  },
+  "budgets": {
+    "disk_gib": 160,
+    "gpu_h": 4
+  },
+  "external": [
+    "b4c42de09d288f35e65ec0156608c704d6176b4f",
+    "c082d2c827b5ac8c7d27fe0f7a2eb83917029301"
+  ]
+}
