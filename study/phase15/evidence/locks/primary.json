@@ -1,0 +1,25 @@
+{
+  "time": "2026-12-29T07:06:14+00:00",
+  "protocol": "031aeccb239b352a0bd9195fa44ab532b70a54007577cbc1aa554b7b75a23901",
+  "commit": "1a8d3f45ea866926ee2658a041a8c6477148a1db",
+  "scene": "icl",
+  "run": "replay_001",
+  "split": "dev",
+  "asset": "M90",
+  "denominator": 40,
+  "tools": {
+    "SIFT": {
+      "correct": 5,
+      "wrong": 0,
+      "strict": 3,
+      "source_sha256": "1035e091cad8bac2822edb153349cf7f15c53f11b18c1b656ad8cca135a16e03"
+    },
+    "X": {
+      "correct": 40,
+      "wrong": 0,
+      "strict": 38,
+      "source_sha256": "5fd39a73cdbc82e9db0962cd87b66ea850fc5b3192501f65e0ebf4dc7f9a5342"
+    }
+  },
+  "selected": "X"
+}
