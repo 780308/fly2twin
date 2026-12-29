@@ -1,0 +1,36 @@
+{
+  "run": "/home/dongxianghong/projects/fly2twin_work/phase16_localization_retrieval/icl/support_correspondence_001",
+  "seals_sha256": {
+    "/home/dongxianghong/projects/fly2twin_work/phase16_localization_retrieval/icl/localize_001/G36/X/solve/sealed.json": "0b60de26548149cdcf1d4ee36e98a878f669dba2da39d36efe9be1e948d26789",
+    "/home/dongxianghong/projects/fly2twin_work/phase16_localization_retrieval/icl/localize_001/M36/X/solve/sealed.json": "234f0e7fad527e6e0cbdaae6f57e79f27eda131e3ae8c883a19234cb927e1c79",
+    "/home/dongxianghong/projects/fly2twin_work/phase16_localization_retrieval/icl/localize_001/T36/X/solve/sealed.json": "086aaa7c971c9458688c318e16bd04eaeb391c35cb0cc4f9274e2c6c89a4c605",
+    "/home/dongxianghong/projects/fly2twin_work/phase16_localization_retrieval/icl/localize_001/T36_directed/X/solve/sealed.json": "3f4e336668205ba2c7dff1b69f38c31695e0915fe482c6ece6acb787f5e368fd",
+    "/home/dongxianghong/projects/fly2twin_work/phase16_localization_retrieval/icl/localize_001/T36_random_13/X/solve/sealed.json": "c6deb230a8111f0ff054a84f66a67fb80db0b45d4725cb56b0f54516631cee41",
+    "/home/dongxianghong/projects/fly2twin_work/phase16_localization_retrieval/icl/localize_001/T36_random_37/X/solve/sealed.json": "dc34803a217aa8c8846a8f532921e7f10200b3801c0b91270f048591cb57c7a8",
+    "/home/dongxianghong/projects/fly2twin_work/phase16_localization_retrieval/icl/localize_001/T36_random_73/X/solve/sealed.json": "03d371c065d76b13680c8c0276bebe8835f0066100fbf89e6936fb9c5d7a4c05",
+    "/home/dongxianghong/projects/fly2twin_work/phase16_localization_retrieval/icl/localize_001/T36_direction/X/solve/sealed.json": "afe903ba53c43c29694924dc74efe7617a268072fa1c35b877133bbf51a456b6"
+  },
+  "wall_s": 11.315204017009819,
+  "worker_cpu_s": 6.7700000000000005,
+  "peak_rss_kib": 616892,
+  "read_count": 2752,
+  "evaluated_query_ids": [
+    "dev0_04_h018",
+    "dev1_09_h018",
+    "dev2_04_h018",
+    "dev2_05_h018",
+    "dev2_07_h018",
+    "dev2_08_h018",
+    "dev2_09_h018",
+    "dev3_00_h018",
+    "dev3_01_h018",
+    "dev3_02_h018",
+    "dev3_03_h018",
+    "dev3_04_h018"
+  ],
+  "tables_sha256": {
+    "local_case_outcomes.csv": "e9b2646053459909e5b2221a1aa039d064def439e5a089e2526c85317c23501f",
+    "local_surface_pairs.csv": "a0baa9f1eb22326147e15470c9518842ac4cb97ee5008ce8b8a2ac2cdc0461ee",
+    "local_surface_witnesses.csv": "bb7811b68a544df767d9e4aa5bab65394c85bf8d6aa677929be58bbd1ca29577"
+  }
+}

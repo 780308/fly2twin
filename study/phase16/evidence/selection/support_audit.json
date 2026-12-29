@@ -1,0 +1,17 @@
+{
+  "run": "/home/dongxianghong/projects/fly2twin_work/phase16_localization_retrieval/icl/support_002",
+  "wall_s": 12.2659802850103,
+  "worker_cpu_s": 9.4,
+  "peak_rss_kib": 511968,
+  "read_count": 3259,
+  "read_trace": "/home/dongxianghong/projects/fly2twin_work/phase16_localization_retrieval/icl/support_002/_attempts/1798538003756774564/trace/open.trace",
+  "read_trace_sha256": "2cd6faeb1d90007767ff3a8a464c0c71e51778a7165e754ba0dc6632577c0aae",
+  "cohort_sha256": "4c468145932447887b9600d687cae377af731738b91cbf6bda40464d6bbe3fc3",
+  "cohort": {
+    "valid_low_lattice": 84632,
+    "old_G36_good_T36_bad": 19643,
+    "old_T36_good_G36_bad": 216
+  },
+  "support_csv_sha256": "7a968dbcf6411e84ff47592f32ecdf66fa2a80ccca42d03b5d9361c8ca492b9d",
+  "witnesses_csv_sha256": "bf2d28316b2040aebcb6221e6fc905f22d8f4e05058ebfc009627fc40ce301e7"
+}
