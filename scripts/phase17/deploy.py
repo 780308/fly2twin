@@ -254,6 +254,22 @@ def source_hashes():
     paths = [
         REPO / "scripts" / name
         for name in (
+            # Transitive imports of the gallery and visual workers (strace).
+            "phase8/scene/build_room.py",
+            "phase9/navigation/package.py",
+            "phase9/review_completion/audit_assets.py",
+            "phase9/visual/input_data.py",
+            "phase10/audit/recompute_views.py",
+            "phase10/audit/reopen_assets.py",
+            "phase10/display/layout.py",
+            "phase10/display/package.py",
+            "phase12/appearance.py",
+            "phase12/appearance_package.py",
+            "phase12/appearance_sources.py",
+            "phase12/stages.py",
+            "phase16/__init__.py",
+            "phase16/series.py",
+            "phase17/__init__.py",
             "phase12/runtime.py",
             "phase12/runner.py",
             "phase12/server.json",
@@ -296,7 +312,27 @@ def source_hashes():
             "components/appearance.py",
         )
     ]
+    paths.extend(REPO / name for name in (
+        "recon/__init__.py", "recon/geometry/__init__.py", "recon/geometry/transforms.py",
+        "recon/io/__init__.py", "recon/io/common.py", "recon_core/__init__.py",
+        "recon_core/io.py",
+    ))
     return {str(p.relative_to(REPO)): sha(p) for p in paths}
+
+
+def audit_dependencies(root, known):
+    """Do not certify a cache with new, untracked imports in nested workers."""
+    opened = set()
+    pattern = re.compile(r"= \d+<(?:" + re.escape(str(REPO)) + r"|/app)/((?:scripts|recon|recon_core)/[^>]+\.py)>$")
+    for trace in (root / "opens", root / "gallery/opens", *root.rglob("open.trace")):
+        with trace.open(errors="replace") as stream:
+            for line in stream:
+                match = pattern.search(line.rstrip())
+                if match:
+                    opened.add(match[1])
+    missing = opened.difference(known)
+    if missing:
+        raise ValueError(f"Add worker imports to source_hashes before reuse: {sorted(missing)}")
 
 
 def launch(args, root):
@@ -430,6 +466,7 @@ def launch(args, root):
     write(document, rec)
     if rc:
         raise RuntimeError(f"Execution failure: {root}/log")
+    audit_dependencies(root, parents["code"])
     opened = opened_data(root / "opens")
     if set(opened) - set(data) or any(
         k not in opened for k in data if k.startswith("/input/query/rgb/")

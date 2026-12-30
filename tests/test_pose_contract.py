@@ -110,3 +110,24 @@ class Decisions(unittest.TestCase):
             p.write_bytes(b"not an image")
             with self.assertRaisesRegex(ValueError, p.name):
                 online.query_images(root)
+
+    def test_reopen_sources_in_cache_identity(self):
+        from unittest.mock import patch
+        real = deploy.sha
+        before = deploy.source_hashes()
+        for key in ("scripts/phase10/audit/reopen_assets.py",
+                    "scripts/phase12/appearance_package.py",
+                    "recon/geometry/transforms.py"):
+            with patch.object(deploy, "sha", lambda p: "changed" if p == deploy.REPO / key else real(p)):
+                self.assertNotEqual(before, deploy.source_hashes())
+        self.assertNotIn("recon/cli.py", before)
+
+    def test_detect_untracked_import(self):
+        with tempfile.TemporaryDirectory() as td:
+            root = Path(td)
+            (root / "gallery").mkdir()
+            (root / "gallery/opens").write_text("openat() = 3<" + str(deploy.REPO / "scripts/new.py") + ">\n")
+            (root / "opens").write_text("openat() = 4</usr/lib/python3.10/pathlib.py>\n")
+            with self.assertRaisesRegex(ValueError, "scripts/new.py"):
+                deploy.audit_dependencies(root, {})
+            deploy.audit_dependencies(root, {"scripts/new.py": "known"})
