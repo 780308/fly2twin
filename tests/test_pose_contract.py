@@ -131,3 +131,13 @@ class Decisions(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, "scripts/new.py"):
                 deploy.audit_dependencies(root, {})
             deploy.audit_dependencies(root, {"scripts/new.py": "known"})
+
+    def test_16_bit_rgb_cannot_be_silently_truncated(self):
+        import cv2
+        import numpy as np
+
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "depth16_h018.png"
+            self.assertTrue(cv2.imwrite(str(path), np.full((480, 640, 3), 32001, np.uint16)))
+            with self.assertRaisesRegex(ValueError, "depth16_h018.png"):
+                online.query_images(path.parent)

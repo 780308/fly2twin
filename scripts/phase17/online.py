@@ -25,9 +25,18 @@ def query_images(folder):
         if p.is_symlink() or not p.is_file():
             raise ValueError(f"{p.name}: use regular low-view *_h018.png files only")
         try:
+            # Pillow also reports "RGB" after downconverting RGB16 PNGs.
+            with p.open("rb") as stream:
+                header = stream.read(26)
+            if header[12:16] != b"IHDR" or header[24:26] != bytes((8, 2)):
+                raise ValueError("expected truecolor RGB8 PNG (IHDR bit depth 8, type 2)")
             with Image.open(p) as im:
                 if im.format != "PNG" or im.mode != "RGB" or im.size != (640, 480):
                     raise ValueError("expected RGB PNG 640x480, fixed K, no resizing")
+                if getattr(im, "is_animated", False) or "transparency" in im.info:
+                    raise ValueError("expected one opaque camera image")
+                im.verify()
+            with Image.open(p) as im:
                 im.load()
         except (OSError, ValueError) as exc:
             raise ValueError(f"{p.name}: restore the original camera frame ({exc})") from exc
