@@ -70,6 +70,8 @@ def rerank(frame, name, clip=0):
         scores = [r["d"] for r in frame["A"][clip]["scores"][name]]
         if any(d is None for d in scores):
             return output(best, best, "INSUFFICIENT_EVIDENCE", verified=False)
+    if not all(math.isfinite(d) for d in scores):
+        raise ValueError(f"Non-finite {name} score")
     order = sorted(zip(scores, ordered, strict=True), key=lambda a: (a[0], tie(a[1])))
     d, chosen = order[0]
     gap = order[1][0] - d if len(order) > 1 else None
@@ -109,9 +111,11 @@ def refuse(frame, name, tau, scope="single", clip=0):
             reject=scope == "missing",
             verified=False,
         )
+    if not math.isfinite(d):
+        raise ValueError("Invalid metric")
     if threshold is None:
         return output(best, best, "UNCALIBRATED", d, verified=False)
-    if not math.isfinite(d) or not math.isfinite(threshold):
+    if not math.isfinite(threshold):
         raise ValueError("Invalid threshold or metric")
     reject = d > threshold
     return output(
@@ -148,6 +152,8 @@ def second(x, s, name):
     a, b = [r["d"] for r in x["C"][0]["scores"]["V-held"]]
     if a is None or b is None:
         return output(first, first, "INSUFFICIENT_EVIDENCE", verified=False, tool="X")
+    if not all(map(math.isfinite, (a, b))):
+        raise ValueError("Invalid comparison score")
     swap = b < a
     return output(
         first,
@@ -188,3 +194,43 @@ def apply(features, tau):
             plans = policies(frame, other[q] if other else None, tau)
             result[tag][q] = dict(plans=plans, selection_s=perf_counter() - start)
     return result
+
+
+def response_fields(plan, strategy):
+    """Interpret an archived plan without changing its selected rank or rejection.
+
+    'verified' in the archive signals a computed comparison. Only a decision
+    with a threshold or an explicit refusal can have a gate outcome.
+    """
+    reason = plan["reason"]
+    allowed = bool(plan["rank"])
+    rejected = plan["rejected"]
+    if allowed and rejected:
+        raise ValueError("A rejected estimate cannot be returned")
+    tested = reason in ("VERIFIED", "ABOVE_THRESHOLD") and plan["tau"] is not None
+    if tested and (plan["d"] is None or (plan["d"] > plan["tau"]) != rejected):
+        raise ValueError("Inconsistent gate result")
+    executed = tested or rejected
+    # B0 uses a constant zero only to apply the original tie-break key.
+    scored = plan["d"] is not None and not (reason == "SELECTED" and strategy == "B0")
+    evidence = False if reason == "INSUFFICIENT_EVIDENCE" else True if scored else None
+    if rejected:
+        status = legacy = "REJECTED"
+    elif not allowed:
+        status = legacy = "NO_POSE"
+    else:
+        legacy = "VERIFIED_RETURN" if plan["verified"] else "UNVERIFIED_RETURN"
+        status = "GATE_PASSED_RETURN" if tested else (
+            "SCORED_RETURN" if scored else "UNVERIFIED_RETURN"
+        )
+    return dict(
+        schema_version=2,
+        status=status,
+        legacy_status=legacy,
+        has_solution=bool(plan["original"] or allowed),
+        evidence_sufficient=evidence,
+        scored=scored,
+        gate_executed=executed,
+        gate_passed=not rejected if executed else None,
+        return_allowed=allowed,
+    )

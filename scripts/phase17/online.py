@@ -12,6 +12,28 @@ from .recover import DETAIL, expect, roster, winner
 from .sandbox import isolated
 
 
+def query_images(folder):
+    """Only the fixed low-view suffix participates, including in mixed-height folders."""
+    from PIL import Image
+
+    if not folder.is_dir():
+        raise ValueError(f"{folder}: supply the query RGB directory")
+    paths = sorted(folder.glob("*_h018.png"))
+    if not paths:
+        raise ValueError(f"{folder}: supply anonymous RGB PNGs ending _h018.png")
+    for p in paths:
+        if p.is_symlink() or not p.is_file():
+            raise ValueError(f"{p.name}: use regular low-view *_h018.png files only")
+        try:
+            with Image.open(p) as im:
+                if im.format != "PNG" or im.mode != "RGB" or im.size != (640, 480):
+                    raise ValueError("expected RGB PNG 640x480, fixed K, no resizing")
+                im.load()
+        except (OSError, ValueError) as exc:
+            raise ValueError(f"{p.name}: restore the original camera frame ({exc})") from exc
+    return paths
+
+
 def localize(folder, p, tool, requested):
     start = perf_counter()
     folder.mkdir(parents=True, exist_ok=False)
@@ -28,6 +50,8 @@ def localize(folder, p, tool, requested):
         points, counts, slots = [data[k] for k in ("points", "counts", "slots")]
     names = idx["g"]
     expect([(v["q"], v["g"]) for v in idx["pairs"]] == requested, "pair IDs")
+    expect(slots.shape == (len(requested),) and np.issubdtype(slots.dtype, np.integer)
+           and np.all((0 <= slots) & (slots < len(names))), "gallery slot out of range")
     expect([names[i] for i in slots] == [g for q, g in requested], "pair slots")
     np.savez(
         folder / "arrays.npz",
@@ -136,6 +160,8 @@ def arrange(folder, query, rank, tag, banks):
 
 
 def requests(primary, rule):
+    if rule not in ("fallback", "compare"):
+        raise ValueError(f"Unknown second matcher rule: {rule}")
     selected = []
     for q, five in primary.items():
         b = winner(five)

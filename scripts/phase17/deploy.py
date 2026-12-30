@@ -33,8 +33,8 @@ from scripts.phase16.freeze import D as D16, LOCK
 from scripts.phase16.ranking import retrieve
 from scripts.phase16.decision import top
 from .paths import R, F, E, WORK
-from .policy import GEOMETRY, VISION, rerank, refuse, second, apply
-from .online import localize, arrange, requests
+from .policy import GEOMETRY, VISION, rerank, refuse, second, apply, response_fields
+from .online import localize, arrange, requests, query_images
 from .verify import evaluate
 from .sandbox import isolated
 
@@ -132,7 +132,7 @@ def trigger(root, rule, p, rank, tag, primary, xbank):
     return decisions, checked
 
 
-def deliver(tag, features, plans, rank, root, tool):
+def deliver(tag, features, plans, rank, root, tool, strategy="B0"):
     result = {}
     for q, (plan, duration) in plans.items():
         frame = features[tag + "_" + tool][q]
@@ -140,13 +140,8 @@ def deliver(tag, features, plans, rank, root, tool):
         chosen = plan["rank"]
         selected = features[tag + "_" + (plan["tool"] or tool)][q]
         row = selected["five"][chosen - 1] if chosen else None
-        if plan["rejected"]:
-            assert not row
-            status = "REJECTED"
-        elif not row:
-            status = "NO_POSE"
-        else:
-            status = "VERIFIED_RETURN" if plan["verified"] else "UNVERIFIED_RETURN"
+        if row and (row["status"] != "SOLVED" or row["rank"] != chosen):
+            raise ValueError(f"{q}: chosen candidate is unsolved or out of order")
         component_s = sum(rank["query_s"][q].values()) + duration
         for queries in features.values():
             for r in queries[q]["five"]:
@@ -159,7 +154,7 @@ def deliver(tag, features, plans, rank, root, tool):
                         rec["render_s"] + rec["score_s"] + rec.get("inloc_s", 0.0)
                     )
         result[q] = dict(
-            status=status,
+            **response_fields(plan, strategy),
             pose=row["estimate_c2w"] if row else None,
             original=frame["five"][original - 1]["g"] if original else None,
             final=row["g"] if row else None,
@@ -241,7 +236,7 @@ def run(args, root):
                 else rerank(frame, args.strategy)
             )
             selected[q] = (plan, perf_counter() - tick)
-    deliver(tag, features, selected, rank, root, args.tool)
+    deliver(tag, features, selected, rank, root, args.tool, args.strategy)
     write(
         root / "blind.json",
         dict(
@@ -267,6 +262,9 @@ def source_hashes():
             "phase14/localize/pnp.py",
             "phase15/pixels.py",
             "phase15/replay.py",
+            "phase15/geometry.py",
+            "phase15/intake.py",
+            "phase15/anonymous.py",
             "phase16/transport.py",
             "phase16/ledger.py",
             "phase16/ranking.py",
@@ -303,9 +301,12 @@ def source_hashes():
 
 def launch(args, root):
     data = data_inputs(args.scene, args.local, args.cameras)
-    queries = sorted(args.query.glob("*_h018.png"))
-    if not queries or (args.research and len(queries) != 40):
-        raise ValueError("Expected anonymous RGB PNGs ending _h018.png")
+    queries = query_images(args.query)
+    excluded = sum(1 for p in args.query.glob("*.png") if p not in queries)
+    if excluded:
+        print(f"Using {len(queries)} *_h018.png frames, excluding {excluded} other PNGs")
+    if args.research and len(queries) != 40:
+        raise ValueError("Research mode requires exactly 40 low-view RGB images")
     data.update({"/input/query/rgb/" + q.name: q for q in queries})
     params = parameters(args)
     cmd = namespace()
@@ -366,7 +367,8 @@ def launch(args, root):
     if document.exists():
         old = read(document)
         if (
-            old["parents"] != parents
+            old.get("exit") != 0
+            or old["parents"] != parents
             or old.get("status") != "complete"
             or old["products"] != files(root)
         ):
@@ -414,6 +416,7 @@ def launch(args, root):
         cli=sys.argv,
         git=git,
         mounts={k: str(p) for k, p in data.items()},
+        input_counts=dict(low_view=len(queries), other_png=excluded),
         cmd=cmd,
         free_gib=storage(read(DEFAULT), root),
     )
@@ -434,7 +437,10 @@ def launch(args, root):
         raise ValueError("Unexpected deployment inputs")
     if protect(data) != parents["data"] or source_hashes() != parents["code"]:
         raise RuntimeError("Input drift during job")
-    if read(root / "blind.json")["queries"] != len(queries):
+    blind = read(root / "blind.json")
+    if (blind["queries"] != len(queries)
+            or blind["poses"] != sha(root / "poses.json")
+            or set(read(root / "poses.json")) != {p.stem for p in queries}):
         raise ValueError("Incomplete responses")
     rec.update(status="complete", products=files(root), opened=opened)
     write(document, rec)

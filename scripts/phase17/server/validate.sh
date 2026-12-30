@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
 # Run from a clean checkout with no runtime data or Python packages on the import path.
 set -euo pipefail
+trap 'echo "For the original sealed Phase XVII checkout run: bash maintenance/validate17.sh" >&2' ERR
 unset PYTHONPATH
 export PYTHONDONTWRITEBYTECODE=1
 set -x
