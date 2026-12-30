@@ -144,17 +144,18 @@ def _file_inputs(stage, cfg, root):
         yield from _metric_weights()
     if stage == 'prepare':
         paths = [Path(cfg[k]) for k in ('manifest', 'video', 'cameras', 'body_poses', 'selection') if cfg.get(k)]
+        yield from paths
         if cfg.get('delivery'):
             from .io.delivery import files
-            paths.extend(files(cfg['delivery']))
+            yield Path(cfg['delivery'])/'manifest.json'
+            yield from files(cfg['delivery'])
         if cfg.get('manifest'):
             excluded = set(cfg.get('exclude_frames', ()))
             manifest = load_manifest(cfg['manifest'])
             if 'schema_version' in manifest:
                 from .input_contract import adapt_manifest
                 manifest = adapt_manifest(manifest, cfg['manifest'], cfg)
-            paths.extend(Path(row['path']) for row in manifest['frames'] if row.get('frame_id') not in excluded)
-        yield from paths
+            yield from (Path(row['path']) for row in manifest['frames'] if row.get('frame_id') not in excluded)
     elif stage == 'pose' and cfg.get('pose', {}).get('refine') == 'ba':
         if not cfg['pose'].get('xfeat_weights'):
             raise ValueError('Set pose.xfeat_weights for prior BA or disable pose.refine')
@@ -201,7 +202,7 @@ def _configuration(stage, cfg):
     return res
 
 
-def _identity(stage, cfg, root, parents, source_files):
+def _identity(stage, cfg, root, parents, source_files, verified):
     versions = {'python': platform.python_version(), 'machine': platform.machine()}
     packages = _DISTS[stage]
     cpu_depth = stage == 'depth' and (cfg.get('depth', {}).get('cache') or
@@ -227,27 +228,38 @@ def _identity(stage, cfg, root, parents, source_files):
     # Record the actual executable bytes where subprocess backends consume them.
     tools = {name: shutil.which(name) for name in binaries}
     try:
-        inputs = {str(path.absolute()): digest(path) for path in sorted(set(_file_inputs(stage, cfg, root)))}
+        # Record the manifest before resuming the iterator that reads it to
+        # discover frame paths. Observe every file before its first digest.
+        paths = set()
+        for path in _file_inputs(stage, cfg, root):
+            verified.remember([path])
+            paths.add(path)
+        verified.remember(source_files.values())
+        verified.remember(Path(path) for path in tools.values() if path)
+        inputs = {str(path.absolute()): digest(path) for path in sorted(paths)}
         code = {name: digest(path) for name, path in sorted(source_files.items())}
         binary_inputs = {name: (path, digest(path)) if path else None for name, path in tools.items()}
     except FileNotFoundError as exc:
         raise FileNotFoundError(f'{stage} input missing: {exc.filename}; check the config or restore the source file') from exc
+    verified.check(stage)
     return dict(stage=stage, config=_configuration(stage, cfg), inputs=inputs, code=code, tools=binary_inputs,
                 environment=versions, dependency_revision=cfg.get('dependency_revision'), parents=parents)
 
 
-def _outputs(path):
-    return {p.relative_to(path).as_posix(): digest(p)
-            for p in sorted(path.rglob('*')) if p.is_file() and p != path/'complete.json'}
+def _outputs(path, verified):
+    files = [p for p in sorted(path.rglob('*')) if p.is_file() and p != path/'complete.json']
+    verified.remember(files)
+    return {p.relative_to(path).as_posix(): digest(p) for p in files}
 
 
-def _record(path, stage, key):
+def _record(path, stage, key, verified):
     try:
+        verified.remember([path/'complete.json'])
         rec = load_json(path/'complete.json')
         expected = rec['outputs']
         if (rec['schema_version'] != 2 or rec['stage'] != stage or rec['fingerprint'] != key or
                 keyed(rec['identity']) != key or not expected or
-                not set(_REQUIRED[stage]).issubset(expected) or _outputs(path) != expected):
+                not set(_REQUIRED[stage]).issubset(expected) or _outputs(path, verified) != expected):
             raise ValueError('receipt, contents or file inventory differ')
     except (OSError, ValueError, KeyError, TypeError) as exc:
         raise RuntimeError(f'Cached {stage} artifact changed at {path}; inspect it or run --through {stage} --repair') from exc
@@ -291,9 +303,7 @@ class _VerifiedFiles:
 
 def _run_stage(stage, function, cfg, root, output, parents, allow_compute, repair, verified):
     source = _source_files(stage, cfg)
-    identity = _identity(stage, cfg, root, parents, source)
-    verified.remember(Path(name) for name in identity['inputs'])
-    verified.remember(source.values())
+    identity = _identity(stage, cfg, root, parents, source, verified)
     key = keyed(identity)
     storage = output/'.stages'/stage/key
     pointer = storage/'current.json'
@@ -303,11 +313,14 @@ def _run_stage(stage, function, cfg, root, output, parents, allow_compute, repai
             if not isinstance(attempt, str) or len(attempt) != 32 or any(c not in '0123456789abcdef' for c in attempt):
                 raise ValueError('invalid attempt identifier')
             path = storage/attempt/'result'
-            record = _record(path, stage, key)
+            # A rejected attempt must not become a dependency of its repair.
+            cached = _VerifiedFiles()
+            record = _record(path, stage, key, cached)
         except (OSError, ValueError, TypeError, KeyError, RuntimeError) as exc:
             if not repair or not allow_compute:
                 raise RuntimeError(f'Cached {stage} artifact changed at {storage}; inspect it or run --through {stage} --repair') from exc
         else:
+            verified.stamps.update(cached.stamps)
             verified.check(stage)
             print(f'{stage}: cached', flush=True)
             return path, record
@@ -322,14 +335,14 @@ def _run_stage(stage, function, cfg, root, output, parents, allow_compute, repai
     print(f'{stage}: running ({attempt})', flush=True)
     try:
         function(cfg, path, root)
-        outputs = _outputs(path)
+        outputs = _outputs(path, verified)
         if not outputs or not set(_REQUIRED[stage]).issubset(outputs):
             raise RuntimeError(f'{stage} did not produce its required outputs at {path}')
-        if _identity(stage, cfg, root, parents, _source_files(stage, cfg)) != identity:
+        if _identity(stage, cfg, root, parents, _source_files(stage, cfg), verified) != identity:
             raise RuntimeError(f'{stage} inputs changed during execution; restore stable inputs before retrying')
-        verified.check(stage)
         rec = dict(schema_version=2, stage=stage, fingerprint=key, identity=identity, outputs=outputs)
         _atomic_json(path/'complete.json', rec)
+        verified.remember([path/'complete.json'])
         _atomic_json(pointer, dict(attempt=attempt))
     except (Exception, KeyboardInterrupt) as exc:
         dump(parent/'failure.json', dict(error=type(exc).__name__, message=str(exc), stage=stage))
@@ -387,8 +400,6 @@ def run_stages(cfg, stages, functions, only, repair):
         for stage in stages:
             path, record = _run_stage(stage, functions[stage], cfg, root, output, dict(parents),
                                       not only or stage == only, repair, verified)
-            verified.remember(path/name for name in record['outputs'])
-            verified.remember([path/'complete.json'])
             relative = path.relative_to(output)
             (root/stage).symlink_to(Path('..')/relative, target_is_directory=True)
             results[stage] = relative.as_posix()

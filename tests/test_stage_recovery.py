@@ -166,3 +166,34 @@ def test_changes_to_previous_stage_during_fusion_abort_publication(tmp_path, mon
     target.write_bytes(saved)
     monkeypatch.setattr(pipeline, 'fuse', fuse)
     assert (run(cfg)/'export/scene.json').is_file()
+
+
+@pytest.mark.parametrize('source', ['image', 'upstream'])
+def test_cached_inputs_are_observed_before_hashing(tmp_path, monkeypatch, source):
+    """Interleave an edit just after a file read, before the next digest in the batch."""
+    from recon import cache
+    cfg = _fixture(tmp_path)
+    depth = run(cfg, through='depth')
+    pointer = depth.parent/'latest.json'
+    latest = pointer.read_bytes()
+    target = tmp_path/'101.png' if source == 'image' else (depth/'pose/report.json').resolve()
+    saved = target.read_bytes()
+    digest = cache.digest
+    changed = False
+
+    def interleave(path):
+        nonlocal changed
+        value = digest(path)
+        if path == target and not changed:
+            changed = True
+            target.write_bytes(saved + b' ')
+        return value
+
+    monkeypatch.setattr(cache, 'digest', interleave)
+    with pytest.raises(RuntimeError, match='inputs changed'):
+        run(cfg)
+    assert changed
+    assert pointer.read_bytes() == latest
+    assert not list((depth.parent/'.stages/fuse').glob('*/current.json'))
+    target.write_bytes(saved)
+    assert (run(cfg)/'export/scene.json').is_file()
