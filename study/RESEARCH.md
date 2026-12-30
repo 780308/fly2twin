@@ -83,7 +83,7 @@
 |---|---|---|
 | [Fisher Information Field，2020-08](https://arxiv.org/abs/2008.03324) · [作者代码](https://github.com/uzh-rpg/rpg_information_field) | 从稀疏地图近似视点的 6DoF 信息，用于感知规划 | 可作地标几何对照。只算最小特征值或行列式没有新意。照片网格的可见表面未必提供稳定对应 |
 | [Vakhitov 等，CVPR 2021](https://arxiv.org/abs/2107.03890) | 在 PnP(L) 中同时考虑二维、三维不确定性 | 与按深度风险加权直接相邻。先固定求解器，检验事前可预测性，另把求解器改动列为对照 |
-| [GPVK-VL，CVPR 2025](https://openaccess.thecvf.com/content/CVPR2025/papers/Li_GPVK-VL_Geometry-Preserving_Virtual_Keyframes_for_Visual_Localization_under_Large_Viewpoint_CVPR_2025_paper.pdf) | 大视角下合成保持几何的虚拟关键帧 | 已覆盖虚拟图库思路。这里的变量是相同 A、相同预算和相同渲染器下选哪些机位。核到论文检索正文片段，未验证外部代码 |
+| [GPVK-VL，CVPR 2025](https://cvpr.thecvf.com/Conferences/2025/AcceptedPapers) | 大视角下合成保持几何的虚拟关键帧 | 已覆盖虚拟图库思路。这里的变量是相同 A、相同预算和相同渲染器下选哪些机位。会务目录可查题名。服务器直取 PDF 返回 403，仅核到论文检索正文片段，未验证外部代码 |
 | [Ferranti 等，2020-10](https://arxiv.org/abs/2010.00347) · [ActLoc，2025-08](https://arxiv.org/abs/2508.20981) · [ActLoc 工程](https://github.com/cvg/ActLoc) | 前者估计位姿可信度，后者用地图和建图机位预测不同视向的定位精度并规划 | 最直接的反例。只预测哪个朝向更好已有实现和检查点。要区分相机观察朝向与六自由度位姿误差的弱方向，比较等成本下的增量 |
 | [ObsGS-Loc，2026-12-12](https://arxiv.org/abs/2612.19778) · [ReCoLoc，2026-12-22](https://arxiv.org/abs/2612.37525) · [USGLoc，2026-12-01](https://arxiv.org/abs/2612.01170) | 分别用多视观测约束地标、查询条件的点预测、语义高斯地图不确定性传播 | 对“只要多视支持或协方差就是创新”构成直接挑战。其高斯坐标或语义后验与本项目固定照片网格首交不同。需要在更简单的已有地图诊断之外证明可靠收益 |
 
