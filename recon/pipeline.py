@@ -139,13 +139,17 @@ def prepare(cfg, out):
     decoded_resolution=tuple(reversed(manifest.get('resolution', ())))
     rgb_flags = cv2.IMREAD_GRAYSCALE
     if 'input_calibration' in manifest:
-        rgb_flags |= cv2.IMREAD_IGNORE_ORIENTATION
+        rgb_flags = cv2.IMREAD_UNCHANGED
     for row in rows:
         im=cv2.imread(row['path'], rgb_flags)
         if im is None:
             raise ValueError(f'Frame {row["frame_id"]} cannot decode RGB path {row["path"]}; restore the image or explicitly exclude the frame')
-        if 'input_calibration' in manifest and im.shape != decoded_resolution:
-            raise ValueError(f'Frame {row["frame_id"]}: decoded RGB resolution {im.shape[::-1]} differs from manifest.resolution; correct resolution and K')
+        if 'input_calibration' in manifest:
+            if im.dtype != np.uint8 or im.ndim != 3 or im.shape[2] != 3:
+                raise ValueError(f'Frame {row["frame_id"]} requires three-channel RGB8; convert explicitly before import')
+            if im.shape[:2] != decoded_resolution:
+                raise ValueError(f'Frame {row["frame_id"]}: decoded RGB resolution {im.shape[1::-1]} differs from manifest.resolution; correct resolution and K')
+            im = cv2.cvtColor(im, cv2.COLOR_BGR2GRAY)
         sharp.append(cv2.Laplacian(cv2.resize(im,(640,360),interpolation=cv2.INTER_AREA),cv2.CV_64F).var())
     blur,_=blur_mask(sharp)
     if cfg.get('keyframes',{}).get('enabled',False):
@@ -158,11 +162,8 @@ def prepare(cfg, out):
         blur=blur[chosen]
     if cfg.get('selection'):
         selection=load_json(cfg['selection'])
-        for key in ('train','test'):
-            ix=np.asarray(selection[key+'_indices'],int)
-            if (ix<0).any() or (ix>=len(ids)).any() or len(set(ix))!=len(ix): raise ValueError('Invalid split indices')
-            expected=selection.get(key+'_frame_ids')
-            if expected is not None: np.testing.assert_array_equal(ids[ix],expected)
+        from .input_contract import validate_split
+        validate_split(selection, ids)
         # Frozen splits are authoritative; never recalculate historical blur selection.
     else:
         mode=cfg.get('split',{}).get('mode','holdout')
@@ -244,7 +245,7 @@ def depth(cfg, out, root):
     if settings.get('backend') == 'registered':
         from .depth.registered import build
         build(settings, out, load_world_data(root))
-        dump(out/'source.json', dict(folder=str(out.resolve()), backend='registered', reused_predictions=False))
+        dump(out/'source.json', dict(folder='.', backend='registered', reused_predictions=False))
         return
     manifest = stage_manifest(root)
     reused = bool(settings.get('cache'))
@@ -259,8 +260,16 @@ def depth(cfg, out, root):
     ids = np.asarray([r['frame_id'] for r in manifest['frames']])
     width, height = settings.get('resolution', [512, 288])
     windows = sum(1 for _ in iter_windows(folder, ids, width, height))
-    dump(out/'source.json', dict(folder=str(folder.resolve()), reused_predictions=reused,
+    dump(out/'source.json', dict(folder=str(folder) if reused else '.', reused_predictions=reused,
                                  backend='omega_windows', frames=len(ids), windows=windows))
+
+
+def depth_folder(root):
+    """Resolve generated predictions inside this verified attempt, including copied runs."""
+    source = load_json(root/'depth/source.json')
+    if source.get('reused_predictions') is False:
+        return (root/'depth').resolve()
+    return Path(source['folder'])
 
 
 def fused_depth_inputs(cfg, out, root, data):
@@ -268,7 +277,7 @@ def fused_depth_inputs(cfg, out, root, data):
     from recon_core.scale import batch_window_scales
     from .fusion.cloud import cache_depths
     ids, train = data['frame_ids'], data['train_indices']
-    folder = Path(load_json(root/'depth/source.json')['folder'])
+    folder = depth_folder(root)
     sw, sh = data['manifest']['resolution']
     settings = cfg.get('depth', {})
     if settings.get('backend') == 'registered':
@@ -408,7 +417,7 @@ def evaluate(cfg,out,root):
         splats={key:value.cuda() for key,value in ck['splats'].items()}
         ev=cfg.get('eval',{})
         options=SimpleNamespace(omega_dir=ev.get('omega_dir'),
-                                depth_windows=None if ev.get('omega_dir') else load_json(root/'depth/source.json')['folder'],
+                                depth_windows=None if ev.get('omega_dir') else str(depth_folder(root)),
                                 depth_conf_percentile=50,floater_ratio=.7,
                                 aligned_steps=ev.get('alignment_steps',200),
                                 aligned_width=ev.get('aligned_width',960),aligned_colour=True)

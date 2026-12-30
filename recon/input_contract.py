@@ -71,7 +71,7 @@ def adapt_manifest(manifest, path, cfg):
     for field in ('scale_source', 'world_frame'):
         if not isinstance(calibration[field], str) or not calibration[field].strip():
             raise ValueError(f'manifest.calibration.{field} is required')
-    if units != 'relative' and calibration['scale_source'] == 'unknown':
+    if units != 'relative' and calibration['scale_source'].strip().casefold() == 'unknown':
         raise ValueError('A metric pose requires a known scale_source; declare pose_units: relative if scale is unknown')
     if 'scale_source' in cfg.get('pose', {}):
         raise ValueError('Version 1 manifest already declares its scale_source; remove pose.scale_source from the configuration')
@@ -150,3 +150,33 @@ def adapt_manifest(manifest, path, cfg):
     if depth is not None:
         result['depth'] = depth
     return result
+
+
+def validate_split(selection, ids):
+    """Validate exact integer membership before any cast, slicing or set comparison."""
+    if not isinstance(selection, dict):
+        raise ValueError('Frozen split must be a JSON mapping')
+
+    def vector(field):
+        values = selection.get(field)
+        if (not isinstance(values, list) or any(type(v) is not int for v in values)
+                or len(values) != len(set(values))):
+            raise ValueError(f'Frozen split {field} requires a list of unique integers')
+        return values
+
+    for key in ('train', 'test'):
+        indices = vector(key + '_indices')
+        if any(i < 0 or i >= len(ids) for i in indices):
+            raise ValueError(f'Frozen split {key}_indices outside prepared frame range [0,{len(ids)})')
+        field = key + '_frame_ids'
+        if field in selection and vector(field) != ids[indices].tolist():
+            raise ValueError(f'Frozen split {field} disagrees with {key}_indices after frame selection')
+    if set(selection['train_indices']).intersection(selection['test_indices']):
+        raise ValueError('Frozen split has overlapping train_indices and test_indices')
+    subsets = set()
+    for field in ('holdout_frame_ids', 'interpolation_frame_ids'):
+        if field in selection:
+            values = vector(field)
+            if subsets.intersection(values):
+                raise ValueError('Frozen split holdout and interpolation subsets overlap')
+            subsets.update(values)

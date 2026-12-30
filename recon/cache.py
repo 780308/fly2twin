@@ -9,6 +9,7 @@ import os
 from pathlib import Path
 import platform
 import shutil
+import sys
 from tempfile import TemporaryDirectory, mkdtemp
 from uuid import uuid4
 
@@ -46,7 +47,7 @@ _DISTS = {
     'depth': ('torch', 'torchvision', 'xformers', 'flash-attn', 'opencv-python', 'opencv-python-headless'),
     'fuse': ('opencv-python', 'opencv-python-headless'),
     'train': ('opencv-python', 'opencv-python-headless', 'torch', 'gsplat', 'fused-ssim'),
-    'eval': ('opencv-python', 'opencv-python-headless', 'torch', 'gsplat', 'torchmetrics'),
+    'eval': ('opencv-python', 'opencv-python-headless', 'torch', 'torchvision', 'gsplat', 'torchmetrics', 'fused-ssim'),
     'export': ('torch',),
 }
 _REQUIRED = {
@@ -89,6 +90,8 @@ def _source_files(stage, cfg):
         path = base / entry
         for p in (_tree_files(path) if path.is_dir() else [path]):
             inputs[f'recon/{p.relative_to(base)}'] = p
+    if cfg.get('protocol') == 'phone' and stage in ('train', 'eval', 'export'):
+        inputs['recon/video/pipeline.py'] = base/'video/pipeline.py'
     core = Path(core_file).parent
     core_files = {'prepare': ('__init__.py', 'io.py'), 'fuse': ('fusion.py', 'revisit.py', 'scale.py'), 'export': ('ply.py',)}
     inputs.update({f'recon_core/{name}': core / name for name in core_files.get(stage, ())})
@@ -116,7 +119,29 @@ def _source_files(stage, cfg):
     return inputs
 
 
+def _metric_weights():
+    """Find installed AlexNet/LPIPS assets without loading the CUDA stack."""
+    hub = getattr(sys.modules.get('torch'), 'hub', None)
+    if hub is not None:
+        where = Path(hub.get_dir())
+    else:
+        cache = Path(os.environ.get('XDG_CACHE_HOME', '~/.cache')).expanduser()
+        where = Path(os.environ.get('TORCH_HOME', cache/'torch')).expanduser() / 'hub'
+    yield from (where / 'checkpoints').glob('alexnet-*.pth')
+    if spec := util.find_spec('torchmetrics'):
+        for name in spec.submodule_search_locations or []:
+            linear = Path(name) / 'functional/image/lpips_models/alex.pth'
+            if linear.is_file():
+                yield linear
+
+
 def _file_inputs(stage, cfg, root):
+    if stage in ('fuse', 'eval') and cfg.get('depth', {}).get('cache'):
+        if stage == 'fuse' or (cfg.get('protocol') == 'phone' and not cfg.get('eval', {}).get('omega_dir')):
+            from .depth.cache import prediction_files
+            yield from prediction_files(Path(cfg['depth']['cache']))
+    if stage == 'eval':
+        yield from _metric_weights()
     if stage == 'prepare':
         paths = [Path(cfg[k]) for k in ('manifest', 'video', 'cameras', 'body_poses', 'selection') if cfg.get(k)]
         if cfg.get('delivery'):
@@ -131,8 +156,9 @@ def _file_inputs(stage, cfg, root):
             paths.extend(Path(row['path']) for row in manifest['frames'] if row.get('frame_id') not in excluded)
         yield from paths
     elif stage == 'pose' and cfg.get('pose', {}).get('refine') == 'ba':
-        if cfg['pose'].get('xfeat_weights'):
-            yield Path(cfg['pose']['xfeat_weights'])
+        if not cfg['pose'].get('xfeat_weights'):
+            raise ValueError('Set pose.xfeat_weights for prior BA or disable pose.refine')
+        yield Path(cfg['pose']['xfeat_weights'])
     elif stage == 'depth':
         depth = cfg.get('depth', {})
         if depth.get('backend') == 'registered':
@@ -166,6 +192,12 @@ def _configuration(stage, cfg):
     res = {name: cfg[name] for name in _CONFIG[stage] if name in cfg}
     if stage == 'export' and cfg.get('export', {}).get('representation') == 'point_cloud':
         res = {'export': cfg['export']}
+    # These products contain absolute paths to generated frames or a checkpoint.
+    # Never let a copy of the run under a new root dereference the original tree.
+    if ((stage == 'prepare' and cfg.get('video')) or
+            (stage == 'pose' and cfg.get('pose', {}).get('provider') != 'external') or
+            (stage == 'export' and cfg.get('export', {}).get('representation') != 'point_cloud')):
+        res['artifact_root'] = str(Path(cfg['output']).expanduser().resolve())
     return res
 
 
@@ -174,6 +206,8 @@ def _identity(stage, cfg, root, parents, source_files):
     packages = _DISTS[stage]
     cpu_depth = stage == 'depth' and (cfg.get('depth', {}).get('cache') or
                                      cfg.get('depth', {}).get('backend') == 'registered')
+    if stage == 'pose' and cfg.get('pose', {}).get('refine') == 'ba':
+        packages += ('torch',)
     if cpu_depth:
         packages = ('opencv-python', 'opencv-python-headless')
     if stage == 'export' and cfg.get('export', {}).get('representation') == 'point_cloud':
@@ -186,6 +220,8 @@ def _identity(stage, cfg, root, parents, source_files):
     process_vars = ('OPENBLAS_NUM_THREADS', 'OMP_NUM_THREADS', 'MKL_NUM_THREADS')
     if 'torch' in packages:
         process_vars += ('CUDA_VISIBLE_DEVICES', 'TORCH_EXTENSIONS_DIR', 'TORCH_CUDA_ARCH_LIST')
+    if stage == 'eval':
+        process_vars += ('TORCH_HOME', 'XDG_CACHE_HOME')
     versions['process'] = {name: os.environ.get(name) for name in process_vars}
     binaries = ('ffmpeg', 'ffprobe') if stage == 'prepare' and cfg.get('video') else ()
     # Record the actual executable bytes where subprocess backends consume them.

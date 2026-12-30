@@ -5,6 +5,24 @@ import math
 import yaml
 
 
+class _ConfigLoader(yaml.SafeLoader):
+    """Refuse a second value for the same field before YAML loses the first."""
+
+    def construct_mapping(self, node, deep=False):
+        seen = set()
+        for key, _ in node.value:
+            # Preserve valid YAML merge keys and their documented precedence.
+            if key.tag == 'tag:yaml.org,2002:merge':
+                continue
+            field = self.construct_object(key, deep=deep)
+            if not isinstance(field, str):
+                raise ValueError(f'Configuration field name must be text at line {key.start_mark.line+1}')
+            if field in seen:
+                raise ValueError(f'Duplicate YAML key {field} at line {key.start_mark.line+1}')
+            seen.add(field)
+        return super().construct_mapping(node, deep=deep)
+
+
 def _keys(*names, **sections):
     return dict(dict.fromkeys(names), **sections)
 
@@ -77,9 +95,21 @@ def validate(cfg):
         errors.append('pose.refine must be none or ba')
     if 'units' in pose and (pose.get('provider', 'external') != 'external' or pose['units'] not in ('meters', 'arbitrary')):
         errors.append('pose.units is meters or arbitrary and only applies to external poses')
-    if 'scale_source' in pose and (not isinstance(pose['scale_source'], str) or not pose['scale_source'].strip()
+    if 'scale_source' in pose and (not isinstance(pose['scale_source'], str) or pose['scale_source'].strip().casefold() in ('', 'unknown')
                                    or pose.get('units') != 'meters'):
         errors.append('pose.scale_source requires a nonempty source description and explicit pose.units: meters')
+    if 'threads' in cfg and (type(cfg['threads']) is not int or cfg['threads'] <= 0):
+        errors.append('threads requires a positive integer')
+    if 'time_offset_ms' in cfg:
+        offset = cfg['time_offset_ms']
+        if type(offset) not in (int, float) or not math.isfinite(offset) or not cfg.get('body_poses'):
+            errors.append('time_offset_ms requires a finite clock offset and body_poses')
+    if 'body_from_camera' in cfg and not cfg.get('body_poses'):
+        errors.append('body_from_camera only applies to body_poses')
+    if 'body_poses' in cfg and 'body_from_camera' not in cfg:
+        errors.append('body_poses requires calibrated body_from_camera; supply the 4x4 T_BC transform')
+    if cfg.get('split', {}).get('mode', 'holdout') not in ('holdout', 'all_clear'):
+        errors.append('split.mode must be holdout or all_clear')
     height = pose.get('metric', {}).get('camera_height_m')
     if height is not None and (type(height) not in (float, int) or not math.isfinite(height) or height <= 0):
         errors.append('pose.metric.camera_height_m must be positive')
@@ -105,6 +135,8 @@ def validate(cfg):
         invalid = set(depth) & {'weights', 'cache', 'omega_source', 'first_window', 'new_frames', 'overlap'}
         if invalid or fusion.get('revisit'):
             errors.append('registered depth does not accept learned weights, cache, window parameters or fusion.revisit')
+    elif 'min_valid_fraction' in depth:
+        errors.append('depth.min_valid_fraction requires depth.backend: registered')
     if fusion.get('ignore_missing_support') and depth.get('backend') != 'registered':
         errors.append('fusion.ignore_missing_support requires registered depth')
     if export.get('representation', 'gaussians') not in ('gaussians', 'point_cloud'):
@@ -125,7 +157,9 @@ def validate(cfg):
     fraction = depth.get('min_valid_fraction', .01)
     if type(fraction) not in (int, float) or not 0 < fraction <= 1:
         errors.append('depth.min_valid_fraction must be in (0, 1]')
-    for label, section, fields in (('fusion', fusion, ('revisit', 'ignore_missing_support')),
+    for label, section, fields in (('split', cfg.get('split', {}), ('exclude_blur',)),
+                                    ('keyframes', cfg.get('keyframes', {}), ('enabled', 'trim_static')),
+                                    ('fusion', fusion, ('revisit', 'ignore_missing_support')),
                                     ('export', export, ('reference_drone', 'require_metric'))):
         for field in fields:
             if field in section and type(section[field]) is not bool:
@@ -138,7 +172,7 @@ def load(path):
     """Load and resolve a CLI configuration relative to its own file."""
     path = Path(path).expanduser().resolve()
     try:
-        cfg = yaml.safe_load(path.read_text())
+        cfg = yaml.load(path.read_text(), Loader=_ConfigLoader)
     except yaml.YAMLError as exc:
         raise ValueError(f'Invalid YAML configuration {path}: {exc}') from exc
     validate(cfg)

@@ -39,6 +39,11 @@ class ExportedScene:
             v = read_ply(self.path / self.meta.get('cloud', 'cloud.ply'))
             pts = np.stack([v['x'], v['y'], v['z']], 1).astype(np.float32)
             rgb = np.stack([v['red'], v['green'], v['blue']], 1).astype(np.float32) / 255
+            if self.meta.get('representation') == 'point_cloud':
+                if self.meta.get('point_count') != len(pts) or not len(pts):
+                    raise ValueError('scene.json point_count differs from cloud.ply or is empty')
+                if not np.isfinite(pts).all():
+                    raise ValueError('cloud.ply contains nonfinite points')
             self.cloud.update(points=pts, colors=rgb)
         return self.cloud['points'], self.cloud['colors']
 
@@ -74,6 +79,8 @@ def load_scene(path, width=None):
     gaussians = {} if meta.get('representation') == 'point_cloud' else read_gaussians(path / meta['preferred_model']['path'])
     with np.load(path / meta.get('cameras', 'cameras.npz'), allow_pickle=False) as z:
         ids, c2w, K, res = z['frame_ids'], z['c2w'].astype(np.float64), z['K'].astype(np.float64), z['resolution']
+    if meta.get('representation') == 'point_cloud':
+        _validate_cloud_cameras(meta, ids, c2w, K, res)
     sw, sh = int(res[0]), int(res[1])
     w = int(width or sw)
     h = int(round(sh * w / sw))
@@ -91,3 +98,31 @@ def load_scene(path, width=None):
         scene.test_c2w, scene.test_K, scene.test_ids = (c2w[test].astype(np.float32),
                                                         K[test].astype(np.float32), ids[test])
     return scene
+
+
+def _validate_cloud_cameras(meta, ids, c2w, K, resolution):
+    from recon.input_contract import validate_K
+
+    if (ids.ndim != 1 or ids.dtype.kind not in 'iu' or not ids.size or len(set(ids)) != len(ids)
+            or resolution.shape != (2,) or resolution.dtype.kind not in 'iu' or (resolution <= 0).any()
+            or c2w.shape != (len(ids), 4, 4) or K.shape != (len(ids), 3, 3)):
+        raise ValueError('Invalid camera IDs, resolution or camera array shapes in cameras.npz')
+    validate_K(K, 'cameras.npz K')
+    rotations = c2w[:, :3, :3]
+    if (not np.isfinite(c2w).all() or not np.allclose(c2w[:, 3], [0, 0, 0, 1], atol=1e-7)
+            or not np.allclose(rotations.transpose(0, 2, 1) @ rotations, np.eye(3), atol=1e-5)
+            or not np.allclose(np.linalg.det(rotations), 1, atol=1e-5)):
+        raise ValueError('Invalid c2w in cameras.npz')
+    up = np.asarray(meta.get('world_up'), float)
+    if up.shape != (3,) or not np.isclose(np.linalg.norm(up), 1):
+        raise ValueError('Expected a unit world_up vector in scene.json')
+    corridor = meta['capture_corridor']
+    if corridor['frame_ids'] != ids.tolist():
+        raise ValueError('capture_corridor.frame_ids disagree with cameras.npz')
+    train, test = corridor['training_frame_ids'], meta['test_frame_ids']
+    for key, group in [('training_frame_ids', train), ('test_frame_ids', test)]:
+        if (not isinstance(group, list) or any(type(i) is not int for i in group)
+                or len(group) != len(set(group)) or not set(group).issubset(ids)):
+            raise ValueError(f'{key} must name unique frames in cameras.npz')
+    if not train or set(train).intersection(test):
+        raise ValueError('Missing training cameras or train/test overlap in scene.json')
