@@ -105,12 +105,12 @@ def prepare(cfg, out):
         # Image-only COLMAP estimates its shared OPENCV camera; this placeholder is never used for rendering.
         K=np.broadcast_to(np.asarray(manifest.get('K',np.eye(3)),float),(len(ids),3,3)).copy()
         if cfg.get('body_poses'):
-            from .geometry.transforms import interpolate, deduplicate
+            from .geometry.transforms import interpolate, trajectory_samples
             with np.load(cfg['body_poses'],allow_pickle=False) as z:
                 missing={'timestamp_ns','position','quaternion_xyzw'}-set(z.files)
                 if missing:
                     raise ValueError(f'body_poses NPZ missing required arrays {sorted(missing)}')
-                t,p,q=deduplicate(z['timestamp_ns'],z['position'],z['quaternion_xyzw'])
+                t,p,q=trajectory_samples(z['timestamp_ns'],z['position'],z['quaternion_xyzw'])
             if 'body_from_camera' not in cfg:
                 raise ValueError('body_poses requires calibrated body_from_camera; supply the 4x4 T_BC transform')
             from .input_contract import canonical_pose
