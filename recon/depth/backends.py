@@ -24,7 +24,9 @@ def infer_windows(manifest, settings, out):
     source = Path(settings.get('omega_source', Path(__file__).resolve().parents[2] / 'third_party' / 'vggt-omega'))
     sys.path.insert(0, str(source))
     import reconstruct_omega as omega
-
+    if getattr(omega, '__file__', None) and Path(omega.__file__).resolve() != (source/'reconstruct_omega.py').resolve():
+        raise ImportError(f'depth.omega_source points to {source}, but reconstruct_omega is already imported '
+                          f'from {omega.__file__}; use a fresh CLI process')
     model = omega.load_model(settings['weights'], 'cuda', aggregator_frame_chunk_size=10)
     paths = {row['frame_id']: row['path'] for row in manifest['frames']}
     windows = plan_windows(paths, first=settings.get('first_window', 40),

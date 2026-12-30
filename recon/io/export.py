@@ -1,7 +1,7 @@
 # SPDX-License-Identifier: Apache-2.0
 import numpy as np
 from .ply import write_ply,point_vertices
-from .common import dump
+from .common import dump, load_json
 from .presentation import (PREVIEW_WARNING, camera_records, capture_corridor, require_full_sh_model)
 
 
@@ -73,7 +73,11 @@ def export_scene(root,out,data,reference_drone=False,name=None,subtitle=None):
     require_full_sh_model(out)
     np.savez(out/'cameras.npz',frame_ids=data['frame_ids'],c2w=data['c2w_m'],K=data['K_native'],
              timestamp_ns=data['timestamp_ns'],resolution=data['manifest']['resolution'])
-    dump(out/'scene.json',dict(schema_version=2,units='arbitrary' if data.get('arbitrary_scale',False) else 'meters',
+    pose_path=root/'pose/report.json'
+    pose_report=load_json(pose_path) if pose_path.exists() else {}
+    dump(out/'scene.json',dict(schema_version=2,scale_source=pose_report.get('scale_source'),
+         scale_assumption=pose_report.get('scale_assumption'),scale_status=pose_report.get('scale_status','unknown'),
+         units='arbitrary' if data.get('arbitrary_scale',False) else 'meters',
          coordinate_system=('Z-up' if z_up else 'world_up (not Z)')+', right-handed world; optical camera right/down/forward; c2w maps camera into world',
          world_up=up,bounds=bounds,**({'name':name} if name else {}),**({'subtitle':subtitle} if subtitle else {}),
          coordinates=dict(world_up=up,handedness='right',quaternion_order='wxyz',
@@ -92,3 +96,29 @@ def export_scene(root,out,data,reference_drone=False,name=None,subtitle=None):
              view_dependent_color_lost=True),
          checkpoint=str((root/'train/final.pt').resolve()),checkpoint_coordinates='normalized',
          world_from_normalized=dict(center=data['center'],meters_per_unit=meters),gaussian_count=len(points)))
+
+
+def export_cloud(root, out, data, *, name=None, subtitle=None):
+    """Export the fused point cloud and capture cameras without a Gaussian checkpoint."""
+    with np.load(root/'fuse/initial.npz',allow_pickle=False) as z:
+        points, colors = z['points'], z['colors']
+    write_ply(out/'cloud.ply', point_vertices(points, colors))
+    np.savez(out/'cameras.npz', frame_ids=data['frame_ids'], c2w=data['c2w_m'], K=data['K_native'],
+             timestamp_ns=data['timestamp_ns'], resolution=data['manifest']['resolution'])
+    calibration = data['manifest'].get('input_calibration', {}).get('source', {})
+    up = data['manifest'].get('world_up', scene_up(root))
+    pose_report = load_json(root/'pose/report.json')
+    metadata = dict(schema_version=2, representation='point_cloud',
+                    units='arbitrary' if data['arbitrary_scale'] else 'meters',
+                    world_frame=calibration.get('world_frame', 'source_world'), world_up=up,
+                    scale_source=pose_report.get('scale_source'),
+                    scale_assumption=pose_report.get('scale_assumption'),
+                    scale_status=pose_report.get('scale_status','relative' if data['arbitrary_scale'] else 'unknown'),
+                    coordinate_system='Right-handed world; optical camera right/down/forward; c2w maps camera into world',
+                    bounds=scene_bounds(points), cloud='cloud.ply', point_count=len(points),
+                    preferred_model=dict(path='cloud.ply', format='coloured point-cloud PLY'),
+                    cameras='cameras.npz', capture_cameras=camera_records(data),
+                    test_frame_ids=data['frame_ids'][data['test_indices']].tolist(),
+                    capture_corridor=capture_corridor(dict(data, meters_per_unit=1.0)))
+    metadata.update({k:v for k,v in (('name',name),('subtitle',subtitle)) if v is not None})
+    dump(out/'scene.json', metadata)

@@ -1,0 +1,12 @@
+# Replace frames.json with your version 1 calibrated, time-associated manifest.
+schema_version: 1
+manifest: frames.json
+output: rgbd_runs
+pose:
+  provider: external
+depth:
+  backend: registered
+  min_valid_fraction: 0.01
+export:
+  representation: point_cloud
+  require_metric: true

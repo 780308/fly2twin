@@ -44,6 +44,8 @@ class ExportedScene:
 
     def torch_splats(self, device='cuda'):
         """Gaussians as the torch dict expected by recon.gaussian.render.render."""
+        if self.meta.get('representation') == 'point_cloud':
+            raise ValueError('This scene contains a point cloud; use points() to read it')
         import torch
         return {k: torch.from_numpy(np.ascontiguousarray(v)).to(device) for k, v in self.gaussians.items()}
 
@@ -69,7 +71,7 @@ def load_scene(path, width=None):
     """Read an export directory. width rescales training intrinsics (height follows the aspect)."""
     path = Path(path)
     meta = json.loads((path / 'scene.json').read_text())
-    gaussians = read_gaussians(path / meta['preferred_model']['path'])
+    gaussians = {} if meta.get('representation') == 'point_cloud' else read_gaussians(path / meta['preferred_model']['path'])
     with np.load(path / meta.get('cameras', 'cameras.npz'), allow_pickle=False) as z:
         ids, c2w, K, res = z['frame_ids'], z['c2w'].astype(np.float64), z['K'].astype(np.float64), z['resolution']
     sw, sh = int(res[0]), int(res[1])
@@ -84,7 +86,8 @@ def load_scene(path, width=None):
         bounds = dict(min=(c.min(0) - 1).tolist(), max=(c.max(0) + 1).tolist())
     scene = ExportedScene(path, meta, gaussians, c2w[trained].astype(np.float32), K[trained].astype(np.float32),
                           ids[trained], w, h, up / np.linalg.norm(up), bounds)
-    if (~trained).any():
-        scene.test_c2w, scene.test_K, scene.test_ids = (c2w[~trained].astype(np.float32),
-                                                        K[~trained].astype(np.float32), ids[~trained])
+    test = np.isin(ids, meta['test_frame_ids']) if 'test_frame_ids' in meta else ~trained
+    if test.any():
+        scene.test_c2w, scene.test_K, scene.test_ids = (c2w[test].astype(np.float32),
+                                                        K[test].astype(np.float32), ids[test])
     return scene

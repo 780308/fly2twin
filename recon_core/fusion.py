@@ -88,7 +88,8 @@ def voxel_down_sample(points, colors, voxel):
     return xyz / counts[:, None], rgb / counts[:, None]
 
 
-def frame_points(i, poses, K, depth, good, neighbors, *, min_support=2, support_log_ratio=SUPPORT_LOG_RATIO):
+def frame_points(i, poses, K, depth, good, neighbors, *, min_support=2, support_log_ratio=SUPPORT_LOG_RATIO,
+                 ignore_missing_support=False):
     """Points of frame ``i`` that pass the multiview check, stride 2.
 
     ``depth`` and ``good`` are indexed by frame (``depth[j]`` is H x W metric depth).
@@ -112,7 +113,7 @@ def frame_points(i, poses, K, depth, good, neighbors, *, min_support=2, support_
         inside = front & (uu >= 0) & (uu < W) & (vv >= 0) & (vv < H)
         observed = np.full(H*W, np.nan)
         observed[inside] = depth_j[vv[inside], uu[inside]]
-        seen += inside
+        seen += inside & (np.isfinite(observed) & (observed > 0)) if ignore_missing_support else inside
         support += inside & (np.abs(np.log(np.maximum(observed, 1e-6)/np.maximum(z, 1e-6))) < support_log_ratio)
     mask = good[i] & (support.reshape(H, W) >= np.minimum(min_support, np.maximum(seen.reshape(H, W), 1)))
     mask &= (depth_i > DEPTH_RANGE_M[0]) & (depth_i < DEPTH_RANGE_M[1])
@@ -152,10 +153,11 @@ def supported_points(i, poses, K, depth, good, neighbors, rows, cols, *,
     return world[keep], keep
 
 
-def frame_image(path, H, W):
+def frame_image(path, H, W, *, ignore_orientation=False):
     """BGR image resized to the depth grid, stride 2 (uint8), for point colours."""
     import cv2
-    image = cv2.imread(str(path))
+    flags = cv2.IMREAD_COLOR | cv2.IMREAD_IGNORE_ORIENTATION if ignore_orientation else cv2.IMREAD_COLOR
+    image = cv2.imread(str(path), flags)
     if image is None:
         raise ValueError("Cannot decode RGB: " + str(path))
     return cv2.resize(image, (W, H), interpolation=cv2.INTER_AREA)[::2, ::2]
@@ -192,7 +194,8 @@ def cloud_from_frames(points, colors, max_points, *, base_voxel=VOXEL_M):
                           max_points, base_voxel=base_voxel)
 
 
-def colored_cloud(ids, poses, K, depth, good, image_paths, max_points=1000000):
+def colored_cloud(ids, poses, K, depth, good, image_paths, max_points=1000000, *,
+                  ignore_missing_support=False, ignore_orientation=False):
     """Fused metric cloud of frames ``ids``.
 
     ``poses`` camera-to-world (N, 4, 4); ``K`` intrinsics at the depth
@@ -207,7 +210,7 @@ def colored_cloud(ids, poses, K, depth, good, image_paths, max_points=1000000):
     neighbors = partners(poses)
     points, colors = [], []
     for i, frame in enumerate(ids):
-        xyz, keep = frame_points(i, poses, K, depth, good, neighbors)
+        xyz, keep = frame_points(i, poses, K, depth, good, neighbors, ignore_missing_support=ignore_missing_support)
         points.append(xyz)
-        colors.append(frame_colors(frame_image(image_paths[str(frame)], H, W), keep))
+        colors.append(frame_colors(frame_image(image_paths[str(frame)], H, W, ignore_orientation=ignore_orientation), keep))
     return cloud_from_frames(points, colors, max_points)

@@ -11,7 +11,9 @@ STAGES = ('prepare','pose','depth','fuse','train','eval','export')
 
 
 def file_inputs(cfg):
-    """Enumerate explicit input files, including images and cached predictions."""
+    """Enumerate legacy audit inputs. The runner uses the stage receipts instead."""
+    if cfg.get('depth', {}).get('backend') == 'registered':
+        raise ValueError('file_inputs/fingerprint audit legacy inputs only; use registered depth stage receipts for exact consumed files')
     if cfg.get('video'):
         paths = [Path(cfg['video'])]
     elif cfg.get('delivery'):
@@ -26,8 +28,8 @@ def file_inputs(cfg):
     depth = cfg.get('depth',{})
     if depth.get('cache'):
         folder = Path(depth['cache'])
-        paths.append(folder/'windows.json')
-        paths += [folder/w['id']/'prediction.npz' for w in load_json(folder/'windows.json')['windows']]
+        from .depth.cache import prediction_files
+        paths.extend(prediction_files(folder))
     if depth.get('weights'): paths.append(Path(depth['weights']))
     pose = cfg.get('pose',{})
     if pose.get('xfeat_weights'): paths.append(Path(pose['xfeat_weights']))
@@ -38,6 +40,7 @@ def file_inputs(cfg):
 
 
 def fingerprint(cfg):
+    """Whole-config hash for legacy audits, not for stage cache or registered data."""
     h=hashlib.sha256(json.dumps(cfg,sort_keys=True).encode())
     for path in file_inputs(cfg):
         h.update(str(path).encode()); h.update(digest(path).encode())
@@ -63,6 +66,10 @@ def prepare(cfg, out):
         dump(out/'delivery.json',dict(package=str(Path(cfg['delivery']).resolve()),pose_source=source,frames=len(manifest['frames'])))
     else:
         manifest=load_manifest(cfg['manifest'])
+        if 'schema_version' in manifest:
+            from .input_contract import adapt_manifest
+            manifest=adapt_manifest(manifest,cfg['manifest'],cfg)
+    count_before_exclusion=len(manifest['frames'])
     if cfg.get('exclude_frames'):
         # Explicit, recorded removal (e.g. frames SfM cannot register); never silent.
         drop=set(int(i) for i in cfg['exclude_frames'])
@@ -72,17 +79,25 @@ def prepare(cfg, out):
         dump(out/'excluded_frames.json',dict(frame_ids=sorted(drop),remaining=len(manifest['frames'])))
     rows=manifest['frames']
     ids=np.asarray([r['frame_id'] for r in rows])
+    if any(type(r['timestamp_ns']) is not int or not np.iinfo(np.int64).min <= r['timestamp_ns'] <= np.iinfo(np.int64).max for r in rows):
+        raise ValueError('Each frame timestamp_ns must be an int64 nanosecond timestamp')
     times=np.asarray([r['timestamp_ns'] for r in rows],np.int64)
-    if len(ids)<2 or len(set(ids.tolist()))!=len(ids) or np.any(np.diff(ids)<=0) or np.any(np.diff(times)<=0):
+    if len(ids)<2 or len(set(ids.tolist()))!=len(ids) or np.any(ids[1:]<=ids[:-1]) or np.any(times[1:]<=times[:-1]):
         raise ValueError('Manifest needs unique increasing integer IDs and increasing timestamp_ns')
     if ids.dtype.kind not in 'iu': raise ValueError('Frame IDs must be integers')
     poses=None
     sparse={}
     if cfg.get('cameras'):
         with np.load(cfg['cameras'],allow_pickle=False) as z:
-            np.testing.assert_array_equal(z['frame_ids'],ids)
+            missing={'frame_ids','c2w','K'}-set(z.files)
+            if missing:
+                raise ValueError(f'cameras NPZ missing required arrays {sorted(missing)}')
+            if not np.array_equal(z['frame_ids'], ids):
+                raise ValueError('cameras.frame_ids differ from the prepared manifest; supply matching IDs in order')
             poses=z['c2w'].copy()
             K=z['K'].copy()
+            if 'timestamp_ns' in z and not np.array_equal(z['timestamp_ns'], times):
+                raise ValueError('cameras.timestamp_ns differs from the manifest; check association and clock domains')
             sparse={key:z[key].copy() for key in ('points','colors') if key in z}
     else:
         if 'K' not in manifest and (cfg.get('body_poses') or all('c2w' in r for r in rows)):
@@ -92,12 +107,25 @@ def prepare(cfg, out):
         if cfg.get('body_poses'):
             from .geometry.transforms import interpolate, deduplicate
             with np.load(cfg['body_poses'],allow_pickle=False) as z:
+                missing={'timestamp_ns','position','quaternion_xyzw'}-set(z.files)
+                if missing:
+                    raise ValueError(f'body_poses NPZ missing required arrays {sorted(missing)}')
                 t,p,q=deduplicate(z['timestamp_ns'],z['position'],z['quaternion_xyzw'])
-            poses,valid=interpolate(times,t,p,q,cfg['body_from_camera'],cfg.get('time_offset_ms',0))
-            if not valid.all(): raise ValueError('Images outside body trajectory; trim them explicitly')
+            if 'body_from_camera' not in cfg:
+                raise ValueError('body_poses requires calibrated body_from_camera; supply the 4x4 T_BC transform')
+            from .input_contract import canonical_pose
+            extrinsic=canonical_pose(cfg['body_from_camera'],'c2w','m','body_from_camera')
+            poses,valid=interpolate(times,t,p,q,extrinsic,cfg.get('time_offset_ms',0))
+            if not valid.all():
+                raise ValueError(f'Frames {ids[~valid].tolist()} fall outside the body trajectory after time_offset_ms; '
+                                 'check clocks or explicitly exclude these frames')
         elif all('c2w' in r for r in rows):
             poses=np.array([r['c2w'] for r in rows],float)
     if poses is not None:
+        from .input_contract import validate_K
+        if K.shape != (len(ids), 3, 3):
+            raise ValueError('Camera archive K needs one 3x3 matrix per frame')
+        validate_K(K, 'external camera K')
         if (poses.shape!=(len(ids),4,4) or not np.isfinite(poses).all()
                 or not np.allclose(poses[:,3],[0,0,0,1],atol=1e-7)):
             raise ValueError('Invalid homogeneous c2w')
@@ -108,9 +136,16 @@ def prepare(cfg, out):
     from .keyframes.selection import blur_mask
     import cv2
     sharp=[]
+    decoded_resolution=tuple(reversed(manifest.get('resolution', ())))
+    rgb_flags = cv2.IMREAD_GRAYSCALE
+    if 'input_calibration' in manifest:
+        rgb_flags |= cv2.IMREAD_IGNORE_ORIENTATION
     for row in rows:
-        im=cv2.imread(row['path'],0)
-        if im is None: raise ValueError(f'Cannot decode {row["path"]}')
+        im=cv2.imread(row['path'], rgb_flags)
+        if im is None:
+            raise ValueError(f'Frame {row["frame_id"]} cannot decode RGB path {row["path"]}; restore the image or explicitly exclude the frame')
+        if 'input_calibration' in manifest and im.shape != decoded_resolution:
+            raise ValueError(f'Frame {row["frame_id"]}: decoded RGB resolution {im.shape[::-1]} differs from manifest.resolution; correct resolution and K')
         sharp.append(cv2.Laplacian(cv2.resize(im,(640,360),interpolation=cv2.INTER_AREA),cv2.CV_64F).var())
     blur,_=blur_mask(sharp)
     if cfg.get('keyframes',{}).get('enabled',False):
@@ -137,6 +172,8 @@ def prepare(cfg, out):
         train=np.setdiff1d(candidates,test)
         selection=dict(train_indices=train.tolist(),test_indices=test.tolist(),train_frame_ids=ids[train].tolist(),
                        test_frame_ids=ids[test].tolist(),interpolation_frame_ids=ids[test].tolist(),holdout_frame_ids=[])
+    if not selection['train_indices']:
+        raise ValueError('No training frames remain; review the split, exclusions or blur diagnostics')
     if set(selection['train_indices'])&set(selection['test_indices']): raise ValueError('Train/test overlap')
     subsets={k:selection[k+'_frame_ids'] for k in ('holdout','interpolation') if k+'_frame_ids' in selection}
     if subsets and set().union(*map(set,subsets.values()))!=set(ids[selection['test_indices']]):
@@ -145,6 +182,10 @@ def prepare(cfg, out):
     dump(out/'manifest.json',dict(manifest,frames=rows))
     dump(out/'selection.json',selection)
     dump(out/'subsets.json',subsets)
+    dump(out/'intake.json', dict(candidates=count_before_exclusion, selected=len(rows),
+        train=len(selection['train_indices']), test=len(selection['test_indices']),
+        blur_frame_ids=ids[blur].tolist(), explicitly_excluded=cfg.get('exclude_frames', []),
+        input_schema=manifest.get('schema_version','legacy')))
     arrays=dict(frame_ids=ids,timestamp_ns=times,K=K,blur=blur,**sparse)
     if poses is not None: arrays['c2w']=poses
     np.savez(out/'inputs.npz',**arrays)
@@ -158,8 +199,18 @@ def pose(cfg, out, root):
     provider=settings.get('provider','external' if 'c2w' in data else 'colmap')
     refine=settings.get('refine','none')
     if provider=='external':
+        if 'c2w' not in data:
+            raise ValueError('pose.provider external requires camera matrices; supply embedded c2w, cameras or a body trajectory')
+        declared=manifest.get('input_calibration', {})
+        units=declared.get('pose_units', settings.get('units', 'arbitrary'))
+        scale_source=declared.get('source', {}).get('scale_source', settings.get('scale_source'))
+        if cfg.get('delivery') and settings.get('units') != 'arbitrary':
+            units='meters'
+            scale_source=load_json(root/'prepare/delivery.json')['pose_source']
         report=dict(provider=provider,registered=len(data['frame_ids']),input_frames=len(data['frame_ids']),
-                    units=settings.get('units','meters'),recomputed=False)
+                    units=units,recomputed=False,scale_source=scale_source,
+                    scale_status=('known' if units=='meters' and scale_source else
+                                  'declared_without_source' if units=='meters' else 'relative'))
     elif provider=='glomap':
         from .video.stages import glomap
         data,report=glomap(data,manifest,out,cfg.get('sfm',{}))
@@ -170,10 +221,12 @@ def pose(cfg, out, root):
     height=settings.get('metric',{}).get('camera_height_m')
     if report['units']=='arbitrary' and height is not None:
         from .poses.metric import camera_height_scale
+        if 'points' not in data:
+            raise ValueError('Camera-height scaling requires sparse 3D points; supply a supported SfM or camera archive with points')
         scale,diagnostic=camera_height_scale(data['c2w'],data['points'],height)
         data['c2w'][:,:3,3]*=scale
         data['points']*=scale
-        report.update(units='meters',scale_assumption=diagnostic)
+        report.update(units='meters',scale_assumption=diagnostic,scale_status='assumed')
     if refine=='ba':
         refinement=out/'refine'
         refinement.mkdir()
@@ -186,36 +239,66 @@ def pose(cfg, out, root):
     dump(out/'report.json',report)
 
 
-def depth(cfg,out,root):
-    settings=cfg.get('depth',{})
-    if settings.get('cache'):
-        dump(out/'source.json',dict(folder=str(Path(settings['cache']).resolve()),reused_predictions=True))
+def depth(cfg, out, root):
+    settings = cfg.get('depth', {})
+    if settings.get('backend') == 'registered':
+        from .depth.registered import build
+        build(settings, out, load_world_data(root))
+        dump(out/'source.json', dict(folder=str(out.resolve()), backend='registered', reused_predictions=False))
         return
-    from .depth.backends import infer_windows
-    infer_windows(stage_manifest(root),settings,out)
-    dump(out/'source.json',dict(folder=str(out.resolve()),reused_predictions=False))
+    manifest = stage_manifest(root)
+    reused = bool(settings.get('cache'))
+    folder = Path(settings['cache']).resolve() if reused else out
+    if not reused:
+        import torch
+        if not torch.cuda.is_available():
+            raise RuntimeError('CUDA is unavailable for Omega inference; use a CUDA environment, an explicit depth.cache, or registered depth')
+        from .depth.backends import infer_windows
+        infer_windows(manifest, settings, out)
+    from .depth.cache import iter_windows
+    ids = np.asarray([r['frame_id'] for r in manifest['frames']])
+    width, height = settings.get('resolution', [512, 288])
+    windows = sum(1 for _ in iter_windows(folder, ids, width, height))
+    dump(out/'source.json', dict(folder=str(folder.resolve()), reused_predictions=reused,
+                                 backend='omega_windows', frames=len(ids), windows=windows))
 
 
-def fuse(cfg,out,root):
+def fused_depth_inputs(cfg, out, root, data):
     from .depth.cache import load_windows
     from recon_core.scale import batch_window_scales
     from .fusion.cloud import cache_depths
+    ids, train = data['frame_ids'], data['train_indices']
+    folder = Path(load_json(root/'depth/source.json')['folder'])
+    sw, sh = data['manifest']['resolution']
+    settings = cfg.get('depth', {})
+    if settings.get('backend') == 'registered':
+        import os
+        cache = out/'cache'
+        cache.mkdir()
+        for name in ('depth_m.npy', 'good.npy', 'frames.npz'):
+            (cache/name).symlink_to(os.path.relpath(folder/name, cache))
+        depths, good = (np.load(cache/name, mmap_mode='r', allow_pickle=False) for name in ('depth_m.npy','good.npy'))
+        width, height = depths.shape[:0:-1]
+        return depths, good, np.ones(len(ids)), np.empty(0), [], [], [], (width, height)
+    width, height = settings.get('resolution', [512, 288])
+    train_ids = ids[train]
+    retained = []
+    for win in load_windows(folder, ids, width, height):
+        keep = np.isin(win['idx'], train_ids)
+        if keep.any():
+            retained.append(dict(id=win['id'], idx=win['idx'][keep], new=np.intersect1d(win['new'],train_ids),
+                                 **{k:win[k][keep] for k in ('vc','vR','depth','conf')}))
+    scales,trajectory,edges=batch_window_scales(retained,ids,data['c2w_m'])
+    depths,good,frame_scales=cache_depths(retained,scales,ids,out/'cache',width,height)
+    return depths, good, frame_scales, scales, trajectory, edges, retained, (width, height)
+
+
+def fuse(cfg,out,root):
     from recon_core.fusion import colored_cloud
-    data=load_data(cfg,root)
+    data=load_world_data(root)
     ids,poses,K=data['frame_ids'],data['c2w_m'],data['K_native']
     train=data['train_indices'];train_ids=ids[train]
-    folder=Path(load_json(root/'depth/source.json')['folder'])
-    width,height=cfg.get('depth',{}).get('resolution',[512,288])
-    windows=load_windows(folder,ids,width,height)
-    retained=[]
-    for win in windows:
-        keep=np.isin(win['idx'],train_ids)
-        if keep.any():
-            retained.append(dict(id=win['id'],idx=win['idx'][keep],new=np.intersect1d(win['new'],train_ids),
-                                 **{k:win[k][keep] for k in ('vc','vR','depth','conf')}))
-    del windows
-    scales,trajectory,edges=batch_window_scales(retained,ids,poses)
-    depths,good,frame_scales=cache_depths(retained,scales,ids,out/'cache',width,height)
+    depths,good,frame_scales,scales,trajectory,edges,retained,(width,height)=fused_depth_inputs(cfg,out,root,data)
     paths={str(r['frame_id']):r['path'] for r in data['manifest']['frames']}
     sw,sh=data['manifest']['resolution']
     cap=int(cfg.get('fusion',{}).get('max_points',300000))
@@ -232,23 +315,42 @@ def fuse(cfg,out,root):
         depth_train*=factor[:,None,None].astype(np.float32)
         for row,d,f in zip(train,depth_train,factor): depths[row]=d;frame_scales[row]*=f
         depths.flush();extra=dict(revisit_log_scale=corrections)
-    xyz,rgb,info=colored_cloud(train_ids,poses[train],Kd,depth_train,good_train,paths,max_points=cap)
-    if len(xyz)<4: raise ValueError('Insufficient fused points')
+    ignore_missing=cfg.get('fusion',{}).get('ignore_missing_support',False)
+    xyz,rgb,info=colored_cloud(train_ids,poses[train],Kd,depth_train,good_train,paths,max_points=cap,
+                               ignore_missing_support=ignore_missing,
+                               ignore_orientation='input_calibration' in data['manifest'])
+    available=np.any(good_train,axis=(1,2))
+    if len(xyz)<4:
+        raise ValueError(f'Insufficient fused points ({len(xyz)} from {available.sum()}/{len(train)} usable training frames); '
+                         'check pose scale, depth units, masks and overlapping views')
     np.savez(out/'initial.npz',points=xyz.astype(np.float32),colors=rgb.astype(np.float32))
     np.savez(out/'scales.npz',frame_ids=train_ids,scales=frame_scales[train],window_scales=scales,**extra)
     dump(out/'report.json',dict(frame_count=len(train),depth_slots=len(ids),populated_slots=int(np.any(good,axis=(1,2)).sum()),
          points_at_2cm=info['points_2cm'],points=info['points'],voxel_m=info['voxel_m'],window_scales=scales.tolist(),trajectory=trajectory,edges=edges,
+         units='scene_units' if data['arbitrary_scale'] else 'meters', voxel_size=info['voxel_m'],
+         voxel_units='scene_units' if data['arbitrary_scale'] else 'meters',
+         empty_training_frame_ids=train_ids[~available].tolist(), good_pixels=int(good_train.sum()),
+         training_pixels=int(good_train.size), ignore_missing_support=ignore_missing,
          **({} if revisit is None else dict(revisit=revisit))))
 
 
-def load_data(cfg,root,init=False):
+def load_world_data(root):
     with np.load(root/'pose/cameras.npz',allow_pickle=False) as z: data=dict(z)
     manifest=stage_manifest(root)
     data['arbitrary_scale']=load_json(root/'pose/report.json').get('units')=='arbitrary'
     selection=load_json(root/'prepare/selection.json')
+    data.update(manifest=manifest, c2w_m=data['c2w'], K_native=data['K'],
+                train_indices=np.asarray(selection['train_indices'], dtype=int),
+                test_indices=np.asarray(selection['test_indices'], dtype=int))
+    return data
+
+
+def load_data(cfg,root,init=False):
+    data=load_world_data(root)
+    manifest=data['manifest']
+    train,test=data['train_indices'],data['test_indices']
     fixed=load_json(cfg['normalization_file']) if cfg.get('normalization_file') else cfg.get('normalization')
-    train,test=np.array(selection['train_indices'],int),np.array(selection['test_indices'],int)
-    poses,K=data['c2w'],data['K']
+    poses,K=data['c2w_m'],data['K_native']
     center,meters,scale=normalization(poses,train,fixed)
     normalized=poses.astype(np.float32).copy()
     # The reference drone run cast poses to float32 first, then translated in float64.
@@ -271,7 +373,8 @@ def gpu_data(cfg,root,init=False):
     if not torch.cuda.is_available(): raise RuntimeError('CUDA required for Gaussian training/evaluation')
     data=load_data(cfg,root,init)
     data['c2w'],data['K']=(torch.from_numpy(data[k]).cuda() for k in ('c2w','K'))
-    image=image_loader({str(r['frame_id']):r['path'] for r in data['manifest']['frames']})
+    image=image_loader({str(r['frame_id']):r['path'] for r in data['manifest']['frames']},
+                       ignore_orientation='input_calibration' in data['manifest'])
     return data,image
 
 
@@ -286,7 +389,11 @@ def train(cfg,out,root):
     else:
         data,image=gpu_data(cfg,root,True)
     settings=dict(cfg.get('train',{}))
-    settings.setdefault('depth_shape',list(reversed(cfg.get('depth',{}).get('resolution',[512,288]))))
+    if cfg.get('depth', {}).get('backend') == 'registered':
+        depth_shape = np.load(root/'fuse/cache/depth_m.npy', mmap_mode='r', allow_pickle=False).shape[1:]
+    else:
+        depth_shape = reversed(cfg.get('depth', {}).get('resolution', [512, 288]))
+    settings.setdefault('depth_shape',list(depth_shape))
     fit(data,out,root/'fuse/cache',image,settings)
 
 
@@ -315,43 +422,41 @@ def evaluate(cfg,out,root):
 
 
 def export(cfg,out,root):
-    from .io.export import export_scene
+    from .io.export import export_cloud, export_scene
+    ex=cfg.get('export',{})
+    pose_report=load_json(root/'pose/report.json')
+    if ex.get('require_metric') and (pose_report['units'] != 'meters' or
+                                    not (pose_report.get('scale_source') or pose_report.get('scale_assumption'))):
+        raise ValueError('Metric export requires a declared scale source or recorded scale assumption; '
+                         'provide metric poses and scale_source or export in scene units')
+    if ex.get('representation') == 'point_cloud':
+        data=load_world_data(root)
+        export_cloud(root, out, data, name=ex.get('name'), subtitle=ex.get('subtitle'))
+        return
     if cfg.get('protocol','drone')=='phone':
         from .video.stages import load_phone_data
         data,_=load_phone_data(cfg,root)
     else:
         data=load_data(cfg,root)
-    ex=cfg.get('export',{})
     export_scene(root,out,data,reference_drone=ex.get('reference_drone',False),name=ex.get('name'),subtitle=ex.get('subtitle'))
 
 
-def run(cfg,through='export',only=None):
+def run(cfg, through='export', only=None, *, repair=False):
+    from .cache import run_stages
     from .config import validate
+
     validate(cfg)
-    key=fingerprint(cfg)
-    root=Path(cfg['output'])/key
-    root.mkdir(parents=True,exist_ok=True)
-    dump(Path(cfg['output'])/'latest.json',dict(root=str(root.resolve()),fingerprint=key))
-    functions=dict(prepare=lambda c,o,r:prepare(c,o),pose=pose,depth=depth,fuse=fuse,train=train,eval=evaluate,export=export)
-    for stage in STAGES:
-        if only and stage!=only:
-            if STAGES.index(stage)<STAGES.index(only) and not (root/stage/'complete.json').is_file():
-                raise RuntimeError(f'Run prerequisite stage {stage} first')
-            continue
-        out=root/stage; marker=out/'complete.json'
-        if marker.exists():
-            record=load_json(marker)
-            if all((out/p).is_file() and digest(out/p)==sha for p,sha in record['outputs'].items()):
-                print(f'{stage}: cached',flush=True)
-                if stage==through or only: break
-                continue
-            raise RuntimeError(f'Cached {stage} artifact changed; choose a fresh output directory')
-        if out.exists() and any(out.iterdir()):
-            raise RuntimeError(f'Incomplete stage {stage} at {out}; inspect it and choose a fresh output directory')
-        out.mkdir(exist_ok=True)
-        print(f'{stage}: running',flush=True)
-        functions[stage](cfg,out,root)
-        outputs={str(p.relative_to(out)):digest(p) for p in sorted(out.rglob('*')) if p.is_file()}
-        dump(marker,dict(fingerprint=key,outputs=outputs))
-        if stage==through or only: break
-    return root
+    if through not in STAGES or (only is not None and only not in STAGES):
+        raise ValueError(f'Unknown reconstruction stage; choose from {", ".join(STAGES)}')
+    if only and through != 'export' and through != only:
+        raise ValueError('Select a single stage with --only or a prefix with --through')
+    stages = STAGES
+    if cfg.get('export', {}).get('representation') == 'point_cloud':
+        stages = ('prepare', 'pose', 'depth', 'fuse', 'export')
+    target = only or through
+    if target not in stages:
+        raise ValueError(f'{target} is unavailable for point_cloud export; choose a Gaussian workflow')
+    selected = stages[:stages.index(target) + 1]
+    functions = dict(prepare=lambda c, o, r: prepare(c, o), pose=pose, depth=depth, fuse=fuse,
+                     train=train, eval=evaluate, export=export)
+    return run_stages(cfg, selected, functions, only, repair)

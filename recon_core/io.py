@@ -13,7 +13,11 @@ def load_json(path):
 def load_manifest(path):
     manifest = load_json(path)
     base = Path(path).resolve().parent
+    if not isinstance(manifest, dict) or not isinstance(manifest.get('frames'), list):
+        raise ValueError(f'Input manifest {path} requires a frames list')
     for row in manifest['frames']:
+        if not isinstance(row, dict) or not isinstance(row.get('path'), str) or not row['path']:
+            raise ValueError(f'Input manifest {path} needs an RGB path for each frame')
         row['path'] = str((base / Path(row['path']).expanduser()).resolve())
     return manifest
 
@@ -32,12 +36,13 @@ def digest(path):
     return h.hexdigest()
 
 
-def image_loader(paths):
+def image_loader(paths, *, ignore_orientation=False):
     @lru_cache(maxsize=32)
     def image(frame, width, height):
         import cv2
         path = paths[str(frame)]
-        rgb = cv2.imread(str(path))
+        flags = cv2.IMREAD_COLOR | cv2.IMREAD_IGNORE_ORIENTATION if ignore_orientation else cv2.IMREAD_COLOR
+        rgb = cv2.imread(str(path), flags)
         if rgb is None:
             raise ValueError(f'Cannot decode image: {path}')
         if rgb.shape[:2] != (height, width):

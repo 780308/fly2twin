@@ -1,7 +1,6 @@
 # SPDX-License-Identifier: Apache-2.0
 import argparse
 from pathlib import Path
-import yaml
 from .pipeline import run,STAGES
 
 
@@ -10,8 +9,12 @@ def main():
     commands=p.add_subparsers(dest='command',required=True)
     r=commands.add_parser('run')
     r.add_argument('--config',required=True,type=Path)
-    r.add_argument('--through',choices=STAGES,default='export')
-    r.add_argument('--only',choices=STAGES)
+    stages = r.add_mutually_exclusive_group()
+    stages.add_argument('--through', choices=STAGES, default='export')
+    stages.add_argument('--only', choices=STAGES)
+    r.add_argument('--repair', action='store_true', help='Recompute corrupt stages in new attempts')
+    scene = commands.add_parser('inspect-scene', help='Reopen exported PLY and camera assets on CPU')
+    scene.add_argument('scene', type=Path)
     ref=commands.add_parser('lidar-reference', help='Build clean global 5 cm Livox reference')
     ref.add_argument('--bag', required=True, type=Path)
     ref.add_argument('--out', required=True, type=Path)
@@ -33,6 +36,20 @@ def main():
         except (ImportError, ValueError, RuntimeError, FileNotFoundError) as exc:
             p.error(str(exc))
         return
+    if args.command == 'inspect-scene':
+        import json
+        from .io.scene import load_scene
+        try:
+            exported = load_scene(args.scene)
+            points, _ = exported.points()
+            print(json.dumps(dict(representation=exported.meta.get('representation', 'gaussians'),
+                                  units=exported.meta['units'], points=len(points),
+                                  gaussians=len(exported.gaussians.get('means', [])),
+                                  train_cameras=len(exported.train_ids),
+                                  test_cameras=0 if exported.test_ids is None else len(exported.test_ids))))
+        except (OSError, ValueError, KeyError) as exc:
+            scene.error(str(exc))
+        return
     if args.command.startswith('lidar-'):
         import json
         from .evaluation.lidar import build_reference, distances
@@ -51,14 +68,16 @@ def main():
             p.error(str(exc))
         print(json.dumps(result, indent=2, allow_nan=False))
         return
-    cfg=yaml.safe_load(args.config.read_text())
-    base=args.config.resolve().parent
-    for key in ('manifest','video','delivery','cameras','selection','normalization_file','body_poses','output'):
-        if cfg.get(key): cfg[key]=str((base/Path(cfg[key]).expanduser()).resolve())
-    for section,keys in [('depth',('cache','weights','omega_source')),('pose',('xfeat_source','xfeat_weights')),('eval',('omega_dir',))]:
-        for key in keys:
-            if cfg.get(section,{}).get(key): cfg[section][key]=str((base/Path(cfg[section][key]).expanduser()).resolve())
-    print(run(cfg,args.through,args.only))
+    try:
+        from .config import load
+        cfg = load(args.config)
+        if args.repair:
+            result = run(cfg, args.through, args.only, repair=True)
+        else:
+            result = run(cfg, args.through, args.only)
+    except (ValueError, RuntimeError, OSError, ImportError) as exc:
+        r.error(str(exc))
+    print(result)
 
 
 if __name__=='__main__': main()

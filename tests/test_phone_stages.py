@@ -1,5 +1,6 @@
 """CPU coverage of phone stage wiring; no GPU kernels or model downloads."""
 import json
+import shutil
 from types import SimpleNamespace
 import sys
 
@@ -95,7 +96,7 @@ def test_phone_only_train_eval_input_assembly(tmp_path, monkeypatch):
     root = tmp_path / 'run'
     for stage in ('prepare', 'pose', 'depth', 'fuse'):
         (root / stage).mkdir(parents=True)
-        dump(root / stage / 'complete.json', dict(outputs={}))
+
     poses = np.tile(np.eye(4), (n, 1, 1))
     poses[:, 0, 3] = np.linspace(-1, 1, n)
     K = np.tile(np.array([[20., 0, 10], [0, 20, 5], [0, 0, 1]]), (n, 1, 1))
@@ -106,16 +107,32 @@ def test_phone_only_train_eval_input_assembly(tmp_path, monkeypatch):
     dump(root / 'prepare/manifest.json', manifest)
     split = dict(train_indices=[i for i in range(n) if i%8 != 7], test_indices=[7, 15])
     dump(root / 'prepare/selection.json', split)
+    dump(root / 'prepare/subsets.json', {})
+    np.savez(root / 'prepare/inputs.npz', frame_ids=ids)
+    dump(tmp_path / 'manifest.json', manifest)
     np.savez(root / 'pose/cameras.npz', frame_ids=ids, timestamp_ns=np.arange(n), c2w=poses, K=K,
              points=np.zeros((2, 3)), colors=np.zeros((2, 3)))
     dump(root / 'pose/report.json', dict(units='meters'))
     dump(root / 'depth/source.json', dict(folder=str(tmp_path / 'windows')))
     cloud = np.array([[0., 0, 2], [1., 0, 2], [0., 1, 2], [1., 1, 2]], np.float32)
     np.savez(root / 'fuse/initial.npz', points=cloud, colors=np.full_like(cloud, .5))
+    cache = root / 'fuse/cache'
+    cache.mkdir()
+    np.save(cache / 'depth_m.npy', np.ones((n, 2, 2), dtype=np.float32))
+    np.save(cache / 'good.npy', np.ones((n, 2, 2), dtype=bool))
+    np.savez(cache / 'frames.npz', frame_ids=ids)
+    dump(root / 'fuse/report.json', {})
+    weights = tmp_path / 'unused.pt'
+    weights.touch()
     cfg = dict(protocol='phone', manifest=str(tmp_path / 'manifest.json'), output=str(tmp_path),
                pose=dict(provider='external'), train=dict(max_width=16, image_cache_frames=2),
-               eval=dict(aligned_width=960, alignment_steps=200))
-    monkeypatch.setattr(pipeline, 'fingerprint', lambda _: 'run')
+               eval=dict(aligned_width=960, alignment_steps=200), depth=dict(weights=str(weights)))
+    monkeypatch.setattr(pipeline, 'prepare', lambda cfg, out: shutil.copytree(root/'prepare', out, dirs_exist_ok=True))
+    for stage in ('pose', 'depth', 'fuse'):
+        def move_fixture(cfg, out, run_root, source=root/stage):
+            shutil.copytree(source, out, dirs_exist_ok=True)
+        monkeypatch.setattr(pipeline, stage, move_fixture)
+    validated_root = pipeline.run(cfg, through='fuse')
     monkeypatch.setattr(torch.Tensor, 'cuda', lambda self, *a, **kw: self)
     expected, images = load_phone_data(cfg, root)
     np.testing.assert_array_equal(expected['K'], (K * np.array([.8, .8, 1])[None, :, None]).astype(np.float32))
@@ -128,7 +145,7 @@ def test_phone_only_train_eval_input_assembly(tmp_path, monkeypatch):
         np.testing.assert_array_equal(data['points'], expected['points'])
         np.testing.assert_array_equal(data['c2w'].numpy(), expected['c2w'])
         assert data['train_indices'].tolist() == split['train_indices']
-        assert folder == root / 'fuse/cache'
+        assert folder.resolve() == (validated_root / 'fuse/cache').resolve()
         assert image(int(ids[0]), 16, 8).shape == (8, 16, 3)
         assert settings['depth_shape'] == [288, 512]
         torch.save(dict(splats={'means': torch.zeros(1, 3)}, stats={}), out / 'final.pt')
