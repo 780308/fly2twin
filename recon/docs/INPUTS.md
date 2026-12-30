@@ -228,7 +228,7 @@ World coordinates are right-handed, with wxyz Gaussian quaternions; camera-local
 
 ## Resource and cache behavior
 
-No resource limits or environment mutation occur at module import. Resource management belongs to the caller. CUDA operations (XFeat, Omega, train/eval) should be run under a shared GPU lock if the GPU is shared. CPU fusion also benefits from limiting BLAS threads. Package fingerprints hash input file contents, not mtimes, plus recon and recon_core Python source (excluding recon_core/tests). A stage marker hashes all its files; corrupt artifacts are rejected rather than silently used.
+No resource limits or environment mutation occur at module import. Resource management belongs to the caller. CUDA operations (XFeat, Omega, train/eval) should be run under a shared GPU lock if the GPU is shared. CPU fusion also benefits from limiting BLAS threads. Stage receipts hash consumed files by content, relevant package sources, backend dependencies and parent inventories. A changed artifact fails validation. See [stage receipts and restarting a run](#stage-receipts-and-restarting-a-run).
 
 The `bag` dependency group only installs the optional parser dependency; a bag importer is not yet exposed. Exported images/poses are the stable first-release boundary.
 

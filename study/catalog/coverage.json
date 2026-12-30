@@ -106,37 +106,44 @@
     "README.md#phase-xiv--reconstruction-at-robot-camera-height": {
       "original": "https://github.com/780308/fly2twin/blob/115f9dd5274e9210455f24e555228464864d9c18/README.md#phase-xiv--reconstruction-at-robot-camera-height",
       "current": "study/phase14/README.md",
-      "state": "legacy navigation"
+      "state": "legacy navigation",
+      "summary_section": "study/PROJECT.md#为什么把研究重心转向机器人观察"
     },
     "README.md#phase-xiii--real2sim-assets-tests-and-hands-on-lessons": {
       "original": "https://github.com/780308/fly2twin/blob/115f9dd5274e9210455f24e555228464864d9c18/README.md#phase-xiii--real2sim-assets-tests-and-hands-on-lessons",
       "current": "study/phase13/README.md",
-      "state": "legacy navigation"
+      "state": "legacy navigation",
+      "summary_section": "study/PROJECT.md#为什么把研究重心转向机器人观察"
     },
     "README.md#tum-rgb-d--isaac-sim-5": {
       "original": "https://github.com/780308/fly2twin/blob/115f9dd5274e9210455f24e555228464864d9c18/README.md#tum-rgb-d--isaac-sim-5",
       "current": "study/phase12/README.md",
-      "state": "legacy navigation"
+      "state": "legacy navigation",
+      "summary_section": "study/PROJECT.md#为什么实走和画面必须分开验"
     },
     "README_zh.md#第十四阶段--把相机降到-18-厘米后重建还能用吗": {
       "original": "https://github.com/780308/fly2twin/blob/115f9dd5274e9210455f24e555228464864d9c18/README_zh.md#%E7%AC%AC%E5%8D%81%E5%9B%9B%E9%98%B6%E6%AE%B5--%E6%8A%8A%E7%9B%B8%E6%9C%BA%E9%99%8D%E5%88%B0-18-%E5%8E%98%E7%B1%B3%E5%90%8E%E9%87%8D%E5%BB%BA%E8%BF%98%E8%83%BD%E7%94%A8%E5%90%97",
       "current": "study/phase14/README.md",
-      "state": "legacy navigation"
+      "state": "legacy navigation",
+      "summary_section": "study/PROJECT.md#为什么把研究重心转向机器人观察"
     },
     "README_zh.md#第十三阶段--室内仿真资产实测对照与学习路径": {
       "original": "https://github.com/780308/fly2twin/blob/115f9dd5274e9210455f24e555228464864d9c18/README_zh.md#%E7%AC%AC%E5%8D%81%E4%B8%89%E9%98%B6%E6%AE%B5--%E5%AE%A4%E5%86%85%E4%BB%BF%E7%9C%9F%E8%B5%84%E4%BA%A7%E5%AE%9E%E6%B5%8B%E5%AF%B9%E7%85%A7%E4%B8%8E%E5%AD%A6%E4%B9%A0%E8%B7%AF%E5%BE%84",
       "current": "study/phase13/README.md",
-      "state": "legacy navigation"
+      "state": "legacy navigation",
+      "summary_section": "study/PROJECT.md#为什么把研究重心转向机器人观察"
     },
     "README_zh.md#tum-实测-rgb-d--isaac-sim-5": {
       "original": "https://github.com/780308/fly2twin/blob/115f9dd5274e9210455f24e555228464864d9c18/README_zh.md#tum-%E5%AE%9E%E6%B5%8B-rgb-d--isaac-sim-5",
       "current": "study/phase12/README.md",
-      "state": "legacy navigation"
+      "state": "legacy navigation",
+      "summary_section": "study/PROJECT.md#为什么实走和画面必须分开验"
     },
     "study/README.md#教程与早期报告": {
       "original": "https://github.com/780308/fly2twin/blob/115f9dd5274e9210455f24e555228464864d9c18/study/README.md#%E6%95%99%E7%A8%8B%E4%B8%8E%E6%97%A9%E6%9C%9F%E6%8A%A5%E5%91%8A",
       "current": "study/README.md#完整课程与格式",
-      "state": "legacy navigation"
+      "state": "legacy navigation",
+      "summary_section": "study/README.md#完整课程与格式"
     }
   },
   "identical_git_blobs": {
@@ -9980,5 +9987,60 @@
       "reason": "影片或动画，随所属阶段阅读",
       "fixed_source": "https://github.com/780308/fly2twin/blob/e4eb956fe8785fbd0e48b12fb84f57f3e697cc4b/weekly/2026-11-29/walkthrough.mp4"
     }
-  ]
+  ],
+  "maintenance": {
+    "scope": "The coverage counts and original Git blobs describe the source snapshot before consolidation. This section tracks subsequent navigation and teaching changes separately.",
+    "current_summaries": [
+      "study/PROJECT.md",
+      "study/RESEARCH.md"
+    ],
+    "navigation": [
+      "README.md",
+      "README_zh.md",
+      "study/README.md",
+      "study/catalog/README.md"
+    ],
+    "interface_updates": [
+      "recon/README.md",
+      "recon/docs/INPUTS.md"
+    ],
+    "new_interface_sections": [
+      "recon/docs/INPUTS.md#version-1-calibrated-rgb-d-and-embedded-poses",
+      "recon/docs/INPUTS.md#stage-receipts-and-restarting-a-run"
+    ],
+    "exercises": {
+      "maintenance/tum_sample.py": "study/PROJECT.md#cpu-从真实输入到点云",
+      "maintenance/robot_smoke.py": "study/PROJECT.md#从已有资产到直接盲定位",
+      "maintenance/recount17.py": "study/RESEARCH.md#只用已封存数据能再发现什么",
+      "maintenance/validate17.sh": "study/PROJECT.md#最短复核"
+    },
+    "local": {
+      "explicit_mappings": 25,
+      "independent_materials": 6,
+      "unconfirmed_ros_symlinks": 5,
+      "inaccessible_cache_directories_in_teaching_scan": 4
+    },
+    "classification": [
+      {
+        "scope": "README.md, README_zh.md",
+        "decision": "Consolidate the cross-phase XII through XIV summaries into the handbook. Preserve legacy anchors, the upstream guides and the archival reports."
+      },
+      {
+        "scope": "study/README.md",
+        "decision": "One learning index and its grouped navigation. Keep former sources and versions in this manifest."
+      },
+      {
+        "scope": "reports, study/sprints, study/phase2 to study/phase12, docs/pipeline",
+        "decision": "Keep scoped tutorials, original runs, exercises, comparisons and method diagrams. Scope, titles and original versions are listed per entry."
+      },
+      {
+        "scope": "study/phase13/learn and study/phase13/research.md",
+        "decision": "Keep the six-part applied course and its historical hypotheses. Later results and corrections are in study/RESEARCH.md."
+      },
+      {
+        "scope": "study/phase14 to study/phase17",
+        "decision": "Keep distinct low-view lessons, localization examples, experiment records, protocols, original evidence and interactive playback."
+      }
+    ]
+  }
 }

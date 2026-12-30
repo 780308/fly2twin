@@ -18,6 +18,8 @@ Incremental drone reconstruction · Interactive digital twin · Differentiable v
 
 ## Research and learning
 
+Develop on `main`. The [version map](study/PROJECT.md#版本地图) separates archived research branches and the independent Pages site. Run `bash maintenance/validate17.sh` to check the sealed Phase XVII code.
+
 [Learning index in Chinese](study/README.md) · [Project and reproduction handbook](study/PROJECT.md) · [Research evidence and next questions](study/RESEARCH.md)
 
 [TUM RGB-D to Isaac Sim](study/phase12/reproduce.md) · [Real2Sim lessons](study/phase13/learn/README.md) · [Robot-height reconstruction](study/phase14/LEARN.md) · [Pose verification cases](study/phase17/LEARN.md) · [Published demonstrations](https://780308.github.io/fly2twin/)

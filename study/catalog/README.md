@@ -4,6 +4,12 @@
 
 先按学习索引练习，再用各组补查材料。组内顺序从课程或复现入口到工具和实验案例，最后是当时的冻结协议与原始验收。教学文档中可独立使用的章节沿正文目录阅读，章节定位也收进覆盖清单。
 
+## 现行维护练习
+
+- 已学过位姿和深度转换后，从[注册输入](../../recon/docs/INPUTS.md#version-1-calibrated-rgb-d-and-embedded-poses)读一帧，再用[原始 TUM 小样](../../maintenance/tum_sample.py)连接相机、深度和留出划分。核对[重开结果](../PROJECT.md#cpu-从真实输入到点云)和[损坏恢复](../../recon/docs/INPUTS.md#stage-receipts-and-restarting-a-run)。
+- 已学过 PnP 后，用[四帧工具](../../maintenance/robot_smoke.py)比较清晰图与模糊图，再读[状态含义](../PROJECT.md#读定位结果)。[封存数据复算](../../maintenance/recount17.py)只需已有证据与 NumPy。推断和事后评分分开使用。
+- 以上是维护版示例。后面的早期入口保留原有算法与适用范围。每组末尾的快照、原报告和证据用来解释当时结果。
+
 ## 早期与接口
 
 前置知识包括 Python 基础。这一组讨论「输入契约、原版 ROS 和查看器怎样接」。动手时可用配置样例列出数据要求。随后读 Truck 或冲刺。

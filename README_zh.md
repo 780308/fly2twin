@@ -18,6 +18,8 @@
 
 ## 研究与教学
 
+请在 `main` 开发。保留的研究分支只供追溯，各阶段的固定提交和独立展示分支见[版本地图](study/PROJECT.md#版本地图)。归档复核用 `bash maintenance/validate17.sh`。
+
 [中文学习索引](study/README.md) · [项目全景与复现手册](study/PROJECT.md) · [实验结论与研究方向](study/RESEARCH.md)
 
 [TUM RGB-D 到 Isaac Sim](study/phase12/reproduce.md) · [Real2Sim 六章](study/phase13/learn/README.md) · [低机位重建](study/phase14/LEARN.md) · [位姿核验案例](study/phase17/LEARN.md) · [在线演示](https://780308.github.io/fly2twin/)
