@@ -61,4 +61,4 @@ bash maintenance/validate17.sh
 | XVI | 候选漏选、特征排序、NetVLAD 与参考图远景 | [第 52 名案例](phase16/LEARN.md) · [阶段 XVI](catalog/README.md#阶段-xvi) |
 | XVII | 盲跑、低重投影错解、重排、拒绝、SIFT 回退 | [内点反例](phase17/LEARN.md) · [阶段 XVII](catalog/README.md#阶段-xvii) |
 
-[线上展示分组](catalog/README.md#在线与离线展示)包含原有 Pages 入口。服务器侧入口可打开同级 `fly2twin_work/INDEX_CN.md`，补充阅读映射在 `fly2twin_work/maintenance/closeout_20261230/study/local-materials.md`。编号、伪影和失败案例按各自的冻结报告核对。复制独立 HTML 到浏览器前保留它的相对资源目录。
+[线上展示分组](catalog/README.md#在线与离线展示)包含原有 Pages 入口。服务器侧入口可打开同级 `fly2twin_work/maintenance/closeout_20261230/INDEX_CN.md`，补充阅读映射在 `fly2twin_work/maintenance/closeout_20261230/study/local-materials.md`。编号、伪影和失败案例按各自的冻结报告核对。复制独立 HTML 到浏览器前保留它的相对资源目录。
