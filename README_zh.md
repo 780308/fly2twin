@@ -12,25 +12,15 @@
 
 </div>
 
-## 第十四阶段 · [把相机降到 18 厘米后，重建还能用吗](study/phase14/README.md)
+<a name="第十四阶段--把相机降到-18-厘米后重建还能用吗"></a>
+<a name="第十三阶段--室内仿真资产实测对照与学习路径"></a>
+<a name="tum-实测-rgb-d--isaac-sim-5"></a>
 
-在同一间合成客厅，把 362 帧中的 90 帧换成低位，网格低位 Q20 从 47.17% 提高到 92.76%，首位从 16/40 提高到 25/40。局部定位少成功一例，独立通行复核新增误放。建议只改视觉采集，保留独立物理层。
+## 研究与教学
 
-[五分钟学习页](study/phase14/LEARN.md) · [预注册](study/phase14/protocol.md) · [复跑和取回](study/phase14/STATUS.md)
+[中文学习索引](study/README.md) · [项目全景与复现手册](study/PROJECT.md) · [实验结论与研究方向](study/RESEARCH.md)
 
-## 第十三阶段 · [室内仿真资产、实测对照与学习路径](study/phase13/README.md)
-
-两间真实房间做图像检索，一间合成客厅提供独立几何参照。先用照片网格和实测碰撞面交付场景，有额外画质需求时接入完整高斯。
-
-[20 秒同刻对照片](study/phase13/media/fr1_onboard.mp4) · [离线查看与取回](study/phase13/replay/README.md) · [服务器复跑](study/phase13/reproduce.md) · [六章个人学习](study/phase13/learn/README.md)
-
-## TUM 实测 RGB-D → Isaac Sim 5
-
-**[在已配置服务器上一条命令复跑](study/phase12/reproduce.md)** · [观看原生轮驱和同帧对照](https://780308.github.io/fly2twin/showcase/phase12/) · [结题报告与适用范围](study/phase12/README.md)
-
-从 Freiburg1 Room 的实测 RGB-D 和动捕位姿重新训练完整 SH3 高斯，构建视觉网格与碰撞层。仿真使用真值定位和轮关节驱动。影片对比原始训练照片与本轮高斯渲染图烘焙到同一表面后的效果。
-
-**研究与教学**　[Phase VI 机器人动力学与跨场景验证](study/phase6/2026-12-08/final_report.md) · [各阶段报告、教程与复现入口](study/README.md)
+[TUM RGB-D 到 Isaac Sim](study/phase12/reproduce.md) · [Real2Sim 六章](study/phase13/learn/README.md) · [低机位重建](study/phase14/LEARN.md) · [位姿核验案例](study/phase17/LEARN.md) · [在线演示](https://780308.github.io/fly2twin/)
 
 **2026-11-29 研究周报**　[视频、交互三维场景与仿真回放](https://780308.github.io/fly2twin/weekly/2026-11-29/) · [实验结果与下一步](reports/weekly/2026-11-29/README.md)
 
