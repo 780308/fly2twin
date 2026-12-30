@@ -70,7 +70,7 @@ def main():
     runs.mkdir()
     # Preserve the existing GPU lock and the server's original path checks.
     lock = WORK / ".phase12-gpu0.lock"
-    cmd = ["bwrap", "--ro-bind", "/", "/", "--dev-bind", "/dev", "/dev",
+    cmd = ["bwrap", "--ro-bind", "/", "/", "--dev-bind", "/dev", "/dev", "--proc", "/proc",
            "--bind", str(runs), str(R / "deploy")]
     if args.tool == "X":
         cmd.extend(["--bind", str(lock), str(lock)])
