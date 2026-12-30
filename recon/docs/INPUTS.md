@@ -300,6 +300,8 @@ python -m recon.cli inspect-scene "/path/to/rgbd_runs/<run-id>/export"
 
 Each published `<run-id>` is a view of completed attempts under the output root's `.stages/` directory. Keep the output root together so its relative stage links stay valid. Raw image references and explicit external window caches still depend on the original inputs. Generated depth is resolved from the selected attempt. Preserve symlinks when copying an output root. Video extraction, SfM and Gaussian metadata can contain absolute paths, so stages with those paths rebuild under a different output root. Use a new command after copying to republish the latest pointer. The point-cloud export folder itself can be copied and reopened independently. `latest.json` records the last successful request's terminal stage, so check `stage` when looking for a complete export.
 
+Keep inputs and earlier attempts immutable for the entire run. The runner checks hashes at stage entry and records content hashes for all regular outputs. While later stages run, it checks file identity, size, modification and change times of earlier inputs, code and outputs before accepting a result. This detects concurrent edits on the tested local filesystem, including replacement with the same size and modification time. The output lock only serializes cooperating runners. External writers, transient changes and filesystems with delayed metadata visibility still require stable snapshots.
+
 After an interruption, use the same command and output directory. The recorded partial attempt is kept and the retry gets a fresh attempt. When a previous artifact or published link was altered, run the request with `--repair` to rebuild invalid stages or republish the view after verifying the underlying stages:
 
 ```bash

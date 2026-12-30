@@ -262,9 +262,38 @@ def _locked(output):
         yield
 
 
-def _run_stage(stage, function, cfg, root, output, parents, allow_compute, repair):
+class _VerifiedFiles:
+    """Detect concurrent changes between stages without rehashing large parents each time."""
+
+    def __init__(self):
+        self.stamps = {}
+
+    @staticmethod
+    def _stamp(path):
+        stat = path.stat()
+        return stat.st_dev, stat.st_ino, stat.st_size, stat.st_mtime_ns, stat.st_ctime_ns
+
+    def remember(self, paths):
+        for path in paths:
+            if path not in self.stamps:
+                self.stamps[path] = self._stamp(path)
+
+    def check(self, stage):
+        for path, old in self.stamps.items():
+            try:
+                if self._stamp(path) == old:
+                    continue
+            except OSError as exc:
+                raise RuntimeError(f'{stage} inputs changed or became inaccessible at {path}; '
+                                   'restore stable inputs before retrying') from exc
+            raise RuntimeError(f'{stage} inputs changed at {path}; restore stable inputs before retrying')
+
+
+def _run_stage(stage, function, cfg, root, output, parents, allow_compute, repair, verified):
     source = _source_files(stage, cfg)
     identity = _identity(stage, cfg, root, parents, source)
+    verified.remember(Path(name) for name in identity['inputs'])
+    verified.remember(source.values())
     key = keyed(identity)
     storage = output/'.stages'/stage/key
     pointer = storage/'current.json'
@@ -279,6 +308,7 @@ def _run_stage(stage, function, cfg, root, output, parents, allow_compute, repai
             if not repair or not allow_compute:
                 raise RuntimeError(f'Cached {stage} artifact changed at {storage}; inspect it or run --through {stage} --repair') from exc
         else:
+            verified.check(stage)
             print(f'{stage}: cached', flush=True)
             return path, record
     if not allow_compute:
@@ -297,6 +327,7 @@ def _run_stage(stage, function, cfg, root, output, parents, allow_compute, repai
             raise RuntimeError(f'{stage} did not produce its required outputs at {path}')
         if _identity(stage, cfg, root, parents, _source_files(stage, cfg)) != identity:
             raise RuntimeError(f'{stage} inputs changed during execution; restore stable inputs before retrying')
+        verified.check(stage)
         rec = dict(schema_version=2, stage=stage, fingerprint=key, identity=identity, outputs=outputs)
         _atomic_json(path/'complete.json', rec)
         _atomic_json(pointer, dict(attempt=attempt))
@@ -352,13 +383,17 @@ def run_stages(cfg, stages, functions, only, repair):
     with _locked(output), TemporaryDirectory(prefix='.recon-run-', dir=output) as temporary:
         root = Path(temporary)
         results, parents = {}, {}
+        verified = _VerifiedFiles()
         for stage in stages:
             path, record = _run_stage(stage, functions[stage], cfg, root, output, dict(parents),
-                                      not only or stage == only, repair)
+                                      not only or stage == only, repair, verified)
+            verified.remember(path/name for name in record['outputs'])
+            verified.remember([path/'complete.json'])
             relative = path.relative_to(output)
             (root/stage).symlink_to(Path('..')/relative, target_is_directory=True)
             results[stage] = relative.as_posix()
             parents[stage] = dict(fingerprint=record['fingerprint'], outputs=keyed(record['outputs']))
+        verified.check(stages[-1])
         result = _publish_view(output, stages, results, parents, repair)
         _atomic_json(output/'latest.json', dict(root=str(result), fingerprint=result.name, stage=stages[-1]))
         return result

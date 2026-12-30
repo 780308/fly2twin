@@ -129,3 +129,40 @@ def test_changed_predictions_invalidate_depth_without_repreparing(tmp_path):
     assert (after/'pose').resolve() == (before/'pose').resolve()
     assert (after/'depth').resolve() != (before/'depth').resolve()
     assert (after/'fuse').resolve() != (before/'fuse').resolve()
+
+
+@pytest.mark.parametrize('source', ['image', 'upstream', 'removed', 'replacement'])
+def test_changes_to_previous_stage_during_fusion_abort_publication(tmp_path, monkeypatch, source):
+    """A later stage also consumes files that were fingerprinted by earlier stages."""
+    from recon import pipeline
+    cfg = _fixture(tmp_path)
+    before = run(cfg, through='depth')
+    pointer = before.parent/'latest.json'
+    latest = pointer.read_bytes()
+    target = before/'pose/report.json' if source == 'upstream' else tmp_path/'101.png'
+    saved = target.read_bytes()
+    fuse = pipeline.fuse
+
+    def change_during_fuse(cfg, out, root):
+        fuse(cfg, out, root)
+        if source == 'removed':
+            target.unlink()
+        elif source == 'replacement':
+            import os
+            stamp = target.stat()
+            other = tmp_path/'new.png'
+            other.write_bytes(saved[:-1] + bytes([saved[-1] ^ 1]))
+            os.utime(other, ns=(stamp.st_atime_ns, stamp.st_mtime_ns))
+            other.replace(target)
+        else:
+            target.write_bytes(saved + b' ')
+
+    monkeypatch.setattr(pipeline, 'fuse', change_during_fuse)
+    with pytest.raises(RuntimeError, match='inputs changed'):
+        run(cfg)
+    assert pointer.read_bytes() == latest
+    assert not list((before.parent/'.stages/fuse').glob('*/current.json'))
+    assert not list((before.parent/'.stages/fuse').glob('*/*/result/complete.json'))
+    target.write_bytes(saved)
+    monkeypatch.setattr(pipeline, 'fuse', fuse)
+    assert (run(cfg)/'export/scene.json').is_file()
