@@ -84,6 +84,8 @@ def validate(cfg):
     pose = cfg.get('pose', {})
     if sum(bool(cfg.get(k)) for k in ('manifest', 'video', 'delivery')) != 1:
         errors.append('provide exactly one of manifest, video or delivery')
+    if cfg.get('delivery') and (cfg.get('cameras') or cfg.get('body_poses')):
+        errors.append('delivery provides metric poses; use a manifest to supply a separate camera source')
     if not cfg.get('output'):
         errors.append('output is required')
     if cfg.get('protocol', 'drone') not in ('drone', 'phone'):

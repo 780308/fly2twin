@@ -178,6 +178,8 @@ root=$("$p" -B -c 'import json,sys;print(json.load(open(sys.argv[1]))["root"])' 
 5. 同一时钟下明确 `max_time_delta_ns`。若深度与 RGB 曝光时位姿不同，给 `depth_pose`，用前向投影和最近 z 处理遮挡。没有该字段意味着数据提供者已把深度配到 RGB 时刻。建议**先按原分辨率配准，再缩放**。自洽却标错的单位、时钟与外参需要独立测量才能识别。
 6. 换模块时保留帧表和划分。例如果已有相机和匹配的预测窗口，将 `depth` 整段切到 `backend: omega`，提供 `cache` 和窗口实际 `resolution`，移除注册后端专用字段。要改回实测，指定 `backend: registered` 和清单中的训练深度，去掉窗口与权重。两者可共用 `export.representation: point_cloud`。相同 28 帧上实测共用 prepare 和 pose，预测窗口与 Kinect 分别导出 50,617 与 76,332 点。这只能说明能交换后端。
 
+机载交付包走 [delivery 适配器](../recon/io/delivery.py)。它核对帧表和位姿的长度、ID、已给出的时间戳、图像尺寸和包内摘要。旧包摘要表为空仍会按实际读取的图像和相机建立缓存记录，`prepare/delivery.json` 中的 `verified_hashes=0` 表示无法与生产方摘要比对。不能叠加无关的外部相机后沿用包的米制来源。这里实测了[两帧夹具](../tests/test_delivery_input.py)，未重飞无人机。
+
 ### 失败与恢复
 
 旧版按整份配置定位目录，某些单阶段执行只看到前置完成标记就继续。一次 TUM 弱轨迹运行失败后，旧 `latest.json` 仍指向它。维护版用[阶段回执](../recon/cache.py)记录相关配置、输入字节、标定、模型、代码、环境和父阶段产物清单。旧结果保留在原位，旧空标记不能作为新版缓存。修改导出标题无需重算融合，点云任务不依赖高斯训练轮次。

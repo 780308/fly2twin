@@ -1,6 +1,7 @@
 import json
 
 import numpy as np
+import pytest
 
 from recon.io.delivery import load
 
@@ -35,3 +36,68 @@ def test_lio_poses_without_ba(tmp_path):
     manifest, source = load(package(tmp_path, ba=False))
     assert source == 'onboard LIO frame_pose'
     assert manifest['frames'][1]['c2w'][0][3] == 1.
+
+
+def test_onboard_inventory_contains_actual_camera_and_rgb_files(tmp_path):
+    from recon.io.delivery import files
+    folder = package(tmp_path, ba=True)
+    assert {p.relative_to(folder).as_posix() for p in files(folder)} == {
+        'manifest.json', 'poses.npz', 'onboard_ba/cameras.npz',
+        'keyframes/000000.jpg', 'keyframes/000001.jpg',
+    }
+
+
+def test_refuse_truncated_or_inconsistent_frame_association(tmp_path):
+    folder = package(tmp_path, ba=True)
+    path = folder/'manifest.json'
+    good = path.read_text()
+    for change in ('missing', 'frame_id', 'timestamp_ns', 'pose_convention', 'path'):
+        data = json.loads(good)
+        if change == 'missing':
+            data['frames'].pop()
+        elif change == 'pose_convention':
+            data[change] = 'world_to_camera'
+        elif change == 'path':
+            data['frames'][0][change] = '../other.jpg'
+        else:
+            data['frames'][1][change] = 0
+        path.write_text(json.dumps(data))
+        with pytest.raises(ValueError, match='delivery'):
+            load(folder)
+
+
+def test_reject_unrelated_cameras_in_metric_delivery(tmp_path):
+    from recon.config import validate
+    with pytest.raises(ValueError, match='delivery'):
+        validate(dict(delivery=str(tmp_path), cameras='unscaled.npz', output='out'))
+
+
+def test_new_onboard_image_must_not_hit_old_prepare(tmp_path):
+    cv2 = pytest.importorskip('cv2')
+    from recon.io.common import digest
+    from recon.pipeline import run
+    folder = tmp_path/'package'
+    folder.mkdir()
+    package(folder, ba=True)
+    (folder/'keyframes').mkdir()
+    rgb = folder/'keyframes/000000.jpg'
+    for idx in (0, 1):
+        assert cv2.imwrite(str(folder/f'keyframes/{idx:06d}.jpg'), np.full((720, 1280, 3), 10+idx, np.uint8))
+    cfg = dict(delivery=str(folder), output=str(tmp_path/'results'), pose=dict(provider='external'))
+    before = run(cfg, through='pose')
+    assert json.loads((before/'pose/report.json').read_text())['units'] == 'meters'
+    assert cv2.imwrite(str(rgb), np.full((720, 1280, 3), 42, np.uint8))
+    after = run(cfg, through='pose')
+    assert (before/'prepare').resolve() != (after/'prepare').resolve()
+    path = folder/'manifest.json'
+    meta = json.loads(path.read_text())
+    meta['hashes'] = {str(p.relative_to(folder)):digest(p) for p in folder.rglob('*') if p.is_file() and p!=path}
+    path.write_text(json.dumps(meta))
+    verified = run(cfg, through='pose')
+    assert (verified/'pose/cameras.npz').is_file()
+    assert json.loads((verified/'prepare/delivery.json').read_text())['verified_hashes'] == 4
+    assert json.loads((before/'prepare/delivery.json').read_text())['verified_hashes'] == 0
+    assert cv2.imwrite(str(rgb), np.full((720, 1280, 3), 99, np.uint8))
+    with pytest.raises(ValueError, match='hash.*000000.jpg'):
+        run(cfg, through='pose')
+    assert json.loads((verified.parent/'latest.json').read_text())['root'] == str(verified)

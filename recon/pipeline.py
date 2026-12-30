@@ -63,7 +63,8 @@ def prepare(cfg, out):
     elif cfg.get('delivery'):
         from .io.delivery import load
         manifest,source=load(cfg['delivery'])
-        dump(out/'delivery.json',dict(package=str(Path(cfg['delivery']).resolve()),pose_source=source,frames=len(manifest['frames'])))
+        dump(out/'delivery.json',dict(package=str(Path(cfg['delivery']).resolve()),pose_source=source,
+                                      verified_hashes=manifest['delivery_verified_hashes'],frames=len(manifest['frames'])))
     else:
         manifest=load_manifest(cfg['manifest'])
         if 'schema_version' in manifest:
@@ -137,19 +138,24 @@ def prepare(cfg, out):
     import cv2
     sharp=[]
     decoded_resolution=tuple(reversed(manifest.get('resolution', ())))
-    rgb_flags = cv2.IMREAD_GRAYSCALE
-    if 'input_calibration' in manifest:
-        rgb_flags = cv2.IMREAD_UNCHANGED
+    calibrated_rgb = 'input_calibration' in manifest or bool(cfg.get('delivery'))
+    rgb_flags = cv2.IMREAD_UNCHANGED if calibrated_rgb else cv2.IMREAD_GRAYSCALE
     for row in rows:
         im=cv2.imread(row['path'], rgb_flags)
         if im is None:
             raise ValueError(f'Frame {row["frame_id"]} cannot decode RGB path {row["path"]}; restore the image or explicitly exclude the frame')
-        if 'input_calibration' in manifest:
+        if calibrated_rgb:
             if im.dtype != np.uint8 or im.ndim != 3 or im.shape[2] != 3:
                 raise ValueError(f'Frame {row["frame_id"]} requires three-channel RGB8; convert explicitly before import')
             if im.shape[:2] != decoded_resolution:
                 raise ValueError(f'Frame {row["frame_id"]}: decoded RGB resolution {im.shape[1::-1]} differs from manifest.resolution; correct resolution and K')
-            im = cv2.cvtColor(im, cv2.COLOR_BGR2GRAY)
+            if cfg.get('delivery'):
+                # Preserve the original JPEG decoder's grayscale blur scores and split.
+                im = cv2.imread(row['path'], cv2.IMREAD_GRAYSCALE)
+                if im is None:
+                    raise ValueError(f'Frame {row["frame_id"]} cannot decode delivery grayscale; restore the image')
+            else:
+                im = cv2.cvtColor(im, cv2.COLOR_BGR2GRAY)
         sharp.append(cv2.Laplacian(cv2.resize(im,(640,360),interpolation=cv2.INTER_AREA),cv2.CV_64F).var())
     blur,_=blur_mask(sharp)
     if cfg.get('keyframes',{}).get('enabled',False):
