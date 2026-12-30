@@ -101,3 +101,33 @@ def test_new_onboard_image_must_not_hit_old_prepare(tmp_path):
     with pytest.raises(ValueError, match='hash.*000000.jpg'):
         run(cfg, through='pose')
     assert json.loads((verified.parent/'latest.json').read_text())['root'] == str(verified)
+
+
+@pytest.mark.parametrize('field, value', [
+    ('K', [999., 0., 640., 0., 900., 360., 0., 0., 1.]),
+    ('K', [100.]), ('width', 640), ('height', 320),
+    ('D', [0., 0., 0.002]), ('D', [float('nan')]),
+])
+def test_camera_info_must_agree_with_onboard_poses(tmp_path, field, value):
+    folder = package(tmp_path, ba=False)
+    path = folder/'manifest.json'
+    meta = json.loads(path.read_text())
+    camera = dict(width=1280, height=720, K=[900., 0., 640., 0., 900., 360., 0., 0., 1.], D=[0.] * 5)
+    meta['camera_info'] = [dict(camera), dict(camera)]
+    path.write_text(json.dumps(meta))
+    assert len(load(folder)[0]['frames']) == 2
+    meta['camera_info'][0][field] = value
+    path.write_text(json.dumps(meta))
+    with pytest.raises(ValueError, match=r'delivery.camera_info\[0\]'):
+        load(folder)
+
+
+def test_reject_partial_camera_info_and_double_clock_offset(tmp_path):
+    folder = package(tmp_path, ba=True)
+    path = folder/'manifest.json'
+    meta = json.loads(path.read_text())
+    for fields in (dict(camera_info=[]), dict(pose_time_offset_stage='backend'),
+                   dict(backend_additional_offset_ms=1)):
+        path.write_text(json.dumps(dict(meta, **fields)))
+        with pytest.raises(ValueError, match='delivery'):
+            load(folder)

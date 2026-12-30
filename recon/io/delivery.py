@@ -18,6 +18,9 @@ def _metadata(package):
             meta.get('pose_convention', 'camera_to_world') != 'camera_to_world' or
             meta.get('world_up', '+Z') != '+Z'):
         raise ValueError('Expected a metric onboard delivery schema 1 with camera_to_world poses and +Z up')
+    if (meta.get('pose_time_offset_stage', 'capture') != 'capture' or
+            meta.get('backend_additional_offset_ms', 0) != 0):
+        raise ValueError('delivery pose clock correction must be applied once at capture; check time offsets')
     rows = meta.get('frames')
     if not isinstance(rows, list) or not rows or not all(isinstance(r, dict) for r in rows):
         raise ValueError('delivery.frames must list the package keyframes')
@@ -42,6 +45,31 @@ def _metadata(package):
     return meta, sorted(set(names).union(declared))
 
 
+def _check_camera_info(meta, K):
+    if 'camera_info' not in meta:
+        return
+    cameras = meta['camera_info']
+    if not isinstance(cameras, list) or len(cameras) != len(K):
+        raise ValueError('delivery.camera_info requires one entry per keyframe')
+    for index, camera in enumerate(cameras):
+        label = f'delivery.camera_info[{index}]'
+        if (not isinstance(camera, dict) or
+                [camera.get('width'), camera.get('height')] != meta['resolution']):
+            raise ValueError(f'{label} must match delivery.resolution')
+        try:
+            matrix = np.asarray(camera.get('K'), dtype=float)
+            distortion = np.asarray(camera.get('D', []), dtype=float)
+        except (ValueError, TypeError) as exc:
+            raise ValueError(f'{label} requires numeric K and D') from exc
+        if (matrix.shape not in ((9,), (3, 3)) or
+                not np.allclose(matrix.reshape(3, 3), K[index], rtol=0, atol=1e-8)):
+            raise ValueError(f'{label}.K differs from poses.npz; restore consistent calibration')
+        # Match the rectified pinhole requirement of drone3d_onboard.ba.
+        if (distortion.ndim != 1 or not np.isfinite(distortion).all() or
+                np.any(np.abs(distortion) > 1e-10)):
+            raise ValueError(f'{label}.D requires zero distortion; rectify images and update K first')
+
+
 def files(package):
     package = Path(package).resolve()
     _, names = _metadata(package)
@@ -62,6 +90,7 @@ def load(package):
     if (ids.shape != (n,) or stamps.shape != (n,) or ids.dtype.kind not in 'iu' or
             stamps.dtype.kind not in 'iu' or K.shape != (n, 3, 3) or c2w.shape != (n, 4, 4)):
         raise ValueError('delivery.frames and poses.npz require matching counts, integer IDs and clocks, K and c2w')
+    _check_camera_info(meta, K)
     for index, row in enumerate(rows):
         if type(row.get('frame_id')) is not int or row['frame_id'] != int(ids[index]):
             raise ValueError(f'delivery.frames[{index}].frame_id differs from poses.npz')
@@ -80,7 +109,7 @@ def load(package):
             if c2w.shape != (n, 4, 4):
                 raise ValueError('Landing BA delivery must contain one 4x4 pose per keyframe')
         source = 'landing global BA'
-    if not np.allclose(K, K[0]):
+    if not np.allclose(K, K[0], rtol=0, atol=1e-8):
         raise ValueError('Onboard delivery frames do not share one camera')
     frames = [dict(frame_id=int(i), timestamp_ns=int(t), path=str(package/row['path']), c2w=pose.tolist())
               for i, t, row, pose in zip(ids, stamps, rows, c2w, strict=True)]
