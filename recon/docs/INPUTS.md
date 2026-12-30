@@ -1,6 +1,6 @@
 # Input and output contract
 
-2026-10-29
+2026-12-30
 
 ## Image manifest
 
@@ -17,7 +17,7 @@ JSON, with arbitrary increasing integer frame IDs (filenames need not be numbere
 }
 ```
 
-This two-frame fragment illustrates the schema, not a sufficient reconstruction scene. Provide a textured, overlapping sequence with translation and viewpoint diversity. Each row may alternatively include a 4×4 `c2w`. Convention: camera right/down/forward, `T_AB` maps B into A. Poses and translations are in meters unless image-only SfM is used.
+This two-frame fragment illustrates the schema, not a sufficient reconstruction scene. Provide a textured, overlapping sequence with translation and viewpoint diversity. Each row may alternatively include a 4×4 `c2w`. Convention: camera right/down/forward, `T_AB` maps B into A. Legacy external pose units come from `pose.units` or from the verified onboard delivery format. An external archive without a unit declaration retains scene units.
 
 Config paths are relative to the YAML file. Supply exactly one of `manifest`, `video` or `delivery`, plus `output`. Optional `exclude_frames` lists frame IDs dropped from the prepared manifest before splitting, written to `prepare/excluded_frames.json`; use it for frames the SfM provider cannot register (the providers otherwise reject incomplete registration). `delivery` is an onboard delivery package (`drone3d_onboard.export`): frames are its keyframes, K its shared CameraInfo, and poses the landing-BA cameras when the package records a completed onboard BA, otherwise the onboard LIO poses; use `pose.provider: external`. Optional `cameras` is a trusted NPZ with `frame_ids[N]`, `c2w[N,4,4]`, `K[N,3,3]`; exact IDs and order must match the manifest. To fit metric scale from an arbitrary-scale archive, also include `points[M,3]`; `colors[M,3]` is retained when supplied.
 
@@ -30,6 +30,7 @@ The table lists every accepted key; `recon/config.py` holds the same list (`KEYS
 | Key | Default / meaning |
 | --- | --- |
 | `manifest`, `video` or `delivery`, `output` | Exactly one input source and the output parent directory |
+| `schema_version` | Optional configuration schema version `1`. A version 1 frame manifest declares its own schema separately |
 | `exclude_frames` | Optional frame IDs dropped from the prepared manifest before splitting; see above |
 | `protocol` | `drone` (default) or `phone`; train/eval loading and scoring protocol |
 | `extract.target_frames` | 300; uniform timeline bins, one sharpest frame each |
@@ -52,7 +53,7 @@ The table lists every accepted key; `recon/config.py` holds the same list (`KEYS
 | `body_poses`, `body_from_camera`, `time_offset_ms` | Optional body trajectory, 4×4 extrinsic and RGB query offset; default offset 0 ms |
 | `pose.provider` | `external`, `glomap` or `colmap`; inferred as external with supplied poses, otherwise colmap |
 | `pose.refine` | `none` (default) or `ba`; optional position-prior BA after provider and metric conversion |
-| `pose.units` | `meters` (default) or `arbitrary`, only for external poses |
+| `pose.units`, `pose.scale_source` | `meters` or `arbitrary` for external poses. Unlabelled legacy input stays in scene units. Supply `pose.scale_source` for the origin of an external metric scale |
 | `pose.metric.camera_height_m` | Optional assumed median camera height to scale arbitrary provider output |
 | `pose.position_sigma_m` | 0.05; Cartesian position prior standard deviation |
 | `pose.xfeat_source` | Optional XFeat checkout, relative to the YAML file; added to the import path before `modules.xfeat` is imported, an error if it has no `modules/xfeat.py`. Without it XFeat must already be importable (`PYTHONPATH`) |
@@ -63,12 +64,15 @@ The table lists every accepted key; `recon/config.py` holds the same list (`KEYS
 | `split.mode`, `split.exclude_blur` | `holdout`, true; phone uses false so all non-test frames train |
 | `normalization`, `normalization_file` | Optional fixed three-field normalization (`normalization_center`, `meters_per_unit`, `scene_scale`); file takes precedence |
 | `normalization_cast_first` | false; drone protocol casts c2w to float32 before subtracting the normalization centre, as the reference drone run did; reproduces that run's training coordinates exactly |
-| `depth.weights`, `depth.cache` | Explicit Omega weights, or a precomputed window folder; cache bypasses inference |
+| `depth.backend` | `omega` by default, or `registered` with a version 1 calibrated RGB-D manifest |
+| `depth.weights`, `depth.cache` | Explicit Omega weights, or a precomputed window folder. The cache bypasses inference |
+| `depth.min_valid_fraction` | Registered depth only. Minimum per-training-frame fraction of positive valid depth on the fusion grid, default `0.01` |
 | `depth.omega_source` | Repository `third_party/vggt-omega`, located relative to the installed recon package; explicit paths are relative to the YAML file |
-| `depth.resolution` | [512,288]; first component sets inference long edge; both components must match actual model/cache output |
+| `depth.resolution` | Width and height. Omega defaults to [512,288] and uses the width as inference long edge. Its actual output must match both values. Registered depth defaults to RGB resolution and regrids with nearest-neighbour sampling |
 | `depth.first_window`, `depth.new_frames`, `depth.overlap` | 40, 30, 10; V1.0 window planning below |
 | `fusion.max_points` | 300000; permitted range 4..1000000 |
 | `fusion.revisit` | false; true corrects every training frame's depth scale with surfaces that other windows also saw ([recon_core](../../recon_core/README.md), `revisit.py`) before fusing. The cached metric depth and `scales.npz` then include the correction, `scales.npz` gains `revisit_log_scale` and `report.json` a `revisit` summary. Absent or false reproduces earlier outputs exactly |
+| `fusion.ignore_missing_support` | Registered depth only, default false. Count neighbours with valid measured depth toward the existing support quota. At least one supporting view remains required |
 | `train.seed`, `train.resolution` | 42, [640,360] |
 | `train.steps` | Optional; default max(30000, nearest-1000(frame_count×60)), or frame_count×60 with `exact_steps` |
 | `train.exact_steps` | false; true makes the default step count exactly 60 visits per training frame instead of at least 30000 |
@@ -85,9 +89,11 @@ The table lists every accepted key; `recon/config.py` holds the same list (`KEYS
 | `eval.aligned_width` | 960; phone protocol only: image width of the colour+pose fitted evaluation |
 | `threads` | 4 for training/evaluation CPU image operations |
 | `eval.omega_dir` | Optional phone-only historical `depth.npy`, `conf.npy`, `frame_ids.npy` prior; otherwise read raw depth-window new owners |
-| `dependency_revision` | Optional free-form label; no code reads it, but the whole configuration is part of the run fingerprint, so changing it starts a fresh output directory. Use it when something outside the hashed inputs changes, e.g. the installed gsplat version |
+| `dependency_revision` | Optional revision label used by every stage. Change it when an external runtime dependency outside the receipt changes |
 | `export.reference_drone` | false; true reproduces the reference drone run's export: unit quaternions in `gaussians.ply`, and `preview.splat` colour and opacity truncated rather than rounded |
 | `export.name`, `export.subtitle` | Optional scene title and subtitle in `scene.json` |
+| `export.representation` | `gaussians` (default) or `point_cloud`. Point-cloud runs end after fusion and export without training and rendering evaluation |
+| `export.require_metric` | Default false. Either export requires metric units backed by recorded provenance or a recorded scale assumption when this is true |
 
 With `train.pose_opt`, training also writes `optimized_poses.npz` (training `frame_ids` and world `c2w`, metric input stays metric) and stores the residuals with their frame IDs under `pose` in `final.pt`; when off, nothing is created and `pose` stays `None`.
 
@@ -147,7 +153,7 @@ Real-video prepare decoded 2590 frames and selected 1200; extracted source IDs a
 
 ## Depth cache and windows
 
-Depth inference has one path: the `reconstruct_omega` module in `depth.omega_source`, defaulting to repository `third_party/vggt-omega` resolved relative to the recon package. Set this directory explicitly for an installation outside the source checkout. The CLI resolves explicit paths relative to the YAML file. `depth.weights` is an explicit local checkpoint. The adapter calls `load_model(weights, 'cuda', aggregator_frame_chunk_size=10)`, `load_and_preprocess_images(paths, mode='max_size', image_resolution=depth.resolution[0])`, then `run_inference(model, images, 'cuda')`. There is no crop or DA3 alternative. Default long edge is 512; the 16:9 input used here produces 512×288. `depth.resolution` must match the actual output grid for fusion.
+The Omega backend imports the `reconstruct_omega` module in `depth.omega_source`, defaulting to repository `third_party/vggt-omega` resolved relative to the recon package. Set this directory explicitly for an installation outside the source checkout. The CLI resolves explicit paths relative to the YAML file. `depth.weights` is an explicit local checkpoint. The adapter calls `load_model(weights, 'cuda', aggregator_frame_chunk_size=10)`, `load_and_preprocess_images(paths, mode='max_size', image_resolution=depth.resolution[0])`, then `run_inference(model, images, 'cuda')`. There is no crop or DA3 alternative. Default long edge is 512; the 16:9 input used here produces 512×288. `depth.resolution` must match the actual output grid for fusion.
 
 `plan_windows(ids, first=40, new=30, overlap=10)` follows V1.0 in manifest order:
 
@@ -236,3 +242,70 @@ Local source annotations only; all depth acceptance values and criteria are incl
 - Phone reference CPU inputs: `Data/experiments/vggt_routes_20261028/prepare_B0.py`, `B0_scale.json`, `B0_cameras.npz`, `cloud_B0.npz`, `prior_B0/`, and `B0_formal/` under that experiment directory. Historical floater input is `prior_B/` there.
 - End-to-end video reproduction cameras/extraction reference: `open_release_repo/outputs/equivalence/e3/`（原离线包仓库的验收输出）. Real video: `Data/Room/Rec709_video_20261027_001-fix.MOV`.
 - Staged CPU evidence: `Data/experiments/restructure_20261029/` contains `b0_check.yaml`, `b0_manifest.json`, `compare_b0.py`, `b0_comparison_verified.json`, `b0_metric_threads.json`, `b0_extract.yaml`, `compare_b0_extract.py`, `b0_extract_comparison.json`, `compare_b0_loading.py`, and `b0_loading_comparison.json`. The first single-thread run and its nonzero discrepancies remain in `b0_comparison.json`.
+
+## Version 1 calibrated RGB-D and embedded poses
+
+Use [the registered-depth preset](../../configs/registered_rgbd.yaml) and put a frame manifest alongside your copied config. The fragment shows one frame. Supply a sequence with overlapping views, proper poses and enough training observations for multiview support.
+
+```json
+{
+  "schema_version": 1,
+  "resolution": [640, 480],
+  "world_up": [0, 0, 1],
+  "calibration": {
+    "camera_axes": "opencv",
+    "distortion": "none",
+    "pixel_centers": "integer",
+    "pose_direction": "c2w",
+    "pose_units": "m",
+    "scale_source": "measured camera trajectory",
+    "world_frame": "capture rig world"
+  },
+  "K": [[525, 0, 319.5], [0, 525, 239.5], [0, 0, 1]],
+  "depth": {
+    "unit": "mm",
+    "convention": "optical_z",
+    "registered_to_rgb": true,
+    "max_time_delta_ns": 20000000
+  },
+  "frames": [{
+    "frame_id": 101,
+    "timestamp_ns": 1000000000,
+    "path": "rgb/frame-a.png",
+    "pose": [[1, 0, 0, 0], [0, 1, 0, 0], [0, 0, 1, 0], [0, 0, 0, 1]],
+    "depth_path": "depth/frame-a.png",
+    "depth_timestamp_ns": 1000000000
+  }]
+}
+```
+
+- Version 1 uses right/down/forward camera axes and already undistorted imagery. Shared `K` is finite, zero skew and has positive focal lengths. RGB is decoded in the stored raster orientation and emitted in RGB channel order.
+- `pixel_centers` accepts `integer` and `half_integer`. Supply `source_resolution: [w,h]` and optional `crop: [x,y,width,height]` when `K` refers to the source grid. The adapter shifts the principal point into the crop, converts the pixel-centre convention, then applies the pixel-centre-preserving resize to `resolution`. The RGB and registered depth files must already have that delivered raster size.
+- Each frame has a unique nonnegative integer ID and an integer timestamp on one nanosecond clock. Rows are sorted by their IDs, and increasing IDs must agree with increasing time. Frozen split indices refer to the canonical result after exclusion and motion thinning. Calibrated poses accept `c2w` or `w2c` and `m`, `mm` or `relative` translations. The output stores optical c2w matrices in the declared source world. Use a unit vector for `world_up` and a traceable `scale_source`. Use relative units when scale has no known source.
+- Input depth uses a single-channel PNG or numeric NPY in the RGB grids, with positive values representing a measurement. Zero, negative and nonfinite samples have no measurement. Optional `mask_path` is a same-size binary PNG or NPY with values 0/1 or 0/255. Depth units are `m`, `mm` or `encoded`, with a positive `scale_to_m` for the last case. For example, TUM raw Kinect codes at 5,000 units/m use `0.0002`. `convention` accepts optical-axis `optical_z` or Euclidean `ray_distance`. The backend converts range to z using the declared intrinsic ray.
+- Association is explicit. The depth timestamp must be within the manifest's `max_time_delta_ns` on the same clock. If the registered optical camera had a different pose at the depth timestamp, supply optional `depth_pose` in the same convention. The backend forward-projects those samples to the RGB exposure and resolves competing samples by nearest z. Other cameras must be registered in advance. Without `depth_pose`, the producer is asserting that depths are already on the RGB exposure's optical rays. Clock limits detect contradictions in supplied timestamps and cannot verify a falsely declared calibration or offset.
+- Holdout depth can be kept outside the manifest. The depth stage only opens selected training measurements, reports per-frame denominators, and leaves test depth slots invalid. An unusable training frame fails with its ID and measured support count. Use recorded `exclude_frames` for deliberate exclusions and account for them in the original denominator.
+- Point-cloud export writes `scene.json`, `cloud.ply` and `cameras.npz` in the source coordinate system. The point cloud has no learned appearance layers or physics collision geometry. Run `recon inspect-scene "$result/export"` to read the PLY and camera archive on CPU. Use `recon.io.scene.load_scene(...).points()` when consuming it as data. The existing full-SH Gaussian export remains the entry point for the Gaussian renderer and its viewer.
+- The current Fusion geometry scale gates are inherited from the original implementation. The learned-window adapter and arbitrary-coordinate Counter replay use the same historical numerical thresholds in their respective scene coordinates. The fusion report's `voxel_units` identifies those coordinates. The registered metric path uses metres. The optional missing-neighbour rule affects the support denominator, with measured pixels and the existing log-depth agreement threshold fixed. Keep it off for the default baseline.
+
+## Stage receipts and restarting a run
+
+```bash
+python -m recon.cli run --config rgbd.yaml --through fuse
+python -m recon.cli run --config rgbd.yaml --only export
+python -m recon.cli inspect-scene "/path/to/rgbd_runs/<run-id>/export"
+```
+
+`--only` verifies each required predecessor from its current identity and refuses to run if one is missing, stale or corrupt. `--through` builds missing predecessors. Stage identities include consumed file contents, configuration, source and parent receipts. Repeating a completed request verifies its output hashes before reusing the attempts. Changing a display title or the unrelated Gaussian trainer settings in a point-cloud run leaves the earlier stage receipts reusable. A different output root has its own attempts and latest pointer.
+
+Each published `<run-id>` is a view of completed attempts under the output root's `.stages/` directory. Keep the output root together so its relative stage links stay valid. Raw image references in the working intermediates still depend on the sources. The point-cloud export folder itself can be copied and reopened independently. `latest.json` records the last successful request's terminal stage, so check `stage` when looking for a complete export.
+
+After an interruption, use the same command and output directory. The recorded partial attempt is kept and the retry gets a fresh attempt. When a previous artifact or published link was altered, run the request with `--repair` to rebuild invalid stages or republish the view after verifying the underlying stages:
+
+```bash
+python -m recon.cli run --config rgbd.yaml --through export --repair
+```
+
+Failed attempts are under `.stages/<stage>/<fingerprint>/<attempt>/`. Ordinary stage errors record `failure.json` beside the attempt's `result/`. A process that was killed may only leave `identity.json` and partial data. A completed attempt has `result/complete.json` with a stage identity and complete file-hash inventory. A failed command does not publish a new `latest.json`. Output generated by older pipeline versions remains readable at its original path. Maintenance stages build fresh receipts rather than accepting legacy completion markers without verified inventories.
+
+The Python compatibility helpers `recon.pipeline.file_inputs` and `fingerprint` describe the legacy whole-input audit. For registered RGB-D, inspect the `identity.inputs` of the depth stage receipt to see exactly which training files were consumed.

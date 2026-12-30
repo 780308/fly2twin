@@ -4,16 +4,20 @@
 
 ## 安装与运行
 
-在仓库根目录运行，Python ≥3.10；推理、XFeat、训练与评测需要 CUDA，缓存位姿/深度的融合可用 CPU。
+在仓库根目录运行，Python ≥3.10；推理、XFeat、训练与评测需要 CUDA，缓存位姿与深度的融合、注册 RGB-D 到点云与相机资产的完整运行和导出重开可用 CPU。
 
 ```bash
 python -m pip install -e '.[core,test]'
 # 先安装匹配 CUDA 的 PyTorch，再安装训练依赖：
 python -m pip install -e '.[train]'
 recon run --config my_scene.yaml --through fuse
+recon run --config my_rgbd.yaml
+recon inspect-scene "/path/to/rgbd_runs/<run-id>/export"
 ```
 
 将预设合入自己的场景配置并填写输入路径：[无人机](../configs/drone_with_poses.yaml)、[手机视频](../configs/phone_video.yaml)、[S380](../configs/s380.yaml)、[纯图像](../configs/image_only.yaml)。手机预设把无人机方法用在手机视频上（GLOMAP 位姿、假设相高 1.4 m、Omega 深度与融合），使用同一 `recon run` 分阶段命令；位姿插槽与手机训练评测口径见[输入契约](docs/INPUTS.md)。
+
+[注册 RGB-D CPU 预设](../configs/registered_rgbd.yaml)使用显式标定、时间关联及尺度，输出可重开的彩色点云和相机。阶段单跑、缓存验证及损坏恢复见[输入契约](docs/INPUTS.md#stage-receipts-and-restarting-a-run)。
 
 ## 文档
 
